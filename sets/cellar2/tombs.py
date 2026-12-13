@@ -4427,65 +4427,144 @@ def _up(a, H, W):
     return np.stack([np.interp(yi, np.arange(h), r[:, j]) for j in range(W)], 1)
 
 
-def chart_image(kind, seed, edge_d, W=1536, Hh=2151):
+def _chart_dir():
+    """Where the engraving plates live: tex/charts (the master copies), or tex/tombs (what the box test uploads)."""
+    import pathlib
+    here = pathlib.Path(__file__).resolve().parent / "tex"
+    for sub in ("charts", "tombs"):
+        if (here / sub / "osteologia.json").exists():
+            return here / sub
+    return here / "charts"
+
+
+def _png_alpha(path):
+    """The ink of an engraving plate (the alpha of its PNG) as float32 (h, w), top row first."""
+    try:
+        im = bpy.data.images.load(str(path), check_existing=False)
+        w, h = im.size
+        px = np.empty(w * h * 4, np.float32)
+        im.pixels.foreach_get(px)
+        bpy.data.images.remove(im)
+        return px.reshape(h, w, 4)[::-1, :, 3].copy()
+    except Exception:
+        import cv2
+        return cv2.imread(str(path), cv2.IMREAD_UNCHANGED)[..., 3].astype(np.float32) / 255
+
+
+def _area_matrix(nt, ns):
+    e = np.linspace(0, ns, nt + 1)
+    j = np.arange(ns)
+    ov = np.clip(np.minimum(e[1:, None], j + 1) - np.maximum(e[:-1, None], j), 0, None)
+    return (ov / ov.sum(1, keepdims=True)).astype(np.float32)
+
+
+def _resample(a, ht, wt):
+    """Box-filtered resize (every source pixel counts by the area it covers): the hatching keeps its lines instead of aliasing."""
+    return _area_matrix(ht, a.shape[0]) @ a @ _area_matrix(wt, a.shape[1]).T
+
+
+def _tw(s, scale):
+    """Width in sheet units of a line of the chart lettering."""
+    hc = 7 * scale
+    return (sum(_GLC.get(c.upper(), _GLC[" "])[0] + 0.14 for c in s) - 0.14) * hc
+
+
+def _seg_box(x0, y0, x1, y1, b):
+    """Does the segment (x0, y0)-(x1, y1) cross the box b = (xa, ya, xb, yb)?"""
+    t0, t1 = 0.0, 1.0
+    for p, q, lo, hi in ((x1 - x0, x0, b[0], b[2]), (y1 - y0, y0, b[1], b[3])):
+        if abs(p) < 1e-9:
+            if q < lo or q > hi:
+                return False
+        else:
+            ta, tb = (lo - q) / p, (hi - q) / p
+            t0, t1 = max(t0, min(ta, tb)), min(t1, max(ta, tb))
+    return t0 <= t1
+
+
+def _seg_seg(a, b):
+    def o(p, q, r):
+        return (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0])
+    p1, p2, p3, p4 = a[:2], a[2:], b[:2], b[2:]
+    return o(p1, p2, p3) * o(p1, p2, p4) < 0 and o(p3, p4, p1) * o(p3, p4, p2) < 0
+
+
+def _chart_art(layer, kind, W, Hh):
+    """Lays the engraved plates (tex/charts) onto the sheet and sets down the lettering with its leaders: every leader ends on the bone its word names
+    (the end points were found in the plates' own id pass), every word once, no word over a line or a leader.  Returns the ink coverage of the plates."""
+    plan = {"skel": [("osteologia", 256, 84, 578)], "musc": [("osteologia_ii", 256, 84, 578)],
+            "head": [("thorax", 256, 92, 560)]}[kind]
+    scale = 1.3
+    k = W / 512.0
+    d = _chart_dir()
+    cov = np.zeros((Hh, W), np.float32)
+    anc = {}
+    for nm, cx, top, hh in plan:
+        info = json.load(open(d / f"{nm}.json"))
+        u = hh / info["h"]
+        wu = info["w"] * u
+        th, tw = int(round(hh * k)), int(round(wu * k))
+        r = _resample(_png_alpha(d / f"{nm}.png"), th, tw)
+        px0, py0 = int(round((cx - wu / 2) * k)), int(round(top * k))
+        y1, x1 = min(py0 + th, Hh), min(px0 + tw, W)
+        cov[py0:y1, px0:x1] = np.maximum(cov[py0:y1, px0:x1], r[:y1 - py0, :x1 - px0])
+        for lab, v in info.get("anchors", {}).items():
+            anc[lab] = (cx - wu / 2 + v["xy"][0] * u, top + v["xy"][1] * u, v["side"])
+    # summed-area table of where the plates have ink, to find clear places for words
+    sat = np.pad(np.cumsum(np.cumsum((cov > 0.06).astype(np.int32), 0), 1), ((1, 0), (1, 0)))
+
+    def ink_in(b):
+        x0, y0, x1, y1 = [int(round(v * k)) for v in b]
+        x0, y0, x1, y1 = max(x0, 0), max(y0, 0), min(x1, W), min(y1, Hh)
+        return sat[y1, x1] - sat[y0, x1] - sat[y1, x0] + sat[y0, x0] if (x1 > x0 and y1 > y0) else 0
+    hgt = 7 * scale
+    boxes, segs, put = [], [], {}
+    for lab in sorted(anc, key=lambda s_: anc[s_][1]):
+        ax, ay, side = anc[lab]
+        w = _tw(lab, scale)
+        x0 = 30.0 if side == "L" else 478.0 - w
+        ok = None
+        for dy in sorted(range(-90, 91, 3), key=abs):
+            cy = min(max(ay + dy, 92 + hgt / 2), 660 - hgt / 2)
+            bx = (x0 - 3, cy - hgt / 2 - 3, x0 + w + 3, cy + hgt / 2 + 3)
+            xs = x0 + w + 5 if side == "L" else x0 - 5
+            seg = (xs, cy, ax, ay)
+            if ink_in(bx) or any(not (bx[2] < b[0] or bx[0] > b[2] or bx[3] < b[1] or bx[1] > b[3]) for b in boxes):
+                continue
+            if any(_seg_box(*seg, b) for b in boxes) or _seg_box(*seg, (bx[0], bx[1], bx[2] - 0.3, bx[3])) or any(_seg_seg(seg, t) for t in segs):
+                continue
+            if any(_seg_box(*t, bx) for t in segs):
+                continue
+            ok = (bx, seg, x0, cy)
+            break
+        if ok is None:
+            print(f"PART STATS chart label {lab}: no clear place found")
+            continue
+        bx, seg, x0, cy = ok
+        boxes.append(bx)
+        segs.append(seg)
+        put[lab] = (x0, cy)
+    for lab, (x0, cy) in put.items():
+        _label(layer, x0, cy - hgt / 2, lab, scale)
+    for sg in segs:
+        _line(layer, sg[0], sg[1], sg[2], sg[3], 0.5)
+        _line(layer, sg[2], sg[3], sg[2] + 0.05, sg[3] + 0.02, 1.7)
+    return cov
+
+
+def chart_image(kind, seed, edge_d, W=2048, Hh=2868):
     rng = random.Random(seed)
+    sc0 = _SC[0]
+    _SC[0] = W / 512.0
     layer = np.ones((Hh, W, 1), np.float32)
-    names = {"skel": "OSTEOLOGIA", "musc": "MYOLOGIA", "head": "CAPVT ET MANVS"}
-    _label(layer, 60 if kind != "head" else 40, 24, names[kind], 3.2)
+    names = {"skel": "OSTEOLOGIA", "musc": "OSTEOLOGIA TAB II", "head": "THORAX ET VERTEBRAE"}
+    _label(layer, 60 if kind != "head" else 40, 24, names[kind], 3.2 if kind == "skel" else 2.6)
     _poly(layer, [(30, 70), (482, 70)], w=1.8)
     _poly(layer, [(30, 676), (482, 676)], w=1.4)
     _poly(layer, [(22, 16), (490, 16), (490, 700), (22, 700)], True, 1.0)
-    cx = 256
-    if kind in ("skel", "musc"):
-        _ell(layer, cx, 150, 34, 42, 1.8)
-        _ell(layer, cx - 13, 145, 8, 7, 1.3)
-        _ell(layer, cx + 13, 145, 8, 7, 1.3)
-        _poly(layer, [(cx - 6, 168), (cx, 160), (cx + 6, 168)], w=1.1)
-        _poly(layer, [(cx - 20, 182), (cx + 20, 182)], w=1.3)
-        for k in range(14):
-            _ell(layer, cx, 200 + k * 17, 7, 6, 1.1)
-        for k in range(8):
-            r = 62 - 3 * abs(k - 3)
-            for s_ in (-1, 1):
-                _ell(layer, cx, 215 + k * 19, r, 15, 1.4, 0.15 if s_ > 0 else math.pi - 1.4, 1.4 if s_ > 0 else math.pi - 0.15)
-            _hatch(layer, cx - r / 2, 215 + k * 19, r / 3, 6, rng, 5)
-        _poly(layer, [(cx - 12, 200), (cx, 192), (cx + 12, 200), (cx + 14, 330), (cx, 340), (cx - 14, 330)], True, 1.3)
-        _poly(layer, [(cx - 70, 380), (cx - 40, 400), (cx, 395), (cx + 40, 400), (cx + 70, 380), (cx + 54, 440), (cx, 450), (cx - 54, 440)], True, 1.8)
-        for s in (-1, 1):
-            _poly(layer, [(cx + s * 70, 205), (cx + s * 120, 250), (cx + s * 150, 350), (cx + s * 170, 450)], False, 2.2)
-            _poly(layer, [(cx + s * 76, 210), (cx + s * 128, 252), (cx + s * 160, 350), (cx + s * 178, 452)], False, 1.5)
-            _poly(layer, [(cx + s * 30, 445), (cx + s * 50, 540), (cx + s * 40, 640)], False, 2.4)
-            _poly(layer, [(cx + s * 44, 445), (cx + s * 66, 540), (cx + s * 56, 640)], False, 1.7)
-            _ell(layer, cx + s * 48, 545, 14, 11, 1.5)
-            if kind == "musc":
-                for k in range(9):
-                    y = 215 + k * 16
-                    _poly(layer, [(cx + s * 12, y), (cx + s * 50, y + 6), (cx + s * 66, y + 22)], False, 1.1)
-                _hatch(layer, cx + s * 40, 330, 30, 80, rng, 90, 0.9, 1.1)
-                _hatch(layer, cx + s * 45, 560, 18, 70, rng, 60, 0.9, 1.1)
-        for i in range(10):
-            y = 200 + i * 40
-            left = (i % 2 == 0)
-            lx = 34 if left else 372
-            _line(layer, 120 if left else 370, y + 3, cx + (-62 if left else 62), y + rng.uniform(-14, 14), 0.8)
-            _label(layer, lx, y - 8, rng.choice(["COSTAE", "VERTEBRAE", "FEMVR", "TIBIA", "STERNVM", "CLAVICVLA", "VENA CAVA", "AORTA", "PVLMO", "HEPAR"]), 1.3)
-    else:
-        _ell(layer, cx, 200, 100, 120, 2.0)
-        _ell(layer, cx, 220, 62, 78, 1.1)
-        for s in (-1, 1):
-            _ell(layer, cx + s * 38, 190, 22, 18, 2.2)
-            _hatch(layer, cx + s * 38, 190, 20, 16, rng, 25, 0.9)
-        _poly(layer, [(cx - 8, 240), (cx, 225), (cx + 8, 240)], w=2.0)
-        for k in range(12):
-            _line(layer, cx - 54 + k * 9, 290, cx - 54 + k * 9 + (k % 2) * 2, 306, 2.4)
-            _line(layer, cx - 54 + k * 9, 310, cx - 54 + k * 9 + (k % 2) * 2, 326, 2.4)
-        for hx_ in (130, 330):
-            _poly(layer, [(hx_, 460), (hx_ + 20, 440), (hx_ + 60, 450), (hx_ + 70, 520), (hx_ + 50, 600), (hx_ + 10, 600), (hx_ - 8, 520)], True, 1.8)
-            for f in range(4):
-                _line(layer, hx_ + 20 + f * 14, 445 + f * 2, hx_ + 18 + f * 15, 410 - f * 5, 4.4)
-                _line(layer, hx_ + 20 + f * 14, 470, hx_ + 20 + f * 14, 520, 1.0)
-        for i in range(8):
-            _label(layer, 45 + (i % 2) * 260, 90 + i * 24, rng.choice(["SVTVRA", "ORBITA", "MANDIBVLA", "OS FRONTALE", "MAXILLA"]), 1.2)
+    eng = _chart_art(layer, kind, W, Hh)                                       # the copperplates and their lettering
+    _SC[0] = sc0
+
     # paper: grey-buff rag, browned at the edge, water stained with hard tide lines, foxed; the ink faded to brown and washed thin where it was wet
     k = 3
     gy, gx = np.mgrid[0:Hh // k + 1, 0:W // k + 1].astype(float)
@@ -4516,29 +4595,39 @@ def chart_image(kind, seed, edge_d, W=1536, Hh=2151):
         sl = (slice(ci - w_, ci + w_ + 1), slice(cj - w_, cj + w_ + 1))
         dd = np.hypot(U[sl] - cu, V[sl] - cv) * (1 + 0.9 * (hi[sl] - 0.5))
         fox[sl] = np.maximum(fox[sl], (0.35 + 0.6 * rng.random()) * np.exp(-(dd / r) ** 2) + 0.16 * np.exp(-(dd / (2.2 * r)) ** 2))
-    base = np.array([0.47, 0.405, 0.295]) * tone[..., None]
+    base = np.array([0.60, 0.52, 0.385]) * tone[..., None]
 
     def toward(a, c, f):
         return a * (1 - f[..., None]) + np.asarray(c) * f[..., None]
     base = toward(base, (0.235, 0.155, 0.078), 0.62 * warm)
     base = base * (1 - wet[..., None] * np.array([0.16, 0.21, 0.30]))
+    base0 = base.copy()
     base = toward(base, (0.135, 0.082, 0.038), np.clip(0.62 * tide, 0, 1))
     base = toward(base, (0.175, 0.082, 0.030), np.clip(fox, 0, 0.9))
     mould = ss((nz(5.0, 60, 4) - 0.60) * 9) * ss((hi - 0.36) * 2.6) * ss((0.5 - V) * 3)
     base = toward(base, (0.060, 0.062, 0.048), 0.34 * mould)
+    crease = np.zeros(U.shape)
     for q in (-0.005, 0.47, 0.93):                                             # it was kept folded: two worn creases across and one down
         c_ = (V - q if q > 0 else U - q) + 0.003 * (mid - 0.5)
+        crease = np.maximum(crease, np.exp(-(c_ / 0.0045) ** 2))
         base = base * (1 - 0.16 * np.exp(-((c_ - 0.0022) / 0.0020) ** 2) + 0.12 * np.exp(-((c_ + 0.0018) / 0.0016) ** 2))[..., None]
     rim = np.exp(-(np.clip(d, 0, 1) / 0.0016) ** 2) * (nz(30.0, 70, 2) > 0.47)  # pale fibres where it tore last
     base = toward(base, (0.50, 0.45, 0.35), 0.6 * rim)
     if seed % 100 == 2:                                                        # the sheet by the torch: scorched towards the flame
-        sc = np.clip(1 - (d / 0.11), 0, 1) * ss((U - 0.10) / 0.12) * ss((V - 0.35) / 0.2)
-        base = base * (1 - 0.93 * ss(sc * 1.15))[..., None]
+        sc = np.clip(1 - (d / 0.050), 0, 1) * ss((U - 0.10) / 0.12) * ss((V - 0.35) / 0.2)
+        base = base * (1 - 0.88 * ss(sc * 1.10))[..., None]
     fade = np.clip(0.80 + 0.5 * (mid - 0.5) - 0.38 * wet + 0.15 * (hi - 0.5), 0.2, 1)
-    base = np.stack([_up(base[..., c], Hh, W) for c in range(3)], -1)
-    f_ = (1 - layer[..., 0]) * _up(fade, Hh, W)
+    stain = np.clip(base / np.maximum(base0, 1e-3), 0.05, 1.8)               # what the damp, the foxing, the folds, the torn rim and the burn did to the sheet: it lies over the print too
+    rub = (1 - 0.55 * ss((nz(3.3, 80, 3) - 0.60) * 5) - 0.5 * crease * ss((mid - 0.30) * 4) - 0.45 * (1 - ss(d / 0.05)) - 0.25 * ss((nz(9.0, 82, 2) - 0.62) * 5))
+    rub_u = np.clip(_up(np.clip(rub, 0.12, 1), Hh, W), 0.12, 1)             # rubbed and worn places: along the creases, the margins, in patches
+    pits = np.random.default_rng(seed).random((Hh, W), dtype=np.float32)    # the tooth of the paper breaks the finest lines
+    ce = np.clip(eng * 1.3, 0, 1) * rub_u.astype(np.float32) * (1 - 0.30 * (pits < 0.045) - 0.12 * (pits > 0.93))
+    cov = 1 - (1 - (1 - layer[..., 0])) * (1 - ce)
+    f_ = cov * _up(fade, Hh, W)
     ink = np.array([0.050, 0.030, 0.017])
-    return np.clip(base * (1 - f_[..., None]) + ink * f_[..., None], 0, 1).astype(np.float32)
+    b0 = np.stack([_up(base0[..., c], Hh, W) for c in range(3)], -1)
+    st = np.stack([_up(stain[..., c], Hh, W) for c in range(3)], -1)
+    return np.clip((b0 * (1 - f_[..., None]) + ink * f_[..., None]) * st, 0, 1).astype(np.float32)
 
 
 def _wall_relief(X, Z, y_face, y_default):
@@ -4614,7 +4703,7 @@ def charts(col, spec):
                     along = (U + W / 2) if ed == "l" else (W / 2 - U)
                     across = V - at - sl * along
                 wd = 0.0065 * np.clip(1 - along / ln, -1, 1)
-                d = np.minimum(d, np.abs(across + 0.012 * (n2 - 0.5)) - wd)
+                d = np.minimum(d, np.hypot(across + 0.012 * (n2 - 0.5), np.clip(along - ln, 0, None)) - wd)      # a tear ends where it ends
             if i == 2:                                                        # the torch beside this sheet has burnt its edge back
                 tu, tv = 23.8 - xc, 1.98 - Z0
                 d = np.minimum(d, np.hypot((U - tu) / 1.0, (V - tv) / 2.1) - 0.17 - 0.10 * (n1 - 0.5) - 0.03 * (n2 - 0.5))

@@ -12,8 +12,8 @@ A set is added here only when it is finished and accepted.
 | Leman Street police station, 1888 | `leman_street2.blend` | `sets/leman_street2.py`, `sets/leman2/` | `stills/leman_street_station` |
 | Frankenstein's castle, outside (storm, moon, dawn) | `castle_exterior2.blend` | `sets/castle_exterior2.py`, `sets/exterior2/` | `stills/castle_exterior_*` |
 | Sector 4, interrogation room INT-04 | `sector4_refined.blend` | `sector4/sector4_refine.py` on the older set file | `stills/sector4` |
-| Great hall | follows after its last re-render | `sets/castle_hall2.py`, `sets/hall2/` | |
-| Cellar and crypt | follows after its last re-render | `sets/castle_cellar2.py`, `sets/cellar2/` | |
+| Great hall of Frankenstein's castle | `castle_hall2.blend` | `sets/castle_hall2.py`, `sets/hall2/` | `stills/great_hall` |
+| Cellar and crypt | `castle_cellar2.blend` | `sets/castle_cellar2.py`, `sets/cellar2/` | `stills/castle_cellar` |
 
 The Blender files are in the release **Accepted sets**, not in git, because of their size. Every texture is packed inside them:
 download one and open it in Blender 5.2. Each has its cameras ready, and an empty named `*_CONTROLS` with sliders for the lights in most sets.

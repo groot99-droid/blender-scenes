@@ -57,6 +57,8 @@ def run(prefix, folder, blend, spec, build_room, parts, controls, night=((0.02, 
         dl = bpy.data.lights.new(f"{prefix}_L_{name}", "POINT")
         dl.color, dl.shadow_soft_size = colour, radius
         ob = bpy.data.objects.new(dl.name, dl)
+        if "bounce" in name.lower() or "fill" in name.lower():
+            ob.visible_glossy = False                          # no lamp stands there: a mirror must not show one
         ob.location = loc
         if not name.endswith("_lamp_seen"):                       # the flame or the glow is modelled; the light itself must not show through a pane
             ob.visible_camera = ob.visible_transmission = False

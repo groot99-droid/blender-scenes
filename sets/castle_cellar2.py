@@ -200,7 +200,7 @@ if __name__ == "__main__":
     cold, warm = (0.45, 0.6, 1.0), (1.0, 0.55, 0.22)                        # fill, so no corner of the set is unreadable
     lights += [("fill", "Moon_Crypt", (44.6, 0.3, 3.0), 300.0, cold, 0.8), ("fill", "Moon_CryptDeep", (40.6, -0.1, 3.1), 130.0, cold, 1.0),
                ("fill", "Lantern_Racks", (3.7, -3.1, 2.1), 75.0, warm, 0.12), ("fill", "Lantern_WestDoor", (1.7, 1.7, 2.3), 60.0, warm, 0.12),
-               ("fill", "Moon_Coffin", (40.2, 1.9, 2.5), 34.0, cold, 0.35), ("fill", "Lantern_Coffin", (42.9, 2.0, 1.7), 16.0, warm, 0.1)]
+               ("fill", "Moon_Coffin", (40.2, 1.9, 2.5), 95.0, cold, 0.35), ("fill", "Lantern_Coffin", (42.9, 2.0, 1.7), 60.0, warm, 0.1)]
     shut = bpy.data.meshes.new("CELLAR2_WestDoorDark")                      # no night sky under the shut west door
     shut.from_pydata([(-0.6, -2.5, -0.5), (-0.6, 2.5, -0.5), (-0.6, 2.5, 4.5), (-0.6, -2.5, 4.5), (0.2, -2.5, -0.06), (0.2, 2.5, -0.06), (-0.6, -2.5, -0.06), (-0.6, 2.5, -0.06)], [],
                      [(0, 1, 2, 3), (4, 5, 7, 6)])

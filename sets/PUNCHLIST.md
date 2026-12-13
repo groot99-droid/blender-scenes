@@ -67,3 +67,14 @@ cellar2 slab, lettering and chips, pub2 bottles, labels, jars, dominoes, street2
 
 ## every set before it is called done
 - support check (box/support_check.py), repeated Qwen findings, bloom, full-size look at every close camera
+
+## When the box is back (written 2026-12-13, owner approved 3 h / $4.98 on instance 65533448)
+1. Fetch first: `out/fly_*` (six clips, 144 frames each), `out4k/*`, `setkit/cloth_cache`, `walk2/lemc`, `walk2/labc`.
+2. Every Blender gets `-t 3` to `-t 5` (quota 20 cores) and `cycles.denoising_use_gpu`.
+3. Great hall: stills after the food and log fixes. Cellar: r6 with the new charts, coffin light and dark ice.
+4. Miller's Court: solve cloth, check `millers2_rag_end` and the greyer newspaper, warm fill at (0.3,-0.2,1.1) 15-20 W, full render.
+5. Whitechapel: NEW, never run in Blender: `street2/dressing.py sec_washing` and `street2/market.py stall_coats` (both on setkit.cloth).
+   Fill the cache with several processes, `WC2_SOLVE=0/5` to `4/5`, then build normally. Look at dressing views 10 and 11 and the clothes stall.
+6. Walks: police station (3 atlases left), laboratory, Ten Bells; commands in the walk helper's report (`box/walk2_run.sh`).
+7. Download everything, stop the box, confirm with `instances`.
+Castle: the far mountains look like smooth clay from the air (fly-through, first 2 s).

@@ -205,7 +205,7 @@ Meshes for scatter_at or linked objects: `L.bare_tree_mesh(name, height, seed, w
 Machinery, laboratory vessels and glassware, carving and figures, barrels, books and paper: model those yourself (bmesh lathes, sweeps, bevels, subdivision), reusing these materials and `metal.bar`, `timber.joinery`, `stone.blocks` for their plain parts.
 
 ## cloth (`from setkit import cloth as cl`; test: `selftest_cloth.py`)
-Never model a garment by hand. Garments are flat patterns sewn and solved by Blender's cloth solver (about 1 to 5 minutes each on the box), applied as plain meshes, and cached in `setkit/cloth_cache/*.npz`: ship the cache with the code. A pose returns a `Drape`; `.finish(...)` makes the mesh; everything after is placed by PATTERN metres and follows the cloth.
+Never model a garment by hand. Garments are flat patterns sewn and solved by Blender's cloth solver (about 1 to 5 minutes each on the box), applied as plain meshes, and cached in `setkit/cloth_cache/*.npz`: DOWNLOAD the cache from the box after solving and ship it with the code, or every build solves again. A pose returns a `Drape`; `.finish(...)` makes the mesh; everything after is placed by PATTERN metres and follows the cloth.
     m = cl.fabric("MAT_x_coat", "coat", (0.011, 0.011, 0.013), wear_to=(0.06, 0.057, 0.05))    # linen cotton serge coat velvet sacking canvas knitted; stripes= checks= [(colour, period, width, offset)]
     d = cl.on_nail("x_coat", cl.coat(), (x, y, z), facing=(0, 1), fabric="coat", wall=(x, y0, z))
     d.finish(col, "X_Coat", m, inner="hem", damp=[(x, y, z, r, 0.6)], dirt=[...])               # inner="hem" halves the triangles; lined= for turned lapels
@@ -221,4 +221,5 @@ Poses: `on_nail`, `drape` (any stages of pins and colliders) and
     cl.stuffed("x_pillow", 0.6, 0.4, at, yaw, "linen", [bed], dent=(x, y, 0.105, 0.085)); cl.folded_pile("x_shawl", 0.26, 1.16, 3, at, yaw, "serge", [lid])
 Colliders: `collider(objects or name part, box)` (always give the box), `slab(point, normal)` walls and floors, `panel(front, depth)` a hidden solid through anything SLATTED, `relief(colliders, lo, hi)` everything below as one solid (lids, beds, layered heaps). `drape.as_collider()` for the next layer.
 Check the CLOTH line of every solve: stretch over about 8 % or a seam over 6 mm means it snagged. Causes, in order: thin bars or shells (use panel or relief), a start that crosses a wall, a start pose that is already stretched, cloth moving faster than 4 mm a substep (lower `fall`, raise `quality`).
-Solve in parallel, one process per garment; nothing here may run on the owner's PC. For plain bedding with no seams, `millers2/bed.py` has a quicker numpy solver.
+No hanger or awning function: peg a coat at nape and shoulders (`build_coat` in `millers2/linen.py` is the model); an awning is `drape(rect(w, l, place=...), name, "canvas", cols, [dict(frames=90, pins=["cloth.top", "cloth.bottom"])])` (not tried yet).
+Solve in parallel, one process per garment, `-t 5` or lower; nothing here may run on the owner's PC. For plain bedding with no seams, `millers2/bed.py` has a quicker numpy solver.

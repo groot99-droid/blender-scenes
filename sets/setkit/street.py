@@ -680,7 +680,7 @@ def door(g, f, a, w=0.95, h=2.08, paint=(0.05, 0.075, 0.05), depth=0.16, case="p
         y0, y1 = zt + h + 0.05, z1 - 0.06
         g.quads(f.P([x0, x1, x1, x0], [y0, y0, y1, y1], dF - 0.03), "glass", (1, 1, 1))
         g.box(f, [(x0 + W * q - 0.009, x0 + W * q + 0.009, y0, y1, dF - 0.045, dF - 0.015) for q in (0.25, 0.5, 0.75)], "paint", fr, 0.004, 0.2)
-        lit_room(g, f, x0 - 0.05, x1 + 0.05, y0 - 0.3, y1 + 0.1, dF - 0.08, 0.9, lit, seed)
+        lit_room(g, f, x0 - 0.05, x1 + 0.05, y0 - 0.3, y1 + 0.1, dF - 0.08, 0.9, lit * 0.4, seed)                          # one weak jet far down the hall
     if case == "hood":
         B = [(p, p + 0.16, base, z1 + 0.04, -0.01, 0.06) for p in (a - 0.17, a + w + 0.01)] + [(p, p + 0.195, base, base + 0.2, -0.01, 0.08) for p in (a - 0.19, a + w - 0.005)] + [(a - 0.17, a + w + 0.17, z1 + 0.04, z1 + 0.29, -0.01, 0.035)]
         g.box(f, B, "paint", fr, 0.008, soot)

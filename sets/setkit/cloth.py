@@ -97,6 +97,15 @@ def flat(y=0.0, z=0.0, x=0.0):
     return lambda q: np.stack([q[:, 0] + x, np.full(len(q), float(y)), q[:, 1] + z], 1)
 
 
+def pleated(width, depth=0.007, every=0.036, y=0.0, z=0.0, x=0.0):
+    """Upright like `flat`, but gathered in soft pleats across `width` without stretching a thread: cloth coming out of a fist or a ring."""
+    t = np.linspace(-width, width, 4001)
+    f = depth * np.sin(2 * PI * t / every)
+    s = np.r_[0, np.cumsum(np.hypot(np.diff(t), np.diff(f)))]
+    s -= s[2000]
+    return lambda q: np.stack([x + np.interp(q[:, 0], s, t), y + np.interp(q[:, 0], s, f), q[:, 1] + z], 1)
+
+
 def folded(line_a, line_b, y=0.0, lift=0.012, side=1.0):
     """Upright like `flat`, but the cloth on the far side of the line a-b is turned over towards +y (lapels, turned corners)."""
     a, b = np.asarray(line_a, float), np.asarray(line_b, float)
@@ -540,10 +549,16 @@ class Drape:
         F = np.array([t for f in self.b["F"] for t in ((f[0], f[1], f[2]),) + (((f[0], f[2], f[3]),) if len(f) == 4 else ())])
         return dict(V=self.P, F=F, thick=thick or self.fab["thick"] * 0.5 + 0.001, friction=friction, push=False, inner=0.003, cull=False)
 
-    def finish(self, col, obname, mat, thick=None, level=1, hem=0.012, hem_thick=1.6, inner="full", smooth=2, damp=(), dirt=(), wear=0.6, mat_by=None, push=0.0, lined=None):
+    def surface(self):
+        """The finished cloth, thickness and all, as a collider: give it to the next garment's finish(clear=[...])."""
+        n = len(self.V)
+        return dict(V=np.vstack([self.V + self.N * self.up[:, None], self.V - self.N * self.dn[:, None]]), F=np.vstack([self.tri, self.tri[:, ::-1] + n]), push=True)
+
+    def finish(self, col, obname, mat, thick=None, level=1, hem=0.012, hem_thick=1.6, inner="full", smooth=2, damp=(), dirt=(), wear=0.6, mat_by=None, push=0.0, lined=None, clear=()):
         """The object: welded, subdivided `level` times, `thick` thick, with doubled hems `hem` wide on the open edges.
         inner: "full" lining side, or "hem" = only a turned-in band (halves the triangles of a big coat); then lined = {panel: function
-        (n, 2) -> bool} names the parts whose inside is seen and must be whole (turned lapels).
+        (n, 2) -> bool} names the parts whose inside is seen and must be whole (turned lapels). clear: more
+        colliders the finished cloth must stand clear of (the real chair behind a relief, `surface()` of the garment below).
         damp, dirt: [(x, y, z, radius, strength), ...]. mat_by: {panel: material} for panels of another cloth, or {panel: (material,
         function (n, 2) -> bool)} for a part of one: cuffs, a yoke, a border."""
         b, t = self.b, thick or self.fab["thick"]
@@ -650,7 +665,7 @@ class Drape:
                 np.add.at(N, tri[:, k], fn)
             return _unit(N)
         # ---- keep clear of what it lies on
-        Vc = [c for c in self.cols if c.get("push")]
+        Vc = [c for c in self.cols if c.get("push")] + list(clear)
         N = normals(V)
         if Vc:
             off = np.cumsum([0] + [len(c["V"]) for c in Vc])
@@ -676,6 +691,39 @@ class Drape:
                 r = bv.ray_cast(p + nn * (2e-4 * s), nn * s, 2.4 * arr[i])
                 if r[0] is not None:
                     arr[i] = max(1.5e-4, min(arr[i], 0.42 * (r[3] + 2e-4)))
+        for it in range(6):                                                # where two folds still cut each other, thin them there
+            SV, ST = np.vstack([V + N * up[:, None], V - N * dn[:, None]]), np.vstack([tri, tri[:, ::-1] + n])
+            sb = BVHTree.FromPolygons(SV.tolist(), ST.tolist())
+            pr = np.array(sb.overlap(sb), int).reshape(-1, 2)
+            pr = pr[pr[:, 0] < pr[:, 1]]
+            a, c = ST[pr[:, 0]] % n, ST[pr[:, 1]] % n
+            pr = pr[~(a[:, :, None] == c[:, None, :]).any((1, 2))]
+            if not len(pr):
+                break
+            hit = np.unique(ST[pr.ravel()])
+            if it < 3:
+                for arr, ix in ((up, hit[hit < n]), (dn, hit[hit >= n] - n)):
+                    arr[ix] = np.maximum(1.5e-4, 0.45 * arr[ix])
+            else:                                                          # or ease the two sheets apart
+                cen = SV[ST].mean(1)
+                mv, w = np.zeros((n, 3)), np.zeros(n)
+                for i, j in pr:
+                    g = N[ST[i] % n].mean(0)
+                    g = g * (1 if (cen[j] - cen[i]) @ g < 0 else -1)
+                    for k in ST[i] % n:
+                        mv[k] += g
+                        w[k] += 1
+                    for k in ST[j] % n:
+                        mv[k] -= g
+                        w[k] += 1
+                V = V + _unit(mv) * (w > 0)[:, None] * 0.0007
+                N = normals(V)
+        self.crossing = len(pr)
+        where = {}
+        for i, j in pr:
+            k = "/".join(sorted(b["names"][fp[tri_f[v % len(tri)]]] for v in (i, j)))
+            where[k] = where.get(k, 0) + 1
+        print(f"CLOTH {obname}: {len(tri)} faces, {self.crossing} crossings left {sorted(where.items(), key=lambda v: -v[1])[:4] if where else ''}", flush=True)
         self.V, self.N, self.up, self.dn, self.edge = V, N, up, dn, edge
         self.tri, self.tri_uv, self.tri_pan = tri, luv[tri_l], fp[tri_f]
         self._bv = {}
@@ -1226,8 +1274,9 @@ def pegged(name, pat, pegs, at, facing, fabric="linen", colliders=(), wall=None,
     return drape(pat, name, fabric, cols, st, seed=seed, crumple=crumple, **kw)
 
 
-def pegged_line(name, a, b, items, fabric="linen", sag=0.06, colliders=(), seed=1, wind=0.0, **kw):
-    """Washing on a line from a to b: items = [(pattern, where 0..1 along the line, [pick selectors to peg])]. Returns [(Drape, pegs)]."""
+def pegged_line(name, a, b, items, fabric="linen", sag=0.06, colliders=(), seed=1, wind=0.0, slack=0.94, **kw):
+    """Washing on a line from a to b: items = [(pattern, where 0..1 along the line, [pick selectors to peg])]. Returns [(Drape, pegs)].
+    slack: how near the pegs stand to each other against the flat cloth (0.8 = a sheet that falls in folds)."""
     a, b = np.asarray(a, float), np.asarray(b, float)
     t = _unit(b - a)
     f = np.array([t[1], -t[0], 0.0])
@@ -1238,7 +1287,7 @@ def pegged_line(name, a, b, items, fabric="linen", sag=0.06, colliders=(), seed=
         cx = mids[:, 0].mean()
         pegs, pts = [], []
         for s, m in zip(sels, mids):
-            v = u + (m[0] - cx) * 0.94 / np.linalg.norm(b - a) * (1 if (np.cross(f, (0, 0, 1)) @ t) > 0 else -1)
+            v = u + (m[0] - cx) * slack / np.linalg.norm(b - a) * (1 if (np.cross(f, (0, 0, 1)) @ t) > 0 else -1)
             p = a + (b - a) * v - np.array([0, 0, sag * 4 * v * (1 - v)])
             pegs.append((s, p - np.array([0, 0, 0.004])))
             pts.append(p)
@@ -1270,12 +1319,12 @@ def over_edge(name, pat, a, b, fabric="linen", colliders=(), shift=0.0, skew=0.0
     X, Y = (x * c - y * s), (x * s + y * c)
     amp = math.sqrt(max(0.0, 1 / max(gather, 0.2) ** 2 - 1)) * 0.10
     wave = amp / PI * np.sin(2 * PI * X / 0.10 + 1.3 * noise(np.stack([X * 4, Y * 3, 0 * X], 1), seed) * 6) if gather < 1 else 0.0
-    e = depth + wave + (amp / PI if gather < 1 else 0)
+    ripple = wave + (amp / PI if gather < 1 else 0)
     phi = np.where(Y > 0, math.radians(90 - spread[0]), math.radians(90 - spread[1]))
-    sy, arc, rr = np.sign(Y), np.abs(Y), 0.03 + e                           # every layer keeps its own length round the bend: cloth that starts
+    sy, arc, rr = np.sign(Y), np.abs(Y), 0.03 + depth                        # every layer keeps its own length round the bend: cloth that starts
     th = np.minimum(arc / rr, phi)                                         # stretched snaps back like elastic and flings itself about
     run = np.maximum(arc - rr * phi, 0)
-    out, down = rr * np.sin(th) + run * np.cos(phi), rr * np.cos(th) - 0.03 - run * np.sin(phi)
+    out, down = rr * np.sin(th) + run * np.cos(phi) + ripple * np.sin(th), rr * np.cos(th) - 0.03 - run * np.sin(phi) + ripple * np.cos(th)
     P = mid * np.array([1, 1, 0]) + np.outer(X * gather, t) + np.outer(sy * out, f)
     P[:, 2] = zt + down
     bb["P"] = P

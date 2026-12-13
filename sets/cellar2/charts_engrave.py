@@ -35,7 +35,7 @@ def noise(shape, sigma, seed):
     return n / (n.std() + 1e-9)
 
 
-def family(x, y, th, p, hs, beta, wob, tone, t0, span, wmax, minpx=0.55):
+def family(x, y, th, p, hs, beta, wob, tone, t0, span, wmax, minpx=0.25):
     """A set of swelling lines: phase = rotated coordinate / period + beta * relief + a little wobble; width grows with tone above t0."""
     c, s = np.cos(th), np.sin(th)
     phi = ((x * c + y * s) / p + beta * hs + wob).astype(np.float32)
@@ -54,29 +54,76 @@ def engrave(raw, job, name, out, cfg):
     meta = json.load(open(raw / f"{job}.json"))
     clay, dep, nor, ids = ld(raw / f"{job}_clay.png"), ld(raw / f"{job}_depth.png"), ld(raw / f"{job}_normal.png"), ld(raw / f"{job}_id.png")
     alb = ld(raw / f"{job}_albedo.png") if (raw / f"{job}_albedo.png").exists() else None
+    if cfg.get("crop"):                                                  # a detail of the plate: cut out and enlarged, the lines are engraved afresh at the new size
+        x0_, y0_, x1_, y1_, zm = cfg["crop"]
+        def cz(a_, nearest=False):
+            a_ = np.ascontiguousarray(a_[y0_:y1_, x0_:x1_], dtype=np.float32)
+            r_ = cv2.resize(a_, None, fx=zm, fy=zm, interpolation=cv2.INTER_NEAREST if nearest else cv2.INTER_CUBIC)
+            return r_[..., None] if r_.ndim == 2 else r_
+        clay, dep, nor, ids = cz(clay), cz(dep), cz(nor), cz(ids, True)
+        alb = cz(alb) if alb is not None else None
     H, W = clay.shape[:2]
+    if cfg.get("inpaint"):                                               # stretched triangles of a mis-placed model piece: paint them out of every pass
+        mk = np.zeros((H, W), np.uint8)
+        for x0_, y0_, x1_, y1_ in cfg["inpaint"]:
+            mk[y0_:y1_, x0_:x1_] = 1
+        mk = cv2.dilate(mk, np.ones((5, 5), np.uint8))
+        def ip(ch):                                                      # smooth fill from the surroundings, wider and wider (no streaks)
+            out = np.ascontiguousarray(ch, dtype=np.float32).copy()
+            known = (mk == 0).astype(np.float32)
+            for sg in (20, 50, 110, 240):
+                num = cv2.GaussianBlur(out * known, (0, 0), sg)
+                den = cv2.GaussianBlur(known, (0, 0), sg)
+                fill = (den > 0.04) & (known == 0)
+                out = np.where(fill, num / np.maximum(den, 1e-6), out)
+                known = np.where(fill, 1.0, known).astype(np.float32)
+            return out
+        clay = clay.copy(); dep = dep.copy(); nor = nor.copy(); ids = ids.copy()
+        clay[..., 0] = ip(clay[..., 0])
+        for x0_, y0_, x1_, y1_ in cfg["inpaint"]:                          # the outline: the silhouette runs on straight from above the patch to below it
+            et = np.where(clay[y0_ - 10, :, 3] > 0.5)[0].max()
+            eb = np.where(clay[y1_ + 10, :, 3] > 0.5)[0].max()
+            for yy_ in range(y0_, y1_):
+                ed = et + (eb - et) * (yy_ - y0_) / (y1_ - y0_)
+                clay[yy_, x0_:x1_, 3] = (np.arange(x0_, x1_) <= ed).astype(np.float32)
+        dep[..., 0] = ip(dep[..., 0])
+        for c_ in range(3):
+            nor[..., c_] = ip(nor[..., c_])
+        ids[..., 0] = np.where(mk > 0, 0, ids[..., 0])
+        if alb is not None:
+            alb = alb.copy()
+            for c_ in range(3):
+                alb[..., c_] = ip(alb[..., c_])
     a = (clay[..., 3] > 0.5).astype(np.float32)
     af = clay[..., 3]
+    af0 = af
+    if cfg.get("smask"):                                                 # round off the zigzag of a coarse model's outline
+        a = cv2.medianBlur((a * 255).astype(np.uint8), cfg["smask"]).astype(np.float32) / 255
+        af = a
     obj = a > 0
     L = clay[..., 0]
     L = np.clip(L / np.percentile(L[obj], 99), 0, 1)
     if alb is not None:
         lum = alb[..., :3].mean(-1)
         lum = np.clip(lum / np.percentile(lum[obj], 92), 0, 1)
-        L = L * (0.80 + 0.20 * lum)
+        L = L * (1 - cfg.get("alb", 0.2) + cfg.get("alb", 0.2) * lum)
     L = np.where(obj, L, 1.0)
+    if cfg.get("bilat"):                                                 # smooth the model's surface noise but keep the edges between forms
+        L = L.astype(np.float32)
+        for _ in range(2):
+            L = cv2.bilateralFilter(L, 0, cfg.get("bsig", 0.10), cfg["bilat"])
     h = dep[..., 0]
     h = np.where(obj, h, np.percentile(h[obj], 5))
     # --- tone: 0 paper .. 1 black.  The lit face stays white; the turned-away and hollow places take the lines
-    tone = np.clip((cfg.get("lit", 0.95) - blur(L, cfg.get("tone_blur", 0.8))) / cfg.get("range", 1.05), 0, 1) ** cfg.get("gamma", 1.1)
+    tone = np.clip((cfg.get("lit", 0.95) - blur(L, cfg.get("tone_blur", 0.8))) / cfg.get("range", 1.05) - 0.05, 0, 1) ** cfg.get("gamma", 1.1)
     tone = np.where(obj, tone, 0)
     # --- relief for bending the lines
     hs = blur(h, cfg.get("relief_blur", 7)) * cfg.get("beta", 22)
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
-    sc = H / 3200.0
-    p = cfg.get("period", 7.6) * sc / 0.75 * 0.75
+    sc = cfg.get("sc", H / 3200.0)
+    p = cfg.get("period", 7.6) * sc
     wob = 0.16 * noise((H, W), 28 * sc, 7) + 0.06 * noise((H, W), 5, 8)
-    wmod = 1 + 0.18 * noise((H, W), 9 * sc, 9)                           # a line swells and thins along its length
+    wmod = 1 + 0.07 * noise((H, W), 9 * sc, 9)                           # a line swells and thins along its length
     tm = np.clip(tone * wmod, 0, 1)
     ang = [np.radians(v) for v in cfg.get("angles", (58, -28, 8))]
     f1 = family(xx, yy, ang[0], p, hs, 1.0, wob, tm, 0.04, 0.55, 0.82)
@@ -85,7 +132,7 @@ def engrave(raw, job, name, out, cfg):
     hatch = 1 - (1 - f1) * (1 - f2) * (1 - f3)
     hatch *= obj
     # --- contours
-    lw = cfg.get("line", 2.4) * sc / 0.75 * 0.75
+    lw = cfg.get("line", 2.4) * sc
     ab = blur(af, 1.2)
     gx, gy = cv2.Sobel(ab, cv2.CV_32F, 1, 0, ksize=3), cv2.Sobel(ab, cv2.CV_32F, 0, 1, ksize=3)
     gm = np.hypot(gx, gy) + 1e-6
@@ -133,6 +180,16 @@ def engrave(raw, job, name, out, cfg):
         gl = family(xx, yy, np.radians(-6), p * 0.9, hs * 0, 1.0, 0.12 * noise((H, W), 22, 4), np.clip(sh * 0.9, 0, 1), 0.04, 0.5, 0.7)
         ink = 1 - (1 - ink) * (1 - gl * near)
     ink = np.clip(ink, 0, 1)
+    if cfg.get("vignette"):                                              # a detail ends in a soft edge, not a cut
+        v_ = cfg["vignette"]
+        ey = np.minimum(yy, H - 1 - yy) / (v_ * H)
+        ex = np.minimum(xx, W - 1 - xx) / (v_ * H)
+        ink = ink * ss(np.minimum(ey, ex))
+    if cfg.get("trim"):                                                  # the plate ends in a soft vignette where the model was cut (a wrist)
+        ys_, _ = np.where(obj)
+        hh_ = ys_.max() - ys_.min()
+        cut = ys_.max() - cfg["trim"] * hh_
+        ink = ink * (1 - ss((yy - cut) / (0.035 * hh_)))
     # --- the hand of an engraver: the finest lines break a little, no two lines quite alike
     ink = ink * np.clip(1 - 0.07 * ss((noise((H, W), 1.1, 11) - 0.7) * 2.5), 0, 1)
     # --- crop with a margin
@@ -146,7 +203,9 @@ def engrave(raw, job, name, out, cfg):
     cv2.imwrite(str(out / f"{name}.png"), rgba[..., [2, 1, 0, 3]])
     # --- anchors: the pixel on each named bone that is deepest inside it
     idm = np.round(ids[..., 0] * 64).astype(int)
-    idm = np.where(af > 0.97, idm, 0)
+    idm = np.where(af0 > 0.97, idm, 0).astype(np.float32)
+    k3 = np.ones((5, 5), np.uint8)                                       # blended pixels between two regions would read as a third id: keep only uniform neighbourhoods
+    idm = np.where(cv2.erode(idm, k3) == cv2.dilate(idm, k3), idm, 0).astype(int)
     names = meta["names"]
     info = {}
     for i, nm in enumerate(names, 1):

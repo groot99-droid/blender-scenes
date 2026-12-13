@@ -108,12 +108,13 @@ def rail():
 
 def heap():
     box("Seat", (1.25, -0.75, 0.42), (1.70, -0.30, 0.455), wood)
-    cs = [cl.collider("Seat"), cl.slab((1.5, -0.5, 0), (0, 0, 1))]
+    hard = [cl.collider("Seat"), cl.slab((1.5, -0.5, 0), (0, 0, 1))]
+    below = lambda *d: [cl.relief(hard + [x.as_collider() for x in d], (0.95, -1.05), (2.0, -0.02))]
     m = cl.fabric("MAT_t_pet", "cotton", (0.36, 0.33, 0.28), stripes=[((0.10, 0.11, 0.17), 0.034, 0.3)])
-    a = cl.heap("t_heap", cl.skirt(length=0.8, top=0.5, hem=0.72), (1.48, -0.52, 0.455), "cotton", cs, yaw=0.5).finish(col, "T_Heap", m)
+    a = cl.heap("t_heap", cl.skirt(length=0.8, top=0.5, hem=0.72), (1.48, -0.52, 0.455), "cotton", below(), yaw=0.5).finish(col, "T_Heap", m)
     m2 = cl.fabric("MAT_t_shawl", "knitted", (0.16, 0.04, 0.03))
-    d = cl.heap("t_shawl", cl.rect(0.8, 0.8, 0.013), (1.42, -0.62, 0.52), "knitted", cs + [a.as_collider()], hold=("cloth", (0.15, 0.1), 0.04), yaw=1.0).finish(col, "T_Shawl", m2)
-    d.fray(col, "T_Fringe", ["cloth.bottom", "cloth.top", "cloth.left", "cloth.right"], m2, 0.05, 0.011, 0.0007, knots=True, floor=0.001)
+    d = cl.heap("t_shawl", cl.rect(0.8, 0.8, 0.013), (1.44, -0.60, 0.50), "knitted", below(a), catch=0.08, hold=("cloth", (0.15, 0.1), 0.04), yaw=1.0).finish(col, "T_Shawl", m2, clear=[a.surface()])
+    d.fray(col, "T_Fringe", ["cloth.bottom", "cloth.top", "cloth.left", "cloth.right"], m2, 0.05, 0.011, 0.0005, knots=True, floor=0.001)
 
 
 def wad():
@@ -137,6 +138,14 @@ def wad():
     d.fray(col, "T_WadFray", ["rag.bottom", "rag.left"], m)
 
 
+def pile():
+    box("Chest", (1.95, -0.42, 0.0), (2.55, -0.06, 0.42), wood)
+    m = cl.fabric("MAT_t_pile", "serge", (0.045, 0.05, 0.06), checks=[((0.13, 0.04, 0.03), 0.09, 0.1)], stripes=[((0.13, 0.04, 0.03), 0.09, 0.1)])
+    cl.folded_pile("t_pile", 0.27, 1.1, 3, (2.10, -0.24, 0.422), 0.1, "serge", [cl.collider("Chest")]).finish(col, "T_Pile", m, hem=0.0)
+    t = cl.fabric("MAT_t_pillow", "linen", (0.36, 0.33, 0.26))
+    cl.stuffed("t_pillow", 0.30, 0.24, (2.39, -0.24, 0.47), 0.1, "linen", [cl.collider("Chest")], dent=(2.39, -0.24, 0.05, 0.03), h=0.010).finish(col, "T_Pillow", t, thick=0.0016, hem=0.0)
+
+
 def line():
     m = cl.fabric("MAT_t_line", "cotton", (0.45, 0.43, 0.38))
     r = cl.pegged_line("t_line", (2.7, -0.4, 1.95), (3.9, -0.4, 1.95), [(cl.stocking(), 0.2, [("near", (-0.03, -0.01), 0.012), ("near", (0.03, -0.01), 0.012)]),
@@ -145,10 +154,10 @@ def line():
         d.finish(col, f"T_Line{k}", m)
 
 
-ITEMS = dict(coat=coat, jacket=jacket, shirt=shirt, cape=cape, rail=rail, heap=heap, wad=wad, line=line)
+ITEMS = dict(coat=coat, jacket=jacket, shirt=shirt, cape=cape, rail=rail, heap=heap, wad=wad, pile=pile, line=line)
 CAMS = [((-2.6, -1.9, 1.5), (-2.55, 0, 1.35), 30), ((-0.85, -1.9, 1.5), (-0.85, 0, 1.4), 30), ((1.0, -1.9, 1.35), (1.0, -0.2, 0.85), 28), ((3.3, -1.9, 1.6), (3.3, -0.4, 1.55), 32),
         ((-3.0, -1.7, 1.5), (-3.0, 0, 1.4), 32), ((-2.1, -1.3, 1.5), (-2.1, 0, 1.45), 32), ((1.5, -1.65, 1.05), (1.5, -0.5, 0.35), 32), ((2.3, -1.0, 1.45), (2.3, -0.5, 1.4), 45),
-        ((-1.25, -1.5, 1.5), (-1.25, 0, 1.4), 32), ((-0.45, -1.0, 1.6), (-0.45, 0, 1.5), 35), ((0.55, -0.9, 1.25), (0.55, -0.1, 1.1), 35)]
+        ((-1.25, -1.5, 1.5), (-1.25, 0, 1.4), 32), ((-0.45, -1.0, 1.6), (-0.45, 0, 1.5), 35), ((0.55, -0.9, 1.25), (0.55, -0.1, 1.1), 35), ((2.25, -1.15, 0.95), (2.25, -0.24, 0.45), 35)]
 for k, f in ITEMS.items():
     if only and k not in only:
         continue

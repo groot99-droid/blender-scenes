@@ -24,6 +24,11 @@ if os.environ.get("PRESET"):                       # light the set with a condit
     conditions.preset(os.environ["PRESET"])
     print("PRESET", os.environ["PRESET"])
 sc.render.engine = "CYCLES"
+sc.cycles.denoising_use_gpu = True
+try:
+    sc.render.compositor_device = "GPU"
+except (AttributeError, TypeError):
+    pass
 prefs = bpy.context.preferences.addons["cycles"].preferences
 for kind in ("OPTIX", "CUDA"):
     try:

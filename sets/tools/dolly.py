@@ -29,6 +29,12 @@ for d in prefs.devices:
 sc.cycles.device = "GPU"
 sc.cycles.samples = samples
 sc.cycles.use_denoising = True
+sc.cycles.denoiser = "OPENIMAGEDENOISE"
+sc.cycles.denoising_use_gpu = True                  # a rented box allows far fewer processor cores than it shows
+try:
+    sc.render.compositor_device = "GPU"             # the lens glow
+except (AttributeError, TypeError) as e:
+    print("compositor stays on the processor:", e)
 sc.render.resolution_x, sc.render.resolution_y, sc.render.resolution_percentage = width, height, 100
 sc.render.image_settings.file_format = "JPEG"
 sc.render.image_settings.quality = 93
@@ -53,6 +59,9 @@ SHOTS = {
     "pub": (22, 3.5, [(-4.5, -4.2, 1.65), (-2.6, -3.1, 1.6), (-0.6, -2.0, 1.55), (1.8, -1.3, 1.52)], [(3.2, 0.6, 1.3), (5.0, 0.0, 1.5), (5.6, -0.6, 1.6), (6.0, -1.0, 1.75)]),
     "station": (20, 4.0, [(-0.2, -2.9, 1.65), (-1.4, -1.0, 1.6), (-2.6, 1.5, 1.55), (-2.7, 4.35, 1.5)], [(2.0, 0.8, 1.3), (1.5, 2.4, 1.4), (-2.6, 6.0, 1.4), (0.6, 5.5, 1.3)]),
     "crypt": (24, 2.8, [(45.0, 0.1, 2.0), (43.7, -2.1, 1.75), (41.4, -2.15, 1.45), (39.4, -2.15, 1.18)], [(38.0, 0.3, 0.9), (40.0, -1.0, 0.8), (38.9, -2.9, 0.75), (38.62, -3.04, 0.73)]),
+    "street": (27, 5.6, [(28.4, 80.6, 1.70), (33.0, 80.9, 1.72), (38.5, 81.2, 1.78), (45.0, 81.2, 1.95)], [(70.0, 83.4, 6.6), (70.0, 83.4, 7.2), (70.0, 83.6, 8.2), (70.0, 84.0, 9.6)]),
+    "court": (24, 4.0, [(35.6, 78.2, 1.62), (34.2, 82.0, 1.62), (33.85, 87.0, 1.60), (33.90, 93.2, 1.62)], [(33.9, 88.0, 1.9), (33.9, 94.0, 1.9), (34.1, 99.0, 1.9), (34.5, 100.5, 2.1)]),
+    "millers": (20, 3.5, [(1.35, 1.60, 1.60), (0.95, 1.10, 1.56), (0.55, 0.55, 1.50), (0.20, 0.20, 1.42)], [(-1.45, -1.35, 0.9), (-0.9, -1.5, 0.9), (-1.3, -0.9, 0.85), (-1.85, 0.10, 0.75)]),
     "sector4": (None, 4.0, ["Hero_Interviewer", "049_Interviewer", "049_Close"], None),
 }
 lens, stop, PATH, AIMS = SHOTS[SHOT]
