@@ -78,3 +78,19 @@ cellar2 slab, lettering and chips, pub2 bottles, labels, jars, dominoes, street2
 6. Walks: police station (3 atlases left), laboratory, Ten Bells; commands in the walk helper's report (`box/walk2_run.sh`).
 7. Download everything, stop the box, confirm with `instances`.
 Castle: the far mountains look like smooth clay from the air (fly-through, first 2 s).
+
+## State after the box of 2026-12-13 (afternoon)
+Done: all nine sets rendered at 1080p and 4K (139 stills in `renders_box/stills_4k`), ten fly-throughs in `flythroughs/`, eight walk versions in `sets/walk_new/` (all but the castle exterior), linked on the site.
+Awaiting the owner: accept Whitechapel and Miller's Court (then: repo and release, Blender files are in `blender/release/`).
+Left, small:
+- Walk, church: the porch is black; some black joints in the setts. Walk, cellar: leaning slab and part of the bones black, hanging lamp lost half its shade, a 0.3 m step by the tombs. Walk, Sector 4: soft rust and floor grime in INT-04 left out.
+- Castle exterior walk: 11,270 pines are 1.16 billion faces. Bake far forest and mountains to one backdrop, keep castle and crag solid.
+- Castle: far mountains look like smooth clay from the air. Whitechapel: the ham and tripe shop has shoe boxes on its shelves.
+- 4K stills are missing for some cameras (Whitechapel night 8 of 12, cellar 15 of 21, Ten Bells 24 of 34, Miller's 8 of 10, Sector 4 26 of 53, station 15 of 18).
+Method notes: `box/bake_walk2.py` options added: whole, cutout (real holes instead of alpha), bounds, thicken (cloth), loose (bigger cage), procs. One bake per card; never put 4K renders on the same card.
+
+## Model library on the site (2026-12-13, evening)
+- `site/models.html` shows 10 characters and 64 props; chain: `site/tools/export_characters.py` (isolated Blender profile) -> `pack_models.mjs` -> `make_models.py`, thumbnails with `shoot_models.html` + `recv_thumbs.py`.
+- Rig fault: the creature's fingers curl backwards in `assets/creature_rigged.blend` (curl axis flipped). The preview keeps its hands open; fix the rig, then drop the exception in `export_characters.py` and add it back to FINGERS in `make_models.py`.
+- The glTF exporter does not sample fingers driven through hidden curl bones: `bake_fingers` writes them into the clips.
+- Left out: pine_tree (no texture) and the first versions of feast, candelabra, armour and throne.

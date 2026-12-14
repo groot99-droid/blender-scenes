@@ -14,6 +14,8 @@ A set is added here only when it is finished and accepted.
 | Sector 4, interrogation room INT-04 | `sector4_refined.blend` | `sector4/sector4_refine.py` on the older set file | `stills/sector4` |
 | Great hall of Frankenstein's castle | `castle_hall2.blend` | `sets/castle_hall2.py`, `sets/hall2/` | `stills/great_hall` |
 | Cellar and crypt | `castle_cellar2.blend` | `sets/castle_cellar2.py`, `sets/cellar2/` | `stills/castle_cellar` |
+| Whitechapel, 1888 (night and dusk) | `whitechapel2_night.blend`, `whitechapel2_dusk.blend` | `sets/whitechapel2.py`, `sets/street2/` | `stills/whitechapel_*` |
+| 13 Miller's Court, 1888 | `millers_court2.blend` | `sets/millers_court2.py`, `sets/millers2/` | `stills/millers_court` |
 
 The Blender files are in the release **Accepted sets**, not in git, because of their size. Every texture is packed inside them:
 download one and open it in Blender 5.2. Each has its cameras ready, and an empty named `*_CONTROLS` with sliders for the lights in most sets.
@@ -22,7 +24,7 @@ download one and open it in Blender 5.2. Each has its cameras ready, and an empt
 
 - `sets/setkit/`: the shared library (stone, timber, metal, glass, fire, cloth, Victorian fittings, streets, castles, landscape). Start with its README.
 - `sets/<set>/`: one file per part, a `spec.py` with the measurements, and `BRIEFS.md`.
-- `sets/tools/`: still renders (`cat_render.py`), fly-throughs (`dolly.py`), a check for floating objects (`support_check.py`).
+- `sets/tools/`: still renders (`cat_render.py`), fly-throughs (`dolly.py`), a check for floating objects (`support_check.py`), browser walk-throughs (`bake_walk2.py`).
 - `sets/PUNCHLIST.md`: what is known to be weak in each set.
 
 To rebuild a set from code you also need two folders that are not in git: `sets/props/` (sculpted models) and `sets/art/` (pictures and surfaces;
