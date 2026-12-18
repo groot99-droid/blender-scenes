@@ -1,0 +1,317 @@
+{
+  "game": "man-eater",
+  "location": "mail-room",
+  "scene": "d3_mail_room",
+  "materials": {
+    "concrete": {
+      "color": [
+        0.45,
+        0.45,
+        0.44
+      ],
+      "roughness": 0.95
+    },
+    "dark-wood": {
+      "color": [
+        0.3,
+        0.2,
+        0.13
+      ],
+      "roughness": 0.8
+    },
+    "steel": {
+      "color": [
+        0.541,
+        0.561,
+        0.576
+      ],
+      "roughness": 0.55,
+      "metallic": 0.8
+    },
+    "wall-cream": {
+      "color": [
+        0.851,
+        0.824,
+        0.749
+      ],
+      "roughness": 0.9
+    },
+    "wall-green": {
+      "color": [
+        0.369,
+        0.451,
+        0.388
+      ],
+      "roughness": 0.9
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        4,
+        3,
+        0.1
+      ],
+      "location": [
+        0,
+        0,
+        -0.05
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        4,
+        3,
+        0.1
+      ],
+      "location": [
+        0,
+        0,
+        4.62
+      ],
+      "material": "wall-cream"
+    },
+    {
+      "id": "wall-north-lower",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        4,
+        0.15,
+        1.6
+      ],
+      "location": [
+        0.0,
+        1.575,
+        0.8
+      ],
+      "material": "wall-green"
+    },
+    {
+      "id": "wall-north-upper",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        4,
+        0.15,
+        2.97
+      ],
+      "location": [
+        0.0,
+        1.575,
+        3.085
+      ],
+      "material": "wall-cream"
+    },
+    {
+      "id": "wall-south-left",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1.25,
+        0.15,
+        4.57
+      ],
+      "location": [
+        -1.375,
+        -1.575,
+        2.285
+      ],
+      "material": "wall-green"
+    },
+    {
+      "id": "wall-south-right",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1.65,
+        0.15,
+        4.57
+      ],
+      "location": [
+        1.175,
+        -1.575,
+        2.285
+      ],
+      "material": "wall-green"
+    },
+    {
+      "id": "wall-south-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1.1,
+        0.15,
+        0.37
+      ],
+      "location": [
+        -0.2,
+        -1.575,
+        4.385
+      ],
+      "material": "wall-cream"
+    },
+    {
+      "id": "wall-west-lower",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        3.0,
+        1.6
+      ],
+      "location": [
+        -2.075,
+        0.0,
+        0.8
+      ],
+      "material": "wall-green"
+    },
+    {
+      "id": "wall-west-upper",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        3.0,
+        2.97
+      ],
+      "location": [
+        -2.075,
+        0.0,
+        3.085
+      ],
+      "material": "wall-cream"
+    },
+    {
+      "id": "wall-east-lower",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        3.0,
+        1.6
+      ],
+      "location": [
+        2.075,
+        0.0,
+        0.8
+      ],
+      "material": "wall-green"
+    },
+    {
+      "id": "wall-east-upper",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        3.0,
+        2.97
+      ],
+      "location": [
+        2.075,
+        0.0,
+        3.085
+      ],
+      "material": "wall-cream"
+    },
+    {
+      "id": "east-door",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.06,
+        1.1,
+        4.2
+      ],
+      "location": [
+        1.97,
+        0.4,
+        2.1
+      ],
+      "material": "steel"
+    },
+    {
+      "id": "counter",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        2.4,
+        0.6,
+        1.0
+      ],
+      "location": [
+        -0.4,
+        1.2,
+        0.5
+      ],
+      "material": "dark-wood"
+    },
+    {
+      "id": "pigeonholes",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        2.2,
+        0.3,
+        1.2
+      ],
+      "location": [
+        -0.4,
+        1.35,
+        1.6
+      ],
+      "material": "dark-wood"
+    },
+    {
+      "id": "letters",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        2.0,
+        0.25,
+        1.0
+      ],
+      "location": [
+        -0.4,
+        1.32,
+        1.6
+      ],
+      "material": "wall-cream",
+      "collide": false
+    }
+  ],
+  "light_colors": {
+    "bulb": [
+      1.0,
+      0.82,
+      0.55
+    ]
+  },
+  "player_start": {
+    "location": [
+      -0.2,
+      -1.1,
+      0.0
+    ],
+    "facing_deg": 0
+  },
+  "interactions": [
+    {
+      "prop": "sack-hold-new",
+      "verb": "Read the stamp"
+    },
+    {
+      "prop": "sack-hold-full",
+      "verb": "Open the lower sack",
+      "leads_to": "d3_rations"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "assets": [
+    {
+      "name": "tent-abel",
+      "glb": "models/tent.glb",
+      "target_height_m": 1.1,
+      "location": [
+        118,
+        -6.5,
+        0.1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        160
+      ],
+      "ground": true
+    },
+    {
+      "name": "hiking-pack",
+      "glb": "models/hiking-pack.glb",
+      "target_height_m": 0.7,
+      "location": [
+        121.5,
+        -5.0,
+        0.1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        200
+      ],
+      "ground": true
+    },
+    {
+      "name": "notebook",
+      "glb": "models/notebook.glb",
+      "target_height_m": 0.02,
+      "location": [
+        124.5,
+        6.0,
+        1.4
+      ],
+      "rotation_deg": [
+        90,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "sun-through",
+      "type": "SUN",
+      "location": [
+        -60,
+        -30,
+        60
+      ],
+      "energy": 3.0,
+      "size": 1.5,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "water-bounce",
+      "type": "AREA",
+      "location": [
+        110,
+        -2,
+        1.5
+      ],
+      "energy": 400,
+      "size": 10,
+      "look_at": [
+        110,
+        4,
+        1.5
+      ]
+    },
+    {
+      "name": "canopy-fill",
+      "type": "AREA",
+      "location": [
+        0,
+        0,
+        14
+      ],
+      "energy": 6000,
+      "size": 120,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      -140,
+      4.5,
+      1.65
+    ],
+    "look_at": [
+      -100,
+      3,
+      1.4
+    ],
+    "lens_mm": 24
+  },
+  "world": {
+    "color": [
+      0.55,
+      0.65,
+      0.6
+    ],
+    "strength": 0.6
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "creek_trail.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "creek_trail.blend",
+    "glb": "creek_trail.glb",
+    "include_floor": false
+  }
+}

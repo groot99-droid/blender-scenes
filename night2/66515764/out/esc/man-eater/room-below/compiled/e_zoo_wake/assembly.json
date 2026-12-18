@@ -1,0 +1,91 @@
+{
+  "assets": [
+    {
+      "name": "sheet-table",
+      "glb": "models/sheet-covered-table.glb",
+      "target_height_m": 0.9,
+      "location": [
+        -1.9,
+        0.0,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "drip-stand",
+      "glb": "models/tube-stand.glb",
+      "target_height_m": 1.9,
+      "location": [
+        1.2,
+        -0.6,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "surgical",
+      "type": "AREA",
+      "location": [
+        0,
+        0.3,
+        2.9
+      ],
+      "energy": 600,
+      "size": 2.8,
+      "look_at": [
+        0,
+        0.3,
+        0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      1.9,
+      -1.9,
+      1.05
+    ],
+    "look_at": [
+      1.0,
+      2.5,
+      1.6
+    ],
+    "lens_mm": 24
+  },
+  "world": {
+    "color": [
+      0.85,
+      0.88,
+      0.9
+    ],
+    "strength": 0.6
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "e_zoo_wake.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "e_zoo_wake.blend",
+    "glb": "e_zoo_wake.glb",
+    "include_floor": false
+  }
+}

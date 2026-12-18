@@ -1,0 +1,328 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "man-eater",
+ "scene": "man-eater/truck-cab",
+ "tag": "truck_cab",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/man-eater/truck-cab/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 10:46:19",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 29.1,
+  "measure_after": 0.1,
+  "pack": 0.0,
+  "save": 0.1,
+  "total": 29.3
+ },
+ "tris_before": {
+  "objects": 21,
+  "tris": 476,
+  "tris_with_instances": 476
+ },
+ "script": "/workspace/job/refine/esc/man_eater/refine_man_eater.py",
+ "refine": {
+  "fits": {
+   "bench-seat": {
+    "model_dims_m": [
+     1.7,
+     1.452,
+     1.519
+    ],
+    "box_m": [
+     1.7,
+     0.595,
+     0.825
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6061,
+    "worst_side_ratio": 1.65,
+    "fit_mode": "mean"
+   },
+   "dashboard": {
+    "model_dims_m": [
+     1.9,
+     1.301,
+     0.968
+    ],
+    "box_m": [
+     1.9,
+     0.3,
+     0.35
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.4368,
+    "worst_side_ratio": 2.29,
+    "fit_mode": "mean"
+   },
+   "steering-wheel": {
+    "model_dims_m": [
+     0.45,
+     0.333,
+     0.264
+    ],
+    "box_m": [
+     0.45,
+     0.45,
+     0.04
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.1628,
+    "worst_side_ratio": 1.0,
+    "fit_mode": "footprint"
+   },
+   "door-open": {
+    "model_dims_m": [
+     1.199,
+     1.154,
+     1.3
+    ],
+    "box_m": [
+     0.06,
+     1.0,
+     1.3
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     90
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.0,
+    "fit_mode": "height"
+   },
+   "truck": {
+    "model_dims_m": [
+     3.036,
+     7.0,
+     3.83
+    ],
+    "box_m": [
+     2.5,
+     5.2,
+     3.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.7825,
+    "worst_side_ratio": 1.05
+   }
+  },
+  "changed": [
+   "bench-seat -> catalogue model cab-bench-seat (x0.61)",
+   "bench-back -> catalogue model cab-bench-seat (x0.61)",
+   "dashboard -> catalogue model dashboard (x0.44)",
+   "steering-wheel -> catalogue model steering-wheel (x1.16)",
+   "door-open -> catalogue model truck-door (x1.00)",
+   "snow-ground -> bevelled solid, snow",
+   "drift-against-cab -> bevelled solid, snow",
+   "cab-floor -> bevelled solid, metal",
+   "cab-back-wall -> bevelled solid, paint",
+   "cab-roof -> bevelled solid, paint",
+   "cab-far-wall -> bevelled solid, paint",
+   "glovebox -> bevelled solid, paint",
+   "glovebox-door -> bevelled solid, paint",
+   "letters-in-glovebox -> bevelled solid, paint",
+   "letters-on-seat -> bevelled solid, paint",
+   "door-step -> bevelled solid, metal",
+   "lamp-post -> bevelled solid, paint",
+   "fence-line -> bevelled solid, paint",
+   "2 shell solids roughened as rock/snow (117814 points)",
+   "prop truck -> model army-truck",
+   "film dressing: grit on 4 floor patch(es)",
+   "film dressing: scraps on 4 floor patch(es)",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: 2 of 2 things the story leaves behind built and seated",
+   "story: black flecks lifted in 9 baked textures: Material_0 (metal flecks 1.9%), Material_0 (normal map 1.3% steep: strength 1.0 -> 0.3), Material_0.001 (metal flecks 0.3%), Material_0.001 (normal map 1.4% steep: strength 1.0 -> 0.3), Material_0.003 (normal map 0.6% steep: strength 1.0 -> 0.3), Material_0.003 (1.2% black)",
+   "story cameras: 6 placed from 5 beats"
+  ],
+  "kept": [
+   "windscreen: kept as built (emissive glass)",
+   "far-window: kept as built (emissive glass)",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -2.9,
+     -3.9,
+     1.5
+    ],
+    "look_at": [
+     1.2,
+     -1.4,
+     1.0
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "n3_glovebox",
+    "why": "the place from a little above head height",
+    "openness": 5.95
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -3.217,
+     -3.743,
+     3.15
+    ],
+    "look_at": [
+     1.2,
+     -1.4,
+     1.65
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "n3_glovebox",
+    "why": "close on 'truck' (1 interactions)",
+    "openness": 4.89
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -0.805,
+     1.47,
+     1.602
+    ],
+    "look_at": [
+     1.2,
+     -1.4,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "n3_glovebox",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 2.11
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_silhouette",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_high"
+  ],
+  "lights": [
+   {
+    "scene": "n3_glovebox",
+    "key": "yard-lamp",
+    "type": "POINT",
+    "energy": 180,
+    "world_strength": 0.12,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "prop 'truck' moved +0.047 m to stand on what is under it",
+   "exposure: every scene +0.6 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "still blockout primitives: windscreen, far-window",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 4 (insert, letter) not placed: subject not met by the centre ray x101, against or inside geometry x28, in the floor x11",
+   "storycam: shot 5 (ots, door) not placed: subject blocked x46, below eye height x44, against or inside geometry x18"
+  ]
+ },
+ "added_objects": 71,
+ "cameras": {
+  "kept": [
+   "n3_glovebox"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_silhouette",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_high",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 38,
+  "tris": 639070,
+  "tris_with_instances": 1080030
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 33053170,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "man-eater/army-truck",
+   "section": "esc_comfy",
+   "file": "army-truck.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/cab-bench-seat",
+   "section": "esc_comfy",
+   "file": "cab-bench-seat.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/dashboard",
+   "section": "esc_comfy",
+   "file": "dashboard.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/steering-wheel",
+   "section": "esc_comfy",
+   "file": "steering-wheel.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/truck-door",
+   "section": "esc_comfy",
+   "file": "truck-door.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 26 objects, 476 triangles, 1 cameras",
+  "0s esc man-eater/truck-cab: interior, 20 pieces, 1 props, 1 scenes, tier 3",
+  "1s prop RF_truck_cab_Model_bench-seat: 1 objects from cab-bench-seat.glb",
+  "1s prop RF_truck_cab_Model_dashboard: 1 objects from dashboard.glb",
+  "2s prop RF_truck_cab_Model_steering-wheel: 1 objects from steering-wheel.glb",
+  "2s prop RF_truck_cab_Model_door-open: 1 objects from truck-door.glb",
+  "15s prop RF_truck_cab_Prop_truck: 1 objects from army-truck.glb",
+  "15s props: 1 swapped, 0 without a usable model",
+  "23s interface: found 0 devices: ",
+  "23s storycam: plan: 15 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "23s storycam: set 8.6 x 10.6 x 4.6 m, exterior, floor 0.02; 3 doors, 1 entries, 2 lights, 0 lamps, 0 mirrors",
+  "28s storycam: placed 6 of 15 shots (25297 rays)",
+  "29s saved refined.blend: 476 -> 639070 triangles, 71 objects added"
+ ]
+}

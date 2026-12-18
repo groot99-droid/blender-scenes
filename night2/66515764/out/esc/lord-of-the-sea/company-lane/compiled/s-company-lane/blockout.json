@@ -1,0 +1,318 @@
+{
+  "game": "lord-of-the-sea",
+  "location": "company-lane",
+  "scene": "s-company-lane",
+  "materials": {
+    "glassy-sea": {
+      "color": [
+        0.169,
+        0.31,
+        0.478
+      ],
+      "roughness": 0.03
+    },
+    "ink-hull": {
+      "color": [
+        0.122,
+        0.18,
+        0.29
+      ],
+      "roughness": 0.6
+    },
+    "company-sail": {
+      "color": [
+        0.957,
+        0.945,
+        0.91
+      ],
+      "roughness": 0.9
+    },
+    "haze": {
+      "color": [
+        0.784,
+        0.824,
+        0.871
+      ],
+      "roughness": 1.0,
+      "emission": 0.2
+    }
+  },
+  "pieces": [
+    {
+      "id": "sea",
+      "shape": "box",
+      "role": "water",
+      "size_m": [
+        2000,
+        2000,
+        0
+      ],
+      "location": [
+        0,
+        0,
+        0
+      ],
+      "material": "glassy-sea"
+    },
+    {
+      "id": "convoy-hull-1",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        6,
+        30,
+        4
+      ],
+      "location": [
+        320,
+        -300,
+        1.5
+      ],
+      "material": "ink-hull"
+    },
+    {
+      "id": "convoy-sail-1",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        1,
+        18,
+        16
+      ],
+      "location": [
+        320,
+        -300,
+        12
+      ],
+      "material": "company-sail",
+      "collide": false
+    },
+    {
+      "id": "convoy-hull-2",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        6,
+        30,
+        4
+      ],
+      "location": [
+        320,
+        -150,
+        1.5
+      ],
+      "material": "ink-hull"
+    },
+    {
+      "id": "convoy-sail-2",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        1,
+        18,
+        16
+      ],
+      "location": [
+        320,
+        -150,
+        12
+      ],
+      "material": "company-sail",
+      "collide": false
+    },
+    {
+      "id": "convoy-hull-3",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        6,
+        30,
+        4
+      ],
+      "location": [
+        320,
+        0,
+        1.5
+      ],
+      "material": "ink-hull"
+    },
+    {
+      "id": "convoy-sail-3",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        1,
+        18,
+        16
+      ],
+      "location": [
+        320,
+        0,
+        12
+      ],
+      "material": "company-sail",
+      "collide": false
+    },
+    {
+      "id": "convoy-hull-4",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        6,
+        30,
+        4
+      ],
+      "location": [
+        320,
+        150,
+        1.5
+      ],
+      "material": "ink-hull"
+    },
+    {
+      "id": "convoy-sail-4",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        1,
+        18,
+        16
+      ],
+      "location": [
+        320,
+        150,
+        12
+      ],
+      "material": "company-sail",
+      "collide": false
+    },
+    {
+      "id": "convoy-hull-5",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        6,
+        30,
+        4
+      ],
+      "location": [
+        320,
+        300,
+        1.5
+      ],
+      "material": "ink-hull"
+    },
+    {
+      "id": "convoy-sail-5",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        1,
+        18,
+        16
+      ],
+      "location": [
+        320,
+        300,
+        12
+      ],
+      "material": "company-sail",
+      "collide": false
+    },
+    {
+      "id": "convoy-hull-6",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        6,
+        30,
+        4
+      ],
+      "location": [
+        320,
+        450,
+        1.5
+      ],
+      "material": "ink-hull"
+    },
+    {
+      "id": "convoy-sail-6",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        1,
+        18,
+        16
+      ],
+      "location": [
+        320,
+        450,
+        12
+      ],
+      "material": "company-sail",
+      "collide": false
+    },
+    {
+      "id": "horizon-fleet",
+      "shape": "box",
+      "role": "sky",
+      "size_m": [
+        3000,
+        20,
+        18
+      ],
+      "location": [
+        0,
+        1200,
+        9
+      ],
+      "material": "ink-hull"
+    },
+    {
+      "id": "horizon-haze",
+      "shape": "box",
+      "role": "sky",
+      "size_m": [
+        4000,
+        10,
+        120
+      ],
+      "location": [
+        0,
+        1400,
+        60
+      ],
+      "material": "haze"
+    }
+  ],
+  "light_colors": {
+    "sun-flat": [
+      1.0,
+      0.98,
+      0.92
+    ]
+  },
+  "player_start": {
+    "location": [
+      0,
+      -700,
+      0
+    ],
+    "facing_deg": 0
+  },
+  "interactions": [
+    {
+      "prop": "buoy-west-2",
+      "verb": "Count the buoys"
+    },
+    {
+      "prop": "buoy-east-2",
+      "verb": "Stir: raise a wave"
+    },
+    {
+      "prop": "revenue-cutter",
+      "verb": "Heave to",
+      "leads_to": "e-cutter-heave-to"
+    }
+  ]
+}

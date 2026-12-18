@@ -1,0 +1,509 @@
+{
+  "game": "lord-of-the-sea",
+  "location": "spice-mouth",
+  "scene": "s-spice-mouth",
+  "materials": {
+    "river": {
+      "color": [
+        0.42,
+        0.29,
+        0.169
+      ],
+      "roughness": 0.15
+    },
+    "quay-stone": {
+      "color": [
+        0.306,
+        0.29,
+        0.275
+      ],
+      "roughness": 0.9
+    },
+    "paving": {
+      "color": [
+        0.627,
+        0.541,
+        0.424
+      ],
+      "roughness": 0.9
+    },
+    "warehouse-wood": {
+      "color": [
+        0.478,
+        0.337,
+        0.204
+      ],
+      "roughness": 0.9
+    },
+    "customs-stone": {
+      "color": [
+        0.541,
+        0.525,
+        0.502
+      ],
+      "roughness": 0.9
+    },
+    "brick": {
+      "color": [
+        0.612,
+        0.353,
+        0.235
+      ],
+      "roughness": 0.85
+    },
+    "company-blue": {
+      "color": [
+        0.122,
+        0.18,
+        0.29
+      ],
+      "roughness": 0.6
+    },
+    "sacks": {
+      "color": [
+        0.541,
+        0.392,
+        0.251
+      ],
+      "roughness": 0.95
+    },
+    "hull": {
+      "color": [
+        0.227,
+        0.165,
+        0.11
+      ],
+      "roughness": 0.85
+    },
+    "sail": {
+      "color": [
+        0.957,
+        0.945,
+        0.91
+      ],
+      "roughness": 0.9
+    },
+    "statue": {
+      "color": [
+        0.369,
+        0.353,
+        0.329
+      ],
+      "roughness": 0.8
+    }
+  },
+  "pieces": [
+    {
+      "id": "river",
+      "shape": "box",
+      "role": "water",
+      "size_m": [
+        450,
+        130,
+        0
+      ],
+      "location": [
+        0,
+        -85,
+        0
+      ],
+      "material": "river"
+    },
+    {
+      "id": "quay-wall",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        450,
+        6,
+        3.0
+      ],
+      "location": [
+        0,
+        -17,
+        1.5
+      ],
+      "material": "quay-stone"
+    },
+    {
+      "id": "quay",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        450,
+        166,
+        3.0
+      ],
+      "location": [
+        0,
+        66,
+        1.5
+      ],
+      "material": "paving"
+    },
+    {
+      "id": "warehouse-1",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        20,
+        18,
+        12
+      ],
+      "location": [
+        -140,
+        20,
+        9.0
+      ],
+      "material": "warehouse-wood"
+    },
+    {
+      "id": "warehouse-2",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        22,
+        20,
+        14
+      ],
+      "location": [
+        -110,
+        22,
+        10.0
+      ],
+      "material": "warehouse-wood"
+    },
+    {
+      "id": "customs-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        12.5,
+        22,
+        18
+      ],
+      "location": [
+        -73.75,
+        24,
+        12.0
+      ],
+      "material": "customs-stone"
+    },
+    {
+      "id": "customs-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        12.5,
+        22,
+        18
+      ],
+      "location": [
+        -56.25,
+        24,
+        12.0
+      ],
+      "material": "customs-stone"
+    },
+    {
+      "id": "customs-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        5,
+        22,
+        13
+      ],
+      "location": [
+        -65,
+        24,
+        14.5
+      ],
+      "material": "customs-stone"
+    },
+    {
+      "id": "customs-door",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        5,
+        0.3,
+        5
+      ],
+      "location": [
+        -65,
+        12.8,
+        5.5
+      ],
+      "material": "quay-stone",
+      "collide": false
+    },
+    {
+      "id": "comptroller-office",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        60,
+        24,
+        20
+      ],
+      "location": [
+        60,
+        30,
+        13.0
+      ],
+      "material": "brick"
+    },
+    {
+      "id": "office-door",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        3,
+        0.3,
+        4
+      ],
+      "location": [
+        40,
+        17.8,
+        5.0
+      ],
+      "material": "company-blue",
+      "collide": false
+    },
+    {
+      "id": "sacks-1",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        12,
+        4,
+        2.5
+      ],
+      "location": [
+        -95,
+        9,
+        4.25
+      ],
+      "material": "sacks"
+    },
+    {
+      "id": "sacks-2",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        12,
+        4,
+        2.5
+      ],
+      "location": [
+        -80,
+        9,
+        4.25
+      ],
+      "material": "sacks"
+    },
+    {
+      "id": "pay-pavilion-roof",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        8,
+        5,
+        0.4
+      ],
+      "location": [
+        10,
+        5,
+        6.4
+      ],
+      "material": "warehouse-wood",
+      "rotation_deg": [
+        8,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "pay-pavilion-posts",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        7.6,
+        4.6,
+        3.2
+      ],
+      "location": [
+        10,
+        5,
+        4.6
+      ],
+      "material": "warehouse-wood",
+      "collide": false
+    },
+    {
+      "id": "statue-west",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        1.2,
+        1.2,
+        3.5
+      ],
+      "location": [
+        -26,
+        -17,
+        4.75
+      ],
+      "material": "statue"
+    },
+    {
+      "id": "statue-east",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        1.2,
+        1.2,
+        3.5
+      ],
+      "location": [
+        -14,
+        -17,
+        4.75
+      ],
+      "material": "statue"
+    },
+    {
+      "id": "indiaman-hull",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        10,
+        45,
+        7
+      ],
+      "location": [
+        -190,
+        -110,
+        2.5
+      ],
+      "material": "hull"
+    },
+    {
+      "id": "indiaman-sails",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        1,
+        30,
+        28
+      ],
+      "location": [
+        -190,
+        -110,
+        20
+      ],
+      "material": "sail",
+      "collide": false
+    },
+    {
+      "id": "water-stair-1",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        8,
+        2,
+        3.0
+      ],
+      "location": [
+        -20,
+        -21,
+        1.5
+      ],
+      "material": "quay-stone"
+    },
+    {
+      "id": "water-stair-2",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        8,
+        2,
+        2.25
+      ],
+      "location": [
+        -20,
+        -23,
+        1.125
+      ],
+      "material": "quay-stone"
+    },
+    {
+      "id": "water-stair-3",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        8,
+        2,
+        1.5
+      ],
+      "location": [
+        -20,
+        -25,
+        0.75
+      ],
+      "material": "quay-stone"
+    },
+    {
+      "id": "water-stair-4",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        8,
+        2,
+        0.75
+      ],
+      "location": [
+        -20,
+        -27,
+        0.375
+      ],
+      "material": "quay-stone"
+    }
+  ],
+  "light_colors": {
+    "sun-afternoon": [
+      1.0,
+      0.82,
+      0.55
+    ],
+    "tea-dust": [
+      1.0,
+      0.8,
+      0.5
+    ]
+  },
+  "player_start": {
+    "location": [
+      -20,
+      -9,
+      3.0
+    ],
+    "facing_deg": -20
+  },
+  "interactions": [
+    {
+      "prop": "pay-table",
+      "verb": "Pay day with the dock-warden"
+    },
+    {
+      "prop": "tea-chest-office",
+      "verb": "Go up to the Comptroller's office",
+      "leads_to": "g-tea-comptroller"
+    },
+    {
+      "prop": "tideline-stone",
+      "verb": "Stir the stone"
+    }
+  ]
+}

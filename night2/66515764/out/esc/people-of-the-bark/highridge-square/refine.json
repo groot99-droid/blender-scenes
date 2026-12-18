@@ -1,0 +1,321 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "people-of-the-bark",
+ "scene": "people-of-the-bark/highridge-square",
+ "tag": "highridge_square",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/people-of-the-bark/highridge-square/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 10:49:03",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 50.6,
+  "measure_after": 0.0,
+  "pack": 0.0,
+  "save": 0.1,
+  "total": 50.8
+ },
+ "tris_before": {
+  "objects": 17,
+  "tris": 204,
+  "tris_with_instances": 204
+ },
+ "script": "/workspace/job/refine/esc/people_of_the_bark/refine_people_of_the_bark.py",
+ "refine": {
+  "fits": {
+   "drum-east": {
+    "model_dims_m": [
+     0.004,
+     0.004,
+     0.005
+    ],
+    "box_m": [
+     4.0,
+     4.0,
+     4.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 827.3023,
+    "worst_side_ratio": 1.21
+   },
+   "drum-west": {
+    "model_dims_m": [
+     0.004,
+     0.004,
+     0.005
+    ],
+    "box_m": [
+     4.0,
+     4.0,
+     4.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 827.3023,
+    "worst_side_ratio": 1.21
+   },
+   "lantern-east": {
+    "model_dims_m": [
+     0.004,
+     0.003,
+     0.008
+    ],
+    "box_m": [
+     2.0,
+     2.0,
+     8.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1000.0,
+    "worst_side_ratio": 1.8
+   },
+   "lantern-west": {
+    "model_dims_m": [
+     0.004,
+     0.003,
+     0.008
+    ],
+    "box_m": [
+     2.0,
+     2.0,
+     8.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1000.0,
+    "worst_side_ratio": 1.8
+   }
+  },
+  "changed": [
+   "square-paving -> floor as a dressed solid, stone",
+   "bark-slab -> bevelled solid, giantbark",
+   "square-ridge -> bevelled solid, giantbark",
+   "platform-knot -> bevelled solid, giantbark",
+   "platform-battlements -> bevelled solid, giantbark",
+   "platform-scroll -> bevelled solid, giantbark",
+   "ridge-west -> bevelled solid, giantbark",
+   "ridge-east -> bevelled solid, giantbark",
+   "hall-west -> bevelled solid, giantbark",
+   "hall-east -> bevelled solid, giantbark",
+   "frost-edge -> bevelled solid, snow",
+   "frost-crack -> bevelled solid, snow",
+   "11 shell solids roughened as giantbark/lichen/snow/splinter/void (122452 points)",
+   "prop rope -> bevelled stand-in",
+   "prop drum-east -> model chant-drum",
+   "prop drum-west -> model chant-drum",
+   "prop lantern-east -> model lichen-lantern",
+   "prop lantern-west -> model lichen-lantern",
+   "bark crumbs and fallen chips on every ledge",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: 8 of 8 things the story leaves behind built and seated",
+   "story: black flecks lifted in 4 baked textures: Material_0.001 (metal flecks 27.8%), Material_0.001 (normal map 1.9% steep: strength 1.0 -> 0.3), Material_0.002 (normal map 2.3% steep: strength 1.0 -> 0.3), Material_0.002 (4.2% black)",
+   "story cameras: 4 placed from 6 beats",
+   "contact fix: RF_highridge_square_PropFit_drum-east lifted 1 mm out of RF_highridge_square_Solid_square-paving",
+   "contact fix: RF_highridge_square_PropFit_drum-west lifted 1 mm out of RF_highridge_square_Solid_square-paving"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     4.8,
+     -33.0,
+     27.4
+    ],
+    "look_at": [
+     0.0,
+     8.2,
+     23.4
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "c5_count",
+    "why": "the whole face from the open air, raking"
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -22.0,
+     -12.0,
+     20.2
+    ],
+    "look_at": [
+     -16.0,
+     4.0,
+     17.2
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "c5_count",
+    "why": "close on the face: close on 'drum-west' (1 interactions)"
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -16.0,
+     3.5,
+     17.6
+    ],
+    "look_at": [
+     0.2,
+     5.0,
+     16.0
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "c5_count",
+    "why": "along 'square-paving' at a person's eye (3 props on it)"
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     -10.0,
+     -21.0,
+     11.0
+    ],
+    "look_at": [
+     0.0,
+     5.0,
+     15.0
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "c5_count",
+    "why": "the busiest group (3 props), from below"
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_reveal",
+   "RF_Cam_Story_03_high",
+   "RF_Cam_Story_04_insert"
+  ],
+  "lights": [
+   {
+    "scene": "c5_count",
+    "key": "cold-noon",
+    "type": "SUN",
+    "energy": 3.0,
+    "world_strength": 0.7,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "c3_thumb",
+    "key": "festival-evening",
+    "type": "SUN",
+    "energy": 2.2,
+    "world_strength": 0.8,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "built at x1000 (a millimetre set): planned in the metres it was built at, every length of the build file x1000",
+   "4 bark 'terrain' pieces are cliffs of the bark (gravity runs down the face): roughened solids, no ground sheet",
+   "prop 'lantern-east' moved -0.120 m to stand on what is under it",
+   "prop 'lantern-west' moved +0.103 m to stand on what is under it",
+   "exposure: every scene +0.5 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "no model: rope (balance-rope): model rejected by the fit: proportions: a side is off by x3.1 after the best fit",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 1 (entrance, arrival) not placed: mostly sky x6",
+   "storycam: shot 3 (insert, deck) not placed: subject not met by the centre ray x114, against or inside geometry x16, in the floor x10",
+   "storycam: shot 4 (high, deck) not placed: straight up or down x64",
+   "story: hid prop:rope (1 meshes): the story's own stands in its place",
+   "story contact: festival-table seated at (slid no); uneven support (106 mm) (sunk 0.0 mm, gap 33.2 mm)",
+   "story contact: rope-line strung; CROSSES RF_highridge_square_Solid_platform-scroll (sunk None mm, gap None mm)",
+   "contact audit: festival-table sunk 0.0 mm, gap 33.2 mm"
+  ]
+ },
+ "added_objects": 73,
+ "cameras": {
+  "kept": [
+   "c3_thumb",
+   "c5_count"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_reveal",
+   "RF_Cam_Story_03_high",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 40,
+  "tris": 574226,
+  "tris_with_instances": 701346
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 20219431,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "people-of-the-bark/balance-rope",
+   "section": "esc_comfy",
+   "file": "balance-rope.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "people-of-the-bark/chant-drum",
+   "section": "esc_comfy",
+   "file": "chant-drum.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "people-of-the-bark/lichen-lantern",
+   "section": "esc_comfy",
+   "file": "lichen-lantern.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "wdi_prop/card_table",
+   "section": "library",
+   "file": "card_table.glb",
+   "source": "props_new/assets.json",
+   "licence": "owner's own (Meshy, owner's account); CREDITS row needed",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 24 objects, 204 triangles, 2 cameras",
+  "0s esc people-of-the-bark/highridge-square: exterior, 12 pieces, 5 props, 2 scenes, tier 3",
+  "13s prop RF_highridge_square_Prop_rope: 1 objects from balance-rope.glb",
+  "14s prop RF_highridge_square_Prop_drum-east: 1 objects from chant-drum.glb",
+  "14s prop RF_highridge_square_Prop_lantern-east: 1 objects from lichen-lantern.glb",
+  "14s props: 4 swapped, 1 without a usable model",
+  "17s prop RF_highridge_square_Story_festival-table: 1 objects from card_table.glb",
+  "29s interface: found 0 devices: ",
+  "29s storycam: plan: 14 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "29s storycam: set 40.6 x 60.6 x 40.6 m, exterior, floor -0.30; 0 doors, 2 entries, 1 lights, 0 lamps, 0 mirrors",
+  "49s storycam: placed 4 of 14 shots (12382 rays)",
+  "51s saved refined.blend: 204 -> 574226 triangles, 73 objects added"
+ ]
+}

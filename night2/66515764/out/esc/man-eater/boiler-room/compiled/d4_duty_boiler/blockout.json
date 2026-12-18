@@ -1,0 +1,330 @@
+{
+  "game": "man-eater",
+  "location": "boiler-room",
+  "scene": "d4_duty_boiler",
+  "materials": {
+    "concrete": {
+      "color": [
+        0.45,
+        0.45,
+        0.44
+      ],
+      "roughness": 0.95
+    },
+    "frost": {
+      "color": [
+        0.486,
+        0.549,
+        0.6
+      ],
+      "roughness": 0.7
+    },
+    "ink": {
+      "color": [
+        0.106,
+        0.114,
+        0.122
+      ],
+      "roughness": 0.9
+    },
+    "pale-wood": {
+      "color": [
+        0.55,
+        0.42,
+        0.28
+      ],
+      "roughness": 0.8
+    },
+    "steel": {
+      "color": [
+        0.541,
+        0.561,
+        0.576
+      ],
+      "roughness": 0.55,
+      "metallic": 0.8
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        12,
+        8,
+        0.1
+      ],
+      "location": [
+        0,
+        0,
+        -0.05
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        12,
+        8,
+        0.1
+      ],
+      "location": [
+        0,
+        0,
+        5.05
+      ],
+      "material": "ink"
+    },
+    {
+      "id": "wall-north",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        12,
+        0.15,
+        5
+      ],
+      "location": [
+        0,
+        4.075,
+        2.5
+      ],
+      "material": "ink"
+    },
+    {
+      "id": "wall-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        8,
+        5
+      ],
+      "location": [
+        -6.075,
+        0,
+        2.5
+      ],
+      "material": "ink"
+    },
+    {
+      "id": "wall-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        8,
+        5
+      ],
+      "location": [
+        6.075,
+        0,
+        2.5
+      ],
+      "material": "pale-wood"
+    },
+    {
+      "id": "wall-south-left",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        5.45,
+        0.15,
+        5
+      ],
+      "location": [
+        -3.275,
+        -4.075,
+        2.5
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "wall-south-right",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        5.45,
+        0.15,
+        5
+      ],
+      "location": [
+        3.275,
+        -4.075,
+        2.5
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "wall-south-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1.1,
+        0.15,
+        0.8
+      ],
+      "location": [
+        0,
+        -4.075,
+        4.6
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "pipe-a",
+      "shape": "cylinder",
+      "role": "trim",
+      "size_m": [
+        0.4,
+        0.4,
+        12
+      ],
+      "location": [
+        0,
+        3.4,
+        4.5
+      ],
+      "material": "steel",
+      "rotation_deg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "pipe-b",
+      "shape": "cylinder",
+      "role": "trim",
+      "size_m": [
+        0.25,
+        0.25,
+        12
+      ],
+      "location": [
+        0,
+        2.7,
+        4.7
+      ],
+      "material": "steel",
+      "rotation_deg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "duct",
+      "shape": "cylinder",
+      "role": "trim",
+      "size_m": [
+        0.6,
+        0.6,
+        6
+      ],
+      "location": [
+        0.5,
+        0,
+        4.4
+      ],
+      "material": "steel",
+      "rotation_deg": [
+        90,
+        0,
+        30
+      ]
+    },
+    {
+      "id": "frost-west",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.3,
+        7.6,
+        0.05
+      ],
+      "location": [
+        -5.8,
+        0,
+        0.03
+      ],
+      "material": "frost"
+    },
+    {
+      "id": "frost-north",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        11.6,
+        0.3,
+        0.05
+      ],
+      "location": [
+        0,
+        3.8,
+        0.03
+      ],
+      "material": "frost"
+    },
+    {
+      "id": "frost-east",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.3,
+        3.0,
+        0.05
+      ],
+      "location": [
+        5.8,
+        1.5,
+        0.03
+      ],
+      "material": "frost"
+    }
+  ],
+  "light_colors": {
+    "firebox-a": [
+      1.0,
+      0.45,
+      0.15
+    ],
+    "firebox-b": [
+      1.0,
+      0.45,
+      0.15
+    ],
+    "ember-wall": [
+      1.0,
+      0.6,
+      0.3
+    ],
+    "drain-cold": [
+      0.6,
+      0.75,
+      1.0
+    ]
+  },
+  "player_start": {
+    "location": [
+      0,
+      -3.4,
+      0.0
+    ],
+    "facing_deg": 0
+  },
+  "interactions": [
+    {
+      "prop": "boiler-a",
+      "verb": "Read the gauges"
+    },
+    {
+      "prop": "drain-1",
+      "verb": "Hold a hand over the drain",
+      "leads_to": "d4_tray"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+ "scene": "stuffed-ones/car-interior",
+ "project": "esc",
+ "family": "stuffed-ones",
+ "blend": "/workspace/job/out/esc/stuffed-ones/car-interior/refined.blend",
+ "timings": {
+  "survey": 0.0,
+  "interior_test": 0.0,
+  "plan_fit": 4.5,
+  "light_overhead": 6.6,
+  "render_overhead": 148.0,
+  "light_map": 5.8,
+  "render_map": 122.1,
+  "annotate": 0.3,
+  "total": 287.5
+ },
+ "esc_frame": 1,
+ "own_content": {
+  "objects": 19,
+  "box": [
+   -0.9,
+   1.9,
+   -1.3,
+   1.3
+  ]
+ },
+ "cameras_left_out_of_bound": 0,
+ "bound": {
+  "x": [
+   -2.0,
+   3.91
+  ],
+  "y": [
+   -2.36,
+   3.04
+  ],
+  "floor": -0.67,
+  "top_p95": 1.26,
+  "region": [
+   -10.9,
+   11.9,
+   -11.3,
+   11.3
+  ],
+  "cameras_from": "RF_Cam",
+  "cameras": 4,
+  "objects_in_bound": 23,
+  "camera_points": {
+   "RF_Cam_Wide": [
+    -0.0,
+    -0.33,
+    0.85
+   ],
+   "RF_Cam_Entrance": [
+    -0.0,
+    -0.36,
+    0.64
+   ],
+   "RF_Cam_Story_01_insert": [
+    0.25,
+    0.7,
+    1.01
+   ],
+   "RF_Cam_Story_03_dutch": [
+    1.91,
+    1.04,
+    1.6
+   ]
+  },
+  "interior_trim": {
+   "x": [
+    -1.74,
+    2.91
+   ],
+   "y": [
+    -2.17,
+    2.18
+   ]
+  },
+  "final": {
+   "x": [
+    -1.11,
+    2.91
+   ],
+   "y": [
+    -1.44,
+    2.04
+   ]
+  }
+ },
+ "hidden": {
+  "fog_volumes": [],
+  "world_volume_removed": false,
+  "enclosures": [],
+  "collision_meshes": []
+ },
+ "ray_points": {
+  "on_floor": 104,
+  "all": 576,
+  "used": 104
+ },
+ "yard_rays": 0.0,
+ "overhead_cut_above_floor": 1.6,
+ "kind": "interior",
+ "kind_why": "rays: 100% of the floor is under a ceiling or roof",
+ "cover": 1.0,
+ "auto_kind": "interior",
+ "ceiling_z": 1.2,
+ "cut_height": 1.63,
+ "cut_above_floor": 2.3,
+ "shader_cut_materials": 16,
+ "overhead_hidden": {
+  "from_camera": 2,
+  "instances_hidden": 0,
+  "cut": 8,
+  "cut_examples": [
+   "bo-window-left",
+   "bo-window-right",
+   "bo-windshield",
+   "bo-rear-window",
+   "RF_car_interior_Solid_pillar-left",
+   "RF_car_interior_Solid_pillar-right",
+   "RF_car_interior_Solid_rear-back",
+   "RF_car_interior_Haze"
+  ],
+  "hidden_examples": [
+   "RF_car_interior_Solid_roof",
+   "RF_car_interior_Solid_mirror"
+  ],
+  "still_standing_above_cut": []
+ },
+ "device": "GPU",
+ "plan_fit": {
+  "probe_px": [
+   320,
+   313
+  ],
+  "region": [
+   -6.74,
+   7.91,
+   -7.17,
+   7.18
+  ],
+  "set_share": 0.02,
+  "components": 1,
+  "kept": 1,
+  "spills": 0,
+  "refit": [
+   -1.11,
+   2.91,
+   -1.44,
+   2.04
+  ],
+  "hidden_outside": 0,
+  "hidden_outside_examples": []
+ },
+ "overhead_pitch": 60.0,
+ "cameras": {
+  "overhead": {
+   "name": "OV_Overhead",
+   "location": [
+    2.054,
+    0.299,
+    2.126
+   ],
+   "rotation_euler_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "type": "PERSP",
+   "clip": [
+    0.1,
+    2009.2
+   ],
+   "res": [
+    1920,
+    1080
+   ],
+   "lens": 18.0,
+   "shift": [
+    -0.0971,
+    0.1768
+   ],
+   "pitch_deg": 60.0,
+   "azimuth_deg": 0,
+   "distance": 2.31
+  },
+  "map": {
+   "name": "OV_Map",
+   "location": [
+    0.901,
+    0.299,
+    3.629
+   ],
+   "rotation_euler_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "type": "ORTHO",
+   "clip": [
+    2.0,
+    204.3
+   ],
+   "res": [
+    1920,
+    1757
+   ],
+   "ortho_scale": 4.509
+  }
+ },
+ "light": {
+  "overhead": {
+   "set_mean": 0.466,
+   "set_share_of_frame": 0.339,
+   "fill": false
+  },
+  "map": {
+   "set_mean": 0.443,
+   "set_share_of_frame": 0.185,
+   "fill": false
+  }
+ },
+ "map_px_per_m": 425.86
+}

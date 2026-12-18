@@ -1,0 +1,118 @@
+{
+  "assets": [
+    {
+      "name": "bed",
+      "glb": "models/quilted-bed.glb",
+      "target_height_m": 1.0,
+      "location": [
+        0.5,
+        0.75,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "rug",
+      "glb": "models/rag-rug.glb",
+      "target_height_m": 0.02,
+      "location": [
+        -1.1,
+        -0.9,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "lamp",
+      "glb": "models/guest-lamp.glb",
+      "target_height_m": 0.45,
+      "location": [
+        1.5,
+        1.45,
+        0.6
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "window-sun",
+      "type": "AREA",
+      "location": [
+        0.6,
+        1.6,
+        1.4
+      ],
+      "energy": 260,
+      "size": 0.9,
+      "look_at": [
+        0.3,
+        0.2,
+        0.4
+      ]
+    },
+    {
+      "name": "lamp",
+      "type": "POINT",
+      "location": [
+        1.5,
+        1.45,
+        1.0
+      ],
+      "energy": 15,
+      "size": 0.12
+    }
+  ],
+  "camera": {
+    "location": [
+      -1.6,
+      -0.6,
+      1.65
+    ],
+    "look_at": [
+      0.6,
+      0.8,
+      0.6
+    ],
+    "lens_mm": 24
+  },
+  "world": {
+    "color": [
+      0.6,
+      0.45,
+      0.32
+    ],
+    "strength": 0.4
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "a3_warmth.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "a3_warmth.blend",
+    "glb": "a3_warmth.glb",
+    "include_floor": false
+  }
+}

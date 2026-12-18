@@ -1,0 +1,294 @@
+{
+  "assets": [
+    {
+      "name": "raft",
+      "glb": "models/raft.glb",
+      "target_height_m": 1.8,
+      "location": [
+        -500,
+        -28,
+        0.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        90
+      ],
+      "ground": true
+    },
+    {
+      "name": "oar-bow-left",
+      "glb": "models/oar.glb",
+      "target_height_m": 2.4,
+      "location": [
+        -498.5,
+        -26.8,
+        0.9
+      ],
+      "rotation_deg": [
+        0,
+        90,
+        0
+      ],
+      "ground": false
+    },
+    {
+      "name": "oar-bow-right",
+      "glb": "models/oar.glb",
+      "target_height_m": 2.4,
+      "location": [
+        -498.5,
+        -29.2,
+        0.9
+      ],
+      "rotation_deg": [
+        0,
+        90,
+        0
+      ],
+      "ground": false
+    },
+    {
+      "name": "oar-stern-left",
+      "glb": "models/oar.glb",
+      "target_height_m": 2.4,
+      "location": [
+        -501.8,
+        -26.8,
+        0.9
+      ],
+      "rotation_deg": [
+        0,
+        90,
+        0
+      ],
+      "ground": false
+    },
+    {
+      "name": "oar-stern-right",
+      "glb": "models/oar.glb",
+      "target_height_m": 2.4,
+      "location": [
+        -501.8,
+        -29.2,
+        0.9
+      ],
+      "rotation_deg": [
+        0,
+        90,
+        0
+      ],
+      "ground": false
+    },
+    {
+      "name": "boulder-1",
+      "glb": "models/river-boulder.glb",
+      "target_height_m": 1.6,
+      "location": [
+        -520,
+        -38,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "boulder-2",
+      "glb": "models/river-boulder.glb",
+      "target_height_m": 1.6,
+      "location": [
+        -455,
+        -40,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        47
+      ],
+      "ground": true
+    },
+    {
+      "name": "boulder-3",
+      "glb": "models/river-boulder.glb",
+      "target_height_m": 1.6,
+      "location": [
+        -480,
+        -30,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        94
+      ],
+      "ground": true
+    },
+    {
+      "name": "boulder-4",
+      "glb": "models/river-boulder.glb",
+      "target_height_m": 1.6,
+      "location": [
+        -300,
+        25,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        141
+      ],
+      "ground": true
+    },
+    {
+      "name": "boulder-5",
+      "glb": "models/river-boulder.glb",
+      "target_height_m": 1.6,
+      "location": [
+        -60,
+        -26,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        188
+      ],
+      "ground": true
+    },
+    {
+      "name": "boulder-6",
+      "glb": "models/river-boulder.glb",
+      "target_height_m": 1.6,
+      "location": [
+        150,
+        10,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        235
+      ],
+      "ground": true
+    },
+    {
+      "name": "boulder-7",
+      "glb": "models/river-boulder.glb",
+      "target_height_m": 1.6,
+      "location": [
+        420,
+        -24,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        282
+      ],
+      "ground": true
+    },
+    {
+      "name": "boulder-8",
+      "glb": "models/river-boulder.glb",
+      "target_height_m": 1.6,
+      "location": [
+        560,
+        30,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        329
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "canyon-sky",
+      "type": "SUN",
+      "location": [
+        -500,
+        0,
+        55
+      ],
+      "energy": 3,
+      "size": 1,
+      "rotation_deg": [
+        35,
+        0,
+        60
+      ]
+    },
+    {
+      "name": "water-glow",
+      "type": "AREA",
+      "location": [
+        -500,
+        0,
+        -0.4
+      ],
+      "energy": 60000,
+      "size": 120,
+      "look_at": [
+        -500,
+        0,
+        30
+      ]
+    },
+    {
+      "name": "pool-glow",
+      "type": "POINT",
+      "location": [
+        -470,
+        -36,
+        0.5
+      ],
+      "energy": 4000,
+      "size": 4
+    }
+  ],
+  "camera": {
+    "location": [
+      -524.4,
+      -50.0,
+      4.0
+    ],
+    "look_at": [
+      -500,
+      -28,
+      1
+    ],
+    "lens_mm": 28
+  },
+  "world": {
+    "color": [
+      0.35,
+      0.06,
+      0.06
+    ],
+    "strength": 0.6
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_river.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_river.blend",
+    "glb": "s3_river.glb",
+    "include_floor": false
+  }
+}

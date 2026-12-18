@@ -1,0 +1,516 @@
+{
+  "game": "man-eater",
+  "location": "laundry",
+  "scene": "d5_duty_laundry",
+  "materials": {
+    "concrete": {
+      "color": [
+        0.45,
+        0.45,
+        0.44
+      ],
+      "roughness": 0.95
+    },
+    "frosted-glass": {
+      "color": [
+        0.86,
+        0.88,
+        0.86
+      ],
+      "roughness": 0.3,
+      "emission": 0.8
+    },
+    "ink": {
+      "color": [
+        0.106,
+        0.114,
+        0.122
+      ],
+      "roughness": 0.9
+    },
+    "light-panel": {
+      "color": [
+        0.95,
+        0.97,
+        1.0
+      ],
+      "roughness": 0.2,
+      "emission": 3.0
+    },
+    "pale-wood": {
+      "color": [
+        0.55,
+        0.42,
+        0.28
+      ],
+      "roughness": 0.8
+    },
+    "steel": {
+      "color": [
+        0.541,
+        0.561,
+        0.576
+      ],
+      "roughness": 0.55,
+      "metallic": 0.8
+    },
+    "wall-cream": {
+      "color": [
+        0.851,
+        0.824,
+        0.749
+      ],
+      "roughness": 0.9
+    },
+    "wall-green": {
+      "color": [
+        0.369,
+        0.451,
+        0.388
+      ],
+      "roughness": 0.9
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        8,
+        6,
+        0.1
+      ],
+      "location": [
+        0,
+        0,
+        -0.05
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        8,
+        6,
+        0.1
+      ],
+      "location": [
+        0,
+        0,
+        4.62
+      ],
+      "material": "wall-cream"
+    },
+    {
+      "id": "skylight",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        1.6,
+        4.0,
+        0.05
+      ],
+      "location": [
+        -0.4,
+        0.4,
+        4.55
+      ],
+      "material": "light-panel",
+      "collide": false
+    },
+    {
+      "id": "wall-north-lower",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        8,
+        0.15,
+        1.3
+      ],
+      "location": [
+        0.0,
+        3.075,
+        0.65
+      ],
+      "material": "wall-green"
+    },
+    {
+      "id": "wall-north-upper",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        8,
+        0.15,
+        3.27
+      ],
+      "location": [
+        0.0,
+        3.075,
+        2.935
+      ],
+      "material": "wall-cream"
+    },
+    {
+      "id": "wall-south-left",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        5.45,
+        0.15,
+        4.57
+      ],
+      "location": [
+        -1.275,
+        -3.075,
+        2.285
+      ],
+      "material": "wall-green"
+    },
+    {
+      "id": "wall-south-right",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1.45,
+        0.15,
+        4.57
+      ],
+      "location": [
+        3.275,
+        -3.075,
+        2.285
+      ],
+      "material": "wall-green"
+    },
+    {
+      "id": "wall-south-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1.1,
+        0.15,
+        0.37
+      ],
+      "location": [
+        2.0,
+        -3.075,
+        4.385
+      ],
+      "material": "wall-cream"
+    },
+    {
+      "id": "wall-west-lower",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        6,
+        1.3
+      ],
+      "location": [
+        -4.075,
+        0.0,
+        0.65
+      ],
+      "material": "wall-green"
+    },
+    {
+      "id": "wall-west-upper",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        6,
+        3.27
+      ],
+      "location": [
+        -4.075,
+        0.0,
+        2.935
+      ],
+      "material": "wall-cream"
+    },
+    {
+      "id": "wall-east-lower",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        6,
+        1.3
+      ],
+      "location": [
+        4.075,
+        0.0,
+        0.65
+      ],
+      "material": "wall-green"
+    },
+    {
+      "id": "wall-east-upper",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        6,
+        3.27
+      ],
+      "location": [
+        4.075,
+        0.0,
+        2.935
+      ],
+      "material": "wall-cream"
+    },
+    {
+      "id": "hatch-1",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        1.4,
+        0.05,
+        1.0
+      ],
+      "location": [
+        -1.8,
+        3.0,
+        1.8
+      ],
+      "material": "ink",
+      "collide": false
+    },
+    {
+      "id": "hatch-2",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        1.4,
+        0.05,
+        1.0
+      ],
+      "location": [
+        0.2,
+        3.0,
+        1.8
+      ],
+      "material": "ink",
+      "collide": false
+    },
+    {
+      "id": "drum-window",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        0.05,
+        5.0,
+        1.4
+      ],
+      "location": [
+        4.0,
+        0,
+        2.2
+      ],
+      "material": "frosted-glass",
+      "collide": false
+    },
+    {
+      "id": "steam-press",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        1.0,
+        0.8,
+        1.1
+      ],
+      "location": [
+        1.6,
+        2.4,
+        0.55
+      ],
+      "material": "steel"
+    },
+    {
+      "id": "folding-table",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.9,
+        2.2,
+        0.75
+      ],
+      "location": [
+        -0.4,
+        0.4,
+        0.375
+      ],
+      "material": "pale-wood"
+    },
+    {
+      "id": "side-table",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        1.6,
+        0.8,
+        0.8
+      ],
+      "location": [
+        3.0,
+        -2.4,
+        0.4
+      ],
+      "material": "pale-wood"
+    },
+    {
+      "id": "rail",
+      "shape": "cylinder",
+      "role": "trim",
+      "size_m": [
+        0.04,
+        0.04,
+        2.8
+      ],
+      "location": [
+        -3.7,
+        -0.2,
+        1.95
+      ],
+      "material": "steel",
+      "rotation_deg": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "basket-1",
+      "shape": "cylinder",
+      "role": "trim",
+      "size_m": [
+        0.5,
+        0.5,
+        0.35
+      ],
+      "location": [
+        -3.6,
+        -2.2,
+        0.175
+      ],
+      "material": "pale-wood"
+    },
+    {
+      "id": "basket-2",
+      "shape": "cylinder",
+      "role": "trim",
+      "size_m": [
+        0.5,
+        0.5,
+        0.35
+      ],
+      "location": [
+        2.2,
+        2.4,
+        0.175
+      ],
+      "material": "pale-wood"
+    },
+    {
+      "id": "drum-1",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        0.95,
+        0.95,
+        1.2
+      ],
+      "location": [
+        3.35,
+        -1.95,
+        0.6
+      ],
+      "material": "wall-cream"
+    },
+    {
+      "id": "drum-2",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        0.95,
+        0.95,
+        1.2
+      ],
+      "location": [
+        3.35,
+        -0.65,
+        0.6
+      ],
+      "material": "wall-cream"
+    },
+    {
+      "id": "drum-3",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        0.95,
+        0.95,
+        1.2
+      ],
+      "location": [
+        3.35,
+        0.65,
+        0.6
+      ],
+      "material": "wall-cream"
+    },
+    {
+      "id": "drum-4",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        0.95,
+        0.95,
+        1.2
+      ],
+      "location": [
+        3.35,
+        1.95,
+        0.6
+      ],
+      "material": "wall-cream"
+    }
+  ],
+  "light_colors": {
+    "skylight": [
+      0.92,
+      1.0,
+      0.9
+    ],
+    "steam-drums": [
+      0.9,
+      0.95,
+      0.95
+    ]
+  },
+  "player_start": {
+    "location": [
+      2.0,
+      -2.4,
+      0.0
+    ],
+    "facing_deg": 45
+  },
+  "interactions": [
+    {
+      "prop": "uniform-2",
+      "verb": "Check the seams"
+    },
+    {
+      "prop": "uniform-fisk",
+      "verb": "Read the name tape",
+      "leads_to": "d5_tray"
+    }
+  ]
+}

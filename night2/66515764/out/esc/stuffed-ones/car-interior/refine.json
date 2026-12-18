@@ -1,0 +1,193 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "stuffed-ones",
+ "scene": "stuffed-ones/car-interior",
+ "tag": "car_interior",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/stuffed-ones/car-interior/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 11:27:45",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 20.0,
+  "measure_after": 0.0,
+  "pack": 0.0,
+  "save": 0.0,
+  "total": 20.2
+ },
+ "tris_before": {
+  "objects": 20,
+  "tris": 240,
+  "tris_with_instances": 240
+ },
+ "script": "/workspace/job/refine/esc/stuffed_ones/refine_stuffed_ones.py",
+ "refine": {
+  "fits": {
+   "bag": {
+    "model_dims_m": [
+     0.6,
+     0.356,
+     0.459
+    ],
+    "box_m": [
+     0.6,
+     0.3,
+     0.3
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.8195,
+    "worst_side_ratio": 1.25
+   }
+  },
+  "changed": [
+   "door-left-lower -> bevelled solid, metal",
+   "door-right-lower -> bevelled solid, metal",
+   "floor -> floor as a dressed solid, fabric",
+   "roof -> ceiling body, fabric",
+   "pillar-left -> bevelled solid, fabric",
+   "pillar-right -> bevelled solid, fabric",
+   "dashboard -> bevelled solid, metal",
+   "front-seat-left -> bevelled solid, fabric",
+   "front-seat-right -> bevelled solid, fabric",
+   "front-back-left -> bevelled solid, fabric",
+   "front-back-right -> bevelled solid, fabric",
+   "console -> bevelled solid, metal",
+   "rear-bench -> bevelled solid, fabric",
+   "rear-back -> bevelled solid, fabric",
+   "mirror -> bevelled solid, metal",
+   "prop bag -> model jamies-bag",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 2 of 2 things the story leaves behind built and seated",
+   "story: black flecks lifted in 2 baked textures: Material_0 (metal flecks 0.7%), Material_0 (normal map 0.7% steep: strength 1.0 -> 0.3)",
+   "story cameras: 2 placed from 5 beats"
+  ],
+  "kept": [
+   "window-left: kept as built (emissive glass)",
+   "window-right: kept as built (emissive glass)",
+   "windshield: kept as built (emissive glass)",
+   "rear-window: kept as built (emissive glass)",
+   "ridgeway-road: sky backdrop, as built",
+   "pines-left: sky backdrop, as built",
+   "pines-right: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -0.0,
+     -0.332,
+     0.85
+    ],
+    "look_at": [
+     0.0,
+     0.175,
+     0.48
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "a1_car",
+    "why": "the whole room from its far corner",
+    "openness": -7.3
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -0.0,
+     -0.359,
+     0.64
+    ],
+    "look_at": [
+     0.0,
+     0.35,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "a1_car",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": -9.32
+   },
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_03_dutch"
+  ],
+  "lights": [
+   {
+    "scene": "a1_car",
+    "key": "sun-through-pines",
+    "type": "SUN",
+    "energy": 4.0,
+    "world_strength": 0.7,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "prop 'bag' moved +0.100 m to stand on what is under it",
+   "exposure: every scene +1.5 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "camera RF_Cam_Detail: no clear place found for it",
+   "still blockout primitives: window-left, window-right, windshield, rear-window",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 1 (establishing, place) not placed: mostly sky x16, straight up or down x16",
+   "storycam: shot 2 (entrance, arrival) not placed: below eye height x7, subject blocked x2",
+   "storycam: shot 4 (ots, road) not placed: subject blocked x84, outside the set x47, mostly sky x33",
+   "storycam: shot 6 (reflection, mirror) not placed: no candidates",
+   "storycam: shot 7 (high, mirror) not placed: outside the set x64",
+   "story: camera RF_Cam_Story_02_insert dropped (inside a closed mesh)",
+   "story contact: postcard seated on prop:bag (slid attempt 7); STILL CROSSES RF_car_interior_Prop_bag_jamies-bag; uneven support (80 mm) (sunk 0.0 mm, gap 0.0 mm)",
+   "contact audit: RF_car_interior_PropFit_bag sunk 0.0 mm, gap 0.0 mm crosses RF_car_interior_Solid_front-back-right, RF_car_interior_Story_postcard"
+  ]
+ },
+ "added_objects": 25,
+ "cameras": {
+  "kept": [
+   "a1_car"
+  ],
+  "added": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_03_dutch",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 23,
+  "tris": 82640,
+  "tris_with_instances": 82640
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 6205803,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "stuffed-ones/jamies-bag",
+   "section": "esc_comfy",
+   "file": "jamies-bag.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 28 objects, 240 triangles, 1 cameras",
+  "0s esc stuffed-ones/car-interior: interior, 22 pieces, 1 props, 1 scenes, tier 3",
+  "1s prop RF_car_interior_Prop_bag: 1 objects from jamies-bag.glb",
+  "1s props: 1 swapped, 0 without a usable model",
+  "19s interface: found 0 devices: ",
+  "19s storycam: plan: 14 shots (2 cameras kept: RF_Cam_Entrance, RF_Cam_Wide)",
+  "19s storycam: set 2.1 x 2.8 x 1.8 m, exterior, floor -0.00; 2 doors, 1 entries, 2 lights, 4 lamps, 0 mirrors",
+  "20s storycam: placed 3 of 14 shots (26924 rays)",
+  "20s saved refined.blend: 240 -> 82640 triangles, 25 objects added"
+ ]
+}

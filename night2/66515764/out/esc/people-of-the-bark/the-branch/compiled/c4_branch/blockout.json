@@ -1,0 +1,296 @@
+{
+  "game": "people-of-the-bark",
+  "location": "the-branch",
+  "scene": "c4_branch",
+  "materials": {
+    "bark-umber": {
+      "color": [
+        0.353,
+        0.243,
+        0.169
+      ],
+      "roughness": 0.95
+    },
+    "bark-grey": {
+      "color": [
+        0.431,
+        0.388,
+        0.341
+      ],
+      "roughness": 0.95
+    },
+    "crack-dark": {
+      "color": [
+        0.141,
+        0.094,
+        0.059
+      ],
+      "roughness": 1.0
+    },
+    "lichen-sage": {
+      "color": [
+        0.612,
+        0.686,
+        0.533
+      ],
+      "roughness": 1.0
+    },
+    "lichen-lime": {
+      "color": [
+        0.71,
+        0.784,
+        0.29
+      ],
+      "roughness": 1.0
+    },
+    "sky": {
+      "color": [
+        0.612,
+        0.769,
+        0.925
+      ],
+      "roughness": 1.0
+    },
+    "copper-leaves": {
+      "color": [
+        0.69,
+        0.325,
+        0.165
+      ],
+      "roughness": 1.0
+    }
+  },
+  "pieces": [
+    {
+      "id": "trunk-face",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        0.01,
+        0.06,
+        0.06
+      ],
+      "location": [
+        -0.175,
+        0,
+        0.03
+      ],
+      "material": "bark-grey"
+    },
+    {
+      "id": "branch",
+      "shape": "cylinder",
+      "role": "terrain",
+      "size_m": [
+        0.022,
+        0.022,
+        0.33
+      ],
+      "location": [
+        -0.005,
+        0,
+        0.025
+      ],
+      "material": "bark-grey",
+      "rotation_deg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "listening-knot",
+      "shape": "sphere",
+      "role": "structure",
+      "size_m": [
+        0.04,
+        0.034,
+        0.03
+      ],
+      "location": [
+        0.13,
+        0,
+        0.035
+      ],
+      "material": "bark-umber"
+    },
+    {
+      "id": "lichen-1",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.012,
+        0.008,
+        0.0008
+      ],
+      "location": [
+        -0.13,
+        -0.002,
+        0.0363
+      ],
+      "material": "lichen-lime",
+      "collide": false
+    },
+    {
+      "id": "lichen-2",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.02,
+        0.008,
+        0.0008
+      ],
+      "location": [
+        -0.04,
+        -0.003,
+        0.0363
+      ],
+      "material": "lichen-lime",
+      "collide": false
+    },
+    {
+      "id": "lichen-3",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.01,
+        0.008,
+        0.0008
+      ],
+      "location": [
+        0.06,
+        0.002,
+        0.0363
+      ],
+      "material": "lichen-sage",
+      "collide": false
+    },
+    {
+      "id": "sway-hole-1",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        0.003,
+        0.001,
+        0.003
+      ],
+      "location": [
+        -0.1,
+        -0.011,
+        0.022
+      ],
+      "material": "crack-dark",
+      "collide": false
+    },
+    {
+      "id": "sway-hole-2",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        0.003,
+        0.001,
+        0.003
+      ],
+      "location": [
+        0.02,
+        -0.011,
+        0.02
+      ],
+      "material": "crack-dark",
+      "collide": false
+    },
+    {
+      "id": "sky-backdrop",
+      "shape": "box",
+      "role": "sky",
+      "size_m": [
+        3.0,
+        0.01,
+        2.0
+      ],
+      "location": [
+        0,
+        1.5,
+        0.5
+      ],
+      "material": "sky",
+      "collide": false
+    },
+    {
+      "id": "autumn-crown",
+      "shape": "sphere",
+      "role": "sky",
+      "size_m": [
+        0.6,
+        0.4,
+        0.5
+      ],
+      "location": [
+        0.5,
+        1.0,
+        0.4
+      ],
+      "material": "copper-leaves",
+      "collide": false
+    }
+  ],
+  "light_colors": {
+    "open-sky-sun": [
+      1.0,
+      0.97,
+      0.9
+    ],
+    "sky-fill": [
+      0.75,
+      0.85,
+      1.0
+    ]
+  },
+  "player_start": {
+    "location": [
+      -0.16,
+      0,
+      0.036
+    ],
+    "facing_deg": -90
+  },
+  "interactions": [
+    {
+      "prop": "silk-1",
+      "verb": "Tie silk at the sway point"
+    },
+    {
+      "prop": "silk-2",
+      "verb": "Tie silk at the sway point"
+    },
+    {
+      "prop": "silk-3",
+      "verb": "Tie silk at the sway point"
+    },
+    {
+      "prop": "silk-4",
+      "verb": "Tie silk at the sway point"
+    },
+    {
+      "prop": "silk-5",
+      "verb": "Tie silk at the sway point"
+    },
+    {
+      "prop": "hollow-1",
+      "verb": "Hide in the hollow"
+    },
+    {
+      "prop": "hollow-2",
+      "verb": "Hide in the hollow"
+    },
+    {
+      "prop": "hollow-3",
+      "verb": "Hide in the hollow"
+    },
+    {
+      "prop": "hollow-knot",
+      "verb": "Shelter at the Listening Knot and hear the song",
+      "leads_to": "c4_omen_song"
+    }
+  ]
+}

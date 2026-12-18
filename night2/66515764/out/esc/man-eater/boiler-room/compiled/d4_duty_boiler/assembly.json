@@ -1,0 +1,209 @@
+{
+  "assets": [
+    {
+      "name": "boiler-a",
+      "glb": "models/boiler.glb",
+      "target_height_m": 2.8,
+      "location": [
+        -2.6,
+        2.1,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "boiler-b",
+      "glb": "models/boiler.glb",
+      "target_height_m": 2.8,
+      "location": [
+        2.0,
+        2.2,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -8
+      ],
+      "ground": true
+    },
+    {
+      "name": "drain-1",
+      "glb": "models/floor-drain.glb",
+      "target_height_m": 0.08,
+      "location": [
+        -2.2,
+        -0.6,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "drain-2",
+      "glb": "models/floor-drain.glb",
+      "target_height_m": 0.08,
+      "location": [
+        1.8,
+        -0.2,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "drain-3",
+      "glb": "models/floor-drain.glb",
+      "target_height_m": 0.08,
+      "location": [
+        4.3,
+        -2.2,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "drain-4",
+      "glb": "models/floor-drain.glb",
+      "target_height_m": 0.08,
+      "location": [
+        -0.4,
+        -3.0,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "drain-5",
+      "glb": "models/floor-drain.glb",
+      "target_height_m": 0.08,
+      "location": [
+        -4.6,
+        -2.0,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "firebox-a",
+      "type": "POINT",
+      "location": [
+        -2.6,
+        0.2,
+        1.4
+      ],
+      "energy": 140,
+      "size": 0.3
+    },
+    {
+      "name": "firebox-b",
+      "type": "POINT",
+      "location": [
+        2.0,
+        0.3,
+        1.4
+      ],
+      "energy": 140,
+      "size": 0.3
+    },
+    {
+      "name": "ember-wall",
+      "type": "AREA",
+      "location": [
+        5.6,
+        0,
+        2.5
+      ],
+      "energy": 80,
+      "size": 3,
+      "look_at": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "drain-cold",
+      "type": "AREA",
+      "location": [
+        0,
+        -1.5,
+        4.6
+      ],
+      "energy": 60,
+      "size": 6,
+      "look_at": [
+        0,
+        -1.5,
+        0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      0,
+      -3.4,
+      1.95
+    ],
+    "look_at": [
+      0,
+      1.5,
+      0.8
+    ],
+    "lens_mm": 24
+  },
+  "world": {
+    "color": [
+      0.04,
+      0.05,
+      0.07
+    ],
+    "strength": 0.2
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "d4_duty_boiler.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "d4_duty_boiler.blend",
+    "glb": "d4_duty_boiler.glb",
+    "include_floor": false
+  }
+}

@@ -1,0 +1,57 @@
+{
+ "scene": "stuffed-ones/car-interior",
+ "beats": 4,
+ "cameras": [
+  "RF_Cam_Story_01_insert",
+  "RF_Cam_Story_03_dutch"
+ ],
+ "camera_checks": {
+  "RF_Cam_Story_02_insert": "dropped: inside a closed mesh"
+ },
+ "leave": [
+  {
+   "id": "roadmap",
+   "make": "note",
+   "how": "seated on piece:rear-bench (slid no)",
+   "sunk_mm": 0.0,
+   "gap_mm": 0.4
+  },
+  {
+   "id": "postcard",
+   "make": "card",
+   "how": "seated on prop:bag (slid attempt 7); STILL CROSSES RF_car_interior_Prop_bag_jamies-bag; uneven support (80 mm)",
+   "sunk_mm": 0.0,
+   "gap_mm": 0.0
+  }
+ ],
+ "fixed": [],
+ "models": [
+  {
+   "obj": "RF_car_interior_PropFit_bag",
+   "sunk_mm": 0.0,
+   "gap_mm": 0.0,
+   "crosses": [
+    "RF_car_interior_Solid_front-back-right",
+    "RF_car_interior_Story_postcard"
+   ],
+   "fixed": null,
+   "size_m": 0.49
+  }
+ ],
+ "bad": [
+  {
+   "obj": "RF_car_interior_PropFit_bag",
+   "sunk_mm": 0.0,
+   "gap_mm": 0.0,
+   "crosses": [
+    "RF_car_interior_Solid_front-back-right",
+    "RF_car_interior_Story_postcard"
+   ],
+   "fixed": null,
+   "size_m": 0.49
+  }
+ ],
+ "notes": [
+  "story: camera RF_Cam_Story_02_insert dropped (inside a closed mesh)"
+ ]
+}

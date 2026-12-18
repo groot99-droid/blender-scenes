@@ -1,0 +1,625 @@
+{
+  "game": "lira-calyx",
+  "location": "corporate-lab",
+  "scene": "b2-lab",
+  "materials": {
+    "floor-white": {
+      "color": [
+        0.902,
+        0.929,
+        0.949
+      ],
+      "roughness": 0.4
+    },
+    "wall-white": {
+      "color": [
+        0.941,
+        0.949,
+        0.957
+      ],
+      "roughness": 0.6
+    },
+    "matte-black": {
+      "color": [
+        0.043,
+        0.043,
+        0.047
+      ],
+      "roughness": 0.9
+    },
+    "glass": {
+      "color": [
+        0.784,
+        0.847,
+        0.847
+      ],
+      "roughness": 0.05
+    },
+    "ceiling-panel": {
+      "color": [
+        0.91,
+        0.941,
+        1.0
+      ],
+      "roughness": 0.3,
+      "emission": 2.0
+    },
+    "steel": {
+      "color": [
+        0.502,
+        0.533,
+        0.565
+      ],
+      "roughness": 0.4,
+      "metallic": 0.8
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        40,
+        25,
+        0.2
+      ],
+      "location": [
+        0,
+        0,
+        -0.1
+      ],
+      "material": "floor-white"
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        40,
+        25,
+        0.2
+      ],
+      "location": [
+        0,
+        0,
+        8.1
+      ],
+      "material": "wall-white"
+    },
+    {
+      "id": "wall-north",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        40,
+        0.3,
+        8
+      ],
+      "location": [
+        0,
+        12.65,
+        4
+      ],
+      "material": "wall-white"
+    },
+    {
+      "id": "wall-south",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        40,
+        0.3,
+        8
+      ],
+      "location": [
+        0,
+        -12.65,
+        4
+      ],
+      "material": "matte-black"
+    },
+    {
+      "id": "wall-west-s",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        5.8,
+        8
+      ],
+      "location": [
+        -20.15,
+        -9.6,
+        4
+      ],
+      "material": "matte-black"
+    },
+    {
+      "id": "wall-west-n",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        17.8,
+        8
+      ],
+      "location": [
+        -20.15,
+        3.6,
+        4
+      ],
+      "material": "matte-black"
+    },
+    {
+      "id": "wall-west-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        1.4,
+        5.6
+      ],
+      "location": [
+        -20.15,
+        -6,
+        5.2
+      ],
+      "material": "matte-black"
+    },
+    {
+      "id": "wall-east-s",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        3.8,
+        8
+      ],
+      "location": [
+        20.15,
+        -10.6,
+        4
+      ],
+      "material": "wall-white"
+    },
+    {
+      "id": "wall-east-n",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        19.8,
+        8
+      ],
+      "location": [
+        20.15,
+        2.6,
+        4
+      ],
+      "material": "wall-white"
+    },
+    {
+      "id": "wall-east-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        1.4,
+        5.6
+      ],
+      "location": [
+        20.15,
+        -8,
+        5.2
+      ],
+      "material": "wall-white"
+    },
+    {
+      "id": "mezzanine",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        40,
+        9,
+        0.3
+      ],
+      "location": [
+        0,
+        8,
+        4.0
+      ],
+      "material": "matte-black"
+    },
+    {
+      "id": "mezzanine-glass",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        33,
+        0.1,
+        2.4
+      ],
+      "location": [
+        3.5,
+        3.55,
+        5.35
+      ],
+      "material": "glass"
+    },
+    {
+      "id": "lower-back-w",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        16,
+        0.2,
+        3.85
+      ],
+      "location": [
+        -12,
+        3.5,
+        1.925
+      ],
+      "material": "wall-white"
+    },
+    {
+      "id": "lower-back-e",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        20,
+        0.2,
+        3.85
+      ],
+      "location": [
+        10,
+        3.5,
+        1.925
+      ],
+      "material": "wall-white"
+    },
+    {
+      "id": "lower-back-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        4,
+        0.2,
+        1.45
+      ],
+      "location": [
+        -2,
+        3.5,
+        3.125
+      ],
+      "material": "wall-white"
+    },
+    {
+      "id": "upper-partition-1",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        9,
+        3.7
+      ],
+      "location": [
+        -8,
+        8,
+        6.0
+      ],
+      "material": "glass"
+    },
+    {
+      "id": "upper-partition-2",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        9,
+        3.7
+      ],
+      "location": [
+        2,
+        8,
+        6.0
+      ],
+      "material": "glass"
+    },
+    {
+      "id": "upper-partition-3",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        9,
+        3.7
+      ],
+      "location": [
+        12,
+        8,
+        6.0
+      ],
+      "material": "glass"
+    },
+    {
+      "id": "lower-partition-1",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        9,
+        3.85
+      ],
+      "location": [
+        -6,
+        8,
+        1.925
+      ],
+      "material": "wall-white"
+    },
+    {
+      "id": "lower-partition-2",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        9,
+        3.85
+      ],
+      "location": [
+        8,
+        8,
+        1.925
+      ],
+      "material": "wall-white"
+    },
+    {
+      "id": "stair-1",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        1.4,
+        1.06,
+        0.5
+      ],
+      "location": [
+        -16,
+        -4.5,
+        0.25
+      ],
+      "material": "matte-black"
+    },
+    {
+      "id": "stair-2",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        1.4,
+        1.06,
+        1.0
+      ],
+      "location": [
+        -16,
+        -3.438,
+        0.5
+      ],
+      "material": "matte-black"
+    },
+    {
+      "id": "stair-3",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        1.4,
+        1.06,
+        1.5
+      ],
+      "location": [
+        -16,
+        -2.375,
+        0.75
+      ],
+      "material": "matte-black"
+    },
+    {
+      "id": "stair-4",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        1.4,
+        1.06,
+        2.0
+      ],
+      "location": [
+        -16,
+        -1.312,
+        1.0
+      ],
+      "material": "matte-black"
+    },
+    {
+      "id": "stair-5",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        1.4,
+        1.06,
+        2.5
+      ],
+      "location": [
+        -16,
+        -0.25,
+        1.25
+      ],
+      "material": "matte-black"
+    },
+    {
+      "id": "stair-6",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        1.4,
+        1.06,
+        3.0
+      ],
+      "location": [
+        -16,
+        0.812,
+        1.5
+      ],
+      "material": "matte-black"
+    },
+    {
+      "id": "stair-7",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        1.4,
+        1.06,
+        3.5
+      ],
+      "location": [
+        -16,
+        1.875,
+        1.75
+      ],
+      "material": "matte-black"
+    },
+    {
+      "id": "stair-8",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        1.4,
+        1.06,
+        4.0
+      ],
+      "location": [
+        -16,
+        2.938,
+        2.0
+      ],
+      "material": "matte-black"
+    },
+    {
+      "id": "light-panel-1",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        6,
+        2,
+        0.05
+      ],
+      "location": [
+        -10,
+        -4,
+        7.97
+      ],
+      "material": "ceiling-panel",
+      "collide": false
+    },
+    {
+      "id": "light-panel-2",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        6,
+        2,
+        0.05
+      ],
+      "location": [
+        0,
+        -4,
+        7.97
+      ],
+      "material": "ceiling-panel",
+      "collide": false
+    },
+    {
+      "id": "light-panel-3",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        6,
+        2,
+        0.05
+      ],
+      "location": [
+        10,
+        -4,
+        7.97
+      ],
+      "material": "ceiling-panel",
+      "collide": false
+    }
+  ],
+  "light_colors": {
+    "ceiling-1": [
+      0.91,
+      0.941,
+      1.0
+    ],
+    "ceiling-2": [
+      0.91,
+      0.941,
+      1.0
+    ],
+    "ceiling-3": [
+      0.91,
+      0.941,
+      1.0
+    ],
+    "guard-lamp-1": [
+      1.0,
+      0.941,
+      0.816
+    ],
+    "guard-lamp-2": [
+      1.0,
+      0.941,
+      0.816
+    ],
+    "console-red": [
+      1.0,
+      0.188,
+      0.188
+    ]
+  },
+  "player_start": {
+    "location": [
+      -18.5,
+      -6,
+      0
+    ],
+    "facing_deg": 270
+  },
+  "interactions": [
+    {
+      "prop": "logs-1",
+      "verb": "Take the logs"
+    },
+    {
+      "prop": "logs-2",
+      "verb": "Take the logs"
+    },
+    {
+      "prop": "logs-3",
+      "verb": "Take the logs"
+    },
+    {
+      "prop": "logs-4",
+      "verb": "Read the manifest"
+    },
+    {
+      "prop": "rig-1",
+      "verb": "Watch the culture"
+    },
+    {
+      "prop": "console",
+      "verb": "Reach behind the console",
+      "leads_to": "b2-lens-2"
+    }
+  ]
+}

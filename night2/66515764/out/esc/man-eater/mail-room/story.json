@@ -1,0 +1,179 @@
+{
+ "scene": "man-eater/mail-room",
+ "beats": 5,
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_low",
+  "RF_Cam_Story_06_insert",
+  "RF_Cam_Story_07_high"
+ ],
+ "camera_checks": {},
+ "leave": [
+  {
+   "id": "hold-new",
+   "make": "decal",
+   "how": "on RF_mail_room_Prop_sack-counter-a_mail-sack.005 (4 of 9 points within 6 mm, 0.0 mm relief cleared)"
+  },
+  {
+   "id": "hold-full",
+   "make": "decal",
+   "how": "on RF_mail_room_Prop_sack-counter-a_mail-sack.002 (1 of 9 points within 6 mm, 16.2 mm relief cleared)"
+  },
+  {
+   "id": "duarte-letter",
+   "make": "note",
+   "how": "seated on prop:sack-hold-new (slid attempt 17); uneven support (46 mm)",
+   "sunk_mm": 0.0,
+   "gap_mm": 5.5
+  },
+  {
+   "id": "spilled",
+   "make": "bundle",
+   "how": "seated at (slid no); uneven support (100 mm)",
+   "sunk_mm": 0.0,
+   "gap_mm": 0.4
+  },
+  {
+   "id": "spilled-2",
+   "make": "bundle",
+   "how": "seated at (slid no); uneven support (100 mm)",
+   "sunk_mm": 0.0,
+   "gap_mm": 0.4
+  }
+ ],
+ "fixed": [
+  {
+   "obj": "RF_mail_room_PropFit_sack-counter-b",
+   "sunk_mm": 0.0,
+   "gap_mm": 0.4,
+   "crosses": [
+    "RF_mail_room_Model_counter_sorting-counter",
+    "RF_mail_room_Prop_sack-counter-a_mail-sack"
+   ],
+   "fixed": "set down 90 mm",
+   "size_m": 0.9
+  },
+  {
+   "obj": "RF_mail_room_PropFit_sack-pile",
+   "sunk_mm": 0.0,
+   "gap_mm": 1.0,
+   "crosses": [],
+   "fixed": "lifted 1 mm out of RF_mail_room_Solid_floor",
+   "size_m": 0.9
+  },
+  {
+   "obj": "RF_mail_room_PropFit_sack-shelf-1",
+   "sunk_mm": 0.0,
+   "gap_mm": 0.0,
+   "crosses": [],
+   "fixed": "slid 40 mm clear of RF_mail_room_Wall_y158_-200_n_Plaster, RF_mail_room_WallCore_wall-north-upper",
+   "size_m": 0.4
+  },
+  {
+   "obj": "RF_mail_room_PropFit_sack-shelf-2",
+   "sunk_mm": 0.0,
+   "gap_mm": 0.0,
+   "crosses": [],
+   "fixed": "slid 40 mm clear of RF_mail_room_Wall_y158_-200_n_Plaster, RF_mail_room_WallCore_wall-north-upper",
+   "size_m": 0.4
+  },
+  {
+   "obj": "RF_mail_room_PropFit_sack-west",
+   "sunk_mm": 0.0,
+   "gap_mm": 1.0,
+   "crosses": [],
+   "fixed": "lifted 1 mm out of RF_mail_room_Solid_floor",
+   "size_m": 0.9
+  }
+ ],
+ "models": [
+  {
+   "obj": "RF_mail_room_PropFit_sack-counter-a",
+   "sunk_mm": 0.0,
+   "gap_mm": 0.0,
+   "crosses": [
+    "RF_mail_room_Model_counter_sorting-counter",
+    "RF_mail_room_Prop_sack-counter-a_mail-sack.001"
+   ],
+   "fixed": null,
+   "size_m": 0.9
+  },
+  {
+   "obj": "RF_mail_room_PropFit_sack-counter-b",
+   "sunk_mm": 0.0,
+   "gap_mm": 0.4,
+   "crosses": [
+    "RF_mail_room_Model_counter_sorting-counter",
+    "RF_mail_room_Prop_sack-counter-a_mail-sack"
+   ],
+   "fixed": null,
+   "size_m": 0.9
+  },
+  {
+   "obj": "RF_mail_room_PropFit_sack-hold-full",
+   "sunk_mm": 0.0,
+   "gap_mm": 0.0,
+   "crosses": [
+    "RF_mail_room_Story_hold-full"
+   ],
+   "fixed": null,
+   "size_m": 0.9
+  },
+  {
+   "obj": "RF_mail_room_PropFit_sack-hold-new",
+   "sunk_mm": 0.0,
+   "gap_mm": 0.0,
+   "crosses": [
+    "RF_mail_room_Story_hold-new"
+   ],
+   "fixed": null,
+   "size_m": 1.23
+  },
+  {
+   "obj": "RF_mail_room_PropFit_sack-pile",
+   "sunk_mm": 0.0,
+   "gap_mm": 1.0,
+   "crosses": [],
+   "fixed": null,
+   "size_m": 0.9
+  },
+  {
+   "obj": "RF_mail_room_PropFit_sack-shelf-1",
+   "sunk_mm": 0.0,
+   "gap_mm": 0.0,
+   "crosses": [],
+   "fixed": null,
+   "size_m": 0.4
+  },
+  {
+   "obj": "RF_mail_room_PropFit_sack-shelf-2",
+   "sunk_mm": 0.0,
+   "gap_mm": 0.0,
+   "crosses": [],
+   "fixed": null,
+   "size_m": 0.4
+  },
+  {
+   "obj": "RF_mail_room_PropFit_sack-west",
+   "sunk_mm": 0.0,
+   "gap_mm": 1.0,
+   "crosses": [],
+   "fixed": null,
+   "size_m": 0.9
+  }
+ ],
+ "bad": [
+  {
+   "obj": "duarte-letter",
+   "sunk_mm": 0.0,
+   "gap_mm": 5.5,
+   "crosses": [],
+   "fixed": null,
+   "story": true
+  }
+ ],
+ "notes": []
+}

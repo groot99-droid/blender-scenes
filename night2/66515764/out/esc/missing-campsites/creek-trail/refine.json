@@ -1,0 +1,330 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "missing-campsites",
+ "scene": "missing-campsites/creek-trail",
+ "tag": "creek_trail",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/missing-campsites/creek-trail/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 10:46:19",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 59.3,
+  "measure_after": 0.2,
+  "pack": 0.0,
+  "save": 0.2,
+  "total": 59.8
+ },
+ "tris_before": {
+  "objects": 26,
+  "tris": 3180,
+  "tris_with_instances": 3180
+ },
+ "script": "/workspace/job/refine/esc/missing_campsites/refine_missing_campsites.py",
+ "refine": {
+  "fits": {
+   "tent-abel": {
+    "model_dims_m": [
+     2.2,
+     1.801,
+     1.226
+    ],
+    "box_m": [
+     1.862,
+     1.692,
+     1.1
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.8935,
+    "worst_side_ratio": 1.06
+   },
+   "hiking-pack": {
+    "model_dims_m": [
+     0.552,
+     0.566,
+     0.7
+    ],
+    "box_m": [
+     0.35,
+     0.3,
+     0.7
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.89
+   },
+   "notebook": {
+    "model_dims_m": [
+     0.997,
+     0.715,
+     0.21
+    ],
+    "box_m": [
+     0.15,
+     0.02,
+     0.21
+    ],
+    "fit_rotation_deg": [
+     90,
+     0,
+     0
+    ],
+    "scale": 0.2102,
+    "worst_side_ratio": 1.49
+   }
+  },
+  "changed": [
+   "ground -> part of the ground sheet (soil)",
+   "trail -> part of the ground sheet (soil)",
+   "creek-a -> water surface over a lowered bed",
+   "creek-b -> water surface over a lowered bed",
+   "creek-c -> water surface over a lowered bed",
+   "bank-north -> part of the ground sheet (gravel)",
+   "gravel-bar -> part of the ground sheet (gravel)",
+   "pine-1-trunk -> instanced pine",
+   "pine-1-crown -> instanced pine",
+   "pine-2-trunk -> instanced pine",
+   "pine-2-crown -> instanced pine",
+   "pine-3-trunk -> instanced pine",
+   "pine-3-crown -> instanced pine",
+   "pine-4-trunk -> instanced pine",
+   "pine-4-crown -> instanced pine",
+   "pine-5-trunk -> instanced pine",
+   "pine-5-crown -> instanced pine",
+   "pine-6-trunk -> instanced pine",
+   "pine-6-crown -> instanced pine",
+   "forest-north -> a stand of instanced pines",
+   "forest-south -> a stand of instanced pines",
+   "flat-rock -> broken boulder",
+   "rock-2 -> broken boulder",
+   "prop tent-abel -> model tent",
+   "prop hiking-pack -> model hiking-pack",
+   "prop notebook -> model notebook",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 2 of 2 things the story leaves behind built and seated",
+   "story: black flecks lifted in 7 baked textures: Material_0.001 (metal flecks 2.9%), Material_0.001 (normal map 1.9% steep: strength 1.0 -> 0.3), Material_0.002 (metal flecks 1.8%), Material_0.002 (normal map 0.7% steep: strength 1.0 -> 0.3), Material_0.002 (0.4% black), Material_0 (metal flecks 0.2%)",
+   "story cameras: 5 placed from 6 beats",
+   "contact fix: RF_creek_trail_PropFit_notebook set down 39 mm"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     106.844,
+     -2.778,
+     3.3
+    ],
+    "look_at": [
+     119.75,
+     -5.75,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "creek_trail",
+    "why": "the place from a little above head height",
+    "openness": 9.17
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     119.202,
+     -4.916,
+     1.175
+    ],
+    "look_at": [
+     121.5,
+     -5.0,
+     0.485
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "creek_trail",
+    "why": "close on 'hiking-pack' (1 interactions)",
+    "openness": 5.28
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -140.0,
+     4.5,
+     1.6
+    ],
+    "look_at": [
+     -100,
+     3,
+     1.4
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "creek_trail",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 8.81
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     113.164,
+     -1.611,
+     2.2
+    ],
+    "look_at": [
+     119.75,
+     -5.75,
+     0.6
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "creek_trail",
+    "why": "the largest group of props (2: tent-abel, hiking-pack)",
+    "openness": 8.72
+   },
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_02_reveal",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_high"
+  ],
+  "lights": [
+   {
+    "scene": "creek_trail",
+    "key": "canopy-fill",
+    "type": "AREA",
+    "energy": 6000,
+    "world_strength": 0.6,
+    "lights": 3,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "prop 'tent-abel' moved +0.025 m to stand on what is under it",
+   "prop 'hiking-pack' moved +0.025 m to stand on what is under it",
+   "prop 'notebook' moved -0.065 m to stand on what is under it",
+   "exposure: every scene +2.0 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 1 (establishing, place) not placed: against or inside geometry x7, foreground covers 51% of the frame x3, foreground covers 56% of the frame x2",
+   "storycam: shot 2 (entrance, arrival) not placed: foreground covers 47% of the frame x2, foreground covers 44% of the frame x1",
+   "storycam: shot 6 (leading, trail) not placed: no candidates",
+   "story contact: trail-log seated on prop:notebook (slid attempt 6) (sunk 0.0 mm, gap 29.6 mm)",
+   "story contact: stove-mug seated on piece:flat-rock (slid no); uneven support (88 mm) (sunk 0.0 mm, gap 13.0 mm)",
+   "contact audit: trail-log sunk 0.0 mm, gap 29.6 mm",
+   "contact audit: stove-mug sunk 0.0 mm, gap 13.0 mm"
+  ]
+ },
+ "added_objects": 46,
+ "cameras": {
+  "kept": [
+   "creek_trail"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_02_reveal",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 21,
+  "tris": 1887724,
+  "tris_with_instances": 279464704
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 97071051,
+ "polyhaven": [
+  {
+   "id": "forest_floor",
+   "type": "texture",
+   "title": "Forest Floor",
+   "authors": "eye-candy.xyz",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/forest_floor",
+   "in_catalogue": true,
+   "files": [
+    "forest_floor_ao_2k.jpg",
+    "forest_floor_arm_2k.jpg",
+    "forest_floor_diff_2k.jpg",
+    "forest_floor_disp_2k.jpg",
+    "forest_floor_nor_gl_2k.jpg",
+    "forest_floor_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "gravel",
+   "type": "texture",
+   "title": "Gravel",
+   "authors": "Dimitrios Savva",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/gravel",
+   "in_catalogue": true,
+   "files": [
+    "gravel_diff_1k.jpg",
+    "gravel_nor_gl_1k.jpg",
+    "gravel_rough_1k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "missing-campsites/hiking-pack",
+   "section": "esc_comfy",
+   "file": "hiking-pack.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/notebook",
+   "section": "esc_comfy",
+   "file": "notebook.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/tent",
+   "section": "esc_comfy",
+   "file": "tent.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 34 objects, 3180 triangles, 1 cameras",
+  "0s esc missing-campsites/creek-trail: exterior, 23 pieces, 3 props, 1 scenes, tier 3",
+  "2s ph_texture forest_floor: ao, arm, diff, disp, nor_gl, rough",
+  "2s ph_texture gravel: diff, nor_gl, rough",
+  "3s ground: 1017 x 183 lines, 183715 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m",
+  "7s trees: 1466 instances in 2 groups",
+  "7s prop RF_creek_trail_Prop_tent-abel: 1 objects from tent.glb",
+  "8s prop RF_creek_trail_Prop_hiking-pack: 1 objects from hiking-pack.glb",
+  "8s prop RF_creek_trail_Prop_notebook: 1 objects from notebook.glb",
+  "8s props: 3 swapped, 0 without a usable model",
+  "16s interface: found 0 devices: ",
+  "16s storycam: plan: 15 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "16s storycam: set 300.6 x 20.6 x 15.6 m, exterior, floor 0.01; 0 doors, 1 entries, 3 lights, 0 lamps, 0 mirrors",
+  "58s storycam: placed 5 of 15 shots (31655 rays)",
+  "60s saved refined.blend: 3180 -> 1887724 triangles, 46 objects added"
+ ]
+}
