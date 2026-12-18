@@ -1,0 +1,469 @@
+{
+  "core_version": 1,
+  "section": "river",
+  "geometry_md5": "10d84fc6774844f66a9e0f8dbe83f4d8",
+  "shell_md5": "5c0168d785f1fb8cfd37c61359291edc",
+  "shell": {
+    "vertices": 239316,
+    "triangles": 478500,
+    "boundary_edges": 130,
+    "boundary_edges_outside_openings": 0,
+    "nonmanifold_edges": 0,
+    "blocks": {
+      "active": 327,
+      "total": 1024
+    },
+    "core_clip_fraction": 0.00376,
+    "chunks": 38,
+    "max_chunk_triangles": 35023,
+    "closed": true
+  },
+  "collision": {
+    "raw": 111175,
+    "near_routes": 45841,
+    "decimated": 14569,
+    "proxies": 36,
+    "total": 14605,
+    "target": 60000,
+    "ceiling": 150000,
+    "field_deviation_m": {
+      "max": 0.0556,
+      "p99": 0.0178
+    }
+  },
+  "formations": {
+    "triangles": 38616,
+    "items": [],
+    "decor": {
+      "candidates": 879,
+      "made": {
+        "stalactite": 193,
+        "stalagmite": 5,
+        "column": 0,
+        "block": 0,
+        "straw": 116,
+        "curtain": 5,
+        "rimstone": 0,
+        "crystal": 0,
+        "icicle": 0,
+        "rock": 210,
+        "pool": 0,
+        "helictite": 18,
+        "flower": 0,
+        "sheet": 2,
+        "shelf": 2,
+        "boss": 6,
+        "crust": 7
+      },
+      "collide": 0,
+      "skipped": {
+        "roof_off": 5,
+        "mite_room": 45,
+        "off_shell": 8,
+        "wall_room": 23,
+        "curtain_room": 6,
+        "block_room": 9,
+        "rim_room": 4,
+        "column_room": 1
+      },
+      "showpieces": {
+        "wanted": 0,
+        "made": 0,
+        "kinds": {}
+      },
+      "pieces": 564,
+      "triangles": 38616,
+      "proxy_triangles": 0,
+      "seconds": 14.15,
+      "shell_gap": {
+        "pieces": 564,
+        "floating": 0,
+        "floating_by_kind": {},
+        "by_kind_max": {
+          "rock": 0.0,
+          "stalactite": 0.0,
+          "straw": 0.01,
+          "crust": 0.0,
+          "stalagmite": 0.0,
+          "helictite": 0.001,
+          "boss": 0.0,
+          "curtain": 0.0,
+          "sheet": 0.0,
+          "shelf": 0.0
+        },
+        "worst": {
+          "piece": 33,
+          "kind": "straw",
+          "gap": 0.01,
+          "at": [
+            -71.2,
+            -30.93,
+            -22.56
+          ]
+        }
+      }
+    }
+  },
+  "budget": {
+    "triangles_loaded": 517116,
+    "target": 1500000,
+    "draw_calls_est": 116,
+    "collision_total": 14605
+  },
+  "zones": [
+    {
+      "node": "Trav_ri_duck",
+      "id": "ri_duck",
+      "wdi_traverse": "crawl",
+      "centre": [
+        20.375,
+        -29.6,
+        -29.8
+      ],
+      "size": [
+        8.25,
+        1.3,
+        1.9
+      ],
+      "axis_x": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "axis_y": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis_z": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "source": "ri_duck"
+    },
+    {
+      "node": "Trav_ri_rattle",
+      "id": "ri_rattle",
+      "wdi_traverse": "crawl",
+      "centre": [
+        6.4,
+        -24.5625,
+        -29.125
+      ],
+      "size": [
+        2.875,
+        1.35,
+        1.8
+      ],
+      "axis_x": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "axis_y": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis_z": [
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "yaw_deg": -90.0,
+      "source": "ri_rattle"
+    },
+    {
+      "node": "Trav_ri_slit",
+      "id": "ri_slit",
+      "wdi_traverse": "sidle",
+      "centre": [
+        -78.375,
+        -36.6,
+        -25.225
+      ],
+      "size": [
+        7.25,
+        1.25,
+        0.75
+      ],
+      "axis_x": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "axis_y": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis_z": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "source": "ri_slit"
+    }
+  ],
+  "separation": {
+    "min_rock_m": 0.6,
+    "pairs": []
+  },
+  "clearance": [
+    {
+      "id": "ri_canyon",
+      "profile": "canyon",
+      "samples": 207,
+      "min_width": 3.74,
+      "max_width": 4.1,
+      "min_height": 7.9,
+      "max_height": 8.1,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "ri_duck",
+      "profile": "crawl",
+      "samples": 18,
+      "min_width": 1.45,
+      "max_width": 1.54,
+      "min_height": 1.06,
+      "max_height": 1.1,
+      "need": [
+        0.8,
+        1.0
+      ],
+      "mode": "crawl",
+      "ok": true
+    },
+    {
+      "id": "ri_rattle",
+      "profile": "crawl",
+      "samples": 2,
+      "min_width": 1.39,
+      "max_width": 1.45,
+      "min_height": 1.08,
+      "max_height": 1.1,
+      "need": [
+        0.8,
+        1.0
+      ],
+      "mode": "crawl",
+      "ok": true
+    },
+    {
+      "id": "ri_slit",
+      "profile": "fissure",
+      "samples": 16,
+      "min_width": 0.45,
+      "max_width": 0.45,
+      "min_height": 2.6,
+      "max_height": 2.6,
+      "need": [
+        0.42,
+        1.9
+      ],
+      "mode": "sidle",
+      "ok": true
+    }
+  ],
+  "seams": [
+    {
+      "id": "swallow_river",
+      "neighbour": "swallow",
+      "overlap_faces": 92,
+      "arrival_mode": "sidle"
+    },
+    {
+      "id": "well_river",
+      "neighbour": "well",
+      "overlap_faces": 2468,
+      "arrival_mode": "crawl"
+    },
+    {
+      "id": "river_reach",
+      "neighbour": "reach",
+      "overlap_faces": 100,
+      "arrival_mode": "crawl"
+    }
+  ],
+  "flood": {
+    "states": 23319,
+    "reached_by_mode": {
+      "walk": 22199,
+      "crawl": 933,
+      "sidle": 187,
+      "thin": 0
+    },
+    "levels": 6,
+    "seeds": [
+      {
+        "id": "undermere_river",
+        "kind": "spawn",
+        "mode": "walk",
+        "found": true
+      },
+      {
+        "id": "swallow_river",
+        "kind": "seam_arrival",
+        "mode": "sidle",
+        "found": true
+      },
+      {
+        "id": "well_river",
+        "kind": "seam_arrival",
+        "mode": "crawl",
+        "found": true
+      },
+      {
+        "id": "river_reach",
+        "kind": "seam_arrival",
+        "mode": "crawl",
+        "found": true
+      }
+    ],
+    "seeds_from_primary_spawn": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "targets": [
+      {
+        "id": "swallow_river",
+        "kind": "seam_portal",
+        "reached": true,
+        "from_primary_spawn": true
+      },
+      {
+        "id": "well_river",
+        "kind": "seam_portal",
+        "reached": true,
+        "from_primary_spawn": true
+      },
+      {
+        "id": "river_reach",
+        "kind": "seam_portal",
+        "reached": true,
+        "from_primary_spawn": true
+      }
+    ],
+    "traps": 0,
+    "trap_samples": [],
+    "wedged": false,
+    "wedge_samples": [],
+    "undesigned": 0,
+    "undesigned_samples": [],
+    "unguarded_drops": [],
+    "declared_drops_used": 0,
+    "crawl_slips": 0,
+    "falls_caught_by_climbs": 0,
+    "voids": 0,
+    "crack_falls": 0,
+    "crack_samples": [],
+    "zones": [
+      {
+        "id": "ri_duck",
+        "kind": "crawl",
+        "passage": "ri_duck",
+        "segments": 1,
+        "ends_found": [
+          true,
+          true
+        ],
+        "traversable": true,
+        "bypassable": false,
+        "mandatory": true,
+        "segments_walked_round": [],
+        "walked_in": [
+          0.0,
+          0.0
+        ],
+        "alternatives": [],
+        "seam_ends": [
+          null,
+          "river_reach"
+        ],
+        "bypassed_end_to_end": false
+      },
+      {
+        "id": "ri_rattle",
+        "kind": "crawl",
+        "passage": "ri_rattle",
+        "segments": 1,
+        "ends_found": [
+          true,
+          true
+        ],
+        "traversable": true,
+        "bypassable": false,
+        "mandatory": true,
+        "segments_walked_round": [],
+        "walked_in": [
+          0.0,
+          0.0
+        ],
+        "alternatives": [],
+        "seam_ends": [
+          "well_river",
+          null
+        ],
+        "bypassed_end_to_end": false
+      },
+      {
+        "id": "ri_slit",
+        "kind": "sidle",
+        "passage": "ri_slit",
+        "segments": 1,
+        "ends_found": [
+          true,
+          true
+        ],
+        "traversable": true,
+        "bypassable": false,
+        "mandatory": true,
+        "segments_walked_round": [],
+        "walked_in": [
+          0.0,
+          0.0
+        ],
+        "alternatives": [],
+        "seam_ends": [
+          "swallow_river",
+          null
+        ],
+        "bypassed_end_to_end": false
+      }
+    ],
+    "seconds": 2.56,
+    "ok": true
+  },
+  "column_openings": {
+    "top": 786,
+    "bottom": 0
+  },
+  "warnings": [
+    "joins: 'ga_trunk_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ga_trunk_2' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ga_trunk_3' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ga_trunk_4' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ga_trunk_5' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 're_duck' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_rattle' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_rattle' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'sw_slit' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'sw_slit' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_rattle' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 're_duck' is not one of this section's passages or chambers (a neighbour's?)"
+  ],
+  "seconds": 36.17,
+  "ok": true,
+  "problems": []
+}

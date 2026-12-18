@@ -1,0 +1,430 @@
+{
+  "core_version": 1,
+  "section": "reach",
+  "geometry_md5": "3a60ea3fe28c083a3e18672aff94ea99",
+  "shell_md5": "9839af9cd22a10e8ebf9896e0c617ebd",
+  "shell": {
+    "vertices": 191330,
+    "triangles": 382656,
+    "boundary_edges": 0,
+    "boundary_edges_outside_openings": 0,
+    "nonmanifold_edges": 0,
+    "blocks": {
+      "active": 260,
+      "total": 1080
+    },
+    "core_clip_fraction": 0.00571,
+    "chunks": 22,
+    "max_chunk_triangles": 54526,
+    "closed": true
+  },
+  "collision": {
+    "raw": 97432,
+    "near_routes": 34255,
+    "decimated": 11557,
+    "proxies": 68,
+    "total": 11625,
+    "target": 60000,
+    "ceiling": 150000,
+    "field_deviation_m": {
+      "max": 0.1801,
+      "p99": 0.0205
+    }
+  },
+  "formations": {
+    "triangles": 30868,
+    "items": [],
+    "decor": {
+      "candidates": 637,
+      "made": {
+        "stalactite": 147,
+        "stalagmite": 3,
+        "column": 1,
+        "block": 0,
+        "straw": 90,
+        "curtain": 2,
+        "rimstone": 0,
+        "crystal": 0,
+        "icicle": 0,
+        "rock": 200,
+        "pool": 0,
+        "helictite": 23,
+        "flower": 0,
+        "sheet": 6,
+        "shelf": 2,
+        "boss": 3,
+        "crust": 4
+      },
+      "collide": 1,
+      "skipped": {
+        "block_room": 3,
+        "roof_off": 4,
+        "mite_room": 26,
+        "wall_room": 22,
+        "off_shell": 5,
+        "column_room": 2,
+        "curtain_room": 1
+      },
+      "showpieces": {
+        "wanted": 0,
+        "made": 0,
+        "kinds": {}
+      },
+      "pieces": 481,
+      "triangles": 30868,
+      "proxy_triangles": 32,
+      "seconds": 10.21,
+      "shell_gap": {
+        "pieces": 481,
+        "floating": 0,
+        "floating_by_kind": {},
+        "by_kind_max": {
+          "rock": 0.0,
+          "boss": 0.0,
+          "stalactite": 0.0,
+          "straw": 0.0,
+          "column": 0.0,
+          "curtain": 0.0,
+          "sheet": 0.0,
+          "shelf": 0.0,
+          "stalagmite": 0.0,
+          "helictite": 0.0,
+          "crust": 0.0
+        },
+        "worst": {
+          "piece": 0,
+          "kind": "rock",
+          "gap": 0.0,
+          "at": [
+            31.82,
+            -26.82,
+            -30.3
+          ]
+        }
+      }
+    }
+  },
+  "budget": {
+    "triangles_loaded": 413524,
+    "target": 1500000,
+    "draw_calls_est": 68,
+    "collision_total": 11625
+  },
+  "zones": [
+    {
+      "node": "Trav_re_duck",
+      "id": "re_duck",
+      "wdi_traverse": "crawl",
+      "centre": [
+        28.625,
+        -29.6,
+        -29.8
+      ],
+      "size": [
+        8.25,
+        1.3,
+        1.9
+      ],
+      "axis_x": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "axis_y": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis_z": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "source": "re_duck"
+    },
+    {
+      "node": "Trav_re_joint",
+      "id": "re_joint",
+      "wdi_traverse": "sidle",
+      "centre": [
+        75.8,
+        -17.125,
+        -32.225
+      ],
+      "size": [
+        3.25,
+        1.25,
+        0.74
+      ],
+      "axis_x": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "axis_y": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis_z": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "yaw_deg": 90.0,
+      "source": "re_joint"
+    }
+  ],
+  "separation": {
+    "min_rock_m": 0.6,
+    "pairs": [
+      {
+        "a": "bo_balcony",
+        "b": "re_ledge",
+        "rock_m": 0.9,
+        "at": [
+          102.38,
+          -33.88,
+          -35.38
+        ],
+        "joined": false
+      }
+    ]
+  },
+  "clearance": [
+    {
+      "id": "re_canyon",
+      "profile": "canyon",
+      "samples": 136,
+      "min_width": 3.64,
+      "max_width": 4.1,
+      "min_height": 7.94,
+      "max_height": 8.08,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "re_duck",
+      "profile": "crawl",
+      "samples": 18,
+      "min_width": 1.45,
+      "max_width": 1.55,
+      "min_height": 1.06,
+      "max_height": 1.08,
+      "need": [
+        0.8,
+        1.0
+      ],
+      "mode": "crawl",
+      "ok": true
+    },
+    {
+      "id": "re_joint",
+      "profile": "fissure",
+      "samples": 5,
+      "min_width": 0.45,
+      "max_width": 0.45,
+      "min_height": 2.5,
+      "max_height": 2.5,
+      "need": [
+        0.42,
+        1.9
+      ],
+      "mode": "sidle",
+      "ok": true
+    },
+    {
+      "id": "re_jointmouth",
+      "profile": "tube",
+      "samples": 0
+    },
+    {
+      "id": "re_ledge",
+      "profile": "canyon",
+      "samples": 2,
+      "min_width": 1.36,
+      "max_width": 1.58,
+      "min_height": 3.0,
+      "max_height": 3.08,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    }
+  ],
+  "seams": [
+    {
+      "id": "river_reach",
+      "neighbour": "river",
+      "overlap_faces": 100,
+      "arrival_mode": "crawl"
+    },
+    {
+      "id": "reach_spar",
+      "neighbour": "spar",
+      "overlap_faces": 96,
+      "arrival_mode": "sidle"
+    },
+    {
+      "id": "reach_bottom",
+      "neighbour": "bottom",
+      "overlap_faces": 184,
+      "arrival_mode": "walk"
+    }
+  ],
+  "flood": {
+    "states": 16632,
+    "reached_by_mode": {
+      "walk": 15882,
+      "crawl": 664,
+      "sidle": 86,
+      "thin": 0
+    },
+    "levels": 6,
+    "seeds": [
+      {
+        "id": "undermere_reach",
+        "kind": "spawn",
+        "mode": "walk",
+        "found": true
+      },
+      {
+        "id": "river_reach",
+        "kind": "seam_arrival",
+        "mode": "crawl",
+        "found": true
+      },
+      {
+        "id": "reach_spar",
+        "kind": "seam_arrival",
+        "mode": "sidle",
+        "found": true
+      },
+      {
+        "id": "reach_bottom",
+        "kind": "seam_arrival",
+        "mode": "walk",
+        "found": true
+      }
+    ],
+    "seeds_from_primary_spawn": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "targets": [
+      {
+        "id": "river_reach",
+        "kind": "seam_portal",
+        "reached": true,
+        "from_primary_spawn": true
+      },
+      {
+        "id": "reach_spar",
+        "kind": "seam_portal",
+        "reached": true,
+        "from_primary_spawn": true
+      },
+      {
+        "id": "reach_bottom",
+        "kind": "seam_portal",
+        "reached": true,
+        "from_primary_spawn": true
+      }
+    ],
+    "traps": 0,
+    "trap_samples": [],
+    "wedged": false,
+    "wedge_samples": [],
+    "undesigned": 0,
+    "undesigned_samples": [],
+    "unguarded_drops": [],
+    "declared_drops_used": 0,
+    "crawl_slips": 0,
+    "falls_caught_by_climbs": 0,
+    "voids": 0,
+    "crack_falls": 0,
+    "crack_samples": [],
+    "zones": [
+      {
+        "id": "re_duck",
+        "kind": "crawl",
+        "passage": "re_duck",
+        "segments": 1,
+        "ends_found": [
+          true,
+          true
+        ],
+        "traversable": true,
+        "bypassable": false,
+        "mandatory": true,
+        "segments_walked_round": [],
+        "walked_in": [
+          0.0,
+          0.0
+        ],
+        "alternatives": [],
+        "seam_ends": [
+          "river_reach",
+          null
+        ],
+        "bypassed_end_to_end": false
+      },
+      {
+        "id": "re_joint",
+        "kind": "sidle",
+        "passage": "re_joint",
+        "segments": 1,
+        "ends_found": [
+          true,
+          true
+        ],
+        "traversable": true,
+        "bypassable": false,
+        "mandatory": true,
+        "segments_walked_round": [],
+        "walked_in": [
+          0.0,
+          0.0
+        ],
+        "alternatives": [],
+        "seam_ends": [
+          null,
+          "reach_spar"
+        ],
+        "bypassed_end_to_end": false
+      }
+    ],
+    "seconds": 1.95,
+    "ok": true
+  },
+  "column_openings": {
+    "top": 0,
+    "bottom": 0
+  },
+  "warnings": [
+    "joins: 'bo_cascade_face' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'bo_cascade_face' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'bo_ledge' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'bo_ledge' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'bo_west' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'bo_west' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'sp_joint' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ri_duck' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'sp_joint' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'sp_joint' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ri_duck' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'bo_ledge' is not one of this section's passages or chambers (a neighbour's?)"
+  ],
+  "seconds": 27.89,
+  "ok": true,
+  "problems": []
+}

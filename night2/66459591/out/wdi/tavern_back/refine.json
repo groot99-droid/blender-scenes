@@ -1,0 +1,300 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "rooms",
+ "scene": "tavern_back",
+ "tag": "tavern_back",
+ "tier": 2,
+ "built": "/workspace/job/out/wdi/tavern_back/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-17 21:31:53",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.2,
+  "import_script": 0.0,
+  "refine": 37.9,
+  "measure_after": 0.3,
+  "pack": 0.1,
+  "save": 1.4,
+  "total": 40.0
+ },
+ "tris_before": {
+  "objects": 37,
+  "tris": 315498,
+  "tris_with_instances": 315498
+ },
+ "script": "/workspace/job/refine/wdi/rooms/refine_rooms.py",
+ "refine": {
+  "changed": [
+   {
+    "replaced": [
+     "HM_Collision_room_tavern_back"
+    ],
+    "why": "the walk collision mesh (no material: it rendered as white boxes round every piece); kept, hidden"
+   },
+   {
+    "replaced": [
+     "tavern_back_Wall_S",
+     "tavern_back_Wall_E",
+     "tavern_back_Wall_N",
+     "tavern_back_Wall_W"
+    ],
+    "why": "plaster with lath or brick at the fallen patches (setkit vic.plaster_wall)"
+   },
+   {
+    "what": "walls: hand-laid plaster, damp, soot, fallen patches",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "tavern_back_Ceiling"
+    ],
+    "why": "sagging lath-and-plaster ceiling (setkit vic.ceiling)"
+   },
+   {
+    "what": "ceiling: lath and plaster, smoked over the flames",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "tavern_back_Floor"
+    ],
+    "why": "separate worn boards or flagstones (setkit)"
+   },
+   {
+    "what": "floor: nailed deal boards with trodden paths",
+    "objects": 3
+   },
+   {
+    "replaced": [
+     "tavern_back_tk_beam_w"
+    ],
+    "why": "tk.beam_w: hewn oak (setkit timber.beam)"
+   },
+   {
+    "replaced": [
+     "tavern_back_tk_beam_e"
+    ],
+    "why": "tk.beam_e: hewn oak (setkit timber.beam)"
+   },
+   {
+    "replaced": [
+     "tavern_back_tk_card_table_flame"
+    ],
+    "why": "the flame cone -> a tallow candle with its flame (setkit metal.candle)"
+   },
+   {
+    "what": "lamp tk_lt_lamp: tallow candle on the candlestick",
+    "objects": 1
+   },
+   {
+    "what": "ware on the bar and the tables (setkit vic.ware)",
+    "objects": 1
+   },
+   {
+    "what": "grit and dust along the walls (setkit scatter.lumps)",
+    "objects": 4
+   },
+   {
+    "what": "79 bottles, jars, mugs, plates and bowls on the shelves and tables",
+    "objects": 2
+   },
+   {
+    "what": "a folded newspaper on a table",
+    "objects": 1
+   },
+   {
+    "what": "a printed bill (bill_train.png) on the S wall",
+    "objects": 1
+   },
+   {
+    "what": "a printed bill (bill_licence.png) on the W wall",
+    "objects": 1
+   },
+   {
+    "what": "crates_sacks (catalogue model) against the W wall",
+    "objects": 2
+   },
+   {
+    "what": "a beaded matchboard dado 1.05 m high on every free stretch of wall (setkit vic.matchboard)",
+    "objects": 5
+   },
+   {
+    "what": "4 hewn oak posts on the walls under the beam ends (setkit timber.members)",
+    "objects": 1
+   },
+   {
+    "what": "spirit casks on a stillage against the S wall (wdi_spirit_casks)",
+    "objects": 2
+   },
+   {
+    "what": "pewter tankards on a hanging rack against the S wall (wdi_tankard_rack)",
+    "objects": 2
+   },
+   {
+    "what": "crumbs and litter under the tables",
+    "objects": 4
+   },
+   {
+    "what": "builder materials relit (unlit export tree -> Principled, same image and factor)",
+    "materials": 22
+   }
+  ],
+  "kept": [
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     0.5,
+     3.5,
+     1.6
+    ],
+    "target": [
+     0.5,
+     -4.0,
+     1.2
+    ],
+    "lens": 20.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     3.348,
+     -2.569,
+     1.8
+    ],
+    "target": [
+     -4.3,
+     3.3,
+     1.0
+    ],
+    "lens": 16.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     1.416,
+     -1.011,
+     1.3
+    ],
+    "target": [
+     -0.7,
+     0.5,
+     1.065
+    ],
+    "lens": 28.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     2.641,
+     -1.146,
+     1.6
+    ],
+    "target": [
+     -1.487,
+     0.645,
+     0.9
+    ],
+    "lens": 24.0
+   }
+  ],
+  "lights": [
+   {
+    "name": "RF_Tavernback_L_Lamp_Candle_tk_lt_lamp",
+    "watts": 9.0,
+    "at": [
+     -0.7,
+     0.5,
+     1.141
+    ]
+   },
+   {
+    "name": "RF_Tavernback_L_Lamp_pool_tk_lt_lamp",
+    "watts": 60.0,
+    "at": [
+     -0.7,
+     0.5,
+     1.166
+    ]
+   },
+   {
+    "name": "RF_Tavernback_L_Fill_room",
+    "watts": 3.45,
+    "at": [
+     0.0,
+     0.0,
+     2.35
+    ]
+   }
+  ],
+  "notes": [
+   "table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+   "triangles in the project's meshes before: 309786",
+   "the walk GLB is not rebuilt from this file: the refined .blend is for stills and film; refine/wdi/check.sh proves the contract nodes did not move and runs the project's own checks"
+  ]
+ },
+ "added_objects": 41,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 54,
+  "tris": 1611996,
+  "tris_with_instances": 1732316
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 191681584,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "crates_sacks",
+   "section": "scp_sets",
+   "file": "crates_sacks.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 43 objects, 315498 triangles, 0 cameras",
+  "2s step ok: shell: walls",
+  "3s step ok: shell: ceiling",
+  "4s step ok: shell: floor",
+  "4s step ok: grey box tk.beam_w",
+  "4s step ok: grey box tk.beam_e",
+  "4s step ok: candle tk_lt_lamp",
+  "4s step ok: bar cloth",
+  "4s note: table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+  "6s step ok: ware",
+  "6s step ok: grit",
+  "10s step ok: shelf and table ware",
+  "13s step ok: newspaper",
+  "13s step ok: bill 0",
+  "13s step ok: bill 1",
+  "14s prop RF_tavern_back_crates_sacks: 1 objects from crates_sacks.glb",
+  "14s step ok: clutter crates_sacks",
+  "14s step ok: dado",
+  "14s step ok: wall posts",
+  "14s ctx.prop(wdi_spirit_casks) failed: AssetNotFound: prop 'wdi_spirit_casks' is not in props.json",
+  "27s step ok: wdi_spirit_casks",
+  "27s ctx.prop(wdi_tankard_rack) failed: AssetNotFound: prop 'wdi_tankard_rack' is not in props.json",
+  "36s step ok: wdi_tankard_rack",
+  "36s step ok: crumbs",
+  "36s step ok: dress",
+  "38s step ok: relight",
+  "40s saved refined.blend: 315498 -> 1611996 triangles, 41 objects added"
+ ]
+}

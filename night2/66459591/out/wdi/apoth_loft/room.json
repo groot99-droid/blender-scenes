@@ -1,0 +1,2612 @@
+{
+ "version": 1,
+ "scene": "apoth_loft",
+ "name": "Apothecary loft",
+ "built": "2026-12-17 21:28:06",
+ "script": "tools/blender/meshy_room_build.py",
+ "source": {
+  "script": "tools/blender/meshy_room_build.py",
+  "scriptMd5": "2bc27b19a54bc31f922f3251f041ccb7",
+  "room": "tools/blender/meshy_rooms/apoth_loft.json",
+  "roomMd5": "01a7acb98658e9109e3d29847305c411",
+  "roomBakeMd5": "c51a1777e2fe835b1b26c0f4f568167c",
+  "look": "tools/blender/meshy_looks/interior_fp.json",
+  "lookMd5": "a7cf9838667302c7edcf6986b2528cf1",
+  "lookBakeMd5": "7e17c23b45828fef37cb4d2cf7581d18",
+  "lookRoomMd5": "289e4b0e774e90f3043d8ade17f632de",
+  "kit": "tools/blender/meshy_interior_build.py",
+  "kitMd5": "8a7a0c0668084b48e9e4ec3a0c79126b",
+  "loader": "tools/blender/meshy_room_file.py",
+  "loaderMd5": "011a4a874ae7a3c174a0b55a00939dfc",
+  "roomSchema": "v2",
+  "layout": "default",
+  "argv": [
+   "--scene",
+   "apoth_loft",
+   "--out",
+   "build",
+   "--no-bake"
+  ],
+  "blender": "5.2.1 LTS"
+ },
+ "layout": "default",
+ "layouts": {
+  "default": null,
+  "others": []
+ },
+ "light": {
+  "setting": "loft",
+  "weights": {
+   "candle": 1.0,
+   "fill": 0.06
+  },
+  "numbers": {
+   "far_wall": 27.0,
+   "far_wall_is": "Wall_W",
+   "dim_floor": 36.4
+  },
+  "settings": {
+   "last": {
+    "label": "as the last build",
+    "mix": {
+     "candle": 1.0,
+     "moon": 1.0,
+     "fill": 1.0
+    },
+    "note": "the lamps at the look's own powers (the build of 2026-11-15 that the re-check judged: candle 38 W, moon 0.9, fill 16 W near-white): the dim half lighter and calmer. By light_numbers: the far wall 0.44 of the candle wall, the moon's patch 1.25 times the floor round it"
+   },
+   "midway": {
+    "label": "midway",
+    "mix": {
+     "candle": 1.0,
+     "moon": 2.3,
+     "fill": 0.6
+    },
+    "note": "half way between the other two in those two numbers (the far wall over the candle wall, the moon's patch over the floor round it; the manifest's light.numbers has them for every build)"
+   },
+   "first": {
+    "label": "as the first build",
+    "mix": {
+     "candle": 1.0,
+     "moon": 3.5,
+     "fill": 0.3
+    },
+    "note": "the first build's contrast (it had a 7 W warm fill and let the dim half fall under ink): the fill at 0.3 and the moon at 3.5 times, so the far wall is 0.34 of the candle wall and the patch 1.75 times the floor (the first build: 0.36 and 1.62 by the same measure). The ink floor keeps the dim half's floor and furniture above ink, so the options differ most in the far walls, the ceiling's dim part and the moon's patch"
+   },
+   "loft": {
+    "label": "the loft",
+    "mix": {
+     "candle": 1.0,
+     "fill": 0.06
+    }
+   }
+  },
+  "note": "numbers: meshy_room_build.light_numbers (display luminance 0..255)",
+  "exposureFrom": [
+   "al.lt_green_lamp"
+  ],
+  "hosts": [
+   "al.green_lamp"
+  ]
+ },
+ "spots": [
+  {
+   "id": "al.herb_loft",
+   "kind": "hide",
+   "variant": "herbLoft",
+   "tile": [
+    10,
+    1
+   ],
+   "tileCentre": [
+    4.5,
+    3.0
+   ],
+   "piece": "al.herb_loft",
+   "centre": [
+    4.5,
+    3.03
+   ],
+   "box": [
+    4.025,
+    2.58,
+    0.0,
+    4.975,
+    3.48,
+    2.1
+   ],
+   "fromTileM": 0.03,
+   "face": "S",
+   "bodyNearestM": {
+    "r0.30": 0.308,
+    "r0.35": 0.355,
+    "r0.40": 0.407
+   }
+  },
+  {
+   "id": "al.under_bed",
+   "kind": "hide",
+   "variant": "underBed",
+   "tile": [
+    9,
+    6
+   ],
+   "tileCentre": [
+    3.5,
+    -2.0
+   ],
+   "piece": "al.cot",
+   "centre": [
+    3.5,
+    -2.45
+   ],
+   "box": [
+    3.073,
+    -3.436,
+    0.0,
+    3.927,
+    -1.464,
+    1.127
+   ],
+   "fromTileM": 0.45,
+   "face": "W",
+   "bodyNearestM": {
+    "r0.30": 0.242,
+    "r0.35": 0.297,
+    "r0.40": 0.323
+   },
+   "gapUnderM": 0.0
+  },
+  {
+   "id": "al.trunk",
+   "kind": "body",
+   "variant": "trunk",
+   "tile": [
+    2,
+    7
+   ],
+   "tileCentre": [
+    -3.5,
+    -3.0
+   ],
+   "piece": "al.trunk",
+   "centre": [
+    -3.5,
+    -3.206
+   ],
+   "box": [
+    -3.95,
+    -3.48,
+    0.0,
+    -3.05,
+    -2.933,
+    0.601
+   ],
+   "fromTileM": 0.206,
+   "face": "N",
+   "bodyNearestM": {
+    "r0.30": 0.28,
+    "r0.35": 0.315,
+    "r0.40": 0.351
+   }
+  }
+ ],
+ "pillows": [
+  {
+   "grid_top": [
+    35,
+    23
+   ],
+   "grid_under": [
+    48,
+    39
+   ],
+   "lattice": [
+    135,
+    90
+   ],
+   "steep_thresholds": [
+    0.011,
+    0.011
+   ],
+   "verts": 2677,
+   "faces": 5350,
+   "passes": 4,
+   "bedding_edge_samples": 33296,
+   "air_over_1cm_share": 0.0184,
+   "air_max": 0.0457,
+   "air_median": 0.0025,
+   "least_clearance": 0.00248,
+   "thick_min": 0.018,
+   "thick_max": 0.078,
+   "top_max": 0.6287,
+   "bedding": [
+    0.529,
+    0.579
+   ]
+  }
+ ],
+ "area": {
+  "name": "Area_room_apoth_loft",
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "extras": {
+   "wdi_indoor": true,
+   "wdi_exposure": 1.93188,
+   "wdi_baked": true,
+   "wdi_k": 2.0705226634643323,
+   "wdi_scene": "apoth_loft",
+   "wdi_name": "Apothecary loft",
+   "wdi_light_mode": "COMPAT",
+   "wdi_color0": "baked diffuse light (direct + indirect) x wdi_k, linear, FLOAT VEC3; unlit materials"
+  }
+ },
+ "bounds": {
+  "room": [
+   -5.0,
+   -3.5,
+   0.0,
+   5.0,
+   3.5,
+   2.4
+  ],
+  "wallThickness": 0.3
+ },
+ "openings": [
+  {
+   "id": "al.stairs",
+   "kind": "stairs",
+   "side": "W",
+   "tile": [
+    1,
+    1
+   ],
+   "at": 3.0,
+   "a": 2.55,
+   "b": 3.45,
+   "z0": null,
+   "z1": null,
+   "style": null,
+   "portal": "al.stairs",
+   "prop": null,
+   "outside": null,
+   "foot": [
+    -4.5,
+    3.0
+   ],
+   "flight": {
+    "well": [
+     -5.0,
+     2.5,
+     -4.05,
+     3.5
+    ],
+    "dir": "S",
+    "riser": 0.22,
+    "tread": 0.2,
+    "under": 1.0,
+    "rail": [
+     "E",
+     "S"
+    ],
+    "rail_h": 0.9,
+    "head": 3.5,
+    "length": 1.0,
+    "steps": [
+     [
+      0.0,
+      0.2,
+      -0.22
+     ],
+     [
+      0.2,
+      0.4,
+      -0.44
+     ],
+     [
+      0.4,
+      0.6,
+      -0.66
+     ],
+     [
+      0.6,
+      0.8,
+      -0.88
+     ],
+     [
+      0.8,
+      1.0,
+      -1.1
+     ],
+     [
+      1.0,
+      1.2,
+      -1.32
+     ],
+     [
+      1.2,
+      1.4,
+      -1.54
+     ],
+     [
+      1.4,
+      1.6,
+      -1.76
+     ],
+     [
+      1.6,
+      1.8,
+      -1.98
+     ],
+     [
+      1.8,
+      2.0,
+      -2.2
+     ]
+    ],
+    "bottom": -2.32,
+    "on_wall": [
+     "W",
+     "N"
+    ],
+    "box": [
+     -5.0,
+     2.43,
+     0.0,
+     -3.98,
+     3.5,
+     0.9
+    ],
+    "built": {
+     "id": "al.stairs",
+     "steps": 10,
+     "bottom": -2.32,
+     "newels": 3,
+     "rail": [
+      "E",
+      "S"
+     ],
+     "box": [
+      -5.0,
+      2.43,
+      0.0,
+      -3.98,
+      3.5,
+      0.9
+     ]
+    }
+   }
+  }
+ ],
+ "sceneFlags": {
+  "dark": true
+ },
+ "spawns": [
+  {
+   "name": "Spawn_apoth_loft_stairs",
+   "local": [
+    -3.5,
+    2.65,
+    0.0
+   ],
+   "facing": "e",
+   "label": "At the top of the stairs",
+   "district": "Apothecary loft",
+   "tile": [
+    2,
+    1
+   ],
+   "moved": {
+    "fromM": [
+     -3.5,
+     3.0
+    ],
+    "sideRunBeforeM": 0.5,
+    "sideRunM": 0.85
+   }
+  }
+ ],
+ "portals": [
+  {
+   "name": "Portal_al.stairs",
+   "id": "al.stairs",
+   "local": [
+    -4.5,
+    3.0,
+    0.0
+   ],
+   "to": "apoth_shop",
+   "toSpawn": "stairs",
+   "kind": "stairs",
+   "tile": [
+    1,
+    1
+   ],
+   "placed": "marker_foot",
+   "opening": "al.stairs",
+   "noise": "door",
+   "oneWay": false,
+   "elevationDelta": -3
+  }
+ ],
+ "lights": [
+  {
+   "name": "apoth_loft_Light_al_lt_green_lamp",
+   "id": "al.lt_green_lamp",
+   "kind": "teal",
+   "type": "POINT",
+   "location": [
+    2.5,
+    -1.0,
+    0.865
+   ],
+   "color": [
+    0.027320891618728638,
+    0.5520114302635193,
+    0.4677838087081909
+   ],
+   "energyW": 82.8209,
+   "gltfIntensity": 6.59068,
+   "role": "teal",
+   "group": "candle",
+   "lightName": "al.lt_green_lamp",
+   "anchor": {
+    "piece": "al.green_lamp",
+    "name": "flame"
+   },
+   "at": [
+    2.5,
+    -1.0,
+    0.853
+   ]
+  }
+ ],
+ "lightsDropped": [],
+ "bakeGroups": [
+  {
+   "group": "candle",
+   "lights": [
+    "al.lt_green_lamp"
+   ],
+   "vertices": 154672,
+   "seconds": null
+  },
+  {
+   "group": "fill",
+   "lights": [
+    "fill panel"
+   ],
+   "vertices": 154672,
+   "seconds": null
+  }
+ ],
+ "glows": [
+  {
+   "name": "apoth_loft_al_green_lamp_glow",
+   "light": "al.lt_green_lamp",
+   "piece": "al.green_lamp",
+   "shape": "sphere",
+   "material": "M_teal",
+   "points": [
+    [
+     2.5,
+     -1.0,
+     0.853
+    ]
+   ]
+  }
+ ],
+ "exposure": {
+  "E": 4.0,
+  "E_pool": 2.375476470970217,
+  "E_cap": 41.15936759307002,
+  "pool_p90": 0.024561063055932048,
+  "hot_p99": 0.18635286549009503,
+  "hot_p99_display": 0.7483961698372582,
+  "far_p2": 0.00032863194427933904,
+  "far_p10": 0.00035950938155400664,
+  "ink_D": 0.01101676564186678,
+  "far_p2_over_ink": 0.11932066269266764,
+  "far_p10_over_ink": 0.13053173435505275,
+  "far_p10_display": 0.002387420072012687,
+  "ink_display": 0.07902901960784313,
+  "k": 2.0705226634643323,
+  "wdi_exposure": 1.931879360985756,
+  "ink_target_luma": 22.65,
+  "below_ink_vertices": 131999,
+  "total_vertices": 154672,
+  "below_ink_share": 0.8534,
+  "lilac_fixed_vertices": 0,
+  "purple_guard_vertices": 0,
+  "step_ratio": 2.5,
+  "step_raised_vertices": 933,
+  "hot_eased_vertices": 1052,
+  "share_at_floor": {
+   "apoth_loft_StairRail_al_stairs": 1.0,
+   "apoth_loft_al_drying_frame_0": 1.0,
+   "apoth_loft_al_drying_frame_1": 1.0,
+   "apoth_loft_al_trunk": 1.0,
+   "apoth_loft_al_beam_w": 1.0,
+   "apoth_loft_al_roots_0": 0.905,
+   "apoth_loft_al_beam_c": 0.862,
+   "apoth_loft_al_bottle_crate": 0.852,
+   "apoth_loft_Skirting": 0.837,
+   "apoth_loft_al_roots_1": 0.804,
+   "apoth_loft_al_herb_loft": 0.782,
+   "apoth_loft_al_mortar_table": 0.765
+  },
+  "corners": {
+   "SW": {
+    "vertices": 1080,
+    "raw_median_ink": 0.41,
+    "raw_p5_ink": 0.12,
+    "lifted_median_ink": 1.34,
+    "lifted_p5_ink": 1.21,
+    "display_median": 0.109
+   },
+   "SE": {
+    "vertices": 1080,
+    "raw_median_ink": 1.94,
+    "raw_p5_ink": 0.35,
+    "lifted_median_ink": 2.31,
+    "lifted_p5_ink": 1.9,
+    "display_median": 0.175
+   },
+   "NW": {
+    "vertices": 1080,
+    "raw_median_ink": 0.46,
+    "raw_p5_ink": 0.44,
+    "lifted_median_ink": 1.28,
+    "lifted_p5_ink": 1.22,
+    "display_median": 0.104
+   }
+  },
+  "bakeSeconds": 0.0,
+  "samples": 0,
+  "light": "loft",
+  "weights": {
+   "candle": 1.0,
+   "fill": 0.06
+  },
+  "lightNumbers": {
+   "far_wall": 27.0,
+   "far_wall_is": "Wall_W",
+   "dim_floor": 36.4
+  }
+ },
+ "counts": {
+  "triangles": 229168,
+  "vertices": 154724
+ },
+ "perObject": {
+  "apoth_loft_Floor": [
+   55240,
+   28341
+  ],
+  "apoth_loft_Ceiling": [
+   14000,
+   7171
+  ],
+  "apoth_loft_Wall_S": [
+   10000,
+   5226
+  ],
+  "apoth_loft_Wall_E": [
+   7000,
+   3666
+  ],
+  "apoth_loft_Wall_N": [
+   10000,
+   5226
+  ],
+  "apoth_loft_Wall_W": [
+   7000,
+   3666
+  ],
+  "apoth_loft_Skirting": [
+   8160,
+   4760
+  ],
+  "apoth_loft_Stairs_al_stairs": [
+   5432,
+   2687
+  ],
+  "apoth_loft_StairRail_al_stairs": [
+   1428,
+   745
+  ],
+  "apoth_loft_al_herb_rack_0": [
+   6355,
+   6534
+  ],
+  "apoth_loft_al_drying_frame_0": [
+   1280,
+   642
+  ],
+  "apoth_loft_al_roots_0": [
+   8401,
+   6915
+  ],
+  "apoth_loft_al_drying_frame_1": [
+   1280,
+   642
+  ],
+  "apoth_loft_al_roots_1": [
+   8401,
+   6915
+  ],
+  "apoth_loft_al_jar_shelf_b": [
+   2685,
+   1948
+  ],
+  "apoth_loft_al_herb_rack_1": [
+   6355,
+   6534
+  ],
+  "apoth_loft_al_herb_loft": [
+   1280,
+   642
+  ],
+  "apoth_loft_al_barrel": [
+   13073,
+   11688
+  ],
+  "apoth_loft_al_flour_sacks": [
+   5256,
+   3906
+  ],
+  "apoth_loft_al_tin_crate": [
+   9432,
+   6890
+  ],
+  "apoth_loft_al_trunk": [
+   10015,
+   16394
+  ],
+  "apoth_loft_al_bottle_crate": [
+   10344,
+   7732
+  ],
+  "apoth_loft_al_mortar_table": [
+   1764,
+   1048
+  ],
+  "apoth_loft_al_green_lamp": [
+   3624,
+   3024
+  ],
+  "apoth_loft_al_cot": [
+   6817,
+   4394
+  ],
+  "apoth_loft_al_cot_coverlet": [
+   4824,
+   2513
+  ],
+  "apoth_loft_al_cot_pillows": [
+   5350,
+   2677
+  ],
+  "apoth_loft_al_beam_w": [
+   1040,
+   522
+  ],
+  "apoth_loft_al_beam_c": [
+   1040,
+   522
+  ],
+  "apoth_loft_al_beam_e": [
+   1040,
+   522
+  ],
+  "apoth_loft_al_herbs_c": [
+   576,
+   290
+  ],
+  "apoth_loft_al_herbs_e": [
+   576,
+   290
+  ],
+  "apoth_loft_al_green_lamp_glow": [
+   100,
+   52
+  ]
+ },
+ "materials": [
+  {
+   "name": "apoth_loft_M_floor",
+   "kind": "surface",
+   "image": "apoth_loft_T_floor",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.78,
+    0.9,
+    0.72
+   ],
+   "albedo": [
+    0.0826,
+    0.0668,
+    0.0364
+   ],
+   "exported": null
+  },
+  {
+   "name": "apoth_loft_M_wall",
+   "kind": "surface",
+   "image": "apoth_loft_T_plaster",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.2373,
+    0.2052,
+    0.1489
+   ],
+   "albedo": [
+    0.1946,
+    0.1683,
+    0.1221
+   ],
+   "exported": null
+  },
+  {
+   "name": "apoth_loft_M_ceiling",
+   "kind": "surface",
+   "image": "apoth_loft_T_plaster",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.1365,
+    0.1081,
+    0.0747
+   ],
+   "albedo": [
+    0.1119,
+    0.0887,
+    0.0612
+   ],
+   "exported": null
+  },
+  {
+   "name": "apoth_loft_M_wood",
+   "kind": "surface",
+   "image": "apoth_loft_T_wood",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.0515,
+    0.0284,
+    0.0145
+   ],
+   "albedo": [
+    0.0437,
+    0.0242,
+    0.0123
+   ],
+   "exported": null
+  },
+  {
+   "name": "apoth_loft_M_linen",
+   "kind": "cloth",
+   "image": "apoth_loft_T_linen",
+   "imageSize": [
+    512,
+    513
+   ],
+   "factor": [
+    0.6944,
+    0.6346,
+    0.5112
+   ],
+   "albedo": [
+    0.5972,
+    0.5457,
+    0.4397
+   ],
+   "exported": null
+  },
+  {
+   "name": "apoth_loft_M_herb_rack_Material_0",
+   "kind": "surface",
+   "image": "apoth_loft_T_herb_rack_Material_0",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.3906,
+    0.2598,
+    0.1606
+   ],
+   "exported": null
+  },
+  {
+   "name": "apoth_loft_M_dry_branches_medium_01",
+   "kind": "surface",
+   "image": "apoth_loft_T_dry_branches_medium_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0769,
+    0.0626,
+    0.0476
+   ],
+   "exported": null
+  },
+  {
+   "name": "apoth_loft_M_Shelf_01",
+   "kind": "surface",
+   "image": "apoth_loft_T_Shelf_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.3289,
+    0.3197,
+    0.3102
+   ],
+   "exported": null
+  },
+  {
+   "name": "apoth_loft_M_box_herbs",
+   "kind": "surface",
+   "image": "apoth_loft_T_pic_herbs",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1403,
+    0.126,
+    0.0471
+   ],
+   "exported": null
+  },
+  {
+   "name": "apoth_loft_M_wine_barrel_01",
+   "kind": "surface",
+   "image": "apoth_loft_T_wine_barrel_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0957,
+    0.0493,
+    0.0256
+   ],
+   "exported": null
+  },
+  {
+   "name": "apoth_loft_M_ceramic_vase_02",
+   "kind": "surface",
+   "image": "apoth_loft_T_ceramic_vase_02",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.6766,
+    0.6028,
+    0.5064
+   ],
+   "exported": null
+  },
+  {
+   "name": "apoth_loft_M_flour_sacks_Material_0",
+   "kind": "surface",
+   "image": "apoth_loft_T_flour_sacks_Material_0",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.4296,
+    0.3633,
+    0.2844
+   ],
+   "exported": null
+  },
+  {
+   "name": "apoth_loft_M_wooden_crate_01",
+   "kind": "surface",
+   "image": "apoth_loft_T_wooden_crate_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1077,
+    0.0562,
+    0.0264
+   ],
+   "exported": null
+  },
+  {
+   "name": "apoth_loft_M_oil_tin",
+   "kind": "surface",
+   "image": "apoth_loft_T_oil_tin",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0433,
+    0.0386,
+    0.0332
+   ],
+   "exported": null
+  },
+  {
+   "name": "apoth_loft_M_kit_chest_Material_0",
+   "kind": "surface",
+   "image": "apoth_loft_T_kit_chest_Material_0",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0951,
+    0.0631,
+    0.0538
+   ],
+   "exported": null
+  },
+  {
+   "name": "apoth_loft_M_wooden_table_02",
+   "kind": "surface",
+   "image": "apoth_loft_T_wooden_table_02",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.129,
+    0.0681,
+    0.0328
+   ],
+   "exported": null
+  },
+  {
+   "name": "apoth_loft_M_side_table_tall_01",
+   "kind": "surface",
+   "image": "apoth_loft_T_side_table_tall_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0558,
+    0.0304,
+    0.0152
+   ],
+   "exported": null
+  },
+  {
+   "name": "apoth_loft_M_vintage_day_bed",
+   "kind": "surface",
+   "image": "apoth_loft_T_vintage_day_bed",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.3936,
+    0.2956,
+    0.2023
+   ],
+   "exported": null
+  },
+  {
+   "name": "apoth_loft_M_blanket",
+   "kind": "cloth",
+   "image": "apoth_loft_T_wool",
+   "imageSize": [
+    256,
+    261
+   ],
+   "factor": [
+    0.7465,
+    0.6822,
+    0.5496
+   ],
+   "albedo": [
+    0.5972,
+    0.5457,
+    0.4397
+   ],
+   "exported": null
+  },
+  {
+   "name": "apoth_loft_M_teal",
+   "kind": "emit",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.025881533293304157,
+    0.3623414661062581,
+    0.31057839951964983
+   ]
+  }
+ ],
+ "pieces": [
+  {
+   "id": "al.herb_rack_0",
+   "slug": "herb_rack",
+   "size": [
+    1.0,
+    0.095,
+    0.677
+   ],
+   "box": [
+    -3.0,
+    3.385,
+    1.3,
+    -2.0,
+    3.48,
+    1.977
+   ],
+   "centre": [
+    -2.5,
+    3.433
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -2.5
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "herb_rack",
+    "size": 1.0
+   },
+   "tile": [
+    3,
+    0
+   ],
+   "tileCentre": [
+    -2.5,
+    4.0
+   ],
+   "fromTileM": 0.567,
+   "fromTileXY": [
+    0.0,
+    -0.567
+   ],
+   "refXY": [
+    -2.5,
+    4.0
+   ],
+   "fromRefM": 0.567,
+   "rise": 1.3
+  },
+  {
+   "id": "al.drying_frame_0",
+   "slug": "box",
+   "size": [
+    0.9,
+    0.6,
+    1.35
+   ],
+   "box": [
+    -0.95,
+    2.7,
+    0.0,
+    -0.05,
+    3.3,
+    1.35
+   ],
+   "centre": [
+    -0.5,
+    3.0
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -0.5,
+    3.0
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.9,
+     0.6,
+     1.35
+    ],
+    "label": "Drying frame: slatted trays of petals and roots on four legs"
+   },
+   "tile": [
+    5,
+    1
+   ],
+   "tileCentre": [
+    -0.5,
+    3.0
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    -0.5,
+    3.0
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "al.roots_0",
+   "slug": "dry_branches_medium_01",
+   "size": [
+    0.546,
+    0.445,
+    0.143
+   ],
+   "box": [
+    -0.773,
+    2.778,
+    1.355,
+    -0.227,
+    3.222,
+    1.498
+   ],
+   "centre": [
+    -0.5,
+    3.0
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -0.5,
+    3.0
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "dry_branches_medium_01",
+    "scale": 0.42,
+    "rot": 90.0,
+    "lod": 0.5
+   },
+   "rise": 1.355,
+   "decor": true
+  },
+  {
+   "id": "al.drying_frame_1",
+   "slug": "box",
+   "size": [
+    0.9,
+    0.6,
+    1.35
+   ],
+   "box": [
+    0.05,
+    2.7,
+    0.0,
+    0.95,
+    3.3,
+    1.35
+   ],
+   "centre": [
+    0.5,
+    3.0
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    0.5,
+    3.0
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.9,
+     0.6,
+     1.35
+    ],
+    "label": "Drying frame: slatted trays of petals and roots on four legs"
+   },
+   "tile": [
+    6,
+    1
+   ],
+   "tileCentre": [
+    0.5,
+    3.0
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    0.5,
+    3.0
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "al.roots_1",
+   "slug": "dry_branches_medium_01",
+   "size": [
+    0.537,
+    0.429,
+    0.143
+   ],
+   "box": [
+    0.232,
+    2.785,
+    1.355,
+    0.768,
+    3.215,
+    1.498
+   ],
+   "centre": [
+    0.5,
+    3.0
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    0.5,
+    3.0
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "dry_branches_medium_01",
+    "scale": 0.42,
+    "rot": 84.0,
+    "lod": 0.5
+   },
+   "rise": 1.355,
+   "decor": true
+  },
+  {
+   "id": "al.jar_shelf_b",
+   "slug": "Shelf_01",
+   "size": [
+    0.953,
+    0.244,
+    1.976
+   ],
+   "box": [
+    1.023,
+    3.236,
+    0.0,
+    1.977,
+    3.48,
+    1.976
+   ],
+   "centre": [
+    1.5,
+    3.358
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    1.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "Shelf_01",
+    "scale": 0.95,
+    "lod": 0.5
+   },
+   "tile": [
+    7,
+    0
+   ],
+   "tileCentre": [
+    1.5,
+    4.0
+   ],
+   "fromTileM": 0.642,
+   "fromTileXY": [
+    0.0,
+    -0.642
+   ],
+   "refXY": [
+    1.5,
+    4.0
+   ],
+   "fromRefM": 0.642
+  },
+  {
+   "id": "al.herb_rack_1",
+   "slug": "herb_rack",
+   "size": [
+    1.0,
+    0.095,
+    0.677
+   ],
+   "box": [
+    2.05,
+    3.385,
+    1.3,
+    3.05,
+    3.48,
+    1.977
+   ],
+   "centre": [
+    2.55,
+    3.433
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    2.55
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "herb_rack",
+    "size": 1.0
+   },
+   "tile": [
+    8,
+    0
+   ],
+   "tileCentre": [
+    2.5,
+    4.0
+   ],
+   "fromTileM": 0.57,
+   "fromTileXY": [
+    0.05,
+    -0.567
+   ],
+   "refXY": [
+    2.5,
+    4.0
+   ],
+   "fromRefM": 0.57,
+   "rise": 1.3
+  },
+  {
+   "id": "al.herb_loft",
+   "slug": "box",
+   "size": [
+    0.95,
+    0.9,
+    2.1
+   ],
+   "box": [
+    4.025,
+    2.58,
+    0.0,
+    4.975,
+    3.48,
+    2.1
+   ],
+   "centre": [
+    4.5,
+    3.03
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    4.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.95,
+     0.9,
+     2.1
+    ],
+    "label": "Herb loft: a corner screen of herb bundles hung thick from a beam, room to crouch behind"
+   },
+   "tile": [
+    10,
+    1
+   ],
+   "tileCentre": [
+    4.5,
+    3.0
+   ],
+   "fromTileM": 0.03,
+   "fromTileXY": [
+    0.0,
+    0.03
+   ],
+   "refXY": [
+    4.5,
+    3.0
+   ],
+   "fromRefM": 0.03
+  },
+  {
+   "id": "al.barrel",
+   "slug": "wine_barrel_01",
+   "size": [
+    0.756,
+    0.742,
+    1.145
+   ],
+   "box": [
+    4.224,
+    0.629,
+    0.0,
+    4.98,
+    1.371,
+    1.145
+   ],
+   "centre": [
+    4.602,
+    1.0
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    1.0
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wine_barrel_01",
+    "scale": 1.0,
+    "lod": 0.4
+   },
+   "tile": [
+    10,
+    3
+   ],
+   "tileCentre": [
+    4.5,
+    1.0
+   ],
+   "fromTileM": 0.102,
+   "fromTileXY": [
+    0.102,
+    0.0
+   ],
+   "refXY": [
+    4.5,
+    1.0
+   ],
+   "fromRefM": 0.102
+  },
+  {
+   "id": "al.flour_sacks",
+   "slug": "flour_sacks",
+   "size": [
+    0.359,
+    0.95,
+    0.572
+   ],
+   "box": [
+    -4.98,
+    -0.475,
+    0.0,
+    -4.621,
+    0.475,
+    0.572
+   ],
+   "centre": [
+    -4.801,
+    0.0
+   ],
+   "face": "E",
+   "place": [
+    "wall",
+    "W",
+    0.0
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "flour_sacks",
+    "size": 0.95
+   },
+   "tile": [
+    1,
+    4
+   ],
+   "tileCentre": [
+    -4.5,
+    0.0
+   ],
+   "fromTileM": 0.301,
+   "fromTileXY": [
+    -0.301,
+    0.0
+   ],
+   "refXY": [
+    -4.5,
+    0.0
+   ],
+   "fromRefM": 0.301
+  },
+  {
+   "id": "al.tin_crate",
+   "slug": "wooden_crate_01",
+   "size": [
+    0.409,
+    0.825,
+    0.555
+   ],
+   "box": [
+    -4.98,
+    -1.412,
+    0.0,
+    -4.571,
+    -0.588,
+    0.555
+   ],
+   "centre": [
+    -4.776,
+    -1.0
+   ],
+   "face": "E",
+   "place": [
+    "wall",
+    "W",
+    -1.0
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_crate_01",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "tile": [
+    1,
+    5
+   ],
+   "tileCentre": [
+    -4.5,
+    -1.0
+   ],
+   "fromTileM": 0.276,
+   "fromTileXY": [
+    -0.276,
+    0.0
+   ],
+   "refXY": [
+    -4.5,
+    -1.0
+   ],
+   "fromRefM": 0.276
+  },
+  {
+   "id": "al.trunk",
+   "slug": "kit_chest",
+   "size": [
+    0.9,
+    0.547,
+    0.601
+   ],
+   "box": [
+    -3.95,
+    -3.48,
+    0.0,
+    -3.05,
+    -2.933,
+    0.601
+   ],
+   "centre": [
+    -3.5,
+    -3.206
+   ],
+   "face": "N",
+   "place": [
+    "wall",
+    "S",
+    -3.5
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "kit_chest",
+    "size": 0.9
+   },
+   "tile": [
+    2,
+    7
+   ],
+   "tileCentre": [
+    -3.5,
+    -3.0
+   ],
+   "fromTileM": 0.206,
+   "fromTileXY": [
+    0.0,
+    -0.206
+   ],
+   "refXY": [
+    -3.5,
+    -3.0
+   ],
+   "fromRefM": 0.206
+  },
+  {
+   "id": "al.bottle_crate",
+   "slug": "wooden_crate_01",
+   "size": [
+    0.867,
+    0.461,
+    0.699
+   ],
+   "box": [
+    -1.933,
+    -3.48,
+    0.0,
+    -1.067,
+    -3.019,
+    0.699
+   ],
+   "centre": [
+    -1.5,
+    -3.25
+   ],
+   "face": "N",
+   "place": [
+    "wall",
+    "S",
+    -1.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_crate_01",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "tile": [
+    4,
+    7
+   ],
+   "tileCentre": [
+    -1.5,
+    -3.0
+   ],
+   "fromTileM": 0.25,
+   "fromTileXY": [
+    0.0,
+    -0.25
+   ],
+   "refXY": [
+    -1.5,
+    -3.0
+   ],
+   "fromRefM": 0.25
+  },
+  {
+   "id": "al.mortar_table",
+   "slug": "wooden_table_02",
+   "size": [
+    1.134,
+    0.706,
+    0.799
+   ],
+   "box": [
+    -0.867,
+    -3.48,
+    0.0,
+    0.267,
+    -2.774,
+    0.799
+   ],
+   "centre": [
+    -0.3,
+    -3.127
+   ],
+   "face": "N",
+   "place": [
+    "wall",
+    "S",
+    -0.3
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_table_02",
+    "scale": 1.0,
+    "lod": 0.7
+   },
+   "tile": [
+    5,
+    8
+   ],
+   "tileCentre": [
+    -0.5,
+    -4.0
+   ],
+   "fromTileM": 0.896,
+   "fromTileXY": [
+    0.2,
+    0.873
+   ],
+   "refXY": [
+    -0.5,
+    -4.0
+   ],
+   "fromRefM": 0.896
+  },
+  {
+   "id": "al.green_lamp",
+   "slug": "side_table_tall_01",
+   "size": [
+    0.384,
+    0.384,
+    0.761
+   ],
+   "box": [
+    2.308,
+    -1.192,
+    0.0,
+    2.692,
+    -0.808,
+    0.761
+   ],
+   "centre": [
+    2.5,
+    -1.0
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    2.5,
+    -1.0
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "side_table_tall_01",
+    "scale": 1.0,
+    "lod": 0.5,
+    "anchors": {
+     "flame": [
+      0.0,
+      0.0,
+      0.853
+     ]
+    }
+   },
+   "tile": [
+    8,
+    5
+   ],
+   "tileCentre": [
+    2.5,
+    -1.0
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    2.5,
+    -1.0
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "al.cot",
+   "slug": "vintage_day_bed",
+   "size": [
+    0.855,
+    1.973,
+    1.127
+   ],
+   "box": [
+    3.073,
+    -3.436,
+    0.0,
+    3.927,
+    -1.464,
+    1.127
+   ],
+   "centre": [
+    3.5,
+    -2.45
+   ],
+   "face": "W",
+   "place": [
+    "at",
+    3.5,
+    -2.45
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "vintage_day_bed",
+    "scale": 1.0,
+    "lod": 0.7,
+    "bed": {
+     "kind": "day",
+     "axis": "x",
+     "head": "-",
+     "cover": "blanket",
+     "pillows": 1
+    }
+   },
+   "refXY": [
+    3.5,
+    -2.0
+   ],
+   "fromRefM": 0.45,
+   "decor": true,
+   "covers": [
+    "al.under_bed"
+   ],
+   "made": {
+    "kind": "day",
+    "axis": "x",
+    "head": "-",
+    "cover": "blanket",
+    "pillows": 1,
+    "mattress": {
+     "how": "probed",
+     "top": 0.526,
+     "x": [
+      -0.344,
+      0.292
+     ],
+     "y": [
+      -0.946,
+      0.946
+     ]
+    }
+   }
+  },
+  {
+   "id": "al.beam_w",
+   "slug": "box",
+   "size": [
+    0.16,
+    6.98,
+    0.22
+   ],
+   "box": [
+    -3.08,
+    -3.49,
+    2.16,
+    -2.92,
+    3.49,
+    2.38
+   ],
+   "centre": [
+    -3.0,
+    0.0
+   ],
+   "face": "E",
+   "place": [
+    "at",
+    -3.0,
+    0.0
+   ],
+   "spec": {
+    "model": "box",
+    "finish": "wood",
+    "size": [
+     6.98,
+     0.16,
+     0.22
+    ],
+    "label": "Tie beam"
+   },
+   "rise": 2.16,
+   "decor": true
+  },
+  {
+   "id": "al.beam_c",
+   "slug": "box",
+   "size": [
+    0.16,
+    6.98,
+    0.22
+   ],
+   "box": [
+    -0.08,
+    -3.49,
+    2.16,
+    0.08,
+    3.49,
+    2.38
+   ],
+   "centre": [
+    0.0,
+    0.0
+   ],
+   "face": "E",
+   "place": [
+    "at",
+    0.0,
+    0.0
+   ],
+   "spec": {
+    "model": "box",
+    "finish": "wood",
+    "size": [
+     6.98,
+     0.16,
+     0.22
+    ],
+    "label": "Tie beam"
+   },
+   "rise": 2.16,
+   "decor": true
+  },
+  {
+   "id": "al.beam_e",
+   "slug": "box",
+   "size": [
+    0.16,
+    6.98,
+    0.22
+   ],
+   "box": [
+    2.92,
+    -3.49,
+    2.16,
+    3.08,
+    3.49,
+    2.38
+   ],
+   "centre": [
+    3.0,
+    0.0
+   ],
+   "face": "E",
+   "place": [
+    "at",
+    3.0,
+    0.0
+   ],
+   "spec": {
+    "model": "box",
+    "finish": "wood",
+    "size": [
+     6.98,
+     0.16,
+     0.22
+    ],
+    "label": "Tie beam"
+   },
+   "rise": 2.16,
+   "decor": true
+  },
+  {
+   "id": "al.herbs_c",
+   "slug": "box",
+   "size": [
+    0.3,
+    1.6,
+    0.38
+   ],
+   "box": [
+    -0.15,
+    -0.2,
+    1.77,
+    0.15,
+    1.4,
+    2.15
+   ],
+   "centre": [
+    0.0,
+    0.6
+   ],
+   "face": "E",
+   "place": [
+    "at",
+    0.0,
+    0.6
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     1.6,
+     0.3,
+     0.38
+    ],
+    "label": "Herb bundles hung from the beam"
+   },
+   "rise": 1.77,
+   "decor": true
+  },
+  {
+   "id": "al.herbs_e",
+   "slug": "box",
+   "size": [
+    0.3,
+    1.4,
+    0.38
+   ],
+   "box": [
+    2.85,
+    0.9,
+    1.77,
+    3.15,
+    2.3,
+    2.15
+   ],
+   "centre": [
+    3.0,
+    1.6
+   ],
+   "face": "E",
+   "place": [
+    "at",
+    3.0,
+    1.6
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     1.4,
+     0.3,
+     0.38
+    ],
+    "label": "Herb bundles hung from the beam"
+   },
+   "rise": 1.77,
+   "decor": true
+  }
+ ],
+ "greyBoxes": [
+  {
+   "id": "al.drying_frame_0",
+   "label": "Drying frame: slatted trays of petals and roots on four legs",
+   "size": [
+    0.9,
+    0.6,
+    1.35
+   ],
+   "box": [
+    -0.95,
+    2.7,
+    0.0,
+    -0.05,
+    3.3,
+    1.35
+   ]
+  },
+  {
+   "id": "al.drying_frame_1",
+   "label": "Drying frame: slatted trays of petals and roots on four legs",
+   "size": [
+    0.9,
+    0.6,
+    1.35
+   ],
+   "box": [
+    0.05,
+    2.7,
+    0.0,
+    0.95,
+    3.3,
+    1.35
+   ]
+  },
+  {
+   "id": "al.herb_loft",
+   "label": "Herb loft: a corner screen of herb bundles hung thick from a beam, room to crouch behind",
+   "size": [
+    0.95,
+    0.9,
+    2.1
+   ],
+   "box": [
+    4.025,
+    2.58,
+    0.0,
+    4.975,
+    3.48,
+    2.1
+   ]
+  },
+  {
+   "id": "al.beam_w",
+   "label": "Tie beam",
+   "size": [
+    6.98,
+    0.16,
+    0.22
+   ],
+   "box": [
+    -3.08,
+    -3.49,
+    2.16,
+    -2.92,
+    3.49,
+    2.38
+   ]
+  },
+  {
+   "id": "al.beam_c",
+   "label": "Tie beam",
+   "size": [
+    6.98,
+    0.16,
+    0.22
+   ],
+   "box": [
+    -0.08,
+    -3.49,
+    2.16,
+    0.08,
+    3.49,
+    2.38
+   ]
+  },
+  {
+   "id": "al.beam_e",
+   "label": "Tie beam",
+   "size": [
+    6.98,
+    0.16,
+    0.22
+   ],
+   "box": [
+    2.92,
+    -3.49,
+    2.16,
+    3.08,
+    3.49,
+    2.38
+   ]
+  },
+  {
+   "id": "al.herbs_c",
+   "label": "Herb bundles hung from the beam",
+   "size": [
+    1.6,
+    0.3,
+    0.38
+   ],
+   "box": [
+    -0.15,
+    -0.2,
+    1.77,
+    0.15,
+    1.4,
+    2.15
+   ]
+  },
+  {
+   "id": "al.herbs_e",
+   "label": "Herb bundles hung from the beam",
+   "size": [
+    1.4,
+    0.3,
+    0.38
+   ],
+   "box": [
+    2.85,
+    0.9,
+    1.77,
+    3.15,
+    2.3,
+    2.15
+   ]
+  }
+ ],
+ "coverage": {
+  "al.herb_rack_0": {
+   "by": "piece",
+   "id": "al.herb_rack_0"
+  },
+  "al.drying_frame_0": {
+   "by": "piece",
+   "id": "al.drying_frame_0"
+  },
+  "al.drying_frame_1": {
+   "by": "piece",
+   "id": "al.drying_frame_1"
+  },
+  "al.jar_shelf_b": {
+   "by": "piece",
+   "id": "al.jar_shelf_b"
+  },
+  "al.herb_rack_1": {
+   "by": "piece",
+   "id": "al.herb_rack_1"
+  },
+  "al.herb_loft": {
+   "by": "piece",
+   "id": "al.herb_loft"
+  },
+  "al.barrel": {
+   "by": "piece",
+   "id": "al.barrel"
+  },
+  "al.flour_sacks": {
+   "by": "piece",
+   "id": "al.flour_sacks"
+  },
+  "al.tin_crate": {
+   "by": "piece",
+   "id": "al.tin_crate"
+  },
+  "al.trunk": {
+   "by": "piece",
+   "id": "al.trunk"
+  },
+  "al.bottle_crate": {
+   "by": "piece",
+   "id": "al.bottle_crate"
+  },
+  "al.mortar_table": {
+   "by": "piece",
+   "id": "al.mortar_table"
+  },
+  "al.green_lamp": {
+   "by": "piece",
+   "id": "al.green_lamp"
+  },
+  "al.under_bed": {
+   "by": "covers",
+   "id": "al.cot"
+  }
+ },
+ "skip": {},
+ "noColor0": [
+  "al.green_lamp:glow:al.lt_green_lamp"
+ ],
+ "collision": {
+  "name": "HM_Collision_room_apoth_loft",
+  "boxes": 349,
+  "triangles": 4188,
+  "boxesSha1": "a7e9f3d815f8b07752813a2816ae3b10f90823c9"
+ },
+ "walk": {
+  "r0.30": {
+   "spawnFree": true,
+   "reachableShare": 0.69,
+   "tilesReached": 57,
+   "tilesNotReached": [
+    [
+     5,
+     7
+    ],
+    [
+     9,
+     7
+    ]
+   ],
+   "portalNearestReachM": 0.83,
+   "portalFires": true,
+   "pieceNearestM": {
+    "al.herb_rack_0": 0.259,
+    "al.drying_frame_0": 0.307,
+    "al.roots_0": 0.388,
+    "al.drying_frame_1": 0.31,
+    "al.roots_1": 0.395,
+    "al.jar_shelf_b": 0.301,
+    "al.herb_rack_1": 0.294,
+    "al.herb_loft": 0.308,
+    "al.barrel": 0.146,
+    "al.flour_sacks": 0.075,
+    "al.tin_crate": 0.112,
+    "al.trunk": 0.28,
+    "al.bottle_crate": 0.24,
+    "al.mortar_table": 0.309,
+    "al.green_lamp": 0.21,
+    "al.cot": 0.242,
+    "al.beam_w": 0.0,
+    "al.beam_c": 0.0,
+    "al.beam_e": 0.0,
+    "al.herbs_c": 0.0,
+    "al.herbs_e": 0.0
+   }
+  },
+  "r0.35": {
+   "spawnFree": true,
+   "reachableShare": 0.662,
+   "tilesReached": 57,
+   "tilesNotReached": [
+    [
+     5,
+     7
+    ],
+    [
+     9,
+     7
+    ]
+   ],
+   "portalNearestReachM": 0.89,
+   "portalFires": true,
+   "pieceNearestM": {
+    "al.herb_rack_0": 0.318,
+    "al.drying_frame_0": 0.357,
+    "al.roots_0": 0.448,
+    "al.drying_frame_1": 0.364,
+    "al.roots_1": 0.455,
+    "al.jar_shelf_b": 0.346,
+    "al.herb_rack_1": 0.35,
+    "al.herb_loft": 0.355,
+    "al.barrel": 0.193,
+    "al.flour_sacks": 0.103,
+    "al.tin_crate": 0.141,
+    "al.trunk": 0.315,
+    "al.bottle_crate": 0.287,
+    "al.mortar_table": 0.361,
+    "al.green_lamp": 0.252,
+    "al.cot": 0.297,
+    "al.beam_w": 0.0,
+    "al.beam_c": 0.0,
+    "al.beam_e": 0.0,
+    "al.herbs_c": 0.0,
+    "al.herbs_e": 0.0
+   }
+  },
+  "r0.40": {
+   "spawnFree": true,
+   "reachableShare": 0.634,
+   "tilesReached": 57,
+   "tilesNotReached": [
+    [
+     5,
+     7
+    ],
+    [
+     9,
+     7
+    ]
+   ],
+   "portalNearestReachM": 0.93,
+   "portalFires": true,
+   "pieceNearestM": {
+    "al.herb_rack_0": 0.368,
+    "al.drying_frame_0": 0.406,
+    "al.roots_0": 0.488,
+    "al.drying_frame_1": 0.41,
+    "al.roots_1": 0.495,
+    "al.jar_shelf_b": 0.402,
+    "al.herb_rack_1": 0.395,
+    "al.herb_loft": 0.407,
+    "al.barrel": 0.245,
+    "al.flour_sacks": 0.118,
+    "al.tin_crate": 0.171,
+    "al.trunk": 0.351,
+    "al.bottle_crate": 0.334,
+    "al.mortar_table": 0.409,
+    "al.green_lamp": 0.308,
+    "al.cot": 0.323,
+    "al.beam_w": 0.0,
+    "al.beam_c": 0.0,
+    "al.beam_e": 0.0,
+    "al.herbs_c": 0.0,
+    "al.herbs_e": 0.0
+   }
+  }
+ },
+ "checks": {
+  "intersections": [],
+  "floating": [
+   {
+    "id": "al.herb_rack_0",
+    "bottomZ": 1.3
+   },
+   {
+    "id": "al.roots_0",
+    "bottomZ": 1.355
+   },
+   {
+    "id": "al.roots_1",
+    "bottomZ": 1.355
+   },
+   {
+    "id": "al.herb_rack_1",
+    "bottomZ": 1.3
+   },
+   {
+    "id": "al.beam_w",
+    "bottomZ": 2.16
+   },
+   {
+    "id": "al.beam_c",
+    "bottomZ": 2.16
+   },
+   {
+    "id": "al.beam_e",
+    "bottomZ": 2.16
+   },
+   {
+    "id": "al.herbs_c",
+    "bottomZ": 1.77
+   },
+   {
+    "id": "al.herbs_e",
+    "bottomZ": 1.77
+   }
+  ],
+  "backed": {
+   "al.herb_rack_0": {
+    "N": 0.02
+   },
+   "al.drying_frame_0": {
+    "N": 0.2
+   },
+   "al.roots_0": {},
+   "al.drying_frame_1": {
+    "N": 0.2
+   },
+   "al.roots_1": {},
+   "al.jar_shelf_b": {
+    "N": 0.02
+   },
+   "al.herb_rack_1": {
+    "N": 0.02
+   },
+   "al.herb_loft": {
+    "N": 0.02,
+    "E": 0.025
+   },
+   "al.barrel": {
+    "E": 0.02
+   },
+   "al.flour_sacks": {
+    "W": 0.02
+   },
+   "al.tin_crate": {
+    "W": 0.02
+   },
+   "al.trunk": {
+    "S": 0.02
+   },
+   "al.bottle_crate": {
+    "S": 0.02
+   },
+   "al.mortar_table": {
+    "S": 0.02
+   },
+   "al.green_lamp": {},
+   "al.cot": {
+    "S": 0.064
+   },
+   "al.beam_w": {
+    "N": 0.01,
+    "S": 0.01
+   },
+   "al.beam_c": {
+    "N": 0.01,
+    "S": 0.01
+   },
+   "al.beam_e": {
+    "N": 0.01,
+    "S": 0.01
+   },
+   "al.herbs_c": {},
+   "al.herbs_e": {}
+  }
+ },
+ "notes": [],
+ "polyHaven": {
+  "models": [
+   "Shelf_01",
+   "ceramic_vase_02",
+   "dry_branches_medium_01",
+   "oil_tin",
+   "side_table_tall_01",
+   "vintage_day_bed",
+   "wine_barrel_01",
+   "wooden_crate_01",
+   "wooden_table_02"
+  ],
+  "textures": [
+   "beige_wall_001",
+   "dark_wood",
+   "old_wood_floor",
+   "poly_wool_herringbone",
+   "rough_linen",
+   "withered_grass"
+  ]
+ },
+ "meshy": [
+  "herb_rack",
+  "herb_rack",
+  "flour_sacks",
+  "kit_chest"
+ ],
+ "needsOwner": [
+  {
+   "id": "al.herb_loft",
+   "what": "spot",
+   "piece": "al.herb_loft",
+   "fromM": 0.03,
+   "moved": null,
+   "show": false
+  },
+  {
+   "id": "al.trunk",
+   "what": "spot",
+   "piece": "al.trunk",
+   "fromM": 0.206,
+   "moved": null,
+   "show": false
+  },
+  {
+   "id": "al.under_bed",
+   "what": "spot",
+   "piece": "al.cot",
+   "fromM": 0.45,
+   "moved": null,
+   "show": false
+  }
+ ],
+ "seconds": 36.3
+}

@@ -1,0 +1,270 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "rooms",
+ "scene": "cj_cell",
+ "tag": "cj_cell",
+ "tier": 2,
+ "built": "/workspace/job/out/wdi/cj_cell/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-17 21:28:43",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 18.3,
+  "measure_after": 0.1,
+  "pack": 0.1,
+  "save": 0.8,
+  "total": 19.4
+ },
+ "tris_before": {
+  "objects": 18,
+  "tris": 123054,
+  "tris_with_instances": 123054
+ },
+ "script": "/workspace/job/refine/wdi/rooms/refine_rooms.py",
+ "refine": {
+  "changed": [
+   {
+    "replaced": [
+     "HM_Collision_room_cj_cell"
+    ],
+    "why": "the walk collision mesh (no material: it rendered as white boxes round every piece); kept, hidden"
+   },
+   {
+    "replaced": [
+     "cj_cell_Wall_S",
+     "cj_cell_Wall_E",
+     "cj_cell_Wall_N",
+     "cj_cell_Wall_W"
+    ],
+    "why": "plaster with lath or brick at the fallen patches (setkit vic.plaster_wall)"
+   },
+   {
+    "what": "walls: hand-laid plaster, damp, soot, fallen patches",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "cj_cell_Ceiling"
+    ],
+    "why": "sagging lath-and-plaster ceiling (setkit vic.ceiling)"
+   },
+   {
+    "what": "ceiling: lath and plaster, smoked over the flames",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "cj_cell_Floor"
+    ],
+    "why": "separate worn boards or flagstones (setkit)"
+   },
+   {
+    "what": "floor: flagstones with trodden paths",
+    "objects": 3
+   },
+   {
+    "replaced": [
+     "cj_cell_cj_lamp_flame"
+    ],
+    "why": "the flame cone -> a tallow candle with its flame (setkit metal.candle)"
+   },
+   {
+    "what": "lamp cj_lt_lamp: tallow candle on the candlestick",
+    "objects": 1
+   },
+   {
+    "what": "grit and dust along the walls (setkit scatter.lumps)",
+    "objects": 4
+   },
+   {
+    "what": "strewn straw",
+    "objects": 58
+   },
+   {
+    "what": "a printed bill (bill_licence.png) on the N wall",
+    "objects": 1
+   },
+   {
+    "what": "a printed bill (bill_ales.png) on the W wall",
+    "objects": 1
+   },
+   {
+    "what": "crates_sacks (catalogue model) against the N wall",
+    "objects": 2
+   },
+   {
+    "what": "a beaded matchboard dado 1.05 m high on every free stretch of wall (setkit vic.matchboard)",
+    "objects": 4
+   },
+   {
+    "what": "pewter tankards on a hanging rack against the E wall (wdi_tankard_rack)",
+    "objects": 2
+   },
+   {
+    "what": "builder materials relit (unlit export tree -> Principled, same image and factor)",
+    "materials": 13
+   }
+  ],
+  "kept": [
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     -3.5,
+     1.5,
+     1.6
+    ],
+    "target": [
+     -3.5,
+     -3.0,
+     1.2
+    ],
+    "lens": 20.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     -4.3,
+     2.3,
+     1.8
+    ],
+    "target": [
+     4.3,
+     -2.3,
+     1.0
+    ],
+    "lens": 16.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     2.483,
+     1.297,
+     1.3
+    ],
+    "target": [
+     4.788,
+     2.5,
+     1.026
+    ],
+    "lens": 28.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     -0.868,
+     0.051,
+     1.6
+    ],
+    "target": [
+     3.625,
+     -0.212,
+     0.9
+    ],
+    "lens": 24.0
+   }
+  ],
+  "lights": [
+   {
+    "name": "RF_Cjcell_L_Moon",
+    "watts": 520.0,
+    "note": "the moon through its window; a weak sun for the night outside"
+   },
+   {
+    "name": "RF_Cjcell_L_Lamp_Candle_cj_lt_lamp",
+    "watts": 9.0,
+    "at": [
+     4.788,
+     2.5,
+     1.074
+    ]
+   },
+   {
+    "name": "RF_Cjcell_L_Lamp_pool_cj_lt_lamp",
+    "watts": 60.0,
+    "at": [
+     4.788,
+     2.5,
+     1.107
+    ]
+   },
+   {
+    "name": "RF_Cjcell_L_Fill_room",
+    "watts": 3.45,
+    "at": [
+     0.0,
+     0.0,
+     2.35
+    ]
+   }
+  ],
+  "notes": [
+   "no model (grey boxes left as built): cj.barbell (Barbell: an iron bar with two cast plates, resting on a low wooden stand); cj.sparring_post (Sparring post: a leather-padded timber post on a cross foot)",
+   "table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+   "triangles in the project's meshes before: 122646",
+   "the walk GLB is not rebuilt from this file: the refined .blend is for stills and film; refine/wdi/check.sh proves the contract nodes did not move and runs the project's own checks"
+  ]
+ },
+ "added_objects": 87,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 55,
+  "tris": 1007305,
+  "tris_with_instances": 1977985
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 116282027,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "crates_sacks",
+   "section": "scp_sets",
+   "file": "crates_sacks.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 31 objects, 123054 triangles, 0 cameras",
+  "1s step ok: shell: walls",
+  "1s step ok: shell: ceiling",
+  "4s step ok: shell: floor",
+  "4s step ok: grey box cj.barbell",
+  "4s step ok: grey box cj.sparring_post",
+  "4s note: no model (grey boxes left as built): cj.barbell (Barbell: an iron bar with two cast plates, resting on a low wooden stand); cj.sparring_post (Sparring post: a leather-padded timber post on a cross foot)",
+  "5s step ok: candle cj_lt_lamp",
+  "5s step ok: bar cloth",
+  "5s note: table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+  "5s step ok: grit",
+  "5s step ok: straw",
+  "5s step ok: bill 0",
+  "5s step ok: bill 1",
+  "6s prop RF_cj_cell_crates_sacks: 1 objects from crates_sacks.glb",
+  "6s step ok: clutter crates_sacks",
+  "6s step ok: dado",
+  "6s step ok: wall posts",
+  "6s ctx.prop(wdi_tankard_rack) failed: AssetNotFound: prop 'wdi_tankard_rack' is not in props.json",
+  "17s step ok: wdi_tankard_rack",
+  "17s step ok: dress",
+  "18s step ok: relight",
+  "19s saved refined.blend: 123054 -> 1007305 triangles, 87 objects added"
+ ]
+}

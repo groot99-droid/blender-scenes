@@ -1,0 +1,758 @@
+{
+  "core_version": 1,
+  "section": "levels",
+  "geometry_md5": "333798b4a4be8422fcba37789e79342f",
+  "shell_md5": "9e67991f52280913cd13b11c00f776c7",
+  "shell": {
+    "vertices": 211624,
+    "triangles": 423182,
+    "boundary_edges": 64,
+    "boundary_edges_outside_openings": 0,
+    "nonmanifold_edges": 0,
+    "blocks": {
+      "active": 417,
+      "total": 6480
+    },
+    "core_clip_fraction": 0.01836,
+    "chunks": 48,
+    "max_chunk_triangles": 28180,
+    "closed": true
+  },
+  "collision": {
+    "raw": 113383,
+    "near_routes": 67953,
+    "decimated": 41691,
+    "proxies": 120,
+    "total": 41811,
+    "target": 60000,
+    "ceiling": 150000,
+    "field_deviation_m": {
+      "max": 0.0959,
+      "p99": 0.0337
+    }
+  },
+  "formations": {
+    "triangles": 9760,
+    "items": [],
+    "decor": {
+      "candidates": 848,
+      "made": {
+        "stalactite": 2,
+        "stalagmite": 13,
+        "column": 0,
+        "block": 0,
+        "straw": 0,
+        "curtain": 0,
+        "rimstone": 0,
+        "crystal": 0,
+        "icicle": 0,
+        "rock": 54,
+        "pool": 0,
+        "helictite": 0,
+        "flower": 0,
+        "sheet": 1,
+        "shelf": 0,
+        "boss": 29,
+        "crust": 19
+      },
+      "collide": 0,
+      "skipped": {
+        "off_shell": 4,
+        "wall_room": 22,
+        "mite_room": 36,
+        "block_room": 25
+      },
+      "showpieces": {
+        "wanted": 0,
+        "made": 0,
+        "kinds": {}
+      },
+      "pieces": 118,
+      "triangles": 9760,
+      "proxy_triangles": 0,
+      "seconds": 8.16,
+      "shell_gap": {
+        "pieces": 118,
+        "floating": 0,
+        "floating_by_kind": {},
+        "by_kind_max": {
+          "boss": 0.0,
+          "stalagmite": 0.0,
+          "crust": 0.0,
+          "rock": 0.0,
+          "sheet": 0.0,
+          "stalactite": 0.0
+        },
+        "worst": {
+          "piece": 0,
+          "kind": "boss",
+          "gap": 0.0,
+          "at": [
+            96.16,
+            -8.15,
+            -35.24
+          ],
+          "rim": -0.068
+        }
+      }
+    }
+  },
+  "budget": {
+    "triangles_loaded": 432942,
+    "target": 1500000,
+    "draw_calls_est": 242,
+    "collision_total": 41811
+  },
+  "zones": [
+    {
+      "node": "Trav_lv_plug_0",
+      "id": "lv_plug_0",
+      "wdi_traverse": "crawl",
+      "centre": [
+        109.05,
+        -14.375,
+        -37.8
+      ],
+      "size": [
+        3.51283,
+        1.3,
+        2.0
+      ],
+      "axis_x": [
+        0.996347,
+        -0.085401,
+        0.0
+      ],
+      "axis_y": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis_z": [
+        -0.085401,
+        -0.996347,
+        0.0
+      ],
+      "yaw_deg": -4.8991,
+      "source": "lv_plug"
+    },
+    {
+      "node": "Trav_lv_plug_1",
+      "id": "lv_plug_1",
+      "wdi_traverse": "crawl",
+      "centre": [
+        110.8,
+        -17.325,
+        -37.8
+      ],
+      "size": [
+        5.6,
+        1.3,
+        2.0
+      ],
+      "axis_x": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "axis_y": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis_z": [
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "yaw_deg": -90.0,
+      "source": "lv_plug"
+    },
+    {
+      "node": "Trav_lv_ladder_face",
+      "id": "lv_ladder_face",
+      "wdi_traverse": "climb",
+      "centre": [
+        145.0,
+        20.6,
+        -2.75
+      ],
+      "size": [
+        1.2,
+        4.5,
+        1.2
+      ],
+      "axis_x": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "axis_y": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis_z": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "yaw_deg": -0.0,
+      "source": "lv_ladder_face"
+    }
+  ],
+  "separation": {
+    "min_rock_m": 0.6,
+    "pairs": []
+  },
+  "clearance": [
+    {
+      "id": "lv_deadend",
+      "profile": "drift",
+      "samples": 75,
+      "min_width": 1.78,
+      "max_width": 2.22,
+      "min_height": 2.28,
+      "max_height": 2.36,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "lv_first",
+      "profile": "drift",
+      "samples": 18,
+      "min_width": 2.02,
+      "max_width": 2.06,
+      "min_height": 2.4,
+      "max_height": 2.44,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "lv_incline_1",
+      "profile": "drift",
+      "samples": 16,
+      "min_width": 2.1,
+      "max_width": 2.24,
+      "min_height": 2.28,
+      "max_height": 2.52,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "lv_incline_2",
+      "profile": "drift",
+      "samples": 0
+    },
+    {
+      "id": "lv_incline_3",
+      "profile": "drift",
+      "samples": 27,
+      "min_width": 2.1,
+      "max_width": 2.26,
+      "min_height": 2.28,
+      "max_height": 2.54,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "lv_incline_4",
+      "profile": "drift",
+      "samples": 0
+    },
+    {
+      "id": "lv_incline_5",
+      "profile": "drift",
+      "samples": 27,
+      "min_width": 2.1,
+      "max_width": 2.26,
+      "min_height": 2.28,
+      "max_height": 2.54,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "lv_incline_6",
+      "profile": "drift",
+      "samples": 0
+    },
+    {
+      "id": "lv_incline_7",
+      "profile": "drift",
+      "samples": 17,
+      "min_width": 2.12,
+      "max_width": 2.28,
+      "min_height": 2.3,
+      "max_height": 2.56,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "lv_longdrift_1",
+      "profile": "drift",
+      "samples": 12,
+      "min_width": 1.98,
+      "max_width": 2.06,
+      "min_height": 2.38,
+      "max_height": 2.44,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "lv_longdrift_2",
+      "profile": "drift",
+      "samples": 13,
+      "min_width": 1.98,
+      "max_width": 2.44,
+      "min_height": 2.4,
+      "max_height": 2.44,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "lv_longdrift_3",
+      "profile": "drift",
+      "samples": 2,
+      "min_width": 1.76,
+      "max_width": 1.84,
+      "min_height": 2.4,
+      "max_height": 2.46,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "lv_longdrift_4",
+      "profile": "drift",
+      "samples": 0
+    },
+    {
+      "id": "lv_longdrift_4r",
+      "profile": "drift",
+      "samples": 0
+    },
+    {
+      "id": "lv_platform_1",
+      "profile": "drift",
+      "samples": 0
+    },
+    {
+      "id": "lv_platform_1r",
+      "profile": "drift",
+      "samples": 4,
+      "min_width": 1.78,
+      "max_width": 2.02,
+      "min_height": 2.38,
+      "max_height": 2.44,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "lv_plug",
+      "profile": "crawl",
+      "samples": 25,
+      "min_width": 1.55,
+      "max_width": 1.68,
+      "min_height": 1.06,
+      "max_height": 1.1,
+      "need": [
+        0.8,
+        1.0
+      ],
+      "mode": "crawl",
+      "ok": true
+    },
+    {
+      "id": "lv_second_1",
+      "profile": "drift",
+      "samples": 12,
+      "min_width": 1.98,
+      "max_width": 2.46,
+      "min_height": 2.38,
+      "max_height": 2.44,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "lv_second_2",
+      "profile": "drift",
+      "samples": 14,
+      "min_width": 1.98,
+      "max_width": 2.08,
+      "min_height": 2.38,
+      "max_height": 2.44,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "lv_second_3",
+      "profile": "drift",
+      "samples": 3,
+      "min_width": 1.98,
+      "max_width": 2.04,
+      "min_height": 2.38,
+      "max_height": 2.42,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "lv_second_4",
+      "profile": "drift",
+      "samples": 1,
+      "min_width": 1.98,
+      "max_width": 2.02,
+      "min_height": 2.42,
+      "max_height": 2.42,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "lv_second_5",
+      "profile": "drift",
+      "samples": 0
+    },
+    {
+      "id": "lv_second_5r",
+      "profile": "drift",
+      "samples": 0
+    },
+    {
+      "id": "lv_wet",
+      "profile": "drift",
+      "samples": 24,
+      "min_width": 1.98,
+      "max_width": 2.06,
+      "min_height": 2.38,
+      "max_height": 2.46,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    }
+  ],
+  "seams": [
+    {
+      "id": "white_levels",
+      "neighbour": "white",
+      "overlap_faces": 694,
+      "arrival_mode": "walk"
+    },
+    {
+      "id": "spar_levels",
+      "neighbour": "spar",
+      "overlap_faces": 680,
+      "arrival_mode": "walk"
+    },
+    {
+      "id": "bottom_levels",
+      "neighbour": "bottom",
+      "overlap_faces": 96,
+      "arrival_mode": "crawl"
+    },
+    {
+      "id": "levels_adit",
+      "neighbour": "adit",
+      "overlap_faces": 1270,
+      "arrival_mode": "walk"
+    }
+  ],
+  "flood": {
+    "states": 19606,
+    "reached_by_mode": {
+      "walk": 18928,
+      "crawl": 678,
+      "sidle": 0,
+      "thin": 0
+    },
+    "levels": 37,
+    "seeds": [
+      {
+        "id": "undermere_levels",
+        "kind": "spawn",
+        "mode": "walk",
+        "found": true
+      },
+      {
+        "id": "white_levels",
+        "kind": "seam_arrival",
+        "mode": "walk",
+        "found": true
+      },
+      {
+        "id": "spar_levels",
+        "kind": "seam_arrival",
+        "mode": "walk",
+        "found": true
+      },
+      {
+        "id": "bottom_levels",
+        "kind": "seam_arrival",
+        "mode": "crawl",
+        "found": true
+      },
+      {
+        "id": "levels_adit",
+        "kind": "seam_arrival",
+        "mode": "walk",
+        "found": true
+      }
+    ],
+    "seeds_from_primary_spawn": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "targets": [
+      {
+        "id": "white_levels",
+        "kind": "seam_portal",
+        "reached": true,
+        "from_primary_spawn": true
+      },
+      {
+        "id": "spar_levels",
+        "kind": "seam_portal",
+        "reached": true,
+        "from_primary_spawn": true
+      },
+      {
+        "id": "bottom_levels",
+        "kind": "seam_portal",
+        "reached": true,
+        "from_primary_spawn": true
+      },
+      {
+        "id": "levels_adit",
+        "kind": "seam_portal",
+        "reached": true,
+        "from_primary_spawn": true
+      }
+    ],
+    "traps": 0,
+    "trap_samples": [],
+    "wedged": false,
+    "wedge_samples": [],
+    "undesigned": 0,
+    "undesigned_samples": [],
+    "unguarded_drops": [],
+    "declared_drops_used": 0,
+    "crawl_slips": 0,
+    "falls_caught_by_climbs": 15,
+    "voids": 0,
+    "crack_falls": 0,
+    "crack_samples": [],
+    "zones": [
+      {
+        "id": "lv_plug_0",
+        "kind": "crawl",
+        "passage": "lv_plug",
+        "segments": 2,
+        "ends_found": [
+          true,
+          true
+        ],
+        "traversable": true,
+        "bypassable": false,
+        "mandatory": true,
+        "segments_walked_round": [],
+        "walked_in": [
+          0.0,
+          0.0
+        ],
+        "alternatives": [],
+        "seam_ends": [
+          null,
+          "bottom_levels"
+        ],
+        "bypassed_end_to_end": false
+      },
+      {
+        "id": "lv_plug_1",
+        "kind": "crawl",
+        "passage": "lv_plug",
+        "segments": 2,
+        "ends_found": [
+          true,
+          true
+        ],
+        "traversable": true,
+        "bypassable": false,
+        "mandatory": true,
+        "segments_walked_round": [],
+        "walked_in": [
+          0.0,
+          0.0
+        ],
+        "alternatives": [],
+        "seam_ends": [
+          null,
+          "bottom_levels"
+        ],
+        "bypassed_end_to_end": false
+      },
+      {
+        "id": "lv_ladder_face",
+        "kind": "climb",
+        "passage": "lv_ladder_face",
+        "segments": 1,
+        "ends_found": [
+          true,
+          true
+        ],
+        "traversable": true,
+        "bypassable": false,
+        "mandatory": true,
+        "segments_walked_round": [],
+        "walked_in": [
+          0.0,
+          0.0
+        ],
+        "alternatives": [],
+        "seam_ends": [
+          null,
+          null
+        ],
+        "bypassed_end_to_end": false
+      }
+    ],
+    "seconds": 13.01,
+    "ok": true
+  },
+  "column_openings": {
+    "top": 0,
+    "bottom": 0
+  },
+  "warnings": [
+    "joins: 'ad_shaftside' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_2' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_2' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_2' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_2' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_2' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_2' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_2' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_2' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'bo_plug' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'sp_elbow' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'sp_elbow' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'sp_elbow' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'sp_elbow' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'sp_m1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'sp_m1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'sp_m1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'sp_m1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'wh_holing_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'wh_holing_2' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'wh_holing_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'wh_holing_2' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'wh_holing_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'wh_holing_2' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'wh_holing_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'wh_holing_2' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'wh_holing_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'wh_holing_2' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'wh_trunk2' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'wh_trunk2' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'wh_trunk2' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'wh_trunk2' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'wh_trunk2' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_shaftside' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_shaftside' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_shaftside' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'wh_holing_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'wh_holing_2' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'wh_trunk2' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'sp_elbow' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'sp_m1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_2' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'wh_holing_2' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'sp_elbow' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_2' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_2r' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_2r' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_2r' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_2r' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_2r' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_2r' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_2r' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_2r' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'wh_holing_2r' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'wh_holing_2r' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'wh_holing_2r' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'wh_holing_2r' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'wh_holing_2r' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'wh_holing_2r' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ad_doorway_2r' is not one of this section's passages or chambers (a neighbour's?)"
+  ],
+  "seconds": 56.9,
+  "ok": true,
+  "problems": []
+}

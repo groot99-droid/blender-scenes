@@ -1,0 +1,2033 @@
+{
+ "version": 1,
+ "scene": "cottage_fisher",
+ "name": "The fisher's cottage",
+ "built": "2026-12-17 21:29:47",
+ "script": "tools/blender/meshy_room_build.py",
+ "source": {
+  "script": "tools/blender/meshy_room_build.py",
+  "scriptMd5": "2bc27b19a54bc31f922f3251f041ccb7",
+  "room": "tools/blender/meshy_rooms/cottage_fisher.json",
+  "roomMd5": "e3ca513f96091c04c7262ac2ec982d8d",
+  "roomBakeMd5": "ac7c67b1fc893e61a14acda286f988a9",
+  "look": "tools/blender/meshy_looks/interior_fp.json",
+  "lookMd5": "a7cf9838667302c7edcf6986b2528cf1",
+  "lookBakeMd5": "8c5dccc93bd5499d0245e4917981e800",
+  "lookRoomMd5": "011e245c87b18741c167db570a494d20",
+  "kit": "tools/blender/meshy_interior_build.py",
+  "kitMd5": "8a7a0c0668084b48e9e4ec3a0c79126b",
+  "loader": "tools/blender/meshy_room_file.py",
+  "loaderMd5": "011a4a874ae7a3c174a0b55a00939dfc",
+  "roomSchema": "v2",
+  "layout": "default",
+  "argv": [
+   "--scene",
+   "cottage_fisher",
+   "--out",
+   "build",
+   "--no-bake"
+  ],
+  "blender": "5.2.1 LTS"
+ },
+ "layout": "default",
+ "layouts": {
+  "default": null,
+  "others": []
+ },
+ "light": {
+  "setting": "cottage",
+  "weights": {
+   "candle": 1.2,
+   "fire": 2.5,
+   "fill": 0.06
+  },
+  "numbers": {
+   "candle_wall": 27.3,
+   "far_wall": 23.3,
+   "far_wall_is": "Wall_E",
+   "far_over_candle": 0.853,
+   "dim_floor": 36.2
+  },
+  "settings": {
+   "last": {
+    "label": "as the last build",
+    "mix": {
+     "candle": 1.0,
+     "moon": 1.0,
+     "fill": 1.0
+    },
+    "note": "the lamps at the look's own powers (the build of 2026-11-15 that the re-check judged: candle 38 W, moon 0.9, fill 16 W near-white): the dim half lighter and calmer. By light_numbers: the far wall 0.44 of the candle wall, the moon's patch 1.25 times the floor round it"
+   },
+   "midway": {
+    "label": "midway",
+    "mix": {
+     "candle": 1.0,
+     "moon": 2.3,
+     "fill": 0.6
+    },
+    "note": "half way between the other two in those two numbers (the far wall over the candle wall, the moon's patch over the floor round it; the manifest's light.numbers has them for every build)"
+   },
+   "first": {
+    "label": "as the first build",
+    "mix": {
+     "candle": 1.0,
+     "moon": 3.5,
+     "fill": 0.3
+    },
+    "note": "the first build's contrast (it had a 7 W warm fill and let the dim half fall under ink): the fill at 0.3 and the moon at 3.5 times, so the far wall is 0.34 of the candle wall and the patch 1.75 times the floor (the first build: 0.36 and 1.62 by the same measure). The ink floor keeps the dim half's floor and furniture above ink, so the options differ most in the far walls, the ceiling's dim part and the moon's patch"
+   },
+   "cottage": {
+    "label": "the cottage",
+    "mix": {
+     "candle": 1.2,
+     "fire": 2.5,
+     "fill": 0.06
+    }
+   }
+  },
+  "note": "numbers: meshy_room_build.light_numbers (display luminance 0..255)",
+  "exposureFrom": [
+   "fc.lt_lamp",
+   "fc.lt_hearth"
+  ],
+  "hosts": [
+   "fc.dining_table",
+   "fc.fireplace_e"
+  ]
+ },
+ "spots": [
+  {
+   "id": "fc.wardrobe",
+   "kind": "hide",
+   "variant": "wardrobe",
+   "tile": [
+    2,
+    1
+   ],
+   "tileCentre": [
+    -3.5,
+    3.0
+   ],
+   "piece": "fc.wardrobe",
+   "centre": [
+    -3.5,
+    3.028
+   ],
+   "box": [
+    -4.266,
+    2.577,
+    0.0,
+    -2.734,
+    3.48,
+    2.1
+   ],
+   "fromTileM": 0.028,
+   "face": "S",
+   "bodyNearestM": {
+    "r0.30": 0.267,
+    "r0.35": 0.327,
+    "r0.40": 0.367
+   }
+  },
+  {
+   "id": "fc.crate_pile",
+   "kind": "body",
+   "variant": "cratePile",
+   "tile": [
+    8,
+    4
+   ],
+   "tileCentre": [
+    2.5,
+    0.0
+   ],
+   "piece": "fc.crate_pile",
+   "centre": [
+    2.5,
+    0.0
+   ],
+   "box": [
+    1.917,
+    -0.418,
+    0.0,
+    3.083,
+    0.418,
+    0.814
+   ],
+   "fromTileM": 0.0,
+   "face": "W",
+   "bodyNearestM": {
+    "r0.30": 0.0,
+    "r0.35": 0.012,
+    "r0.40": 0.032
+   }
+  }
+ ],
+ "pillows": [
+  {
+   "grid_top": [
+    35,
+    23
+   ],
+   "grid_under": [
+    69,
+    44
+   ],
+   "lattice": [
+    135,
+    90
+   ],
+   "steep_thresholds": [
+    0.042,
+    0.011
+   ],
+   "verts": 3841,
+   "faces": 7678,
+   "passes": 4,
+   "bedding_edge_samples": 55682,
+   "air_over_1cm_share": 0.0607,
+   "air_max": 0.1904,
+   "air_median": 0.0035,
+   "least_clearance": 0.00248,
+   "thick_min": 0.0204,
+   "thick_max": 0.2405,
+   "top_max": 0.8143,
+   "bedding": [
+    0.374,
+    0.751
+   ]
+  }
+ ],
+ "area": {
+  "name": "Area_room_cottage_fisher",
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "extras": {
+   "wdi_indoor": true,
+   "wdi_exposure": 6.3,
+   "wdi_baked": true,
+   "wdi_k": 0.06309912075387797,
+   "wdi_scene": "cottage_fisher",
+   "wdi_name": "The fisher's cottage",
+   "wdi_light_mode": "COMPAT",
+   "wdi_color0": "baked diffuse light (direct + indirect) x wdi_k, linear, FLOAT VEC3; unlit materials"
+  }
+ },
+ "bounds": {
+  "room": [
+   -5.0,
+   -3.5,
+   0.0,
+   5.0,
+   3.5,
+   2.7
+  ],
+  "wallThickness": 0.3
+ },
+ "openings": [
+  {
+   "id": "fc.door",
+   "kind": "door",
+   "side": "S",
+   "tile": [
+    5,
+    8
+   ],
+   "at": -0.5,
+   "a": -0.95,
+   "b": -0.05,
+   "z0": 0.0,
+   "z1": 2.0,
+   "style": "panel",
+   "portal": "fc.door",
+   "prop": null,
+   "outside": null,
+   "foot": [
+    -0.5,
+    -3.5
+   ]
+  }
+ ],
+ "sceneFlags": {
+  "dark": false
+ },
+ "spawns": [
+  {
+   "name": "Spawn_cottage_fisher_door",
+   "local": [
+    -0.5,
+    -2.65,
+    0.0
+   ],
+   "facing": "n",
+   "label": "By the door",
+   "district": "The fisher's cottage",
+   "tile": [
+    5,
+    7
+   ],
+   "moved": {
+    "fromM": [
+     -0.5,
+     -3.0
+    ],
+    "sideRunBeforeM": 0.5,
+    "sideRunM": 0.85
+   }
+  }
+ ],
+ "portals": [
+  {
+   "name": "Portal_fc.door",
+   "id": "fc.door",
+   "local": [
+    -0.5,
+    -3.5,
+    0.0
+   ],
+   "to": "overworld",
+   "toSpawn": "cottage",
+   "kind": "door",
+   "tile": [
+    5,
+    8
+   ],
+   "placed": "door_foot",
+   "opening": "fc.door",
+   "noise": "door",
+   "oneWay": false,
+   "elevationDelta": 0
+  }
+ ],
+ "lights": [
+  {
+   "name": "cottage_fisher_Light_fc_lt_lamp",
+   "id": "fc.lt_lamp",
+   "kind": "lamp",
+   "type": "POINT",
+   "location": [
+    -0.7,
+    1.0,
+    1.029
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 2.8773,
+   "gltfIntensity": 0.22897,
+   "role": "lamp",
+   "group": "candle",
+   "lightName": "fc.lt_lamp",
+   "anchor": {
+    "piece": "fc.dining_table",
+    "name": "flame"
+   },
+   "at": [
+    -0.7,
+    1.0,
+    1.017
+   ]
+  },
+  {
+   "name": "cottage_fisher_Light_fc_lt_hearth",
+   "id": "fc.lt_hearth",
+   "kind": "fire",
+   "type": "POINT",
+   "location": [
+    -4.68,
+    1.0,
+    0.332
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 9.4649,
+   "gltfIntensity": 0.75319,
+   "role": "fire",
+   "group": "fire",
+   "lightName": "fc.lt_hearth",
+   "anchor": {
+    "piece": "fc.fireplace_e",
+    "name": "fire"
+   },
+   "at": [
+    -4.68,
+    1.0,
+    0.32
+   ]
+  }
+ ],
+ "lightsDropped": [],
+ "bakeGroups": [
+  {
+   "group": "candle",
+   "lights": [
+    "fc.lt_lamp"
+   ],
+   "vertices": 123773,
+   "seconds": null
+  },
+  {
+   "group": "fire",
+   "lights": [
+    "fc.lt_hearth"
+   ],
+   "vertices": 123773,
+   "seconds": null
+  },
+  {
+   "group": "fill",
+   "lights": [
+    "fill panel"
+   ],
+   "vertices": 123773,
+   "seconds": null
+  }
+ ],
+ "glows": [
+  {
+   "name": "cottage_fisher_fc_fireplace_e_glow",
+   "light": null,
+   "piece": "fc.fireplace_e",
+   "shape": "box",
+   "material": "M_coal",
+   "points": [
+    [
+     -4.62,
+     1.0,
+     0.02
+    ]
+   ]
+  }
+ ],
+ "exposure": {
+  "E": 0.39752446074943126,
+  "E_pool": 0.39752446074943126,
+  "E_cap": 12.438682784479136,
+  "pool_p90": 0.1969453020077525,
+  "hot_p99": 0.6166381300678853,
+  "hot_p99_display": 0.5573358164888131,
+  "far_p2": 0.0004783524195132533,
+  "far_p10": 0.0006004514071291045,
+  "ink_D": 0.01101676564186678,
+  "far_p2_over_ink": 0.017260672850527285,
+  "far_p10_over_ink": 0.021666442727812082,
+  "far_p10_display": 3.6679017305412576e-06,
+  "ink_display": 0.07902901960784313,
+  "pool_p90_each": [
+   0.032862,
+   0.196945
+  ],
+  "k": 0.06309912075387797,
+  "wdi_exposure": 6.300000000000001,
+  "ink_target_luma": 22.65,
+  "below_ink_vertices": 114464,
+  "total_vertices": 123773,
+  "below_ink_share": 0.9248,
+  "lilac_fixed_vertices": 0,
+  "purple_guard_vertices": 15,
+  "step_ratio": 2.5,
+  "step_raised_vertices": 576,
+  "hot_eased_vertices": 1292,
+  "share_at_floor": {
+   "cottage_fisher_Wall_E": 1.0,
+   "cottage_fisher_Door_fc_door": 1.0,
+   "cottage_fisher_fc_wardrobe": 1.0,
+   "cottage_fisher_fc_spade": 1.0,
+   "cottage_fisher_fc_tool_rack": 1.0,
+   "cottage_fisher_fc_basket": 1.0,
+   "cottage_fisher_fc_bucket": 1.0,
+   "cottage_fisher_Skirting": 0.959,
+   "cottage_fisher_Floor": 0.907,
+   "cottage_fisher_DoorKnob_fc_door": 0.904,
+   "cottage_fisher_fc_cot": 0.891,
+   "cottage_fisher_fc_nets": 0.855
+  },
+  "corners": {
+   "SW": {
+    "vertices": 1080,
+    "raw_median_ink": 0.16,
+    "raw_p5_ink": 0.02,
+    "lifted_median_ink": 1.24,
+    "lifted_p5_ink": 1.15,
+    "display_median": 0.101
+   },
+   "SE": {
+    "vertices": 1080,
+    "raw_median_ink": 0.12,
+    "raw_p5_ink": 0.01,
+    "lifted_median_ink": 1.16,
+    "lifted_p5_ink": 1.15,
+    "display_median": 0.093
+   },
+   "NW": {
+    "vertices": 924,
+    "raw_median_ink": 0.42,
+    "raw_p5_ink": 0.07,
+    "lifted_median_ink": 1.56,
+    "lifted_p5_ink": 1.19,
+    "display_median": 0.125
+   },
+   "NE": {
+    "vertices": 1080,
+    "raw_median_ink": 0.11,
+    "raw_p5_ink": 0.02,
+    "lifted_median_ink": 1.17,
+    "lifted_p5_ink": 1.15,
+    "display_median": 0.094
+   }
+  },
+  "bakeSeconds": 0.0,
+  "samples": 0,
+  "light": "cottage",
+  "weights": {
+   "candle": 1.2,
+   "fire": 2.5,
+   "fill": 0.06
+  },
+  "lightNumbers": {
+   "candle_wall": 27.3,
+   "far_wall": 23.3,
+   "far_wall_is": "Wall_E",
+   "far_over_candle": 0.853,
+   "dim_floor": 36.2
+  }
+ },
+ "counts": {
+  "triangles": 207527,
+  "vertices": 123792
+ },
+ "perObject": {
+  "cottage_fisher_Floor": [
+   56000,
+   28341
+  ],
+  "cottage_fisher_Ceiling": [
+   14000,
+   7171
+  ],
+  "cottage_fisher_Wall_S": [
+   10444,
+   5829
+  ],
+  "cottage_fisher_Wall_E": [
+   7840,
+   4089
+  ],
+  "cottage_fisher_Wall_N": [
+   11200,
+   5829
+  ],
+  "cottage_fisher_Wall_W": [
+   7840,
+   4089
+  ],
+  "cottage_fisher_Skirting": [
+   4968,
+   2900
+  ],
+  "cottage_fisher_Door_fc_door": [
+   3596,
+   1848
+  ],
+  "cottage_fisher_DoorKnob_fc_door": [
+   472,
+   250
+  ],
+  "cottage_fisher_fc_wardrobe": [
+   23361,
+   18752
+  ],
+  "cottage_fisher_fc_spade": [
+   3586,
+   2457
+  ],
+  "cottage_fisher_fc_tool_rack": [
+   1280,
+   642
+  ],
+  "cottage_fisher_fc_nets": [
+   1152,
+   578
+  ],
+  "cottage_fisher_fc_basket": [
+   4462,
+   3055
+  ],
+  "cottage_fisher_fc_fireplace_e": [
+   8372,
+   4922
+  ],
+  "cottage_fisher_fc_cot": [
+   6817,
+   4394
+  ],
+  "cottage_fisher_fc_cot_coverlet": [
+   4824,
+   2513
+  ],
+  "cottage_fisher_fc_cot_pillows": [
+   7678,
+   3841
+  ],
+  "cottage_fisher_fc_dining_table": [
+   8009,
+   5451
+  ],
+  "cottage_fisher_fc_dining_table_flame": [
+   18,
+   11
+  ],
+  "cottage_fisher_fc_stool_n": [
+   3846,
+   3122
+  ],
+  "cottage_fisher_fc_stool_s": [
+   3846,
+   3122
+  ],
+  "cottage_fisher_fc_crate_pile": [
+   10536,
+   7722
+  ],
+  "cottage_fisher_fc_bucket": [
+   3368,
+   2856
+  ],
+  "cottage_fisher_fc_fireplace_e_glow": [
+   12,
+   8
+  ]
+ },
+ "materials": [
+  {
+   "name": "cottage_fisher_M_floor",
+   "kind": "surface",
+   "image": "cottage_fisher_T_floor",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.8,
+    0.95,
+    0.76
+   ],
+   "albedo": [
+    0.0847,
+    0.0705,
+    0.0384
+   ],
+   "exported": null
+  },
+  {
+   "name": "cottage_fisher_M_wall",
+   "kind": "surface",
+   "image": "cottage_fisher_T_plaster",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.3198,
+    0.286,
+    0.2014
+   ],
+   "albedo": [
+    0.2623,
+    0.2346,
+    0.1651
+   ],
+   "exported": null
+  },
+  {
+   "name": "cottage_fisher_M_ceiling",
+   "kind": "surface",
+   "image": "cottage_fisher_T_plaster",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.7123,
+    0.6503,
+    0.5162
+   ],
+   "albedo": [
+    0.5841,
+    0.5333,
+    0.4233
+   ],
+   "exported": null
+  },
+  {
+   "name": "cottage_fisher_M_wood",
+   "kind": "surface",
+   "image": "cottage_fisher_T_wood",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.066,
+    0.0348,
+    0.0161
+   ],
+   "albedo": [
+    0.0561,
+    0.0296,
+    0.0137
+   ],
+   "exported": null
+  },
+  {
+   "name": "cottage_fisher_M_linen",
+   "kind": "cloth",
+   "image": "cottage_fisher_T_linen",
+   "imageSize": [
+    512,
+    513
+   ],
+   "factor": [
+    0.6944,
+    0.6346,
+    0.5112
+   ],
+   "albedo": [
+    0.5972,
+    0.5457,
+    0.4397
+   ],
+   "exported": null
+  },
+  {
+   "name": "cottage_fisher_M_brass",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.2623,
+    0.1441,
+    0.0319
+   ],
+   "albedo": [
+    0.2623,
+    0.1441,
+    0.0319
+   ],
+   "exported": null
+  },
+  {
+   "name": "cottage_fisher_M_iron",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.035,
+    0.034,
+    0.033
+   ],
+   "albedo": [
+    0.035,
+    0.034,
+    0.033
+   ],
+   "exported": null
+  },
+  {
+   "name": "cottage_fisher_M_flame",
+   "kind": "emit",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.9523809523809523,
+    0.5396825396825397,
+    0.20634920634920634
+   ]
+  },
+  {
+   "name": "cottage_fisher_M_GothicCabinet_01",
+   "kind": "surface",
+   "image": "cottage_fisher_T_GothicCabinet_01",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.057,
+    0.0331,
+    0.0173
+   ],
+   "exported": null
+  },
+  {
+   "name": "cottage_fisher_M_rusted_spade_01",
+   "kind": "surface",
+   "image": "cottage_fisher_T_rusted_spade_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1371,
+    0.0994,
+    0.0723
+   ],
+   "exported": null
+  },
+  {
+   "name": "cottage_fisher_M_box_net",
+   "kind": "surface",
+   "image": "cottage_fisher_T_linen",
+   "imageSize": [
+    512,
+    513
+   ],
+   "factor": [
+    0.2426,
+    0.1778,
+    0.0981
+   ],
+   "albedo": [
+    0.2086,
+    0.1529,
+    0.0844
+   ],
+   "exported": null
+  },
+  {
+   "name": "cottage_fisher_M_wicker_basket_02",
+   "kind": "surface",
+   "image": "cottage_fisher_T_wicker_basket_02",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.398,
+    0.1976,
+    0.0801
+   ],
+   "exported": null
+  },
+  {
+   "name": "cottage_fisher_M_stone_wall",
+   "kind": "surface",
+   "image": "cottage_fisher_T_stone_wall",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.92,
+    0.9,
+    0.86
+   ],
+   "albedo": [
+    0.0876,
+    0.0727,
+    0.0545
+   ],
+   "exported": null
+  },
+  {
+   "name": "cottage_fisher_M_soot",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.0242,
+    0.0185,
+    0.016
+   ],
+   "albedo": [
+    0.0242,
+    0.0185,
+    0.016
+   ],
+   "exported": null
+  },
+  {
+   "name": "cottage_fisher_M_metal_jug",
+   "kind": "surface",
+   "image": "cottage_fisher_T_metal_jug",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.3388,
+    0.3521,
+    0.3021
+   ],
+   "exported": null
+  },
+  {
+   "name": "cottage_fisher_M_jug_01",
+   "kind": "surface",
+   "image": "cottage_fisher_T_jug_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.797,
+    0.7928,
+    0.6933
+   ],
+   "exported": null
+  },
+  {
+   "name": "cottage_fisher_M_vintage_day_bed",
+   "kind": "surface",
+   "image": "cottage_fisher_T_vintage_day_bed",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.3936,
+    0.2956,
+    0.2023
+   ],
+   "exported": null
+  },
+  {
+   "name": "cottage_fisher_M_blanket",
+   "kind": "cloth",
+   "image": "cottage_fisher_T_wool",
+   "imageSize": [
+    256,
+    261
+   ],
+   "factor": [
+    0.7465,
+    0.6822,
+    0.5496
+   ],
+   "albedo": [
+    0.5972,
+    0.5457,
+    0.4397
+   ],
+   "exported": null
+  },
+  {
+   "name": "cottage_fisher_M_wooden_table_02",
+   "kind": "surface",
+   "image": "cottage_fisher_T_wooden_table_02",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.129,
+    0.0681,
+    0.0328
+   ],
+   "exported": null
+  },
+  {
+   "name": "cottage_fisher_M_wooden_candlestick",
+   "kind": "surface",
+   "image": "cottage_fisher_T_wooden_candlestick",
+   "imageSize": [
+    256,
+    256
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1412,
+    0.085,
+    0.0484
+   ],
+   "exported": null
+  },
+  {
+   "name": "cottage_fisher_M_wooden_cutting_board",
+   "kind": "surface",
+   "image": "cottage_fisher_T_wooden_cutting_board",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.375,
+    0.2036,
+    0.0879
+   ],
+   "exported": null
+  },
+  {
+   "name": "cottage_fisher_M_wooden_stool_01",
+   "kind": "surface",
+   "image": "cottage_fisher_T_wooden_stool_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1703,
+    0.1138,
+    0.0762
+   ],
+   "exported": null
+  },
+  {
+   "name": "cottage_fisher_M_wooden_crate_02",
+   "kind": "surface",
+   "image": "cottage_fisher_T_wooden_crate_02",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.09,
+    0.0482,
+    0.0231
+   ],
+   "exported": null
+  },
+  {
+   "name": "cottage_fisher_M_wooden_crate_01",
+   "kind": "surface",
+   "image": "cottage_fisher_T_wooden_crate_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1077,
+    0.0562,
+    0.0264
+   ],
+   "exported": null
+  },
+  {
+   "name": "cottage_fisher_M_wooden_bucket_01",
+   "kind": "surface",
+   "image": "cottage_fisher_T_wooden_bucket_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1202,
+    0.0524,
+    0.0232
+   ],
+   "exported": null
+  },
+  {
+   "name": "cottage_fisher_M_coal",
+   "kind": "emit",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.20634920634920634,
+    0.06666666666666667,
+    0.009523809523809523
+   ]
+  }
+ ],
+ "pieces": [
+  {
+   "id": "fc.wardrobe",
+   "slug": "GothicCabinet_01",
+   "size": [
+    1.532,
+    0.903,
+    2.1
+   ],
+   "box": [
+    -4.266,
+    2.577,
+    0.0,
+    -2.734,
+    3.48,
+    2.1
+   ],
+   "centre": [
+    -3.5,
+    3.028
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -3.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "GothicCabinet_01",
+    "tall": 2.1,
+    "doors": {
+     "GothicCabinet_01_door1": 0.0,
+     "GothicCabinet_01_door2": 0.0,
+     "GothicCabinet_01_door3": 0.0,
+     "GothicCabinet_01_door4": 0.0
+    },
+    "lod": 0.6
+   },
+   "tile": [
+    2,
+    1
+   ],
+   "tileCentre": [
+    -3.5,
+    3.0
+   ],
+   "fromTileM": 0.028,
+   "fromTileXY": [
+    0.0,
+    0.028
+   ],
+   "refXY": [
+    -3.5,
+    3.0
+   ],
+   "fromRefM": 0.028
+  },
+  {
+   "id": "fc.spade",
+   "slug": "rusted_spade_01",
+   "size": [
+    0.168,
+    0.046,
+    1.101
+   ],
+   "box": [
+    -2.504,
+    3.434,
+    0.0,
+    -2.336,
+    3.48,
+    1.101
+   ],
+   "centre": [
+    -2.42,
+    3.457
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -2.42
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "rusted_spade_01",
+    "scale": 1.0,
+    "lod": 0.3
+   },
+   "decor": true
+  },
+  {
+   "id": "fc.tool_rack",
+   "slug": "box",
+   "size": [
+    1.2,
+    0.22,
+    1.9
+   ],
+   "box": [
+    -2.1,
+    3.26,
+    0.0,
+    -0.9,
+    3.48,
+    1.9
+   ],
+   "centre": [
+    -1.5,
+    3.37
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -1.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     1.2,
+     0.22,
+     1.9
+    ],
+    "label": "Tool rack: a peg rail with two oars, a boat-hook gaff and cork floats"
+   },
+   "tile": [
+    4,
+    0
+   ],
+   "tileCentre": [
+    -1.5,
+    4.0
+   ],
+   "fromTileM": 0.63,
+   "fromTileXY": [
+    0.0,
+    -0.63
+   ],
+   "refXY": [
+    -1.5,
+    4.0
+   ],
+   "fromRefM": 0.63
+  },
+  {
+   "id": "fc.nets",
+   "slug": "box",
+   "size": [
+    1.4,
+    0.12,
+    1.6
+   ],
+   "box": [
+    0.8,
+    3.36,
+    0.3,
+    2.2,
+    3.48,
+    1.9
+   ],
+   "centre": [
+    1.5,
+    3.42
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    1.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     1.4,
+     0.12,
+     1.6
+    ],
+    "label": "Fishing nets with cork floats and a coiled line, hung on wall pegs"
+   },
+   "refXY": [
+    1.5,
+    4.0
+   ],
+   "fromRefM": 0.58,
+   "rise": 0.3,
+   "decor": true,
+   "covers": [
+    "fc.rope"
+   ]
+  },
+  {
+   "id": "fc.basket",
+   "slug": "wicker_basket_02",
+   "size": [
+    0.45,
+    0.331,
+    0.261
+   ],
+   "box": [
+    2.525,
+    3.149,
+    0.0,
+    2.975,
+    3.48,
+    0.261
+   ],
+   "centre": [
+    2.75,
+    3.314
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    2.75
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wicker_basket_02",
+    "scale": 1.3,
+    "lod": 0.25
+   },
+   "decor": true
+  },
+  {
+   "id": "fc.fireplace_e",
+   "slug": "hearth",
+   "size": [
+    0.6,
+    1.5,
+    2.699
+   ],
+   "box": [
+    -4.98,
+    0.25,
+    0.0,
+    -4.38,
+    1.75,
+    2.699
+   ],
+   "centre": [
+    -4.68,
+    1.0
+   ],
+   "face": "E",
+   "place": [
+    "wall",
+    "W",
+    1.0
+   ],
+   "spec": {
+    "model": "hearth",
+    "style": "stone",
+    "size": [
+     1.5,
+     0.6,
+     1.3
+    ],
+    "opening": [
+     0.85,
+     0.85
+    ],
+    "surface": "stone",
+    "breast": {
+     "width": 1.2,
+     "depth": 0.35,
+     "to": "ceiling"
+    },
+    "firebox": {
+     "depth": 0.4,
+     "glow": {
+      "shape": "box",
+      "material": "coal"
+     }
+    },
+    "anchors": {
+     "fire": [
+      0.0,
+      0.0,
+      0.32
+     ]
+    }
+   },
+   "tile": [
+    0,
+    3
+   ],
+   "tileCentre": [
+    -5.5,
+    1.0
+   ],
+   "fromTileM": 0.82,
+   "fromTileXY": [
+    0.82,
+    0.0
+   ],
+   "refXY": [
+    -5.5,
+    1.0
+   ],
+   "fromRefM": 0.82,
+   "made": {
+    "style": "stone",
+    "surface": "stone",
+    "opening": [
+     0.85,
+     0.85
+    ],
+    "firebox": {
+     "y": [
+      -0.26,
+      0.14
+     ],
+     "depth": 0.4
+    },
+    "mantel": [
+     1.2,
+     1.3
+    ],
+    "breastTop": 2.7,
+    "dress": [
+     {
+      "slug": "metal_jug",
+      "at": [
+       -0.4,
+       -0.1477,
+       1.3
+      ],
+      "dims": [
+       0.197,
+       0.195,
+       0.288
+      ],
+      "cloth": false
+     },
+     {
+      "slug": "jug_01",
+      "at": [
+       0.38,
+       -0.1338,
+       1.3
+      ],
+      "dims": [
+       0.275,
+       0.168,
+       0.211
+      ],
+      "cloth": false
+     }
+    ],
+    "mirrorGlassFaces": 0,
+    "fire": [
+     -4.68,
+     1.0,
+     0.32
+    ]
+   }
+  },
+  {
+   "id": "fc.cot",
+   "slug": "vintage_day_bed",
+   "size": [
+    0.855,
+    1.973,
+    1.127
+   ],
+   "box": [
+    -4.98,
+    -2.486,
+    0.0,
+    -4.125,
+    -0.514,
+    1.127
+   ],
+   "centre": [
+    -4.553,
+    -1.5
+   ],
+   "face": "E",
+   "place": [
+    "wall",
+    "W",
+    -1.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "vintage_day_bed",
+    "scale": 1.0,
+    "lod": 0.7,
+    "bed": {
+     "kind": "day",
+     "axis": "x",
+     "head": "+",
+     "cover": "blanket",
+     "pillows": 1
+    }
+   },
+   "tile": [
+    1,
+    5
+   ],
+   "tileCentre": [
+    -4.5,
+    -1.0
+   ],
+   "fromTileM": 0.503,
+   "fromTileXY": [
+    -0.053,
+    -0.5
+   ],
+   "refXY": [
+    -4.5,
+    -1.0
+   ],
+   "fromRefM": 0.503,
+   "moved": "0.5 m south along the west wall (D4): at its tile (y -1.0) the bed's head left 0.26 m to the hearth, and the floor tile between them, (1,4), could not be stood on (the first no-bake build's walk)",
+   "made": {
+    "kind": "day",
+    "axis": "x",
+    "head": "+",
+    "cover": "blanket",
+    "pillows": 1,
+    "mattress": {
+     "how": "probed",
+     "top": 0.526,
+     "x": [
+      -0.292,
+      0.344
+     ],
+     "y": [
+      -0.946,
+      0.946
+     ]
+    }
+   }
+  },
+  {
+   "id": "fc.dining_table",
+   "slug": "wooden_table_02",
+   "size": [
+    1.066,
+    0.664,
+    1.002
+   ],
+   "box": [
+    -1.033,
+    0.668,
+    0.0,
+    0.033,
+    1.332,
+    1.002
+   ],
+   "centre": [
+    -0.5,
+    1.0
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -0.5,
+    1.0
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_table_02",
+    "scale": 0.94,
+    "extras": [
+     "flame"
+    ],
+    "lod": 1.0
+   },
+   "tile": [
+    5,
+    3
+   ],
+   "tileCentre": [
+    -0.5,
+    1.0
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    -0.5,
+    1.0
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "fc.stool_n",
+   "slug": "wooden_stool_01",
+   "size": [
+    0.425,
+    0.442,
+    0.437
+   ],
+   "box": [
+    -0.713,
+    1.559,
+    0.0,
+    -0.287,
+    2.001,
+    0.437
+   ],
+   "centre": [
+    -0.5,
+    1.78
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -0.5,
+    1.78
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_stool_01",
+    "scale": 1.0,
+    "lod": 0.35
+   },
+   "decor": true
+  },
+  {
+   "id": "fc.stool_s",
+   "slug": "wooden_stool_01",
+   "size": [
+    0.425,
+    0.442,
+    0.437
+   ],
+   "box": [
+    -0.963,
+    -0.001,
+    0.0,
+    -0.537,
+    0.441,
+    0.437
+   ],
+   "centre": [
+    -0.75,
+    0.22
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -0.75,
+    0.22
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_stool_01",
+    "scale": 1.0,
+    "lod": 0.35
+   },
+   "decor": true
+  },
+  {
+   "id": "fc.crate_pile",
+   "slug": "wooden_crate_02",
+   "size": [
+    1.166,
+    0.836,
+    0.814
+   ],
+   "box": [
+    1.917,
+    -0.418,
+    0.0,
+    3.083,
+    0.418,
+    0.814
+   ],
+   "centre": [
+    2.5,
+    0.0
+   ],
+   "face": "W",
+   "place": [
+    "at",
+    2.5,
+    0.0
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_crate_02",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "tile": [
+    8,
+    4
+   ],
+   "tileCentre": [
+    2.5,
+    0.0
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    2.5,
+    0.0
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "fc.bucket",
+   "slug": "wooden_bucket_01",
+   "size": [
+    0.341,
+    0.367,
+    0.551
+   ],
+   "box": [
+    -4.051,
+    -2.544,
+    0.0,
+    -3.709,
+    -2.176,
+    0.551
+   ],
+   "centre": [
+    -3.88,
+    -2.36
+   ],
+   "face": "E",
+   "place": [
+    "at",
+    -3.88,
+    -2.36
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_bucket_01",
+    "scale": 1.0,
+    "lod": 0.4
+   },
+   "decor": true
+  }
+ ],
+ "greyBoxes": [
+  {
+   "id": "fc.tool_rack",
+   "label": "Tool rack: a peg rail with two oars, a boat-hook gaff and cork floats",
+   "size": [
+    1.2,
+    0.22,
+    1.9
+   ],
+   "box": [
+    -2.1,
+    3.26,
+    0.0,
+    -0.9,
+    3.48,
+    1.9
+   ]
+  },
+  {
+   "id": "fc.nets",
+   "label": "Fishing nets with cork floats and a coiled line, hung on wall pegs",
+   "size": [
+    1.4,
+    0.12,
+    1.6
+   ],
+   "box": [
+    0.8,
+    3.36,
+    0.3,
+    2.2,
+    3.48,
+    1.9
+   ]
+  }
+ ],
+ "coverage": {
+  "fc.wardrobe": {
+   "by": "piece",
+   "id": "fc.wardrobe"
+  },
+  "fc.tool_rack": {
+   "by": "piece",
+   "id": "fc.tool_rack"
+  },
+  "fc.fireplace_e": {
+   "by": "piece",
+   "id": "fc.fireplace_e"
+  },
+  "fc.cot": {
+   "by": "piece",
+   "id": "fc.cot"
+  },
+  "fc.dining_table": {
+   "by": "piece",
+   "id": "fc.dining_table"
+  },
+  "fc.crate_pile": {
+   "by": "piece",
+   "id": "fc.crate_pile"
+  },
+  "fc.rope": {
+   "by": "covers",
+   "id": "fc.nets"
+  }
+ },
+ "skip": {},
+ "noColor0": [
+  "fc.dining_table:flame",
+  "fc.fireplace_e:glow"
+ ],
+ "collision": {
+  "name": "HM_Collision_room_cottage_fisher",
+  "boxes": 128,
+  "triangles": 1536,
+  "boxesSha1": "d0f5c446a086639710828305d72388ed0798748e"
+ },
+ "walk": {
+  "r0.30": {
+   "spawnFree": true,
+   "reachableShare": 0.706,
+   "tilesReached": 64,
+   "tilesNotReached": [
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "portalNearestReachM": 0.31,
+   "portalFires": true,
+   "pieceNearestM": {
+    "fc.wardrobe": 0.267,
+    "fc.spade": 0.304,
+    "fc.tool_rack": 0.309,
+    "fc.nets": 0.309,
+    "fc.basket": 0.0,
+    "fc.fireplace_e": 0.3,
+    "fc.cot": 0.234,
+    "fc.dining_table": 0.304,
+    "fc.stool_n": 0.118,
+    "fc.stool_s": 0.101,
+    "fc.crate_pile": 0.0,
+    "fc.bucket": 0.11
+   }
+  },
+  "r0.35": {
+   "spawnFree": true,
+   "reachableShare": 0.675,
+   "tilesReached": 64,
+   "tilesNotReached": [
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "portalNearestReachM": 0.35,
+   "portalFires": true,
+   "pieceNearestM": {
+    "fc.wardrobe": 0.327,
+    "fc.spade": 0.444,
+    "fc.tool_rack": 0.357,
+    "fc.nets": 0.357,
+    "fc.basket": 0.019,
+    "fc.fireplace_e": 0.36,
+    "fc.cot": 0.28,
+    "fc.dining_table": 0.355,
+    "fc.stool_n": 0.132,
+    "fc.stool_s": 0.125,
+    "fc.crate_pile": 0.012,
+    "fc.bucket": 0.146
+   }
+  },
+  "r0.40": {
+   "spawnFree": true,
+   "reachableShare": 0.644,
+   "tilesReached": 63,
+   "tilesNotReached": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "portalNearestReachM": 0.41,
+   "portalFires": true,
+   "pieceNearestM": {
+    "fc.wardrobe": 0.367,
+    "fc.spade": 0.525,
+    "fc.tool_rack": 0.407,
+    "fc.nets": 0.407,
+    "fc.basket": 0.059,
+    "fc.fireplace_e": 0.41,
+    "fc.cot": 0.324,
+    "fc.dining_table": 0.402,
+    "fc.stool_n": 0.159,
+    "fc.stool_s": 0.139,
+    "fc.crate_pile": 0.032,
+    "fc.bucket": 0.175
+   }
+  }
+ },
+ "checks": {
+  "intersections": [],
+  "floating": [
+   {
+    "id": "fc.nets",
+    "bottomZ": 0.3
+   }
+  ],
+  "backed": {
+   "fc.wardrobe": {
+    "N": 0.02
+   },
+   "fc.spade": {
+    "N": 0.02
+   },
+   "fc.tool_rack": {
+    "N": 0.02
+   },
+   "fc.nets": {
+    "N": 0.02
+   },
+   "fc.basket": {
+    "N": 0.02
+   },
+   "fc.fireplace_e": {
+    "W": 0.02
+   },
+   "fc.cot": {
+    "W": 0.02
+   },
+   "fc.dining_table": {},
+   "fc.stool_n": {},
+   "fc.stool_s": {},
+   "fc.crate_pile": {},
+   "fc.bucket": {}
+  }
+ },
+ "notes": [],
+ "polyHaven": {
+  "models": [
+   "GothicCabinet_01",
+   "jug_01",
+   "metal_jug",
+   "rusted_spade_01",
+   "vintage_day_bed",
+   "wicker_basket_02",
+   "wooden_bucket_01",
+   "wooden_candlestick",
+   "wooden_crate_01",
+   "wooden_crate_02",
+   "wooden_cutting_board",
+   "wooden_stool_01",
+   "wooden_table_02"
+  ],
+  "textures": [
+   "beige_wall_001",
+   "dark_wood",
+   "old_wood_floor",
+   "poly_wool_herringbone",
+   "rock_wall_08",
+   "rough_linen"
+  ]
+ },
+ "meshy": [],
+ "needsOwner": [
+  {
+   "id": "fc.crate_pile",
+   "what": "spot",
+   "piece": "fc.crate_pile",
+   "fromM": 0.0,
+   "moved": null,
+   "show": false
+  },
+  {
+   "id": "fc.wardrobe",
+   "what": "spot",
+   "piece": "fc.wardrobe",
+   "fromM": 0.028,
+   "moved": null,
+   "show": false
+  }
+ ],
+ "seconds": 44.2
+}

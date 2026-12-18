@@ -1,0 +1,2695 @@
+{
+ "version": 1,
+ "scene": "tavern_back",
+ "name": "Tavern back room",
+ "built": "2026-12-17 21:31:46",
+ "script": "tools/blender/meshy_room_build.py",
+ "source": {
+  "script": "tools/blender/meshy_room_build.py",
+  "scriptMd5": "2bc27b19a54bc31f922f3251f041ccb7",
+  "room": "tools/blender/meshy_rooms/tavern_back.json",
+  "roomMd5": "de055eb341a13be1436baffae9be64bd",
+  "roomBakeMd5": "fdfb2372e774300c2de35f2ebdf86388",
+  "look": "tools/blender/meshy_looks/interior_fp.json",
+  "lookMd5": "a7cf9838667302c7edcf6986b2528cf1",
+  "lookBakeMd5": "3acc7a8b6eb250f8d62d5970117abec3",
+  "lookRoomMd5": "27407cb2421e4d088c5a7b0f492705e4",
+  "kit": "tools/blender/meshy_interior_build.py",
+  "kitMd5": "8a7a0c0668084b48e9e4ec3a0c79126b",
+  "loader": "tools/blender/meshy_room_file.py",
+  "loaderMd5": "011a4a874ae7a3c174a0b55a00939dfc",
+  "roomSchema": "v2",
+  "layout": "default",
+  "argv": [
+   "--scene",
+   "tavern_back",
+   "--out",
+   "build",
+   "--no-bake"
+  ],
+  "blender": "5.2.1 LTS"
+ },
+ "layout": "default",
+ "layouts": {
+  "default": null,
+  "others": []
+ },
+ "light": {
+  "setting": "back",
+  "weights": {
+   "candle": 1.3,
+   "fill": 0.05
+  },
+  "numbers": {
+   "far_wall": 31.3,
+   "far_wall_is": "Wall_E",
+   "dim_floor": 36.6
+  },
+  "settings": {
+   "last": {
+    "label": "as the last build",
+    "mix": {
+     "candle": 1.0,
+     "moon": 1.0,
+     "fill": 1.0
+    },
+    "note": "the lamps at the look's own powers (the build of 2026-11-15 that the re-check judged: candle 38 W, moon 0.9, fill 16 W near-white): the dim half lighter and calmer. By light_numbers: the far wall 0.44 of the candle wall, the moon's patch 1.25 times the floor round it"
+   },
+   "midway": {
+    "label": "midway",
+    "mix": {
+     "candle": 1.0,
+     "moon": 2.3,
+     "fill": 0.6
+    },
+    "note": "half way between the other two in those two numbers (the far wall over the candle wall, the moon's patch over the floor round it; the manifest's light.numbers has them for every build)"
+   },
+   "first": {
+    "label": "as the first build",
+    "mix": {
+     "candle": 1.0,
+     "moon": 3.5,
+     "fill": 0.3
+    },
+    "note": "the first build's contrast (it had a 7 W warm fill and let the dim half fall under ink): the fill at 0.3 and the moon at 3.5 times, so the far wall is 0.34 of the candle wall and the patch 1.75 times the floor (the first build: 0.36 and 1.62 by the same measure). The ink floor keeps the dim half's floor and furniture above ink, so the options differ most in the far walls, the ceiling's dim part and the moon's patch"
+   },
+   "back": {
+    "label": "the back room",
+    "mix": {
+     "candle": 1.3,
+     "fill": 0.05
+    }
+   }
+  },
+  "note": "numbers: meshy_room_build.light_numbers (display luminance 0..255)",
+  "exposureFrom": [
+   "tk.lt_lamp"
+  ],
+  "hosts": [
+   "tk.card_table"
+  ]
+ },
+ "spots": [
+  {
+   "id": "tk.wardrobe",
+   "kind": "hide",
+   "variant": "wardrobe",
+   "tile": [
+    1,
+    2
+   ],
+   "tileCentre": [
+    -4.5,
+    2.5
+   ],
+   "piece": "tk.wardrobe",
+   "centre": [
+    -4.662,
+    2.5
+   ],
+   "box": [
+    -4.98,
+    2.061,
+    0.0,
+    -4.344,
+    2.939,
+    2.26
+   ],
+   "fromTileM": 0.162,
+   "face": "E",
+   "bodyNearestM": {
+    "r0.30": 0.264,
+    "r0.35": 0.315,
+    "r0.40": 0.361
+   }
+  },
+  {
+   "id": "tk.crate_pile",
+   "kind": "body",
+   "variant": "cratePile",
+   "tile": [
+    10,
+    8
+   ],
+   "tileCentre": [
+    4.5,
+    -3.5
+   ],
+   "piece": "tk.crate_pile",
+   "centre": [
+    4.397,
+    -3.5
+   ],
+   "box": [
+    3.814,
+    -3.918,
+    0.0,
+    4.98,
+    -3.082,
+    0.814
+   ],
+   "fromTileM": 0.103,
+   "face": "W",
+   "bodyNearestM": {
+    "r0.30": 0.125,
+    "r0.35": 0.147,
+    "r0.40": 0.168
+   }
+  }
+ ],
+ "pillows": [
+  {
+   "grid_top": [
+    35,
+    23
+   ],
+   "grid_under": [
+    48,
+    39
+   ],
+   "lattice": [
+    135,
+    90
+   ],
+   "steep_thresholds": [
+    0.011,
+    0.011
+   ],
+   "verts": 2677,
+   "faces": 5350,
+   "passes": 4,
+   "bedding_edge_samples": 33296,
+   "air_over_1cm_share": 0.0184,
+   "air_max": 0.0457,
+   "air_median": 0.0025,
+   "least_clearance": 0.00248,
+   "thick_min": 0.018,
+   "thick_max": 0.078,
+   "top_max": 0.6287,
+   "bedding": [
+    0.529,
+    0.579
+   ]
+  }
+ ],
+ "area": {
+  "name": "Area_room_tavern_back",
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "extras": {
+   "wdi_indoor": true,
+   "wdi_exposure": 6.3,
+   "wdi_baked": true,
+   "wdi_k": 0.6349206349206349,
+   "wdi_scene": "tavern_back",
+   "wdi_name": "Tavern back room",
+   "wdi_light_mode": "COMPAT",
+   "wdi_color0": "baked diffuse light (direct + indirect) x wdi_k, linear, FLOAT VEC3; unlit materials"
+  }
+ },
+ "bounds": {
+  "room": [
+   -5.0,
+   -4.0,
+   0.0,
+   5.0,
+   4.0,
+   2.7
+  ],
+  "wallThickness": 0.3
+ },
+ "openings": [
+  {
+   "id": "tk.door",
+   "kind": "door",
+   "side": "N",
+   "tile": [
+    6,
+    0
+   ],
+   "at": 0.5,
+   "a": 0.05,
+   "b": 0.95,
+   "z0": 0.0,
+   "z1": 2.05,
+   "style": "panel",
+   "portal": "tk.door",
+   "prop": null,
+   "outside": null,
+   "foot": [
+    0.5,
+    4.0
+   ]
+  },
+  {
+   "id": "tk.trap",
+   "kind": "hatch",
+   "side": "floor",
+   "tile": [
+    9,
+    6
+   ],
+   "at": null,
+   "a": null,
+   "b": null,
+   "z0": null,
+   "z1": null,
+   "style": null,
+   "portal": "tk.trap",
+   "prop": null,
+   "outside": null,
+   "foot": [
+    3.5,
+    -1.5
+   ],
+   "hatch": {
+    "state": "boarded",
+    "size": [
+     0.9,
+     0.9
+    ],
+    "hinge": "E",
+    "box": [
+     3.05,
+     -1.95,
+     3.95,
+     -1.05
+    ],
+    "outer": [
+     2.99,
+     -2.01,
+     4.01,
+     -0.99
+    ],
+    "frame": 0.06,
+    "built": {
+     "id": "tk.trap",
+     "state": "boarded",
+     "planks": 6,
+     "box": [
+      3.05,
+      -1.95,
+      3.95,
+      -1.05
+     ],
+     "outer": [
+      2.99,
+      -2.01,
+      4.01,
+      -0.99
+     ]
+    }
+   }
+  }
+ ],
+ "sceneFlags": {
+  "dark": false
+ },
+ "spawns": [
+  {
+   "name": "Spawn_tavern_back_door",
+   "local": [
+    1.2,
+    3.5,
+    0.0
+   ],
+   "facing": "s",
+   "label": "By the door to the bar",
+   "district": "Tavern back room",
+   "tile": [
+    6,
+    1
+   ],
+   "moved": {
+    "fromM": [
+     0.5,
+     3.5
+    ],
+    "sideRunBeforeM": 0.5,
+    "sideRunM": 0.85,
+    "arrive": true
+   }
+  },
+  {
+   "name": "Spawn_tavern_back_trap",
+   "local": [
+    2.5,
+    -1.5,
+    0.0
+   ],
+   "facing": "w",
+   "label": "Beside the trap hatch",
+   "district": "Tavern back room",
+   "tile": [
+    8,
+    6
+   ]
+  }
+ ],
+ "portals": [
+  {
+   "name": "Portal_tk.door",
+   "id": "tk.door",
+   "local": [
+    0.5,
+    4.0,
+    0.0
+   ],
+   "to": "tavern_bar",
+   "toSpawn": "back",
+   "kind": "door",
+   "tile": [
+    6,
+    0
+   ],
+   "placed": "door_foot",
+   "opening": "tk.door",
+   "noise": "door",
+   "oneWay": false,
+   "elevationDelta": 0
+  },
+  {
+   "name": "Portal_tk.trap",
+   "id": "tk.trap",
+   "local": [
+    3.5,
+    -1.5,
+    0.0
+   ],
+   "to": "cellar",
+   "toSpawn": "trap",
+   "kind": "hatch",
+   "tile": [
+    9,
+    6
+   ],
+   "placed": "marker_foot",
+   "opening": "tk.trap",
+   "noise": "door",
+   "oneWay": false,
+   "elevationDelta": -3
+  }
+ ],
+ "lights": [
+  {
+   "name": "tavern_back_Light_tk_lt_lamp",
+   "id": "tk.lt_lamp",
+   "kind": "lamp",
+   "type": "POINT",
+   "location": [
+    -0.7,
+    0.5,
+    1.077
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 31.3651,
+   "gltfIntensity": 2.49595,
+   "role": "lamp",
+   "group": "candle",
+   "lightName": "tk.lt_lamp",
+   "anchor": {
+    "piece": "tk.card_table",
+    "name": "flame"
+   },
+   "at": [
+    -0.7,
+    0.5,
+    1.0647
+   ]
+  }
+ ],
+ "lightsDropped": [],
+ "bakeGroups": [
+  {
+   "group": "candle",
+   "lights": [
+    "tk.lt_lamp"
+   ],
+   "vertices": 203074,
+   "seconds": null
+  },
+  {
+   "group": "fill",
+   "lights": [
+    "fill panel"
+   ],
+   "vertices": 203074,
+   "seconds": null
+  }
+ ],
+ "glows": [],
+ "exposure": {
+  "E": 4.0,
+  "E_pool": 2.5401056793828483,
+  "E_cap": 84.3248480272207,
+  "pool_p90": 0.0308217786422128,
+  "hot_p99": 0.09095973811008484,
+  "hot_p99_display": 0.6286310798850012,
+  "far_p2": 0.00045542134927024864,
+  "far_p10": 0.0005741536655031488,
+  "ink_D": 0.01101676564186678,
+  "far_p2_over_ink": 0.16535573654740213,
+  "far_p10_over_ink": 0.20846541867831148,
+  "far_p10_display": 0.005231531346823536,
+  "ink_display": 0.07902901960784313,
+  "k": 0.6349206349206349,
+  "wdi_exposure": 6.300000000000001,
+  "ink_target_luma": 22.65,
+  "below_ink_vertices": 166983,
+  "total_vertices": 203074,
+  "below_ink_share": 0.8223,
+  "lilac_fixed_vertices": 0,
+  "purple_guard_vertices": 0,
+  "step_ratio": 2.5,
+  "step_raised_vertices": 2499,
+  "hot_eased_vertices": 6218,
+  "share_at_floor": {
+   "tavern_back_Door_tk_door": 1.0,
+   "tavern_back_tk_barrel_0": 1.0,
+   "tavern_back_Skirting": 0.987,
+   "tavern_back_tk_wardrobe": 0.981,
+   "tavern_back_tk_beam_e": 0.966,
+   "tavern_back_tk_oil_barrel": 0.952,
+   "tavern_back_tk_shop_black_market": 0.935,
+   "tavern_back_tk_barrel_1": 0.931,
+   "tavern_back_tk_bottle_crate": 0.904,
+   "tavern_back_tk_shaping_table": 0.858,
+   "tavern_back_tk_beam_w": 0.837,
+   "tavern_back_tk_inn_bed_pillows": 0.723
+  },
+  "corners": {
+   "SW": {
+    "vertices": 648,
+    "raw_median_ink": 0.91,
+    "raw_p5_ink": 0.17,
+    "lifted_median_ink": 1.48,
+    "lifted_p5_ink": 1.42,
+    "display_median": 0.12
+   },
+   "SE": {
+    "vertices": 604,
+    "raw_median_ink": 0.72,
+    "raw_p5_ink": 0.63,
+    "lifted_median_ink": 1.36,
+    "lifted_p5_ink": 1.31,
+    "display_median": 0.11
+   },
+   "NW": {
+    "vertices": 288,
+    "raw_median_ink": 1.11,
+    "raw_p5_ink": 0.93,
+    "lifted_median_ink": 1.61,
+    "lifted_p5_ink": 1.48,
+    "display_median": 0.129
+   },
+   "NE": {
+    "vertices": 791,
+    "raw_median_ink": 0.77,
+    "raw_p5_ink": 0.16,
+    "lifted_median_ink": 1.47,
+    "lifted_p5_ink": 1.31,
+    "display_median": 0.119
+   }
+  },
+  "bakeSeconds": 0.0,
+  "samples": 0,
+  "light": "back",
+  "weights": {
+   "candle": 1.3,
+   "fill": 0.05
+  },
+  "lightNumbers": {
+   "far_wall": 31.3,
+   "far_wall_is": "Wall_E",
+   "dim_floor": 36.6
+  }
+ },
+ "counts": {
+  "triangles": 309786,
+  "vertices": 203085
+ },
+ "perObject": {
+  "tavern_back_Floor": [
+   64000,
+   32361
+  ],
+  "tavern_back_Ceiling": [
+   16000,
+   8181
+  ],
+  "tavern_back_Wall_S": [
+   11200,
+   5829
+  ],
+  "tavern_back_Wall_E": [
+   8960,
+   4669
+  ],
+  "tavern_back_Wall_N": [
+   10808,
+   6030
+  ],
+  "tavern_back_Wall_W": [
+   8960,
+   4669
+  ],
+  "tavern_back_Skirting": [
+   5256,
+   3068
+  ],
+  "tavern_back_Door_tk_door": [
+   3804,
+   1950
+  ],
+  "tavern_back_DoorKnob_tk_door": [
+   472,
+   250
+  ],
+  "tavern_back_Hatch_tk_trap": [
+   838,
+   553
+  ],
+  "tavern_back_tk_inn_bed": [
+   6817,
+   4394
+  ],
+  "tavern_back_tk_inn_bed_coverlet": [
+   4824,
+   2513
+  ],
+  "tavern_back_tk_inn_bed_pillows": [
+   5350,
+   2677
+  ],
+  "tavern_back_tk_wardrobe": [
+   6145,
+   4154
+  ],
+  "tavern_back_tk_store_shelf_0": [
+   2685,
+   1948
+  ],
+  "tavern_back_tk_store_shelf_b_0": [
+   2685,
+   1948
+  ],
+  "tavern_back_tk_store_shelf_1": [
+   2685,
+   1948
+  ],
+  "tavern_back_tk_store_shelf_b_1": [
+   2685,
+   1948
+  ],
+  "tavern_back_tk_tin_crate": [
+   9432,
+   6890
+  ],
+  "tavern_back_tk_card_table": [
+   9863,
+   6969
+  ],
+  "tavern_back_tk_card_table_flame": [
+   18,
+   11
+  ],
+  "tavern_back_tk_stool_n": [
+   3846,
+   3122
+  ],
+  "tavern_back_tk_stool_w": [
+   3846,
+   3122
+  ],
+  "tavern_back_tk_stool_e": [
+   3846,
+   3122
+  ],
+  "tavern_back_tk_stool_s": [
+   3846,
+   3122
+  ],
+  "tavern_back_tk_shop_black_market": [
+   56225,
+   42065
+  ],
+  "tavern_back_tk_dartboard": [
+   3826,
+   2715
+  ],
+  "tavern_back_tk_oil_barrel": [
+   5866,
+   6397
+  ],
+  "tavern_back_tk_barrel_0": [
+   7509,
+   7504
+  ],
+  "tavern_back_tk_barrel_1": [
+   7509,
+   7504
+  ],
+  "tavern_back_tk_bottle_crate": [
+   10344,
+   7732
+  ],
+  "tavern_back_tk_shaping_table": [
+   1764,
+   1048
+  ],
+  "tavern_back_tk_flour_sacks": [
+   5256,
+   3906
+  ],
+  "tavern_back_tk_crate_pile": [
+   10536,
+   7722
+  ],
+  "tavern_back_tk_beam_w": [
+   1040,
+   522
+  ],
+  "tavern_back_tk_beam_e": [
+   1040,
+   522
+  ]
+ },
+ "materials": [
+  {
+   "name": "tavern_back_M_floor",
+   "kind": "surface",
+   "image": "tavern_back_T_floor",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.78,
+    0.92,
+    0.74
+   ],
+   "albedo": [
+    0.0826,
+    0.0683,
+    0.0374
+   ],
+   "exported": null
+  },
+  {
+   "name": "tavern_back_M_wall",
+   "kind": "surface",
+   "image": "tavern_back_T_plaster",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.2373,
+    0.2052,
+    0.1489
+   ],
+   "albedo": [
+    0.1946,
+    0.1683,
+    0.1221
+   ],
+   "exported": null
+  },
+  {
+   "name": "tavern_back_M_ceiling",
+   "kind": "surface",
+   "image": "tavern_back_T_plaster",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.3665,
+    0.3149,
+    0.2209
+   ],
+   "albedo": [
+    0.3005,
+    0.2582,
+    0.1812
+   ],
+   "exported": null
+  },
+  {
+   "name": "tavern_back_M_wood",
+   "kind": "surface",
+   "image": "tavern_back_T_wood",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.0532,
+    0.0284,
+    0.0145
+   ],
+   "albedo": [
+    0.0452,
+    0.0242,
+    0.0123
+   ],
+   "exported": null
+  },
+  {
+   "name": "tavern_back_M_linen",
+   "kind": "cloth",
+   "image": "tavern_back_T_linen",
+   "imageSize": [
+    512,
+    513
+   ],
+   "factor": [
+    0.6944,
+    0.6346,
+    0.5112
+   ],
+   "albedo": [
+    0.5972,
+    0.5457,
+    0.4397
+   ],
+   "exported": null
+  },
+  {
+   "name": "tavern_back_M_brass",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.2623,
+    0.1441,
+    0.0319
+   ],
+   "albedo": [
+    0.2623,
+    0.1441,
+    0.0319
+   ],
+   "exported": null
+  },
+  {
+   "name": "tavern_back_M_iron",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.035,
+    0.034,
+    0.033
+   ],
+   "albedo": [
+    0.035,
+    0.034,
+    0.033
+   ],
+   "exported": null
+  },
+  {
+   "name": "tavern_back_M_flame",
+   "kind": "emit",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.9523809523809523,
+    0.5396825396825397,
+    0.20634920634920634
+   ]
+  },
+  {
+   "name": "tavern_back_M_vintage_day_bed",
+   "kind": "surface",
+   "image": "tavern_back_T_vintage_day_bed",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.3936,
+    0.2956,
+    0.2023
+   ],
+   "exported": null
+  },
+  {
+   "name": "tavern_back_M_blanket",
+   "kind": "cloth",
+   "image": "tavern_back_T_wool",
+   "imageSize": [
+    256,
+    261
+   ],
+   "factor": [
+    0.7465,
+    0.6822,
+    0.5496
+   ],
+   "albedo": [
+    0.5972,
+    0.5457,
+    0.4397
+   ],
+   "exported": null
+  },
+  {
+   "name": "tavern_back_M_painted_wooden_cabinet_02",
+   "kind": "surface",
+   "image": "tavern_back_T_painted_wooden_cabinet_02",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0546,
+    0.0379,
+    0.0228
+   ],
+   "exported": null
+  },
+  {
+   "name": "tavern_back_M_Shelf_01",
+   "kind": "surface",
+   "image": "tavern_back_T_Shelf_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.3289,
+    0.3197,
+    0.3102
+   ],
+   "exported": null
+  },
+  {
+   "name": "tavern_back_M_wooden_crate_01",
+   "kind": "surface",
+   "image": "tavern_back_T_wooden_crate_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1077,
+    0.0562,
+    0.0264
+   ],
+   "exported": null
+  },
+  {
+   "name": "tavern_back_M_oil_tin",
+   "kind": "surface",
+   "image": "tavern_back_T_oil_tin",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0433,
+    0.0386,
+    0.0332
+   ],
+   "exported": null
+  },
+  {
+   "name": "tavern_back_M_wooden_table_02",
+   "kind": "surface",
+   "image": "tavern_back_T_wooden_table_02",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.129,
+    0.0681,
+    0.0328
+   ],
+   "exported": null
+  },
+  {
+   "name": "tavern_back_M_wooden_candlestick",
+   "kind": "surface",
+   "image": "tavern_back_T_wooden_candlestick",
+   "imageSize": [
+    256,
+    256
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1412,
+    0.085,
+    0.0484
+   ],
+   "exported": null
+  },
+  {
+   "name": "tavern_back_M_brass_goblets_01",
+   "kind": "surface",
+   "image": "tavern_back_T_brass_goblets_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.3799,
+    0.2447,
+    0.115
+   ],
+   "exported": null
+  },
+  {
+   "name": "tavern_back_M_brass_goblets_02",
+   "kind": "surface",
+   "image": "tavern_back_T_brass_goblets_02",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.4611,
+    0.2979,
+    0.1467
+   ],
+   "exported": null
+  },
+  {
+   "name": "tavern_back_M_brass_goblets_03",
+   "kind": "surface",
+   "image": "tavern_back_T_brass_goblets_03",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.2522,
+    0.1632,
+    0.0783
+   ],
+   "exported": null
+  },
+  {
+   "name": "tavern_back_M_wooden_stool_01",
+   "kind": "surface",
+   "image": "tavern_back_T_wooden_stool_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1703,
+    0.1138,
+    0.0762
+   ],
+   "exported": null
+  },
+  {
+   "name": "tavern_back_M_treasure_chest",
+   "kind": "surface",
+   "image": "tavern_back_T_treasure_chest",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0988,
+    0.0595,
+    0.0356
+   ],
+   "exported": null
+  },
+  {
+   "name": "tavern_back_M_dartboard",
+   "kind": "surface",
+   "image": "tavern_back_T_dartboard",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1262,
+    0.1179,
+    0.0947
+   ],
+   "exported": null
+  },
+  {
+   "name": "tavern_back_M_wine_barrel_01",
+   "kind": "surface",
+   "image": "tavern_back_T_wine_barrel_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0957,
+    0.0493,
+    0.0256
+   ],
+   "exported": null
+  },
+  {
+   "name": "tavern_back_M_flour_sacks_Material_0",
+   "kind": "surface",
+   "image": "tavern_back_T_flour_sacks_Material_0",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.4296,
+    0.3633,
+    0.2844
+   ],
+   "exported": null
+  },
+  {
+   "name": "tavern_back_M_wooden_crate_02",
+   "kind": "surface",
+   "image": "tavern_back_T_wooden_crate_02",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.09,
+    0.0482,
+    0.0231
+   ],
+   "exported": null
+  }
+ ],
+ "pieces": [
+  {
+   "id": "tk.inn_bed",
+   "slug": "vintage_day_bed",
+   "size": [
+    1.973,
+    0.855,
+    1.127
+   ],
+   "box": [
+    -4.98,
+    3.125,
+    0.0,
+    -3.007,
+    3.98,
+    1.127
+   ],
+   "centre": [
+    -3.994,
+    3.553
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    "W"
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "vintage_day_bed",
+    "scale": 1.0,
+    "lod": 0.7,
+    "bed": {
+     "kind": "day",
+     "axis": "x",
+     "head": "-",
+     "cover": "blanket",
+     "pillows": 1
+    }
+   },
+   "tile": [
+    1,
+    1
+   ],
+   "tileCentre": [
+    -4.5,
+    3.5
+   ],
+   "fromTileM": 0.509,
+   "fromTileXY": [
+    0.506,
+    0.053
+   ],
+   "refXY": [
+    -4.5,
+    3.5
+   ],
+   "fromRefM": 0.509,
+   "moved": "0.5 m east (D4): from the north-west corner along the north wall; along the west wall it stood through the wardrobe at (1,2), a hide spot that does not move",
+   "made": {
+    "kind": "day",
+    "axis": "x",
+    "head": "-",
+    "cover": "blanket",
+    "pillows": 1,
+    "mattress": {
+     "how": "probed",
+     "top": 0.526,
+     "x": [
+      -0.344,
+      0.292
+     ],
+     "y": [
+      -0.946,
+      0.946
+     ]
+    }
+   }
+  },
+  {
+   "id": "tk.wardrobe",
+   "slug": "painted_wooden_cabinet_02",
+   "size": [
+    0.636,
+    0.877,
+    2.26
+   ],
+   "box": [
+    -4.98,
+    2.061,
+    0.0,
+    -4.344,
+    2.939,
+    2.26
+   ],
+   "centre": [
+    -4.662,
+    2.5
+   ],
+   "face": "E",
+   "place": [
+    "wall",
+    "W",
+    2.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "painted_wooden_cabinet_02",
+    "scale": 0.88,
+    "lod": 0.6
+   },
+   "tile": [
+    1,
+    2
+   ],
+   "tileCentre": [
+    -4.5,
+    2.5
+   ],
+   "fromTileM": 0.162,
+   "fromTileXY": [
+    -0.162,
+    0.0
+   ],
+   "refXY": [
+    -4.5,
+    2.5
+   ],
+   "fromRefM": 0.162
+  },
+  {
+   "id": "tk.store_shelf_0",
+   "slug": "Shelf_01",
+   "size": [
+    0.853,
+    0.218,
+    1.768
+   ],
+   "box": [
+    -2.966,
+    3.762,
+    0.0,
+    -2.114,
+    3.98,
+    1.768
+   ],
+   "centre": [
+    -2.54,
+    3.871
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -2.54
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "Shelf_01",
+    "scale": 0.85,
+    "lod": 0.5
+   },
+   "tile": [
+    2,
+    0
+   ],
+   "tileCentre": [
+    -3.5,
+    4.5
+   ],
+   "fromTileM": 1.148,
+   "fromTileXY": [
+    0.96,
+    -0.629
+   ],
+   "refXY": [
+    -3.5,
+    4.5
+   ],
+   "fromRefM": 1.148,
+   "moved": "0.96 m east along the north wall (D4): at its tile (x -3.5) it stood through the inn bed along the north wall"
+  },
+  {
+   "id": "tk.store_shelf_b_0",
+   "slug": "Shelf_01",
+   "size": [
+    0.853,
+    0.218,
+    1.768
+   ],
+   "box": [
+    -2.086,
+    3.762,
+    0.0,
+    -1.234,
+    3.98,
+    1.768
+   ],
+   "centre": [
+    -1.66,
+    3.871
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -1.66
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "Shelf_01",
+    "scale": 0.85,
+    "lod": 0.5
+   },
+   "tile": [
+    3,
+    0
+   ],
+   "tileCentre": [
+    -2.5,
+    4.5
+   ],
+   "fromTileM": 1.05,
+   "fromTileXY": [
+    0.84,
+    -0.629
+   ],
+   "refXY": [
+    -2.5,
+    4.5
+   ],
+   "fromRefM": 1.05,
+   "moved": "0.84 m east along the north wall (D4), after the shelf beside it"
+  },
+  {
+   "id": "tk.store_shelf_1",
+   "slug": "Shelf_01",
+   "size": [
+    0.853,
+    0.218,
+    1.768
+   ],
+   "box": [
+    2.074,
+    3.762,
+    0.0,
+    2.926,
+    3.98,
+    1.768
+   ],
+   "centre": [
+    2.5,
+    3.871
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    2.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "Shelf_01",
+    "scale": 0.85,
+    "lod": 0.5
+   },
+   "tile": [
+    8,
+    0
+   ],
+   "tileCentre": [
+    2.5,
+    4.5
+   ],
+   "fromTileM": 0.629,
+   "fromTileXY": [
+    0.0,
+    -0.629
+   ],
+   "refXY": [
+    2.5,
+    4.5
+   ],
+   "fromRefM": 0.629
+  },
+  {
+   "id": "tk.store_shelf_b_1",
+   "slug": "Shelf_01",
+   "size": [
+    0.853,
+    0.218,
+    1.768
+   ],
+   "box": [
+    3.074,
+    3.762,
+    0.0,
+    3.926,
+    3.98,
+    1.768
+   ],
+   "centre": [
+    3.5,
+    3.871
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    3.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "Shelf_01",
+    "scale": 0.85,
+    "lod": 0.5
+   },
+   "tile": [
+    9,
+    0
+   ],
+   "tileCentre": [
+    3.5,
+    4.5
+   ],
+   "fromTileM": 0.629,
+   "fromTileXY": [
+    0.0,
+    -0.629
+   ],
+   "refXY": [
+    3.5,
+    4.5
+   ],
+   "fromRefM": 0.629
+  },
+  {
+   "id": "tk.tin_crate",
+   "slug": "wooden_crate_01",
+   "size": [
+    0.825,
+    0.409,
+    0.555
+   ],
+   "box": [
+    4.088,
+    3.571,
+    0.0,
+    4.912,
+    3.98,
+    0.555
+   ],
+   "centre": [
+    4.5,
+    3.776
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    4.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_crate_01",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "tile": [
+    10,
+    1
+   ],
+   "tileCentre": [
+    4.5,
+    3.5
+   ],
+   "fromTileM": 0.276,
+   "fromTileXY": [
+    0.0,
+    0.276
+   ],
+   "refXY": [
+    4.5,
+    3.5
+   ],
+   "fromRefM": 0.276
+  },
+  {
+   "id": "tk.card_table",
+   "slug": "wooden_table_02",
+   "size": [
+    1.134,
+    0.706,
+    1.05
+   ],
+   "box": [
+    -1.067,
+    0.147,
+    0.0,
+    0.067,
+    0.853,
+    1.05
+   ],
+   "centre": [
+    -0.5,
+    0.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -0.5,
+    0.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_table_02",
+    "scale": 1.0,
+    "extras": [
+     "flame"
+    ],
+    "lod": 0.7
+   },
+   "tile": [
+    5,
+    4
+   ],
+   "tileCentre": [
+    -0.5,
+    0.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    -0.5,
+    0.5
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "tk.stool_n",
+   "slug": "wooden_stool_01",
+   "size": [
+    0.425,
+    0.442,
+    0.437
+   ],
+   "box": [
+    -0.713,
+    1.059,
+    0.0,
+    -0.287,
+    1.501,
+    0.437
+   ],
+   "centre": [
+    -0.5,
+    1.28
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -0.5,
+    1.28
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_stool_01",
+    "scale": 1.0,
+    "lod": 0.35
+   },
+   "decor": true
+  },
+  {
+   "id": "tk.stool_w",
+   "slug": "wooden_stool_01",
+   "size": [
+    0.442,
+    0.425,
+    0.437
+   ],
+   "box": [
+    -1.551,
+    0.287,
+    0.0,
+    -1.109,
+    0.713,
+    0.437
+   ],
+   "centre": [
+    -1.33,
+    0.5
+   ],
+   "face": "E",
+   "place": [
+    "at",
+    -1.33,
+    0.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_stool_01",
+    "scale": 1.0,
+    "lod": 0.35
+   },
+   "decor": true
+  },
+  {
+   "id": "tk.stool_e",
+   "slug": "wooden_stool_01",
+   "size": [
+    0.442,
+    0.425,
+    0.437
+   ],
+   "box": [
+    0.109,
+    0.287,
+    0.0,
+    0.551,
+    0.713,
+    0.437
+   ],
+   "centre": [
+    0.33,
+    0.5
+   ],
+   "face": "W",
+   "place": [
+    "at",
+    0.33,
+    0.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_stool_01",
+    "scale": 1.0,
+    "lod": 0.35
+   },
+   "decor": true
+  },
+  {
+   "id": "tk.stool_s",
+   "slug": "wooden_stool_01",
+   "size": [
+    0.425,
+    0.442,
+    0.437
+   ],
+   "box": [
+    -0.713,
+    -0.501,
+    0.0,
+    -0.287,
+    -0.059,
+    0.437
+   ],
+   "centre": [
+    -0.5,
+    -0.28
+   ],
+   "face": "N",
+   "place": [
+    "at",
+    -0.5,
+    -0.28
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_stool_01",
+    "scale": 1.0,
+    "lod": 0.35
+   },
+   "decor": true
+  },
+  {
+   "id": "tk.shop_black_market",
+   "slug": "treasure_chest",
+   "size": [
+    0.523,
+    0.959,
+    0.619
+   ],
+   "box": [
+    4.457,
+    1.02,
+    0.0,
+    4.98,
+    1.98,
+    0.619
+   ],
+   "centre": [
+    4.719,
+    1.5
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    1.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "treasure_chest",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "tile": [
+    10,
+    3
+   ],
+   "tileCentre": [
+    4.5,
+    1.5
+   ],
+   "fromTileM": 0.219,
+   "fromTileXY": [
+    0.219,
+    0.0
+   ],
+   "refXY": [
+    4.5,
+    1.5
+   ],
+   "fromRefM": 0.219
+  },
+  {
+   "id": "tk.dartboard",
+   "slug": "dartboard",
+   "size": [
+    0.04,
+    0.451,
+    0.451
+   ],
+   "box": [
+    4.94,
+    -0.525,
+    1.5,
+    4.98,
+    -0.075,
+    1.951
+   ],
+   "centre": [
+    4.96,
+    -0.3
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    -0.3
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "dartboard",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "rise": 1.5,
+   "decor": true
+  },
+  {
+   "id": "tk.oil_barrel",
+   "slug": "wine_barrel_01",
+   "size": [
+    0.529,
+    0.519,
+    0.609
+   ],
+   "box": [
+    -4.98,
+    -2.76,
+    0.0,
+    -4.451,
+    -2.24,
+    0.609
+   ],
+   "centre": [
+    -4.715,
+    -2.5
+   ],
+   "face": "E",
+   "place": [
+    "wall",
+    "W",
+    -2.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wine_barrel_01",
+    "scale": 0.7,
+    "lod": 0.4
+   },
+   "tile": [
+    0,
+    7
+   ],
+   "tileCentre": [
+    -5.5,
+    -2.5
+   ],
+   "fromTileM": 0.785,
+   "fromTileXY": [
+    0.785,
+    0.0
+   ],
+   "refXY": [
+    -5.5,
+    -2.5
+   ],
+   "fromRefM": 0.785
+  },
+  {
+   "id": "tk.barrel_0",
+   "slug": "wine_barrel_01",
+   "size": [
+    0.742,
+    0.756,
+    0.87
+   ],
+   "box": [
+    -4.871,
+    -3.98,
+    0.0,
+    -4.129,
+    -3.224,
+    0.87
+   ],
+   "centre": [
+    -4.5,
+    -3.602
+   ],
+   "face": "N",
+   "place": [
+    "wall",
+    "S",
+    -4.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wine_barrel_01",
+    "scale": 1.0,
+    "lod": 0.4
+   },
+   "tile": [
+    1,
+    8
+   ],
+   "tileCentre": [
+    -4.5,
+    -3.5
+   ],
+   "fromTileM": 0.102,
+   "fromTileXY": [
+    0.0,
+    -0.102
+   ],
+   "refXY": [
+    -4.5,
+    -3.5
+   ],
+   "fromRefM": 0.102
+  },
+  {
+   "id": "tk.barrel_1",
+   "slug": "wine_barrel_01",
+   "size": [
+    0.742,
+    0.756,
+    0.87
+   ],
+   "box": [
+    -3.871,
+    -3.98,
+    0.0,
+    -3.129,
+    -3.224,
+    0.87
+   ],
+   "centre": [
+    -3.5,
+    -3.602
+   ],
+   "face": "N",
+   "place": [
+    "wall",
+    "S",
+    -3.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wine_barrel_01",
+    "scale": 1.0,
+    "lod": 0.4
+   },
+   "tile": [
+    2,
+    8
+   ],
+   "tileCentre": [
+    -3.5,
+    -3.5
+   ],
+   "fromTileM": 0.102,
+   "fromTileXY": [
+    0.0,
+    -0.102
+   ],
+   "refXY": [
+    -3.5,
+    -3.5
+   ],
+   "fromRefM": 0.102
+  },
+  {
+   "id": "tk.bottle_crate",
+   "slug": "wooden_crate_01",
+   "size": [
+    0.867,
+    0.461,
+    0.699
+   ],
+   "box": [
+    -2.933,
+    -3.98,
+    0.0,
+    -2.067,
+    -3.519,
+    0.699
+   ],
+   "centre": [
+    -2.5,
+    -3.75
+   ],
+   "face": "N",
+   "place": [
+    "wall",
+    "S",
+    -2.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_crate_01",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "tile": [
+    3,
+    8
+   ],
+   "tileCentre": [
+    -2.5,
+    -3.5
+   ],
+   "fromTileM": 0.25,
+   "fromTileXY": [
+    0.0,
+    -0.25
+   ],
+   "refXY": [
+    -2.5,
+    -3.5
+   ],
+   "fromRefM": 0.25
+  },
+  {
+   "id": "tk.shaping_table",
+   "slug": "wooden_table_02",
+   "size": [
+    1.134,
+    0.706,
+    0.799
+   ],
+   "box": [
+    -1.667,
+    -3.98,
+    0.0,
+    -0.533,
+    -3.274,
+    0.799
+   ],
+   "centre": [
+    -1.1,
+    -3.627
+   ],
+   "face": "N",
+   "place": [
+    "wall",
+    "S",
+    -1.1
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_table_02",
+    "scale": 1.0,
+    "lod": 0.7
+   },
+   "tile": [
+    5,
+    9
+   ],
+   "tileCentre": [
+    -0.5,
+    -4.5
+   ],
+   "fromTileM": 1.059,
+   "fromTileXY": [
+    -0.6,
+    0.873
+   ],
+   "refXY": [
+    -0.5,
+    -4.5
+   ],
+   "fromRefM": 1.059,
+   "moved": "0.6 m west along the south wall, so its 1.13 m top clears the flour sacks (x 0.0 to 1.0)"
+  },
+  {
+   "id": "tk.flour_sacks",
+   "slug": "flour_sacks",
+   "size": [
+    0.95,
+    0.359,
+    0.572
+   ],
+   "box": [
+    0.025,
+    -3.98,
+    0.0,
+    0.975,
+    -3.621,
+    0.572
+   ],
+   "centre": [
+    0.5,
+    -3.801
+   ],
+   "face": "N",
+   "place": [
+    "wall",
+    "S",
+    0.5
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "flour_sacks",
+    "size": 0.95
+   },
+   "tile": [
+    6,
+    8
+   ],
+   "tileCentre": [
+    0.5,
+    -3.5
+   ],
+   "fromTileM": 0.301,
+   "fromTileXY": [
+    0.0,
+    -0.301
+   ],
+   "refXY": [
+    0.5,
+    -3.5
+   ],
+   "fromRefM": 0.301
+  },
+  {
+   "id": "tk.crate_pile",
+   "slug": "wooden_crate_02",
+   "size": [
+    1.166,
+    0.836,
+    0.814
+   ],
+   "box": [
+    3.814,
+    -3.918,
+    0.0,
+    4.98,
+    -3.082,
+    0.814
+   ],
+   "centre": [
+    4.397,
+    -3.5
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    -3.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_crate_02",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "tile": [
+    10,
+    8
+   ],
+   "tileCentre": [
+    4.5,
+    -3.5
+   ],
+   "fromTileM": 0.103,
+   "fromTileXY": [
+    -0.103,
+    0.0
+   ],
+   "refXY": [
+    4.5,
+    -3.5
+   ],
+   "fromRefM": 0.103
+  },
+  {
+   "id": "tk.beam_w",
+   "slug": "box",
+   "size": [
+    0.16,
+    7.98,
+    0.22
+   ],
+   "box": [
+    -2.58,
+    -3.99,
+    2.48,
+    -2.42,
+    3.99,
+    2.7
+   ],
+   "centre": [
+    -2.5,
+    0.0
+   ],
+   "face": "E",
+   "place": [
+    "at",
+    -2.5,
+    0.0
+   ],
+   "spec": {
+    "model": "box",
+    "finish": "wood",
+    "size": [
+     7.98,
+     0.16,
+     0.22
+    ],
+    "label": "Ceiling beam"
+   },
+   "rise": 2.48,
+   "decor": true
+  },
+  {
+   "id": "tk.beam_e",
+   "slug": "box",
+   "size": [
+    0.16,
+    7.98,
+    0.22
+   ],
+   "box": [
+    2.42,
+    -3.99,
+    2.48,
+    2.58,
+    3.99,
+    2.7
+   ],
+   "centre": [
+    2.5,
+    0.0
+   ],
+   "face": "E",
+   "place": [
+    "at",
+    2.5,
+    0.0
+   ],
+   "spec": {
+    "model": "box",
+    "finish": "wood",
+    "size": [
+     7.98,
+     0.16,
+     0.22
+    ],
+    "label": "Ceiling beam"
+   },
+   "rise": 2.48,
+   "decor": true
+  }
+ ],
+ "greyBoxes": [
+  {
+   "id": "tk.beam_w",
+   "label": "Ceiling beam",
+   "size": [
+    7.98,
+    0.16,
+    0.22
+   ],
+   "box": [
+    -2.58,
+    -3.99,
+    2.48,
+    -2.42,
+    3.99,
+    2.7
+   ]
+  },
+  {
+   "id": "tk.beam_e",
+   "label": "Ceiling beam",
+   "size": [
+    7.98,
+    0.16,
+    0.22
+   ],
+   "box": [
+    2.42,
+    -3.99,
+    2.48,
+    2.58,
+    3.99,
+    2.7
+   ]
+  }
+ ],
+ "coverage": {
+  "tk.inn_bed": {
+   "by": "piece",
+   "id": "tk.inn_bed"
+  },
+  "tk.wardrobe": {
+   "by": "piece",
+   "id": "tk.wardrobe"
+  },
+  "tk.store_shelf_0": {
+   "by": "piece",
+   "id": "tk.store_shelf_0"
+  },
+  "tk.store_shelf_b_0": {
+   "by": "piece",
+   "id": "tk.store_shelf_b_0"
+  },
+  "tk.store_shelf_1": {
+   "by": "piece",
+   "id": "tk.store_shelf_1"
+  },
+  "tk.store_shelf_b_1": {
+   "by": "piece",
+   "id": "tk.store_shelf_b_1"
+  },
+  "tk.tin_crate": {
+   "by": "piece",
+   "id": "tk.tin_crate"
+  },
+  "tk.card_table": {
+   "by": "piece",
+   "id": "tk.card_table"
+  },
+  "tk.shop_black_market": {
+   "by": "piece",
+   "id": "tk.shop_black_market"
+  },
+  "tk.oil_barrel": {
+   "by": "piece",
+   "id": "tk.oil_barrel"
+  },
+  "tk.barrel_0": {
+   "by": "piece",
+   "id": "tk.barrel_0"
+  },
+  "tk.barrel_1": {
+   "by": "piece",
+   "id": "tk.barrel_1"
+  },
+  "tk.bottle_crate": {
+   "by": "piece",
+   "id": "tk.bottle_crate"
+  },
+  "tk.shaping_table": {
+   "by": "piece",
+   "id": "tk.shaping_table"
+  },
+  "tk.flour_sacks": {
+   "by": "piece",
+   "id": "tk.flour_sacks"
+  },
+  "tk.crate_pile": {
+   "by": "piece",
+   "id": "tk.crate_pile"
+  }
+ },
+ "skip": {},
+ "noColor0": [
+  "tk.card_table:flame"
+ ],
+ "collision": {
+  "name": "HM_Collision_room_tavern_back",
+  "boxes": 476,
+  "triangles": 5712,
+  "boxesSha1": "74b90fe2138e90932f1d09d27a7ab9a981fd6174"
+ },
+ "walk": {
+  "r0.30": {
+   "spawnFree": true,
+   "reachableShare": 0.716,
+   "tilesReached": 67,
+   "tilesNotReached": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     8
+    ]
+   ],
+   "portalNearestReachM": 0.31,
+   "portalFires": true,
+   "pieceNearestM": {
+    "tk.inn_bed": 0.251,
+    "tk.wardrobe": 0.264,
+    "tk.store_shelf_0": 0.312,
+    "tk.store_shelf_b_0": 0.312,
+    "tk.store_shelf_1": 0.307,
+    "tk.store_shelf_b_1": 0.312,
+    "tk.tin_crate": 0.108,
+    "tk.card_table": 0.308,
+    "tk.stool_n": 0.118,
+    "tk.stool_w": 0.105,
+    "tk.stool_e": 0.11,
+    "tk.stool_s": 0.103,
+    "tk.shop_black_market": 0.269,
+    "tk.dartboard": 0.309,
+    "tk.oil_barrel": 0.164,
+    "tk.barrel_0": 0.151,
+    "tk.barrel_1": 0.151,
+    "tk.bottle_crate": 0.261,
+    "tk.shaping_table": 0.309,
+    "tk.flour_sacks": 0.062,
+    "tk.crate_pile": 0.125,
+    "tk.beam_w": 0.0,
+    "tk.beam_e": 0.0
+   },
+   "byPortal": [
+    0.31,
+    0.014
+   ]
+  },
+  "r0.35": {
+   "spawnFree": true,
+   "reachableShare": 0.694,
+   "tilesReached": 65,
+   "tilesNotReached": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     8
+    ]
+   ],
+   "portalNearestReachM": 0.37,
+   "portalFires": true,
+   "pieceNearestM": {
+    "tk.inn_bed": 0.275,
+    "tk.wardrobe": 0.315,
+    "tk.store_shelf_0": 0.372,
+    "tk.store_shelf_b_0": 0.361,
+    "tk.store_shelf_1": 0.357,
+    "tk.store_shelf_b_1": 0.357,
+    "tk.tin_crate": 0.161,
+    "tk.card_table": 0.356,
+    "tk.stool_n": 0.132,
+    "tk.stool_w": 0.125,
+    "tk.stool_e": 0.125,
+    "tk.stool_s": 0.123,
+    "tk.shop_black_market": 0.308,
+    "tk.dartboard": 0.356,
+    "tk.oil_barrel": 0.207,
+    "tk.barrel_0": 0.211,
+    "tk.barrel_1": 0.208,
+    "tk.bottle_crate": 0.309,
+    "tk.shaping_table": 0.358,
+    "tk.flour_sacks": 0.075,
+    "tk.crate_pile": 0.147,
+    "tk.beam_w": 0.0,
+    "tk.beam_e": 0.0
+   },
+   "byPortal": [
+    0.37,
+    0.014
+   ]
+  },
+  "r0.40": {
+   "spawnFree": true,
+   "reachableShare": 0.672,
+   "tilesReached": 65,
+   "tilesNotReached": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     8
+    ]
+   ],
+   "portalNearestReachM": 0.41,
+   "portalFires": true,
+   "pieceNearestM": {
+    "tk.inn_bed": 0.335,
+    "tk.wardrobe": 0.361,
+    "tk.store_shelf_0": 0.412,
+    "tk.store_shelf_b_0": 0.412,
+    "tk.store_shelf_1": 0.407,
+    "tk.store_shelf_b_1": 0.412,
+    "tk.tin_crate": 0.201,
+    "tk.card_table": 0.407,
+    "tk.stool_n": 0.159,
+    "tk.stool_w": 0.139,
+    "tk.stool_e": 0.15,
+    "tk.stool_s": 0.141,
+    "tk.shop_black_market": 0.337,
+    "tk.dartboard": 0.41,
+    "tk.oil_barrel": 0.248,
+    "tk.barrel_0": 0.263,
+    "tk.barrel_1": 0.25,
+    "tk.bottle_crate": 0.369,
+    "tk.shaping_table": 0.409,
+    "tk.flour_sacks": 0.103,
+    "tk.crate_pile": 0.168,
+    "tk.beam_w": 0.0,
+    "tk.beam_e": 0.0
+   },
+   "byPortal": [
+    0.41,
+    0.014
+   ]
+  }
+ },
+ "checks": {
+  "intersections": [],
+  "floating": [
+   {
+    "id": "tk.dartboard",
+    "bottomZ": 1.5
+   },
+   {
+    "id": "tk.beam_w",
+    "bottomZ": 2.48
+   },
+   {
+    "id": "tk.beam_e",
+    "bottomZ": 2.48
+   }
+  ],
+  "backed": {
+   "tk.inn_bed": {
+    "N": 0.02,
+    "W": 0.02
+   },
+   "tk.wardrobe": {
+    "W": 0.02
+   },
+   "tk.store_shelf_0": {
+    "N": 0.02
+   },
+   "tk.store_shelf_b_0": {
+    "N": 0.02
+   },
+   "tk.store_shelf_1": {
+    "N": 0.02
+   },
+   "tk.store_shelf_b_1": {
+    "N": 0.02
+   },
+   "tk.tin_crate": {
+    "N": 0.02,
+    "E": 0.088
+   },
+   "tk.card_table": {},
+   "tk.stool_n": {},
+   "tk.stool_w": {},
+   "tk.stool_e": {},
+   "tk.stool_s": {},
+   "tk.shop_black_market": {
+    "E": 0.02
+   },
+   "tk.dartboard": {
+    "E": 0.02
+   },
+   "tk.oil_barrel": {
+    "W": 0.02
+   },
+   "tk.barrel_0": {
+    "S": 0.02,
+    "W": 0.129
+   },
+   "tk.barrel_1": {
+    "S": 0.02
+   },
+   "tk.bottle_crate": {
+    "S": 0.02
+   },
+   "tk.shaping_table": {
+    "S": 0.02
+   },
+   "tk.flour_sacks": {
+    "S": 0.02
+   },
+   "tk.crate_pile": {
+    "S": 0.082,
+    "E": 0.02
+   },
+   "tk.beam_w": {
+    "N": 0.01,
+    "S": 0.01
+   },
+   "tk.beam_e": {
+    "N": 0.01,
+    "S": 0.01
+   }
+  }
+ },
+ "notes": [],
+ "polyHaven": {
+  "models": [
+   "Shelf_01",
+   "brass_goblets",
+   "dartboard",
+   "oil_tin",
+   "painted_wooden_cabinet_02",
+   "treasure_chest",
+   "vintage_day_bed",
+   "wine_barrel_01",
+   "wooden_candlestick",
+   "wooden_crate_01",
+   "wooden_crate_02",
+   "wooden_stool_01",
+   "wooden_table_02"
+  ],
+  "textures": [
+   "beige_wall_001",
+   "dark_wood",
+   "old_wood_floor",
+   "poly_wool_herringbone",
+   "rough_linen"
+  ]
+ },
+ "meshy": [
+  "flour_sacks"
+ ],
+ "needsOwner": [
+  {
+   "id": "tk.crate_pile",
+   "what": "spot",
+   "piece": "tk.crate_pile",
+   "fromM": 0.103,
+   "moved": null,
+   "show": false
+  },
+  {
+   "id": "tk.oil_barrel",
+   "what": "task",
+   "piece": "tk.oil_barrel",
+   "fromM": 0.785,
+   "moved": null,
+   "show": false
+  },
+  {
+   "id": "tk.wardrobe",
+   "what": "spot",
+   "piece": "tk.wardrobe",
+   "fromM": 0.162,
+   "moved": null,
+   "show": false
+  }
+ ],
+ "seconds": 56.9
+}

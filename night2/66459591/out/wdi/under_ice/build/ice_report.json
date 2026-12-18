@@ -1,0 +1,524 @@
+{
+  "core_version": 1,
+  "section": "ice",
+  "geometry_md5": "501f6820583d18a4675005366547ac09",
+  "shell_md5": "e973e2c4fd6aa7c888378404a744ce70",
+  "shell": {
+    "vertices": 55526,
+    "triangles": 110986,
+    "boundary_edges": 64,
+    "boundary_edges_outside_openings": 0,
+    "nonmanifold_edges": 0,
+    "blocks": {
+      "active": 119,
+      "total": 440
+    },
+    "core_clip_fraction": 0.03681,
+    "chunks": 13,
+    "max_chunk_triangles": 29987,
+    "closed": true
+  },
+  "collision": {
+    "raw": 27444,
+    "near_routes": 19743,
+    "decimated": 9879,
+    "proxies": 24,
+    "total": 9903,
+    "target": 60000,
+    "ceiling": 150000,
+    "field_deviation_m": {
+      "max": 0.0632,
+      "p99": 0.0292
+    }
+  },
+  "formations": {
+    "triangles": 5274,
+    "items": [],
+    "decor": {
+      "candidates": 145,
+      "made": {
+        "stalactite": 27,
+        "stalagmite": 0,
+        "column": 0,
+        "block": 0,
+        "straw": 8,
+        "curtain": 0,
+        "rimstone": 0,
+        "crystal": 0,
+        "icicle": 39,
+        "rock": 0,
+        "pool": 0,
+        "helictite": 0,
+        "flower": 0,
+        "sheet": 1,
+        "shelf": 0,
+        "boss": 1,
+        "crust": 3
+      },
+      "collide": 0,
+      "skipped": {
+        "mite_room": 20,
+        "roof_off": 1,
+        "wall_room": 2
+      },
+      "showpieces": {
+        "wanted": 0,
+        "made": 0,
+        "kinds": {}
+      },
+      "pieces": 79,
+      "triangles": 5274,
+      "proxy_triangles": 0,
+      "seconds": 2.25,
+      "shell_gap": {
+        "pieces": 79,
+        "floating": 0,
+        "floating_by_kind": {},
+        "by_kind_max": {
+          "icicle": 0.0,
+          "sheet": 0.0,
+          "stalactite": 0.0,
+          "straw": 0.0,
+          "boss": 0.0,
+          "crust": 0.0
+        },
+        "worst": {
+          "piece": 0,
+          "kind": "icicle",
+          "gap": 0.0,
+          "at": [
+            10.23,
+            115.28,
+            -4.83
+          ]
+        }
+      }
+    }
+  },
+  "budget": {
+    "triangles_loaded": 116260,
+    "target": 1500000,
+    "draw_calls_est": 28,
+    "collision_total": 9903
+  },
+  "zones": [
+    {
+      "node": "Trav_ic_curtain",
+      "id": "ic_curtain",
+      "wdi_traverse": "sidle",
+      "centre": [
+        8.2,
+        112.675,
+        -8.225
+      ],
+      "size": [
+        5.6,
+        1.25,
+        0.85
+      ],
+      "axis_x": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "axis_y": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis_z": [
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "yaw_deg": -90.0,
+      "source": "ic_curtain"
+    },
+    {
+      "node": "Trav_ic_frost_face",
+      "id": "ic_frost_face",
+      "wdi_traverse": "climb",
+      "centre": [
+        12.0,
+        129.0,
+        -1.4
+      ],
+      "size": [
+        1.8,
+        6.0,
+        1.2
+      ],
+      "axis_x": [
+        0.514863,
+        0.857272,
+        0.0
+      ],
+      "axis_y": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis_z": [
+        0.857272,
+        -0.514863,
+        0.0
+      ],
+      "yaw_deg": 59.0117,
+      "source": "ic_frost_face"
+    },
+    {
+      "node": "Trav_ic_steps_face",
+      "id": "ic_steps_face",
+      "wdi_traverse": "climb",
+      "centre": [
+        24.4,
+        133.9,
+        -1.05
+      ],
+      "size": [
+        1.6,
+        2.7,
+        1.2
+      ],
+      "axis_x": [
+        0.504725,
+        -0.86328,
+        0.0
+      ],
+      "axis_y": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis_z": [
+        -0.86328,
+        -0.504725,
+        0.0
+      ],
+      "yaw_deg": -59.6869,
+      "source": "ic_steps_face"
+    }
+  ],
+  "separation": {
+    "min_rock_m": 0.6,
+    "pairs": []
+  },
+  "clearance": [
+    {
+      "id": "ic_curtain",
+      "profile": "fissure",
+      "samples": 14,
+      "min_width": 0.55,
+      "max_width": 0.55,
+      "min_height": 2.2,
+      "max_height": 2.2,
+      "need": [
+        0.42,
+        1.9
+      ],
+      "mode": "sidle",
+      "ok": true
+    },
+    {
+      "id": "ic_frost_1",
+      "profile": "rift",
+      "samples": 4,
+      "min_width": 1.42,
+      "max_width": 1.62,
+      "min_height": 3.0,
+      "max_height": 3.0,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "ic_frost_2",
+      "profile": "rift",
+      "samples": 0
+    },
+    {
+      "id": "ic_rift_1",
+      "profile": "rift",
+      "samples": 0
+    },
+    {
+      "id": "ic_rift_2",
+      "profile": "rift",
+      "samples": 3,
+      "min_width": 1.4,
+      "max_width": 1.58,
+      "min_height": 4.16,
+      "max_height": 4.3,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "ic_rift_3",
+      "profile": "rift",
+      "samples": 7,
+      "min_width": 1.4,
+      "max_width": 1.56,
+      "min_height": 4.74,
+      "max_height": 5.26,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "ic_rift_4",
+      "profile": "rift",
+      "samples": 7,
+      "min_width": 1.38,
+      "max_width": 1.54,
+      "min_height": 5.66,
+      "max_height": 5.9,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "ic_rift_5",
+      "profile": "rift",
+      "samples": 4,
+      "min_width": 1.4,
+      "max_width": 1.54,
+      "min_height": 5.66,
+      "max_height": 5.86,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "ic_rift_6",
+      "profile": "rift",
+      "samples": 1,
+      "min_width": 1.4,
+      "max_width": 1.54,
+      "min_height": 5.08,
+      "max_height": 5.08,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "ic_rift_7",
+      "profile": "rift",
+      "samples": 3,
+      "min_width": 1.42,
+      "max_width": 1.6,
+      "min_height": 3.8,
+      "max_height": 4.04,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "ic_slot_1",
+      "profile": "rift",
+      "samples": 12,
+      "min_width": 1.26,
+      "max_width": 1.42,
+      "min_height": 2.64,
+      "max_height": 2.92,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "ic_slot_2",
+      "profile": "rift",
+      "samples": 1,
+      "min_width": 1.24,
+      "max_width": 1.42,
+      "min_height": 3.18,
+      "max_height": 3.18,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    }
+  ],
+  "seams": [
+    {
+      "id": "ice_north",
+      "neighbour": "north",
+      "overlap_faces": 84,
+      "arrival_mode": "sidle"
+    }
+  ],
+  "flood": {
+    "states": 3014,
+    "reached_by_mode": {
+      "walk": 2875,
+      "crawl": 0,
+      "sidle": 139,
+      "thin": 0
+    },
+    "levels": 4,
+    "seeds": [
+      {
+        "id": "undermere_ice",
+        "kind": "spawn",
+        "mode": "walk",
+        "found": true
+      },
+      {
+        "id": "undermere_mouth_cutting",
+        "kind": "spawn",
+        "mode": "walk",
+        "found": true
+      },
+      {
+        "id": "ice_north",
+        "kind": "seam_arrival",
+        "mode": "sidle",
+        "found": true
+      }
+    ],
+    "seeds_from_primary_spawn": [
+      true,
+      true,
+      true
+    ],
+    "targets": [
+      {
+        "id": "um.cutting_out",
+        "kind": "portal",
+        "reached": true,
+        "from_primary_spawn": true
+      },
+      {
+        "id": "ice_north",
+        "kind": "seam_portal",
+        "reached": true,
+        "from_primary_spawn": true
+      }
+    ],
+    "traps": 0,
+    "trap_samples": [],
+    "wedged": false,
+    "wedge_samples": [],
+    "undesigned": 0,
+    "undesigned_samples": [],
+    "unguarded_drops": [],
+    "declared_drops_used": 0,
+    "crawl_slips": 0,
+    "falls_caught_by_climbs": 59,
+    "voids": 0,
+    "crack_falls": 0,
+    "crack_samples": [],
+    "zones": [
+      {
+        "id": "ic_curtain",
+        "kind": "sidle",
+        "passage": "ic_curtain",
+        "segments": 1,
+        "ends_found": [
+          true,
+          true
+        ],
+        "traversable": true,
+        "bypassable": false,
+        "mandatory": true,
+        "segments_walked_round": [],
+        "walked_in": [
+          0.0,
+          0.0
+        ],
+        "alternatives": [],
+        "seam_ends": [
+          null,
+          "ice_north"
+        ],
+        "bypassed_end_to_end": false
+      },
+      {
+        "id": "ic_frost_face",
+        "kind": "climb",
+        "passage": "ic_frost_face",
+        "segments": 1,
+        "ends_found": [
+          true,
+          true
+        ],
+        "traversable": true,
+        "bypassable": false,
+        "mandatory": true,
+        "segments_walked_round": [],
+        "walked_in": [
+          0.0,
+          0.0
+        ],
+        "alternatives": [],
+        "seam_ends": [
+          null,
+          null
+        ],
+        "bypassed_end_to_end": false
+      },
+      {
+        "id": "ic_steps_face",
+        "kind": "climb",
+        "passage": "ic_steps_face",
+        "segments": 1,
+        "ends_found": [
+          true,
+          true
+        ],
+        "traversable": true,
+        "bypassable": false,
+        "mandatory": true,
+        "segments_walked_round": [],
+        "walked_in": [
+          0.0,
+          0.0
+        ],
+        "alternatives": [],
+        "seam_ends": [
+          null,
+          null
+        ],
+        "bypassed_end_to_end": false
+      }
+    ],
+    "seconds": 1.65,
+    "ok": true
+  },
+  "column_openings": {
+    "top": 0,
+    "bottom": 0
+  },
+  "warnings": [
+    "joins: 'no_curtain' is not one of this section's passages or chambers (a neighbour's?)"
+  ],
+  "seconds": 16.09,
+  "ok": true,
+  "problems": []
+}
