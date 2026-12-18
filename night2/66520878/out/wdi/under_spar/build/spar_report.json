@@ -1,0 +1,557 @@
+{
+  "core_version": 1,
+  "section": "spar",
+  "geometry_md5": "2e8b372c079b35473a0973d328adcecf",
+  "shell_md5": "c0447576dff4143f67e7be9390fbfc41",
+  "shell": {
+    "vertices": 74020,
+    "triangles": 148044,
+    "boundary_edges": 0,
+    "boundary_edges_outside_openings": 0,
+    "nonmanifold_edges": 0,
+    "blocks": {
+      "active": 134,
+      "total": 324
+    },
+    "core_clip_fraction": 0.08261,
+    "chunks": 11,
+    "max_chunk_triangles": 50640,
+    "closed": true
+  },
+  "collision": {
+    "raw": 36850,
+    "near_routes": 32786,
+    "decimated": 24032,
+    "proxies": 24,
+    "total": 24056,
+    "target": 60000,
+    "ceiling": 150000,
+    "field_deviation_m": {
+      "max": 0.0701,
+      "p99": 0.0423
+    }
+  },
+  "formations": {
+    "triangles": 6576,
+    "items": [],
+    "decor": {
+      "candidates": 324,
+      "made": {
+        "stalactite": 0,
+        "stalagmite": 0,
+        "column": 0,
+        "block": 0,
+        "straw": 0,
+        "curtain": 0,
+        "rimstone": 0,
+        "crystal": 92,
+        "icicle": 0,
+        "rock": 10,
+        "pool": 0,
+        "helictite": 14,
+        "flower": 21,
+        "sheet": 3,
+        "shelf": 2,
+        "boss": 5,
+        "crust": 1
+      },
+      "collide": 0,
+      "skipped": {
+        "wall_room": 71,
+        "block_room": 7,
+        "mite_room": 21,
+        "off_shell": 7
+      },
+      "showpieces": {
+        "wanted": 0,
+        "made": 0,
+        "kinds": {}
+      },
+      "pieces": 148,
+      "triangles": 6576,
+      "proxy_triangles": 0,
+      "seconds": 9.15,
+      "shell_gap": {
+        "pieces": 148,
+        "floating": 0,
+        "floating_by_kind": {},
+        "by_kind_max": {
+          "crystal": 0.0,
+          "shelf": 0.0,
+          "flower": 0.0,
+          "boss": 0.0,
+          "crust": 0.0,
+          "rock": 0.0,
+          "helictite": 0.0,
+          "sheet": 0.0
+        },
+        "worst": {
+          "piece": 0,
+          "kind": "crystal",
+          "gap": 0.0,
+          "at": [
+            78.32,
+            -8.5,
+            -30.6
+          ]
+        }
+      }
+    }
+  },
+  "budget": {
+    "triangles_loaded": 154620,
+    "target": 1500000,
+    "draw_calls_est": 35,
+    "collision_total": 24056
+  },
+  "zones": [
+    {
+      "node": "Trav_sp_joint",
+      "id": "sp_joint",
+      "wdi_traverse": "sidle",
+      "centre": [
+        75.8,
+        -11.825,
+        -32.225
+      ],
+      "size": [
+        7.35,
+        1.25,
+        0.74
+      ],
+      "axis_x": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "axis_y": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis_z": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "yaw_deg": 90.0,
+      "source": "sp_joint"
+    },
+    {
+      "node": "Trav_sp_vugh_0",
+      "id": "sp_vugh_0",
+      "wdi_traverse": "crawl",
+      "centre": [
+        84.1415,
+        13.632,
+        -31.025
+      ],
+      "size": [
+        5.78064,
+        1.25,
+        1.6
+      ],
+      "axis_x": [
+        0.124035,
+        0.992278,
+        0.0
+      ],
+      "axis_y": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis_z": [
+        0.992278,
+        -0.124035,
+        0.0
+      ],
+      "yaw_deg": 82.875,
+      "source": "sp_vugh"
+    },
+    {
+      "node": "Trav_sp_vugh_1",
+      "id": "sp_vugh_1",
+      "wdi_traverse": "crawl",
+      "centre": [
+        85.0,
+        17.5,
+        -31.025
+      ],
+      "size": [
+        2.23607,
+        1.25,
+        1.6
+      ],
+      "axis_x": [
+        0.447214,
+        0.894427,
+        0.0
+      ],
+      "axis_y": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis_z": [
+        0.894427,
+        -0.447214,
+        0.0
+      ],
+      "yaw_deg": 63.4349,
+      "source": "sp_vugh"
+    }
+  ],
+  "separation": {
+    "min_rock_m": 0.6,
+    "pairs": []
+  },
+  "clearance": [
+    {
+      "id": "sp_elbow",
+      "profile": "tube",
+      "samples": 14,
+      "min_width": 0.94,
+      "max_width": 1.32,
+      "min_height": 2.2,
+      "max_height": 2.42,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "sp_joint",
+      "profile": "fissure",
+      "samples": 21,
+      "min_width": 0.45,
+      "max_width": 0.48,
+      "min_height": 2.5,
+      "max_height": 2.52,
+      "need": [
+        0.42,
+        1.9
+      ],
+      "mode": "sidle",
+      "ok": true
+    },
+    {
+      "id": "sp_m1",
+      "profile": "keyhole",
+      "samples": 36,
+      "min_width": 0.98,
+      "max_width": 2.64,
+      "min_height": 2.94,
+      "max_height": 3.08,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "sp_m2",
+      "profile": "keyhole",
+      "samples": 32,
+      "min_width": 0.98,
+      "max_width": 2.66,
+      "min_height": 2.96,
+      "max_height": 3.08,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "sp_m3",
+      "profile": "keyhole",
+      "samples": 12,
+      "min_width": 0.9,
+      "max_width": 2.4,
+      "min_height": 2.92,
+      "max_height": 3.08,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "sp_m4",
+      "profile": "keyhole",
+      "samples": 10,
+      "min_width": 0.9,
+      "max_width": 2.46,
+      "min_height": 2.96,
+      "max_height": 3.08,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "sp_vugh",
+      "profile": "crawl",
+      "samples": 22,
+      "min_width": 1.11,
+      "max_width": 1.26,
+      "min_height": 1.0,
+      "max_height": 1.02,
+      "need": [
+        0.8,
+        1.0
+      ],
+      "mode": "crawl",
+      "ok": true
+    }
+  ],
+  "seams": [
+    {
+      "id": "reach_spar",
+      "neighbour": "reach",
+      "overlap_faces": 96,
+      "arrival_mode": "sidle"
+    },
+    {
+      "id": "spar_levels",
+      "neighbour": "levels",
+      "overlap_faces": 144,
+      "arrival_mode": "walk"
+    }
+  ],
+  "flood": {
+    "states": 3803,
+    "reached_by_mode": {
+      "walk": 3105,
+      "crawl": 549,
+      "sidle": 149,
+      "thin": 0
+    },
+    "levels": 3,
+    "seeds": [
+      {
+        "id": "undermere_spar",
+        "kind": "spawn",
+        "mode": "walk",
+        "found": true
+      },
+      {
+        "id": "reach_spar",
+        "kind": "seam_arrival",
+        "mode": "sidle",
+        "found": true
+      },
+      {
+        "id": "spar_levels",
+        "kind": "seam_arrival",
+        "mode": "walk",
+        "found": true
+      }
+    ],
+    "seeds_from_primary_spawn": [
+      true,
+      true,
+      true
+    ],
+    "targets": [
+      {
+        "id": "reach_spar",
+        "kind": "seam_portal",
+        "reached": true,
+        "from_primary_spawn": true
+      },
+      {
+        "id": "spar_levels",
+        "kind": "seam_portal",
+        "reached": true,
+        "from_primary_spawn": true
+      }
+    ],
+    "traps": 0,
+    "trap_samples": [],
+    "wedged": false,
+    "wedge_samples": [],
+    "undesigned": 0,
+    "undesigned_samples": [],
+    "unguarded_drops": [],
+    "declared_drops_used": 0,
+    "crawl_slips": 0,
+    "falls_caught_by_climbs": 0,
+    "voids": 0,
+    "crack_falls": 13,
+    "crack_samples": [
+      [
+        79.19,
+        -5.5,
+        -31.61
+      ],
+      [
+        79.21,
+        -5.62,
+        -31.74
+      ],
+      [
+        80.03,
+        -5.88,
+        -31.72
+      ],
+      [
+        81.08,
+        4.38,
+        -31.3
+      ],
+      [
+        81.88,
+        3.81,
+        -31.32
+      ],
+      [
+        83.62,
+        9.67,
+        -31.09
+      ],
+      [
+        83.67,
+        10.5,
+        -31.02
+      ],
+      [
+        88.01,
+        7.42,
+        -30.84
+      ],
+      [
+        94.75,
+        6.69,
+        -30.18
+      ],
+      [
+        94.97,
+        11.38,
+        -29.77
+      ],
+      [
+        95.3,
+        10.12,
+        -29.77
+      ],
+      [
+        95.88,
+        7.12,
+        -30.16
+      ],
+      [
+        99.25,
+        14.1,
+        -29.65
+      ]
+    ],
+    "zones": [
+      {
+        "id": "sp_joint",
+        "kind": "sidle",
+        "passage": "sp_joint",
+        "segments": 1,
+        "ends_found": [
+          true,
+          true
+        ],
+        "traversable": true,
+        "bypassable": false,
+        "mandatory": true,
+        "segments_walked_round": [],
+        "walked_in": [
+          0.0,
+          0.0
+        ],
+        "alternatives": [],
+        "seam_ends": [
+          "reach_spar",
+          null
+        ],
+        "bypassed_end_to_end": false
+      },
+      {
+        "id": "sp_vugh_0",
+        "kind": "crawl",
+        "passage": "sp_vugh",
+        "segments": 2,
+        "ends_found": [
+          true,
+          true
+        ],
+        "traversable": true,
+        "bypassable": false,
+        "mandatory": true,
+        "segments_walked_round": [],
+        "walked_in": [
+          0.0,
+          0.0
+        ],
+        "alternatives": [],
+        "seam_ends": [
+          null,
+          null
+        ],
+        "bypassed_end_to_end": false
+      },
+      {
+        "id": "sp_vugh_1",
+        "kind": "crawl",
+        "passage": "sp_vugh",
+        "segments": 2,
+        "ends_found": [
+          true,
+          true
+        ],
+        "traversable": true,
+        "bypassable": false,
+        "mandatory": true,
+        "segments_walked_round": [],
+        "walked_in": [
+          0.0,
+          0.0
+        ],
+        "alternatives": [],
+        "seam_ends": [
+          null,
+          null
+        ],
+        "bypassed_end_to_end": false
+      }
+    ],
+    "seconds": 4.0,
+    "ok": true
+  },
+  "column_openings": {
+    "top": 0,
+    "bottom": 0
+  },
+  "warnings": [
+    "joins: 'lv_longdrift_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'lv_longdrift_2' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'lv_longdrift_3' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'lv_longdrift_4' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'lv_longdrift_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'lv_longdrift_2' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'lv_longdrift_3' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'lv_longdrift_4' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 're_canyon' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 're_joint' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 're_jointmouth' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'lv_longdrift_4' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'lv_longdrift_4r' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'lv_longdrift_4r' is not one of this section's passages or chambers (a neighbour's?)"
+  ],
+  "seconds": 34.79,
+  "ok": true,
+  "problems": []
+}
