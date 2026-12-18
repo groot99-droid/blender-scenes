@@ -1,0 +1,148 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "store_levels",
+ "scene": "store_exterior",
+ "tag": "store_exterior",
+ "tier": 1,
+ "built": "/workspace/job/out/lot/store_exterior/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 09:58:03",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.1,
+  "refine": 131.0,
+  "measure_after": 0.1,
+  "pack": 0.0,
+  "save": 0.2,
+  "total": 131.4
+ },
+ "tris_before": {
+  "objects": 189,
+  "tris": 982193,
+  "tris_with_instances": 982193
+ },
+ "script": "/workspace/job/refine/lot/store_levels/refine_store_levels.py",
+ "refine": {
+  "changed": [
+   "3 sign atlas(es) re-lettered in real typefaces, same layout and boards (sign_cart, sign_parking, sign_stop): 3 texture slots swapped",
+   "1 game sky dome(s) to RF_replaced: the camera sees the film sky (gradient and broken cloud) instead",
+   "the store building itself (its L4 shell: facade, band, parapet, roof plant, sign wall and logo, canopy, windows, glass doors; 17 objects appended from store_l4.blend) stands at the head of the car park, where the game has it",
+   "beyond the set: open ground to the horizon, the store, a treeline of 70 trees outside the hedges, 46 town blocks in the distance, a few windows lit (the set no longer floats in the void)",
+   "5 story cameras (storycam: establishing, entrance, the beats pylon, corral, lot, stop, extras)",
+   "5 more cameras of our own: the story subjects storycam could not frame, then eye-level views down the longest sightlines (RF_Cam_Beat_stop, RF_Cam_Set_00, RF_Cam_Set_01, RF_Cam_Set_02, RF_Cam_Set_03)",
+   "7 one-sided signs given a plain painted back plate (Sign_LOT_Exterior_stop1, Sign_LOT_Exterior_stop2, Sign_LOT_Exterior_cart, Sign_LOT_Exterior_park-40, Sign_LOT_Exterior_park-14, Sign_LOT_Exterior_park14...): seen from behind they are blank, not mirrored",
+   "66 parked cars are Meshy models now (hatchbacks, saloons, estates, a pickup, vans) at the game's own footprints; 66 low-poly car objects to RF_replaced",
+   "1 tarmac/paving materials wet after rain: darker (x0.2), with mirror-wet streaks and damp patches instead of one sheen",
+   "3 tarmac/paving materials wet after rain: darker (x0.55), with mirror-wet streaks and damp patches instead of one sheen",
+   "36 puddles standing on the asphalt and paving (mirror-still water, ragged edges)",
+   "320 pieces of litter (cans, cups, wrappers, cigarette ends, receipts) on the ground",
+   "260 wet leaves stuck to the ground",
+   "4 bin bags heaped by the bins",
+   "surface life spliced into 33 of the scene's 43 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "13 faceted round objects of the scene (lamp bases, vases, bowls) shaded smooth",
+   "world: a evening sky gradient at strength 0.4 (the game's world kept as World)",
+   "film light: the sun (RF_StoreExterior_Light_Sun) lowered to 14 degrees, warm, three-quarters against the main view for rim light and long shadows, 2.4 strength; the sky's fill cut to 100%",
+   "5 lamps lit inside the glowing fittings (street lamps, porch lights): they light the ground round them",
+   "neon, lit windows and glowing signs brighter (2 shader nodes x2.2): the evening shows them",
+   "2 more cameras of our own: the story subjects storycam could not frame, then eye-level views down the longest sightlines (RF_Cam_Beat_pylon, RF_Cam_Beat_corral)"
+  ],
+  "kept": [
+   "every project object (the levels' art, doors, colliders, zones, the CCTV housings): none deleted or renamed; the replaced cars are in RF_replaced"
+  ],
+  "cameras": [
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_04_leading",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Beat_stop",
+   "RF_Cam_Set_00",
+   "RF_Cam_Set_01",
+   "RF_Cam_Set_02",
+   "RF_Cam_Set_03",
+   "RF_Cam_Beat_corral"
+  ],
+  "lights": [
+   {
+    "name": "RF_StoreExterior_Light_Sun",
+    "kind": "SUN",
+    "role": "key (film: low, warm, against the view)",
+    "watts": 2.4
+   }
+  ],
+  "notes": [
+   "scene read: 189 meshes, 43 materials, 15 colliders from COL_ objects (0 wall, 3 floor, 0 ceiling, 0 step, 12 furniture boxes), 0 layout points",
+   "set cameras: 196 grid points (step 8.9 m, z 9.60), 121 on a floor, 81 pass the floor/ceiling test, 81 clear, 81 with a view over 6 m; 5 RF cameras already",
+   "cameras looked through and removed: RF_Cam_Story_03_insert (an insert on a bare box (Corral_LOT_Exterior)); RF_Cam_Story_02_low (open sky)",
+   "set cameras: 196 grid points (step 8.9 m, z 9.60), 115 on a floor, 78 pass the floor/ceiling test, 78 clear, 78 with a view over 6 m; 8 RF cameras already",
+   "cameras looked through and removed: RF_Cam_Beat_pylon (open sky)",
+   "cameras after the look-through: RF_Cam_Beat_corral, RF_Cam_Beat_stop, RF_Cam_Set_00, RF_Cam_Set_01, RF_Cam_Set_02, RF_Cam_Set_03, RF_Cam_Story_01_establishing, RF_Cam_Story_04_leading, RF_Cam_Story_05_low",
+   "time of day: early evening after rain, the sun 14 degrees and warm behind the cloud, street lamps just on",
+   "no Meshy call made; models used are the Meshy catalogue already on the box (lot_*.glb)"
+  ]
+ },
+ "added_objects": 576,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Beat_corral",
+   "RF_Cam_Beat_stop",
+   "RF_Cam_Set_00",
+   "RF_Cam_Set_01",
+   "RF_Cam_Set_02",
+   "RF_Cam_Set_03",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_04_leading",
+   "RF_Cam_Story_05_low"
+  ]
+ },
+ "tris_after": {
+  "objects": 613,
+  "tris": 6992173,
+  "tris_with_instances": 6993733
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 115901529,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 227 objects, 982193 triangles, 0 cameras",
+  "0s changed: 3 sign atlas(es) re-lettered in real typefaces, same layout and boards (sign_cart, sign_parking, sign_stop): 3 texture slots swapped",
+  "0s note: scene read: 189 meshes, 43 materials, 15 colliders from COL_ objects (0 wall, 3 floor, 0 ceiling, 0 step, 12 furniture boxes), 0 layout points",
+  "0s changed: 1 game sky dome(s) to RF_replaced: the camera sees the film sky (gradient and broken cloud) instead",
+  "1s changed: the store building itself (its L4 shell: facade, band, parapet, roof plant, sign wall and logo, canopy, windows, glass doors; 17 objects appended from store_l4.blend) stands at the head of the car park, where the game has it",
+  "1s changed: beyond the set: open ground to the horizon, the store, a treeline of 70 trees outside the hedges, 46 town blocks in the distance, a few windows lit (the set no longer floats in the void)",
+  "1s storycam: plan: 15 shots (0 cameras kept: none)",
+  "1s storycam: set 339.7 x 119.1 x 13.6 m, exterior, floor 9.59; 2 doors, 0 entries, 0 lights, 0 lamps, 0 mirrors",
+  "3s storycam: placed 5 of 15 shots (26531 rays)",
+  "3s changed: 5 story cameras (storycam: establishing, entrance, the beats pylon, corral, lot, stop, extras)",
+  "4s note: set cameras: 196 grid points (step 8.9 m, z 9.60), 121 on a floor, 81 pass the floor/ceiling test, 81 clear, 81 with a view over 6 m; 5 RF cameras already",
+  "4s changed: 5 more cameras of our own: the story subjects storycam could not frame, then eye-level views down the longest sightlines (RF_Cam_Beat_stop, RF_Cam_Set_00, RF_Cam_Set_01, RF_Cam_Set_02, RF_Cam_Set_03)",
+  "4s changed: 7 one-sided signs given a plain painted back plate (Sign_LOT_Exterior_stop1, Sign_LOT_Exterior_stop2, Sign_LOT_Exterior_cart, Sign_LOT_Exterior_park-40, Sign_LOT_Exterior_park-14, Sign_LOT_Exterior_park14...): seen from behind they are blank, not mirrored",
+  "126s changed: 66 parked cars are Meshy models now (hatchbacks, saloons, estates, a pickup, vans) at the game's own footprints; 66 low-poly car objects to RF_replaced",
+  "126s changed: 1 tarmac/paving materials wet after rain: darker (x0.2), with mirror-wet streaks and damp patches instead of one sheen",
+  "126s changed: 3 tarmac/paving materials wet after rain: darker (x0.55), with mirror-wet streaks and damp patches instead of one sheen",
+  "126s changed: 36 puddles standing on the asphalt and paving (mirror-still water, ragged edges)",
+  "126s changed: 320 pieces of litter (cans, cups, wrappers, cigarette ends, receipts) on the ground",
+  "127s changed: 260 wet leaves stuck to the ground",
+  "127s changed: 4 bin bags heaped by the bins",
+  "127s changed: surface life spliced into 33 of the scene's 43 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "127s changed: 13 faceted round objects of the scene (lamp bases, vases, bowls) shaded smooth",
+  "127s changed: world: a evening sky gradient at strength 0.4 (the game's world kept as World)",
+  "127s changed: film light: the sun (RF_StoreExterior_Light_Sun) lowered to 14 degrees, warm, three-quarters against the main view for rim light and long shadows, 2.4 strength; the sky's fill cut to 100%",
+  "127s changed: 5 lamps lit inside the glowing fittings (street lamps, porch lights): they light the ground round them",
+  "127s changed: neon, lit windows and glowing signs brighter (2 shader nodes x2.2): the evening shows them",
+  "128s note: cameras looked through and removed: RF_Cam_Story_03_insert (an insert on a bare box (Corral_LOT_Exterior)); RF_Cam_Story_02_low (open sky)",
+  "130s note: set cameras: 196 grid points (step 8.9 m, z 9.60), 115 on a floor, 78 pass the floor/ceiling test, 78 clear, 78 with a view over 6 m; 8 RF cameras already",
+  "130s changed: 2 more cameras of our own: the story subjects storycam could not frame, then eye-level views down the longest sightlines (RF_Cam_Beat_pylon, RF_Cam_Beat_corral)",
+  "131s note: cameras looked through and removed: RF_Cam_Beat_pylon (open sky)",
+  "131s note: cameras after the look-through: RF_Cam_Beat_corral, RF_Cam_Beat_stop, RF_Cam_Set_00, RF_Cam_Set_01, RF_Cam_Set_02, RF_Cam_Set_03, RF_Cam_Story_01_establishing, RF_Cam_Story_04_leading, RF_Cam_Story_05_low",
+  "131s note: time of day: early evening after rain, the sun 14 degrees and warm behind the cloud, street lamps just on",
+  "131s note: no Meshy call made; models used are the Meshy catalogue already on the box (lot_*.glb)",
+  "131s saved refined.blend: 982193 -> 6992173 triangles, 576 objects added"
+ ]
+}

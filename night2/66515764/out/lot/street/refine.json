@@ -1,0 +1,524 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "city",
+ "scene": "street",
+ "tag": "street",
+ "tier": 0,
+ "built": "/workspace/job/out/lot/street/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 09:58:03",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.1,
+  "refine": 361.8,
+  "measure_after": 0.4,
+  "pack": 0.1,
+  "save": 0.4,
+  "total": 362.9
+ },
+ "tris_before": {
+  "objects": 304,
+  "tris": 23045,
+  "tris_with_instances": 23045
+ },
+ "script": "/workspace/job/refine/lot/city/refine_city.py",
+ "refine": {
+  "changed": [
+   "19 stand-ins hidden from render (the box pedestrians and the arrival marker: the page draws its own; they are in RF_replaced)",
+   "a sky for the camera (hazy gradient, broken cloud); the street is lit by the scene's own background colour and strength as before",
+   "11 buildings REBUILT on their footprints with setkit.street (1077300 faces): coursed brick, render or precast panels; 158 real sash windows with sills, heads, rooms and curtains; shop piers and stallrisers, door linings and steps, storey bands, cornices, copings, rainwater pipes. 56 game meshes are in RF_replaced",
+   "both pavements relaid as real slabs with a kerb (12 lengths of 30 m); 2 flat game meshes in RF_replaced",
+   "the road rebuilt: a cambered carriageway (8.5 cm crown) with wheel ruts and long waves, Poly Haven asphalt with polished wheel paths, oil down the lanes and dust in the gutters; 9 reinstatement patches (one a trench across) with tar-sealed edges, 16 sealed cracks; 2 sets of markings laid on the camber and worn",
+   "14 lamp posts rebuilt: a tapered steel column on a root collar with a screwed cable door, a swan-neck bracket, a cobra-head lantern with its bowl and photocell, in rust-streaked green paint (Poly Haven green_metal_rust); the game's posts, heads and lenses are in RF_replaced",
+   "the edge-of-the-world rows rebuilt as 25 real buildings: Poly Haven brick or concrete, 779 windows in reveals with sills, transoms and dark or lit glass, roller shutters and service doors on the ground floor, copings, flat roofs with tanks and plant rooms",
+   "4 end gates rebuilt as corrugated iron hoardings (real corrugations, sheets of different height, one leaning, timber posts and rails)",
+   "the viaduct's 13 pieces re-faced in Poly Haven brick and stone (shape kept)",
+   "37 pieces of roof plant (vent cowls, tanks on stands, aerials, ducts)",
+   "9 sign plates clamped to lamp posts above head height",
+   "a painted plinth course on 22 plain lengths of the street fronts (257 m), never across a shop window or a door",
+   "8 service pipes on clips",
+   "9 pixel-font door signs replaced by signwritten fascia boards (refine/lot/art_make.py: Bodoni, Cooper Black, Rockwell, Gill, Playbill ...)",
+   "53 shopfronts rebuilt in joinery (frame, mullions, transom lights, glazing beads, a drip, a fascia with cornice and consoles) and 8 door pairs (stiles, rails, glazed upper panels, kick plates, pull handles, letter plate, lock, hinges, closer, threshold, cards behind the glass); the game's Frame_ and Door_ meshes are in RF_replaced",
+   "3 awnings rebuilt in striped canvas: sag between the arms, a scalloped rippled valance, cassette, front bar and folding arms with elbows",
+   "8 glowing status cubes by the doors (the page's) replaced by unlit cast bulkhead lamps with cages",
+   "9 shop interiors built behind the glass: grocer (gondolas and wall shelves of labelled packets, tins and bottles, a fridge bank, veg crates in the window, counter, till, tobacco gantry), newsagent, laundrette, cafe, chemist, lobbies with mailboxes, empty shops to let; tube fittings (some dead), a soft area light each, cards inside the glass",
+   "4 Meshy street props placed (skip, pillar box, telephone kiosk, bicycle rack)",
+   "10 parked vehicles along the kerbs (10 models: the four Meshy cars and the catalogue van, car and truck; 0 code-built stand-ins where a file was missing)",
+   "street clutter: 11 bins, 12 sacks, 9 cartons, 13 bollards, 14 bills",
+   "a bin store against the grocery's south wall: a steel trade bin with a lid up, two wheelie bins, seven sacks slumped together, flattened cartons",
+   "wall life keyed to the openings: 696 streaks, 82 damp, 67 tags, 54 posters, 13 dishes, 4 alarms, 1 ghost (streaks under every sill and coping, rising damp along every foot, tags on side walls, shutters and hoardings, the grocery's ghost sign)",
+   "136 cracks, repainted patches and flaked areas on the rendered walls (the grocery's among them)",
+   "the gully grates laid on the cambered road",
+   "20 wet lengths along the gutters (dark, glossy, ragged edge toward the crown)",
+   "216 weeds: grass tufts and rosettes at the foot of the walls, in the kerb joints and in the road's cracks",
+   "gutter litter along both kerbs: 36 cans, 53 packets, 12 bottles, 206 butts (cans and packets carry the goods atlas)",
+   "film light: late afternoon, a low warm sun raking down and across the street (x1.15), the sky's fill halved and cooled, shops and rooms lit",
+   "film grade: AgX look AgX - Medium High Contrast, exposure -0.15; a thin haze over the street (volume 0.0011 /m, forward scatter) so depth reads",
+   "22 wall units above head height (condensers on brackets, louvred vents, alarm boxes) and 16 cable runs on clips",
+   "surface life spliced into 34 of the scene's 38 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "ground life within 42 m of the arrival point: 1368 grit, 261 leaves, 30 paper, 3 manholes, 5 puddles",
+   "arrises rounded on 224 of the scene's own meshes (a Bevel modifier RF_bevel, 8 mm, 2 segments; 45 left: scaled, smooth or soft things)",
+   "story: lightbox pharmacy rebuilt over ['RF_Street_Sign_sign_pharmacy']",
+   "story: poster missing: a MISSING bill pasted over an older one",
+   "story: clipboard route: the trash route sheet left on a bin lid"
+  ],
+  "kept": [
+   "1 lights of the scene (its own day set, as saved); key: Sun",
+   "31 colliders, every marker, door spot and link, the Art, Standins and Export collections, the scene's sun, sky and lamps: unmoved",
+   "what the page draws itself is still left out: pedestrians, bins, the bus (its stand-in signs, lamps and shutters stay as the scene has them)"
+  ],
+  "cameras": [
+   "RF_Cam_Wide",
+   "RF_Cam_Entrance",
+   "RF_Cam_Detail",
+   "RF_Cam_Group",
+   "RF_Cam_Close_Doorway",
+   "RF_Cam_Close_Bins",
+   "RF_Cam_Close_Brick",
+   "RF_Cam_Story_01_reveal"
+  ],
+  "lights": [
+   {
+    "name": "Sun",
+    "role": "key: low sun, 21 degrees up",
+    "kind": "SUN"
+   },
+   {
+    "name": "Sun",
+    "kind": "SUN",
+    "role": "key (the scene's own)",
+    "watts": 4.6
+   }
+  ],
+  "notes": [
+   "scene read: 269 Art meshes, 38 materials, 31 colliders from street.json (code-first scene) (11 building, 14 lamp post, 0 wall, 1 ground, 1 other boxes), 9 layout points, 1 lights that render, 0 cameras",
+   "Meshy wanted (prompt | size): 1970s four-door family saloon car, worn paint, parked, closed doors | 4.4 x 1.7 x 1.4 m; small 1970s hatchback car, faded, parked | 3.7 x 1.55 x 1.35 m; old estate car with roof rack, parked | 4.6 x 1.7 x 1.45 m; panel delivery van, plain sides, dented, parked | 4.9 x 1.9 x 2.0 m; rusty builder's skip half full of rubble and timber | 3.6 x 1.8 x 1.2 m; red cast-iron pillar post box | 0.5 dia x 1.6 m; old glazed telephone kiosk, street, door shut | 0.9 x 0.9 x 2.5 m; steel bicycle rack with two old locked bicycles | 2.0 x 1.8 x 1.1 m",
+   "Poly Haven textures used (credited by ctx.ph_texture): asphalt_02, asphalt_04, brick_wall_02, concrete_wall_004, concrete_wall_008, corrugated_iron_02, dark_brick_wall, factory_brick, floor_tiles_06, green_metal_rust, painted_plaster_wall, red_brick_03, rubber_tiles, white_plaster_rough_01, white_plaster_rough_02, wood_floor_worn, yellow_brick",
+   "left out: roof plant, fire escapes, street furniture that would need a collider (bins, bollards, parked cars), weeds, wet-road sheen, night set; fronts further than the dressing radius from the arrival point keep only the material wear"
+  ],
+  "checks": {
+   "story_prop_penetration_mm_max": 0.0
+  }
+ },
+ "added_objects": 521,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Close_Bins",
+   "RF_Cam_Close_Brick",
+   "RF_Cam_Close_Doorway",
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_reveal",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_insert",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 515,
+  "tris": 4977184,
+  "tris_with_instances": 5015524
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 331843926,
+ "polyhaven": [
+  {
+   "id": "asphalt_02",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/asphalt_02",
+   "in_catalogue": true,
+   "files": [
+    "asphalt_02_ao_2k.jpg",
+    "asphalt_02_arm_2k.jpg",
+    "asphalt_02_diff_2k.jpg",
+    "asphalt_02_disp_2k.jpg",
+    "asphalt_02_nor_gl_2k.jpg",
+    "asphalt_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "asphalt_04",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/asphalt_04",
+   "in_catalogue": false,
+   "files": [
+    "asphalt_04_ao_2k.jpg",
+    "asphalt_04_arm_2k.jpg",
+    "asphalt_04_diff_2k.jpg",
+    "asphalt_04_disp_2k.jpg",
+    "asphalt_04_nor_gl_2k.jpg",
+    "asphalt_04_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "brick_wall_02",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/brick_wall_02",
+   "in_catalogue": false,
+   "files": [
+    "brick_wall_02_ao_2k.jpg",
+    "brick_wall_02_arm_2k.jpg",
+    "brick_wall_02_diff_2k.jpg",
+    "brick_wall_02_disp_2k.jpg",
+    "brick_wall_02_nor_gl_2k.jpg",
+    "brick_wall_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "concrete_wall_004",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/concrete_wall_004",
+   "in_catalogue": false,
+   "files": [
+    "concrete_wall_004_ao_2k.jpg",
+    "concrete_wall_004_arm_2k.jpg",
+    "concrete_wall_004_diff_2k.jpg",
+    "concrete_wall_004_disp_2k.jpg",
+    "concrete_wall_004_nor_gl_2k.jpg",
+    "concrete_wall_004_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "concrete_wall_008",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/concrete_wall_008",
+   "in_catalogue": false,
+   "files": [
+    "concrete_wall_008_ao_2k.jpg",
+    "concrete_wall_008_arm_2k.jpg",
+    "concrete_wall_008_diff_2k.jpg",
+    "concrete_wall_008_disp_2k.jpg",
+    "concrete_wall_008_nor_gl_2k.jpg",
+    "concrete_wall_008_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "corrugated_iron_02",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/corrugated_iron_02",
+   "in_catalogue": false,
+   "files": [
+    "corrugated_iron_02_ao_2k.jpg",
+    "corrugated_iron_02_arm_2k.jpg",
+    "corrugated_iron_02_diff_2k.jpg",
+    "corrugated_iron_02_disp_2k.jpg",
+    "corrugated_iron_02_nor_gl_2k.jpg",
+    "corrugated_iron_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "dark_brick_wall",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/dark_brick_wall",
+   "in_catalogue": true,
+   "files": [
+    "dark_brick_wall_ao_2k.jpg",
+    "dark_brick_wall_arm_2k.jpg",
+    "dark_brick_wall_diff_2k.jpg",
+    "dark_brick_wall_disp_2k.jpg",
+    "dark_brick_wall_nor_gl_2k.jpg",
+    "dark_brick_wall_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "factory_brick",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/factory_brick",
+   "in_catalogue": true,
+   "files": [
+    "factory_brick_ao_2k.jpg",
+    "factory_brick_arm_2k.jpg",
+    "factory_brick_diff_2k.jpg",
+    "factory_brick_disp_2k.jpg",
+    "factory_brick_nor_gl_2k.jpg",
+    "factory_brick_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "floor_tiles_06",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/floor_tiles_06",
+   "in_catalogue": true,
+   "files": [
+    "floor_tiles_06_ao_2k.jpg",
+    "floor_tiles_06_arm_2k.jpg",
+    "floor_tiles_06_diff_2k.jpg",
+    "floor_tiles_06_disp_2k.jpg",
+    "floor_tiles_06_nor_gl_2k.jpg",
+    "floor_tiles_06_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "green_metal_rust",
+   "type": "texture",
+   "title": "Green Metal Rust",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/green_metal_rust",
+   "in_catalogue": true,
+   "files": [
+    "green_metal_rust_ao_2k.jpg",
+    "green_metal_rust_arm_2k.jpg",
+    "green_metal_rust_diff_2k.jpg",
+    "green_metal_rust_disp_2k.jpg",
+    "green_metal_rust_nor_gl_2k.jpg",
+    "green_metal_rust_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "painted_plaster_wall",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/painted_plaster_wall",
+   "in_catalogue": true,
+   "files": [
+    "painted_plaster_wall_ao_2k.jpg",
+    "painted_plaster_wall_arm_2k.jpg",
+    "painted_plaster_wall_diff_2k.jpg",
+    "painted_plaster_wall_disp_2k.jpg",
+    "painted_plaster_wall_nor_gl_2k.jpg",
+    "painted_plaster_wall_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "red_brick_03",
+   "type": "texture",
+   "title": "Red Brick 03",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/red_brick_03",
+   "in_catalogue": true,
+   "files": [
+    "red_brick_03_ao_2k.jpg",
+    "red_brick_03_arm_2k.jpg",
+    "red_brick_03_diff_2k.jpg",
+    "red_brick_03_disp_2k.jpg",
+    "red_brick_03_nor_gl_2k.jpg",
+    "red_brick_03_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rubber_tiles",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rubber_tiles",
+   "in_catalogue": false,
+   "files": [
+    "rubber_tiles_ao_2k.jpg",
+    "rubber_tiles_arm_2k.jpg",
+    "rubber_tiles_diff_2k.jpg",
+    "rubber_tiles_disp_2k.jpg",
+    "rubber_tiles_nor_gl_2k.jpg",
+    "rubber_tiles_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "white_plaster_rough_01",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/white_plaster_rough_01",
+   "in_catalogue": false,
+   "files": [
+    "white_plaster_rough_01_ao_2k.jpg",
+    "white_plaster_rough_01_arm_2k.jpg",
+    "white_plaster_rough_01_diff_2k.jpg",
+    "white_plaster_rough_01_disp_2k.jpg",
+    "white_plaster_rough_01_nor_gl_2k.jpg",
+    "white_plaster_rough_01_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "white_plaster_rough_02",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/white_plaster_rough_02",
+   "in_catalogue": false,
+   "files": [
+    "white_plaster_rough_02_ao_2k.jpg",
+    "white_plaster_rough_02_arm_2k.jpg",
+    "white_plaster_rough_02_diff_2k.jpg",
+    "white_plaster_rough_02_disp_2k.jpg",
+    "white_plaster_rough_02_nor_gl_2k.jpg",
+    "white_plaster_rough_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "wood_floor_worn",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wood_floor_worn",
+   "in_catalogue": false,
+   "files": [
+    "wood_floor_worn_ao_2k.jpg",
+    "wood_floor_worn_arm_2k.jpg",
+    "wood_floor_worn_diff_2k.jpg",
+    "wood_floor_worn_disp_2k.jpg",
+    "wood_floor_worn_nor_gl_2k.jpg",
+    "wood_floor_worn_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "yellow_brick",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/yellow_brick",
+   "in_catalogue": false,
+   "files": [
+    "yellow_brick_ao_2k.jpg",
+    "yellow_brick_arm_2k.jpg",
+    "yellow_brick_diff_2k.jpg",
+    "yellow_brick_disp_2k.jpg",
+    "yellow_brick_nor_gl_2k.jpg",
+    "yellow_brick_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "dr-tox-fall/service-truck",
+   "section": "esc_comfy",
+   "file": "service-truck.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "missing-campsites/camper-van",
+   "section": "esc_comfy",
+   "file": "camper-van.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "missing-campsites/grey-car",
+   "section": "esc_comfy",
+   "file": "grey-car.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 366 objects, 23045 triangles, 0 cameras",
+  "0s note: scene read: 269 Art meshes, 38 materials, 31 colliders from street.json (code-first scene) (11 building, 14 lamp post, 0 wall, 1 ground, 1 other boxes), 9 layout points, 1 lights that render, 0 cameras",
+  "0s changed: 19 stand-ins hidden from render (the box pedestrians and the arrival marker: the page draws its own; they are in RF_replaced)",
+  "0s changed: a sky for the camera (hazy gradient, broken cloud); the street is lit by the scene's own background colour and strength as before",
+  "3s ph_texture concrete_wall_008: ao, arm, diff, disp, nor_gl, rough",
+  "5s ph_texture red_brick_03: ao, arm, diff, disp, nor_gl, rough",
+  "5s ph_texture white_plaster_rough_02: ao, arm, diff, disp, nor_gl, rough",
+  "5s ph_texture painted_plaster_wall: ao, arm, diff, disp, nor_gl, rough",
+  "5s ph_texture dark_brick_wall: ao, arm, diff, disp, nor_gl, rough",
+  "8s ph_texture yellow_brick: ao, arm, diff, disp, nor_gl, rough",
+  "9s ph_texture white_plaster_rough_01: ao, arm, diff, disp, nor_gl, rough",
+  "9s changed: 11 buildings REBUILT on their footprints with setkit.street (1077300 faces): coursed brick, render or precast panels; 158 real sash windows with sills, heads, rooms and curtains; shop piers and stallrisers, door linings and steps, storey bands, cornices, copings, rainwater pipes. 56 game meshes are in RF_replaced",
+  "9s changed: both pavements relaid as real slabs with a kerb (12 lengths of 30 m); 2 flat game meshes in RF_replaced",
+  "9s ph_texture asphalt_02: ao, arm, diff, disp, nor_gl, rough",
+  "9s ph_texture asphalt_04: ao, arm, diff, disp, nor_gl, rough",
+  "9s changed: the road rebuilt: a cambered carriageway (8.5 cm crown) with wheel ruts and long waves, Poly Haven asphalt with polished wheel paths, oil down the lanes and dust in the gutters; 9 reinstatement patches (one a trench across) with tar-sealed edges, 16 sealed cracks; 2 sets of markings laid on the camber and worn",
+  "9s ph_texture green_metal_rust: ao, arm, diff, disp, nor_gl, rough",
+  "9s changed: 14 lamp posts rebuilt: a tapered steel column on a root collar with a screwed cable door, a swan-neck bracket, a cobra-head lantern with its bowl and photocell, in rust-streaked green paint (Poly Haven green_metal_rust); the game's posts, heads and lenses are in RF_replaced",
+  "9s ph_texture brick_wall_02: ao, arm, diff, disp, nor_gl, rough",
+  "11s ph_texture concrete_wall_004: ao, arm, diff, disp, nor_gl, rough",
+  "12s ph_texture factory_brick: ao, arm, diff, disp, nor_gl, rough",
+  "24s changed: the edge-of-the-world rows rebuilt as 25 real buildings: Poly Haven brick or concrete, 779 windows in reveals with sills, transoms and dark or lit glass, roller shutters and service doors on the ground floor, copings, flat roofs with tanks and plant rooms",
+  "24s ph_texture corrugated_iron_02: ao, arm, diff, disp, nor_gl, rough",
+  "24s changed: 4 end gates rebuilt as corrugated iron hoardings (real corrugations, sheets of different height, one leaning, timber posts and rails)",
+  "24s ph_texture concrete_wall_004: ao, arm, diff, disp, nor_gl, rough",
+  "24s changed: the viaduct's 13 pieces re-faced in Poly Haven brick and stone (shape kept)",
+  "25s changed: 37 pieces of roof plant (vent cowls, tanks on stands, aerials, ducts)",
+  "25s changed: 9 sign plates clamped to lamp posts above head height",
+  "26s changed: a painted plinth course on 22 plain lengths of the street fronts (257 m), never across a shop window or a door",
+  "26s changed: 8 service pipes on clips",
+  "26s changed: 9 pixel-font door signs replaced by signwritten fascia boards (refine/lot/art_make.py: Bodoni, Cooper Black, Rockwell, Gill, Playbill ...)",
+  "30s changed: 53 shopfronts rebuilt in joinery (frame, mullions, transom lights, glazing beads, a drip, a fascia with cornice and consoles) and 8 door pairs (stiles, rails, glazed upper panels, kick plates, pull handles, letter plate, lock, hinges, closer, threshold, cards behind the glass); the game's Frame_ and Door_ meshes are in RF_replaced",
+  "30s changed: 3 awnings rebuilt in striped canvas: sag between the arms, a scalloped rippled valance, cassette, front bar and folding arms with elbows",
+  "30s changed: 8 glowing status cubes by the doors (the page's) replaced by unlit cast bulkhead lamps with cages",
+  "30s ph_texture painted_plaster_wall: ao, arm, diff, disp, nor_gl, rough",
+  "30s ph_texture floor_tiles_06: ao, arm, diff, disp, nor_gl, rough",
+  "30s ph_texture rubber_tiles: ao, arm, diff, disp, nor_gl, rough",
+  "30s ph_texture wood_floor_worn: ao, arm, diff, disp, nor_gl, rough",
+  "263s changed: 9 shop interiors built behind the glass: grocer (gondolas and wall shelves of labelled packets, tins and bottles, a fridge bank, veg crates in the window, counter, till, tobacco gantry), newsagent, laundrette, cafe, chemist, lobbies with mailboxes, empty shops to let; tube fittings (some dead), a soft area light each, cards inside the glass",
+  "264s prop RF_street_service-truck: 1 objects from service-truck.glb",
+  "264s prop RF_street_camper-van: 1 objects from camper-van.glb",
+  "293s prop RF_street_grey-car: 1 objects from grey-car.glb",
+  "320s changed: 4 Meshy street props placed (skip, pillar box, telephone kiosk, bicycle rack)",
+  "320s changed: 10 parked vehicles along the kerbs (10 models: the four Meshy cars and the catalogue van, car and truck; 0 code-built stand-ins where a file was missing)",
+  "321s changed: street clutter: 11 bins, 12 sacks, 9 cartons, 13 bollards, 14 bills",
+  "322s changed: a bin store against the grocery's south wall: a steel trade bin with a lid up, two wheelie bins, seven sacks slumped together, flattened cartons",
+  "322s changed: wall life keyed to the openings: 696 streaks, 82 damp, 67 tags, 54 posters, 13 dishes, 4 alarms, 1 ghost (streaks under every sill and coping, rising damp along every foot, tags on side walls, shutters and hoardings, the grocery's ghost sign)",
+  "323s changed: 136 cracks, repainted patches and flaked areas on the rendered walls (the grocery's among them)",
+  "323s changed: the gully grates laid on the cambered road",
+  "323s changed: 20 wet lengths along the gutters (dark, glossy, ragged edge toward the crown)",
+  "323s changed: 216 weeds: grass tufts and rosettes at the foot of the walls, in the kerb joints and in the road's cracks",
+  "323s changed: gutter litter along both kerbs: 36 cans, 53 packets, 12 bottles, 206 butts (cans and packets carry the goods atlas)",
+  "323s changed: film light: late afternoon, a low warm sun raking down and across the street (x1.15), the sky's fill halved and cooled, shops and rooms lit",
+  "323s changed: film grade: AgX look AgX - Medium High Contrast, exposure -0.15; a thin haze over the street (volume 0.0011 /m, forward scatter) so depth reads",
+  "323s note: Meshy wanted (prompt | size): 1970s four-door family saloon car, worn paint, parked, closed doors | 4.4 x 1.7 x 1.4 m; small 1970s hatchback car, faded, parked | 3.7 x 1.55 x 1.35 m; old estate car with roof rack, parked | 4.6 x 1.7 x 1.45 m; panel delivery van, plain sides, dented, parked | 4.9 x 1.9 x 2.0 m; rusty builder's skip half full of rubble and timber | 3.6 x 1.8 x 1.2 m; red cast-iron pillar post box | 0.5 dia x 1.6 m; old glazed telephone kiosk, street, door shut | 0.9 x 0.9 x 2.5 m; steel bicycle rack with two old locked bicycles | 2.0 x 1.8 x 1.1 m",
+  "324s changed: 22 wall units above head height (condensers on brackets, louvred vents, alarm boxes) and 16 cable runs on clips",
+  "324s changed: surface life spliced into 34 of the scene's 38 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "325s changed: ground life within 42 m of the arrival point: 1368 grit, 261 leaves, 30 paper, 3 manholes, 5 puddles",
+  "325s changed: arrises rounded on 224 of the scene's own meshes (a Bevel modifier RF_bevel, 8 mm, 2 segments; 45 left: scaled, smooth or soft things)",
+  "325s note: Poly Haven textures used (credited by ctx.ph_texture): asphalt_02, asphalt_04, brick_wall_02, concrete_wall_004, concrete_wall_008, corrugated_iron_02, dark_brick_wall, factory_brick, floor_tiles_06, green_metal_rust, painted_plaster_wall, red_brick_03, rubber_tiles, white_plaster_rough_01, white_plaster_rough_02, wood_floor_worn, yellow_brick",
+  "325s note: left out: roof plant, fire escapes, street furniture that would need a collider (bins, bollards, parked cars), weeds, wet-road sheen, night set; fronts further than the dressing radius from the arrival point keep only the material wear",
+  "326s interface: found 0 devices: ",
+  "326s interface: 0 screens rebuilt (0 live feeds)",
+  "326s interface: 0 controls rebuilt",
+  "328s storycam: plan: 9 shots (7 cameras kept: RF_Cam_Close_Bins, RF_Cam_Close_Brick, RF_Cam_Close_Doorway, RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "331s storycam: set 120.0 x 180.0 x 24.1 m, exterior, floor 0.00; 13 doors, 0 entries, 10 lights, 10 lamps, 0 mirrors",
+  "335s storycam: placed 1 of 1 shots (5157 rays)",
+  "362s lotstory: story round 36s: 3 props, 0 devices, 7 cameras",
+  "363s saved refined.blend: 23045 -> 4977184 triangles, 521 objects added"
+ ]
+}

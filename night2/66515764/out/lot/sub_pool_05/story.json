@@ -1,0 +1,129 @@
+{
+ "scene": "sub_pool_05",
+ "family": "hotel",
+ "title": "Sub-floor pool 5 of 11",
+ "fixes": [],
+ "added": [],
+ "props": [
+  {
+   "id": "log",
+   "type": "clipboard",
+   "status": "placed",
+   "objects": [
+    "RF_sub_pool_05_Story_log"
+   ],
+   "mode": "floor",
+   "at": [
+    1.855,
+    -5.951,
+    0.12
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "the water-test clipboard",
+   "seconds": 0.1
+  },
+  {
+   "id": "stain",
+   "type": "stain",
+   "status": "placed",
+   "objects": [
+    "RF_sub_pool_05_Story_stain"
+   ],
+   "mode": "floor",
+   "at": [
+    9.214,
+    -4.007,
+    0.12
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "wet footprints' puddle on the deck",
+   "seconds": 0.1
+  }
+ ],
+ "devices": [
+  {
+   "kind": "control",
+   "sub": "panel",
+   "obj": "Panel_01",
+   "made": 6,
+   "center": [
+    0.0,
+    0.0,
+    4.19
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "panel",
+   "obj": "Panel_00",
+   "made": 6,
+   "center": [
+    0.0,
+    5.0,
+    4.19
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "panel",
+   "obj": "Panel_02",
+   "made": 6,
+   "center": [
+    0.0,
+    -5.0,
+    4.19
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "water",
+   "focus": [
+    "col:Deep_Floor",
+    "~[Ww]ater"
+   ],
+   "resolved": "{'min': [-4.0, 0.39999961853027344, -2.700000286102295], 'max': [4.0, 9.0, -2.4000000953674316], 'label': 'collider Deep_Floor'}"
+  },
+  {
+   "id": "steps",
+   "focus": [
+    "col:Step_sub_pool_05_in_1",
+    "~Step_sub_pool_05_in"
+   ],
+   "resolved": "{'min': [-4.0, -6.0, -2.700000047683716], 'max': [4.0, -5.699999809265137, -0.24000000953674316], 'label': 'collider Step_sub_pool_05_in_1'}"
+  },
+  {
+   "id": "log",
+   "focus": [
+    "@prop:log"
+   ],
+   "resolved": "['RF_sub_pool_05_Story_log']"
+  },
+  {
+   "id": "puzzle",
+   "focus": [
+    "Spot_puzzle_1",
+    "~Spot_puzzle"
+   ],
+   "resolved": "['Spot_puzzle_1']"
+  },
+  {
+   "id": "deck",
+   "focus": [
+    "col:Deck_N",
+    "~Deck"
+   ],
+   "resolved": "{'min': [-10.199999809265137, 9.0, -2.700000047683716], 'max': [10.199999809265137, 10.200000762939453, 0.0], 'label': 'collider Deck_N'}"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_insert"
+ ],
+ "seconds": 3.2
+}

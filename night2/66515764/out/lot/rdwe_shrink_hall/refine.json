@@ -1,0 +1,167 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "rdwe",
+ "scene": "rdwe_shrink_hall",
+ "tag": "rdwe_shrink_hall",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/rdwe_shrink_hall/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 12:24:41",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 2.6,
+  "measure_after": 0.0,
+  "pack": 0.0,
+  "save": 0.0,
+  "total": 2.7
+ },
+ "tris_before": {
+  "objects": 108,
+  "tris": 3916,
+  "tris_with_instances": 3916
+ },
+ "script": "/workspace/job/refine/lot/rdwe/refine_rdwe.py",
+ "refine": {
+  "changed": [
+   "90 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets), drifted against the walls",
+   "6 switch and socket plates on the walls",
+   "surface life spliced into 11 of the scene's 13 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "419 grains of grit and fluff along the foot of the walls, bunched in the corners",
+   "arrises rounded on 26 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 80 left: scaled, smooth or soft things)",
+   "dust laid on 1 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+   "11 cardboard cartons against the walls (open or taped, some stacked)",
+   "walked paths worn into 2 floor materials (a mask image of the shortest ways from the arrival point to every door and spot)",
+   "8 faceted round objects of the scene (lamp bases, vases, bowls) shaded smooth",
+   "film light: 300 glowing faces of the dead fittings switched to a dead grey diffuser, so the dark bays read as dark",
+   "film light: 5 of the scene's 8 lamps dead and the rest 1.20 x, so the room falls into pools of light and shadow; the world's fill cut to 35%",
+   "story prop note (note) on Console_4: It is not far. It only looks far. (invented) [4.73 mm into anything, 18 tries]",
+   "story round: 1 lore props, 0 devices, 7 story cameras (11 RF_Cam_* in all) from 6 beats of rdwe/story/rdwe_shrink_hall.json"
+  ],
+  "kept": [
+   "camera 1_arrival",
+   "camera 2_wide",
+   "camera 3_detail",
+   "camera plan",
+   "8 lights of the scene (its own light set, as saved)",
+   "every door, DoorLeaf_, Link_ and Arrive_ (no true exit: the exits stay fixed), the rooms' angles and distortions, the Art, Doors and Layout collections"
+  ],
+  "cameras": [
+   "RF_Cam_Wide",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Detail"
+  ],
+  "lights": [
+   {
+    "name": "Lamp_00",
+    "kind": "POINT",
+    "role": "key (the scene's own)",
+    "watts": 55.0
+   }
+  ],
+  "notes": [
+   "scene read: 106 Art meshes, 13 materials, 22 colliders from COL_ objects (10 wall, 1 floor, 1 ceiling, 10 furniture boxes), 6 layout points, 8 lights that render, 4 cameras",
+   "a room that is wrong on purpose: no joinery added along its walls, its angles and proportions left exactly as built",
+   "story devices found: screen/lcd:Console_2_Legs, screen/lcd:Console_3, screen/lcd:Console_2, screen/readout:Console_3_Legs, screen/lcd:Console_1_Legs, screen/lcd:Console_1, screen/lcd:Console_4, screen/readout:Console_4_Legs",
+   "no Poly Haven asset was added by this script",
+   "left out: replacing the rooms' furniture with catalogue models, soft furnishings, lettering (none of the rooms checked uses a pixel font)"
+  ],
+  "checks": {
+   "story_props": {
+    "note": {
+     "label": "note",
+     "surface": "Console_4",
+     "z": 0.31,
+     "depth_mm": 4.73,
+     "tries": 18,
+     "against": "decor_Console_Vase_4"
+    }
+   },
+   "story": {
+    "beats": 6,
+    "props": 1,
+    "cameras": [
+     "RF_Cam_Story_01_establishing",
+     "RF_Cam_Story_02_leading",
+     "RF_Cam_Story_03_low",
+     "RF_Cam_Story_04_dutch",
+     "RF_Cam_Story_05_insert",
+     "RF_Cam_Story_06_insert",
+     "RF_Cam_Story_07_high"
+    ],
+    "rf_cameras": 11,
+    "hazards": []
+   }
+  }
+ },
+ "added_objects": 123,
+ "cameras": {
+  "kept": [
+   "1_arrival",
+   "2_wide",
+   "3_detail",
+   "plan"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_leading",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_dutch",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_high",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 219,
+  "tris": 32792,
+  "tris_with_instances": 41172
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 1645536,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 161 objects, 3916 triangles, 4 cameras",
+  "0s note: scene read: 106 Art meshes, 13 materials, 22 colliders from COL_ objects (10 wall, 1 floor, 1 ceiling, 10 furniture boxes), 6 layout points, 8 lights that render, 4 cameras",
+  "0s note: a room that is wrong on purpose: no joinery added along its walls, its angles and proportions left exactly as built",
+  "0s changed: 90 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets), drifted against the walls",
+  "0s changed: 6 switch and socket plates on the walls",
+  "0s changed: surface life spliced into 11 of the scene's 13 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "0s changed: 419 grains of grit and fluff along the foot of the walls, bunched in the corners",
+  "0s changed: arrises rounded on 26 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 80 left: scaled, smooth or soft things)",
+  "0s changed: dust laid on 1 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+  "0s changed: 11 cardboard cartons against the walls (open or taped, some stacked)",
+  "0s changed: walked paths worn into 2 floor materials (a mask image of the shortest ways from the arrival point to every door and spot)",
+  "0s changed: 8 faceted round objects of the scene (lamp bases, vases, bowls) shaded smooth",
+  "0s changed: film light: 300 glowing faces of the dead fittings switched to a dead grey diffuser, so the dark bays read as dark",
+  "0s changed: film light: 5 of the scene's 8 lamps dead and the rest 1.20 x, so the room falls into pools of light and shadow; the world's fill cut to 35%",
+  "1s interface: found 8 devices: screen/lcd, screen/lcd, screen/lcd, screen/readout, screen/lcd, screen/lcd, screen/lcd, screen/readout",
+  "1s note: story devices found: screen/lcd:Console_2_Legs, screen/lcd:Console_3, screen/lcd:Console_2, screen/readout:Console_3_Legs, screen/lcd:Console_1_Legs, screen/lcd:Console_1, screen/lcd:Console_4, screen/readout:Console_4_Legs",
+  "1s changed: story prop note (note) on Console_4: It is not far. It only looks far. (invented) [4.73 mm into anything, 18 tries]",
+  "1s story: camera try place/establishing: 96 candidates, placed, 0.2s",
+  "1s story: camera try hall/leading: 22 candidates, placed, 0.1s",
+  "2s story: camera try door/low: 192 candidates, placed, 0.2s",
+  "2s story: camera try pics/dutch: 96 candidates, placed, 0.2s",
+  "2s story: camera try vase/insert: 240 candidates, placed, 0.5s",
+  "2s story: camera try note/insert: 105 candidates, placed, 0.1s",
+  "3s story: camera try back/reveal: 120 candidates, none, 0.2s",
+  "3s story: camera try back/high: 64 candidates, placed, 0.1s",
+  "3s story: cameras: 7 story shots placed (budget 10, 4 kept)",
+  "3s changed: story round: 1 lore props, 0 devices, 7 story cameras (11 RF_Cam_* in all) from 6 beats of rdwe/story/rdwe_shrink_hall.json",
+  "3s note: no Poly Haven asset was added by this script",
+  "3s note: left out: replacing the rooms' furniture with catalogue models, soft furnishings, lettering (none of the rooms checked uses a pixel font)",
+  "3s saved refined.blend: 3916 -> 32792 triangles, 123 objects added"
+ ]
+}

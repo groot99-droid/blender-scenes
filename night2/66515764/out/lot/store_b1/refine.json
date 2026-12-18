@@ -1,0 +1,141 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "store_levels",
+ "scene": "store_b1",
+ "tag": "store_b1",
+ "tier": 2,
+ "built": "/workspace/job/out/lot/store_b1/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 09:59:35",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 12.7,
+  "measure_after": 0.0,
+  "pack": 0.0,
+  "save": 0.1,
+  "total": 13.0
+ },
+ "tris_before": {
+  "objects": 131,
+  "tris": 204788,
+  "tris_with_instances": 204788
+ },
+ "script": "/workspace/job/refine/lot/store_levels/refine_store_levels.py",
+ "refine": {
+  "changed": [
+   "1 sign atlas(es) re-lettered in real typefaces, same layout and boards (sign_exit): 1 texture slots swapped",
+   "0 story cameras (storycam: establishing, entrance, the beats pool, toys, stairs, extras)",
+   "10 more cameras of our own: the story subjects storycam could not frame, then eye-level views down the longest sightlines (RF_Cam_Beat_pool, RF_Cam_Beat_stairs, RF_Cam_Set_00, RF_Cam_Set_01, RF_Cam_Set_02, RF_Cam_Set_03, RF_Cam_Set_04, RF_Cam_Set_05, RF_Cam_Set_06, RF_Cam_Set_07)",
+   "456 glowing tube faces of the dead fittings switched to the game's own dead-tube material",
+   "film light: 254 area lamps under the store's own fluorescent fittings (the key; shadows from a real source), 76 fittings dead so the floor falls into pools of light and dark; the tubes' own glow cut to 45% (1 shader nodes)",
+   "1 broad warm bounce lights under the ceiling (about 1.2 W/m2, a tenth of the key; unseen by the camera and in reflections)",
+   "surface life spliced into 40 of the scene's 50 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "arrises rounded on 81 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 50 left: scaled, smooth or soft things)",
+   "1 stain decal material(s): the atlas's faint alpha haze cut away by a smooth threshold, so no decal prints a square round its stain any more",
+   "Detail_Stains_B1: each stain decal cut down to its stain (68081 of 240000 cells kept), so no clear decal quad is left in front of a wall or floor (the denoiser printed each one as a pale rectangle)",
+   "the flood water is clear, refracting water now (it read as a painted floor): tinted, mirror-still, faint ripples",
+   "90 pieces of litter floating on the flood water (cans, cups, wrappers, sheets), drifted against the walls",
+   "9 faceted round objects of the scene (lamp bases, vases, bowls) shaded smooth",
+   "world: a interior sky gradient at strength 0.08 (the game's world kept as World)"
+  ],
+  "kept": [
+   "255 lights of the scene (its own light set, as saved)",
+   "every project object (the levels' art, doors, colliders, zones, the CCTV housings): none deleted or renamed; the replaced cars are in RF_replaced"
+  ],
+  "cameras": [
+   "RF_Cam_Beat_pool",
+   "RF_Cam_Beat_stairs",
+   "RF_Cam_Set_00",
+   "RF_Cam_Set_01",
+   "RF_Cam_Set_02",
+   "RF_Cam_Set_03",
+   "RF_Cam_Set_04",
+   "RF_Cam_Set_05",
+   "RF_Cam_Set_06",
+   "RF_Cam_Set_07"
+  ],
+  "lights": [
+   {
+    "name": "RF_StoreB1_Tube_*",
+    "kind": "AREA",
+    "role": "key (practical: under each fluorescent fitting)",
+    "count": 254
+   },
+   {
+    "name": "RF_StoreB1_Bounce_00",
+    "kind": "AREA",
+    "role": "key (the scene's own)",
+    "watts": 3135.9
+   }
+  ],
+  "notes": [
+   "scene read: 131 meshes, 50 materials, 12 colliders from COL_ objects (4 wall, 1 floor, 1 ceiling, 2 step, 4 furniture boxes), 0 layout points",
+   "cameras not placed (no clear spot found): RF_Cam_Wide, RF_Cam_Entrance, RF_Cam_Detail, RF_Cam_Group",
+   "set cameras: 81 grid points (step 5.8 m, z -3.00), 81 on a floor, 77 pass the floor/ceiling test, 44 clear, 36 with a view over 6 m; 0 RF cameras already",
+   "walked-path wear left out: the scene has too few layout points to tell where people walk",
+   "cameras after the look-through: RF_Cam_Beat_pool, RF_Cam_Beat_stairs, RF_Cam_Set_00, RF_Cam_Set_01, RF_Cam_Set_02, RF_Cam_Set_03, RF_Cam_Set_04, RF_Cam_Set_05, RF_Cam_Set_06, RF_Cam_Set_07",
+   "time of day: none (no windows); closing time with a fifth of the strips dead. Cool tint in the pools, warm-white office tubes above",
+   "no Meshy call made; models used are the Meshy catalogue already on the box (lot_*.glb)"
+  ]
+ },
+ "added_objects": 356,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Beat_pool",
+   "RF_Cam_Beat_stairs",
+   "RF_Cam_Set_00",
+   "RF_Cam_Set_01",
+   "RF_Cam_Set_02",
+   "RF_Cam_Set_03",
+   "RF_Cam_Set_04",
+   "RF_Cam_Set_05",
+   "RF_Cam_Set_06",
+   "RF_Cam_Set_07"
+  ]
+ },
+ "tris_after": {
+  "objects": 221,
+  "tris": 651587,
+  "tris_with_instances": 651587
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 28668200,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 368 objects, 204788 triangles, 0 cameras",
+  "0s changed: 1 sign atlas(es) re-lettered in real typefaces, same layout and boards (sign_exit): 1 texture slots swapped",
+  "0s note: scene read: 131 meshes, 50 materials, 12 colliders from COL_ objects (4 wall, 1 floor, 1 ceiling, 2 step, 4 furniture boxes), 0 layout points",
+  "0s note: cameras not placed (no clear spot found): RF_Cam_Wide, RF_Cam_Entrance, RF_Cam_Detail, RF_Cam_Group",
+  "0s storycam: plan: 13 shots (0 cameras kept: none)",
+  "0s storycam: set 52.9 x 49.8 x 6.2 m, interior, floor -3.00; 1 doors, 0 entries, 0 lights, 30 lamps, 0 mirrors",
+  "3s storycam: placed 0 of 13 shots (17972 rays)",
+  "3s changed: 0 story cameras (storycam: establishing, entrance, the beats pool, toys, stairs, extras)",
+  "3s note: set cameras: 81 grid points (step 5.8 m, z -3.00), 81 on a floor, 77 pass the floor/ceiling test, 44 clear, 36 with a view over 6 m; 0 RF cameras already",
+  "3s changed: 10 more cameras of our own: the story subjects storycam could not frame, then eye-level views down the longest sightlines (RF_Cam_Beat_pool, RF_Cam_Beat_stairs, RF_Cam_Set_00, RF_Cam_Set_01, RF_Cam_Set_02, RF_Cam_Set_03, RF_Cam_Set_04, RF_Cam_Set_05, RF_Cam_Set_06, RF_Cam_Set_07)",
+  "3s changed: 456 glowing tube faces of the dead fittings switched to the game's own dead-tube material",
+  "3s changed: film light: 254 area lamps under the store's own fluorescent fittings (the key; shadows from a real source), 76 fittings dead so the floor falls into pools of light and dark; the tubes' own glow cut to 45% (1 shader nodes)",
+  "3s changed: 1 broad warm bounce lights under the ceiling (about 1.2 W/m2, a tenth of the key; unseen by the camera and in reflections)",
+  "4s changed: surface life spliced into 40 of the scene's 50 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "4s changed: arrises rounded on 81 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 50 left: scaled, smooth or soft things)",
+  "4s changed: 1 stain decal material(s): the atlas's faint alpha haze cut away by a smooth threshold, so no decal prints a square round its stain any more",
+  "11s changed: Detail_Stains_B1: each stain decal cut down to its stain (68081 of 240000 cells kept), so no clear decal quad is left in front of a wall or floor (the denoiser printed each one as a pale rectangle)",
+  "11s changed: the flood water is clear, refracting water now (it read as a painted floor): tinted, mirror-still, faint ripples",
+  "11s changed: 90 pieces of litter floating on the flood water (cans, cups, wrappers, sheets), drifted against the walls",
+  "11s note: walked-path wear left out: the scene has too few layout points to tell where people walk",
+  "11s changed: 9 faceted round objects of the scene (lamp bases, vases, bowls) shaded smooth",
+  "13s note: cameras after the look-through: RF_Cam_Beat_pool, RF_Cam_Beat_stairs, RF_Cam_Set_00, RF_Cam_Set_01, RF_Cam_Set_02, RF_Cam_Set_03, RF_Cam_Set_04, RF_Cam_Set_05, RF_Cam_Set_06, RF_Cam_Set_07",
+  "13s changed: world: a interior sky gradient at strength 0.08 (the game's world kept as World)",
+  "13s note: time of day: none (no windows); closing time with a fifth of the strips dead. Cool tint in the pools, warm-white office tubes above",
+  "13s note: no Meshy call made; models used are the Meshy catalogue already on the box (lot_*.glb)",
+  "13s saved refined.blend: 204788 -> 651587 triangles, 356 objects added"
+ ]
+}

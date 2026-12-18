@@ -1,0 +1,287 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "hotel",
+ "scene": "sub_pool_05",
+ "tag": "sub_pool_05",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/sub_pool_05/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 12:46:07",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 46.2,
+  "measure_after": 0.0,
+  "pack": 0.1,
+  "save": 0.1,
+  "total": 46.5
+ },
+ "tris_before": {
+  "objects": 58,
+  "tris": 8461,
+  "tris_with_instances": 8461
+ },
+ "script": "/workspace/job/refine/lot/hotel/refine_hotel.py",
+ "refine": {
+  "changed": [
+   "film light: evening. Daylight off, the street's sodium glow on; 0 ceiling cans at 60 %, the chandelier at 90 %, 11 wall and table lamps at 320 % and warmer, a warm bounce under the ceiling",
+   "ceiling services: 15 sprinkler heads, 5 smoke detectors, 4 air diffusers",
+   "surface life spliced into 15 of the scene's 18 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "arrises rounded on 47 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 10 left: scaled, smooth or soft things)",
+   "dust laid on 0 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+   "2 low-poly plants regrown as frond plants with real leaflets (the originals are in RF_replaced, hidden from render)",
+   "the trolley aged: 1 materials (fine scratches and tarnish on the brass, the deck's felt rubbed pale down the middle)",
+   "7 leather cases placed by their real boxes: on the trolley's deck, stacked, standing and lying beside it; BVH test between every pair and against the trolley: deepest penetration 4.9 mm, 1 pairs touching",
+   "Panel_01: panel rebuilt (membrane4)",
+   "Panel_00: panel rebuilt (membrane4)",
+   "Panel_02: panel rebuilt (membrane4)",
+   "story: clipboard log: the water-test clipboard",
+   "story: stain stain: wet footprints' puddle on the deck"
+  ],
+  "kept": [
+   "11 lights of the scene (its own light set, as saved)",
+   "21 colliders, every layout empty (Link_, Arrive_, Marker_, Spot_, DoorLeaf_), the Art, Doors, Layout and Export collections: unmoved"
+  ],
+  "cameras": [
+   "RF_Cam_Wide",
+   "RF_Cam_Entrance",
+   "RF_Cam_Detail",
+   "RF_Cam_Close_Luggage",
+   "RF_Cam_Close_Cart",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_01_entrance"
+  ],
+  "lights": [
+   {
+    "role": "fill: a warm bounce under the ceiling, about a tenth of the key",
+    "kind": "AREA"
+   },
+   {
+    "role": "key: the wall lights and table lamps (the scene's own practicals)",
+    "kind": "POINT"
+   },
+   {
+    "name": "Lamp_00",
+    "kind": "AREA",
+    "role": "key (the scene's own)",
+    "watts": 832.0
+   }
+  ],
+  "notes": [
+   "scene read: 57 Art meshes, 18 materials, 21 colliders from COL_ objects (6 wall, 5 floor, 1 ceiling, 8 step, 1 furniture boxes), 8 layout points, 11 lights that render, 0 cameras",
+   "cameras not placed (no clear spot found): RF_Cam_Group",
+   "prop trolley could not be cleared of the scene: still 59.9 mm into it",
+   "prop RF_SubPool05_Case_02 could not be cleared of the scene: still 59.5 mm into it",
+   "prop RF_SubPool05_Case_03 could not be cleared of the scene: still 57.6 mm into it",
+   "prop RF_SubPool05_Case_04 could not be cleared of the scene: still 53.0 mm into it",
+   "prop RF_SubPool05_Case_05 could not be cleared of the scene: still 59.7 mm into it",
+   "prop RF_SubPool05_Case_06 could not be cleared of the scene: still 59.5 mm into it",
+   "prop RF_SubPool05_Case_07 could not be cleared of the scene: still 59.9 mm into it",
+   "1 case(s) could not be fitted without passing into a neighbour and were taken out",
+   "prop RF_SubPool05_Case_03 could not be cleared of the scene: still 57.6 mm into it",
+   "prop RF_SubPool05_Case_04 could not be cleared of the scene: still 53.0 mm into it",
+   "prop RF_SubPool05_Case_05 could not be cleared of the scene: still 59.7 mm into it",
+   "prop RF_SubPool05_Case_06 could not be cleared of the scene: still 59.5 mm into it",
+   "prop RF_SubPool05_Case_07 could not be cleared of the scene: still 59.9 mm into it",
+   "no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)",
+   "left out, still to do for the film standard: glazing in the shop fronts, the newsstand's papers, a fire exit sign that works",
+   "storycam: shot 3 (high, water) not placed: subject blocked x35, outside the set x24, against or inside geometry x4",
+   "storycam: shot 4 (reflection, water) not placed: subject blocked x3",
+   "storycam: shot 5 (low, steps) not placed: subject blocked x103, not low x79, against or inside geometry x7",
+   "storycam: shot 7 (insert, puzzle) not placed: in the floor x95, subject not met by the centre ray x44, subject blocked x35",
+   "storycam: shot 8 (leading, deck) not placed: subject blocked x28"
+  ],
+  "checks": {
+   "trolley_old_spot_penetration_mm": 59.9,
+   "prop_scene_penetration_mm": {
+    "trolley": 59.9,
+    "RF_SubPool05_Case_02": 59.5,
+    "RF_SubPool05_Case_03": 57.6,
+    "RF_SubPool05_Case_04": 53.0,
+    "RF_SubPool05_Case_05": 59.7,
+    "RF_SubPool05_Case_06": 59.5,
+    "RF_SubPool05_Case_07": 59.9,
+    "RF_SubPool05_Case_00": 0.0,
+    "RF_SubPool05_Case_01": 0.0
+   },
+   "luggage_penetration_mm": 4.9,
+   "story_prop_penetration_mm_max": 0.0
+  }
+ },
+ "added_objects": 57,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Close_Cart",
+   "RF_Cam_Close_Luggage",
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 101,
+  "tris": 171603,
+  "tris_with_instances": 171603
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 65750281,
+ "polyhaven": [
+  {
+   "id": "brown_leather",
+   "type": "texture",
+   "title": "Brown Leather",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/brown_leather",
+   "in_catalogue": true,
+   "files": [
+    "brown_leather_ao_2k.jpg",
+    "brown_leather_arm_2k.jpg",
+    "brown_leather_diff_2k.jpg",
+    "brown_leather_disp_2k.jpg",
+    "brown_leather_nor_gl_2k.jpg",
+    "brown_leather_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "fabric_leather_01",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/fabric_leather_01",
+   "in_catalogue": false,
+   "files": [
+    "fabric_leather_01_ao_2k.jpg",
+    "fabric_leather_01_arm_2k.jpg",
+    "fabric_leather_01_diff_2k.jpg",
+    "fabric_leather_01_disp_2k.jpg",
+    "fabric_leather_01_nor_gl_2k.jpg",
+    "fabric_leather_01_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "hessian_380",
+   "type": "texture",
+   "title": "Hessian 380",
+   "authors": "colormass, Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/hessian_380",
+   "in_catalogue": true,
+   "files": [
+    "hessian_380_ao_2k.jpg",
+    "hessian_380_arm_2k.jpg",
+    "hessian_380_diff_2k.jpg",
+    "hessian_380_disp_2k.jpg",
+    "hessian_380_nor_gl_2k.jpg",
+    "hessian_380_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "leather_red_02",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/leather_red_02",
+   "in_catalogue": false,
+   "files": [
+    "leather_red_02_ao_2k.jpg",
+    "leather_red_02_arm_2k.jpg",
+    "leather_red_02_disp_2k.jpg",
+    "leather_red_02_nor_gl_2k.jpg",
+    "leather_red_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "leather_red_03",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/leather_red_03",
+   "in_catalogue": false,
+   "files": [
+    "leather_red_03_ao_2k.jpg",
+    "leather_red_03_arm_2k.jpg",
+    "leather_red_03_disp_2k.jpg",
+    "leather_red_03_nor_gl_2k.jpg",
+    "leather_red_03_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "behind-the-peephole/luggage-trolley",
+   "section": "esc_comfy",
+   "file": "luggage-trolley.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 118 objects, 8461 triangles, 0 cameras",
+  "0s note: scene read: 57 Art meshes, 18 materials, 21 colliders from COL_ objects (6 wall, 5 floor, 1 ceiling, 8 step, 1 furniture boxes), 8 layout points, 11 lights that render, 0 cameras",
+  "0s note: cameras not placed (no clear spot found): RF_Cam_Group",
+  "0s changed: film light: evening. Daylight off, the street's sodium glow on; 0 ceiling cans at 60 %, the chandelier at 90 %, 11 wall and table lamps at 320 % and warmer, a warm bounce under the ceiling",
+  "0s changed: ceiling services: 15 sprinkler heads, 5 smoke detectors, 4 air diffusers",
+  "0s changed: surface life spliced into 15 of the scene's 18 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "0s changed: arrises rounded on 47 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 10 left: scaled, smooth or soft things)",
+  "0s changed: dust laid on 0 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+  "0s changed: 2 low-poly plants regrown as frond plants with real leaflets (the originals are in RF_replaced, hidden from render)",
+  "1s prop RF_sub_pool_05_luggage-trolley: 1 objects from luggage-trolley.glb",
+  "2s changed: the trolley aged: 1 materials (fine scratches and tarnish on the brass, the deck's felt rubbed pale down the middle)",
+  "2s note: prop trolley could not be cleared of the scene: still 59.9 mm into it",
+  "3s ph_texture brown_leather: ao, arm, diff, disp, nor_gl, rough",
+  "6s ph_texture leather_red_02: ao, arm, disp, nor_gl, rough",
+  "7s ph_texture hessian_380: ao, arm, diff, disp, nor_gl, rough",
+  "8s ph_texture fabric_leather_01: ao, arm, diff, disp, nor_gl, rough",
+  "9s ph_texture leather_red_03: ao, arm, disp, nor_gl, rough",
+  "11s note: prop RF_SubPool05_Case_02 could not be cleared of the scene: still 59.5 mm into it",
+  "11s note: prop RF_SubPool05_Case_03 could not be cleared of the scene: still 57.6 mm into it",
+  "11s note: prop RF_SubPool05_Case_04 could not be cleared of the scene: still 53.0 mm into it",
+  "11s note: prop RF_SubPool05_Case_05 could not be cleared of the scene: still 59.7 mm into it",
+  "11s note: prop RF_SubPool05_Case_06 could not be cleared of the scene: still 59.5 mm into it",
+  "11s note: prop RF_SubPool05_Case_07 could not be cleared of the scene: still 59.9 mm into it",
+  "43s note: 1 case(s) could not be fitted without passing into a neighbour and were taken out",
+  "43s note: prop RF_SubPool05_Case_03 could not be cleared of the scene: still 57.6 mm into it",
+  "43s note: prop RF_SubPool05_Case_04 could not be cleared of the scene: still 53.0 mm into it",
+  "43s note: prop RF_SubPool05_Case_05 could not be cleared of the scene: still 59.7 mm into it",
+  "43s note: prop RF_SubPool05_Case_06 could not be cleared of the scene: still 59.5 mm into it",
+  "43s note: prop RF_SubPool05_Case_07 could not be cleared of the scene: still 59.9 mm into it",
+  "43s changed: 7 leather cases placed by their real boxes: on the trolley's deck, stacked, standing and lying beside it; BVH test between every pair and against the trolley: deepest penetration 4.9 mm, 1 pairs touching",
+  "43s note: no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)",
+  "43s note: left out, still to do for the film standard: glazing in the shop fronts, the newsstand's papers, a fire exit sign that works",
+  "43s interface: found 3 devices: control/panel, control/panel, control/panel",
+  "43s interface: 0 screens rebuilt (0 live feeds)",
+  "43s interface: 3 controls rebuilt",
+  "44s storycam: plan: 8 shots (5 cameras kept: RF_Cam_Close_Cart, RF_Cam_Close_Luggage, RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "44s storycam: set 20.4 x 20.4 x 6.9 m, interior, floor -0.00; 1 doors, 4 entries, 12 lights, 6 lamps, 7 mirrors",
+  "44s storycam: placed 1 of 1 shots (3926 rays)",
+  "44s storycam: set 20.4 x 20.4 x 6.9 m, interior, floor -0.00; 1 doors, 4 entries, 12 lights, 6 lamps, 7 mirrors",
+  "44s storycam: placed 1 of 1 shots (766 rays)",
+  "44s storycam: set 20.4 x 20.4 x 6.9 m, interior, floor -0.00; 1 doors, 4 entries, 12 lights, 6 lamps, 7 mirrors",
+  "44s storycam: placed 0 of 1 shots (810 rays)",
+  "44s storycam: set 20.4 x 20.4 x 6.9 m, interior, floor -0.00; 1 doors, 4 entries, 12 lights, 6 lamps, 7 mirrors",
+  "44s storycam: placed 0 of 1 shots (114 rays)",
+  "44s storycam: set 20.4 x 20.4 x 6.9 m, interior, floor -0.00; 1 doors, 4 entries, 12 lights, 6 lamps, 7 mirrors",
+  "44s storycam: placed 0 of 1 shots (2414 rays)",
+  "44s storycam: set 20.4 x 20.4 x 6.9 m, interior, floor -0.00; 1 doors, 4 entries, 12 lights, 6 lamps, 7 mirrors",
+  "45s storycam: placed 0 of 1 shots (4874 rays)",
+  "45s storycam: set 20.4 x 20.4 x 6.9 m, interior, floor -0.00; 1 doors, 4 entries, 12 lights, 6 lamps, 7 mirrors",
+  "45s storycam: placed 0 of 1 shots (3326 rays)",
+  "46s lotstory: story round 3s: 2 props, 3 devices, 3 cameras",
+  "47s saved refined.blend: 8461 -> 171603 triangles, 57 objects added"
+ ]
+}

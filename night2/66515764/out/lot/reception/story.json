@@ -1,0 +1,133 @@
+{
+ "scene": "reception",
+ "family": "hotel",
+ "title": "Floor 2's reception",
+ "fixes": [],
+ "added": [],
+ "props": [
+  {
+   "id": "register",
+   "type": "letter",
+   "status": "placed",
+   "objects": [
+    "RF_reception_Story_register"
+   ],
+   "mode": "on",
+   "at": [
+    0.958,
+    0.76,
+    1.1
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "the register on the front desk",
+   "seconds": 0.6
+  },
+  {
+   "id": "pen",
+   "type": "pen",
+   "status": "placed",
+   "objects": [
+    "RF_reception_Story_pen"
+   ],
+   "mode": "on",
+   "at": [
+    0.692,
+    0.766,
+    1.1
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.52,
+   "tried": 2,
+   "what": "a pen on the register",
+   "seconds": 0.7
+  },
+  {
+   "id": "tag",
+   "type": "keycard",
+   "status": "placed",
+   "objects": [
+    "RF_reception_Story_tag"
+   ],
+   "mode": "floor",
+   "at": [
+    -2.405,
+    1.228,
+    0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "a key tag on the floor",
+   "seconds": 0.8
+  }
+ ],
+ "devices": [
+  {
+   "kind": "screen",
+   "sub": "readout",
+   "obj": "Sign_counter_t",
+   "made": 0,
+   "center": [
+    0.1,
+    0.38,
+    0.92
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "switch",
+   "obj": "Switch",
+   "made": 5,
+   "center": [
+    0.76,
+    -5.0,
+    1.21
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "desk",
+   "focus": [
+    "Front_Desk",
+    "~^Front_Desk($|[_.])",
+    "col:Front_Desk"
+   ],
+   "resolved": "{'min': [-3.0, 0.3999999761581421, 0.0], 'max': [3.0, 1.0, 1.100000023841858], 'label': 'collider Front_Desk'}"
+  },
+  {
+   "id": "cubbies",
+   "focus": [
+    "Key_Cubbies",
+    "~^Key_Cubbies($|[_.])",
+    "col:Key_Cubbies"
+   ],
+   "resolved": "{'min': [-4.0, 4.600000381469727, 0.0], 'max': [4.0, 5.0, 2.4000000953674316], 'label': 'collider Key_Cubbies'}"
+  },
+  {
+   "id": "register",
+   "focus": [
+    "@prop:register"
+   ],
+   "resolved": "['RF_reception_Story_register']"
+  },
+  {
+   "id": "sofa",
+   "focus": [
+    "col:Sofa_1",
+    "~Sofa"
+   ],
+   "resolved": "{'min': [-6.5, -3.3000001907348633, 0.0], 'max': [-4.5, -2.5, 0.800000011920929], 'label': 'collider Sofa_1'}"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_low",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_ots"
+ ],
+ "seconds": 13.7
+}

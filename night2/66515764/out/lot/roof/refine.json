@@ -1,0 +1,97 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "hotel",
+ "scene": "roof",
+ "tag": "roof",
+ "tier": 2,
+ "built": "/workspace/job/out/lot/roof/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-17 22:06:55",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 0.2,
+  "measure_after": 0.0,
+  "pack": 0.0,
+  "save": 0.0,
+  "total": 0.2
+ },
+ "tris_before": {
+  "objects": 123,
+  "tris": 8744,
+  "tris_with_instances": 8744
+ },
+ "script": "/workspace/job/refine/lot/hotel/refine_hotel.py",
+ "refine": {
+  "changed": [
+   "film light: evening. Daylight off, the street's sodium glow on; 3 ceiling cans at 22 %, the chandelier at 50 %, 7 wall and table lamps at 240 % and warmer",
+   "surface life spliced into 15 of the scene's 17 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "arrises rounded on 66 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 17 left: scaled, smooth or soft things)",
+   "dust laid on 0 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier"
+  ],
+  "kept": [
+   "11 lights of the scene (its own light set, as saved)",
+   "22 colliders, every layout empty (Link_, Arrive_, Marker_, Spot_, DoorLeaf_), the Art, Doors, Layout and Export collections: unmoved"
+  ],
+  "cameras": [],
+  "lights": [
+   {
+    "role": "key: the wall lights and table lamps (the scene's own practicals)",
+    "kind": "POINT"
+   },
+   {
+    "name": "Kit_safe_house_Ceiling_Fill",
+    "kind": "AREA",
+    "role": "key (the scene's own)",
+    "watts": 1368.0
+   }
+  ],
+  "notes": [
+   "scene read: 83 Art meshes, 17 materials, 22 colliders from COL_ objects (10 wall, 0 floor, 3 ceiling, 1 step, 8 furniture boxes), 11 layout points, 11 lights that render, 0 cameras",
+   "cameras not placed (no clear spot found): RF_Cam_Wide, RF_Cam_Entrance, RF_Cam_Detail, RF_Cam_Group",
+   "no wall faces found from the colliders: shell mouldings left out",
+   "walked-path wear left out: the scene has too few layout points to tell where people walk",
+   "no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)",
+   "left out, still to do for the film standard: a coat on a chair, fingerprints on the brass, the wall over the street doors (no collider run there)"
+  ]
+ },
+ "added_objects": 0,
+ "cameras": {
+  "kept": [],
+  "added": []
+ },
+ "tris_after": {
+  "objects": 123,
+  "tris": 34528,
+  "tris_with_instances": 34528
+ },
+ "unpacked_images": [
+  "roof_night.webp <- //../../world/backdrops/roof_night.webp"
+ ],
+ "linked_libraries": [],
+ "refined_bytes": 4249578,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [
+  "1 images could not be packed: roof_night.webp <- //../../world/backdrops/roof_night.webp"
+ ],
+ "log": [
+  "0s built scene: 186 objects, 8744 triangles, 0 cameras",
+  "0s note: scene read: 83 Art meshes, 17 materials, 22 colliders from COL_ objects (10 wall, 0 floor, 3 ceiling, 1 step, 8 furniture boxes), 11 layout points, 11 lights that render, 0 cameras",
+  "0s note: cameras not placed (no clear spot found): RF_Cam_Wide, RF_Cam_Entrance, RF_Cam_Detail, RF_Cam_Group",
+  "0s changed: film light: evening. Daylight off, the street's sodium glow on; 3 ceiling cans at 22 %, the chandelier at 50 %, 7 wall and table lamps at 240 % and warmer",
+  "0s note: no wall faces found from the colliders: shell mouldings left out",
+  "0s changed: surface life spliced into 15 of the scene's 17 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "0s changed: arrises rounded on 66 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 17 left: scaled, smooth or soft things)",
+  "0s changed: dust laid on 0 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+  "0s note: walked-path wear left out: the scene has too few layout points to tell where people walk",
+  "0s note: no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)",
+  "0s note: left out, still to do for the film standard: a coat on a chair, fingerprints on the brass, the wall over the street doors (no collider run there)",
+  "0s WARNING 1 images could not be packed: roof_night.webp <- //../../world/backdrops/roof_night.webp",
+  "0s saved refined.blend: 8744 -> 34528 triangles, 0 objects added"
+ ]
+}
