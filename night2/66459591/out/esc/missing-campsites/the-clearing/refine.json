@@ -1,0 +1,246 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "missing-campsites",
+ "scene": "missing-campsites/the-clearing",
+ "tag": "the_clearing",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/missing-campsites/the-clearing/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 12:21:15",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 35.9,
+  "measure_after": 0.0,
+  "pack": 0.0,
+  "save": 0.1,
+  "total": 36.1
+ },
+ "tris_before": {
+  "objects": 20,
+  "tris": 1808,
+  "tris_with_instances": 1808
+ },
+ "script": "/workspace/job/refine/esc/missing_campsites/refine_missing_campsites.py",
+ "refine": {
+  "fits": {
+   "register-box": {
+    "model_dims_m": [
+     0.548,
+     0.518,
+     1.4
+    ],
+    "box_m": [
+     0.4,
+     0.3,
+     1.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.73
+   }
+  },
+  "changed": [
+   "lawn -> part of the ground sheet (grass)",
+   "creek-ring -> water surface over a lowered bed",
+   "inner-lawn -> part of the ground sheet (grass)",
+   "tree-1 -> instanced pine",
+   "tree-2 -> instanced pine",
+   "tree-3 -> instanced pine",
+   "tree-4 -> instanced pine",
+   "tree-5 -> instanced pine",
+   "tree-6 -> instanced pine",
+   "tree-7 -> instanced pine",
+   "tree-8 -> instanced pine",
+   "tree-9 -> instanced pine",
+   "tree-10 -> instanced pine",
+   "tree-11 -> instanced pine",
+   "tree-12 -> instanced pine",
+   "saplings-1 -> bevelled solid, foliage",
+   "saplings-2 -> bevelled solid, foliage",
+   "saplings-3 -> bevelled solid, foliage",
+   "saplings-4 -> bevelled solid, foliage",
+   "prop register-box -> model register-box",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 1 of 1 things the story leaves behind built and seated",
+   "story: black flecks lifted in 2 baked textures: Material_0 (metal flecks 1.8%), Material_0 (normal map 0.4% steep: strength 1.0 -> 0.3)",
+   "story cameras: 4 placed from 5 beats",
+   "contact fix: RF_the_clearing_PropFit_register-box lifted 20 mm"
+  ],
+  "kept": [
+   "pearl-sky: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     4.375,
+     -12.5,
+     3.25
+    ],
+    "look_at": [
+     0.0,
+     0.0,
+     1.05
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "the_clearing",
+    "why": "the place from a little above head height",
+    "openness": 9.65
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     3.7,
+     -0.0,
+     1.93
+    ],
+    "look_at": [
+     0.0,
+     0.0,
+     0.82
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "the_clearing",
+    "why": "close on 'register-box' (2 interactions)",
+    "openness": 4.99
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -0.412,
+     -15.728,
+     1.64
+    ],
+    "look_at": [
+     0,
+     0,
+     0.5
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "the_clearing",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 8.86
+   },
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_high"
+  ],
+  "lights": [
+   {
+    "scene": "the_clearing",
+    "key": "pearl-dome",
+    "type": "AREA",
+    "energy": 5000,
+    "world_strength": 1.2,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": [
+     "pearl-side"
+    ]
+   }
+  ],
+  "notes": [
+   "the other side: no undergrowth, and every tree the same tree, by design",
+   "prop 'register-box' moved -0.020 m to stand on what is under it",
+   "exposure: every scene +2.0 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 6 (reveal, water) not placed: outside the set x72, subject blocked x31, subject share 0.68 off x7",
+   "storycam: shot 7 (ots, out) not placed: straight up or down x118, subject blocked x98, below eye height x5",
+   "story: camera RF_Cam_Story_01_establishing dropped (inside a closed mesh)"
+  ]
+ },
+ "added_objects": 21,
+ "cameras": {
+  "kept": [
+   "the_clearing"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 11,
+  "tris": 391076,
+  "tris_with_instances": 104914616
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 35240860,
+ "polyhaven": [
+  {
+   "id": "forest_floor",
+   "type": "texture",
+   "title": "Forest Floor",
+   "authors": "eye-candy.xyz",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/forest_floor",
+   "in_catalogue": true,
+   "files": [
+    "forest_floor_ao_2k.jpg",
+    "forest_floor_arm_2k.jpg",
+    "forest_floor_diff_2k.jpg",
+    "forest_floor_disp_2k.jpg",
+    "forest_floor_nor_gl_2k.jpg",
+    "forest_floor_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "gravel",
+   "type": "texture",
+   "title": "Gravel",
+   "authors": "Dimitrios Savva",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/gravel",
+   "in_catalogue": true,
+   "files": [
+    "gravel_diff_1k.jpg",
+    "gravel_nor_gl_1k.jpg",
+    "gravel_rough_1k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "missing-campsites/register-box",
+   "section": "esc_comfy",
+   "file": "register-box.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 27 objects, 1808 triangles, 1 cameras",
+  "0s esc missing-campsites/the-clearing: exterior, 20 pieces, 1 props, 1 scenes, tier 3",
+  "1s ph_texture forest_floor: ao, arm, diff, disp, nor_gl, rough",
+  "1s ph_texture gravel: diff, nor_gl, rough",
+  "1s ground: 289 x 231 lines, 65723 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m",
+  "1s trees: 638 instances in 1 groups",
+  "2s prop RF_the_clearing_Prop_register-box: 1 objects from register-box.glb",
+  "2s props: 1 swapped, 0 without a usable model",
+  "27s interface: found 0 devices: ",
+  "27s storycam: plan: 14 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "27s storycam: set 40.6 x 40.6 x 20.6 m, exterior, floor -0.02; 0 doors, 1 entries, 2 lights, 0 lamps, 0 mirrors",
+  "35s storycam: placed 5 of 14 shots (23648 rays)",
+  "36s saved refined.blend: 1808 -> 391076 triangles, 21 objects added"
+ ]
+}

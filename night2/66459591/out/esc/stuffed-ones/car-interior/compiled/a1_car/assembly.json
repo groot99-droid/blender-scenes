@@ -1,0 +1,91 @@
+{
+  "assets": [
+    {
+      "name": "bag",
+      "glb": "models/jamies-bag.glb",
+      "target_height_m": 0.3,
+      "location": [
+        0,
+        0.35,
+        0.3
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        90
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "sun-through-pines",
+      "type": "SUN",
+      "location": [
+        3,
+        8,
+        12
+      ],
+      "energy": 4.0,
+      "size": 1,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "sky-fill",
+      "type": "AREA",
+      "location": [
+        0,
+        0,
+        1.15
+      ],
+      "energy": 20,
+      "size": 1.2,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      -0.35,
+      -0.7,
+      1.0
+    ],
+    "look_at": [
+      0,
+      2.5,
+      0.8
+    ],
+    "lens_mm": 24
+  },
+  "world": {
+    "color": [
+      0.75,
+      0.8,
+      0.7
+    ],
+    "strength": 0.7
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "a1_car.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "a1_car.blend",
+    "glb": "a1_car.glb",
+    "include_floor": false
+  }
+}

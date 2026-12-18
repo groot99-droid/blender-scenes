@@ -1,0 +1,470 @@
+{
+  "game": "wrymwretch",
+  "location": "starlit-priory",
+  "scene": "s_crystal_forest",
+  "materials": {
+    "bone": {
+      "color": [
+        0.902,
+        0.863,
+        0.769
+      ],
+      "roughness": 0.75
+    },
+    "bone-dark": {
+      "color": [
+        0.496,
+        0.475,
+        0.423
+      ],
+      "roughness": 0.85
+    },
+    "silver": {
+      "color": [
+        0.541,
+        0.557,
+        0.549
+      ],
+      "roughness": 0.45,
+      "metallic": 0.8
+    },
+    "void": {
+      "color": [
+        0.051,
+        0.055,
+        0.078
+      ],
+      "roughness": 1.0
+    },
+    "marble": {
+      "color": [
+        0.91,
+        0.902,
+        0.878
+      ],
+      "roughness": 0.4
+    },
+    "gold-leaf": {
+      "color": [
+        0.91,
+        0.753,
+        0.376
+      ],
+      "roughness": 0.3,
+      "metallic": 0.9
+    },
+    "star-glass": {
+      "color": [
+        0.102,
+        0.125,
+        0.282
+      ],
+      "roughness": 0.05,
+      "emission": 0.8
+    },
+    "hill": {
+      "color": [
+        0.173,
+        0.188,
+        0.251
+      ],
+      "roughness": 0.9
+    },
+    "door-light": {
+      "color": [
+        0.957,
+        0.965,
+        1.0
+      ],
+      "roughness": 0.3,
+      "emission": 2.0
+    },
+    "cosmic-dust": {
+      "color": [
+        0.227,
+        0.188,
+        0.376
+      ],
+      "roughness": 0.3,
+      "emission": 0.6
+    }
+  },
+  "pieces": [
+    {
+      "id": "hall-floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        20,
+        40,
+        0.4
+      ],
+      "location": [
+        0,
+        -30,
+        -0.2
+      ],
+      "material": "marble"
+    },
+    {
+      "id": "hall-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.8,
+        40,
+        12
+      ],
+      "location": [
+        -10,
+        -30,
+        6
+      ],
+      "material": "marble"
+    },
+    {
+      "id": "hall-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.8,
+        40,
+        12
+      ],
+      "location": [
+        10,
+        -30,
+        6
+      ],
+      "material": "marble"
+    },
+    {
+      "id": "hall-south",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        20,
+        0.8,
+        12
+      ],
+      "location": [
+        0,
+        -50,
+        6
+      ],
+      "material": "marble"
+    },
+    {
+      "id": "front-wall-w",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        8,
+        0.8,
+        12
+      ],
+      "location": [
+        -6,
+        -10,
+        6
+      ],
+      "material": "marble"
+    },
+    {
+      "id": "front-wall-e",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        8,
+        0.8,
+        12
+      ],
+      "location": [
+        6,
+        -10,
+        6
+      ],
+      "material": "marble"
+    },
+    {
+      "id": "front-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        4,
+        0.8,
+        5
+      ],
+      "location": [
+        0,
+        -10,
+        9.5
+      ],
+      "material": "marble"
+    },
+    {
+      "id": "doors-frame",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        4.4,
+        1.0,
+        7.4
+      ],
+      "location": [
+        0,
+        -10,
+        3.5
+      ],
+      "material": "gold-leaf",
+      "collide": false
+    },
+    {
+      "id": "doors-light",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        3.6,
+        0.2,
+        7
+      ],
+      "location": [
+        0,
+        -9.8,
+        3.5
+      ],
+      "material": "door-light",
+      "collide": false
+    },
+    {
+      "id": "star-dome",
+      "shape": "sphere",
+      "role": "ceiling",
+      "size_m": [
+        20,
+        40,
+        12
+      ],
+      "location": [
+        0,
+        -30,
+        18
+      ],
+      "material": "star-glass"
+    },
+    {
+      "id": "forest-hill",
+      "shape": "sphere",
+      "role": "terrain",
+      "size_m": [
+        60,
+        60,
+        12
+      ],
+      "location": [
+        0,
+        20,
+        0
+      ],
+      "material": "hill"
+    },
+    {
+      "id": "forest-floor",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        60,
+        60,
+        0.4
+      ],
+      "location": [
+        0,
+        20,
+        -0.2
+      ],
+      "material": "hill"
+    },
+    {
+      "id": "cosmic-dust",
+      "shape": "box",
+      "role": "sky",
+      "size_m": [
+        300,
+        4,
+        150
+      ],
+      "location": [
+        0,
+        160,
+        60
+      ],
+      "material": "cosmic-dust",
+      "collide": false
+    },
+    {
+      "id": "column-w1",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        1.0,
+        1.0,
+        12
+      ],
+      "location": [
+        -7.5,
+        -44,
+        6
+      ],
+      "material": "marble"
+    },
+    {
+      "id": "column-e1",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        1.0,
+        1.0,
+        12
+      ],
+      "location": [
+        7.5,
+        -44,
+        6
+      ],
+      "material": "marble"
+    },
+    {
+      "id": "column-w2",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        1.0,
+        1.0,
+        12
+      ],
+      "location": [
+        -7.5,
+        -36,
+        6
+      ],
+      "material": "marble"
+    },
+    {
+      "id": "column-e2",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        1.0,
+        1.0,
+        12
+      ],
+      "location": [
+        7.5,
+        -36,
+        6
+      ],
+      "material": "marble"
+    },
+    {
+      "id": "column-w3",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        1.0,
+        1.0,
+        12
+      ],
+      "location": [
+        -7.5,
+        -28,
+        6
+      ],
+      "material": "marble"
+    },
+    {
+      "id": "column-e3",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        1.0,
+        1.0,
+        12
+      ],
+      "location": [
+        7.5,
+        -28,
+        6
+      ],
+      "material": "marble"
+    },
+    {
+      "id": "column-w4",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        1.0,
+        1.0,
+        12
+      ],
+      "location": [
+        -7.5,
+        -20,
+        6
+      ],
+      "material": "marble"
+    },
+    {
+      "id": "column-e4",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        1.0,
+        1.0,
+        12
+      ],
+      "location": [
+        7.5,
+        -20,
+        6
+      ],
+      "material": "marble"
+    }
+  ],
+  "light_colors": {
+    "tree-glow-1": [
+      0.957,
+      0.965,
+      1.0
+    ],
+    "tree-glow-2": [
+      0.91,
+      0.753,
+      0.376
+    ],
+    "beam": [
+      0.957,
+      0.965,
+      1.0
+    ],
+    "dust": [
+      0.784,
+      0.722,
+      0.941
+    ]
+  },
+  "player_start": {
+    "location": [
+      0,
+      -6,
+      2.99
+    ],
+    "facing_deg": 0
+  },
+  "interactions": [
+    {
+      "prop": "crystal-tree-6",
+      "verb": "Lay a hand on the crystalline tree",
+      "leads_to": "s_flight_astraia"
+    }
+  ]
+}

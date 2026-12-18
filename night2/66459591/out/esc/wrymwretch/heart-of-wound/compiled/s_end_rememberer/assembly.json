@@ -1,0 +1,123 @@
+{
+  "assets": [
+    {
+      "name": "king-statue",
+      "glb": "models/king-statue.glb",
+      "target_height_m": 10.0,
+      "location": [
+        -12,
+        0,
+        2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        90
+      ],
+      "ground": true
+    },
+    {
+      "name": "queen-statue",
+      "glb": "models/queen-statue.glb",
+      "target_height_m": 10.0,
+      "location": [
+        12,
+        0,
+        2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -90
+      ],
+      "ground": true
+    },
+    {
+      "name": "crystal-wound",
+      "glb": "models/memory-crystal.glb",
+      "target_height_m": 1.3,
+      "location": [
+        0,
+        -18,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "dawn",
+      "type": "SUN",
+      "location": [
+        -50,
+        -40,
+        10
+      ],
+      "energy": 2.5,
+      "size": 1,
+      "rotation_deg": [
+        78,
+        0,
+        -50
+      ]
+    },
+    {
+      "name": "moon-silver",
+      "type": "SPOT",
+      "location": [
+        20,
+        -10,
+        22
+      ],
+      "energy": 3000,
+      "size": 1,
+      "look_at": [
+        12,
+        0,
+        6
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      0,
+      -30,
+      6
+    ],
+    "look_at": [
+      0,
+      0,
+      5
+    ],
+    "lens_mm": 28
+  },
+  "world": {
+    "color": [
+      0.784,
+      0.706,
+      0.604
+    ],
+    "strength": 0.5
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s_end_rememberer.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s_end_rememberer.blend",
+    "glb": "s_end_rememberer.glb",
+    "include_floor": false
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "assets": [
+    {
+      "name": "heartstone",
+      "glb": "models/heartstone.glb",
+      "target_height_m": 4.0,
+      "location": [
+        0,
+        36,
+        15
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "living-shard",
+      "glb": "models/living-shard.glb",
+      "target_height_m": 0.25,
+      "location": [
+        10,
+        -42.5,
+        3.5
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": false
+    },
+    {
+      "name": "crystal-core",
+      "glb": "models/memory-crystal.glb",
+      "target_height_m": 1.3,
+      "location": [
+        16,
+        -30,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "fissure",
+      "type": "AREA",
+      "location": [
+        -4,
+        -24,
+        0.5
+      ],
+      "energy": 9000,
+      "size": 30,
+      "look_at": [
+        -4,
+        -24,
+        20
+      ]
+    },
+    {
+      "name": "living-glow",
+      "type": "POINT",
+      "location": [
+        10,
+        -41.5,
+        3.5
+      ],
+      "energy": 150,
+      "size": 0.3
+    },
+    {
+      "name": "crystal-glow",
+      "type": "POINT",
+      "location": [
+        16,
+        -30,
+        1.8
+      ],
+      "energy": 150,
+      "size": 0.4
+    },
+    {
+      "name": "rim",
+      "type": "SPOT",
+      "location": [
+        0,
+        0,
+        25
+      ],
+      "energy": 3000,
+      "size": 1,
+      "look_at": [
+        0,
+        -30,
+        0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      22.0,
+      -5.5,
+      3.5
+    ],
+    "look_at": [
+      22.0,
+      -16.0,
+      1.2
+    ],
+    "lens_mm": 31
+  },
+  "world": {
+    "color": [
+      0.078,
+      0.031,
+      0.016
+    ],
+    "strength": 0.1
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s_deep_core.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s_deep_core.blend",
+    "glb": "s_deep_core.glb",
+    "include_floor": false
+  }
+}

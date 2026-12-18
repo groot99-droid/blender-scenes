@@ -1,0 +1,270 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "stuffed-ones",
+ "scene": "stuffed-ones/overlook-trail",
+ "tag": "overlook_trail",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/stuffed-ones/overlook-trail/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-17 22:59:52",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 8.3,
+  "measure_after": 0.1,
+  "pack": 0.0,
+  "save": 0.3,
+  "total": 8.8
+ },
+ "tris_before": {
+  "objects": 25,
+  "tris": 2820,
+  "tris_with_instances": 2820
+ },
+ "script": "/workspace/job/refine/esc/stuffed_ones/refine_stuffed_ones.py",
+ "refine": {
+  "fits": {
+   "rucksack": {
+    "model_dims_m": [
+     0.474,
+     0.412,
+     0.5
+    ],
+    "box_m": [
+     0.35,
+     0.22,
+     0.5
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.87
+   },
+   "map": {
+    "model_dims_m": [
+     0.25,
+     0.202,
+     0.058
+    ],
+    "box_m": [
+     0.25,
+     0.18,
+     0.01
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9434,
+    "worst_side_ratio": 2.33
+   },
+   "binoculars": {
+    "model_dims_m": [
+     0.18,
+     0.139,
+     0.079
+    ],
+    "box_m": [
+     0.18,
+     0.07,
+     0.12
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9142,
+    "worst_side_ratio": 1.82
+   }
+  },
+  "changed": [
+   "ground-1 -> part of the ground sheet (soil)",
+   "ground-2 -> part of the ground sheet (soil)",
+   "ground-3 -> part of the ground sheet (soil)",
+   "ground-4 -> part of the ground sheet (soil)",
+   "ground-5 -> part of the ground sheet (soil)",
+   "ground-6 -> part of the ground sheet (soil)",
+   "ground-7 -> part of the ground sheet (soil)",
+   "ground-overlook -> part of the ground sheet (soil)",
+   "path-climb -> part of the ground sheet (soil)",
+   "path-overlook -> part of the ground sheet (soil)",
+   "pine-1 -> instanced pine",
+   "pine-2 -> instanced pine",
+   "pine-3 -> instanced pine",
+   "pine-4 -> instanced pine",
+   "pine-5 -> instanced pine",
+   "pine-6 -> instanced pine",
+   "pine-7 -> instanced pine",
+   "pine-8 -> instanced pine",
+   "rock-outcrop -> broken boulder",
+   "rock-ledge -> broken boulder",
+   "rail-log-1 -> a real log with bark and end grain",
+   "rail-log-2 -> a real log with bark and end grain",
+   "prop rucksack -> model rucksack",
+   "prop map -> model paper-map",
+   "prop binoculars -> model binoculars",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show"
+  ],
+  "kept": [
+   "valley-floor: sky backdrop, as built",
+   "far-ridge: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     7.535,
+     166.916,
+     15.45
+    ],
+    "look_at": [
+     2.533,
+     181.333,
+     13.25
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "a1_trail_overlook",
+    "why": "the place from a little above head height",
+    "openness": 10.14
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     0.804,
+     182.1,
+     13.0
+    ],
+    "look_at": [
+     0.8,
+     184.0,
+     12.275
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "a1_trail_overlook",
+    "why": "close on 'rucksack' (1 interactions)",
+    "openness": 3.7
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     1.5,
+     -195.0,
+     1.771
+    ],
+    "look_at": [
+     1.5,
+     -150,
+     2.914
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "a1_trail_overlook",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 9.08
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     7.577,
+     190.053,
+     16.917
+    ],
+    "look_at": [
+     2.533,
+     181.333,
+     12.75
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "a1_trail_overlook",
+    "why": "the largest group of props (3: map, rucksack, binoculars)",
+    "openness": 9.63
+   }
+  ],
+  "lights": [
+   {
+    "scene": "a1_trail_overlook",
+    "key": "late-sun",
+    "type": "SUN",
+    "energy": 3.5,
+    "world_strength": 0.6,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "prop 'binoculars' moved -0.313 m to stand on what is under it",
+   "exposure: every scene +1.5 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)"
+  ]
+ },
+ "added_objects": 30,
+ "cameras": {
+  "kept": [
+   "a1_trail_overlook"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 14,
+  "tris": 1745732,
+  "tris_with_instances": 102560304
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 57196691,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "stuffed-ones/binoculars",
+   "section": "esc_comfy",
+   "file": "binoculars.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/paper-map",
+   "section": "esc_comfy",
+   "file": "paper-map.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/rucksack",
+   "section": "esc_comfy",
+   "file": "rucksack.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 34 objects, 2820 triangles, 1 cameras",
+  "0s esc stuffed-ones/overlook-trail: exterior, 24 pieces, 3 props, 1 scenes, tier 3",
+  "2s ground: 151 x 1268 lines, 188634 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m",
+  "4s trees: 670 instances in 1 groups",
+  "6s prop RF_overlook_trail_Prop_rucksack: 1 objects from rucksack.glb",
+  "7s prop RF_overlook_trail_Prop_map: 1 objects from paper-map.glb",
+  "7s prop RF_overlook_trail_Prop_binoculars: 1 objects from binoculars.glb",
+  "7s props: 3 swapped, 0 without a usable model",
+  "9s saved refined.blend: 2820 -> 1745732 triangles, 30 objects added"
+ ]
+}

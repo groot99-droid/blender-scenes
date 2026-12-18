@@ -1,0 +1,129 @@
+{
+  "assets": [
+    {
+      "name": "altar",
+      "glb": "models/altar.glb",
+      "target_height_m": 0.9,
+      "location": [
+        -0.4,
+        0.7,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "lectern",
+      "glb": "models/lectern.glb",
+      "target_height_m": 1.2,
+      "location": [
+        1.4,
+        -0.1,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "book",
+      "glb": "models/hand-sewn-book.glb",
+      "target_height_m": 0.08,
+      "location": [
+        1.4,
+        -0.1,
+        1.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "page",
+      "glb": "models/book-page.glb",
+      "target_height_m": 0.005,
+      "location": [
+        1.55,
+        0.05,
+        1.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "trapdoor-shaft",
+      "type": "SPOT",
+      "location": [
+        0.2,
+        -0.6,
+        3.4
+      ],
+      "energy": 220,
+      "size": 0.25
+    },
+    {
+      "name": "wall-cold",
+      "type": "POINT",
+      "location": [
+        0,
+        0.2,
+        2.6
+      ],
+      "energy": 12,
+      "size": 1.5
+    }
+  ],
+  "camera": {
+    "location": [
+      0.1,
+      -0.5,
+      0.28
+    ],
+    "look_at": [
+      1.4,
+      -0.1,
+      1.0
+    ],
+    "lens_mm": 28
+  },
+  "world": {
+    "color": [
+      0.08,
+      0.09,
+      0.1
+    ],
+    "strength": 0.12
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "e_page_circle.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "e_page_circle.blend",
+    "glb": "e_page_circle.glb",
+    "include_floor": false
+  }
+}

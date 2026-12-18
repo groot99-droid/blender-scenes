@@ -1,0 +1,106 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "overworld",
+ "scene": "bus_station",
+ "tag": "bus_station",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/bus_station/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-17 22:13:44",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 3.6,
+  "measure_after": 0.0,
+  "pack": 0.0,
+  "save": 0.7,
+  "total": 4.4
+ },
+ "tris_before": {
+  "objects": 30,
+  "tris": 3864,
+  "tris_with_instances": 3864
+ },
+ "script": "/workspace/job/refine/lot/overworld/refine_overworld.py",
+ "refine": {
+  "changed": [
+   "ground cover within 30 m of the arrival point: 21 pebbles on the paths",
+   "260 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts",
+   "film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%",
+   "surface life spliced into 16 of the scene's 18 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "arrises rounded on 8 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 19 left: scaled, smooth or soft things)"
+  ],
+  "kept": [
+   "10 colliders, every layout empty (Link_, Arrive_, Marker_, Spot_, DoorLeaf_), the Play_ parts, the Art, Layout and Export collections: unmoved; the blob crowns are hidden from render only (RF_replaced), never deleted"
+  ],
+  "cameras": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Wide",
+   "RF_Cam_Group"
+  ],
+  "lights": [
+   {
+    "name": "Sun",
+    "kind": "SUN",
+    "role": "key (film: low, warm, against the view)",
+    "watts": 4.5
+   }
+  ],
+  "notes": [
+   "scene read: 27 Art meshes, 18 materials, 10 colliders from COL_ objects (2 ground, 3 standing, 4 wall, 0 edge boxes), 2 layout points, 1 lights that render, 0 cameras",
+   "the inventory names only the greybox script for this scene, but the saved file is dressed (tools/blender/dress_overworld.py): refined as a dressed scene",
+   "cameras not placed (no clear spot found): RF_Cam_Detail",
+   "no Poly Haven asset was added by this script",
+   "left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops"
+  ],
+  "timings": {
+   "cameras": 0.0,
+   "ground cover": 2.7,
+   "hedge leaves": 0.0,
+   "crowns": 0.0,
+   "signs": 0.0,
+   "litter": 0.2,
+   "film light": 0.0,
+   "surface life": 0.3,
+   "bevels": 0.0
+  }
+ },
+ "added_objects": 269,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 293,
+  "tris": 51624,
+  "tris_with_instances": 53304
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 751483,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 61 objects, 3864 triangles, 0 cameras",
+  "0s note: scene read: 27 Art meshes, 18 materials, 10 colliders from COL_ objects (2 ground, 3 standing, 4 wall, 0 edge boxes), 2 layout points, 1 lights that render, 0 cameras",
+  "0s note: the inventory names only the greybox script for this scene, but the saved file is dressed (tools/blender/dress_overworld.py): refined as a dressed scene",
+  "0s note: cameras not placed (no clear spot found): RF_Cam_Detail",
+  "3s changed: ground cover within 30 m of the arrival point: 21 pebbles on the paths",
+  "3s changed: 260 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts",
+  "3s changed: film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%",
+  "3s changed: surface life spliced into 16 of the scene's 18 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "3s changed: arrises rounded on 8 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 19 left: scaled, smooth or soft things)",
+  "4s note: no Poly Haven asset was added by this script",
+  "4s note: left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops",
+  "4s saved refined.blend: 3864 -> 51624 triangles, 269 objects added"
+ ]
+}

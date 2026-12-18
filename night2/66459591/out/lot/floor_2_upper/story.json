@@ -1,0 +1,210 @@
+{
+ "scene": "floor_2_upper",
+ "family": "hotel",
+ "title": "Floor 2, the green carpet, upper corridor",
+ "fixes": [],
+ "added": [],
+ "props": [
+  {
+   "id": "tray",
+   "type": "meal",
+   "status": "placed",
+   "objects": [
+    "RF_floor_2_upper_Story_tray"
+   ],
+   "mode": "floor",
+   "at": [
+    -12.042,
+    1.502,
+    0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "a room-service plate left outside a door",
+   "seconds": 0.6
+  },
+  {
+   "id": "note",
+   "type": "note",
+   "status": "placed",
+   "objects": [
+    "RF_floor_2_upper_Story_note"
+   ],
+   "mode": "floor",
+   "at": [
+    4.132,
+    1.99,
+    -0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a note pushed under a door",
+   "seconds": 0.5
+  },
+  {
+   "id": "dnd",
+   "type": "card",
+   "status": "placed",
+   "objects": [
+    "RF_floor_2_upper_Story_dnd"
+   ],
+   "mode": "floor",
+   "at": [
+    12.112,
+    2.116,
+    -0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a DO NOT DISTURB card on the floor",
+   "seconds": 0.6
+  },
+  {
+   "id": "stain",
+   "type": "stain",
+   "status": "placed",
+   "objects": [
+    "RF_floor_2_upper_Story_stain"
+   ],
+   "mode": "floor",
+   "at": [
+    20.759,
+    -0.73,
+    -0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a dark patch on the runner",
+   "seconds": 0.6
+  }
+ ],
+ "devices": [
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Console_Top",
+   "made": 0,
+   "center": [
+    4.0,
+    2.2,
+    0.78
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Mirror_console",
+   "made": 0,
+   "center": [
+    4.0,
+    2.3,
+    1.72
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "readout",
+   "obj": "Sign_closet_N-12_t",
+   "made": 0,
+   "center": [
+    -12.0,
+    1.09,
+    2.32
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "readout",
+   "obj": "Sign_closet_S12_t",
+   "made": 0,
+   "center": [
+    12.0,
+    -1.09,
+    2.32
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "readout",
+   "obj": "Sign_to_key_room_t",
+   "made": 0,
+   "center": [
+    -12.08,
+    -1.09,
+    2.43
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "readout",
+   "obj": "Sign_dir_t",
+   "made": 0,
+   "center": [
+    17.46,
+    1.09,
+    1.55
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "readout",
+   "obj": "Sign_stairs_t",
+   "made": 0,
+   "center": [
+    19.41,
+    1.09,
+    1.55
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "corridor",
+   "focus": [
+    "~Corridor_Floor",
+    "col:Corridor_Floor"
+   ],
+   "resolved": "{'min': [-20.200000762939453, -1.2999999523162842, -0.30000001192092896], 'max': [20.200000762939453, 1.2999999523162842, 0.0], 'label': 'collider Corridor_Floo"
+  },
+  {
+   "id": "door",
+   "focus": [
+    "@prop:tray",
+    "~DoorLeaf"
+   ],
+   "resolved": "['RF_floor_2_upper_Story_tray']"
+  },
+  {
+   "id": "note",
+   "focus": [
+    "@prop:note"
+   ],
+   "resolved": "['RF_floor_2_upper_Story_note']"
+  },
+  {
+   "id": "sconce",
+   "focus": [
+    "~Sconce|Console|Mirror",
+    "col:Console"
+   ],
+   "resolved": "['Console_Apron', 'Console_Box', 'Console_Vase', 'Console_Legs']"
+  },
+  {
+   "id": "hide",
+   "focus": [
+    "col:Alcove_Back_1",
+    "~Alcove"
+   ],
+   "resolved": "{'min': [-12.800000190734863, 2.3000001907348633, 0.0], 'max': [-11.199999809265137, 2.5, 2.5999999046325684], 'label': 'collider Alcove_Back_1'}"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_insert",
+  "RF_Cam_Story_02_insert"
+ ],
+ "seconds": 10.2
+}

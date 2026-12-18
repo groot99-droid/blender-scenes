@@ -1,0 +1,118 @@
+{
+  "assets": [
+    {
+      "name": "heartstone",
+      "glb": "models/heartstone.glb",
+      "target_height_m": 4.0,
+      "location": [
+        0,
+        36,
+        15
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "heartstone-ember",
+      "type": "POINT",
+      "location": [
+        0,
+        34,
+        17
+      ],
+      "energy": 3000,
+      "size": 2
+    },
+    {
+      "name": "gem-glints-w",
+      "type": "AREA",
+      "location": [
+        -20,
+        28,
+        16
+      ],
+      "energy": 400,
+      "size": 8,
+      "look_at": [
+        0,
+        20,
+        12
+      ]
+    },
+    {
+      "name": "gem-glints-e",
+      "type": "AREA",
+      "location": [
+        20,
+        28,
+        16
+      ],
+      "energy": 400,
+      "size": 8,
+      "look_at": [
+        0,
+        20,
+        12
+      ]
+    },
+    {
+      "name": "rim",
+      "type": "SPOT",
+      "location": [
+        0,
+        5,
+        26
+      ],
+      "energy": 2000,
+      "size": 1,
+      "look_at": [
+        0,
+        36,
+        15
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      0.0,
+      13.5,
+      15.5
+    ],
+    "look_at": [
+      0.0,
+      24.0,
+      13.2
+    ],
+    "lens_mm": 31
+  },
+  "world": {
+    "color": [
+      0.063,
+      0.047,
+      0.031
+    ],
+    "strength": 0.12
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s_heartstone_hall.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s_heartstone_hall.blend",
+    "glb": "s_heartstone_hall.glb",
+    "include_floor": false
+  }
+}

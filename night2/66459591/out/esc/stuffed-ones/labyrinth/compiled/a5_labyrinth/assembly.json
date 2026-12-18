@@ -1,0 +1,215 @@
+{
+  "assets": [
+    {
+      "name": "map",
+      "glb": "models/paper-map.glb",
+      "target_height_m": 0.01,
+      "location": [
+        0.3,
+        -21.3,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "crib-vault",
+      "glb": "models/broken-crib.glb",
+      "target_height_m": 1.0,
+      "location": [
+        21.45,
+        -6.0,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        90
+      ],
+      "ground": true
+    },
+    {
+      "name": "crib-room-1",
+      "glb": "models/broken-crib.glb",
+      "target_height_m": 1.0,
+      "location": [
+        -17.5,
+        12.0,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        35
+      ],
+      "ground": true
+    },
+    {
+      "name": "crib-room-2",
+      "glb": "models/broken-crib.glb",
+      "target_height_m": 1.0,
+      "location": [
+        11.5,
+        -11.0,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -20
+      ],
+      "ground": true
+    },
+    {
+      "name": "rug-room-1",
+      "glb": "models/rag-rug.glb",
+      "target_height_m": 0.02,
+      "location": [
+        -17.0,
+        10.5,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "rug-room-2",
+      "glb": "models/rag-rug.glb",
+      "target_height_m": 0.02,
+      "location": [
+        5.5,
+        11.0,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        90
+      ],
+      "ground": true
+    },
+    {
+      "name": "rug-centre",
+      "glb": "models/rag-rug.glb",
+      "target_height_m": 0.02,
+      "location": [
+        0,
+        0,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "ring1-glow",
+      "type": "AREA",
+      "location": [
+        0,
+        -21.45,
+        2.5
+      ],
+      "energy": 60,
+      "size": 1.0,
+      "look_at": [
+        0,
+        -21.45,
+        0
+      ]
+    },
+    {
+      "name": "ring1-rooms",
+      "type": "POINT",
+      "location": [
+        -17.5,
+        11.0,
+        2.2
+      ],
+      "energy": 120,
+      "size": 1.0
+    },
+    {
+      "name": "ring2-rooms",
+      "type": "POINT",
+      "location": [
+        11.0,
+        -11.0,
+        2.2
+      ],
+      "energy": 140,
+      "size": 1.0
+    },
+    {
+      "name": "ring3-rooms",
+      "type": "POINT",
+      "location": [
+        6.0,
+        6.0,
+        2.2
+      ],
+      "energy": 150,
+      "size": 1.0
+    },
+    {
+      "name": "centre",
+      "type": "POINT",
+      "location": [
+        0,
+        0,
+        2.2
+      ],
+      "energy": 180,
+      "size": 1.0
+    }
+  ],
+  "camera": {
+    "location": [
+      0,
+      -21.4,
+      1.65
+    ],
+    "look_at": [
+      0,
+      -10,
+      1.2
+    ],
+    "lens_mm": 24
+  },
+  "world": {
+    "color": [
+      0.4,
+      0.3,
+      0.22
+    ],
+    "strength": 0.3
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "a5_labyrinth.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "a5_labyrinth.blend",
+    "glb": "a5_labyrinth.glb",
+    "include_floor": false
+  }
+}

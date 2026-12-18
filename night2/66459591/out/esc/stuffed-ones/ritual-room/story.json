@@ -1,0 +1,108 @@
+{
+ "scene": "stuffed-ones/ritual-room",
+ "beats": 5,
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_low",
+  "RF_Cam_Story_05_silhouette",
+  "RF_Cam_Story_06_high",
+  "RF_Cam_Story_07_insert"
+ ],
+ "camera_checks": {},
+ "leave": [
+  {
+   "id": "open-page",
+   "make": "note",
+   "how": "seated on prop:book (slid attempt 2)",
+   "sunk_mm": 0.0,
+   "gap_mm": 1.9
+  },
+  {
+   "id": "wall-stitch",
+   "make": "decal",
+   "how": "on RF_ritual_room_WallCore_wall-000 (9 of 9 points within 6 mm, 0.0 mm relief cleared)"
+  },
+  {
+   "id": "wall-stitch-2",
+   "make": "decal",
+   "how": "on RF_ritual_room_Solid_wall-120 (6 of 9 points within 6 mm, 4.2 mm relief cleared)"
+  },
+  {
+   "id": "wax-1",
+   "make": "candle",
+   "how": "seated on prop:altar (slid attempt 2)",
+   "sunk_mm": 0.0,
+   "gap_mm": 5.9
+  },
+  {
+   "id": "wax-2",
+   "make": "candle",
+   "how": "seated on prop:altar (slid no)",
+   "sunk_mm": 0.0,
+   "gap_mm": 4.3
+  }
+ ],
+ "fixed": [],
+ "models": [
+  {
+   "obj": "RF_ritual_room_PropFit_altar",
+   "sunk_mm": 0.0,
+   "gap_mm": 0.0,
+   "crosses": [],
+   "fixed": null,
+   "size_m": 1.53
+  },
+  {
+   "obj": "RF_ritual_room_PropFit_book",
+   "sunk_mm": 0.0,
+   "gap_mm": 0.0,
+   "crosses": [],
+   "fixed": null,
+   "size_m": 0.26
+  },
+  {
+   "obj": "RF_ritual_room_PropFit_lectern",
+   "sunk_mm": 0.0,
+   "gap_mm": 0.0,
+   "crosses": [
+    "RF_ritual_room_Prop_page_book-page",
+    "RF_ritual_room_Prop_book_hand-sewn-book"
+   ],
+   "fixed": null,
+   "size_m": 1.2
+  },
+  {
+   "obj": "RF_ritual_room_PropFit_page",
+   "sunk_mm": 0.0,
+   "gap_mm": 0.0,
+   "crosses": [
+    "RF_ritual_room_Prop_book_hand-sewn-book"
+   ],
+   "fixed": null,
+   "size_m": 0.32
+  }
+ ],
+ "bad": [
+  {
+   "obj": "RF_ritual_room_PropFit_page",
+   "sunk_mm": 0.0,
+   "gap_mm": 0.0,
+   "crosses": [
+    "RF_ritual_room_Prop_book_hand-sewn-book"
+   ],
+   "fixed": null,
+   "size_m": 0.32
+  },
+  {
+   "obj": "wax-1",
+   "sunk_mm": 0.0,
+   "gap_mm": 5.9,
+   "crosses": [],
+   "fixed": null,
+   "story": true
+  }
+ ],
+ "notes": []
+}

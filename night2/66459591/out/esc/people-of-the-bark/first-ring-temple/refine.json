@@ -1,0 +1,309 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "people-of-the-bark",
+ "scene": "people-of-the-bark/first-ring-temple",
+ "tag": "first_ring_temple",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/people-of-the-bark/first-ring-temple/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-17 22:58:20",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 25.9,
+  "measure_after": 0.1,
+  "pack": 0.0,
+  "save": 0.2,
+  "total": 26.2
+ },
+ "tris_before": {
+  "objects": 21,
+  "tris": 364,
+  "tris_with_instances": 364
+ },
+ "script": "/workspace/job/refine/esc/people_of_the_bark/refine_people_of_the_bark.py",
+ "refine": {
+  "fits": {
+   "altar": {
+    "model_dims_m": [
+     0.008,
+     0.008,
+     0.004
+    ],
+    "box_m": [
+     8.0,
+     5.0,
+     4.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 872.6601,
+    "worst_side_ratio": 1.4
+   },
+   "roll": {
+    "model_dims_m": [
+     0.008,
+     0.007,
+     0.008
+    ],
+    "box_m": [
+     8.0,
+     3.0,
+     6.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 670.8337,
+    "worst_side_ratio": 1.67
+   },
+   "drum": {
+    "model_dims_m": [
+     0.004,
+     0.004,
+     0.005
+    ],
+    "box_m": [
+     4.0,
+     4.0,
+     4.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 827.3023,
+    "worst_side_ratio": 1.21
+   },
+   "lamp-east": {
+    "model_dims_m": [
+     0.004,
+     0.003,
+     0.008
+    ],
+    "box_m": [
+     2.0,
+     2.0,
+     8.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1000.0,
+    "worst_side_ratio": 1.8
+   },
+   "lamp-west": {
+    "model_dims_m": [
+     0.004,
+     0.003,
+     0.008
+    ],
+    "box_m": [
+     2.0,
+     2.0,
+     8.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1000.0,
+    "worst_side_ratio": 1.8
+   }
+  },
+  "changed": [
+   "wall-west -> bevelled solid, wood",
+   "wall-east -> bevelled solid, wood",
+   "wall-front-west -> bevelled solid, giantbark",
+   "wall-front-lintel -> bevelled solid, giantbark",
+   "wall-front-sill -> bevelled solid, giantbark",
+   "wall-front-east -> bevelled solid, giantbark",
+   "wall-back -> bevelled solid, wood",
+   "floor -> floor as a dressed solid, giantbark",
+   "ceiling -> ceiling body, wood",
+   "saying-wall -> bevelled solid, splinter",
+   "side-door -> bevelled solid, giantbark",
+   "step-1 -> bevelled solid, giantbark",
+   "step-2 -> bevelled solid, giantbark",
+   "step-3 -> bevelled solid, giantbark",
+   "niche-west -> bevelled solid, glow",
+   "niche-east -> bevelled solid, glow",
+   "10 shell solids roughened as giantbark/lichen/snow/splinter/void (31138 points)",
+   "prop altar -> model temple-altar",
+   "prop roll -> model roll-of-the-bark",
+   "prop drum -> model chant-drum",
+   "prop lamp-east -> model lichen-lantern",
+   "prop lamp-west -> model lichen-lantern",
+   "bark crumbs and fallen chips on every ledge",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     4.8,
+     -40.5,
+     6.6
+    ],
+    "look_at": [
+     0.0,
+     -0.1,
+     2.6
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "c2_temple",
+    "why": "the whole face from the open air, raking"
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -6.0,
+     -12.0,
+     5.2
+    ],
+    "look_at": [
+     0.0,
+     4.0,
+     2.2
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "c2_temple",
+    "why": "close on the face: close on 'altar' (1 interactions)"
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -7.0,
+     -7.5,
+     2.6
+    ],
+    "look_at": [
+     1.1,
+     -2.5,
+     1.0
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "c2_temple",
+    "why": "along 'floor' at a person's eye (3 props on it)"
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     -10.0,
+     -28.5,
+     -1.4
+    ],
+    "look_at": [
+     0.0,
+     -0.1,
+     2.6
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "c2_temple",
+    "why": "the busiest group (5 props), from below"
+   }
+  ],
+  "lights": [
+   {
+    "scene": "c2_temple",
+    "key": "doorway",
+    "type": "AREA",
+    "energy": 20000.0,
+    "world_strength": 0.3,
+    "lights": 3,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "built at x1000 (a millimetre set): planned in the metres it was built at, every length of the build file x1000",
+   "prop 'altar' moved +0.064 m to stand on what is under it",
+   "prop 'roll' moved +0.068 m to stand on what is under it",
+   "prop 'drum' moved +0.080 m to stand on what is under it",
+   "exposure: every scene +0.5 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)"
+  ]
+ },
+ "added_objects": 49,
+ "cameras": {
+  "kept": [
+   "c2_temple"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 28,
+  "tris": 801804,
+  "tris_with_instances": 877244
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 29611173,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "people-of-the-bark/chant-drum",
+   "section": "esc_comfy",
+   "file": "chant-drum.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "people-of-the-bark/lichen-lantern",
+   "section": "esc_comfy",
+   "file": "lichen-lantern.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "people-of-the-bark/roll-of-the-bark",
+   "section": "esc_comfy",
+   "file": "roll-of-the-bark.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "people-of-the-bark/temple-altar",
+   "section": "esc_comfy",
+   "file": "temple-altar.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 28 objects, 364 triangles, 1 cameras",
+  "0s esc people-of-the-bark/first-ring-temple: interior, 16 pieces, 5 props, 1 scenes, tier 3",
+  "20s prop RF_first_ring_temple_Prop_altar: 1 objects from temple-altar.glb",
+  "21s prop RF_first_ring_temple_Prop_roll: 1 objects from roll-of-the-bark.glb",
+  "22s prop RF_first_ring_temple_Prop_drum: 1 objects from chant-drum.glb",
+  "23s prop RF_first_ring_temple_Prop_lamp-east: 1 objects from lichen-lantern.glb",
+  "23s props: 5 swapped, 0 without a usable model",
+  "26s saved refined.blend: 364 -> 801804 triangles, 49 objects added"
+ ]
+}

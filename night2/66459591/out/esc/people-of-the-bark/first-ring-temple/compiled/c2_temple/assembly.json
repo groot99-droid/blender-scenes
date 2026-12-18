@@ -1,0 +1,161 @@
+{
+  "assets": [
+    {
+      "name": "altar",
+      "glb": "models/temple-altar.glb",
+      "target_height_m": 0.004,
+      "location": [
+        0,
+        0.004,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "roll",
+      "glb": "models/roll-of-the-bark.glb",
+      "target_height_m": 0.006,
+      "location": [
+        0.0045,
+        -0.0005,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -15
+      ],
+      "ground": true
+    },
+    {
+      "name": "lamp-west",
+      "glb": "models/lichen-lantern.glb",
+      "target_height_m": 0.008,
+      "location": [
+        -0.0068,
+        -0.004,
+        0.0065
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": false
+    },
+    {
+      "name": "lamp-east",
+      "glb": "models/lichen-lantern.glb",
+      "target_height_m": 0.008,
+      "location": [
+        0.0068,
+        0.004,
+        0.0065
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": false
+    },
+    {
+      "name": "drum",
+      "glb": "models/chant-drum.glb",
+      "target_height_m": 0.004,
+      "location": [
+        -0.0045,
+        -0.004,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "lamp-west",
+      "type": "POINT",
+      "location": [
+        -0.0062,
+        -0.004,
+        0.007
+      ],
+      "energy": 0.01,
+      "size": 0.001
+    },
+    {
+      "name": "lamp-east",
+      "type": "POINT",
+      "location": [
+        0.0062,
+        0.004,
+        0.007
+      ],
+      "energy": 0.01,
+      "size": 0.001
+    },
+    {
+      "name": "doorway",
+      "type": "AREA",
+      "location": [
+        0,
+        -0.012,
+        0.006
+      ],
+      "energy": 0.02,
+      "size": 0.008,
+      "look_at": [
+        0,
+        0.006,
+        0.004
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      0,
+      -0.014,
+      0.0098
+    ],
+    "look_at": [
+      0,
+      0.003,
+      0.0035
+    ],
+    "lens_mm": 24
+  },
+  "world": {
+    "color": [
+      0.25,
+      0.15,
+      0.08
+    ],
+    "strength": 0.3
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "c2_temple.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "c2_temple.blend",
+    "glb": "c2_temple.glb",
+    "include_floor": false
+  }
+}

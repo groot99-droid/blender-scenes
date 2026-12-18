@@ -1,0 +1,91 @@
+{
+  "assets": [
+    {
+      "name": "camera",
+      "glb": "models/film-camera.glb",
+      "target_height_m": 0.09,
+      "location": [
+        2.5,
+        112,
+        0.9
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        30
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "midday-sun",
+      "type": "SUN",
+      "location": [
+        10,
+        40,
+        60
+      ],
+      "energy": 4.5,
+      "size": 1,
+      "look_at": [
+        0,
+        100,
+        0
+      ]
+    },
+    {
+      "name": "canopy-green",
+      "type": "AREA",
+      "location": [
+        0,
+        115,
+        12
+      ],
+      "energy": 600,
+      "size": 12.0,
+      "look_at": [
+        0,
+        115,
+        0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      -1.0,
+      -180,
+      1.65
+    ],
+    "look_at": [
+      -1.0,
+      -130,
+      1.2
+    ],
+    "lens_mm": 24
+  },
+  "world": {
+    "color": [
+      0.6,
+      0.75,
+      0.55
+    ],
+    "strength": 0.6
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "a3_trail_creek.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "a3_trail_creek.blend",
+    "glb": "a3_trail_creek.glb",
+    "include_floor": false
+  }
+}

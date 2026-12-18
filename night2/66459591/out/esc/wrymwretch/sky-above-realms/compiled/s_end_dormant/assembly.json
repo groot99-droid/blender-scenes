@@ -1,0 +1,91 @@
+{
+  "assets": [
+    {
+      "name": "platform-drift",
+      "glb": "models/memory-platform.glb",
+      "target_height_m": 4.0,
+      "location": [
+        70,
+        40,
+        150
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        20
+      ],
+      "ground": false
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "daylight",
+      "type": "SUN",
+      "location": [
+        0,
+        -100,
+        190
+      ],
+      "energy": 3.5,
+      "size": 1,
+      "rotation_deg": [
+        50,
+        0,
+        15
+      ]
+    },
+    {
+      "name": "rim",
+      "type": "SUN",
+      "location": [
+        0,
+        200,
+        150
+      ],
+      "energy": 0.5,
+      "size": 1,
+      "rotation_deg": [
+        -55,
+        0,
+        180
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      0,
+      -170,
+      140
+    ],
+    "look_at": [
+      0,
+      40,
+      0
+    ],
+    "lens_mm": 24
+  },
+  "world": {
+    "color": [
+      0.604,
+      0.69,
+      0.8
+    ],
+    "strength": 0.9
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s_end_dormant.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s_end_dormant.blend",
+    "glb": "s_end_dormant.glb",
+    "include_floor": false
+  }
+}

@@ -1,0 +1,97 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "hotel",
+ "scene": "lobby",
+ "tag": "lobby",
+ "tier": 0,
+ "built": "/workspace/job/out/lot/lobby/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-17 18:14:24",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 0.5,
+  "measure_after": 0.0,
+  "pack": 0.0,
+  "save": 0.2,
+  "total": 0.8
+ },
+ "tris_before": {
+  "objects": 271,
+  "tris": 94516,
+  "tris_with_instances": 94516
+ },
+ "script": "/workspace/job/refine/lot/hotel/refine_hotel.py",
+ "refine": {
+  "changed": [
+   "surface life spliced into 23 of the scene's 27 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "1576 grains of grit and fluff along the foot of the walls, bunched in the corners",
+   "arrises rounded on 186 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 82 left: scaled, smooth or soft things)"
+  ],
+  "kept": [
+   "skirting: the scene has its own",
+   "cornice: the scene has its own",
+   "door casings: the scene has its own",
+   "thresholds: the scene has its own",
+   "63 lights of the scene (its own light set, as saved)",
+   "contract sweep: every added piece is dressing by check_layout's own rules (inside a collider + 5 cm, above head height, or under 0.2 m)",
+   "62 colliders, every layout empty (Link_, Arrive_, Marker_, Spot_, DoorLeaf_), the Art, Doors, Layout and Export collections: unmoved"
+  ],
+  "cameras": [
+   "RF_Cam_Wide",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Detail"
+  ],
+  "lights": [
+   {
+    "name": "Lamp_30",
+    "kind": "POINT",
+    "role": "key (the scene's own)",
+    "watts": 1400.0
+   }
+  ],
+  "notes": [
+   "scene read: 268 Art meshes, 27 materials, 62 colliders from COL_ objects (10 wall, 2 floor, 1 ceiling, 12 step, 37 furniture boxes), 17 layout points, 63 lights that render, 0 cameras",
+   "the scene had no active camera: RF_Cam_Wide was made active so a render has one",
+   "no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)",
+   "left out: carpet wear along the walked paths (needs the layout's corridors, not in the file), cloth, new furniture, plants; skirting returns at outside corners are butt-ended"
+  ]
+ },
+ "added_objects": 304,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 571,
+  "tris": 231540,
+  "tris_with_instances": 231540
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 7588491,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 446 objects, 94516 triangles, 0 cameras",
+  "0s note: scene read: 268 Art meshes, 27 materials, 62 colliders from COL_ objects (10 wall, 2 floor, 1 ceiling, 12 step, 37 furniture boxes), 17 layout points, 63 lights that render, 0 cameras",
+  "0s changed: surface life spliced into 23 of the scene's 27 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "0s changed: 1576 grains of grit and fluff along the foot of the walls, bunched in the corners",
+  "0s note: the scene had no active camera: RF_Cam_Wide was made active so a render has one",
+  "0s changed: arrises rounded on 186 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 82 left: scaled, smooth or soft things)",
+  "1s note: no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)",
+  "1s note: left out: carpet wear along the walked paths (needs the layout's corridors, not in the file), cloth, new furniture, plants; skirting returns at outside corners are butt-ended",
+  "1s saved refined.blend: 94516 -> 231540 triangles, 304 objects added"
+ ]
+}

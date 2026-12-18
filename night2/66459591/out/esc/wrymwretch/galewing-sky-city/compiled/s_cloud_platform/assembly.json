@@ -1,0 +1,107 @@
+{
+  "assets": [
+    {
+      "name": "crystal-platform",
+      "glb": "models/memory-crystal.glb",
+      "target_height_m": 1.3,
+      "location": [
+        28,
+        4,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "starlight",
+      "type": "SUN",
+      "location": [
+        21,
+        40,
+        30
+      ],
+      "energy": 0.6,
+      "size": 1,
+      "rotation_deg": [
+        -50,
+        0,
+        180
+      ]
+    },
+    {
+      "name": "storm-glow",
+      "type": "AREA",
+      "location": [
+        21,
+        0,
+        14
+      ],
+      "energy": 2500,
+      "size": 10,
+      "look_at": [
+        21,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "rim",
+      "type": "SUN",
+      "location": [
+        -30,
+        0,
+        20
+      ],
+      "energy": 0.4,
+      "size": 1,
+      "rotation_deg": [
+        -60,
+        0,
+        -90
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      30.1,
+      -9.1,
+      8
+    ],
+    "look_at": [
+      21,
+      0,
+      1.0
+    ],
+    "lens_mm": 32
+  },
+  "world": {
+    "color": [
+      0.047,
+      0.071,
+      0.125
+    ],
+    "strength": 0.12
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s_cloud_platform.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s_cloud_platform.blend",
+    "glb": "s_cloud_platform.glb",
+    "include_floor": false
+  }
+}

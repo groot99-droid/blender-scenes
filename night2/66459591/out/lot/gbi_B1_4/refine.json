@@ -1,0 +1,231 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "going_back_in",
+ "scene": "gbi_B1_4",
+ "tag": "gbi_B1_4",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/gbi_B1_4/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 12:16:49",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 10.0,
+  "measure_after": 0.0,
+  "pack": 0.0,
+  "save": 0.0,
+  "total": 10.1
+ },
+ "tris_before": {
+  "objects": 34,
+  "tris": 8376,
+  "tris_with_instances": 8376
+ },
+ "script": "/workspace/job/refine/lot/going_back_in/refine_going_back_in.py",
+ "refine": {
+  "changed": [
+   "1 sign atlas(es) re-lettered in real typefaces, same layout and boards (sign_exit): 1 texture slots swapped",
+   "4 ceiling tiles lying where they fell (some broken), 3 dark gaps in the ceiling above them with cables hanging out",
+   "1 door-trim pieces at about 1 openings (casings with back-bands, jamb linings, metal thresholds)",
+   "ceiling services: 70 sprinkler heads, 23 smoke detectors, 12 air diffusers",
+   "surface life spliced into 4 of the scene's 9 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "arrises rounded on 7 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 3 left: scaled, smooth or soft things)",
+   "10 leaflets and sheets of paper against the foot of the walls",
+   "422 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets), drifted against the walls",
+   "1 faceted round objects of the scene (lamp bases, vases, bowls) shaded smooth",
+   "film light: 58 glowing faces of the dead fittings switched to a dead grey diffuser, so the dark bays read as dark",
+   "film light: 58 of the scene's 155 lamps dead and the rest 1.20 x, so the room falls into pools of light and shadow; the world's fill cut to 30%",
+   "story prop lnf (poster) on Skin_M_D_wall_B1: The Lost and Found notice: gear back free, not ammo, consumables or perks. [0.0 mm into anything, 1 tries]",
+   "story prop ammo (lib) on Skin_M_D_floor_B1: A pack of three rounds for the Error Deletion Ray (the game's own ammo pack model). [0.0 mm into anything, 1 tries]",
+   "story prop fuse (fuse) on Skin_M_D_floor_B1: A cartridge fuse to carry to the fuse box (the floor's three-fuse puzzle). [0.0 mm into anything, 1 tries]",
+   "story prop trace (drag) on Skin_M_D_floor_B1: What Sinew of the Abyss leaves where it waits. (invented) [0.0 mm into anything, 1 tries]",
+   "story round: 4 lore props, 0 devices, 8 story cameras (13 RF_Cam_* in all) from 8 beats of going_back_in/story/gbi_B1_4.json"
+  ],
+  "kept": [
+   "camera 1_arrival",
+   "camera 2_wide",
+   "camera 3_detail",
+   "camera 4_night",
+   "camera plan",
+   "155 lights of the scene (its own light set, as saved)",
+   "39 colliders, every layout empty (Link_, Arrive_, Marker_, Spot_, DoorLeaf_), the Hazard_ parts, the Kit stand-ins, the Art, Doors, Layout and Export collections and both light sets: unmoved"
+  ],
+  "cameras": [
+   "RF_Cam_Wide",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Detail",
+   "RF_Cam_Close_Tile"
+  ],
+  "lights": [
+   {
+    "name": "LD_panel_0_0",
+    "kind": "AREA",
+    "role": "key (the scene's own)",
+    "watts": 50.0
+   }
+  ],
+  "notes": [
+   "scene read: 10 Art meshes, 9 materials, 39 colliders from COL_ objects (12 wall, 2 floor, 2 ceiling, 0 step, 23 furniture boxes), 23 layout points, 155 lights that render, 5 cameras",
+   "story devices found: sign/exit:Exit_Signs, control/lever:kit_to_overworld_decor_Leaf_entry_Lever, control/lever:kit_to_overworld_decor_Leaf_exit_Lever, sign/exit:Exit_Signs",
+   "story prop haz (poster) left out: no surface near Hazard_tide_1 took it without touching something",
+   "story prop missing (chalk) left out: no surface near Spot_object_1 took it without touching something",
+   "story beat hazsign: its focus @prop:haz is not in the file (a prop left out?)",
+   "story beat arrive (entrance) has no shot: entrance: the subject is not in the arrival frame x90, subject blocked x12, closed frame x3; reveal: outside the set x33, against or inside geometry x11, no near shape at the frame's side x8",
+   "check: tools/blender/check_layout.py must be run with --floor <the chamber's storey height> (B1 -3, L1 0, L2 3.2, L3 6.4, L4 9.6); refine/lot/rf_check.py does not pass it yet",
+   "no Poly Haven asset was added by this script",
+   "left out: stains and water on the floor, overturned furniture (it would need a collider), the night set's look"
+  ],
+  "checks": {
+   "story_props": {
+    "lnf": {
+     "label": "lnf",
+     "surface": "Skin_M_D_wall_B1",
+     "z": -1.5,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    },
+    "haz": "not placed",
+    "ammo": {
+     "label": "ammo",
+     "surface": "Skin_M_D_floor_B1",
+     "z": -3.0,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    },
+    "missing": "not placed",
+    "fuse": {
+     "label": "fuse",
+     "surface": "Skin_M_D_floor_B1",
+     "z": -3.0,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    },
+    "trace": {
+     "label": "trace",
+     "surface": "Skin_M_D_floor_B1",
+     "z": -3.0,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    }
+   },
+   "story": {
+    "beats": 8,
+    "props": 4,
+    "cameras": [
+     "RF_Cam_Story_01_low",
+     "RF_Cam_Story_02_insert",
+     "RF_Cam_Story_03_insert",
+     "RF_Cam_Story_04_insert",
+     "RF_Cam_Story_05_high",
+     "RF_Cam_Story_06_insert",
+     "RF_Cam_Story_07_high",
+     "RF_Cam_Story_08_leading"
+    ],
+    "rf_cameras": 13,
+    "hazards": []
+   }
+  }
+ },
+ "added_objects": 457,
+ "cameras": {
+  "kept": [
+   "1_arrival",
+   "2_wide",
+   "3_detail",
+   "4_night",
+   "plan"
+  ],
+  "added": [
+   "RF_Cam_Close_Tile",
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_high",
+   "RF_Cam_Story_08_leading",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 475,
+  "tris": 162428,
+  "tris_with_instances": 164348
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 4818805,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "lot_item/ammo_pack",
+   "section": "library",
+   "file": "ammo_pack.glb",
+   "source": "https://github.com/mikedh/trimesh",
+   "licence": "owner's own (Look Over There game item)",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 346 objects, 8376 triangles, 5 cameras",
+  "0s changed: 1 sign atlas(es) re-lettered in real typefaces, same layout and boards (sign_exit): 1 texture slots swapped",
+  "0s note: scene read: 10 Art meshes, 9 materials, 39 colliders from COL_ objects (12 wall, 2 floor, 2 ceiling, 0 step, 23 furniture boxes), 23 layout points, 155 lights that render, 5 cameras",
+  "1s changed: 4 ceiling tiles lying where they fell (some broken), 3 dark gaps in the ceiling above them with cables hanging out",
+  "1s changed: 1 door-trim pieces at about 1 openings (casings with back-bands, jamb linings, metal thresholds)",
+  "3s changed: ceiling services: 70 sprinkler heads, 23 smoke detectors, 12 air diffusers",
+  "3s changed: surface life spliced into 4 of the scene's 9 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "3s changed: arrises rounded on 7 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 3 left: scaled, smooth or soft things)",
+  "3s changed: 10 leaflets and sheets of paper against the foot of the walls",
+  "3s changed: 422 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets), drifted against the walls",
+  "3s changed: 1 faceted round objects of the scene (lamp bases, vases, bowls) shaded smooth",
+  "3s changed: film light: 58 glowing faces of the dead fittings switched to a dead grey diffuser, so the dark bays read as dark",
+  "3s changed: film light: 58 of the scene's 155 lamps dead and the rest 1.20 x, so the room falls into pools of light and shadow; the world's fill cut to 30%",
+  "4s interface: found 4 devices: sign/exit, control/lever, control/lever, sign/exit",
+  "4s note: story devices found: sign/exit:Exit_Signs, control/lever:kit_to_overworld_decor_Leaf_entry_Lever, control/lever:kit_to_overworld_decor_Leaf_exit_Lever, sign/exit:Exit_Signs",
+  "4s changed: story prop lnf (poster) on Skin_M_D_wall_B1: The Lost and Found notice: gear back free, not ammo, consumables or perks. [0.0 mm into anything, 1 tries]",
+  "4s note: story prop haz (poster) left out: no surface near Hazard_tide_1 took it without touching something",
+  "4s prop RF_gbi_B1_4_Story_ammo_Root: 1 objects from ammo_pack.glb",
+  "4s changed: story prop ammo (lib) on Skin_M_D_floor_B1: A pack of three rounds for the Error Deletion Ray (the game's own ammo pack model). [0.0 mm into anything, 1 tries]",
+  "4s note: story prop missing (chalk) left out: no surface near Spot_object_1 took it without touching something",
+  "4s changed: story prop fuse (fuse) on Skin_M_D_floor_B1: A cartridge fuse to carry to the fuse box (the floor's three-fuse puzzle). [0.0 mm into anything, 1 tries]",
+  "5s changed: story prop trace (drag) on Skin_M_D_floor_B1: What Sinew of the Abyss leaves where it waits. (invented) [0.0 mm into anything, 1 tries]",
+  "5s note: story beat hazsign: its focus @prop:haz is not in the file (a prop left out?)",
+  "5s story: camera try hazard/reveal: 120 candidates, none, 0.3s",
+  "5s story: camera try hazard/high: 64 candidates, none, 0.0s",
+  "6s story: camera try hazard/low: 192 candidates, placed, 0.4s",
+  "6s story: camera try locker/insert: 105 candidates, placed, 0.6s",
+  "7s story: camera try puzzle/insert: 105 candidates, placed, 0.4s",
+  "7s story: camera try monster/insert: 105 candidates, placed, 0.4s",
+  "7s story: camera try way/reveal: 120 candidates, none, 0.2s",
+  "7s story: camera try way/high: 64 candidates, none, 0.0s",
+  "8s story: camera try way/low: 192 candidates, none, 0.3s",
+  "8s story: camera try way/reveal: 120 candidates, none, 0.2s",
+  "8s story: camera try way/high: 64 candidates, placed, 0.2s",
+  "9s story: camera try loot/insert: 105 candidates, placed, 0.5s",
+  "9s story: camera try arrive/entrance: 105 candidates, none, 0.2s",
+  "9s story: camera try arrive/reveal: 120 candidates, none, 0.4s",
+  "9s note: story beat arrive (entrance) has no shot: entrance: the subject is not in the arrival frame x90, subject blocked x12, closed frame x3; reveal: outside the set x33, against or inside geometry x11, no near shape at the frame's side x8",
+  "10s story: camera try monster/high: 64 candidates, placed, 0.4s",
+  "10s story: camera try way/leading: 2 candidates, placed, 0.1s",
+  "10s story: cameras: 8 story shots placed (budget 9, 5 kept)",
+  "10s changed: story round: 4 lore props, 0 devices, 8 story cameras (13 RF_Cam_* in all) from 8 beats of going_back_in/story/gbi_B1_4.json",
+  "10s note: check: tools/blender/check_layout.py must be run with --floor <the chamber's storey height> (B1 -3, L1 0, L2 3.2, L3 6.4, L4 9.6); refine/lot/rf_check.py does not pass it yet",
+  "10s note: no Poly Haven asset was added by this script",
+  "10s note: left out: stains and water on the floor, overturned furniture (it would need a collider), the night set's look",
+  "10s saved refined.blend: 8376 -> 162428 triangles, 457 objects added"
+ ]
+}

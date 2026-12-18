@@ -1,0 +1,343 @@
+{
+  "game": "wrymwretch",
+  "location": "rim-of-wrymreach",
+  "scene": "s_rim",
+  "materials": {
+    "bone": {
+      "color": [
+        0.902,
+        0.863,
+        0.769
+      ],
+      "roughness": 0.75
+    },
+    "bone-dark": {
+      "color": [
+        0.496,
+        0.475,
+        0.423
+      ],
+      "roughness": 0.85
+    },
+    "silver": {
+      "color": [
+        0.541,
+        0.557,
+        0.549
+      ],
+      "roughness": 0.45,
+      "metallic": 0.8
+    },
+    "void": {
+      "color": [
+        0.051,
+        0.055,
+        0.078
+      ],
+      "roughness": 1.0
+    },
+    "plateau": {
+      "color": [
+        0.722,
+        0.675,
+        0.565
+      ],
+      "roughness": 0.95
+    },
+    "moss-silver": {
+      "color": [
+        0.541,
+        0.557,
+        0.549
+      ],
+      "roughness": 0.6,
+      "metallic": 0.6
+    },
+    "cliff": {
+      "color": [
+        0.29,
+        0.275,
+        0.251
+      ],
+      "roughness": 0.95
+    },
+    "fire-pit": {
+      "color": [
+        0.353,
+        0.337,
+        0.314
+      ],
+      "roughness": 0.9
+    },
+    "vortex": {
+      "color": [
+        0.541,
+        0.376,
+        0.784
+      ],
+      "roughness": 0.3,
+      "emission": 2.5
+    },
+    "ghost-fire": {
+      "color": [
+        0.8,
+        0.847,
+        0.918
+      ],
+      "roughness": 0.3,
+      "emission": 2.0
+    },
+    "abyss": {
+      "color": [
+        0.051,
+        0.055,
+        0.078
+      ],
+      "roughness": 1.0
+    }
+  },
+  "pieces": [
+    {
+      "id": "plateau",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        120,
+        60,
+        0.6
+      ],
+      "location": [
+        0,
+        -10,
+        -0.3
+      ],
+      "material": "plateau"
+    },
+    {
+      "id": "camp-ground",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        34,
+        34,
+        0.05
+      ],
+      "location": [
+        0,
+        -12,
+        0.03
+      ],
+      "material": "bone-dark"
+    },
+    {
+      "id": "ledge-west",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        30,
+        10,
+        3
+      ],
+      "location": [
+        -42,
+        16,
+        1.5
+      ],
+      "material": "cliff"
+    },
+    {
+      "id": "ledge-east",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        30,
+        10,
+        3
+      ],
+      "location": [
+        42,
+        16,
+        1.5
+      ],
+      "material": "cliff"
+    },
+    {
+      "id": "cliff-lip",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        120,
+        1,
+        0.6
+      ],
+      "location": [
+        0,
+        19.6,
+        0.3
+      ],
+      "material": "bone"
+    },
+    {
+      "id": "moss-filigree",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        60,
+        20,
+        0.05
+      ],
+      "location": [
+        -20,
+        -25,
+        0.03
+      ],
+      "material": "moss-silver",
+      "collide": false
+    },
+    {
+      "id": "far-cliff",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        120,
+        6,
+        20
+      ],
+      "location": [
+        0,
+        41,
+        2
+      ],
+      "material": "cliff"
+    },
+    {
+      "id": "ghost-fire-far",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        110,
+        0.5,
+        1.5
+      ],
+      "location": [
+        0,
+        38,
+        12.8
+      ],
+      "material": "ghost-fire",
+      "collide": false
+    },
+    {
+      "id": "abyss",
+      "shape": "box",
+      "role": "sky",
+      "size_m": [
+        120,
+        20,
+        4
+      ],
+      "location": [
+        0,
+        30,
+        -60
+      ],
+      "material": "abyss",
+      "collide": false
+    },
+    {
+      "id": "vortex",
+      "shape": "cone",
+      "role": "sky",
+      "size_m": [
+        80,
+        80,
+        60
+      ],
+      "location": [
+        0,
+        80,
+        -10
+      ],
+      "material": "vortex",
+      "rotation_deg": [
+        180,
+        0,
+        0
+      ],
+      "collide": false
+    },
+    {
+      "id": "fire-ring",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        3.6,
+        3.6,
+        0.4
+      ],
+      "location": [
+        0,
+        -12,
+        0.2
+      ],
+      "material": "fire-pit"
+    },
+    {
+      "id": "fossil-spine",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        40,
+        6,
+        6
+      ],
+      "location": [
+        -40,
+        14,
+        3
+      ],
+      "material": "bone",
+      "rotation_deg": [
+        0,
+        0,
+        -5
+      ]
+    }
+  ],
+  "light_colors": {
+    "astral-winds": [
+      0.502,
+      0.282,
+      0.753
+    ],
+    "moon-silver": [
+      0.8,
+      0.847,
+      0.918
+    ],
+    "sun-gold-rim": [
+      0.973,
+      0.784,
+      0.314
+    ]
+  },
+  "player_start": {
+    "location": [
+      0,
+      -30,
+      0.0
+    ],
+    "facing_deg": 0
+  },
+  "interactions": [
+    {
+      "prop": "great-crystal",
+      "verb": "Record"
+    },
+    {
+      "prop": "rib-1",
+      "verb": "Share the dream at the bones",
+      "leads_to": "s_rim_ambush"
+    }
+  ]
+}
