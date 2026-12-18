@@ -1,0 +1,174 @@
+{
+ "scene": "factory_floor",
+ "family": "store",
+ "title": "The factory floor at 330 Hallam Row",
+ "added": [
+  {
+   "id": "count",
+   "status": "added",
+   "objects": [
+    "RF_factory_floor_UI_Screen_01",
+    "RF_factory_floor_UI_Screen_01_Bezel",
+    "RF_factory_floor_UI_Screen_01_Display",
+    "RF_factory_floor_UI_Screen_01_Glass",
+    "RF_factory_floor_UI_Screen_01_LED"
+   ]
+  }
+ ],
+ "props": [
+  {
+   "id": "timesheet",
+   "type": "clipboard",
+   "status": "placed",
+   "objects": [
+    "RF_factory_floor_Story_timesheet"
+   ],
+   "mode": "floor",
+   "at": [
+    -5.951,
+    3.989,
+    -0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 3,
+   "what": "the shift's timesheet",
+   "seconds": 0.9
+  },
+  {
+   "id": "mug",
+   "type": "mug",
+   "status": "placed",
+   "objects": [
+    "RF_factory_floor_Story_mug"
+   ],
+   "mode": "on",
+   "at": [
+    -8.89,
+    -4.947,
+    0.144
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "a mug on the pallet",
+   "seconds": 0.5
+  },
+  {
+   "id": "gloves",
+   "type": "papers",
+   "status": "placed",
+   "objects": [
+    "RF_factory_floor_Story_gloves",
+    "RF_factory_floor_Story_gloves_00",
+    "RF_factory_floor_Story_gloves_01"
+   ],
+   "mode": "floor",
+   "at": [
+    3.564,
+    -2.464,
+    -0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a dropped job sheet",
+   "seconds": 0.9
+  }
+ ],
+ "devices": [
+  {
+   "kind": "sign",
+   "sub": "exit",
+   "obj": "Exit_SignFace",
+   "made": 0,
+   "center": [
+    0.0,
+    -6.93,
+    3.22
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "panel",
+   "obj": "Belt_Control",
+   "made": 8,
+   "center": [
+    -8.32,
+    2.44,
+    1.12
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "arrival",
+   "focus": [
+    "Bin_gears_Body",
+    "Bin_bolts_Body"
+   ],
+   "resolved": "['Bin_gears_Body']"
+  },
+  {
+   "id": "belt",
+   "focus": [
+    "Belt_Run",
+    "Belt_Rollers"
+   ],
+   "resolved": "['Belt_Run']"
+  },
+  {
+   "id": "bins",
+   "focus": [
+    "Bin_gears_Body",
+    "Bin_bolts_Body",
+    "Bin_springs_Body"
+   ],
+   "resolved": "['Bin_gears_Body']"
+  },
+  {
+   "id": "reject",
+   "focus": [
+    "decor_reject_skip",
+    "decor_reject_part_gears"
+   ],
+   "resolved": "['decor_reject_skip']"
+  },
+  {
+   "id": "control",
+   "focus": [
+    "@control:Belt|Control|Stop",
+    "Belt_Control"
+   ],
+   "resolved": "<Item control/panel Belt_Control 0.260x0.370>"
+  },
+  {
+   "id": "timesheet",
+   "focus": [
+    "@prop:timesheet"
+   ],
+   "resolved": "['RF_factory_floor_Story_timesheet']"
+  },
+  {
+   "id": "crane",
+   "focus": [
+    "Crane_Hook",
+    "Crane_Bridge"
+   ],
+   "resolved": "['Crane_Hook']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_leading",
+  "RF_Cam_Story_04_high",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_insert",
+  "RF_Cam_Story_07_insert",
+  "RF_Cam_Story_08_leading",
+  "RF_Cam_Story_09_silhouette",
+  "RF_Cam_Story_10_high"
+ ],
+ "seconds": 14.5
+}

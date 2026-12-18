@@ -1,0 +1,105 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "overworld",
+ "scene": "forest",
+ "tag": "forest",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/forest/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-17 22:11:40",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 73.1,
+  "measure_after": 0.1,
+  "pack": 0.0,
+  "save": 0.1,
+  "total": 73.4
+ },
+ "tris_before": {
+  "objects": 4714,
+  "tris": 13968617,
+  "tris_with_instances": 13968617
+ },
+ "script": "/workspace/job/refine/lot/overworld/refine_overworld.py",
+ "refine": {
+  "changed": [
+   "3 game helpers that rendered (zone and collider boxes, stand-ins) hidden: a film set shows none",
+   "ground cover within 45 m of the arrival point: 24599 short grass clumps (a sward) round the arrival and the group, 10863 grass tufts, 3186 of them at the feet of hedges, trunks and posts, 190 pebbles on the paths",
+   "260 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts",
+   "film light: the sun (RF_Forest_Light_Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%",
+   "surface life spliced into 7 of the scene's 8 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "arrises rounded on 1 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 1005 left: scaled, smooth or soft things)"
+  ],
+  "kept": [
+   "266 colliders, every layout empty (Link_, Arrive_, Marker_, Spot_, DoorLeaf_), the Play_ parts, the Art, Layout and Export collections: unmoved; the blob crowns are hidden from render only (RF_replaced), never deleted"
+  ],
+  "cameras": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Wide",
+   "RF_Cam_Group",
+   "RF_Cam_Detail"
+  ],
+  "lights": [
+   {
+    "name": "RF_Forest_Light_Sun",
+    "kind": "SUN",
+    "role": "key (film: low, warm, against the view)",
+    "watts": 4.5
+   }
+  ],
+  "notes": [
+   "scene read: 1006 Art meshes, 8 materials, 266 colliders from forest.json (code-first scene) (1 ground, 261 standing, 0 wall, 4 edge boxes), 1 layout points, 0 lights that render, 0 cameras",
+   "no Poly Haven asset was added by this script",
+   "left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops"
+  ],
+  "timings": {
+   "cameras": 0.1,
+   "ground cover": 71.7,
+   "hedge leaves": 0.0,
+   "signs": 0.0,
+   "litter": 0.6,
+   "film light": 0.0,
+   "surface life": 0.0,
+   "bevels": 0.0
+  }
+ },
+ "added_objects": 285,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 4981,
+  "tris": 14014315,
+  "tris_with_instances": 22018971
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 7140490,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 4721 objects, 13968617 triangles, 0 cameras",
+  "0s note: scene read: 1006 Art meshes, 8 materials, 266 colliders from forest.json (code-first scene) (1 ground, 261 standing, 0 wall, 4 edge boxes), 1 layout points, 0 lights that render, 0 cameras",
+  "1s changed: 3 game helpers that rendered (zone and collider boxes, stand-ins) hidden: a film set shows none",
+  "72s changed: ground cover within 45 m of the arrival point: 24599 short grass clumps (a sward) round the arrival and the group, 10863 grass tufts, 3186 of them at the feet of hedges, trunks and posts, 190 pebbles on the paths",
+  "73s changed: 260 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts",
+  "73s changed: film light: the sun (RF_Forest_Light_Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%",
+  "73s changed: surface life spliced into 7 of the scene's 8 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "73s changed: arrises rounded on 1 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 1005 left: scaled, smooth or soft things)",
+  "73s note: no Poly Haven asset was added by this script",
+  "73s note: left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops",
+  "73s saved refined.blend: 13968617 -> 14014315 triangles, 285 objects added"
+ ]
+}

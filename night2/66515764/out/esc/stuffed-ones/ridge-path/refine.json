@@ -1,0 +1,211 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "stuffed-ones",
+ "scene": "stuffed-ones/ridge-path",
+ "tag": "ridge_path",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/stuffed-ones/ridge-path/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 11:21:31",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 34.6,
+  "measure_after": 0.1,
+  "pack": 0.0,
+  "save": 0.2,
+  "total": 35.0
+ },
+ "tris_before": {
+  "objects": 19,
+  "tris": 790,
+  "tris_with_instances": 790
+ },
+ "script": "/workspace/job/refine/esc/stuffed_ones/refine_stuffed_ones.py",
+ "refine": {
+  "fits": {
+   "tarp": {
+    "model_dims_m": [
+     2.0,
+     1.865,
+     0.739
+    ],
+    "box_m": [
+     2.0,
+     1.5,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.758,
+    "worst_side_ratio": 1.4
+   }
+  },
+  "changed": [
+   "crest-1 -> part of the ground sheet (soil)",
+   "slope-1 -> part of the ground sheet (soil)",
+   "crest-2 -> part of the ground sheet (soil)",
+   "slope-2 -> part of the ground sheet (soil)",
+   "crest-3 -> part of the ground sheet (soil)",
+   "slope-3 -> part of the ground sheet (soil)",
+   "crest-4 -> part of the ground sheet (soil)",
+   "slope-4 -> part of the ground sheet (soil)",
+   "lone-pine-trunk -> instanced pine",
+   "lone-pine-crown -> instanced pine",
+   "slope-pine-1 -> instanced pine",
+   "slope-pine-2 -> instanced pine",
+   "slope-pine-3 -> instanced pine",
+   "slope-pine-4 -> instanced pine",
+   "slope-pine-5 -> instanced pine",
+   "slope-pine-6 -> instanced pine",
+   "slope-pine-7 -> instanced pine",
+   "slope-pine-8 -> instanced pine",
+   "prop tarp -> model tarp",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 2 of 2 things the story leaves behind built and seated",
+   "story: black flecks lifted in 2 baked textures: Material_0 (metal flecks 5.3%), Material_0 (normal map 1.9% steep: strength 1.0 -> 0.3)",
+   "story cameras: 4 placed from 5 beats"
+  ],
+  "kept": [
+   "fog-forest: sky backdrop, as built",
+   "fog-bank: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -8.615,
+     -191.839,
+     11.35
+    ],
+    "look_at": [
+     4.5,
+     -190.0,
+     9.15
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "a4_silent_forest",
+    "why": "the place from a little above head height",
+    "openness": 9.62
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     3.539,
+     -194.805,
+     9.84
+    ],
+    "look_at": [
+     4.5,
+     -190.0,
+     8.37
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "a4_silent_forest",
+    "why": "close on 'tarp' (3 interactions)",
+    "openness": 7.06
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     3.5,
+     -195.0,
+     9.675
+    ],
+    "look_at": [
+     3.5,
+     -150,
+     9.95
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "a4_silent_forest",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 6.1
+   },
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_02_high",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_low"
+  ],
+  "lights": [
+   {
+    "scene": "a4_silent_forest",
+    "key": "overcast",
+    "type": "AREA",
+    "energy": 900,
+    "world_strength": 0.75,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "exposure: every scene +1.5 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 1 (establishing, place) not placed: too few things in frame x12, against or inside geometry x5, foreground covers 36% of the frame x2",
+   "storycam: shot 2 (entrance, arrival) not placed: foreground covers 36% of the frame x1, foreground covers 24% of the frame x1, foreground covers 27% of the frame x1",
+   "storycam: shot 5 (leading, crest) not placed: no candidates",
+   "storycam: shot 7 (silhouette, pine) not placed: no candidates",
+   "storycam: shot 8 (ots, back) not placed: subject share 1.00 off x90, subject share 0.41 off x12, below eye height x9",
+   "story contact: stone-1 seated on prop:tarp (slid no); uneven support (67 mm) (sunk 0.0 mm, gap 57.5 mm)",
+   "contact audit: stone-1 sunk 0.0 mm, gap 57.5 mm"
+  ]
+ },
+ "added_objects": 57,
+ "cameras": {
+  "kept": [
+   "a4_silent_forest"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_02_high",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 44,
+  "tris": 932802,
+  "tris_with_instances": 74833918
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 30680816,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "stuffed-ones/tarp",
+   "section": "esc_comfy",
+   "file": "tarp.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 27 objects, 790 triangles, 1 cameras",
+  "0s esc stuffed-ones/ridge-path: exterior, 20 pieces, 1 props, 1 scenes, tier 3",
+  "2s ground: 153 x 1268 lines, 185411 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m",
+  "3s trees: 666 instances in 1 groups",
+  "4s prop RF_ridge_path_Prop_tarp: 1 objects from tarp.glb",
+  "4s props: 1 swapped, 0 without a usable model",
+  "13s interface: found 0 devices: ",
+  "13s storycam: plan: 15 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "13s storycam: set 15.6 x 400.6 x 20.6 m, exterior, floor 9.47; 0 doors, 1 entries, 1 lights, 0 lamps, 0 mirrors",
+  "34s storycam: placed 4 of 15 shots (35540 rays)",
+  "35s saved refined.blend: 790 -> 932802 triangles, 57 objects added"
+ ]
+}

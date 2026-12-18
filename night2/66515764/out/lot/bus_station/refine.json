@@ -1,0 +1,187 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "overworld",
+ "scene": "bus_station",
+ "tag": "bus_station",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/bus_station/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 01:52:00",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 2.5,
+  "measure_after": 0.0,
+  "pack": 0.0,
+  "save": 0.2,
+  "total": 2.8
+ },
+ "tris_before": {
+  "objects": 30,
+  "tris": 3864,
+  "tris_with_instances": 3864
+ },
+ "script": "/workspace/job/refine/lot/overworld/refine_overworld.py",
+ "refine": {
+  "changed": [
+   "ground cover within 30 m of the arrival point: 21 pebbles on the paths",
+   "260 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts",
+   "the paths relaid in 164 concrete flags 600 x 600 x 40 mm (broken bond, 6 mm joints, rocked and settled, chipped arrises, 5 % cracked) with a Poly Haven concrete face",
+   "1 painted-steel materials of the equipment given a chipped, climbed-on paint surface (Poly Haven normal)",
+   "film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%",
+   "surface life spliced into 16 of the scene's 18 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "arrises rounded on 8 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 19 left: scaled, smooth or soft things)"
+  ],
+  "kept": [
+   "10 colliders, every layout empty (Link_, Arrive_, Marker_, Spot_, DoorLeaf_), the Play_ parts, the Art, Layout and Export collections: unmoved; the blob crowns are hidden from render only (RF_replaced), never deleted"
+  ],
+  "cameras": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Wide",
+   "RF_Cam_Group"
+  ],
+  "lights": [
+   {
+    "name": "Sun",
+    "kind": "SUN",
+    "role": "key (film: low, warm, against the view)",
+    "watts": 4.5
+   }
+  ],
+  "notes": [
+   "scene read: 27 Art meshes, 18 materials, 10 colliders from COL_ objects (2 ground, 3 standing, 4 wall, 0 edge boxes), 2 layout points, 1 lights that render, 0 cameras",
+   "the inventory names only the greybox script for this scene, but the saved file is dressed (tools/blender/dress_overworld.py): refined as a dressed scene",
+   "cameras not placed (no clear spot found): RF_Cam_Detail",
+   "no Poly Haven asset was added by this script",
+   "left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops"
+  ],
+  "timings": {
+   "cameras": 0.0,
+   "ground cover": 1.2,
+   "litter": 0.1,
+   "paving": 1.0,
+   "real ground": 0.0,
+   "equipment finish": 0.0,
+   "equipment boxes": 0.0,
+   "hedge leaves": 0.0,
+   "crowns": 0.0,
+   "signs": 0.0,
+   "film light": 0.0,
+   "surface life": 0.1,
+   "bevels": 0.0
+  }
+ },
+ "added_objects": 272,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 296,
+  "tris": 70232,
+  "tris_with_instances": 71912
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 21656139,
+ "polyhaven": [
+  {
+   "id": "aerial_grass_rock",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/aerial_grass_rock",
+   "in_catalogue": false,
+   "files": [
+    "aerial_grass_rock_ao_2k.jpg",
+    "aerial_grass_rock_arm_2k.jpg",
+    "aerial_grass_rock_diff_2k.jpg",
+    "aerial_grass_rock_disp_2k.jpg",
+    "aerial_grass_rock_nor_gl_2k.jpg",
+    "aerial_grass_rock_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "concrete_floor_02",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/concrete_floor_02",
+   "in_catalogue": true,
+   "files": [
+    "concrete_floor_02_ao_2k.jpg",
+    "concrete_floor_02_arm_2k.jpg",
+    "concrete_floor_02_diff_2k.jpg",
+    "concrete_floor_02_disp_2k.jpg",
+    "concrete_floor_02_nor_gl_2k.jpg",
+    "concrete_floor_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "green_metal_rust",
+   "type": "texture",
+   "title": "Green Metal Rust",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/green_metal_rust",
+   "in_catalogue": true,
+   "files": [
+    "green_metal_rust_ao_2k.jpg",
+    "green_metal_rust_arm_2k.jpg",
+    "green_metal_rust_diff_2k.jpg",
+    "green_metal_rust_disp_2k.jpg",
+    "green_metal_rust_nor_gl_2k.jpg",
+    "green_metal_rust_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "wood_planks_grey",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wood_planks_grey",
+   "in_catalogue": false,
+   "files": [
+    "wood_planks_grey_ao_2k.jpg",
+    "wood_planks_grey_arm_2k.jpg",
+    "wood_planks_grey_diff_2k.jpg",
+    "wood_planks_grey_disp_2k.jpg",
+    "wood_planks_grey_nor_gl_2k.jpg",
+    "wood_planks_grey_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 61 objects, 3864 triangles, 0 cameras",
+  "0s note: scene read: 27 Art meshes, 18 materials, 10 colliders from COL_ objects (2 ground, 3 standing, 4 wall, 0 edge boxes), 2 layout points, 1 lights that render, 0 cameras",
+  "0s note: the inventory names only the greybox script for this scene, but the saved file is dressed (tools/blender/dress_overworld.py): refined as a dressed scene",
+  "0s note: cameras not placed (no clear spot found): RF_Cam_Detail",
+  "1s changed: ground cover within 30 m of the arrival point: 21 pebbles on the paths",
+  "1s changed: 260 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts",
+  "2s ph_texture concrete_floor_02: ao, arm, diff, disp, nor_gl, rough",
+  "2s changed: the paths relaid in 164 concrete flags 600 x 600 x 40 mm (broken bond, 6 mm joints, rocked and settled, chipped arrises, 5 % cracked) with a Poly Haven concrete face",
+  "2s ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough",
+  "2s ph_texture green_metal_rust: ao, arm, diff, disp, nor_gl, rough",
+  "2s changed: 1 painted-steel materials of the equipment given a chipped, climbed-on paint surface (Poly Haven normal)",
+  "2s ph_texture wood_planks_grey: ao, arm, diff, disp, nor_gl, rough",
+  "2s changed: film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%",
+  "2s changed: surface life spliced into 16 of the scene's 18 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "2s changed: arrises rounded on 8 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 19 left: scaled, smooth or soft things)",
+  "3s note: no Poly Haven asset was added by this script",
+  "3s note: left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops",
+  "3s saved refined.blend: 3864 -> 70232 triangles, 272 objects added"
+ ]
+}

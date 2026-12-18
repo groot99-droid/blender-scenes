@@ -1,0 +1,161 @@
+{
+  "assets": [
+    {
+      "name": "monolith",
+      "glb": "models/monolith.glb",
+      "target_height_m": 12.0,
+      "location": [
+        0,
+        8,
+        3
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "lantern-60",
+      "glb": "models/lantern-crystal.glb",
+      "target_height_m": 0.35,
+      "location": [
+        -13,
+        -8,
+        60.5
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "lantern-35",
+      "glb": "models/lantern-crystal.glb",
+      "target_height_m": 0.35,
+      "location": [
+        -13,
+        0,
+        35.5
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "lantern-10",
+      "glb": "models/lantern-crystal.glb",
+      "target_height_m": 0.35,
+      "location": [
+        -13,
+        6,
+        10.5
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "lantern-radius",
+      "type": "POINT",
+      "location": [
+        -6,
+        -10,
+        74
+      ],
+      "energy": 400,
+      "size": 0.3
+    },
+    {
+      "name": "far-shafts",
+      "type": "SUN",
+      "location": [
+        0,
+        0,
+        80
+      ],
+      "energy": 0.15,
+      "size": 1,
+      "rotation_deg": [
+        10,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "monolith-pearl",
+      "type": "POINT",
+      "location": [
+        0,
+        4,
+        6
+      ],
+      "energy": 600,
+      "size": 0.5
+    },
+    {
+      "name": "rim",
+      "type": "SPOT",
+      "location": [
+        0,
+        -6,
+        20
+      ],
+      "energy": 1500,
+      "size": 0.5,
+      "look_at": [
+        0,
+        8,
+        6
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      -6.0,
+      -14.5,
+      75.5
+    ],
+    "look_at": [
+      -6.0,
+      -4.0,
+      73.2
+    ],
+    "lens_mm": 31
+  },
+  "world": {
+    "color": [
+      0.012,
+      0.063,
+      0.071
+    ],
+    "strength": 0.12
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s_seabed.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s_seabed.blend",
+    "glb": "s_seabed.glb",
+    "include_floor": false
+  }
+}

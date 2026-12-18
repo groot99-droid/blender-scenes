@@ -1,0 +1,241 @@
+{
+  "assets": [
+    {
+      "name": "sky-watch-w",
+      "glb": "models/sky-watch-telescope.glb",
+      "target_height_m": 1.8,
+      "location": [
+        -4,
+        -40,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -30
+      ],
+      "ground": true
+    },
+    {
+      "name": "sky-watch-e",
+      "glb": "models/sky-watch-telescope.glb",
+      "target_height_m": 1.8,
+      "location": [
+        4,
+        -40,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        30
+      ],
+      "ground": true
+    },
+    {
+      "name": "crystal-priory",
+      "glb": "models/memory-crystal.glb",
+      "target_height_m": 1.3,
+      "location": [
+        5,
+        -14,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "crystal-tree-1",
+      "glb": "models/crystalline-tree.glb",
+      "target_height_m": 7.0,
+      "location": [
+        -14,
+        6,
+        4.51
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "crystal-tree-2",
+      "glb": "models/crystalline-tree.glb",
+      "target_height_m": 7.0,
+      "location": [
+        12,
+        8,
+        4.95
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "crystal-tree-3",
+      "glb": "models/crystalline-tree.glb",
+      "target_height_m": 7.0,
+      "location": [
+        -6,
+        18,
+        5.87
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "crystal-tree-4",
+      "glb": "models/crystalline-tree.glb",
+      "target_height_m": 7.0,
+      "location": [
+        16,
+        22,
+        5.06
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "crystal-tree-5",
+      "glb": "models/crystalline-tree.glb",
+      "target_height_m": 7.0,
+      "location": [
+        -18,
+        26,
+        4.65
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "crystal-tree-6",
+      "glb": "models/crystalline-tree.glb",
+      "target_height_m": 7.0,
+      "location": [
+        0,
+        30,
+        5.66
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "dome-starlight",
+      "type": "AREA",
+      "location": [
+        0,
+        -30,
+        18
+      ],
+      "energy": 3000,
+      "size": 14,
+      "look_at": [
+        0,
+        -30,
+        0
+      ]
+    },
+    {
+      "name": "gold-west",
+      "type": "POINT",
+      "location": [
+        -6,
+        -36,
+        4
+      ],
+      "energy": 200,
+      "size": 0.5
+    },
+    {
+      "name": "gold-east",
+      "type": "POINT",
+      "location": [
+        6,
+        -36,
+        4
+      ],
+      "energy": 200,
+      "size": 0.5
+    },
+    {
+      "name": "rim",
+      "type": "SPOT",
+      "location": [
+        0,
+        -12,
+        10
+      ],
+      "energy": 1200,
+      "size": 0.5,
+      "look_at": [
+        0,
+        -40,
+        1
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      0.0,
+      -50.5,
+      3.5
+    ],
+    "look_at": [
+      0.0,
+      -40.0,
+      1.2
+    ],
+    "lens_mm": 31
+  },
+  "world": {
+    "color": [
+      0.031,
+      0.039,
+      0.086
+    ],
+    "strength": 0.15
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s_priory_halls.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s_priory_halls.blend",
+    "glb": "s_priory_halls.glb",
+    "include_floor": false
+  }
+}

@@ -1,0 +1,572 @@
+{
+  "game": "wrymwretch",
+  "location": "heartstone-caverns",
+  "scene": "s_heartstone_hall",
+  "materials": {
+    "bone": {
+      "color": [
+        0.902,
+        0.863,
+        0.769
+      ],
+      "roughness": 0.75
+    },
+    "bone-dark": {
+      "color": [
+        0.496,
+        0.475,
+        0.423
+      ],
+      "roughness": 0.85
+    },
+    "silver": {
+      "color": [
+        0.541,
+        0.557,
+        0.549
+      ],
+      "roughness": 0.45,
+      "metallic": 0.8
+    },
+    "void": {
+      "color": [
+        0.051,
+        0.055,
+        0.078
+      ],
+      "roughness": 1.0
+    },
+    "cavern-rock": {
+      "color": [
+        0.227,
+        0.227,
+        0.251
+      ],
+      "roughness": 0.95
+    },
+    "plaza-stone": {
+      "color": [
+        0.416,
+        0.416,
+        0.431
+      ],
+      "roughness": 0.9
+    },
+    "gem-ochre": {
+      "color": [
+        0.784,
+        0.549,
+        0.204
+      ],
+      "roughness": 0.3,
+      "emission": 1.5
+    },
+    "fissure": {
+      "color": [
+        1.0,
+        0.439,
+        0.094
+      ],
+      "roughness": 0.3,
+      "emission": 6.0
+    },
+    "crystal-ash": {
+      "color": [
+        0.29,
+        0.29,
+        0.306
+      ],
+      "roughness": 0.6
+    }
+  },
+  "pieces": [
+    {
+      "id": "core-floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        60,
+        50,
+        0.4
+      ],
+      "location": [
+        0,
+        -20,
+        -0.2
+      ],
+      "material": "cavern-rock"
+    },
+    {
+      "id": "plaza",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        60,
+        40,
+        12
+      ],
+      "location": [
+        0,
+        25,
+        6
+      ],
+      "material": "plaza-stone"
+    },
+    {
+      "id": "fissure",
+      "shape": "box",
+      "role": "water",
+      "size_m": [
+        30,
+        3,
+        0.2
+      ],
+      "location": [
+        -4,
+        -24,
+        0.05
+      ],
+      "material": "fissure",
+      "collide": false
+    },
+    {
+      "id": "wall-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1,
+        90,
+        30
+      ],
+      "location": [
+        -30.5,
+        0,
+        15
+      ],
+      "material": "cavern-rock"
+    },
+    {
+      "id": "wall-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1,
+        90,
+        30
+      ],
+      "location": [
+        30.5,
+        0,
+        15
+      ],
+      "material": "cavern-rock"
+    },
+    {
+      "id": "wall-back",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        60,
+        1,
+        18
+      ],
+      "location": [
+        0,
+        45.5,
+        21
+      ],
+      "material": "cavern-rock"
+    },
+    {
+      "id": "wall-front",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        60,
+        1,
+        30
+      ],
+      "location": [
+        0,
+        -45.5,
+        15
+      ],
+      "material": "cavern-rock"
+    },
+    {
+      "id": "cavern-roof",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        60,
+        90,
+        1
+      ],
+      "location": [
+        0,
+        0,
+        30.5
+      ],
+      "material": "void"
+    },
+    {
+      "id": "stair-1",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        4,
+        2,
+        2
+      ],
+      "location": [
+        26,
+        -6,
+        1
+      ],
+      "material": "plaza-stone"
+    },
+    {
+      "id": "stair-2",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        4,
+        2,
+        4
+      ],
+      "location": [
+        26,
+        -4,
+        2
+      ],
+      "material": "plaza-stone"
+    },
+    {
+      "id": "stair-3",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        4,
+        2,
+        6
+      ],
+      "location": [
+        26,
+        -2,
+        3
+      ],
+      "material": "plaza-stone"
+    },
+    {
+      "id": "stair-4",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        4,
+        2,
+        8
+      ],
+      "location": [
+        26,
+        0,
+        4
+      ],
+      "material": "plaza-stone"
+    },
+    {
+      "id": "stair-5",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        4,
+        2,
+        10
+      ],
+      "location": [
+        26,
+        2,
+        5
+      ],
+      "material": "plaza-stone"
+    },
+    {
+      "id": "stair-6",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        4,
+        2,
+        12
+      ],
+      "location": [
+        26,
+        4,
+        6
+      ],
+      "material": "plaza-stone"
+    },
+    {
+      "id": "houses-w-low",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        6,
+        30,
+        6
+      ],
+      "location": [
+        -26.5,
+        28,
+        15
+      ],
+      "material": "bone"
+    },
+    {
+      "id": "houses-w-high",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        5,
+        20,
+        6
+      ],
+      "location": [
+        -27,
+        32,
+        21
+      ],
+      "material": "bone"
+    },
+    {
+      "id": "gems-w",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.3,
+        26,
+        4
+      ],
+      "location": [
+        -23.4,
+        28,
+        15
+      ],
+      "material": "gem-ochre",
+      "collide": false
+    },
+    {
+      "id": "houses-e-low",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        6,
+        30,
+        6
+      ],
+      "location": [
+        26.5,
+        28,
+        15
+      ],
+      "material": "bone"
+    },
+    {
+      "id": "houses-e-high",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        5,
+        20,
+        6
+      ],
+      "location": [
+        27,
+        32,
+        21
+      ],
+      "material": "bone"
+    },
+    {
+      "id": "gems-e",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.3,
+        26,
+        4
+      ],
+      "location": [
+        23.4,
+        28,
+        15
+      ],
+      "material": "gem-ochre",
+      "collide": false
+    },
+    {
+      "id": "plinth-1",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        12,
+        10,
+        1
+      ],
+      "location": [
+        0,
+        36,
+        12.5
+      ],
+      "material": "silver"
+    },
+    {
+      "id": "plinth-2",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        9,
+        7,
+        1
+      ],
+      "location": [
+        0,
+        36,
+        13.5
+      ],
+      "material": "silver"
+    },
+    {
+      "id": "plinth-3",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        6,
+        5,
+        1
+      ],
+      "location": [
+        0,
+        36,
+        14.5
+      ],
+      "material": "silver"
+    },
+    {
+      "id": "reliquary-frame",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        16,
+        1.5,
+        12
+      ],
+      "location": [
+        0,
+        41,
+        18
+      ],
+      "material": "silver"
+    },
+    {
+      "id": "wall-crystals-1",
+      "shape": "cone",
+      "role": "structure",
+      "size_m": [
+        4,
+        3,
+        6
+      ],
+      "location": [
+        -24,
+        -40,
+        3
+      ],
+      "material": "crystal-ash"
+    },
+    {
+      "id": "wall-crystals-2",
+      "shape": "cone",
+      "role": "structure",
+      "size_m": [
+        4,
+        3,
+        6
+      ],
+      "location": [
+        -12,
+        -42,
+        3
+      ],
+      "material": "crystal-ash"
+    },
+    {
+      "id": "wall-crystals-3",
+      "shape": "cone",
+      "role": "structure",
+      "size_m": [
+        4,
+        3,
+        6
+      ],
+      "location": [
+        10,
+        -42,
+        3
+      ],
+      "material": "crystal-ash"
+    },
+    {
+      "id": "wall-crystals-4",
+      "shape": "cone",
+      "role": "structure",
+      "size_m": [
+        4,
+        3,
+        6
+      ],
+      "location": [
+        22,
+        -38,
+        3
+      ],
+      "material": "crystal-ash"
+    }
+  ],
+  "light_colors": {
+    "heartstone-ember": [
+      0.941,
+      0.627,
+      0.251
+    ],
+    "gem-glints-w": [
+      0.784,
+      0.549,
+      0.204
+    ],
+    "gem-glints-e": [
+      0.784,
+      0.549,
+      0.204
+    ],
+    "rim": [
+      0.749,
+      0.816,
+      0.949
+    ]
+  },
+  "player_start": {
+    "location": [
+      0,
+      18,
+      12
+    ],
+    "facing_deg": 0
+  },
+  "interactions": [
+    {
+      "prop": "heartstone",
+      "verb": "Lay both palms on the stone",
+      "leads_to": "s_heart_rekindle"
+    }
+  ]
+}

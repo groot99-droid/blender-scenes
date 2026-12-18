@@ -1,0 +1,232 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "wrymwretch",
+ "scene": "wrymwretch/sky-above-realms",
+ "tag": "sky_above_realms",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/wrymwretch/sky-above-realms/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-17 23:26:29",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 80.5,
+  "measure_after": 0.5,
+  "pack": 0.0,
+  "save": 0.2,
+  "total": 81.2
+ },
+ "tris_before": {
+  "objects": 14,
+  "tris": 330,
+  "tris_with_instances": 330
+ },
+ "script": "/workspace/job/refine/esc/wrymwretch/refine_wrymwretch.py",
+ "refine": {
+  "fits": {
+   "platform-viewpoint": {
+    "model_dims_m": [
+     8.0,
+     7.918,
+     9.098
+    ],
+    "box_m": [
+     8.0,
+     8.0,
+     4.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.763,
+    "worst_side_ratio": 1.74
+   },
+   "platform-drift": {
+    "model_dims_m": [
+     8.0,
+     7.918,
+     9.098
+    ],
+    "box_m": [
+     8.0,
+     8.0,
+     4.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.763,
+    "worst_side_ratio": 1.74
+   }
+  },
+  "changed": [
+   "map-base -> part of the ground sheet (void)",
+   "realm-below -> part of the ground sheet (paint)",
+   "realm-west -> part of the ground sheet (paint)",
+   "realm-north -> part of the ground sheet (paint)",
+   "realm-south -> part of the ground sheet (paint)",
+   "realm-east -> water surface over a lowered bed",
+   "peaks-north -> bevelled solid, rock",
+   "peak-above -> bevelled solid, rock",
+   "cloud-border-1 -> bevelled solid, bone",
+   "cloud-border-2 -> bevelled solid, bone",
+   "cloud-border-3 -> bevelled solid, bone",
+   "cloud-border-south -> bevelled solid, bone",
+   "cloud-border-north -> bevelled solid, bone",
+   "7 shell solids roughened as bone/crystal/glow/rock/void (450487 points)",
+   "prop platform-viewpoint -> model memory-platform",
+   "prop platform-drift -> model memory-platform",
+   "film dressing: boneshards on 4 floor patch(es)",
+   "film dressing: ash on 4 floor patch(es)",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene"
+  ],
+  "kept": [
+   "first-light-orb: sky backdrop, as built",
+   "star-field: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     66.416,
+     27.251,
+     153.2
+    ],
+    "look_at": [
+     70.0,
+     40.0,
+     151.0
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s_first_light",
+    "why": "the place from a little above head height",
+    "openness": 10.5,
+    "lifted": true
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     68.93,
+     39.438,
+     154.432
+    ],
+    "look_at": [
+     70.0,
+     40.0,
+     152.2
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s_first_light",
+    "why": "close on 'platform-drift' (0 interactions)",
+    "openness": 3.69,
+    "lifted": true
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     -60.0,
+     121.6
+    ],
+    "look_at": [
+     0,
+     60,
+     185
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s_first_light",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 4.5,
+    "lifted": true
+   }
+  ],
+  "lights": [
+   {
+    "scene": "s_first_light",
+    "key": "first-light",
+    "type": "POINT",
+    "energy": 4000000.0,
+    "world_strength": 0.05,
+    "lights": 4,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s_end_dormant",
+    "key": "daylight",
+    "type": "SUN",
+    "energy": 3.5,
+    "world_strength": 0.9,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": [
+     "rim"
+    ]
+   },
+   {
+    "scene": "s_end_architect",
+    "key": "unknown-star",
+    "type": "POINT",
+    "energy": 1500000.0,
+    "world_strength": 0.08,
+    "lights": 3,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "rock masses (cliffs and crags, not ground): peaks-north, peak-above",
+   "bone, rock, crystal and void pieces roughened; glows keep the build file's emission",
+   "exposure: every scene +0.0 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)"
+  ]
+ },
+ "added_objects": 51,
+ "cameras": {
+  "kept": [
+   "s_end_architect",
+   "s_end_dormant",
+   "s_first_light"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 27,
+  "tris": 2287585,
+  "tris_with_instances": 6760225
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 42205436,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "wrymwretch/memory-platform",
+   "section": "esc_comfy",
+   "file": "memory-platform.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 30 objects, 330 triangles, 3 cameras",
+  "0s esc wrymwretch/sky-above-realms: exterior, 15 pieces, 2 props, 3 scenes, tier 3",
+  "8s ground: 699 x 897 lines, 623815 quads, fine 0.10 m within 9 m of the cameras, coarse 0.80 m",
+  "45s prop RF_sky_above_realms_Prop_platform-viewpoint: 1 objects from memory-platform.glb",
+  "45s props: 2 swapped, 0 without a usable model",
+  "81s saved refined.blend: 330 -> 2287585 triangles, 51 objects added"
+ ]
+}

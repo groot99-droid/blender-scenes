@@ -1,0 +1,205 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "wrymwretch",
+ "scene": "wrymwretch/seabed",
+ "tag": "seabed",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/wrymwretch/seabed/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-17 21:48:33",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 34.4,
+  "measure_after": 0.1,
+  "pack": 0.0,
+  "save": 0.2,
+  "total": 34.8
+ },
+ "tris_before": {
+  "objects": 19,
+  "tris": 2424,
+  "tris_with_instances": 2424
+ },
+ "script": "/workspace/job/refine/esc/wrymwretch/refine_wrymwretch.py",
+ "refine": {
+  "fits": {
+   "monolith": {
+    "model_dims_m": [
+     0.529,
+     0.529,
+     1.9
+    ],
+    "box_m": [
+     2.0,
+     2.0,
+     12.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 6.3174,
+    "worst_side_ratio": 1.67
+   }
+  },
+  "changed": [
+   "seabed-floor -> part of the ground sheet (sand)",
+   "dune-east -> part of the ground sheet (sand)",
+   "sea-surface -> water surface over a lowered bed",
+   "slope-south -> bevelled solid, rock",
+   "dune-west -> bevelled solid, rock",
+   "rubble-mound -> bevelled solid, rock",
+   "cliff-west -> bevelled solid, rock",
+   "ledge-60 -> bevelled solid, rock",
+   "ledge-35 -> bevelled solid, rock",
+   "ledge-10 -> bevelled solid, rock",
+   "coral-1 -> bevelled solid, bone",
+   "coral-2 -> bevelled solid, bone",
+   "coral-3 -> bevelled solid, bone",
+   "coral-4 -> bevelled solid, bone",
+   "coral-5 -> bevelled solid, bone",
+   "12 shell solids roughened as bone/crystal/glow/rock/void (217676 points)",
+   "prop monolith -> model monolith",
+   "prop lantern-10 -> bevelled stand-in",
+   "prop lantern-35 -> bevelled stand-in",
+   "prop lantern-60 -> bevelled stand-in",
+   "film dressing: boneshards on 2 floor patch(es)",
+   "film dressing: ash on 2 floor patch(es)",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -32.543,
+     4.159,
+     80.943
+    ],
+    "look_at": [
+     -13.0,
+     -0.667,
+     36.5
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s_seabed",
+    "why": "the place from a little above head height",
+    "openness": -4.29,
+    "lifted": true
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -12.483,
+     4.486,
+     81.0
+    ],
+    "look_at": [
+     -13.0,
+     6.0,
+     10.693
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s_seabed",
+    "why": "close on 'lantern-10' (1 interactions)",
+    "openness": -12.57,
+    "lifted": true
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -6.0,
+     -10.0,
+     81.0
+    ],
+    "look_at": [
+     -6.0,
+     -4.0,
+     73.2
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s_seabed",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": -8.47,
+    "lifted": true
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     -25.291,
+     7.329,
+     80.957
+    ],
+    "look_at": [
+     -13.0,
+     -0.667,
+     36.0
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "s_seabed",
+    "why": "the largest group of props (3: lantern-60, lantern-35, lantern-10)",
+    "openness": -4.47,
+    "lifted": true
+   }
+  ],
+  "lights": [
+   {
+    "scene": "s_seabed",
+    "key": "rim",
+    "type": "SPOT",
+    "energy": 1500,
+    "world_strength": 0.12,
+    "lights": 4,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "rock masses (cliffs and crags, not ground): slope-south, dune-west, rubble-mound, cliff-west",
+   "bone, rock, crystal and void pieces roughened; glows keep the build file's emission",
+   "prop 'monolith' moved +0.117 m to stand on what is under it",
+   "exposure: every scene +0.0 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "no model: lantern-10 (lantern-crystal): no model: prop 'wrymwretch/lantern-crystal' is not in props.json; lantern-35 (lantern-crystal): no model: prop 'wrymwretch/lantern-crystal' is not in props.json; lantern-60 (lantern-crystal): no model: prop 'wrymwretch/lantern-crystal' is not in props.json",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)"
+  ]
+ },
+ "added_objects": 41,
+ "cameras": {
+  "kept": [
+   "s_seabed"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 27,
+  "tris": 656415,
+  "tris_with_instances": 2465135
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 21797304,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 29 objects, 2424 triangles, 1 cameras",
+  "0s esc wrymwretch/seabed: exterior, 15 pieces, 4 props, 1 scenes, tier 3",
+  "1s ground: 287 x 274 lines, 77520 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m",
+  "15s prop RF_seabed_Prop_monolith: from esc_monolith.glb, 250076 triangles (decimated)",
+  "15s props: 1 swapped, 3 without a usable model",
+  "35s saved refined.blend: 2424 -> 656415 triangles, 41 objects added"
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "scene": "escalators",
+ "family": "hotel",
+ "title": "The escalators between the galleries",
+ "added": [],
+ "props": [
+  {
+   "id": "sign",
+   "type": "cone",
+   "status": "placed",
+   "objects": [
+    "RF_escalators_Story_sign"
+   ],
+   "mode": "floor",
+   "at": [
+    -2.357,
+    -2.714,
+    0.008
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "a cone at the foot of the escalator",
+   "seconds": 0.7
+  },
+  {
+   "id": "notice",
+   "type": "poster",
+   "status": "placed",
+   "objects": [
+    "RF_escalators_Story_notice"
+   ],
+   "mode": "wall",
+   "at": [
+    -1.513,
+    4.4,
+    1.5
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 1,
+   "what": "an OUT OF SERVICE notice",
+   "seconds": 0.4
+  }
+ ],
+ "devices": [
+  {
+   "kind": "control",
+   "sub": "panel",
+   "obj": "Esc_esc_0_4_E_Panel",
+   "made": 6,
+   "center": [
+    -1.59,
+    -2.65,
+    0.75
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "panel",
+   "obj": "Esc_esc_0_4_W_Panel",
+   "made": 6,
+   "center": [
+    -2.82,
+    -2.65,
+    0.75
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "flight",
+   "focus": [
+    "col:Step_esc_0_4_1",
+    "~Step_esc"
+   ],
+   "resolved": "{'min': [-2.799999952316284, -2.4000000953674316, 0.0], 'max': [-1.6000001430511475, -2.0999999046325684, 0.25], 'label': 'collider Step_esc_0_4_1'}"
+  },
+  {
+   "id": "newel",
+   "focus": [
+    "col:Newel_esc_0_4_bottom_E",
+    "~Newel"
+   ],
+   "resolved": "{'min': [-1.5999999046325684, -2.9000000953674316, 0.0], 'max': [-1.4800000190734863, -2.4000000953674316, 1.2000000476837158], 'label': 'collider Newel_esc_0_4"
+  },
+  {
+   "id": "notice",
+   "focus": [
+    "@prop:sign"
+   ],
+   "resolved": "['RF_escalators_Story_sign']"
+  },
+  {
+   "id": "landing",
+   "focus": [
+    "col:Landing_1",
+    "~Landing"
+   ],
+   "resolved": "{'min': [-3.0, 2.4000000953674316, 11.700000762939453], 'max': [3.0, 4.400000095367432, 12.0], 'label': 'collider Landing_1'}"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_leading",
+  "RF_Cam_Story_04_low",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_insert",
+  "RF_Cam_Story_07_dutch",
+  "RF_Cam_Story_08_leading",
+  "RF_Cam_Story_09_high",
+  "RF_Cam_Story_10_insert"
+ ],
+ "seconds": 13.9
+}

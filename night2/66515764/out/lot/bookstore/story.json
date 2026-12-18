@@ -1,0 +1,238 @@
+{
+ "scene": "bookstore",
+ "family": "mall",
+ "title": "The bookstore",
+ "fixes": [],
+ "added": [],
+ "props": [
+  {
+   "id": "drawing",
+   "type": "letter",
+   "status": "dropped: no spot passed the contact and 5 mm tests (5 tried, 5 spots)",
+   "why": {
+    "into decor_kids_books": 5
+   }
+  },
+  {
+   "id": "sale",
+   "type": "poster",
+   "status": "placed",
+   "objects": [
+    "RF_bookstore_Story_sale"
+   ],
+   "mode": "wall",
+   "at": [
+    -4.065,
+    5.77,
+    1.5
+   ],
+   "penetration_mm": 0.82,
+   "gap_mm": 0.0,
+   "tried": 1,
+   "what": "a sale poster",
+   "seconds": 0.2
+  },
+  {
+   "id": "book",
+   "type": "papers",
+   "status": "placed",
+   "objects": [
+    "RF_bookstore_Story_book",
+    "RF_bookstore_Story_book_00",
+    "RF_bookstore_Story_book_01",
+    "RF_bookstore_Story_book_02",
+    "RF_bookstore_Story_book_03"
+   ],
+   "mode": "floor",
+   "at": [
+    6.245,
+    -6.256,
+    0.003
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "pages from a dropped book",
+   "seconds": 0.3
+  },
+  {
+   "id": "mug",
+   "type": "mug",
+   "status": "placed",
+   "objects": [
+    "RF_bookstore_Story_mug"
+   ],
+   "mode": "on",
+   "at": [
+    5.941,
+    -5.608,
+    0.63
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "a mug on the reading table",
+   "seconds": 0.2
+  }
+ ],
+ "devices": [
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Sheeted_Display_Table_4_sheet",
+   "made": 0,
+   "center": [
+    2.3,
+    -0.1,
+    0.89
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Sheeted_Display_Table_4_table",
+   "made": 0,
+   "center": [
+    2.6,
+    -0.1,
+    0.76
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Sheeted_Display_Table_2_table",
+   "made": 0,
+   "center": [
+    -2.6,
+    -0.1,
+    0.8
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Sheeted_Display_Table_2_sheet",
+   "made": 0,
+   "center": [
+    -2.6,
+    -0.1,
+    0.81
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Sheeted_Display_Table_4_books",
+   "made": 0,
+   "center": [
+    3.01,
+    0.25,
+    0.86
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Sheeted_Display_Table_4_card_stand",
+   "made": 0,
+   "center": [
+    2.9,
+    -0.75,
+    0.97
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Sheeted_Display_Table_table",
+   "made": 0,
+   "center": [
+    -2.6,
+    3.3,
+    0.8
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Sheeted_Display_Table_3_table",
+   "made": 0,
+   "center": [
+    2.6,
+    3.3,
+    0.8
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Sheeted_Display_Table_3_sheet",
+   "made": 0,
+   "center": [
+    2.6,
+    3.3,
+    0.81
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Sheeted_Display_Table_sheet",
+   "made": 0,
+   "center": [
+    -2.6,
+    3.3,
+    0.81
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "cases",
+   "focus": [
+    "col:Bookcase_Run_1",
+    "~Bookcase"
+   ],
+   "resolved": "{'min': [-7.59999942779541, -1.5999999046325684, 0.0], 'max': [-6.800000190734863, 5.800000190734863, 1.7999999523162842], 'label': 'collider Bookcase_Run_1'}"
+  },
+  {
+   "id": "sheets",
+   "focus": [
+    "col:Sheeted_Display_Table_1",
+    "~Sheeted"
+   ],
+   "resolved": "{'min': [-3.1999998092651367, 2.5999999046325684, 0.0], 'max': [-1.9999998807907104, 4.0, 0.800000011920929], 'label': 'collider Sheeted_Display_Table_1'}"
+  },
+  {
+   "id": "kids",
+   "focus": [
+    "@prop:drawing"
+   ],
+   "resolved": null
+  },
+  {
+   "id": "sale",
+   "focus": [
+    "@prop:sale"
+   ],
+   "resolved": "['RF_bookstore_Story_sale']"
+  },
+  {
+   "id": "chair",
+   "focus": [
+    "col:Reading_Chair_1",
+    "~Reading_Chair"
+   ],
+   "resolved": "{'min': [4.699999809265137, -6.050000190734863, 0.0], 'max': [5.550000190734863, -5.199999809265137, 0.949999988079071], 'label': 'collider Reading_Chair_1'}"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_leading",
+  "RF_Cam_Story_04_reveal",
+  "RF_Cam_Story_05_silhouette"
+ ],
+ "seconds": 15.3
+}

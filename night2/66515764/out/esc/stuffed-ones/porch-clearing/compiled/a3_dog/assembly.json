@@ -1,0 +1,118 @@
+{
+  "assets": [
+    {
+      "name": "tarp-dog",
+      "glb": "models/tarp.glb",
+      "target_height_m": 0.4,
+      "location": [
+        -10,
+        7.5,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        20
+      ],
+      "ground": true
+    },
+    {
+      "name": "tarp-woodpile",
+      "glb": "models/tarp.glb",
+      "target_height_m": 0.4,
+      "location": [
+        10.3,
+        -10.5,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        90
+      ],
+      "ground": true
+    },
+    {
+      "name": "rucksack",
+      "glb": "models/rucksack.glb",
+      "target_height_m": 0.5,
+      "location": [
+        3.5,
+        -11.3,
+        0.3
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "low-sun",
+      "type": "SUN",
+      "location": [
+        30,
+        -20,
+        4
+      ],
+      "energy": 2.5,
+      "size": 1,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "porch-lamp",
+      "type": "POINT",
+      "location": [
+        1.0,
+        -11.5,
+        2.4
+      ],
+      "energy": 40,
+      "size": 0.15
+    }
+  ],
+  "camera": {
+    "location": [
+      0.0,
+      -10.8,
+      1.95
+    ],
+    "look_at": [
+      -10,
+      9,
+      0.6
+    ],
+    "lens_mm": 24
+  },
+  "world": {
+    "color": [
+      0.55,
+      0.42,
+      0.3
+    ],
+    "strength": 0.5
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "a3_dog.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "a3_dog.blend",
+    "glb": "a3_dog.glb",
+    "include_floor": false
+  }
+}

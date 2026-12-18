@@ -1,0 +1,417 @@
+{
+  "game": "wrymwretch",
+  "location": "tidecaller-shore",
+  "scene": "s_shore_night",
+  "materials": {
+    "bone": {
+      "color": [
+        0.902,
+        0.863,
+        0.769
+      ],
+      "roughness": 0.75
+    },
+    "bone-dark": {
+      "color": [
+        0.496,
+        0.475,
+        0.423
+      ],
+      "roughness": 0.85
+    },
+    "silver": {
+      "color": [
+        0.541,
+        0.557,
+        0.549
+      ],
+      "roughness": 0.45,
+      "metallic": 0.8
+    },
+    "void": {
+      "color": [
+        0.051,
+        0.055,
+        0.078
+      ],
+      "roughness": 1.0
+    },
+    "pebbles": {
+      "color": [
+        0.604,
+        0.612,
+        0.627
+      ],
+      "roughness": 0.9
+    },
+    "sea-oil": {
+      "color": [
+        0.086,
+        0.188,
+        0.298
+      ],
+      "roughness": 0.05
+    },
+    "cliff": {
+      "color": [
+        0.165,
+        0.173,
+        0.188
+      ],
+      "roughness": 0.95
+    },
+    "shell-string": {
+      "color": [
+        0.91,
+        0.925,
+        0.949
+      ],
+      "roughness": 0.4
+    },
+    "cottage-silver": {
+      "color": [
+        0.541,
+        0.557,
+        0.549
+      ],
+      "roughness": 0.5,
+      "metallic": 0.7
+    }
+  },
+  "pieces": [
+    {
+      "id": "beach",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        60,
+        18,
+        0.6
+      ],
+      "location": [
+        0,
+        -6,
+        -0.3
+      ],
+      "material": "pebbles"
+    },
+    {
+      "id": "sea",
+      "shape": "box",
+      "role": "water",
+      "size_m": [
+        60,
+        12,
+        0.2
+      ],
+      "location": [
+        0,
+        9,
+        -0.1
+      ],
+      "material": "sea-oil",
+      "collide": false
+    },
+    {
+      "id": "sea-far",
+      "shape": "box",
+      "role": "sky",
+      "size_m": [
+        400,
+        300,
+        0.2
+      ],
+      "location": [
+        0,
+        165,
+        -0.3
+      ],
+      "material": "sea-oil",
+      "collide": false
+    },
+    {
+      "id": "jetty",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        2.5,
+        16,
+        0.8
+      ],
+      "location": [
+        -6,
+        9,
+        0.4
+      ],
+      "material": "bone-dark"
+    },
+    {
+      "id": "cliff-west",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        6,
+        30,
+        10
+      ],
+      "location": [
+        -30,
+        0,
+        5
+      ],
+      "material": "cliff"
+    },
+    {
+      "id": "cliff-east",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        6,
+        26,
+        9
+      ],
+      "location": [
+        30,
+        4,
+        4.5
+      ],
+      "material": "cliff"
+    },
+    {
+      "id": "cottage-1",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        5,
+        5,
+        3.2
+      ],
+      "location": [
+        -21,
+        -9,
+        1.6
+      ],
+      "material": "bone"
+    },
+    {
+      "id": "cottage-1-roof-w",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        3.2,
+        5.4,
+        0.4
+      ],
+      "location": [
+        -22.2,
+        -9,
+        4.2
+      ],
+      "material": "cottage-silver",
+      "rotation_deg": [
+        0,
+        -45,
+        0
+      ]
+    },
+    {
+      "id": "cottage-1-roof-e",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        3.2,
+        5.4,
+        0.4
+      ],
+      "location": [
+        -19.8,
+        -9,
+        4.2
+      ],
+      "material": "cottage-silver",
+      "rotation_deg": [
+        0,
+        45,
+        0
+      ]
+    },
+    {
+      "id": "cottage-1-door",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        1.0,
+        0.1,
+        2.0
+      ],
+      "location": [
+        -21,
+        -6.45,
+        1.0
+      ],
+      "material": "void",
+      "collide": false
+    },
+    {
+      "id": "shells-1",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        5,
+        0.1,
+        0.3
+      ],
+      "location": [
+        -21,
+        -6.4,
+        3.2
+      ],
+      "material": "shell-string",
+      "collide": false
+    },
+    {
+      "id": "cottage-2",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        5,
+        5,
+        3.2
+      ],
+      "location": [
+        -15.5,
+        -9,
+        1.6
+      ],
+      "material": "bone"
+    },
+    {
+      "id": "cottage-2-roof-w",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        3.2,
+        5.4,
+        0.4
+      ],
+      "location": [
+        -16.7,
+        -9,
+        4.2
+      ],
+      "material": "cottage-silver",
+      "rotation_deg": [
+        0,
+        -45,
+        0
+      ]
+    },
+    {
+      "id": "cottage-2-roof-e",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        3.2,
+        5.4,
+        0.4
+      ],
+      "location": [
+        -14.3,
+        -9,
+        4.2
+      ],
+      "material": "cottage-silver",
+      "rotation_deg": [
+        0,
+        45,
+        0
+      ]
+    },
+    {
+      "id": "cottage-2-door",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        1.0,
+        0.1,
+        2.0
+      ],
+      "location": [
+        -15.5,
+        -6.45,
+        1.0
+      ],
+      "material": "void",
+      "collide": false
+    },
+    {
+      "id": "shells-2",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        5,
+        0.1,
+        0.3
+      ],
+      "location": [
+        -15.5,
+        -6.4,
+        3.2
+      ],
+      "material": "shell-string",
+      "collide": false
+    },
+    {
+      "id": "chimney",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        0.6,
+        0.6,
+        1.5
+      ],
+      "location": [
+        -22.5,
+        -10,
+        5.0
+      ],
+      "material": "bone-dark"
+    }
+  ],
+  "light_colors": {
+    "bioluminescence": [
+      0.173,
+      0.408,
+      0.69
+    ],
+    "moon": [
+      0.91,
+      0.925,
+      0.949
+    ],
+    "crystal-glow": [
+      0.173,
+      0.408,
+      0.69
+    ]
+  },
+  "player_start": {
+    "location": [
+      4,
+      -4,
+      0.0
+    ],
+    "facing_deg": 0
+  },
+  "interactions": [
+    {
+      "prop": "crystal-shore",
+      "verb": "Record"
+    },
+    {
+      "prop": "shrine-stone-4",
+      "verb": "Wade out to Aquatica",
+      "leads_to": "s_flight_aquatica"
+    }
+  ]
+}

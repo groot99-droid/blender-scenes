@@ -1,0 +1,234 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "wrymwretch",
+ "scene": "wrymwretch/heartstone-caverns",
+ "tag": "heartstone_caverns",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/wrymwretch/heartstone-caverns/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 11:24:41",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 1419.9,
+  "measure_after": 0.4,
+  "pack": 0.0,
+  "save": 0.2,
+  "total": 1420.5
+ },
+ "tris_before": {
+  "objects": 29,
+  "tris": 548,
+  "tris_with_instances": 548
+ },
+ "script": "/workspace/job/refine/esc/wrymwretch/refine_wrymwretch.py",
+ "refine": {
+  "fits": {
+   "crystal-core": {
+    "model_dims_m": [
+     1.899,
+     1.112,
+     1.895
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     1.3
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6861,
+    "worst_side_ratio": 2.17
+   }
+  },
+  "changed": [
+   "wall-west -> bevelled solid, rock",
+   "wall-east -> bevelled solid, rock",
+   "wall-front -> bevelled solid, rock",
+   "wall-back -> bevelled solid, rock",
+   "core-floor -> floor as a dressed solid, rock",
+   "plaza -> floor as a dressed solid, stone",
+   "cavern-roof -> ceiling body, void",
+   "fissure -> bevelled solid, glow",
+   "stair-1 -> family construction",
+   "stair-2 -> family construction",
+   "stair-3 -> family construction",
+   "stair-4 -> family construction",
+   "stair-5 -> family construction",
+   "stair-6 -> family construction",
+   "houses-w-low -> bevelled solid, bone",
+   "houses-w-high -> bevelled solid, bone",
+   "gems-w -> bevelled solid, glow",
+   "houses-e-low -> bevelled solid, bone",
+   "houses-e-high -> bevelled solid, bone",
+   "gems-e -> bevelled solid, glow",
+   "plinth-1 -> bevelled solid, metal",
+   "plinth-2 -> bevelled solid, metal",
+   "plinth-3 -> bevelled solid, metal",
+   "reliquary-frame -> bevelled solid, metal",
+   "wall-crystals-1 -> bevelled solid, crystal",
+   "wall-crystals-2 -> bevelled solid, crystal",
+   "wall-crystals-3 -> bevelled solid, crystal",
+   "wall-crystals-4 -> bevelled solid, crystal",
+   "17 shell solids roughened as bone/crystal/glow/rock/void (610326 points)",
+   "prop crystal-core -> model memory-crystal",
+   "prop living-shard -> bevelled stand-in",
+   "prop heartstone -> bevelled stand-in",
+   "film dressing: boneshards on 8 floor patch(es)",
+   "film dressing: ash on 7 floor patch(es)",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: 3 of 3 things the story leaves behind built and seated",
+   "story cameras: 5 placed from 6 beats"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -14.45,
+     43.9,
+     1.5
+    ],
+    "look_at": [
+     4.333,
+     -16.083,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "s_heartstone_hall",
+    "why": "the whole room from its far corner",
+    "openness": 8.04
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     0.0,
+     31.0,
+     18.7
+    ],
+    "look_at": [
+     0.0,
+     36.0,
+     17.2
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s_heartstone_hall",
+    "why": "close on 'heartstone' (1 interactions)",
+    "openness": 4.28
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     18.0,
+     13.6
+    ],
+    "look_at": [
+     8.667,
+     -12.167,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s_heartstone_hall",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 0.33
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_insert"
+  ],
+  "lights": [
+   {
+    "scene": "s_heartstone_hall",
+    "key": "heartstone-ember",
+    "type": "POINT",
+    "energy": 3000,
+    "world_strength": 0.12,
+    "lights": 4,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s_deep_core",
+    "key": "fissure",
+    "type": "AREA",
+    "energy": 9000,
+    "world_strength": 0.1,
+    "lights": 4,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "bone, rock, crystal and void pieces roughened; glows keep the build file's emission",
+   "prop 'crystal-core' moved +0.086 m to stand on what is under it",
+   "exposure: every scene +0.0 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "no model: living-shard (living-shard): no model: prop 'wrymwretch/living-shard' is not in props.json; heartstone (heartstone): no model: prop 'wrymwretch/heartstone' is not in props.json",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 5 (high, plaza) not placed: outside the set x35, not high x29",
+   "storycam: shot 6 (leading, plaza) not placed: no candidates",
+   "storycam: shot 7 (insert, shard) not placed: against or inside geometry x91, subject not met by the centre ray x14",
+   "storycam: shot 8 (silhouette, shard) not placed: outside the set x8, against or inside geometry x6, subject blocked x4",
+   "storycam: shot 10 (ots, stair) not placed: against or inside geometry x179, subject blocked x34, outside the set x8",
+   "story contact: ash seated at (slid attempt 32); STILL CROSSES RF_heartstone_caverns_Solid_core-floor; uneven support (58 mm); draped 121 vertices (sunk None mm, gap None mm)"
+  ]
+ },
+ "added_objects": 104,
+ "cameras": {
+  "kept": [
+   "s_deep_core",
+   "s_heartstone_hall"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 62,
+  "tris": 3513698,
+  "tris_with_instances": 7615618
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 74513049,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "esc_crystal_shard",
+   "section": "scp_sets",
+   "file": "esc_crystal_shard.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 46 objects, 548 triangles, 2 cameras",
+  "0s esc wrymwretch/heartstone-caverns: interior, 28 pieces, 3 props, 2 scenes, tier 3",
+  "59s prop RF_heartstone_caverns_Prop_crystal-core: 1 objects from esc_crystal_shard.glb",
+  "60s props: 1 swapped, 2 without a usable model",
+  "226s interface: found 0 devices: ",
+  "226s storycam: plan: 17 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "228s storycam: set 60.6 x 90.6 x 30.6 m, interior, floor 0.14; 0 doors, 2 entries, 4 lights, 0 lamps, 0 mirrors",
+  "1412s storycam: placed 5 of 17 shots (2372 rays)",
+  "1421s saved refined.blend: 548 -> 3513698 triangles, 104 objects added"
+ ]
+}
