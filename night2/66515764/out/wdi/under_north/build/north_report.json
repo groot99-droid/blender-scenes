@@ -1,0 +1,667 @@
+{
+  "core_version": 1,
+  "section": "north",
+  "geometry_md5": "cb16785aeb48d8c9b484ab51a86e593b",
+  "shell_md5": "7e0c184258b98e316e56daf35112f3a6",
+  "shell": {
+    "vertices": 209976,
+    "triangles": 419948,
+    "boundary_edges": 0,
+    "boundary_edges_outside_openings": 0,
+    "nonmanifold_edges": 0,
+    "blocks": {
+      "active": 370,
+      "total": 1980
+    },
+    "core_clip_fraction": 0.01371,
+    "chunks": 32,
+    "max_chunk_triangles": 44462,
+    "closed": true
+  },
+  "collision": {
+    "raw": 102590,
+    "near_routes": 55758,
+    "decimated": 22102,
+    "proxies": 452,
+    "total": 22554,
+    "target": 60000,
+    "ceiling": 150000,
+    "field_deviation_m": {
+      "max": 0.0659,
+      "p99": 0.0227
+    }
+  },
+  "formations": {
+    "triangles": 95066,
+    "items": [],
+    "decor": {
+      "candidates": 1039,
+      "made": {
+        "stalactite": 407,
+        "stalagmite": 64,
+        "column": 4,
+        "block": 0,
+        "straw": 229,
+        "curtain": 23,
+        "rimstone": 0,
+        "crystal": 0,
+        "icicle": 0,
+        "rock": 238,
+        "pool": 0,
+        "helictite": 109,
+        "flower": 0,
+        "sheet": 41,
+        "shelf": 22,
+        "boss": 22,
+        "crust": 23
+      },
+      "collide": 15,
+      "skipped": {
+        "wall_room": 165,
+        "mite_room": 144,
+        "curtain_room": 37,
+        "rim_room": 15,
+        "column_room": 30,
+        "roof_off": 2,
+        "off_shell": 3,
+        "block_room": 3,
+        "tip_head": 1
+      },
+      "showpieces": {
+        "wanted": 0,
+        "made": 0,
+        "kinds": {}
+      },
+      "pieces": 1182,
+      "triangles": 95066,
+      "proxy_triangles": 392,
+      "seconds": 51.99,
+      "shell_gap": {
+        "pieces": 1182,
+        "floating": 0,
+        "floating_by_kind": {},
+        "by_kind_max": {
+          "rock": 0.0,
+          "straw": 0.0,
+          "helictite": 0.0,
+          "stalagmite": 0.0,
+          "column": 0.0,
+          "shelf": 0.0,
+          "stalactite": 0.0,
+          "crust": 0.0,
+          "curtain": 0.0,
+          "boss": 0.0,
+          "sheet": 0.0
+        },
+        "worst": {
+          "piece": 0,
+          "kind": "rock",
+          "gap": 0.0,
+          "at": [
+            -19.14,
+            54.91,
+            -13.38
+          ]
+        }
+      }
+    }
+  },
+  "budget": {
+    "triangles_loaded": 515014,
+    "target": 1500000,
+    "draw_calls_est": 130,
+    "collision_total": 22554
+  },
+  "zones": [
+    {
+      "node": "Trav_no_curtain",
+      "id": "no_curtain",
+      "wdi_traverse": "sidle",
+      "centre": [
+        8.2,
+        107.6625,
+        -8.225
+      ],
+      "size": [
+        4.425,
+        1.25,
+        0.85
+      ],
+      "axis_x": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "axis_y": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis_z": [
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "yaw_deg": -90.0,
+      "source": "no_curtain"
+    },
+    {
+      "node": "Trav_no_dryarch",
+      "id": "no_dryarch",
+      "wdi_traverse": "crawl",
+      "centre": [
+        11.5125,
+        102.03,
+        -8.9
+      ],
+      "size": [
+        3.725,
+        1.5,
+        2.0
+      ],
+      "axis_x": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "axis_y": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis_z": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "source": "no_dryarch"
+    },
+    {
+      "node": "Trav_no_organ_face",
+      "id": "no_organ_face",
+      "wdi_traverse": "climb",
+      "centre": [
+        -18.5,
+        60.0,
+        -10.9
+      ],
+      "size": [
+        1.6,
+        5.0,
+        1.2
+      ],
+      "axis_x": [
+        0.91376,
+        0.406254,
+        0.0
+      ],
+      "axis_y": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis_z": [
+        0.406254,
+        -0.91376,
+        0.0
+      ],
+      "yaw_deg": 23.9698,
+      "source": "no_organ_face"
+    }
+  ],
+  "separation": {
+    "min_rock_m": 0.6,
+    "pairs": [
+      {
+        "a": "no_road_10",
+        "b": "no_road_11",
+        "rock_m": 1.991,
+        "at": [
+          8.0,
+          102.75,
+          -2.88
+        ],
+        "joined": true
+      }
+    ]
+  },
+  "clearance": [
+    {
+      "id": "no_archmouth",
+      "profile": "tube",
+      "samples": 0
+    },
+    {
+      "id": "no_curtain",
+      "profile": "fissure",
+      "samples": 10,
+      "min_width": 0.55,
+      "max_width": 0.55,
+      "min_height": 2.2,
+      "max_height": 2.22,
+      "need": [
+        0.42,
+        1.9
+      ],
+      "mode": "sidle",
+      "ok": true
+    },
+    {
+      "id": "no_dryarch",
+      "profile": "crawl",
+      "samples": 5,
+      "min_width": 1.61,
+      "max_width": 1.63,
+      "min_height": 1.26,
+      "max_height": 1.3,
+      "need": [
+        0.8,
+        1.0
+      ],
+      "mode": "crawl",
+      "ok": true
+    },
+    {
+      "id": "no_organ",
+      "profile": "tube",
+      "samples": 13,
+      "min_width": 2.86,
+      "max_width": 3.04,
+      "min_height": 3.92,
+      "max_height": 4.2,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "no_road_1",
+      "profile": "tube",
+      "samples": 0
+    },
+    {
+      "id": "no_road_10",
+      "profile": "tube",
+      "samples": 4,
+      "min_width": 2.86,
+      "max_width": 3.66,
+      "min_height": 5.06,
+      "max_height": 5.12,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "no_road_11",
+      "profile": "tube",
+      "samples": 0
+    },
+    {
+      "id": "no_road_1r",
+      "profile": "tube",
+      "samples": 0
+    },
+    {
+      "id": "no_road_2",
+      "profile": "tube",
+      "samples": 0
+    },
+    {
+      "id": "no_road_3",
+      "profile": "tube",
+      "samples": 15,
+      "min_width": 4.32,
+      "max_width": 4.94,
+      "min_height": 4.94,
+      "max_height": 5.1,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "no_road_4",
+      "profile": "tube",
+      "samples": 5,
+      "min_width": 4.34,
+      "max_width": 4.58,
+      "min_height": 5.0,
+      "max_height": 5.06,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "no_road_5",
+      "profile": "tube",
+      "samples": 18,
+      "min_width": 4.3,
+      "max_width": 4.6,
+      "min_height": 4.94,
+      "max_height": 5.12,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "no_road_6",
+      "profile": "tube",
+      "samples": 17,
+      "min_width": 4.3,
+      "max_width": 4.58,
+      "min_height": 4.94,
+      "max_height": 5.08,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "no_road_7",
+      "profile": "tube",
+      "samples": 19,
+      "min_width": 4.32,
+      "max_width": 4.6,
+      "min_height": 4.94,
+      "max_height": 5.12,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "no_road_8",
+      "profile": "tube",
+      "samples": 18,
+      "min_width": 4.32,
+      "max_width": 4.6,
+      "min_height": 4.98,
+      "max_height": 5.08,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "no_road_9",
+      "profile": "tube",
+      "samples": 4,
+      "min_width": 4.32,
+      "max_width": 4.6,
+      "min_height": 4.98,
+      "max_height": 5.06,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    }
+  ],
+  "seams": [
+    {
+      "id": "well_north",
+      "neighbour": "well",
+      "overlap_faces": 178,
+      "arrival_mode": "walk"
+    },
+    {
+      "id": "ice_north",
+      "neighbour": "ice",
+      "overlap_faces": 84,
+      "arrival_mode": "sidle"
+    },
+    {
+      "id": "north_highlevel",
+      "neighbour": "highlevel",
+      "overlap_faces": 106,
+      "arrival_mode": "crawl"
+    }
+  ],
+  "flood": {
+    "states": 27872,
+    "reached_by_mode": {
+      "walk": 27326,
+      "crawl": 436,
+      "sidle": 110,
+      "thin": 0
+    },
+    "levels": 4,
+    "seeds": [
+      {
+        "id": "undermere_north",
+        "kind": "spawn",
+        "mode": "walk",
+        "found": true
+      },
+      {
+        "id": "well_north",
+        "kind": "seam_arrival",
+        "mode": "walk",
+        "found": true
+      },
+      {
+        "id": "ice_north",
+        "kind": "seam_arrival",
+        "mode": "sidle",
+        "found": true
+      },
+      {
+        "id": "north_highlevel",
+        "kind": "seam_arrival",
+        "mode": "crawl",
+        "found": true
+      }
+    ],
+    "seeds_from_primary_spawn": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "targets": [
+      {
+        "id": "well_north",
+        "kind": "seam_portal",
+        "reached": true,
+        "from_primary_spawn": true
+      },
+      {
+        "id": "ice_north",
+        "kind": "seam_portal",
+        "reached": true,
+        "from_primary_spawn": true
+      },
+      {
+        "id": "north_highlevel",
+        "kind": "seam_portal",
+        "reached": true,
+        "from_primary_spawn": true
+      }
+    ],
+    "traps": 0,
+    "trap_samples": [],
+    "wedged": false,
+    "wedge_samples": [],
+    "undesigned": 0,
+    "undesigned_samples": [],
+    "unguarded_drops": [],
+    "declared_drops_used": 0,
+    "crawl_slips": 0,
+    "falls_caught_by_climbs": 27,
+    "voids": 0,
+    "crack_falls": 0,
+    "crack_samples": [],
+    "zones": [
+      {
+        "id": "no_curtain",
+        "kind": "sidle",
+        "passage": "no_curtain",
+        "segments": 1,
+        "ends_found": [
+          true,
+          true
+        ],
+        "traversable": true,
+        "bypassable": false,
+        "mandatory": true,
+        "segments_walked_round": [],
+        "walked_in": [
+          0.0,
+          0.0
+        ],
+        "alternatives": [],
+        "seam_ends": [
+          "ice_north",
+          null
+        ],
+        "bypassed_end_to_end": false
+      },
+      {
+        "id": "no_dryarch",
+        "kind": "crawl",
+        "passage": "no_dryarch",
+        "segments": 1,
+        "ends_found": [
+          true,
+          true
+        ],
+        "traversable": true,
+        "bypassable": false,
+        "mandatory": true,
+        "segments_walked_round": [],
+        "walked_in": [
+          0.0,
+          0.0
+        ],
+        "alternatives": [],
+        "seam_ends": [
+          null,
+          "north_highlevel"
+        ],
+        "bypassed_end_to_end": false
+      },
+      {
+        "id": "no_organ_face",
+        "kind": "climb",
+        "passage": "no_organ_face",
+        "segments": 1,
+        "ends_found": [
+          true,
+          true
+        ],
+        "traversable": true,
+        "bypassable": false,
+        "mandatory": true,
+        "segments_walked_round": [],
+        "walked_in": [
+          0.0,
+          0.0
+        ],
+        "alternatives": [],
+        "seam_ends": [
+          null,
+          null
+        ],
+        "bypassed_end_to_end": false
+      }
+    ],
+    "seconds": 6.75,
+    "ok": true
+  },
+  "column_openings": {
+    "top": 0,
+    "bottom": 0
+  },
+  "warnings": [
+    "joins: 'hl_dryarch' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'hl_dryarch' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'hl_dryarch' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'hl_dryarch' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'hl_dryarch' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'hl_dryarch' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'hl_dryarch' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'hl_dryarch' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'hl_dryarch' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'hl_dryarch' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'hl_dryarch' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'hl_dryarch' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'hl_dryarch' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'hl_tube' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'ic_curtain' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_dam_face' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_dam_face' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_dam_face' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_dam_face' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_dam_face' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_dam_face' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_dam_face' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_dam_face' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_dam_face' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_dam_face' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_dam_face' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damfoot' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damfoot' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damfoot' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damfoot' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damfoot' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damfoot' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damfoot' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damfoot' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damfoot' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damfoot' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damfoot' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damtop_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damtop_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damtop_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damtop_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damtop_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damtop_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damtop_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damtop_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damtop_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damtop_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damtop_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'hl_dryarch' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_dam_face' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damfoot' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damtop_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damtop_1' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'hl_dryarch' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damtop_1r' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damtop_1r' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damtop_1r' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damtop_1r' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damtop_1r' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damtop_1r' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damtop_1r' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damtop_1r' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damtop_1r' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damtop_1r' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damtop_1r' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_damtop_1r' is not one of this section's passages or chambers (a neighbour's?)"
+  ],
+  "seconds": 106.35,
+  "ok": true,
+  "problems": []
+}

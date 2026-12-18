@@ -1,0 +1,1419 @@
+{
+ "version": 1,
+ "scene": "cj_cell",
+ "name": "The county jail",
+ "built": "2026-12-18 01:00:59",
+ "script": "tools/blender/meshy_room_build.py",
+ "source": {
+  "script": "tools/blender/meshy_room_build.py",
+  "scriptMd5": "2bc27b19a54bc31f922f3251f041ccb7",
+  "room": "tools/blender/meshy_rooms/cj_cell.json",
+  "roomMd5": "15df15066aa733dfb848c042efcad2e0",
+  "roomBakeMd5": "b9419652452aeb135a32c91d9e130102",
+  "look": "tools/blender/meshy_looks/interior_fp.json",
+  "lookMd5": "a7cf9838667302c7edcf6986b2528cf1",
+  "lookBakeMd5": "3acc7a8b6eb250f8d62d5970117abec3",
+  "lookRoomMd5": "29ce1982f004cbe5aeeb42f230d3f45d",
+  "kit": "tools/blender/meshy_interior_build.py",
+  "kitMd5": "8a7a0c0668084b48e9e4ec3a0c79126b",
+  "loader": "tools/blender/meshy_room_file.py",
+  "loaderMd5": "011a4a874ae7a3c174a0b55a00939dfc",
+  "roomSchema": "v2",
+  "layout": "default",
+  "argv": [
+   "--scene",
+   "cj_cell",
+   "--out",
+   "build",
+   "--no-bake"
+  ],
+  "blender": "5.2.1 LTS"
+ },
+ "layout": "default",
+ "layouts": {
+  "default": null,
+  "others": []
+ },
+ "light": {
+  "setting": "cell",
+  "weights": {
+   "candle": 1.0,
+   "moon": 40.0,
+   "fill": 4.0
+  },
+  "numbers": {
+   "candle_wall": 36.5,
+   "far_wall": 22.9,
+   "far_wall_is": "Wall_W",
+   "far_over_candle": 0.627,
+   "moon_patch": 42.7,
+   "floor_round": 42.7,
+   "moon_over_floor": 1.0,
+   "dim_floor": 42.7
+  },
+  "settings": {
+   "last": {
+    "label": "as the last build",
+    "mix": {
+     "candle": 1.0,
+     "moon": 1.0,
+     "fill": 1.0
+    },
+    "note": "the lamps at the look's own powers (the build of 2026-11-15 that the re-check judged: candle 38 W, moon 0.9, fill 16 W near-white): the dim half lighter and calmer. By light_numbers: the far wall 0.44 of the candle wall, the moon's patch 1.25 times the floor round it"
+   },
+   "midway": {
+    "label": "midway",
+    "mix": {
+     "candle": 1.0,
+     "moon": 2.3,
+     "fill": 0.6
+    },
+    "note": "half way between the other two in those two numbers (the far wall over the candle wall, the moon's patch over the floor round it; the manifest's light.numbers has them for every build)"
+   },
+   "first": {
+    "label": "as the first build",
+    "mix": {
+     "candle": 1.0,
+     "moon": 3.5,
+     "fill": 0.3
+    },
+    "note": "the first build's contrast (it had a 7 W warm fill and let the dim half fall under ink): the fill at 0.3 and the moon at 3.5 times, so the far wall is 0.34 of the candle wall and the patch 1.75 times the floor (the first build: 0.36 and 1.62 by the same measure). The ink floor keeps the dim half's floor and furniture above ink, so the options differ most in the far walls, the ceiling's dim part and the moon's patch"
+   },
+   "cell": {
+    "label": "the cell",
+    "mix": {
+     "candle": 1.0,
+     "moon": 40.0,
+     "fill": 4.0
+    }
+   }
+  },
+  "note": "numbers: meshy_room_build.light_numbers (display luminance 0..255)",
+  "exposureFrom": [
+   "cj.lt_lamp"
+  ],
+  "hosts": [
+   "cj.lamp"
+  ]
+ },
+ "spots": [],
+ "pillows": [],
+ "area": {
+  "name": "Area_room_cj_cell",
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "extras": {
+   "wdi_indoor": true,
+   "wdi_exposure": 6.3,
+   "wdi_baked": true,
+   "wdi_k": 0.07955409114867418,
+   "wdi_scene": "cj_cell",
+   "wdi_name": "The county jail",
+   "wdi_light_mode": "COMPAT",
+   "wdi_color0": "baked diffuse light (direct + indirect) x wdi_k, linear, FLOAT VEC3; unlit materials"
+  }
+ },
+ "bounds": {
+  "room": [
+   -5.0,
+   -3.0,
+   0.0,
+   5.0,
+   3.0,
+   2.7
+  ],
+  "wallThickness": 0.3
+ },
+ "openings": [
+  {
+   "id": "cj.window",
+   "kind": "window",
+   "side": "N",
+   "tile": [
+    5,
+    0
+   ],
+   "at": -0.5,
+   "a": -0.85,
+   "b": -0.15,
+   "z0": 1.95,
+   "z1": 2.5,
+   "style": "barred",
+   "portal": null,
+   "prop": "cj.window",
+   "outside": "sky",
+   "foot": [
+    -0.5,
+    3.0
+   ]
+  }
+ ],
+ "sceneFlags": {
+  "dark": false
+ },
+ "spawns": [
+  {
+   "name": "Spawn_cj_cell_cell_1",
+   "local": [
+    -3.5,
+    1.5,
+    0.0
+   ],
+   "facing": "e",
+   "label": "In the cell",
+   "district": "The county jail",
+   "tile": [
+    2,
+    2
+   ],
+   "facingScene": "s",
+   "clearAheadM": 8.5
+  },
+  {
+   "name": "Spawn_cj_cell_cell_2",
+   "local": [
+    -1.5,
+    1.5,
+    0.0
+   ],
+   "facing": "e",
+   "label": "In the cell",
+   "district": "The county jail",
+   "tile": [
+    4,
+    2
+   ],
+   "facingScene": "s",
+   "clearAheadM": 6.5
+  },
+  {
+   "name": "Spawn_cj_cell_cell_3",
+   "local": [
+    0.5,
+    1.5,
+    0.0
+   ],
+   "facing": "e",
+   "label": "In the cell",
+   "district": "The county jail",
+   "tile": [
+    6,
+    2
+   ],
+   "facingScene": "s",
+   "clearAheadM": 4.5
+  },
+  {
+   "name": "Spawn_cj_cell_cell_4",
+   "local": [
+    2.5,
+    1.5,
+    0.0
+   ],
+   "facing": "e",
+   "label": "In the cell",
+   "district": "The county jail",
+   "tile": [
+    8,
+    2
+   ],
+   "facingScene": "s",
+   "clearAheadM": 2.5
+  },
+  {
+   "name": "Spawn_cj_cell_cell_5",
+   "local": [
+    -3.5,
+    -1.5,
+    0.0
+   ],
+   "facing": "e",
+   "label": "In the cell",
+   "district": "The county jail",
+   "tile": [
+    2,
+    5
+   ],
+   "facingScene": "s",
+   "clearAheadM": 8.5
+  },
+  {
+   "name": "Spawn_cj_cell_cell_6",
+   "local": [
+    -1.5,
+    -1.5,
+    0.0
+   ],
+   "facing": "e",
+   "label": "In the cell",
+   "district": "The county jail",
+   "tile": [
+    4,
+    5
+   ],
+   "facingScene": "s",
+   "clearAheadM": 6.5
+  },
+  {
+   "name": "Spawn_cj_cell_cell_7",
+   "local": [
+    0.5,
+    -1.5,
+    0.0
+   ],
+   "facing": "w",
+   "label": "In the cell",
+   "district": "The county jail",
+   "tile": [
+    6,
+    5
+   ],
+   "facingScene": "s",
+   "clearAheadM": 5.5
+  },
+  {
+   "name": "Spawn_cj_cell_cell_8",
+   "local": [
+    2.5,
+    -1.5,
+    0.0
+   ],
+   "facing": "n",
+   "label": "In the cell",
+   "district": "The county jail",
+   "tile": [
+    8,
+    5
+   ],
+   "facingScene": "s",
+   "clearAheadM": 4.5
+  },
+  {
+   "name": "Spawn_cj_cell_cell_9",
+   "local": [
+    -1.5,
+    -2.15,
+    0.0
+   ],
+   "facing": "e",
+   "label": "In the cell",
+   "district": "The county jail",
+   "tile": [
+    4,
+    6
+   ],
+   "facingScene": "s",
+   "clearAheadM": 6.5,
+   "moved": {
+    "fromM": [
+     -1.5,
+     -2.5
+    ],
+    "sideRunBeforeM": 0.5,
+    "sideRunM": 0.85
+   }
+  },
+  {
+   "name": "Spawn_cj_cell_cell_10",
+   "local": [
+    1.5,
+    -2.15,
+    0.0
+   ],
+   "facing": "n",
+   "label": "In the cell",
+   "district": "The county jail",
+   "tile": [
+    7,
+    6
+   ],
+   "facingScene": "s",
+   "clearAheadM": 5.15,
+   "moved": {
+    "fromM": [
+     1.5,
+     -2.5
+    ],
+    "sideRunBeforeM": 0.5,
+    "sideRunM": 0.85
+   }
+  }
+ ],
+ "portals": [],
+ "lights": [
+  {
+   "name": "cj_cell_Light_cj_lt_lamp",
+   "id": "cj.lt_lamp",
+   "kind": "lamp",
+   "type": "POINT",
+   "location": [
+    4.788,
+    2.5,
+    1.038
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 3.0231,
+   "gltfIntensity": 0.24057,
+   "role": "lamp",
+   "group": "candle",
+   "lightName": "cj.lt_lamp",
+   "anchor": {
+    "piece": "cj.lamp",
+    "name": "flame"
+   },
+   "at": [
+    4.788,
+    2.5,
+    1.026
+   ]
+  },
+  {
+   "name": "cj_cell_Light_cj_lt_moon",
+   "id": "cj.lt_moon",
+   "kind": "moon",
+   "type": "SPOT",
+   "location": [
+    -0.237,
+    4.183,
+    2.861
+   ],
+   "color": [
+    0.21223075687885284,
+    0.3915724754333496,
+    1.0
+   ],
+   "energyW": 1048.9668,
+   "gltfIntensity": 83.47413,
+   "role": "moon",
+   "group": "moon",
+   "lightName": "cj.lt_moon",
+   "window": "cj.window"
+  }
+ ],
+ "lightsDropped": [
+  {
+   "id": "cj.lt_window",
+   "reason": "a day and dusk light: the walk is night"
+  }
+ ],
+ "bakeGroups": [
+  {
+   "group": "candle",
+   "lights": [
+    "cj.lt_lamp"
+   ],
+   "vertices": 66663,
+   "seconds": null
+  },
+  {
+   "group": "moon",
+   "lights": [
+    "cj.lt_moon",
+    "world"
+   ],
+   "vertices": 66663,
+   "seconds": null
+  },
+  {
+   "group": "fill",
+   "lights": [
+    "fill panel"
+   ],
+   "vertices": 66663,
+   "seconds": null
+  }
+ ],
+ "glows": [],
+ "exposure": {
+  "E": 0.5011907742366474,
+  "E_pool": 0.5011907742366474,
+  "E_cap": 7.015216206938353,
+  "pool_p90": 0.1562091303396563,
+  "hot_p99": 1.0933613257910013,
+  "hot_p99_display": 0.6990481206758629,
+  "far_p2": 0.00031569773298253863,
+  "far_p10": 0.0003358435723675143,
+  "ink_D": 0.01101676564186678,
+  "far_p2_over_ink": 0.01436218182013191,
+  "far_p10_over_ink": 0.015278685734913576,
+  "far_p10_display": 0.0,
+  "ink_display": 0.07902901960784313,
+  "k": 0.07955409114867418,
+  "wdi_exposure": 6.300000000000001,
+  "ink_target_luma": 22.65,
+  "below_ink_vertices": 63458,
+  "total_vertices": 66663,
+  "below_ink_share": 0.9519,
+  "lilac_fixed_vertices": 0,
+  "purple_guard_vertices": 330,
+  "step_ratio": 2.5,
+  "step_raised_vertices": 225,
+  "hot_eased_vertices": 1143,
+  "share_at_floor": {
+   "cj_cell_Wall_S": 1.0,
+   "cj_cell_Wall_W": 1.0,
+   "cj_cell_cj_bench": 1.0,
+   "cj_cell_cj_stool": 1.0,
+   "cj_cell_cj_sparring_post": 1.0,
+   "cj_cell_cj_scrub_pail": 1.0,
+   "cj_cell_Outside_Ground_N": 0.996,
+   "cj_cell_Floor": 0.967,
+   "cj_cell_cj_barbell": 0.947,
+   "cj_cell_Ceiling": 0.786,
+   "cj_cell_Wall_N": 0.75,
+   "cj_cell_Wall_E": 0.648
+  },
+  "corners": {
+   "SW": {
+    "vertices": 963,
+    "raw_median_ink": 0.08,
+    "raw_p5_ink": 0.01,
+    "lifted_median_ink": 1.14,
+    "lifted_p5_ink": 1.13,
+    "display_median": 0.091
+   },
+   "SE": {
+    "vertices": 995,
+    "raw_median_ink": 0.06,
+    "raw_p5_ink": 0.02,
+    "lifted_median_ink": 1.16,
+    "lifted_p5_ink": 1.13,
+    "display_median": 0.094
+   },
+   "NW": {
+    "vertices": 1062,
+    "raw_median_ink": 0.05,
+    "raw_p5_ink": 0.01,
+    "lifted_median_ink": 1.14,
+    "lifted_p5_ink": 1.13,
+    "display_median": 0.092
+   },
+   "NE": {
+    "vertices": 873,
+    "raw_median_ink": 3.52,
+    "raw_p5_ink": 1.01,
+    "lifted_median_ink": 3.73,
+    "lifted_p5_ink": 2.16,
+    "display_median": 0.244
+   }
+  },
+  "bakeSeconds": 0.0,
+  "samples": 0,
+  "light": "cell",
+  "weights": {
+   "candle": 1.0,
+   "moon": 40.0,
+   "fill": 4.0
+  },
+  "lightNumbers": {
+   "candle_wall": 36.5,
+   "far_wall": 22.9,
+   "far_wall_is": "Wall_W",
+   "far_over_candle": 0.627,
+   "moon_patch": 42.7,
+   "floor_round": 42.7,
+   "moon_over_floor": 1.0,
+   "dim_floor": 42.7
+  }
+ },
+ "counts": {
+  "triangles": 122646,
+  "vertices": 67659
+ },
+ "perObject": {
+  "cj_cell_Floor": [
+   48000,
+   24321
+  ],
+  "cj_cell_Ceiling": [
+   12000,
+   6161
+  ],
+  "cj_cell_Wall_S": [
+   10800,
+   5628
+  ],
+  "cj_cell_Wall_E": [
+   6480,
+   3388
+  ],
+  "cj_cell_Wall_N": [
+   11032,
+   5829
+  ],
+  "cj_cell_Wall_W": [
+   6480,
+   3388
+  ],
+  "cj_cell_Window_cj_window": [
+   680,
+   417
+  ],
+  "cj_cell_WindowGlass_cj_window": [
+   2,
+   4
+  ],
+  "cj_cell_Outside_Ground_N": [
+   6816,
+   3528
+  ],
+  "cj_cell_Outside_Sky_N": [
+   1872,
+   981
+  ],
+  "cj_cell_cj_bench": [
+   1897,
+   1332
+  ],
+  "cj_cell_cj_lamp": [
+   7883,
+   5953
+  ],
+  "cj_cell_cj_lamp_flame": [
+   18,
+   11
+  ],
+  "cj_cell_cj_stool": [
+   3846,
+   3122
+  ],
+  "cj_cell_cj_barbell": [
+   896,
+   450
+  ],
+  "cj_cell_cj_sparring_post": [
+   576,
+   290
+  ],
+  "cj_cell_cj_scrub_pail": [
+   3368,
+   2856
+  ]
+ },
+ "materials": [
+  {
+   "name": "cj_cell_M_floor",
+   "kind": "surface",
+   "image": "cj_cell_T_floor",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.84,
+    0.84,
+    0.81
+   ],
+   "albedo": [
+    0.0801,
+    0.068,
+    0.0515
+   ],
+   "exported": null
+  },
+  {
+   "name": "cj_cell_M_wall",
+   "kind": "surface",
+   "image": "cj_cell_T_plaster",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.335,
+    0.3198,
+    0.2722
+   ],
+   "albedo": [
+    0.2747,
+    0.2623,
+    0.2232
+   ],
+   "exported": null
+  },
+  {
+   "name": "cj_cell_M_ceiling",
+   "kind": "surface",
+   "image": "cj_cell_T_plaster",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.4054,
+    0.3829,
+    0.3248
+   ],
+   "albedo": [
+    0.3325,
+    0.314,
+    0.2664
+   ],
+   "exported": null
+  },
+  {
+   "name": "cj_cell_M_wood",
+   "kind": "surface",
+   "image": "cj_cell_T_wood",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.0567,
+    0.0334,
+    0.0188
+   ],
+   "albedo": [
+    0.0482,
+    0.0284,
+    0.016
+   ],
+   "exported": null
+  },
+  {
+   "name": "cj_cell_M_iron",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.035,
+    0.034,
+    0.033
+   ],
+   "albedo": [
+    0.035,
+    0.034,
+    0.033
+   ],
+   "exported": null
+  },
+  {
+   "name": "cj_cell_M_stone",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.2051,
+    0.1946,
+    0.1683
+   ],
+   "albedo": [
+    0.2051,
+    0.1946,
+    0.1683
+   ],
+   "exported": null
+  },
+  {
+   "name": "cj_cell_M_snow",
+   "kind": "surface",
+   "image": "cj_cell_T_snow",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.8148,
+    0.855,
+    0.9131
+   ],
+   "albedo": [
+    0.7334,
+    0.7695,
+    0.8218
+   ],
+   "exported": null
+  },
+  {
+   "name": "cj_cell_M_glass",
+   "kind": "glass",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.0031746031746031746,
+    0.0041269841269841265,
+    0.006349206349206349
+   ]
+  },
+  {
+   "name": "cj_cell_M_flame",
+   "kind": "emit",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.9523809523809523,
+    0.5396825396825397,
+    0.20634920634920634
+   ]
+  },
+  {
+   "name": "cj_cell_M_sky",
+   "kind": "sky",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": null,
+   "exported": null
+  },
+  {
+   "name": "cj_cell_M_painted_wooden_bench",
+   "kind": "surface",
+   "image": "cj_cell_T_painted_wooden_bench",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0526,
+    0.0286,
+    0.016
+   ],
+   "exported": null
+  },
+  {
+   "name": "cj_cell_M_side_table_tall_01",
+   "kind": "surface",
+   "image": "cj_cell_T_side_table_tall_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0558,
+    0.0304,
+    0.0152
+   ],
+   "exported": null
+  },
+  {
+   "name": "cj_cell_M_wooden_candlestick",
+   "kind": "surface",
+   "image": "cj_cell_T_wooden_candlestick",
+   "imageSize": [
+    256,
+    256
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1412,
+    0.085,
+    0.0484
+   ],
+   "exported": null
+  },
+  {
+   "name": "cj_cell_M_wooden_stool_01",
+   "kind": "surface",
+   "image": "cj_cell_T_wooden_stool_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1703,
+    0.1138,
+    0.0762
+   ],
+   "exported": null
+  },
+  {
+   "name": "cj_cell_M_box_iron",
+   "kind": "surface",
+   "image": "cj_cell_T_box_stone",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.1368,
+    0.1368,
+    0.1494
+   ],
+   "albedo": [
+    0.1095,
+    0.1095,
+    0.1195
+   ],
+   "exported": null
+  },
+  {
+   "name": "cj_cell_M_wooden_bucket_01",
+   "kind": "surface",
+   "image": "cj_cell_T_wooden_bucket_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1202,
+    0.0524,
+    0.0232
+   ],
+   "exported": null
+  }
+ ],
+ "pieces": [
+  {
+   "id": "cj.bench",
+   "slug": "painted_wooden_bench",
+   "size": [
+    0.498,
+    1.167,
+    0.892
+   ],
+   "box": [
+    4.482,
+    -0.084,
+    0.0,
+    4.98,
+    1.084,
+    0.892
+   ],
+   "centre": [
+    4.731,
+    0.5
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    0.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "painted_wooden_bench",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "tile": [
+    11,
+    3
+   ],
+   "tileCentre": [
+    5.5,
+    0.5
+   ],
+   "fromTileM": 0.769,
+   "fromTileXY": [
+    -0.769,
+    0.0
+   ],
+   "refXY": [
+    5.5,
+    0.5
+   ],
+   "fromRefM": 0.769
+  },
+  {
+   "id": "cj.lamp",
+   "slug": "side_table_tall_01",
+   "size": [
+    0.384,
+    0.384,
+    1.011
+   ],
+   "box": [
+    4.596,
+    2.308,
+    0.0,
+    4.98,
+    2.692,
+    1.011
+   ],
+   "centre": [
+    4.788,
+    2.5
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    2.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "side_table_tall_01",
+    "scale": 1.0,
+    "centre": true,
+    "extras": [
+     "flame"
+    ],
+    "lod": 0.5
+   },
+   "tile": [
+    11,
+    1
+   ],
+   "tileCentre": [
+    5.5,
+    2.5
+   ],
+   "fromTileM": 0.712,
+   "fromTileXY": [
+    -0.712,
+    0.0
+   ],
+   "refXY": [
+    5.5,
+    2.5
+   ],
+   "fromRefM": 0.712
+  },
+  {
+   "id": "cj.stool",
+   "slug": "wooden_stool_01",
+   "size": [
+    0.442,
+    0.425,
+    0.437
+   ],
+   "box": [
+    -4.98,
+    -0.713,
+    0.0,
+    -4.538,
+    -0.287,
+    0.437
+   ],
+   "centre": [
+    -4.759,
+    -0.5
+   ],
+   "face": "E",
+   "place": [
+    "wall",
+    "W",
+    -0.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_stool_01",
+    "scale": 1.0,
+    "lod": 0.35
+   },
+   "tile": [
+    0,
+    4
+   ],
+   "tileCentre": [
+    -5.5,
+    -0.5
+   ],
+   "fromTileM": 0.741,
+   "fromTileXY": [
+    0.741,
+    0.0
+   ],
+   "refXY": [
+    -5.5,
+    -0.5
+   ],
+   "fromRefM": 0.741
+  },
+  {
+   "id": "cj.barbell",
+   "slug": "box",
+   "size": [
+    0.35,
+    1.3,
+    0.65
+   ],
+   "box": [
+    4.63,
+    -1.6,
+    0.0,
+    4.98,
+    -0.3,
+    0.65
+   ],
+   "centre": [
+    4.805,
+    -0.95
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    -0.95
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     1.3,
+     0.35,
+     0.65
+    ],
+    "label": "Barbell: an iron bar with two cast plates, resting on a low wooden stand"
+   },
+   "tile": [
+    10,
+    4
+   ],
+   "tileCentre": [
+    4.5,
+    -0.5
+   ],
+   "fromTileM": 0.544,
+   "fromTileXY": [
+    0.305,
+    -0.45
+   ],
+   "refXY": [
+    4.5,
+    -0.5
+   ],
+   "fromRefM": 0.544,
+   "moved": "D4: from its tile (10,4), (4.5, -0.5), to the east wall's foot, north to south from y -1.6 to -0.3 (0.6 m from the tile's centre): laid east to west across the tile it left tiles (9,4) and (10,4) with no standing room between it and the bench's south end (the first no-bake build's walk)"
+  },
+  {
+   "id": "cj.sparring_post",
+   "slug": "box",
+   "size": [
+    0.3,
+    0.3,
+    1.7
+   ],
+   "box": [
+    4.5,
+    -2.8,
+    0.0,
+    4.8,
+    -2.5,
+    1.7
+   ],
+   "centre": [
+    4.65,
+    -2.65
+   ],
+   "face": "W",
+   "place": [
+    "at",
+    4.65,
+    -2.65
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.3,
+     0.3,
+     1.7
+    ],
+    "label": "Sparring post: a leather-padded timber post on a cross foot"
+   },
+   "tile": [
+    10,
+    6
+   ],
+   "tileCentre": [
+    4.5,
+    -2.5
+   ],
+   "fromTileM": 0.212,
+   "fromTileXY": [
+    0.15,
+    -0.15
+   ],
+   "refXY": [
+    4.5,
+    -2.5
+   ],
+   "fromRefM": 0.212,
+   "moved": "D4: 0.21 m from its tile's centre (4.5, -2.5) into the south-east corner, so the tile (10,6) keeps standing room beside it (the first no-bake build's walk)"
+  },
+  {
+   "id": "cj.scrub_pail",
+   "slug": "wooden_bucket_01",
+   "size": [
+    0.341,
+    0.367,
+    0.551
+   ],
+   "box": [
+    -4.671,
+    -2.684,
+    0.0,
+    -4.329,
+    -2.316,
+    0.551
+   ],
+   "centre": [
+    -4.5,
+    -2.5
+   ],
+   "face": "E",
+   "place": [
+    "at",
+    -4.5,
+    -2.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_bucket_01",
+    "scale": 1.0,
+    "lod": 0.4
+   },
+   "tile": [
+    1,
+    6
+   ],
+   "tileCentre": [
+    -4.5,
+    -2.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    -4.5,
+    -2.5
+   ],
+   "fromRefM": 0.0
+  }
+ ],
+ "greyBoxes": [
+  {
+   "id": "cj.barbell",
+   "label": "Barbell: an iron bar with two cast plates, resting on a low wooden stand",
+   "size": [
+    1.3,
+    0.35,
+    0.65
+   ],
+   "box": [
+    4.63,
+    -1.6,
+    0.0,
+    4.98,
+    -0.3,
+    0.65
+   ]
+  },
+  {
+   "id": "cj.sparring_post",
+   "label": "Sparring post: a leather-padded timber post on a cross foot",
+   "size": [
+    0.3,
+    0.3,
+    1.7
+   ],
+   "box": [
+    4.5,
+    -2.8,
+    0.0,
+    4.8,
+    -2.5,
+    1.7
+   ]
+  }
+ ],
+ "coverage": {
+  "cj.bench": {
+   "by": "piece",
+   "id": "cj.bench"
+  },
+  "cj.lamp": {
+   "by": "piece",
+   "id": "cj.lamp"
+  },
+  "cj.stool": {
+   "by": "piece",
+   "id": "cj.stool"
+  },
+  "cj.barbell": {
+   "by": "piece",
+   "id": "cj.barbell"
+  },
+  "cj.sparring_post": {
+   "by": "piece",
+   "id": "cj.sparring_post"
+  },
+  "cj.scrub_pail": {
+   "by": "piece",
+   "id": "cj.scrub_pail"
+  },
+  "cj.window": {
+   "by": "opening",
+   "id": "cj.window"
+  }
+ },
+ "skip": {},
+ "noColor0": [
+  "cj.lamp:flame",
+  "cj.window:glass",
+  "sky_n"
+ ],
+ "collision": {
+  "name": "HM_Collision_room_cj_cell",
+  "boxes": 34,
+  "triangles": 408,
+  "boxesSha1": "1ded8d03d06c212b61227c99ad3f80e8c6809cc0"
+ },
+ "walk": {
+  "r0.30": {
+   "spawnFree": true,
+   "reachableShare": 0.806,
+   "tilesReached": 60,
+   "tilesNotReached": [],
+   "portalNearestReachM": null,
+   "portalFires": null,
+   "pieceNearestM": {
+    "cj.bench": 0.309,
+    "cj.lamp": 0.204,
+    "cj.stool": 0.114,
+    "cj.barbell": 0.307,
+    "cj.sparring_post": 0.309,
+    "cj.scrub_pail": 0.117
+   }
+  },
+  "r0.35": {
+   "spawnFree": true,
+   "reachableShare": 0.781,
+   "tilesReached": 57,
+   "tilesNotReached": [
+    [
+     10,
+     3
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     10,
+     6
+    ]
+   ],
+   "portalNearestReachM": null,
+   "portalFires": null,
+   "pieceNearestM": {
+    "cj.bench": 0.358,
+    "cj.lamp": 0.257,
+    "cj.stool": 0.131,
+    "cj.barbell": 0.352,
+    "cj.sparring_post": 0.357,
+    "cj.scrub_pail": 0.147
+   }
+  },
+  "r0.40": {
+   "spawnFree": true,
+   "reachableShare": 0.759,
+   "tilesReached": 57,
+   "tilesNotReached": [
+    [
+     10,
+     3
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     10,
+     6
+    ]
+   ],
+   "portalNearestReachM": null,
+   "portalFires": null,
+   "pieceNearestM": {
+    "cj.bench": 0.407,
+    "cj.lamp": 0.307,
+    "cj.stool": 0.145,
+    "cj.barbell": 0.395,
+    "cj.sparring_post": 0.407,
+    "cj.scrub_pail": 0.175
+   }
+  }
+ },
+ "checks": {
+  "intersections": [],
+  "floating": [],
+  "backed": {
+   "cj.bench": {
+    "E": 0.02
+   },
+   "cj.lamp": {
+    "E": 0.02
+   },
+   "cj.stool": {
+    "W": 0.02
+   },
+   "cj.barbell": {
+    "E": 0.02
+   },
+   "cj.sparring_post": {
+    "S": 0.2,
+    "E": 0.2
+   },
+   "cj.scrub_pail": {}
+  }
+ },
+ "notes": [],
+ "polyHaven": {
+  "models": [
+   "painted_wooden_bench",
+   "side_table_tall_01",
+   "wooden_bucket_01",
+   "wooden_candlestick",
+   "wooden_stool_01"
+  ],
+  "textures": [
+   "beige_wall_001",
+   "dark_wood",
+   "rock_wall_08",
+   "snow_02"
+  ]
+ },
+ "meshy": [],
+ "needsOwner": [],
+ "seconds": 50.9
+}

@@ -1,0 +1,5270 @@
+{
+ "version": 1,
+ "scene": "cellar",
+ "name": "The Undercroft",
+ "built": "2026-12-18 00:54:24",
+ "script": "tools/blender/meshy_room_build.py",
+ "source": {
+  "script": "tools/blender/meshy_room_build.py",
+  "scriptMd5": "2bc27b19a54bc31f922f3251f041ccb7",
+  "room": "tools/blender/meshy_rooms/cellar.json",
+  "roomMd5": "450639361b7128798910e1fa514cf18e",
+  "roomBakeMd5": "47d6f4042f2f56c381df2a78e9e64831",
+  "look": "tools/blender/meshy_looks/interior_fp.json",
+  "lookMd5": "a7cf9838667302c7edcf6986b2528cf1",
+  "lookBakeMd5": "312afe9117de7407445cb9aa940f49d7",
+  "lookRoomMd5": "4ee12b4229ebe0e03ef3fe847aef90cc",
+  "kit": "tools/blender/meshy_interior_build.py",
+  "kitMd5": "8a7a0c0668084b48e9e4ec3a0c79126b",
+  "loader": "tools/blender/meshy_room_file.py",
+  "loaderMd5": "011a4a874ae7a3c174a0b55a00939dfc",
+  "roomSchema": "v2",
+  "layout": "default",
+  "argv": [
+   "--scene",
+   "cellar",
+   "--out",
+   "build",
+   "--no-bake"
+  ],
+  "blender": "5.2.1 LTS"
+ },
+ "layout": "default",
+ "layouts": {
+  "default": null,
+  "others": []
+ },
+ "light": {
+  "setting": "cellar",
+  "weights": {
+   "candle": 1.0,
+   "fill": 6.0
+  },
+  "numbers": {
+   "candle_wall": 35.4,
+   "far_wall": 23.0,
+   "far_wall_is": "Wall_S",
+   "far_over_candle": 0.65,
+   "dim_floor": 42.8
+  },
+  "settings": {
+   "last": {
+    "label": "as the last build",
+    "mix": {
+     "candle": 1.0,
+     "moon": 1.0,
+     "fill": 1.0
+    },
+    "note": "the lamps at the look's own powers (the build of 2026-11-15 that the re-check judged: candle 38 W, moon 0.9, fill 16 W near-white): the dim half lighter and calmer. By light_numbers: the far wall 0.44 of the candle wall, the moon's patch 1.25 times the floor round it"
+   },
+   "midway": {
+    "label": "midway",
+    "mix": {
+     "candle": 1.0,
+     "moon": 2.3,
+     "fill": 0.6
+    },
+    "note": "half way between the other two in those two numbers (the far wall over the candle wall, the moon's patch over the floor round it; the manifest's light.numbers has them for every build)"
+   },
+   "first": {
+    "label": "as the first build",
+    "mix": {
+     "candle": 1.0,
+     "moon": 3.5,
+     "fill": 0.3
+    },
+    "note": "the first build's contrast (it had a 7 W warm fill and let the dim half fall under ink): the fill at 0.3 and the moon at 3.5 times, so the far wall is 0.34 of the candle wall and the patch 1.75 times the floor (the first build: 0.36 and 1.62 by the same measure). The ink floor keeps the dim half's floor and furniture above ink, so the options differ most in the far walls, the ceiling's dim part and the moon's patch"
+   },
+   "cellar": {
+    "label": "the undercroft",
+    "mix": {
+     "candle": 1.0,
+     "fill": 6.0
+    }
+   }
+  },
+  "note": "numbers: meshy_room_build.light_numbers (display luminance 0..255)",
+  "exposureFrom": [
+   "cl.lt_torch_well",
+   "cl.lt_torch_trap",
+   "cl.lt_torch_crypt"
+  ],
+  "hosts": [
+   "cl.brand_well",
+   "cl.brand_trap",
+   "cl.brand_crypt"
+  ]
+ },
+ "spots": [
+  {
+   "id": "cl.wine_rack_n",
+   "kind": "hide",
+   "variant": "wineRack",
+   "tile": [
+    8,
+    3
+   ],
+   "tileCentre": [
+    -5.5,
+    4.5
+   ],
+   "piece": "cl.wine_rack_n",
+   "centre": [
+    -5.5,
+    4.5
+   ],
+   "box": [
+    -6.118,
+    4.238,
+    0.0,
+    -4.882,
+    4.762,
+    1.857
+   ],
+   "fromTileM": 0.0,
+   "face": "S",
+   "bodyNearestM": {
+    "r0.30": 0.281,
+    "r0.35": 0.33,
+    "r0.40": 0.38
+   }
+  },
+  {
+   "id": "cl.wine_rack_s",
+   "kind": "hide",
+   "variant": "wineRack",
+   "tile": [
+    19,
+    12
+   ],
+   "tileCentre": [
+    5.5,
+    -4.5
+   ],
+   "piece": "cl.wine_rack_s",
+   "centre": [
+    5.5,
+    -4.5
+   ],
+   "box": [
+    4.882,
+    -4.762,
+    0.0,
+    6.118,
+    -4.238,
+    1.857
+   ],
+   "fromTileM": 0.0,
+   "face": "N",
+   "bodyNearestM": {
+    "r0.30": 0.286,
+    "r0.35": 0.335,
+    "r0.40": 0.386
+   }
+  },
+  {
+   "id": "cl.dump",
+   "kind": "body",
+   "variant": "dumpSpot",
+   "tile": [
+    5,
+    13
+   ],
+   "tileCentre": [
+    -8.5,
+    -5.5
+   ],
+   "piece": "cl.dump",
+   "centre": [
+    -8.5,
+    -5.5
+   ],
+   "box": [
+    -9.05,
+    -5.95,
+    0.0,
+    -7.95,
+    -5.05,
+    0.25
+   ],
+   "fromTileM": 0.0,
+   "face": "S",
+   "bodyNearestM": {
+    "r0.30": 0.0,
+    "r0.35": 0.0,
+    "r0.40": 0.0
+   }
+  }
+ ],
+ "pillows": [],
+ "area": {
+  "name": "Area_room_cellar",
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "extras": {
+   "wdi_indoor": true,
+   "wdi_exposure": 6.3,
+   "wdi_baked": true,
+   "wdi_k": 0.1198027588230137,
+   "wdi_scene": "cellar",
+   "wdi_name": "The Undercroft",
+   "wdi_light_mode": "COMPAT",
+   "wdi_color0": "baked diffuse light (direct + indirect) x wdi_k, linear, FLOAT VEC3; unlit materials"
+  }
+ },
+ "bounds": {
+  "room": [
+   -13.0,
+   -7.0,
+   0.0,
+   13.0,
+   7.0,
+   2.6
+  ],
+  "wallThickness": 0.3
+ },
+ "openings": [
+  {
+   "id": "cl.well",
+   "kind": "hatch",
+   "side": "N",
+   "tile": [
+    14,
+    0
+   ],
+   "at": 0.5,
+   "a": 0.05,
+   "b": 0.95,
+   "z0": null,
+   "z1": null,
+   "style": null,
+   "portal": "cl.well",
+   "prop": null,
+   "outside": null,
+   "foot": [
+    0.5,
+    7.0
+   ]
+  },
+  {
+   "id": "cl.trap",
+   "kind": "hatch",
+   "side": "E",
+   "tile": [
+    27,
+    8
+   ],
+   "at": -0.5,
+   "a": -0.95,
+   "b": -0.05,
+   "z0": null,
+   "z1": null,
+   "style": null,
+   "portal": "cl.trap",
+   "prop": null,
+   "outside": null,
+   "foot": [
+    13.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "cl.crypt",
+   "kind": "stairs",
+   "side": "W",
+   "tile": [
+    0,
+    8
+   ],
+   "at": -0.5,
+   "a": -0.95,
+   "b": -0.05,
+   "z0": null,
+   "z1": null,
+   "style": null,
+   "portal": "cl.crypt",
+   "prop": null,
+   "outside": null,
+   "foot": [
+    -13.0,
+    -0.5
+   ],
+   "flight": {
+    "up": true,
+    "well": [
+     -13.0,
+     -3.0,
+     -12.1,
+     -1.4
+    ],
+    "dir": "S",
+    "riser": 0.26,
+    "tread": 0.2,
+    "over": 1.0,
+    "base": -1.0,
+    "head": -1.0,
+    "near": 0.4,
+    "far": 2.0,
+    "length": 2.0,
+    "steps": [
+     [
+      0.0,
+      0.2,
+      0.26
+     ],
+     [
+      0.2,
+      0.4,
+      0.52
+     ],
+     [
+      0.4,
+      0.6,
+      0.78
+     ],
+     [
+      0.6,
+      0.8,
+      1.04
+     ],
+     [
+      0.8,
+      1.0,
+      1.3
+     ],
+     [
+      1.0,
+      1.2,
+      1.56
+     ],
+     [
+      1.2,
+      1.4,
+      1.82
+     ],
+     [
+      1.4,
+      1.6,
+      2.08
+     ],
+     [
+      1.6,
+      1.8,
+      2.34
+     ],
+     [
+      1.8,
+      2.0,
+      2.6
+     ],
+     [
+      2.0,
+      2.2,
+      2.86
+     ],
+     [
+      2.2,
+      2.4,
+      3.12
+     ],
+     [
+      2.4,
+      2.6,
+      3.38
+     ],
+     [
+      2.6,
+      2.8,
+      3.64
+     ],
+     [
+      2.8,
+      3.0,
+      3.9
+     ]
+    ],
+    "top": 6.1,
+    "on_wall": [
+     "W"
+    ],
+    "rail": [],
+    "box": [
+     -13.0,
+     -3.0,
+     0.0,
+     -12.1,
+     -1.0,
+     2.6
+    ],
+    "built": {
+     "id": "cl.crypt",
+     "up": true,
+     "steps": 15,
+     "top": 6.1,
+     "rail": [],
+     "box": [
+      -13.0,
+      -3.0,
+      0.0,
+      -12.1,
+      -1.0,
+      2.6
+     ]
+    }
+   }
+  },
+  {
+   "id": "cl.wine_door",
+   "kind": "door",
+   "side": "N",
+   "tile": [
+    7,
+    0
+   ],
+   "at": -6.5,
+   "a": -6.9,
+   "b": -6.1,
+   "z0": 0.0,
+   "z1": 2.0,
+   "style": "panel",
+   "portal": null,
+   "prop": "cl.wine_door",
+   "outside": null,
+   "foot": [
+    -6.5,
+    7.0
+   ]
+  }
+ ],
+ "sceneFlags": {
+  "dark": true
+ },
+ "spawns": [
+  {
+   "name": "Spawn_cellar_well",
+   "local": [
+    0.5,
+    6.125,
+    0.0
+   ],
+   "facing": "s",
+   "label": "At the foot of the well ladder",
+   "district": "The Undercroft",
+   "tile": [
+    14,
+    1
+   ],
+   "moved": {
+    "fromM": [
+     0.5,
+     6.5
+    ],
+    "clearBeforeM": 0.378,
+    "clearM": 0.403,
+    "sideRunBeforeM": 0.525,
+    "sideRunM": 0.875
+   }
+  },
+  {
+   "name": "Spawn_cellar_trap",
+   "local": [
+    12.075,
+    -0.5,
+    0.0
+   ],
+   "facing": "w",
+   "label": "At the foot of the trap ladder",
+   "district": "The Undercroft",
+   "tile": [
+    26,
+    8
+   ],
+   "moved": {
+    "fromM": [
+     12.5,
+     -0.5
+    ],
+    "clearBeforeM": 0.377,
+    "clearM": 0.402,
+    "sideRunBeforeM": 0.525,
+    "sideRunM": 0.9
+   }
+  },
+  {
+   "name": "Spawn_cellar_crypt",
+   "local": [
+    -12.05,
+    -0.5,
+    0.0
+   ],
+   "facing": "e",
+   "label": "At the foot of the crypt stair",
+   "district": "The Undercroft",
+   "tile": [
+    1,
+    8
+   ],
+   "moved": {
+    "fromM": [
+     -12.5,
+     -0.5
+    ],
+    "sideRunBeforeM": 0.5,
+    "sideRunM": 0.9
+   }
+  }
+ ],
+ "portals": [
+  {
+   "name": "Portal_cl.well",
+   "id": "cl.well",
+   "local": [
+    0.5,
+    7.0,
+    0.0
+   ],
+   "to": "overworld",
+   "toSpawn": "well",
+   "kind": "hatch",
+   "tile": [
+    14,
+    0
+   ],
+   "placed": "marker_foot",
+   "opening": "cl.well",
+   "noise": "door",
+   "oneWay": false,
+   "elevationDelta": 4
+  },
+  {
+   "name": "Portal_cl.trap",
+   "id": "cl.trap",
+   "local": [
+    13.0,
+    -0.5,
+    0.0
+   ],
+   "to": "tavern_back",
+   "toSpawn": "trap",
+   "kind": "hatch",
+   "tile": [
+    27,
+    8
+   ],
+   "placed": "marker_foot",
+   "opening": "cl.trap",
+   "noise": "door",
+   "oneWay": false,
+   "elevationDelta": 3
+  },
+  {
+   "name": "Portal_cl.crypt",
+   "id": "cl.crypt",
+   "local": [
+    -13.0,
+    -0.5,
+    0.0
+   ],
+   "to": "chapel",
+   "toSpawn": "crypt",
+   "kind": "stairs",
+   "tile": [
+    0,
+    8
+   ],
+   "placed": "marker_foot",
+   "opening": "cl.crypt",
+   "noise": "door",
+   "oneWay": false,
+   "elevationDelta": 3
+  }
+ ],
+ "lights": [
+  {
+   "name": "cellar_Light_cl_lt_brand_well",
+   "id": "cl.lt_torch_well",
+   "kind": "wall",
+   "type": "POINT",
+   "location": [
+    -0.5,
+    6.79,
+    1.902
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 8.3862,
+   "gltfIntensity": 0.66735,
+   "role": "wall",
+   "group": "candle",
+   "lightName": "cl.lt_brand_well",
+   "anchor": {
+    "piece": "cl.brand_well",
+    "name": "flame"
+   },
+   "at": [
+    -0.5,
+    6.79,
+    1.89
+   ]
+  },
+  {
+   "name": "cellar_Light_cl_lt_brand_trap",
+   "id": "cl.lt_torch_trap",
+   "kind": "wall",
+   "type": "POINT",
+   "location": [
+    12.79,
+    0.5,
+    1.902
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 8.3862,
+   "gltfIntensity": 0.66735,
+   "role": "wall",
+   "group": "candle",
+   "lightName": "cl.lt_brand_trap",
+   "anchor": {
+    "piece": "cl.brand_trap",
+    "name": "flame"
+   },
+   "at": [
+    12.79,
+    0.5,
+    1.89
+   ]
+  },
+  {
+   "name": "cellar_Light_cl_lt_brand_crypt",
+   "id": "cl.lt_torch_crypt",
+   "kind": "wall",
+   "type": "POINT",
+   "location": [
+    -12.79,
+    0.5,
+    1.902
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 8.3862,
+   "gltfIntensity": 0.66735,
+   "role": "wall",
+   "group": "candle",
+   "lightName": "cl.lt_brand_crypt",
+   "anchor": {
+    "piece": "cl.brand_crypt",
+    "name": "flame"
+   },
+   "at": [
+    -12.79,
+    0.5,
+    1.89
+   ]
+  }
+ ],
+ "lightsDropped": [],
+ "bakeGroups": [
+  {
+   "group": "candle",
+   "lights": [
+    "cl.lt_torch_well",
+    "cl.lt_torch_trap",
+    "cl.lt_torch_crypt"
+   ],
+   "vertices": 366217,
+   "seconds": null
+  },
+  {
+   "group": "fill",
+   "lights": [
+    "fill panel"
+   ],
+   "vertices": 366217,
+   "seconds": null
+  }
+ ],
+ "glows": [
+  {
+   "name": "cellar_cl_brand_well_glow",
+   "light": "cl.lt_torch_well",
+   "piece": "cl.brand_well",
+   "shape": "cone",
+   "material": "M_flame",
+   "points": [
+    [
+     -0.5,
+     6.79,
+     1.87
+    ]
+   ]
+  },
+  {
+   "name": "cellar_cl_brand_trap_glow",
+   "light": "cl.lt_torch_trap",
+   "piece": "cl.brand_trap",
+   "shape": "cone",
+   "material": "M_flame",
+   "points": [
+    [
+     12.79,
+     0.5,
+     1.87
+    ]
+   ]
+  },
+  {
+   "name": "cellar_cl_brand_crypt_glow",
+   "light": "cl.lt_torch_crypt",
+   "piece": "cl.brand_crypt",
+   "shape": "cone",
+   "material": "M_flame",
+   "points": [
+    [
+     -12.79,
+     0.5,
+     1.87
+    ]
+   ]
+  },
+  {
+   "name": "cellar_cl_gas_alcove_n_glow",
+   "light": null,
+   "piece": "cl.gas_alcove_n",
+   "shape": "card",
+   "material": "M_teal",
+   "points": [
+    [
+     -10.5,
+     6.9,
+     0.5
+    ]
+   ]
+  },
+  {
+   "name": "cellar_cl_gas_alcove_s_glow",
+   "light": null,
+   "piece": "cl.gas_alcove_s",
+   "shape": "card",
+   "material": "M_teal",
+   "points": [
+    [
+     6.5,
+     -4.09,
+     0.5
+    ]
+   ]
+  }
+ ],
+ "exposure": {
+  "E": 0.7547573805849863,
+  "E_pool": 0.7547573805849863,
+  "E_cap": 6.984290789931458,
+  "pool_p90": 0.13760249473597802,
+  "hot_p99": 1.0982025696561932,
+  "hot_p99_display": 0.7645467006559435,
+  "far_p2": 0.0003854036784040707,
+  "far_p10": 0.0004515843121269616,
+  "ink_D": 0.01101676564186678,
+  "far_p2_over_ink": 0.026403962854090857,
+  "far_p10_over_ink": 0.03093799066024826,
+  "far_p10_display": 0.00011274770667202619,
+  "ink_display": 0.07902901960784313,
+  "pool_p90_each": [
+   0.137383,
+   0.137537,
+   0.137602
+  ],
+  "k": 0.1198027588230137,
+  "wdi_exposure": 6.300000000000001,
+  "ink_target_luma": 22.65,
+  "below_ink_vertices": 361627,
+  "total_vertices": 366217,
+  "below_ink_share": 0.9875,
+  "lilac_fixed_vertices": 0,
+  "purple_guard_vertices": 6,
+  "step_ratio": 2.5,
+  "step_raised_vertices": 24,
+  "hot_eased_vertices": 279,
+  "share_at_floor": {
+   "cellar_Wall_S": 1.0,
+   "cellar_Door_cl_wine_door": 1.0,
+   "cellar_cl_brand_well": 1.0,
+   "cellar_cl_brand_trap": 1.0,
+   "cellar_cl_brand_crypt": 1.0,
+   "cellar_cl_ossuary_0": 1.0,
+   "cellar_cl_gas_alcove_n": 1.0,
+   "cellar_cl_ossuary_1": 1.0,
+   "cellar_cl_water_bucket": 1.0,
+   "cellar_cl_planks": 1.0,
+   "cellar_cl_study_key": 1.0,
+   "cellar_cl_wine_rack_n": 1.0
+  },
+  "corners": {
+   "SW": {
+    "vertices": 794,
+    "raw_median_ink": 0.07,
+    "raw_p5_ink": 0.04,
+    "lifted_median_ink": 1.17,
+    "lifted_p5_ink": 1.15,
+    "display_median": 0.094
+   },
+   "SE": {
+    "vertices": 666,
+    "raw_median_ink": 0.21,
+    "raw_p5_ink": 0.04,
+    "lifted_median_ink": 1.17,
+    "lifted_p5_ink": 1.15,
+    "display_median": 0.094
+   },
+   "NW": {
+    "vertices": 686,
+    "raw_median_ink": 0.11,
+    "raw_p5_ink": 0.06,
+    "lifted_median_ink": 1.15,
+    "lifted_p5_ink": 1.15,
+    "display_median": 0.093
+   },
+   "NE": {
+    "vertices": 1082,
+    "raw_median_ink": 0.11,
+    "raw_p5_ink": 0.05,
+    "lifted_median_ink": 1.17,
+    "lifted_p5_ink": 1.15,
+    "display_median": 0.095
+   }
+  },
+  "bakeSeconds": 0.0,
+  "samples": 0,
+  "light": "cellar",
+  "weights": {
+   "candle": 1.0,
+   "fill": 6.0
+  },
+  "lightNumbers": {
+   "candle_wall": 35.4,
+   "far_wall": 23.0,
+   "far_wall_is": "Wall_S",
+   "far_over_candle": 0.65,
+   "dim_floor": 42.8
+  }
+ },
+ "counts": {
+  "triangles": 650210,
+  "vertices": 366261
+ },
+ "perObject": {
+  "cellar_Floor": [
+   291200,
+   146401
+  ],
+  "cellar_Ceiling": [
+   72512,
+   36801
+  ],
+  "cellar_Wall_S": [
+   27040,
+   14067
+  ],
+  "cellar_Wall_E": [
+   14560,
+   7587
+  ],
+  "cellar_Wall_N": [
+   26400,
+   14067
+  ],
+  "cellar_Wall_W": [
+   14560,
+   7587
+  ],
+  "cellar_Door_cl_wine_door": [
+   3564,
+   1830
+  ],
+  "cellar_DoorKnob_cl_wine_door": [
+   472,
+   250
+  ],
+  "cellar_Stairs_cl_crypt": [
+   15272,
+   8135
+  ],
+  "cellar_cl_vault_wall_w": [
+   18720,
+   9720
+  ],
+  "cellar_cl_vault_wall_c": [
+   18720,
+   9720
+  ],
+  "cellar_cl_vault_wall_e": [
+   18720,
+   9720
+  ],
+  "cellar_cl_brand_well": [
+   36,
+   20
+  ],
+  "cellar_cl_brand_well_arm": [
+   20,
+   12
+  ],
+  "cellar_cl_brand_trap": [
+   36,
+   20
+  ],
+  "cellar_cl_brand_trap_arm": [
+   20,
+   12
+  ],
+  "cellar_cl_brand_crypt": [
+   36,
+   20
+  ],
+  "cellar_cl_brand_crypt_arm": [
+   20,
+   12
+  ],
+  "cellar_cl_well_ladder_rail_a": [
+   260,
+   132
+  ],
+  "cellar_cl_well_ladder_rail_b": [
+   260,
+   132
+  ],
+  "cellar_cl_well_ladder_rung_0": [
+   36,
+   20
+  ],
+  "cellar_cl_well_ladder_rung_1": [
+   36,
+   20
+  ],
+  "cellar_cl_well_ladder_rung_2": [
+   36,
+   20
+  ],
+  "cellar_cl_well_ladder_rung_3": [
+   36,
+   20
+  ],
+  "cellar_cl_well_ladder_rung_4": [
+   36,
+   20
+  ],
+  "cellar_cl_well_ladder_rung_5": [
+   36,
+   20
+  ],
+  "cellar_cl_well_ladder_rung_6": [
+   36,
+   20
+  ],
+  "cellar_cl_well_ladder_rung_7": [
+   36,
+   20
+  ],
+  "cellar_cl_well_hatch": [
+   320,
+   162
+  ],
+  "cellar_cl_trap_hatch": [
+   320,
+   162
+  ],
+  "cellar_cl_trap_ladder_rail_a": [
+   260,
+   132
+  ],
+  "cellar_cl_trap_ladder_rail_b": [
+   260,
+   132
+  ],
+  "cellar_cl_trap_ladder_rung_0": [
+   36,
+   20
+  ],
+  "cellar_cl_trap_ladder_rung_1": [
+   36,
+   20
+  ],
+  "cellar_cl_trap_ladder_rung_2": [
+   36,
+   20
+  ],
+  "cellar_cl_trap_ladder_rung_3": [
+   36,
+   20
+  ],
+  "cellar_cl_trap_ladder_rung_4": [
+   36,
+   20
+  ],
+  "cellar_cl_trap_ladder_rung_5": [
+   36,
+   20
+  ],
+  "cellar_cl_trap_ladder_rung_6": [
+   36,
+   20
+  ],
+  "cellar_cl_trap_ladder_rung_7": [
+   36,
+   20
+  ],
+  "cellar_cl_crypt_gate": [
+   320,
+   162
+  ],
+  "cellar_cl_ossuary_0": [
+   896,
+   450
+  ],
+  "cellar_cl_gas_alcove_n": [
+   224,
+   114
+  ],
+  "cellar_cl_ossuary_1": [
+   896,
+   450
+  ],
+  "cellar_cl_dump": [
+   384,
+   194
+  ],
+  "cellar_cl_tin_crate": [
+   9432,
+   6890
+  ],
+  "cellar_cl_water_bucket": [
+   3368,
+   2856
+  ],
+  "cellar_cl_flour_sacks": [
+   5256,
+   3906
+  ],
+  "cellar_cl_planks": [
+   576,
+   290
+  ],
+  "cellar_cl_study_key": [
+   56,
+   30
+  ],
+  "cellar_cl_wine_rack_n": [
+   18264,
+   11038
+  ],
+  "cellar_cl_wine_rack_s": [
+   18264,
+   11038
+  ],
+  "cellar_cl_gas_alcove_s": [
+   224,
+   114
+  ],
+  "cellar_cl_wine_cask_0": [
+   7509,
+   7504
+  ],
+  "cellar_cl_wine_cask_1": [
+   7509,
+   7504
+  ],
+  "cellar_cl_wine_cask_2": [
+   7509,
+   7504
+  ],
+  "cellar_cl_wine_cask_3": [
+   7509,
+   7504
+  ],
+  "cellar_cl_barrel_0": [
+   7509,
+   7504
+  ],
+  "cellar_cl_barrel_1": [
+   7509,
+   7504
+  ],
+  "cellar_cl_bottle_crate_0": [
+   10344,
+   7732
+  ],
+  "cellar_cl_bottle_crate_1": [
+   10344,
+   7732
+  ],
+  "cellar_cl_beam_n": [
+   1040,
+   522
+  ],
+  "cellar_cl_beam_s": [
+   1040,
+   522
+  ],
+  "cellar_cl_brand_well_glow": [
+   20,
+   12
+  ],
+  "cellar_cl_brand_trap_glow": [
+   20,
+   12
+  ],
+  "cellar_cl_brand_crypt_glow": [
+   20,
+   12
+  ],
+  "cellar_cl_gas_alcove_n_glow": [
+   2,
+   4
+  ],
+  "cellar_cl_gas_alcove_s_glow": [
+   2,
+   4
+  ]
+ },
+ "materials": [
+  {
+   "name": "cellar_M_floor",
+   "kind": "surface",
+   "image": "cellar_T_floor",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.8,
+    0.79,
+    0.74
+   ],
+   "albedo": [
+    0.0763,
+    0.064,
+    0.047
+   ],
+   "exported": null
+  },
+  {
+   "name": "cellar_M_wall",
+   "kind": "surface",
+   "image": "cellar_T_plaster",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.1902,
+    0.162,
+    0.1135
+   ],
+   "albedo": [
+    0.1559,
+    0.1329,
+    0.0931
+   ],
+   "exported": null
+  },
+  {
+   "name": "cellar_M_ceiling",
+   "kind": "surface",
+   "image": "cellar_T_plaster",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.1081,
+    0.0858,
+    0.0587
+   ],
+   "albedo": [
+    0.0887,
+    0.0704,
+    0.0482
+   ],
+   "exported": null
+  },
+  {
+   "name": "cellar_M_wood",
+   "kind": "surface",
+   "image": "cellar_T_wood",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.0567,
+    0.0334,
+    0.0188
+   ],
+   "albedo": [
+    0.0482,
+    0.0284,
+    0.016
+   ],
+   "exported": null
+  },
+  {
+   "name": "cellar_M_stair_tread",
+   "kind": "surface",
+   "image": "cellar_T_wood",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.1077,
+    0.0635,
+    0.0358
+   ],
+   "albedo": [
+    0.0915,
+    0.054,
+    0.0304
+   ],
+   "exported": null
+  },
+  {
+   "name": "cellar_M_stair_string",
+   "kind": "surface",
+   "image": "cellar_T_wood",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.0312,
+    0.0184,
+    0.0104
+   ],
+   "albedo": [
+    0.0265,
+    0.0156,
+    0.0088
+   ],
+   "exported": null
+  },
+  {
+   "name": "cellar_M_brass",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.2623,
+    0.1441,
+    0.0319
+   ],
+   "albedo": [
+    0.2623,
+    0.1441,
+    0.0319
+   ],
+   "exported": null
+  },
+  {
+   "name": "cellar_M_iron",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.035,
+    0.034,
+    0.033
+   ],
+   "albedo": [
+    0.035,
+    0.034,
+    0.033
+   ],
+   "exported": null
+  },
+  {
+   "name": "cellar_M_flame",
+   "kind": "emit",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.9523809523809523,
+    0.5396825396825397,
+    0.20634920634920634
+   ]
+  },
+  {
+   "name": "cellar_M_box_iron",
+   "kind": "surface",
+   "image": "cellar_T_box_stone",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.1368,
+    0.1368,
+    0.1494
+   ],
+   "albedo": [
+    0.1095,
+    0.1095,
+    0.1195
+   ],
+   "exported": null
+  },
+  {
+   "name": "cellar_M_stone_wall",
+   "kind": "surface",
+   "image": "cellar_T_stone_wall",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.92,
+    0.9,
+    0.86
+   ],
+   "albedo": [
+    0.0876,
+    0.0727,
+    0.0545
+   ],
+   "exported": null
+  },
+  {
+   "name": "cellar_M_box_sacking",
+   "kind": "surface",
+   "image": "cellar_T_linen",
+   "imageSize": [
+    512,
+    513
+   ],
+   "factor": [
+    0.3976,
+    0.2817,
+    0.1451
+   ],
+   "albedo": [
+    0.3419,
+    0.2423,
+    0.1248
+   ],
+   "exported": null
+  },
+  {
+   "name": "cellar_M_wooden_crate_01",
+   "kind": "surface",
+   "image": "cellar_T_wooden_crate_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1077,
+    0.0562,
+    0.0264
+   ],
+   "exported": null
+  },
+  {
+   "name": "cellar_M_oil_tin",
+   "kind": "surface",
+   "image": "cellar_T_oil_tin",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0433,
+    0.0386,
+    0.0332
+   ],
+   "exported": null
+  },
+  {
+   "name": "cellar_M_wooden_bucket_01",
+   "kind": "surface",
+   "image": "cellar_T_wooden_bucket_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1202,
+    0.0524,
+    0.0232
+   ],
+   "exported": null
+  },
+  {
+   "name": "cellar_M_flour_sacks_Material_0",
+   "kind": "surface",
+   "image": "cellar_T_flour_sacks_Material_0",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.4296,
+    0.3633,
+    0.2844
+   ],
+   "exported": null
+  },
+  {
+   "name": "cellar_M_wooden_bookshelf_worn",
+   "kind": "surface",
+   "image": "cellar_T_wooden_bookshelf_worn",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.236,
+    0.1703,
+    0.1217
+   ],
+   "exported": null
+  },
+  {
+   "name": "cellar_M_wine_barrel_01",
+   "kind": "surface",
+   "image": "cellar_T_wine_barrel_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0957,
+    0.0493,
+    0.0256
+   ],
+   "exported": null
+  },
+  {
+   "name": "cellar_M_teal",
+   "kind": "emit",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.0015873015873015873,
+    0.020634920634920634,
+    0.01746031746031746
+   ]
+  }
+ ],
+ "pieces": [
+  {
+   "id": "cl.vault_wall_w",
+   "slug": "wall",
+   "size": [
+    1.0,
+    8.0,
+    2.6
+   ],
+   "box": [
+    -8.0,
+    -4.0,
+    0.0,
+    -7.0,
+    4.0,
+    2.6
+   ],
+   "centre": [
+    -7.5,
+    0.0
+   ],
+   "face": null,
+   "place": [],
+   "spec": {
+    "model": "wall",
+    "outline": [
+     [
+      -8.0,
+      -4.0
+     ],
+     [
+      -7.0,
+      -4.0
+     ],
+     [
+      -7.0,
+      4.0
+     ],
+     [
+      -8.0,
+      4.0
+     ]
+    ]
+   },
+   "decor": true
+  },
+  {
+   "id": "cl.vault_wall_c",
+   "slug": "wall",
+   "size": [
+    1.0,
+    8.0,
+    2.6
+   ],
+   "box": [
+    -1.0,
+    -4.0,
+    0.0,
+    0.0,
+    4.0,
+    2.6
+   ],
+   "centre": [
+    -0.5,
+    0.0
+   ],
+   "face": null,
+   "place": [],
+   "spec": {
+    "model": "wall",
+    "outline": [
+     [
+      -1.0,
+      -4.0
+     ],
+     [
+      0.0,
+      -4.0
+     ],
+     [
+      0.0,
+      4.0
+     ],
+     [
+      -1.0,
+      4.0
+     ]
+    ]
+   },
+   "decor": true
+  },
+  {
+   "id": "cl.vault_wall_e",
+   "slug": "wall",
+   "size": [
+    1.0,
+    8.0,
+    2.6
+   ],
+   "box": [
+    6.0,
+    -4.0,
+    0.0,
+    7.0,
+    4.0,
+    2.6
+   ],
+   "centre": [
+    6.5,
+    0.0
+   ],
+   "face": null,
+   "place": [],
+   "spec": {
+    "model": "wall",
+    "outline": [
+     [
+      6.0,
+      -4.0
+     ],
+     [
+      7.0,
+      -4.0
+     ],
+     [
+      7.0,
+      4.0
+     ],
+     [
+      6.0,
+      4.0
+     ]
+    ]
+   },
+   "decor": true
+  },
+  {
+   "id": "cl.brand_well",
+   "slug": "box",
+   "size": [
+    0.06,
+    0.06,
+    0.42
+   ],
+   "box": [
+    -0.53,
+    6.76,
+    1.45,
+    -0.47,
+    6.82,
+    1.87
+   ],
+   "centre": [
+    -0.5,
+    6.79
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -0.5,
+    6.79
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.06,
+     0.06,
+     0.42
+    ],
+    "label": "Wall brand: a pitch-soaked brand of split oak in an iron cup, lit",
+    "finish": "wood",
+    "anchors": {
+     "flame": [
+      0.0,
+      0.0,
+      0.44
+     ]
+    }
+   },
+   "rise": 1.45,
+   "decor": true
+  },
+  {
+   "id": "cl.brand_well_arm",
+   "slug": "box",
+   "size": [
+    0.04,
+    0.15,
+    0.04
+   ],
+   "box": [
+    -0.52,
+    6.83,
+    1.62,
+    -0.48,
+    6.98,
+    1.66
+   ],
+   "centre": [
+    -0.5,
+    6.905
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -0.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.04,
+     0.15,
+     0.04
+    ],
+    "label": "Iron bracket of the wall brand"
+   },
+   "rise": 1.62,
+   "decor": true
+  },
+  {
+   "id": "cl.brand_trap",
+   "slug": "box",
+   "size": [
+    0.06,
+    0.06,
+    0.42
+   ],
+   "box": [
+    12.76,
+    0.47,
+    1.45,
+    12.82,
+    0.53,
+    1.87
+   ],
+   "centre": [
+    12.79,
+    0.5
+   ],
+   "face": "W",
+   "place": [
+    "at",
+    12.79,
+    0.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.06,
+     0.06,
+     0.42
+    ],
+    "label": "Wall brand: a pitch-soaked brand of split oak in an iron cup, lit",
+    "finish": "wood",
+    "anchors": {
+     "flame": [
+      0.0,
+      0.0,
+      0.44
+     ]
+    }
+   },
+   "rise": 1.45,
+   "decor": true
+  },
+  {
+   "id": "cl.brand_trap_arm",
+   "slug": "box",
+   "size": [
+    0.15,
+    0.04,
+    0.04
+   ],
+   "box": [
+    12.83,
+    0.48,
+    1.62,
+    12.98,
+    0.52,
+    1.66
+   ],
+   "centre": [
+    12.905,
+    0.5
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    0.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.04,
+     0.15,
+     0.04
+    ],
+    "label": "Iron bracket of the wall brand"
+   },
+   "rise": 1.62,
+   "decor": true
+  },
+  {
+   "id": "cl.brand_crypt",
+   "slug": "box",
+   "size": [
+    0.06,
+    0.06,
+    0.42
+   ],
+   "box": [
+    -12.82,
+    0.47,
+    1.45,
+    -12.76,
+    0.53,
+    1.87
+   ],
+   "centre": [
+    -12.79,
+    0.5
+   ],
+   "face": "E",
+   "place": [
+    "at",
+    -12.79,
+    0.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.06,
+     0.06,
+     0.42
+    ],
+    "label": "Wall brand: a pitch-soaked brand of split oak in an iron cup, lit",
+    "finish": "wood",
+    "anchors": {
+     "flame": [
+      0.0,
+      0.0,
+      0.44
+     ]
+    }
+   },
+   "rise": 1.45,
+   "decor": true
+  },
+  {
+   "id": "cl.brand_crypt_arm",
+   "slug": "box",
+   "size": [
+    0.15,
+    0.04,
+    0.04
+   ],
+   "box": [
+    -12.98,
+    0.48,
+    1.62,
+    -12.83,
+    0.52,
+    1.66
+   ],
+   "centre": [
+    -12.905,
+    0.5
+   ],
+   "face": "E",
+   "place": [
+    "wall",
+    "W",
+    0.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.04,
+     0.15,
+     0.04
+    ],
+    "label": "Iron bracket of the wall brand"
+   },
+   "rise": 1.62,
+   "decor": true
+  },
+  {
+   "id": "cl.well_ladder_rail_a",
+   "slug": "box",
+   "size": [
+    0.05,
+    0.05,
+    2.52
+   ],
+   "box": [
+    0.245,
+    6.875,
+    0.0,
+    0.295,
+    6.925,
+    2.52
+   ],
+   "centre": [
+    0.27,
+    6.9
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    0.27,
+    6.9
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.05,
+     0.05,
+     2.52
+    ],
+    "label": "Well ladder (rail)",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "cl.well_ladder_rail_b",
+   "slug": "box",
+   "size": [
+    0.05,
+    0.05,
+    2.52
+   ],
+   "box": [
+    0.705,
+    6.875,
+    0.0,
+    0.755,
+    6.925,
+    2.52
+   ],
+   "centre": [
+    0.73,
+    6.9
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    0.73,
+    6.9
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.05,
+     0.05,
+     2.52
+    ],
+    "label": "Well ladder (rail)",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "cl.well_ladder_rung_0",
+   "slug": "box",
+   "size": [
+    0.4,
+    0.035,
+    0.035
+   ],
+   "box": [
+    0.3,
+    6.882,
+    0.3,
+    0.7,
+    6.918,
+    0.335
+   ],
+   "centre": [
+    0.5,
+    6.9
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    0.5,
+    6.9
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.4,
+     0.035,
+     0.035
+    ],
+    "label": "Well ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 0.3,
+   "decor": true
+  },
+  {
+   "id": "cl.well_ladder_rung_1",
+   "slug": "box",
+   "size": [
+    0.4,
+    0.035,
+    0.035
+   ],
+   "box": [
+    0.3,
+    6.882,
+    0.6,
+    0.7,
+    6.918,
+    0.635
+   ],
+   "centre": [
+    0.5,
+    6.9
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    0.5,
+    6.9
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.4,
+     0.035,
+     0.035
+    ],
+    "label": "Well ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 0.6,
+   "decor": true
+  },
+  {
+   "id": "cl.well_ladder_rung_2",
+   "slug": "box",
+   "size": [
+    0.4,
+    0.035,
+    0.035
+   ],
+   "box": [
+    0.3,
+    6.882,
+    0.9,
+    0.7,
+    6.918,
+    0.935
+   ],
+   "centre": [
+    0.5,
+    6.9
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    0.5,
+    6.9
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.4,
+     0.035,
+     0.035
+    ],
+    "label": "Well ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 0.9,
+   "decor": true
+  },
+  {
+   "id": "cl.well_ladder_rung_3",
+   "slug": "box",
+   "size": [
+    0.4,
+    0.035,
+    0.035
+   ],
+   "box": [
+    0.3,
+    6.882,
+    1.2,
+    0.7,
+    6.918,
+    1.235
+   ],
+   "centre": [
+    0.5,
+    6.9
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    0.5,
+    6.9
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.4,
+     0.035,
+     0.035
+    ],
+    "label": "Well ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 1.2,
+   "decor": true
+  },
+  {
+   "id": "cl.well_ladder_rung_4",
+   "slug": "box",
+   "size": [
+    0.4,
+    0.035,
+    0.035
+   ],
+   "box": [
+    0.3,
+    6.882,
+    1.5,
+    0.7,
+    6.918,
+    1.535
+   ],
+   "centre": [
+    0.5,
+    6.9
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    0.5,
+    6.9
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.4,
+     0.035,
+     0.035
+    ],
+    "label": "Well ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 1.5,
+   "decor": true
+  },
+  {
+   "id": "cl.well_ladder_rung_5",
+   "slug": "box",
+   "size": [
+    0.4,
+    0.035,
+    0.035
+   ],
+   "box": [
+    0.3,
+    6.882,
+    1.8,
+    0.7,
+    6.918,
+    1.835
+   ],
+   "centre": [
+    0.5,
+    6.9
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    0.5,
+    6.9
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.4,
+     0.035,
+     0.035
+    ],
+    "label": "Well ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 1.8,
+   "decor": true
+  },
+  {
+   "id": "cl.well_ladder_rung_6",
+   "slug": "box",
+   "size": [
+    0.4,
+    0.035,
+    0.035
+   ],
+   "box": [
+    0.3,
+    6.882,
+    2.1,
+    0.7,
+    6.918,
+    2.135
+   ],
+   "centre": [
+    0.5,
+    6.9
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    0.5,
+    6.9
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.4,
+     0.035,
+     0.035
+    ],
+    "label": "Well ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 2.1,
+   "decor": true
+  },
+  {
+   "id": "cl.well_ladder_rung_7",
+   "slug": "box",
+   "size": [
+    0.4,
+    0.035,
+    0.035
+   ],
+   "box": [
+    0.3,
+    6.882,
+    2.4,
+    0.7,
+    6.918,
+    2.435
+   ],
+   "centre": [
+    0.5,
+    6.9
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    0.5,
+    6.9
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.4,
+     0.035,
+     0.035
+    ],
+    "label": "Well ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 2.4,
+   "decor": true
+  },
+  {
+   "id": "cl.well_hatch",
+   "slug": "box",
+   "size": [
+    0.9,
+    0.8,
+    0.07
+   ],
+   "box": [
+    0.05,
+    6.2,
+    2.525,
+    0.95,
+    7.0,
+    2.595
+   ],
+   "centre": [
+    0.5,
+    6.6
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    0.5,
+    6.6
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.9,
+     0.8,
+     0.07
+    ],
+    "label": "Well hatch: a boarded oak leaf in the vault, shut",
+    "finish": "wood"
+   },
+   "rise": 2.525,
+   "decor": true
+  },
+  {
+   "id": "cl.trap_hatch",
+   "slug": "box",
+   "size": [
+    0.8,
+    0.9,
+    0.07
+   ],
+   "box": [
+    12.2,
+    -0.95,
+    2.525,
+    13.0,
+    -0.05,
+    2.595
+   ],
+   "centre": [
+    12.6,
+    -0.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    12.6,
+    -0.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.8,
+     0.9,
+     0.07
+    ],
+    "label": "Trap hatch: the tavern's boarded trap seen from below, shut",
+    "finish": "wood"
+   },
+   "rise": 2.525,
+   "decor": true
+  },
+  {
+   "id": "cl.trap_ladder_rail_a",
+   "slug": "box",
+   "size": [
+    0.05,
+    0.05,
+    2.52
+   ],
+   "box": [
+    12.875,
+    -0.755,
+    0.0,
+    12.925,
+    -0.705,
+    2.52
+   ],
+   "centre": [
+    12.9,
+    -0.73
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    12.9,
+    -0.73
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.05,
+     0.05,
+     2.52
+    ],
+    "label": "Trap ladder (rail)",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "cl.trap_ladder_rail_b",
+   "slug": "box",
+   "size": [
+    0.05,
+    0.05,
+    2.52
+   ],
+   "box": [
+    12.875,
+    -0.295,
+    0.0,
+    12.925,
+    -0.245,
+    2.52
+   ],
+   "centre": [
+    12.9,
+    -0.27
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    12.9,
+    -0.27
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.05,
+     0.05,
+     2.52
+    ],
+    "label": "Trap ladder (rail)",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "cl.trap_ladder_rung_0",
+   "slug": "box",
+   "size": [
+    0.035,
+    0.4,
+    0.035
+   ],
+   "box": [
+    12.882,
+    -0.7,
+    0.3,
+    12.918,
+    -0.3,
+    0.335
+   ],
+   "centre": [
+    12.9,
+    -0.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    12.9,
+    -0.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.035,
+     0.4,
+     0.035
+    ],
+    "label": "Trap ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 0.3,
+   "decor": true
+  },
+  {
+   "id": "cl.trap_ladder_rung_1",
+   "slug": "box",
+   "size": [
+    0.035,
+    0.4,
+    0.035
+   ],
+   "box": [
+    12.882,
+    -0.7,
+    0.6,
+    12.918,
+    -0.3,
+    0.635
+   ],
+   "centre": [
+    12.9,
+    -0.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    12.9,
+    -0.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.035,
+     0.4,
+     0.035
+    ],
+    "label": "Trap ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 0.6,
+   "decor": true
+  },
+  {
+   "id": "cl.trap_ladder_rung_2",
+   "slug": "box",
+   "size": [
+    0.035,
+    0.4,
+    0.035
+   ],
+   "box": [
+    12.882,
+    -0.7,
+    0.9,
+    12.918,
+    -0.3,
+    0.935
+   ],
+   "centre": [
+    12.9,
+    -0.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    12.9,
+    -0.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.035,
+     0.4,
+     0.035
+    ],
+    "label": "Trap ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 0.9,
+   "decor": true
+  },
+  {
+   "id": "cl.trap_ladder_rung_3",
+   "slug": "box",
+   "size": [
+    0.035,
+    0.4,
+    0.035
+   ],
+   "box": [
+    12.882,
+    -0.7,
+    1.2,
+    12.918,
+    -0.3,
+    1.235
+   ],
+   "centre": [
+    12.9,
+    -0.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    12.9,
+    -0.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.035,
+     0.4,
+     0.035
+    ],
+    "label": "Trap ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 1.2,
+   "decor": true
+  },
+  {
+   "id": "cl.trap_ladder_rung_4",
+   "slug": "box",
+   "size": [
+    0.035,
+    0.4,
+    0.035
+   ],
+   "box": [
+    12.882,
+    -0.7,
+    1.5,
+    12.918,
+    -0.3,
+    1.535
+   ],
+   "centre": [
+    12.9,
+    -0.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    12.9,
+    -0.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.035,
+     0.4,
+     0.035
+    ],
+    "label": "Trap ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 1.5,
+   "decor": true
+  },
+  {
+   "id": "cl.trap_ladder_rung_5",
+   "slug": "box",
+   "size": [
+    0.035,
+    0.4,
+    0.035
+   ],
+   "box": [
+    12.882,
+    -0.7,
+    1.8,
+    12.918,
+    -0.3,
+    1.835
+   ],
+   "centre": [
+    12.9,
+    -0.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    12.9,
+    -0.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.035,
+     0.4,
+     0.035
+    ],
+    "label": "Trap ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 1.8,
+   "decor": true
+  },
+  {
+   "id": "cl.trap_ladder_rung_6",
+   "slug": "box",
+   "size": [
+    0.035,
+    0.4,
+    0.035
+   ],
+   "box": [
+    12.882,
+    -0.7,
+    2.1,
+    12.918,
+    -0.3,
+    2.135
+   ],
+   "centre": [
+    12.9,
+    -0.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    12.9,
+    -0.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.035,
+     0.4,
+     0.035
+    ],
+    "label": "Trap ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 2.1,
+   "decor": true
+  },
+  {
+   "id": "cl.trap_ladder_rung_7",
+   "slug": "box",
+   "size": [
+    0.035,
+    0.4,
+    0.035
+   ],
+   "box": [
+    12.882,
+    -0.7,
+    2.4,
+    12.918,
+    -0.3,
+    2.435
+   ],
+   "centre": [
+    12.9,
+    -0.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    12.9,
+    -0.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.035,
+     0.4,
+     0.035
+    ],
+    "label": "Trap ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 2.4,
+   "decor": true
+  },
+  {
+   "id": "cl.crypt_gate",
+   "slug": "box",
+   "size": [
+    0.9,
+    0.05,
+    1.0
+   ],
+   "box": [
+    -13.0,
+    -0.995,
+    0.0,
+    -12.1,
+    -0.945,
+    1.0
+   ],
+   "centre": [
+    -12.55,
+    -0.97
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -12.55,
+    -0.97
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.9,
+     0.05,
+     1.0
+    ],
+    "label": "Crypt gate: a low oak gate across the foot of the crypt stair, on its latch",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "cl.ossuary_0",
+   "slug": "box",
+   "size": [
+    0.9,
+    0.35,
+    1.3
+   ],
+   "box": [
+    -12.95,
+    6.63,
+    0.0,
+    -12.05,
+    6.98,
+    1.3
+   ],
+   "centre": [
+    -12.5,
+    6.805
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -12.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.9,
+     0.35,
+     1.3
+    ],
+    "label": "Bone niche: skulls and long bones stacked in a recess of the old wall"
+   },
+   "tile": [
+    1,
+    0
+   ],
+   "tileCentre": [
+    -12.5,
+    7.5
+   ],
+   "fromTileM": 0.695,
+   "fromTileXY": [
+    0.0,
+    -0.695
+   ],
+   "refXY": [
+    -12.5,
+    7.5
+   ],
+   "fromRefM": 0.695
+  },
+  {
+   "id": "cl.gas_alcove_n",
+   "slug": "box",
+   "size": [
+    0.6,
+    0.16,
+    0.5
+   ],
+   "box": [
+    -10.8,
+    6.82,
+    0.0,
+    -10.2,
+    6.98,
+    0.5
+   ],
+   "centre": [
+    -10.5,
+    6.9
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -10.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.6,
+     0.16,
+     0.5
+    ],
+    "label": "Gas alcove: the sill of a shallow recess in the old wall, a faint shimmer of marsh gas over it",
+    "glow": {
+     "shape": "card",
+     "size": [
+      0.5,
+      0.6
+     ],
+     "material": "teal",
+     "at": [
+      [
+       0.0,
+       0.0,
+       0.5
+      ]
+     ]
+    }
+   },
+   "tile": [
+    3,
+    0
+   ],
+   "tileCentre": [
+    -10.5,
+    7.5
+   ],
+   "fromTileM": 0.6,
+   "fromTileXY": [
+    0.0,
+    -0.6
+   ],
+   "refXY": [
+    -10.5,
+    7.5
+   ],
+   "fromRefM": 0.6
+  },
+  {
+   "id": "cl.ossuary_1",
+   "slug": "box",
+   "size": [
+    0.8,
+    0.35,
+    1.3
+   ],
+   "box": [
+    -7.9,
+    -4.36,
+    0.0,
+    -7.1,
+    -4.01,
+    1.3
+   ],
+   "centre": [
+    -7.5,
+    -4.185
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -7.5,
+    -4.185
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.8,
+     0.35,
+     1.3
+    ],
+    "label": "Bone niche: skulls and long bones in a recess of the pillar's face"
+   },
+   "tile": [
+    6,
+    11
+   ],
+   "tileCentre": [
+    -7.5,
+    -3.5
+   ],
+   "fromTileM": 0.685,
+   "fromTileXY": [
+    0.0,
+    -0.685
+   ],
+   "refXY": [
+    -7.5,
+    -3.5
+   ],
+   "fromRefM": 0.685
+  },
+  {
+   "id": "cl.dump",
+   "slug": "box",
+   "size": [
+    1.1,
+    0.9,
+    0.25
+   ],
+   "box": [
+    -9.05,
+    -5.95,
+    0.0,
+    -7.95,
+    -5.05,
+    0.25
+   ],
+   "centre": [
+    -8.5,
+    -5.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -8.5,
+    -5.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     1.1,
+     0.9,
+     0.25
+    ],
+    "label": "Dump: a heap of old sacking and broken staves on the earth (the body spot)"
+   },
+   "tile": [
+    5,
+    13
+   ],
+   "tileCentre": [
+    -8.5,
+    -5.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    -8.5,
+    -5.5
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "cl.tin_crate",
+   "slug": "wooden_crate_01",
+   "size": [
+    0.825,
+    0.409,
+    0.555
+   ],
+   "box": [
+    -12.912,
+    -6.98,
+    0.0,
+    -12.088,
+    -6.571,
+    0.555
+   ],
+   "centre": [
+    -12.5,
+    -6.776
+   ],
+   "face": "N",
+   "place": [
+    "wall",
+    "S",
+    -12.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_crate_01",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "tile": [
+    1,
+    14
+   ],
+   "tileCentre": [
+    -12.5,
+    -6.5
+   ],
+   "fromTileM": 0.276,
+   "fromTileXY": [
+    0.0,
+    -0.276
+   ],
+   "refXY": [
+    -12.5,
+    -6.5
+   ],
+   "fromRefM": 0.276
+  },
+  {
+   "id": "cl.water_bucket",
+   "slug": "wooden_bucket_01",
+   "size": [
+    0.367,
+    0.341,
+    0.551
+   ],
+   "box": [
+    2.316,
+    6.639,
+    0.0,
+    2.684,
+    6.98,
+    0.551
+   ],
+   "centre": [
+    2.5,
+    6.809
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    2.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_bucket_01",
+    "scale": 1.0,
+    "lod": 0.4
+   },
+   "tile": [
+    16,
+    1
+   ],
+   "tileCentre": [
+    2.5,
+    6.5
+   ],
+   "fromTileM": 0.309,
+   "fromTileXY": [
+    0.0,
+    0.309
+   ],
+   "refXY": [
+    2.5,
+    6.5
+   ],
+   "fromRefM": 0.309
+  },
+  {
+   "id": "cl.flour_sacks",
+   "slug": "flour_sacks",
+   "size": [
+    0.9,
+    0.34,
+    0.542
+   ],
+   "box": [
+    -1.95,
+    4.33,
+    0.0,
+    -1.05,
+    4.67,
+    0.542
+   ],
+   "centre": [
+    -1.5,
+    4.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -1.5,
+    4.5
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "flour_sacks",
+    "size": 0.9
+   },
+   "tile": [
+    12,
+    3
+   ],
+   "tileCentre": [
+    -1.5,
+    4.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    -1.5,
+    4.5
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "cl.planks",
+   "slug": "box",
+   "size": [
+    2.0,
+    0.35,
+    0.3
+   ],
+   "box": [
+    -4.5,
+    -6.98,
+    0.0,
+    -2.5,
+    -6.63,
+    0.3
+   ],
+   "centre": [
+    -3.5,
+    -6.805
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "S",
+    -3.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     2.0,
+     0.35,
+     0.3
+    ],
+    "label": "Plank stack: old floorboards stacked against the wall",
+    "finish": "wood"
+   },
+   "tile": [
+    10,
+    14
+   ],
+   "tileCentre": [
+    -3.5,
+    -6.5
+   ],
+   "fromTileM": 0.305,
+   "fromTileXY": [
+    0.0,
+    -0.305
+   ],
+   "refXY": [
+    -3.5,
+    -6.5
+   ],
+   "fromRefM": 0.305
+  },
+  {
+   "id": "cl.study_key",
+   "slug": "box",
+   "size": [
+    0.3,
+    0.1,
+    0.25
+   ],
+   "box": [
+    11.35,
+    6.88,
+    1.25,
+    11.65,
+    6.98,
+    1.5
+   ],
+   "centre": [
+    11.5,
+    6.93
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    11.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.3,
+     0.1,
+     0.25
+    ],
+    "label": "Key niche: a loose stone in the north wall, the study key behind it"
+   },
+   "tile": [
+    25,
+    0
+   ],
+   "tileCentre": [
+    11.5,
+    7.5
+   ],
+   "fromTileM": 0.57,
+   "fromTileXY": [
+    0.0,
+    -0.57
+   ],
+   "refXY": [
+    11.5,
+    7.5
+   ],
+   "fromRefM": 0.57,
+   "rise": 1.25
+  },
+  {
+   "id": "cl.wine_rack_n",
+   "slug": "wooden_bookshelf_worn",
+   "size": [
+    1.237,
+    0.523,
+    1.857
+   ],
+   "box": [
+    -6.118,
+    4.238,
+    0.0,
+    -4.882,
+    4.762,
+    1.857
+   ],
+   "centre": [
+    -5.5,
+    4.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -5.5,
+    4.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_bookshelf_worn",
+    "scale": 0.9,
+    "lod": 0.5
+   },
+   "tile": [
+    8,
+    3
+   ],
+   "tileCentre": [
+    -5.5,
+    4.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    -5.5,
+    4.5
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "cl.wine_rack_s",
+   "slug": "wooden_bookshelf_worn",
+   "size": [
+    1.237,
+    0.523,
+    1.857
+   ],
+   "box": [
+    4.882,
+    -4.762,
+    0.0,
+    6.118,
+    -4.238,
+    1.857
+   ],
+   "centre": [
+    5.5,
+    -4.5
+   ],
+   "face": "N",
+   "place": [
+    "at",
+    5.5,
+    -4.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_bookshelf_worn",
+    "scale": 0.9,
+    "lod": 0.5
+   },
+   "tile": [
+    19,
+    12
+   ],
+   "tileCentre": [
+    5.5,
+    -4.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    5.5,
+    -4.5
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "cl.gas_alcove_s",
+   "slug": "box",
+   "size": [
+    0.6,
+    0.16,
+    0.5
+   ],
+   "box": [
+    6.2,
+    -4.17,
+    0.0,
+    6.8,
+    -4.01,
+    0.5
+   ],
+   "centre": [
+    6.5,
+    -4.09
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    6.5,
+    -4.09
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.6,
+     0.16,
+     0.5
+    ],
+    "label": "Gas alcove: the sill of a shallow recess in the pillar's face, a faint shimmer of marsh gas over it",
+    "glow": {
+     "shape": "card",
+     "size": [
+      0.5,
+      0.6
+     ],
+     "material": "teal",
+     "at": [
+      [
+       0.0,
+       0.0,
+       0.5
+      ]
+     ]
+    }
+   },
+   "tile": [
+    20,
+    11
+   ],
+   "tileCentre": [
+    6.5,
+    -3.5
+   ],
+   "fromTileM": 0.59,
+   "fromTileXY": [
+    0.0,
+    -0.59
+   ],
+   "refXY": [
+    6.5,
+    -3.5
+   ],
+   "fromRefM": 0.59
+  },
+  {
+   "id": "cl.wine_cask_0",
+   "slug": "wine_barrel_01",
+   "size": [
+    0.756,
+    0.742,
+    0.87
+   ],
+   "box": [
+    12.224,
+    4.129,
+    0.0,
+    12.98,
+    4.871,
+    0.87
+   ],
+   "centre": [
+    12.602,
+    4.5
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    4.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wine_barrel_01",
+    "scale": 1.0,
+    "lod": 0.4
+   },
+   "tile": [
+    26,
+    3
+   ],
+   "tileCentre": [
+    12.5,
+    4.5
+   ],
+   "fromTileM": 0.102,
+   "fromTileXY": [
+    0.102,
+    0.0
+   ],
+   "refXY": [
+    12.5,
+    4.5
+   ],
+   "fromRefM": 0.102
+  },
+  {
+   "id": "cl.wine_cask_1",
+   "slug": "wine_barrel_01",
+   "size": [
+    0.756,
+    0.742,
+    0.87
+   ],
+   "box": [
+    12.224,
+    3.129,
+    0.0,
+    12.98,
+    3.871,
+    0.87
+   ],
+   "centre": [
+    12.602,
+    3.5
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    3.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wine_barrel_01",
+    "scale": 1.0,
+    "lod": 0.4
+   },
+   "tile": [
+    26,
+    4
+   ],
+   "tileCentre": [
+    12.5,
+    3.5
+   ],
+   "fromTileM": 0.102,
+   "fromTileXY": [
+    0.102,
+    0.0
+   ],
+   "refXY": [
+    12.5,
+    3.5
+   ],
+   "fromRefM": 0.102
+  },
+  {
+   "id": "cl.wine_cask_2",
+   "slug": "wine_barrel_01",
+   "size": [
+    0.756,
+    0.742,
+    0.87
+   ],
+   "box": [
+    12.224,
+    2.129,
+    0.0,
+    12.98,
+    2.871,
+    0.87
+   ],
+   "centre": [
+    12.602,
+    2.5
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    2.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wine_barrel_01",
+    "scale": 1.0,
+    "lod": 0.4
+   },
+   "tile": [
+    26,
+    5
+   ],
+   "tileCentre": [
+    12.5,
+    2.5
+   ],
+   "fromTileM": 0.102,
+   "fromTileXY": [
+    0.102,
+    0.0
+   ],
+   "refXY": [
+    12.5,
+    2.5
+   ],
+   "fromRefM": 0.102
+  },
+  {
+   "id": "cl.wine_cask_3",
+   "slug": "wine_barrel_01",
+   "size": [
+    0.756,
+    0.742,
+    0.87
+   ],
+   "box": [
+    12.224,
+    -4.871,
+    0.0,
+    12.98,
+    -4.129,
+    0.87
+   ],
+   "centre": [
+    12.602,
+    -4.5
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    -4.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wine_barrel_01",
+    "scale": 1.0,
+    "lod": 0.4
+   },
+   "tile": [
+    26,
+    12
+   ],
+   "tileCentre": [
+    12.5,
+    -4.5
+   ],
+   "fromTileM": 0.102,
+   "fromTileXY": [
+    0.102,
+    0.0
+   ],
+   "refXY": [
+    12.5,
+    -4.5
+   ],
+   "fromRefM": 0.102
+  },
+  {
+   "id": "cl.barrel_0",
+   "slug": "wine_barrel_01",
+   "size": [
+    0.756,
+    0.742,
+    0.87
+   ],
+   "box": [
+    12.224,
+    -5.871,
+    0.0,
+    12.98,
+    -5.129,
+    0.87
+   ],
+   "centre": [
+    12.602,
+    -5.5
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    -5.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wine_barrel_01",
+    "scale": 1.0,
+    "lod": 0.4
+   },
+   "tile": [
+    26,
+    13
+   ],
+   "tileCentre": [
+    12.5,
+    -5.5
+   ],
+   "fromTileM": 0.102,
+   "fromTileXY": [
+    0.102,
+    0.0
+   ],
+   "refXY": [
+    12.5,
+    -5.5
+   ],
+   "fromRefM": 0.102
+  },
+  {
+   "id": "cl.barrel_1",
+   "slug": "wine_barrel_01",
+   "size": [
+    0.756,
+    0.742,
+    0.87
+   ],
+   "box": [
+    12.224,
+    -6.871,
+    0.0,
+    12.98,
+    -6.129,
+    0.87
+   ],
+   "centre": [
+    12.602,
+    -6.5
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    -6.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wine_barrel_01",
+    "scale": 1.0,
+    "lod": 0.4
+   },
+   "tile": [
+    26,
+    14
+   ],
+   "tileCentre": [
+    12.5,
+    -6.5
+   ],
+   "fromTileM": 0.102,
+   "fromTileXY": [
+    0.102,
+    0.0
+   ],
+   "refXY": [
+    12.5,
+    -6.5
+   ],
+   "fromRefM": 0.102
+  },
+  {
+   "id": "cl.bottle_crate_0",
+   "slug": "wooden_crate_01",
+   "size": [
+    0.867,
+    0.461,
+    0.699
+   ],
+   "box": [
+    8.067,
+    -6.98,
+    0.0,
+    8.933,
+    -6.519,
+    0.699
+   ],
+   "centre": [
+    8.5,
+    -6.75
+   ],
+   "face": "N",
+   "place": [
+    "wall",
+    "S",
+    8.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_crate_01",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "tile": [
+    22,
+    14
+   ],
+   "tileCentre": [
+    8.5,
+    -6.5
+   ],
+   "fromTileM": 0.25,
+   "fromTileXY": [
+    0.0,
+    -0.25
+   ],
+   "refXY": [
+    8.5,
+    -6.5
+   ],
+   "fromRefM": 0.25
+  },
+  {
+   "id": "cl.bottle_crate_1",
+   "slug": "wooden_crate_01",
+   "size": [
+    0.87,
+    0.449,
+    0.699
+   ],
+   "box": [
+    7.065,
+    5.276,
+    0.0,
+    7.935,
+    5.724,
+    0.699
+   ],
+   "centre": [
+    7.5,
+    5.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    7.5,
+    5.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_crate_01",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "tile": [
+    21,
+    2
+   ],
+   "tileCentre": [
+    7.5,
+    5.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    7.5,
+    5.5
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "cl.beam_n",
+   "slug": "box",
+   "size": [
+    25.98,
+    0.22,
+    0.24
+   ],
+   "box": [
+    -12.99,
+    5.39,
+    2.355,
+    12.99,
+    5.61,
+    2.595
+   ],
+   "centre": [
+    0.0,
+    5.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    0.0,
+    5.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     25.98,
+     0.22,
+     0.24
+    ],
+    "label": "Vault beam",
+    "finish": "wood"
+   },
+   "rise": 2.355,
+   "decor": true
+  },
+  {
+   "id": "cl.beam_s",
+   "slug": "box",
+   "size": [
+    25.98,
+    0.22,
+    0.24
+   ],
+   "box": [
+    -12.99,
+    -5.61,
+    2.355,
+    12.99,
+    -5.39,
+    2.595
+   ],
+   "centre": [
+    0.0,
+    -5.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    0.0,
+    -5.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     25.98,
+     0.22,
+     0.24
+    ],
+    "label": "Vault beam",
+    "finish": "wood"
+   },
+   "rise": 2.355,
+   "decor": true
+  }
+ ],
+ "greyBoxes": [
+  {
+   "id": "cl.brand_well",
+   "label": "Wall brand: a pitch-soaked brand of split oak in an iron cup, lit",
+   "size": [
+    0.06,
+    0.06,
+    0.42
+   ],
+   "box": [
+    -0.53,
+    6.76,
+    1.45,
+    -0.47,
+    6.82,
+    1.87
+   ]
+  },
+  {
+   "id": "cl.brand_well_arm",
+   "label": "Iron bracket of the wall brand",
+   "size": [
+    0.04,
+    0.15,
+    0.04
+   ],
+   "box": [
+    -0.52,
+    6.83,
+    1.62,
+    -0.48,
+    6.98,
+    1.66
+   ]
+  },
+  {
+   "id": "cl.brand_trap",
+   "label": "Wall brand: a pitch-soaked brand of split oak in an iron cup, lit",
+   "size": [
+    0.06,
+    0.06,
+    0.42
+   ],
+   "box": [
+    12.76,
+    0.47,
+    1.45,
+    12.82,
+    0.53,
+    1.87
+   ]
+  },
+  {
+   "id": "cl.brand_trap_arm",
+   "label": "Iron bracket of the wall brand",
+   "size": [
+    0.04,
+    0.15,
+    0.04
+   ],
+   "box": [
+    12.83,
+    0.48,
+    1.62,
+    12.98,
+    0.52,
+    1.66
+   ]
+  },
+  {
+   "id": "cl.brand_crypt",
+   "label": "Wall brand: a pitch-soaked brand of split oak in an iron cup, lit",
+   "size": [
+    0.06,
+    0.06,
+    0.42
+   ],
+   "box": [
+    -12.82,
+    0.47,
+    1.45,
+    -12.76,
+    0.53,
+    1.87
+   ]
+  },
+  {
+   "id": "cl.brand_crypt_arm",
+   "label": "Iron bracket of the wall brand",
+   "size": [
+    0.04,
+    0.15,
+    0.04
+   ],
+   "box": [
+    -12.98,
+    0.48,
+    1.62,
+    -12.83,
+    0.52,
+    1.66
+   ]
+  },
+  {
+   "id": "cl.well_ladder_rail_a",
+   "label": "Well ladder (rail)",
+   "size": [
+    0.05,
+    0.05,
+    2.52
+   ],
+   "box": [
+    0.245,
+    6.875,
+    0.0,
+    0.295,
+    6.925,
+    2.52
+   ]
+  },
+  {
+   "id": "cl.well_ladder_rail_b",
+   "label": "Well ladder (rail)",
+   "size": [
+    0.05,
+    0.05,
+    2.52
+   ],
+   "box": [
+    0.705,
+    6.875,
+    0.0,
+    0.755,
+    6.925,
+    2.52
+   ]
+  },
+  {
+   "id": "cl.well_ladder_rung_0",
+   "label": "Well ladder (rung)",
+   "size": [
+    0.4,
+    0.035,
+    0.035
+   ],
+   "box": [
+    0.3,
+    6.882,
+    0.3,
+    0.7,
+    6.918,
+    0.335
+   ]
+  },
+  {
+   "id": "cl.well_ladder_rung_1",
+   "label": "Well ladder (rung)",
+   "size": [
+    0.4,
+    0.035,
+    0.035
+   ],
+   "box": [
+    0.3,
+    6.882,
+    0.6,
+    0.7,
+    6.918,
+    0.635
+   ]
+  },
+  {
+   "id": "cl.well_ladder_rung_2",
+   "label": "Well ladder (rung)",
+   "size": [
+    0.4,
+    0.035,
+    0.035
+   ],
+   "box": [
+    0.3,
+    6.882,
+    0.9,
+    0.7,
+    6.918,
+    0.935
+   ]
+  },
+  {
+   "id": "cl.well_ladder_rung_3",
+   "label": "Well ladder (rung)",
+   "size": [
+    0.4,
+    0.035,
+    0.035
+   ],
+   "box": [
+    0.3,
+    6.882,
+    1.2,
+    0.7,
+    6.918,
+    1.235
+   ]
+  },
+  {
+   "id": "cl.well_ladder_rung_4",
+   "label": "Well ladder (rung)",
+   "size": [
+    0.4,
+    0.035,
+    0.035
+   ],
+   "box": [
+    0.3,
+    6.882,
+    1.5,
+    0.7,
+    6.918,
+    1.535
+   ]
+  },
+  {
+   "id": "cl.well_ladder_rung_5",
+   "label": "Well ladder (rung)",
+   "size": [
+    0.4,
+    0.035,
+    0.035
+   ],
+   "box": [
+    0.3,
+    6.882,
+    1.8,
+    0.7,
+    6.918,
+    1.835
+   ]
+  },
+  {
+   "id": "cl.well_ladder_rung_6",
+   "label": "Well ladder (rung)",
+   "size": [
+    0.4,
+    0.035,
+    0.035
+   ],
+   "box": [
+    0.3,
+    6.882,
+    2.1,
+    0.7,
+    6.918,
+    2.135
+   ]
+  },
+  {
+   "id": "cl.well_ladder_rung_7",
+   "label": "Well ladder (rung)",
+   "size": [
+    0.4,
+    0.035,
+    0.035
+   ],
+   "box": [
+    0.3,
+    6.882,
+    2.4,
+    0.7,
+    6.918,
+    2.435
+   ]
+  },
+  {
+   "id": "cl.well_hatch",
+   "label": "Well hatch: a boarded oak leaf in the vault, shut",
+   "size": [
+    0.9,
+    0.8,
+    0.07
+   ],
+   "box": [
+    0.05,
+    6.2,
+    2.525,
+    0.95,
+    7.0,
+    2.595
+   ]
+  },
+  {
+   "id": "cl.trap_hatch",
+   "label": "Trap hatch: the tavern's boarded trap seen from below, shut",
+   "size": [
+    0.8,
+    0.9,
+    0.07
+   ],
+   "box": [
+    12.2,
+    -0.95,
+    2.525,
+    13.0,
+    -0.05,
+    2.595
+   ]
+  },
+  {
+   "id": "cl.trap_ladder_rail_a",
+   "label": "Trap ladder (rail)",
+   "size": [
+    0.05,
+    0.05,
+    2.52
+   ],
+   "box": [
+    12.875,
+    -0.755,
+    0.0,
+    12.925,
+    -0.705,
+    2.52
+   ]
+  },
+  {
+   "id": "cl.trap_ladder_rail_b",
+   "label": "Trap ladder (rail)",
+   "size": [
+    0.05,
+    0.05,
+    2.52
+   ],
+   "box": [
+    12.875,
+    -0.295,
+    0.0,
+    12.925,
+    -0.245,
+    2.52
+   ]
+  },
+  {
+   "id": "cl.trap_ladder_rung_0",
+   "label": "Trap ladder (rung)",
+   "size": [
+    0.035,
+    0.4,
+    0.035
+   ],
+   "box": [
+    12.882,
+    -0.7,
+    0.3,
+    12.918,
+    -0.3,
+    0.335
+   ]
+  },
+  {
+   "id": "cl.trap_ladder_rung_1",
+   "label": "Trap ladder (rung)",
+   "size": [
+    0.035,
+    0.4,
+    0.035
+   ],
+   "box": [
+    12.882,
+    -0.7,
+    0.6,
+    12.918,
+    -0.3,
+    0.635
+   ]
+  },
+  {
+   "id": "cl.trap_ladder_rung_2",
+   "label": "Trap ladder (rung)",
+   "size": [
+    0.035,
+    0.4,
+    0.035
+   ],
+   "box": [
+    12.882,
+    -0.7,
+    0.9,
+    12.918,
+    -0.3,
+    0.935
+   ]
+  },
+  {
+   "id": "cl.trap_ladder_rung_3",
+   "label": "Trap ladder (rung)",
+   "size": [
+    0.035,
+    0.4,
+    0.035
+   ],
+   "box": [
+    12.882,
+    -0.7,
+    1.2,
+    12.918,
+    -0.3,
+    1.235
+   ]
+  },
+  {
+   "id": "cl.trap_ladder_rung_4",
+   "label": "Trap ladder (rung)",
+   "size": [
+    0.035,
+    0.4,
+    0.035
+   ],
+   "box": [
+    12.882,
+    -0.7,
+    1.5,
+    12.918,
+    -0.3,
+    1.535
+   ]
+  },
+  {
+   "id": "cl.trap_ladder_rung_5",
+   "label": "Trap ladder (rung)",
+   "size": [
+    0.035,
+    0.4,
+    0.035
+   ],
+   "box": [
+    12.882,
+    -0.7,
+    1.8,
+    12.918,
+    -0.3,
+    1.835
+   ]
+  },
+  {
+   "id": "cl.trap_ladder_rung_6",
+   "label": "Trap ladder (rung)",
+   "size": [
+    0.035,
+    0.4,
+    0.035
+   ],
+   "box": [
+    12.882,
+    -0.7,
+    2.1,
+    12.918,
+    -0.3,
+    2.135
+   ]
+  },
+  {
+   "id": "cl.trap_ladder_rung_7",
+   "label": "Trap ladder (rung)",
+   "size": [
+    0.035,
+    0.4,
+    0.035
+   ],
+   "box": [
+    12.882,
+    -0.7,
+    2.4,
+    12.918,
+    -0.3,
+    2.435
+   ]
+  },
+  {
+   "id": "cl.crypt_gate",
+   "label": "Crypt gate: a low oak gate across the foot of the crypt stair, on its latch",
+   "size": [
+    0.9,
+    0.05,
+    1.0
+   ],
+   "box": [
+    -13.0,
+    -0.995,
+    0.0,
+    -12.1,
+    -0.945,
+    1.0
+   ]
+  },
+  {
+   "id": "cl.ossuary_0",
+   "label": "Bone niche: skulls and long bones stacked in a recess of the old wall",
+   "size": [
+    0.9,
+    0.35,
+    1.3
+   ],
+   "box": [
+    -12.95,
+    6.63,
+    0.0,
+    -12.05,
+    6.98,
+    1.3
+   ]
+  },
+  {
+   "id": "cl.gas_alcove_n",
+   "label": "Gas alcove: the sill of a shallow recess in the old wall, a faint shimmer of marsh gas over it",
+   "size": [
+    0.6,
+    0.16,
+    0.5
+   ],
+   "box": [
+    -10.8,
+    6.82,
+    0.0,
+    -10.2,
+    6.98,
+    0.5
+   ]
+  },
+  {
+   "id": "cl.ossuary_1",
+   "label": "Bone niche: skulls and long bones in a recess of the pillar's face",
+   "size": [
+    0.8,
+    0.35,
+    1.3
+   ],
+   "box": [
+    -7.9,
+    -4.36,
+    0.0,
+    -7.1,
+    -4.01,
+    1.3
+   ]
+  },
+  {
+   "id": "cl.dump",
+   "label": "Dump: a heap of old sacking and broken staves on the earth (the body spot)",
+   "size": [
+    1.1,
+    0.9,
+    0.25
+   ],
+   "box": [
+    -9.05,
+    -5.95,
+    0.0,
+    -7.95,
+    -5.05,
+    0.25
+   ]
+  },
+  {
+   "id": "cl.planks",
+   "label": "Plank stack: old floorboards stacked against the wall",
+   "size": [
+    2.0,
+    0.35,
+    0.3
+   ],
+   "box": [
+    -4.5,
+    -6.98,
+    0.0,
+    -2.5,
+    -6.63,
+    0.3
+   ]
+  },
+  {
+   "id": "cl.study_key",
+   "label": "Key niche: a loose stone in the north wall, the study key behind it",
+   "size": [
+    0.3,
+    0.1,
+    0.25
+   ],
+   "box": [
+    11.35,
+    6.88,
+    1.25,
+    11.65,
+    6.98,
+    1.5
+   ]
+  },
+  {
+   "id": "cl.gas_alcove_s",
+   "label": "Gas alcove: the sill of a shallow recess in the pillar's face, a faint shimmer of marsh gas over it",
+   "size": [
+    0.6,
+    0.16,
+    0.5
+   ],
+   "box": [
+    6.2,
+    -4.17,
+    0.0,
+    6.8,
+    -4.01,
+    0.5
+   ]
+  },
+  {
+   "id": "cl.beam_n",
+   "label": "Vault beam",
+   "size": [
+    25.98,
+    0.22,
+    0.24
+   ],
+   "box": [
+    -12.99,
+    5.39,
+    2.355,
+    12.99,
+    5.61,
+    2.595
+   ]
+  },
+  {
+   "id": "cl.beam_s",
+   "label": "Vault beam",
+   "size": [
+    25.98,
+    0.22,
+    0.24
+   ],
+   "box": [
+    -12.99,
+    -5.61,
+    2.355,
+    12.99,
+    -5.39,
+    2.595
+   ]
+  }
+ ],
+ "coverage": {
+  "cl.ossuary_0": {
+   "by": "piece",
+   "id": "cl.ossuary_0"
+  },
+  "cl.gas_alcove_n": {
+   "by": "piece",
+   "id": "cl.gas_alcove_n"
+  },
+  "cl.ossuary_1": {
+   "by": "piece",
+   "id": "cl.ossuary_1"
+  },
+  "cl.dump": {
+   "by": "piece",
+   "id": "cl.dump"
+  },
+  "cl.tin_crate": {
+   "by": "piece",
+   "id": "cl.tin_crate"
+  },
+  "cl.water_bucket": {
+   "by": "piece",
+   "id": "cl.water_bucket"
+  },
+  "cl.flour_sacks": {
+   "by": "piece",
+   "id": "cl.flour_sacks"
+  },
+  "cl.planks": {
+   "by": "piece",
+   "id": "cl.planks"
+  },
+  "cl.study_key": {
+   "by": "piece",
+   "id": "cl.study_key"
+  },
+  "cl.wine_rack_n": {
+   "by": "piece",
+   "id": "cl.wine_rack_n"
+  },
+  "cl.wine_rack_s": {
+   "by": "piece",
+   "id": "cl.wine_rack_s"
+  },
+  "cl.gas_alcove_s": {
+   "by": "piece",
+   "id": "cl.gas_alcove_s"
+  },
+  "cl.wine_cask_0": {
+   "by": "piece",
+   "id": "cl.wine_cask_0"
+  },
+  "cl.wine_cask_1": {
+   "by": "piece",
+   "id": "cl.wine_cask_1"
+  },
+  "cl.wine_cask_2": {
+   "by": "piece",
+   "id": "cl.wine_cask_2"
+  },
+  "cl.wine_cask_3": {
+   "by": "piece",
+   "id": "cl.wine_cask_3"
+  },
+  "cl.barrel_0": {
+   "by": "piece",
+   "id": "cl.barrel_0"
+  },
+  "cl.barrel_1": {
+   "by": "piece",
+   "id": "cl.barrel_1"
+  },
+  "cl.bottle_crate_0": {
+   "by": "piece",
+   "id": "cl.bottle_crate_0"
+  },
+  "cl.bottle_crate_1": {
+   "by": "piece",
+   "id": "cl.bottle_crate_1"
+  },
+  "cl.wine_door": {
+   "by": "opening",
+   "id": "cl.wine_door"
+  },
+  "cl.cobweb_0": {
+   "by": "skip",
+   "reason": "a cobweb between the beams and the wall: a card, which waits for G19 (decals, cards and frost)"
+  },
+  "cl.cobweb_1": {
+   "by": "skip",
+   "reason": "a cobweb card, G19"
+  },
+  "cl.cobweb_2": {
+   "by": "skip",
+   "reason": "a cobweb card, G19"
+  },
+  "cl.cobweb_3": {
+   "by": "skip",
+   "reason": "a cobweb card, G19"
+  }
+ },
+ "skip": {
+  "cl.cobweb_0": "a cobweb between the beams and the wall: a card, which waits for G19 (decals, cards and frost)",
+  "cl.cobweb_1": "a cobweb card, G19",
+  "cl.cobweb_2": "a cobweb card, G19",
+  "cl.cobweb_3": "a cobweb card, G19"
+ },
+ "noColor0": [
+  "cl.brand_crypt:glow:cl.lt_torch_crypt",
+  "cl.brand_trap:glow:cl.lt_torch_trap",
+  "cl.brand_well:glow:cl.lt_torch_well",
+  "cl.gas_alcove_n:glow",
+  "cl.gas_alcove_s:glow"
+ ],
+ "collision": {
+  "name": "HM_Collision_room_cellar",
+  "boxes": 577,
+  "triangles": 6924,
+  "boxesSha1": "c257490e1aedb001ac495a69e70e9420accceeb7"
+ },
+ "walk": {
+  "r0.30": {
+   "spawnFree": true,
+   "reachableShare": 0.781,
+   "tilesReached": 323,
+   "tilesNotReached": [
+    [
+     1,
+     9
+    ],
+    [
+     1,
+     10
+    ]
+   ],
+   "portalNearestReachM": 0.43,
+   "portalFires": true,
+   "pieceNearestM": {
+    "cl.vault_wall_w": 0.302,
+    "cl.vault_wall_c": 0.302,
+    "cl.vault_wall_e": 0.302,
+    "cl.brand_well": 0.307,
+    "cl.brand_well_arm": 0.34,
+    "cl.brand_trap": 0.307,
+    "cl.brand_trap_arm": 0.34,
+    "cl.brand_crypt": 0.313,
+    "cl.brand_crypt_arm": 0.349,
+    "cl.well_ladder_rail_a": 0.305,
+    "cl.well_ladder_rail_b": 0.305,
+    "cl.well_ladder_rung_0": 0.312,
+    "cl.well_ladder_rung_1": 0.312,
+    "cl.well_ladder_rung_2": 0.312,
+    "cl.well_ladder_rung_3": 0.312,
+    "cl.well_ladder_rung_4": 0.312,
+    "cl.well_ladder_rung_5": 0.312,
+    "cl.well_ladder_rung_6": 0.312,
+    "cl.well_ladder_rung_7": 0.312,
+    "cl.well_hatch": 0.0,
+    "cl.trap_hatch": 0.0,
+    "cl.trap_ladder_rail_a": 0.305,
+    "cl.trap_ladder_rail_b": 0.305,
+    "cl.trap_ladder_rung_0": 0.312,
+    "cl.trap_ladder_rung_1": 0.312,
+    "cl.trap_ladder_rung_2": 0.312,
+    "cl.trap_ladder_rung_3": 0.312,
+    "cl.trap_ladder_rung_4": 0.312,
+    "cl.trap_ladder_rung_5": 0.312,
+    "cl.trap_ladder_rung_6": 0.312,
+    "cl.trap_ladder_rung_7": 0.312,
+    "cl.crypt_gate": 0.315,
+    "cl.ossuary_0": 0.31,
+    "cl.gas_alcove_n": 0.269,
+    "cl.ossuary_1": 0.309,
+    "cl.dump": 0.0,
+    "cl.tin_crate": 0.115,
+    "cl.water_bucket": 0.096,
+    "cl.flour_sacks": 0.057,
+    "cl.planks": 0.0,
+    "cl.study_key": 0.307,
+    "cl.wine_rack_n": 0.281,
+    "cl.wine_rack_s": 0.286,
+    "cl.gas_alcove_s": 0.275,
+    "cl.wine_cask_0": 0.146,
+    "cl.wine_cask_1": 0.146,
+    "cl.wine_cask_2": 0.146,
+    "cl.wine_cask_3": 0.146,
+    "cl.barrel_0": 0.146,
+    "cl.barrel_1": 0.151,
+    "cl.bottle_crate_0": 0.216,
+    "cl.bottle_crate_1": 0.204,
+    "cl.beam_n": 0.0,
+    "cl.beam_s": 0.0
+   },
+   "byPortal": [
+    0.43,
+    0.43,
+    0.31
+   ]
+  },
+  "r0.35": {
+   "spawnFree": true,
+   "reachableShare": 0.759,
+   "tilesReached": 323,
+   "tilesNotReached": [
+    [
+     1,
+     9
+    ],
+    [
+     1,
+     10
+    ]
+   ],
+   "portalNearestReachM": 0.49,
+   "portalFires": true,
+   "pieceNearestM": {
+    "cl.vault_wall_w": 0.35,
+    "cl.vault_wall_c": 0.35,
+    "cl.vault_wall_e": 0.35,
+    "cl.brand_well": 0.357,
+    "cl.brand_well_arm": 0.394,
+    "cl.brand_trap": 0.357,
+    "cl.brand_trap_arm": 0.394,
+    "cl.brand_crypt": 0.364,
+    "cl.brand_crypt_arm": 0.403,
+    "cl.well_ladder_rail_a": 0.357,
+    "cl.well_ladder_rail_b": 0.364,
+    "cl.well_ladder_rung_0": 0.372,
+    "cl.well_ladder_rung_1": 0.372,
+    "cl.well_ladder_rung_2": 0.372,
+    "cl.well_ladder_rung_3": 0.372,
+    "cl.well_ladder_rung_4": 0.372,
+    "cl.well_ladder_rung_5": 0.372,
+    "cl.well_ladder_rung_6": 0.372,
+    "cl.well_ladder_rung_7": 0.372,
+    "cl.well_hatch": 0.0,
+    "cl.trap_hatch": 0.0,
+    "cl.trap_ladder_rail_a": 0.357,
+    "cl.trap_ladder_rail_b": 0.357,
+    "cl.trap_ladder_rung_0": 0.372,
+    "cl.trap_ladder_rung_1": 0.372,
+    "cl.trap_ladder_rung_2": 0.372,
+    "cl.trap_ladder_rung_3": 0.372,
+    "cl.trap_ladder_rung_4": 0.372,
+    "cl.trap_ladder_rung_5": 0.372,
+    "cl.trap_ladder_rung_6": 0.372,
+    "cl.trap_ladder_rung_7": 0.372,
+    "cl.crypt_gate": 0.356,
+    "cl.ossuary_0": 0.36,
+    "cl.gas_alcove_n": 0.294,
+    "cl.ossuary_1": 0.357,
+    "cl.dump": 0.0,
+    "cl.tin_crate": 0.155,
+    "cl.water_bucket": 0.127,
+    "cl.flour_sacks": 0.072,
+    "cl.planks": 0.0,
+    "cl.study_key": 0.358,
+    "cl.wine_rack_n": 0.33,
+    "cl.wine_rack_s": 0.335,
+    "cl.gas_alcove_s": 0.3,
+    "cl.wine_cask_0": 0.195,
+    "cl.wine_cask_1": 0.195,
+    "cl.wine_cask_2": 0.193,
+    "cl.wine_cask_3": 0.195,
+    "cl.barrel_0": 0.195,
+    "cl.barrel_1": 0.208,
+    "cl.bottle_crate_0": 0.258,
+    "cl.bottle_crate_1": 0.255,
+    "cl.beam_n": 0.0,
+    "cl.beam_s": 0.0
+   },
+   "byPortal": [
+    0.49,
+    0.49,
+    0.37
+   ]
+  },
+  "r0.40": {
+   "spawnFree": true,
+   "reachableShare": 0.739,
+   "tilesReached": 323,
+   "tilesNotReached": [
+    [
+     1,
+     9
+    ],
+    [
+     1,
+     10
+    ]
+   ],
+   "portalNearestReachM": 0.53,
+   "portalFires": true,
+   "pieceNearestM": {
+    "cl.vault_wall_w": 0.4,
+    "cl.vault_wall_c": 0.4,
+    "cl.vault_wall_e": 0.4,
+    "cl.brand_well": 0.407,
+    "cl.brand_well_arm": 0.452,
+    "cl.brand_trap": 0.407,
+    "cl.brand_trap_arm": 0.452,
+    "cl.brand_crypt": 0.416,
+    "cl.brand_crypt_arm": 0.458,
+    "cl.well_ladder_rail_a": 0.405,
+    "cl.well_ladder_rail_b": 0.405,
+    "cl.well_ladder_rung_0": 0.412,
+    "cl.well_ladder_rung_1": 0.412,
+    "cl.well_ladder_rung_2": 0.412,
+    "cl.well_ladder_rung_3": 0.412,
+    "cl.well_ladder_rung_4": 0.412,
+    "cl.well_ladder_rung_5": 0.412,
+    "cl.well_ladder_rung_6": 0.412,
+    "cl.well_ladder_rung_7": 0.412,
+    "cl.well_hatch": 0.0,
+    "cl.trap_hatch": 0.0,
+    "cl.trap_ladder_rail_a": 0.405,
+    "cl.trap_ladder_rail_b": 0.405,
+    "cl.trap_ladder_rung_0": 0.412,
+    "cl.trap_ladder_rung_1": 0.412,
+    "cl.trap_ladder_rung_2": 0.412,
+    "cl.trap_ladder_rung_3": 0.412,
+    "cl.trap_ladder_rung_4": 0.412,
+    "cl.trap_ladder_rung_5": 0.412,
+    "cl.trap_ladder_rung_6": 0.412,
+    "cl.trap_ladder_rung_7": 0.412,
+    "cl.crypt_gate": 0.415,
+    "cl.ossuary_0": 0.412,
+    "cl.gas_alcove_n": 0.323,
+    "cl.ossuary_1": 0.407,
+    "cl.dump": 0.0,
+    "cl.tin_crate": 0.183,
+    "cl.water_bucket": 0.163,
+    "cl.flour_sacks": 0.085,
+    "cl.planks": 0.04,
+    "cl.study_key": 0.408,
+    "cl.wine_rack_n": 0.38,
+    "cl.wine_rack_s": 0.386,
+    "cl.gas_alcove_s": 0.32,
+    "cl.wine_cask_0": 0.254,
+    "cl.wine_cask_1": 0.254,
+    "cl.wine_cask_2": 0.245,
+    "cl.wine_cask_3": 0.254,
+    "cl.barrel_0": 0.254,
+    "cl.barrel_1": 0.263,
+    "cl.bottle_crate_0": 0.305,
+    "cl.bottle_crate_1": 0.299,
+    "cl.beam_n": 0.0,
+    "cl.beam_s": 0.0
+   },
+   "byPortal": [
+    0.53,
+    0.53,
+    0.41
+   ]
+  }
+ },
+ "checks": {
+  "intersections": [],
+  "floating": [
+   {
+    "id": "cl.brand_well",
+    "bottomZ": 1.45
+   },
+   {
+    "id": "cl.brand_well_arm",
+    "bottomZ": 1.62
+   },
+   {
+    "id": "cl.brand_trap",
+    "bottomZ": 1.45
+   },
+   {
+    "id": "cl.brand_trap_arm",
+    "bottomZ": 1.62
+   },
+   {
+    "id": "cl.brand_crypt",
+    "bottomZ": 1.45
+   },
+   {
+    "id": "cl.brand_crypt_arm",
+    "bottomZ": 1.62
+   },
+   {
+    "id": "cl.well_ladder_rung_0",
+    "bottomZ": 0.3
+   },
+   {
+    "id": "cl.well_ladder_rung_1",
+    "bottomZ": 0.6
+   },
+   {
+    "id": "cl.well_ladder_rung_2",
+    "bottomZ": 0.9
+   },
+   {
+    "id": "cl.well_ladder_rung_3",
+    "bottomZ": 1.2
+   },
+   {
+    "id": "cl.well_ladder_rung_4",
+    "bottomZ": 1.5
+   },
+   {
+    "id": "cl.well_ladder_rung_5",
+    "bottomZ": 1.8
+   },
+   {
+    "id": "cl.well_ladder_rung_6",
+    "bottomZ": 2.1
+   },
+   {
+    "id": "cl.well_ladder_rung_7",
+    "bottomZ": 2.4
+   },
+   {
+    "id": "cl.well_hatch",
+    "bottomZ": 2.525
+   },
+   {
+    "id": "cl.trap_hatch",
+    "bottomZ": 2.525
+   },
+   {
+    "id": "cl.trap_ladder_rung_0",
+    "bottomZ": 0.3
+   },
+   {
+    "id": "cl.trap_ladder_rung_1",
+    "bottomZ": 0.6
+   },
+   {
+    "id": "cl.trap_ladder_rung_2",
+    "bottomZ": 0.9
+   },
+   {
+    "id": "cl.trap_ladder_rung_3",
+    "bottomZ": 1.2
+   },
+   {
+    "id": "cl.trap_ladder_rung_4",
+    "bottomZ": 1.5
+   },
+   {
+    "id": "cl.trap_ladder_rung_5",
+    "bottomZ": 1.8
+   },
+   {
+    "id": "cl.trap_ladder_rung_6",
+    "bottomZ": 2.1
+   },
+   {
+    "id": "cl.trap_ladder_rung_7",
+    "bottomZ": 2.4
+   },
+   {
+    "id": "cl.study_key",
+    "bottomZ": 1.25
+   },
+   {
+    "id": "cl.beam_n",
+    "bottomZ": 2.355
+   },
+   {
+    "id": "cl.beam_s",
+    "bottomZ": 2.355
+   }
+  ],
+  "backed": {
+   "cl.vault_wall_w": {},
+   "cl.vault_wall_c": {},
+   "cl.vault_wall_e": {},
+   "cl.brand_well": {
+    "N": 0.18
+   },
+   "cl.brand_well_arm": {
+    "N": 0.02
+   },
+   "cl.brand_trap": {
+    "E": 0.18
+   },
+   "cl.brand_trap_arm": {
+    "E": 0.02
+   },
+   "cl.brand_crypt": {
+    "W": 0.18
+   },
+   "cl.brand_crypt_arm": {
+    "W": 0.02
+   },
+   "cl.well_ladder_rail_a": {
+    "N": 0.075
+   },
+   "cl.well_ladder_rail_b": {
+    "N": 0.075
+   },
+   "cl.well_ladder_rung_0": {
+    "N": 0.082
+   },
+   "cl.well_ladder_rung_1": {
+    "N": 0.082
+   },
+   "cl.well_ladder_rung_2": {
+    "N": 0.082
+   },
+   "cl.well_ladder_rung_3": {
+    "N": 0.082
+   },
+   "cl.well_ladder_rung_4": {
+    "N": 0.082
+   },
+   "cl.well_ladder_rung_5": {
+    "N": 0.082
+   },
+   "cl.well_ladder_rung_6": {
+    "N": 0.082
+   },
+   "cl.well_ladder_rung_7": {
+    "N": 0.082
+   },
+   "cl.well_hatch": {
+    "N": -0.0
+   },
+   "cl.trap_hatch": {
+    "E": -0.0
+   },
+   "cl.trap_ladder_rail_a": {
+    "E": 0.075
+   },
+   "cl.trap_ladder_rail_b": {
+    "E": 0.075
+   },
+   "cl.trap_ladder_rung_0": {
+    "E": 0.082
+   },
+   "cl.trap_ladder_rung_1": {
+    "E": 0.082
+   },
+   "cl.trap_ladder_rung_2": {
+    "E": 0.082
+   },
+   "cl.trap_ladder_rung_3": {
+    "E": 0.082
+   },
+   "cl.trap_ladder_rung_4": {
+    "E": 0.082
+   },
+   "cl.trap_ladder_rung_5": {
+    "E": 0.082
+   },
+   "cl.trap_ladder_rung_6": {
+    "E": 0.082
+   },
+   "cl.trap_ladder_rung_7": {
+    "E": 0.082
+   },
+   "cl.crypt_gate": {
+    "W": 0.0
+   },
+   "cl.ossuary_0": {
+    "N": 0.02,
+    "W": 0.05
+   },
+   "cl.gas_alcove_n": {
+    "N": 0.02
+   },
+   "cl.ossuary_1": {},
+   "cl.dump": {},
+   "cl.tin_crate": {
+    "S": 0.02,
+    "W": 0.088
+   },
+   "cl.water_bucket": {
+    "N": 0.02
+   },
+   "cl.flour_sacks": {},
+   "cl.planks": {
+    "S": 0.02
+   },
+   "cl.study_key": {
+    "N": 0.02
+   },
+   "cl.wine_rack_n": {},
+   "cl.wine_rack_s": {},
+   "cl.gas_alcove_s": {},
+   "cl.wine_cask_0": {
+    "E": 0.02
+   },
+   "cl.wine_cask_1": {
+    "E": 0.02
+   },
+   "cl.wine_cask_2": {
+    "E": 0.02
+   },
+   "cl.wine_cask_3": {
+    "E": 0.02
+   },
+   "cl.barrel_0": {
+    "E": 0.02
+   },
+   "cl.barrel_1": {
+    "S": 0.129,
+    "E": 0.02
+   },
+   "cl.bottle_crate_0": {
+    "S": 0.02
+   },
+   "cl.bottle_crate_1": {},
+   "cl.beam_n": {
+    "E": 0.01,
+    "W": 0.01
+   },
+   "cl.beam_s": {
+    "E": 0.01,
+    "W": 0.01
+   }
+  }
+ },
+ "notes": [],
+ "polyHaven": {
+  "models": [
+   "oil_tin",
+   "wine_barrel_01",
+   "wooden_bookshelf_worn",
+   "wooden_bucket_01",
+   "wooden_crate_01"
+  ],
+  "textures": [
+   "beige_wall_001",
+   "dark_wood",
+   "rock_wall_08"
+  ]
+ },
+ "meshy": [
+  "flour_sacks"
+ ],
+ "needsOwner": [
+  {
+   "id": "cl.dump",
+   "what": "spot",
+   "piece": "cl.dump",
+   "fromM": 0.0,
+   "moved": null,
+   "show": false
+  },
+  {
+   "id": "cl.study_key",
+   "what": "task",
+   "piece": "cl.study_key",
+   "fromM": 0.57,
+   "moved": null,
+   "show": false
+  },
+  {
+   "id": "cl.wine_door",
+   "what": "task",
+   "piece": null,
+   "fromM": null,
+   "moved": null,
+   "show": false
+  },
+  {
+   "id": "cl.wine_rack_n",
+   "what": "spot",
+   "piece": "cl.wine_rack_n",
+   "fromM": 0.0,
+   "moved": null,
+   "show": false
+  },
+  {
+   "id": "cl.wine_rack_s",
+   "what": "spot",
+   "piece": "cl.wine_rack_s",
+   "fromM": 0.0,
+   "moved": null,
+   "show": false
+  }
+ ],
+ "seconds": 57.7
+}

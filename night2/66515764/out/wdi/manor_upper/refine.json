@@ -1,0 +1,402 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "rooms",
+ "scene": "manor_upper",
+ "tag": "manor_upper",
+ "tier": 2,
+ "built": "/workspace/job/out/wdi/manor_upper/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 01:03:49",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.1,
+  "import_script": 0.0,
+  "refine": 38.5,
+  "measure_after": 0.2,
+  "pack": 0.1,
+  "save": 0.3,
+  "total": 39.1
+ },
+ "tris_before": {
+  "objects": 71,
+  "tris": 701780,
+  "tris_with_instances": 701780
+ },
+ "script": "/workspace/job/refine/wdi/rooms/refine_rooms.py",
+ "refine": {
+  "changed": [
+   {
+    "replaced": [
+     "HM_Collision_room_manor_upper"
+    ],
+    "why": "the walk collision mesh (no material: it rendered as white boxes round every piece); kept, hidden"
+   },
+   {
+    "replaced": [
+     "manor_upper_Wall_S",
+     "manor_upper_Wall_E",
+     "manor_upper_Wall_N",
+     "manor_upper_Wall_W"
+    ],
+    "why": "plaster with lath or brick at the fallen patches (setkit vic.plaster_wall)"
+   },
+   {
+    "what": "walls: hand-laid plaster, damp, soot, fallen patches",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "manor_upper_Ceiling"
+    ],
+    "why": "sagging lath-and-plaster ceiling (setkit vic.ceiling)"
+   },
+   {
+    "what": "ceiling: lath and plaster, smoked over the flames",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "manor_upper_mu_attic_hatch"
+    ],
+    "why": "mu.attic_hatch: loose oak boards (setkit timber.boards)"
+   },
+   {
+    "replaced": [
+     "manor_upper_mu_nightstand_0_flame"
+    ],
+    "why": "the flame cone -> a tallow candle with its flame (setkit metal.candle)"
+   },
+   {
+    "what": "lamp mu_lt_lamp: tallow candle on the candlestick",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "manor_upper_mu_nightstand_1_flame"
+    ],
+    "why": "the flame cone -> a tallow candle with its flame (setkit metal.candle)"
+   },
+   {
+    "what": "lamp mu_lt_lamp_e: tallow candle on the candlestick",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "manor_upper_mu_lamp_table_0_flame"
+    ],
+    "why": "the flame cone -> a tallow candle with its flame (setkit metal.candle)"
+   },
+   {
+    "what": "lamp mu_lt_landing: tallow candle on the candlestick",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "manor_upper_mu_lamp_table_1_flame"
+    ],
+    "why": "the flame cone -> a tallow candle with its flame (setkit metal.candle)"
+   },
+   {
+    "what": "lamp mu_lt_nook: tallow candle on the candlestick",
+    "objects": 1
+   },
+   {
+    "what": "ware on the bar and the tables (setkit vic.ware)",
+    "objects": 1
+   },
+   {
+    "what": "36 bottles, jars, mugs, plates and bowls on the shelves and tables",
+    "objects": 2
+   },
+   {
+    "what": "a folded newspaper on a table",
+    "objects": 1
+   },
+   {
+    "what": "a framed print (photo_woman_bonnet.png) on the W wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (print_bridge_river.png) on the S wall",
+    "objects": 5
+   },
+   {
+    "what": "a drop-dial clock on the E wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (print_prize_fighter.png) on the W wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (photo_man_cap.png) on the S wall",
+    "objects": 5
+   },
+   {
+    "what": "a printed bill (bill_ales.png) on the N wall",
+    "objects": 1
+   },
+   {
+    "what": "a printed bill (bill_reward.png) on the S wall",
+    "objects": 1
+   },
+   {
+    "what": "crates_sacks (catalogue model) against the N wall",
+    "objects": 2
+   },
+   {
+    "what": "a beaded matchboard dado 1.05 m high on every free stretch of wall (setkit vic.matchboard)",
+    "objects": 5
+   },
+   {
+    "what": "spirit casks on a stillage against the S wall (wdi_spirit_casks)",
+    "objects": 2
+   },
+   {
+    "what": "pewter tankards on a hanging rack against the E wall (wdi_tankard_rack)",
+    "objects": 2
+   },
+   {
+    "what": "4 cobwebs in the ceiling corners, at the beam ends and in the inglenook (curves, in code)",
+    "objects": 4
+   },
+   {
+    "what": "builder materials relit (unlit export tree -> Principled, same image and factor)",
+    "materials": 45
+   }
+  ],
+  "kept": [
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     0.5,
+     -4.5,
+     1.6
+    ],
+    "target": [
+     0.5,
+     4.5,
+     1.3
+    ],
+    "lens": 20.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     10.3,
+     -4.3,
+     1.8
+    ],
+    "target": [
+     -10.3,
+     4.3,
+     1.0
+    ],
+    "lens": 16.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     -5.26,
+     3.368,
+     1.3
+    ],
+    "target": [
+     -7.45,
+     4.77,
+     0.965
+    ],
+    "lens": 28.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     0.248,
+     -0.525,
+     1.6
+    ],
+    "target": [
+     -1.674,
+     3.544,
+     0.9
+    ],
+    "lens": 24.0
+   }
+  ],
+  "lights": [
+   {
+    "name": "RF_Manorupper_L_Moon",
+    "watts": 520.0,
+    "note": "the moon through its window; a weak sun for the night outside"
+   },
+   {
+    "name": "RF_Manorupper_L_Lamp_Candle_mu_lt_lamp",
+    "watts": 9.0,
+    "at": [
+     -7.45,
+     4.77,
+     1.024
+    ]
+   },
+   {
+    "name": "RF_Manorupper_L_Lamp_pool_mu_lt_lamp",
+    "watts": 60.0,
+    "at": [
+     -7.45,
+     4.77,
+     1.053
+    ]
+   },
+   {
+    "name": "RF_Manorupper_L_Lamp_Candle_mu_lt_lamp_e",
+    "watts": 9.0,
+    "at": [
+     -2.45,
+     4.77,
+     1.035
+    ]
+   },
+   {
+    "name": "RF_Manorupper_L_Lamp_pool_mu_lt_lamp_e",
+    "watts": 60.0,
+    "at": [
+     -2.45,
+     4.77,
+     1.067
+    ]
+   },
+   {
+    "name": "RF_Manorupper_L_Lamp_Candle_mu_lt_landing",
+    "watts": 9.0,
+    "at": [
+     2.5,
+     -4.788,
+     1.098
+    ]
+   },
+   {
+    "name": "RF_Manorupper_L_Lamp_pool_mu_lt_landing",
+    "watts": 60.0,
+    "at": [
+     2.5,
+     -4.788,
+     1.121
+    ]
+   },
+   {
+    "name": "RF_Manorupper_L_Lamp_Candle_mu_lt_nook",
+    "watts": 9.0,
+    "at": [
+     5.5,
+     2.5,
+     1.094
+    ]
+   },
+   {
+    "name": "RF_Manorupper_L_Lamp_pool_mu_lt_nook",
+    "watts": 60.0,
+    "at": [
+     5.5,
+     2.5,
+     1.121
+    ]
+   },
+   {
+    "name": "RF_Manorupper_L_Fill_room",
+    "watts": 13.8,
+    "at": [
+     0.0,
+     0.0,
+     2.65
+    ]
+   }
+  ],
+  "notes": [
+   "floor kept (a stair well is cut in it; the generators lay whole rectangles)",
+   "curtains kept as built (pleated geometry); a cloth-solver pair per window is the next step for tier 0 and 1",
+   "table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+   "step failed: clay pipes: RuntimeError: no table top found",
+   "step failed: table runner: RuntimeError: no table top found",
+   "triangles in the project's meshes before: 697820",
+   "the walk GLB is not rebuilt from this file: the refined .blend is for stills and film; refine/wdi/check.sh proves the contract nodes did not move and runs the project's own checks",
+   "steps that failed and were left out: clay pipes, table runner"
+  ]
+ },
+ "added_objects": 68,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 110,
+  "tris": 2255918,
+  "tris_with_instances": 2260262
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 158792972,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "crates_sacks",
+   "section": "scp_sets",
+   "file": "crates_sacks.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 80 objects, 701780 triangles, 0 cameras",
+  "3s step ok: shell: walls",
+  "5s step ok: shell: ceiling",
+  "5s note: floor kept (a stair well is cut in it; the generators lay whole rectangles)",
+  "5s step ok: shell: floor",
+  "6s step ok: grey box mu.attic_hatch",
+  "6s step ok: candle mu_lt_lamp",
+  "6s step ok: candle mu_lt_lamp_e",
+  "6s step ok: candle mu_lt_landing",
+  "6s step ok: candle mu_lt_nook",
+  "6s step ok: bar cloth",
+  "6s note: curtains kept as built (pleated geometry); a cloth-solver pair per window is the next step for tier 0 and 1",
+  "6s note: table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+  "10s step ok: ware",
+  "11s step ok: shelf and table ware",
+  "13s step ok: newspaper",
+  "13s step ok: print 0",
+  "14s step ok: print 1",
+  "14s step ok: wall clock",
+  "14s step ok: print 3",
+  "14s step ok: print 4",
+  "14s step ok: bill 0",
+  "14s step ok: bill 1",
+  "14s prop RF_manor_upper_crates_sacks: 1 objects from crates_sacks.glb",
+  "14s step ok: clutter crates_sacks",
+  "15s step ok: dado",
+  "15s step ok: wall posts",
+  "15s ctx.prop(wdi_spirit_casks) failed: AssetNotFound: prop 'wdi_spirit_casks' is not in props.json",
+  "29s step ok: wdi_spirit_casks",
+  "29s ctx.prop(wdi_tankard_rack) failed: AssetNotFound: prop 'wdi_tankard_rack' is not in props.json",
+  "37s step ok: wdi_tankard_rack",
+  "37s step ok: cobwebs",
+  "38s note: step failed: clay pipes: RuntimeError: no table top found",
+  "38s Traceback (most recent call last):\n  File \"/workspace/job/refine/wdi/wdi_common.py\", line 111, in step\n    out = fn(*a, **kw)\n  File \"/workspace/job/refine/wdi/rooms/refine_rooms.py\", line 1284, in pipes\n    raise RuntimeError(\"no table top found\")\nRuntimeError: no table top found\n",
+  "38s note: step failed: table runner: RuntimeError: no table top found",
+  "38s Traceback (most recent call last):\n  File \"/workspace/job/refine/wdi/wdi_common.py\", line 111, in step\n    out = fn(*a, **kw)\n  File \"/workspace/job/refine/wdi/rooms/refine_rooms.py\", line 1317, in runner\n    raise RuntimeError(\"no table top found\")\nRuntimeError: no table top found\n",
+  "38s step ok: dress",
+  "39s step ok: relight",
+  "39s saved refined.blend: 701780 -> 2255918 triangles, 68 objects added"
+ ]
+}

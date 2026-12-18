@@ -1,0 +1,169 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "woods",
+ "scene": "cave_gallery",
+ "tag": "cave_gallery",
+ "tier": 3,
+ "built": "/workspace/job/out/wdi/cave_gallery/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 00:57:07",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.1,
+  "import_script": 0.0,
+  "refine": 4.7,
+  "measure_after": 0.2,
+  "pack": 0.0,
+  "save": 0.4,
+  "total": 5.4
+ },
+ "tris_before": {
+  "objects": 473,
+  "tris": 2254654,
+  "tris_with_instances": 2254654
+ },
+ "script": "/workspace/job/refine/wdi/woods/refine_woods.py",
+ "refine": {
+  "changed": [
+   {
+    "what": "rubble at the foot of the rock along the walk: 312 stones (instanced)",
+    "objects": 8
+   },
+   {
+    "what": "view WDI_Cam_collapse_crib: shut in by HM_StopeMist at 2.32 m; moved 2.0 m to an open eye, same aim"
+   },
+   {
+    "what": "view WDI_Cam_overview: its eye was at (0.0, 0.0, 0.0) (under the ground: the flat-blue still); rebuilt from meshy_views/cave_gallery.json at (9.75, -32.25, 62.0)"
+   },
+   {
+    "what": "a torn ground mist through the trees (the look's fog is kept)",
+    "objects": 1
+   }
+  ],
+  "kept": [
+   "cameras: HM_StillCam, WDI_Cam_collapse_crib, WDI_Cam_engine_shaft, WDI_Cam_entry_north, WDI_Cam_ore_chamber, WDI_Cam_overview, WDI_Cam_stope",
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     0.75,
+     -19.75,
+     1.61
+    ],
+    "target": [
+     0.75,
+     -7.75,
+     1.321
+    ],
+    "lens": 22.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     26.25,
+     9.75,
+     2.569
+    ],
+    "target": [
+     1.85,
+     2.657,
+     0.917
+    ],
+    "lens": 18.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     -0.446,
+     8.2,
+     1.337
+    ],
+    "target": [
+     1.85,
+     2.657,
+     0.417
+    ],
+    "lens": 35.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     -2.548,
+     -6.805,
+     1.635
+    ],
+    "target": [
+     3.192,
+     7.053,
+     1.369
+    ],
+    "lens": 24.0
+   }
+  ],
+  "lights": [],
+  "notes": [
+   "cave-biome woods scene: no trees or undergrowth added under the rock",
+   "light: the look's moon, fog and lamps are kept; the mist catches the moon between the trunks",
+   "triangles in the project's meshes before: 2829003",
+   "the walk GLBs of the wild scenes are written by the project's meshy_wild_walk.py from its own export: nothing here can move their portals, spawns or collision",
+   "project cameras moved or re-lensed: WDI_Cam_collapse_crib (moved or lens changed), WDI_Cam_overview (moved or lens changed)"
+  ]
+ },
+ "cameras_moved": [
+  "WDI_Cam_collapse_crib (moved or lens changed)",
+  "WDI_Cam_overview (moved or lens changed)"
+ ],
+ "added_objects": 13,
+ "cameras": {
+  "kept": [
+   "HM_StillCam",
+   "WDI_Cam_collapse_crib",
+   "WDI_Cam_engine_shaft",
+   "WDI_Cam_entry_north",
+   "WDI_Cam_ore_chamber",
+   "WDI_Cam_overview",
+   "WDI_Cam_stope"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 478,
+  "tris": 2255946,
+  "tris_with_instances": 2355786
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 100114256,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 558 objects, 2254654 triangles, 7 cameras",
+  "1s scene cave_gallery (cave): map 40 x 28, 403 standing things, 7 still cameras",
+  "1s step ok: rubble",
+  "1s note: cave-biome woods scene: no trees or undergrowth added under the rock",
+  "4s step ok: cameras",
+  "4s view HM_StillCam: eye (9.15, -4.95, 1.56), first hit 5.99 m (timber_crib.001), open 6.0 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "4s view WDI_Cam_collapse_crib: eye (-7.35, -2.55, 1.68), first hit 2.32 m (HM_StopeMist), open 2.0 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "5s view WDI_Cam_engine_shaft: eye (0.3, 8.4, 1.56), first hit 9.66 m (PH_rock_07_1@0.143), open 5.0 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "5s view WDI_Cam_entry_north: eye (9.75, -32.25, 65.0), first hit 99.00 m (-), open 12.0 m, inside volumes [], clip 0.08-900",
+  "5s view WDI_Cam_ore_chamber: eye (0.75, -17.17, 1.74), first hit 99.00 m (-), open 12.0 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "5s view WDI_Cam_overview: eye (0.0, 0.0, 0.0), first hit 0.00 m (HM_Ground), open 0.0 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "5s view WDI_Cam_stope: eye (17.25, 3.45, 1.77), first hit 6.21 m (HM_ShaftHaze), open 5.7 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "5s step ok: project views",
+  "5s step ok: mist",
+  "5s note: light: the look's moon, fog and lamps are kept; the mist catches the moon between the trunks",
+  "5s project cameras moved or re-lensed by the refinement (allowed since section 4a): WDI_Cam_collapse_crib (moved or lens changed), WDI_Cam_overview (moved or lens changed)",
+  "5s saved refined.blend: 2254654 -> 2255946 triangles, 13 objects added"
+ ]
+}

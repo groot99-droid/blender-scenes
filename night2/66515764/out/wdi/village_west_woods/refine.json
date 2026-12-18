@@ -1,0 +1,271 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "village",
+ "scene": "village_west_woods",
+ "tag": "village_west_woods",
+ "tier": 2,
+ "built": "/workspace/job/out/wdi/village_west_woods/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 00:58:21",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.8,
+  "import_script": 0.0,
+  "refine": 158.5,
+  "measure_after": 0.6,
+  "pack": 0.1,
+  "save": 1.2,
+  "total": 161.2
+ },
+ "tris_before": {
+  "objects": 1281,
+  "tris": 6673642,
+  "tris_with_instances": 6745642
+ },
+ "script": "/workspace/job/refine/wdi/village/refine_village.py",
+ "refine": {
+  "changed": [
+   {
+    "what": "seam b01b_west_wall: dry-stone wall, snow on its top, 56 of 57 m (wdi_drystone_snow sections)",
+    "objects": 38
+   },
+   {
+    "what": "seam b06a_mass_wall: dry-stone wall, snow on its top, 15 of 15 m (wdi_drystone_snow sections)",
+    "objects": 10
+   },
+   {
+    "what": "seam shore_trail_gate: a cast-iron gas lamp beside the gate",
+    "objects": 2
+   },
+   {
+    "what": "seam mass_path_gate: the Frostbound gate (Meshy model, its own textures, uniform scale 2.320)",
+    "objects": 2
+   },
+   {
+    "what": "gate shore_trail_gate: a rutted cart track 28 m with standing water and verges",
+    "objects": 21
+   },
+   {
+    "what": "gate mass_path_gate: a rutted cart track 12 m with standing water and verges",
+    "objects": 21
+   },
+   {
+    "what": "wdi_dray_casks (catalogue model, 4.5 m) stood 16 m from the busiest spot",
+    "objects": 2
+   },
+   {
+    "what": "wdi_notice_board (catalogue model, 1.9 m) stood 14 m from the busiest spot",
+    "objects": 2
+   },
+   {
+    "what": "wdi_churn_handcart (catalogue model, 1.8 m) stood 17 m from the busiest spot",
+    "objects": 2
+   },
+   {
+    "what": "horse dung with straw, 8 places",
+    "objects": 1
+   },
+   {
+    "what": "straw trodden about the carts and stalls",
+    "objects": 58
+   },
+   {
+    "what": "342 icicles along the eaves of Frosted_Hearth_Cabin",
+    "objects": 2
+   },
+   {
+    "what": "190 icicles along the eaves of Frozen_Crypt_of_Bones",
+    "objects": 2
+   },
+   {
+    "what": "664 icicles along the eaves of Frostgrave_Chapel",
+    "objects": 2
+   },
+   {
+    "what": "834 icicles along the eaves of Frostwood_Witch_Hut",
+    "objects": 2
+   },
+   {
+    "what": "close-up relief on the section's models (a bump from each material's own image plus fine grain)",
+    "materials": 17
+   },
+   {
+    "what": "a torn ground mist over the section (the look's fog box is kept)",
+    "objects": 1
+   }
+  ],
+  "kept": [
+   "cameras: HM_StillCam, WDI_Cam_final, WDI_Cam_pullback",
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     -52.1,
+     -23.0,
+     1.004
+    ],
+    "target": [
+     -72.1,
+     -23.0,
+     1.204
+    ],
+    "lens": 24.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     -78.341,
+     4.346,
+     1.475
+    ],
+    "target": [
+     -80.116,
+     1.271,
+     1.262
+    ],
+    "lens": 32.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     -75.282,
+     40.33,
+     7.449
+    ],
+    "target": [
+     -56.6,
+     -11.4,
+     1.93
+    ],
+    "lens": 20.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     -104.733,
+     -6.361,
+     5.199
+    ],
+    "target": [
+     -86.256,
+     -14.014,
+     2.036
+    ],
+    "lens": 22.0
+   }
+  ],
+  "lights": [
+   {
+    "name": "RF_Villagewestwoods_L_Lamp_Lamp_shore_trail_gate",
+    "watts": 260.0,
+    "at": [
+     -51.3,
+     -26.3,
+     1.036
+    ]
+   }
+  ],
+  "notes": [
+   "barrier b06b_mass_wall (86 m) left out: the section's dyke allowance (110 m) is used",
+   "step failed: gate shore_trail_gate: RuntimeError: the ground under the gate falls 1.9 m (a bank): the project's exporter cuts its own bed there; not placed",
+   "the section's walk GLB (portals, spawns, seam walls, collision) is written by the project's meshy_walk_export.py --cut from its own export blend, not from this file: nothing here can move them",
+   "snow: setkit's stone, timber and turf carry no snow; judge the dykes, the track and the setts against the snow on the first stills",
+   "steps that failed and were left out: gate shore_trail_gate"
+  ]
+ },
+ "added_objects": 173,
+ "cameras": {
+  "kept": [
+   "HM_StillCam",
+   "WDI_Cam_final",
+   "WDI_Cam_pullback"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 1374,
+  "tris": 8011266,
+  "tris_with_instances": 8805342
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 635199488,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "Frostbound_Gate",
+   "section": "wdi_meshy",
+   "file": "Frostbound_Gate.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 2
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "1s built scene: 1462 objects, 6673642 triangles, 3 cameras",
+  "2s section village_west_woods: box (-112, -40, -49.1, 142), 224 models near, 2 seams, 3 barriers",
+  "2s ctx.prop(wdi_drystone_snow) failed: AssetNotFound: prop 'wdi_drystone_snow' is not in props.json",
+  "41s ctx.prop(wdi_drystone_snow) failed: AssetNotFound: prop 'wdi_drystone_snow' is not in props.json",
+  "41s ctx.prop(wdi_drystone_snow) failed: AssetNotFound: prop 'wdi_drystone_snow' is not in props.json",
+  "41s ctx.prop(wdi_drystone_snow) failed: AssetNotFound: prop 'wdi_drystone_snow' is not in props.json",
+  "41s ctx.prop(wdi_drystone_snow) failed: AssetNotFound: prop 'wdi_drystone_snow' is not in props.json",
+  "41s ctx.prop(wdi_drystone_snow) failed: AssetNotFound: prop 'wdi_drystone_snow' is not in props.json",
+  "41s ctx.prop(wdi_drystone_snow) failed: AssetNotFound: prop 'wdi_drystone_snow' is not in props.json",
+  "41s ctx.prop(wdi_drystone_snow) failed: AssetNotFound: prop 'wdi_drystone_snow' is not in props.json",
+  "41s ctx.prop(wdi_drystone_snow) failed: AssetNotFound: prop 'wdi_drystone_snow' is not in props.json",
+  "42s ctx.prop(wdi_drystone_snow) failed: AssetNotFound: prop 'wdi_drystone_snow' is not in props.json",
+  "42s ctx.prop(wdi_drystone_snow) failed: AssetNotFound: prop 'wdi_drystone_snow' is not in props.json",
+  "42s ctx.prop(wdi_drystone_snow) failed: AssetNotFound: prop 'wdi_drystone_snow' is not in props.json",
+  "42s ctx.prop(wdi_drystone_snow) failed: AssetNotFound: prop 'wdi_drystone_snow' is not in props.json",
+  "42s ctx.prop(wdi_drystone_snow) failed: AssetNotFound: prop 'wdi_drystone_snow' is not in props.json",
+  "42s ctx.prop(wdi_drystone_snow) failed: AssetNotFound: prop 'wdi_drystone_snow' is not in props.json",
+  "43s ctx.prop(wdi_drystone_snow) failed: AssetNotFound: prop 'wdi_drystone_snow' is not in props.json",
+  "43s ctx.prop(wdi_drystone_snow) failed: AssetNotFound: prop 'wdi_drystone_snow' is not in props.json",
+  "43s ctx.prop(wdi_drystone_snow) failed: AssetNotFound: prop 'wdi_drystone_snow' is not in props.json",
+  "43s ctx.prop(wdi_drystone_snow) failed: AssetNotFound: prop 'wdi_drystone_snow' is not in props.json",
+  "43s step ok: wall b01b_west_wall 0",
+  "44s ctx.prop(wdi_drystone_snow) failed: AssetNotFound: prop 'wdi_drystone_snow' is not in props.json",
+  "44s ctx.prop(wdi_drystone_snow) failed: AssetNotFound: prop 'wdi_drystone_snow' is not in props.json",
+  "44s ctx.prop(wdi_drystone_snow) failed: AssetNotFound: prop 'wdi_drystone_snow' is not in props.json",
+  "44s ctx.prop(wdi_drystone_snow) failed: AssetNotFound: prop 'wdi_drystone_snow' is not in props.json",
+  "44s ctx.prop(wdi_drystone_snow) failed: AssetNotFound: prop 'wdi_drystone_snow' is not in props.json",
+  "44s step ok: wall b06a_mass_wall 0",
+  "45s note: barrier b06b_mass_wall (86 m) left out: the section's dyke allowance (110 m) is used",
+  "46s prop RF_village_west_woods_Frostbound_Gate: 1 objects from Frostbound_Gate.glb",
+  "46s note: step failed: gate shore_trail_gate: RuntimeError: the ground under the gate falls 1.9 m (a bank): the project's exporter cuts its own bed there; not placed",
+  "46s Traceback (most recent call last):\n  File \"/workspace/job/refine/wdi/wdi_common.py\", line 111, in step\n    out = fn(*a, **kw)\n  File \"/workspace/job/refine/wdi/village/refine_village.py\", line 297, in meshy_gate\n    raise RuntimeError(f\"the ground under the gate falls {float(hz.max() - hz.min()):.1f} m (a bank): \"\n                       \"the project's exporter cuts its own bed there; not placed\")\nRuntimeError: the ground under the gate falls 1.9 m (a bank): the project's exporter cuts its own bed there; not placed\n",
+  "46s step ok: lamp shore_trail_gate",
+  "47s prop RF_village_west_woods_Frostbound_Gate: 1 objects from Frostbound_Gate.glb",
+  "47s step ok: gate mass_path_gate",
+  "48s step ok: track shore_trail_gate",
+  "48s step ok: track mass_path_gate",
+  "48s ctx.prop(wdi_dray_casks) failed: AssetNotFound: prop 'wdi_dray_casks' is not in props.json",
+  "98s step ok: street prop wdi_dray_casks",
+  "98s step ok: snow on wdi_dray_casks",
+  "98s ctx.prop(wdi_notice_board) failed: AssetNotFound: prop 'wdi_notice_board' is not in props.json",
+  "104s step ok: street prop wdi_notice_board",
+  "104s step ok: snow on wdi_notice_board",
+  "104s ctx.prop(wdi_churn_handcart) failed: AssetNotFound: prop 'wdi_churn_handcart' is not in props.json",
+  "151s step ok: street prop wdi_churn_handcart",
+  "151s step ok: snow on wdi_churn_handcart",
+  "152s step ok: dung",
+  "152s step ok: straw",
+  "152s step ok: dress",
+  "153s step ok: icicles",
+  "153s step ok: detail bump",
+  "153s step ok: mist",
+  "159s step ok: cameras",
+  "161s saved refined.blend: 6673642 -> 8011266 triangles, 173 objects added"
+ ]
+}

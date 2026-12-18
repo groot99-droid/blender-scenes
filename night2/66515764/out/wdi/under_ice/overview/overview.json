@@ -1,0 +1,248 @@
+{
+ "scene": "under_ice",
+ "project": "wdi",
+ "family": "caves",
+ "blend": "/workspace/job/out/wdi/under_ice/refined.blend",
+ "timings": {
+  "survey": 0.0,
+  "interior_test": 0.5,
+  "plan_fit": 8.1,
+  "light_overhead": 1.2,
+  "render_overhead": 10.5,
+  "light_map": 1.4,
+  "render_map": 10.4,
+  "annotate": 0.2,
+  "total": 32.5
+ },
+ "own_content": {
+  "objects": 6,
+  "box": [
+   10.2,
+   30.8,
+   117.0,
+   136.4
+  ]
+ },
+ "loose_pieces_left_out": 0,
+ "cameras_left_out_of_bound": 0,
+ "bound": {
+  "x": [
+   7.43,
+   34.57
+  ],
+  "y": [
+   104.12,
+   138.44
+  ],
+  "floor": -1.21,
+  "top_p95": 4.1,
+  "region": [
+   0.2,
+   40.8,
+   107.0,
+   146.4
+  ],
+  "cameras_from": "RF_Cam",
+  "cameras": 4,
+  "objects_in_bound": 31,
+  "camera_points": {
+   "RF_Cam_Entrance": [
+    30.8,
+    136.44,
+    2.03
+   ],
+   "RF_Cam_Wide": [
+    21.0,
+    130.5,
+    -1.2
+   ],
+   "RF_Cam_Detail": [
+    17.68,
+    127.77,
+    -2.74
+   ],
+   "RF_Cam_Group": [
+    26.82,
+    135.61,
+    1.98
+   ]
+  },
+  "interior_trim": {
+   "x": [
+    7.43,
+    34.57
+   ],
+   "y": [
+    124.26,
+    138.32
+   ]
+  },
+  "final": {
+   "x": [
+    7.43,
+    34.57
+   ],
+   "y": [
+    124.26,
+    138.32
+   ]
+  }
+ },
+ "hidden": {
+  "fog_volumes": [
+   "RF_Underice_MouthMist",
+   "RF_Underice_Haze"
+  ],
+  "world_volume_removed": false,
+  "enclosures": [],
+  "collision_meshes": []
+ },
+ "ray_points": {
+  "on_floor": 29,
+  "all": 576,
+  "used": 576
+ },
+ "yard_rays": 0.25,
+ "overhead_cut_above_floor": 2.2,
+ "kind": "interior",
+ "kind_why": "family table (rays: 5% of the floor is under a ceiling or roof)",
+ "cover": 0.052,
+ "auto_kind": "exterior",
+ "ceiling_z": 1.63,
+ "cut_height": 1.79,
+ "cut_above_floor": 3.0,
+ "shader_cut_materials": 44,
+ "overhead_hidden": {
+  "from_camera": 5,
+  "instances_hidden": 0,
+  "cut": 10,
+  "cut_examples": [
+   "um_ice_chunk_10_15_4",
+   "um_ice_chunk_10_16_4",
+   "um_ice_chunk_11_15_4",
+   "um_ice_chunk_11_16_4",
+   "um_ice_chunk_12_16_4",
+   "um_ice_timber",
+   "um_ice_grille",
+   "RF_Underice_Speleothems",
+   "RF_Underice_Roots",
+   "RF_Underice_Lamp_1_Crook"
+  ],
+  "hidden_examples": [
+   "um_ice_lamp",
+   "um_ice_lamp_iron",
+   "um_ice_outcrop",
+   "um_ice_vista_sky",
+   "RF_Underice_Lamp_1"
+  ],
+  "still_standing_above_cut": []
+ },
+ "device": "GPU",
+ "plan_fit": {
+  "probe_px": [
+   320,
+   167
+  ],
+  "region": [
+   -2.07,
+   44.06,
+   119.26,
+   143.32
+  ],
+  "set_share": 0.262,
+  "components": 1,
+  "kept": 1,
+  "spills": 3,
+  "hidden_outside": 0,
+  "hidden_outside_examples": []
+ },
+ "overhead_pitch": 60.0,
+ "cameras": {
+  "overhead": {
+   "name": "OV_Overhead",
+   "location": [
+    18.414,
+    140.93,
+    13.685
+   ],
+   "rotation_euler_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "type": "PERSP",
+   "clip": [
+    0.2,
+    2079.8
+   ],
+   "res": [
+    1920,
+    1080
+   ],
+   "lens": 18.0,
+   "shift": [
+    -0.0349,
+    0.0153
+   ],
+   "pitch_deg": 60.0,
+   "azimuth_deg": 105,
+   "distance": 19.96
+  },
+  "map": {
+   "name": "OV_Map",
+   "location": [
+    20.997,
+    131.291,
+    6.123
+   ],
+   "rotation_euler_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "type": "ORTHO",
+   "clip": [
+    4.335,
+    207.3
+   ],
+   "res": [
+    1920,
+    1114
+   ],
+   "ortho_scale": 30.448
+  }
+ },
+ "light": {
+  "overhead": {
+   "set_mean": 0.088,
+   "set_share_of_frame": 0.236,
+   "fill": true,
+   "tries": [
+    [
+     1.5,
+     0.171
+    ],
+    [
+     2.71,
+     0.196
+    ]
+   ],
+   "sun_strength": 2.708,
+   "set_mean_after": 0.196
+  },
+  "map": {
+   "set_mean": 0.085,
+   "set_share_of_frame": 0.159,
+   "fill": true,
+   "tries": [
+    [
+     1.5,
+     0.334
+    ]
+   ],
+   "sun_strength": 1.5,
+   "set_mean_after": 0.334
+  }
+ },
+ "map_px_per_m": 63.058
+}
