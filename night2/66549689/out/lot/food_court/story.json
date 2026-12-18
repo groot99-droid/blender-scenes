@@ -1,0 +1,137 @@
+{
+ "scene": "food_court",
+ "family": "mall",
+ "title": "The food court",
+ "fixes": [],
+ "added": [],
+ "props": [
+  {
+   "id": "tray",
+   "type": "tray_meal",
+   "status": "placed",
+   "objects": [
+    "RF_food_court_Story_tray",
+    "RF_food_court_Story_tray_Meal",
+    "RF_food_court_Story_tray_Cup",
+    "RF_food_court_Story_tray_Receipt"
+   ],
+   "mode": "on",
+   "at": [
+    -11.292,
+    6.231,
+    0.75
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "a tray left mid-meal: the plate, a paper cup, the receipt",
+   "seconds": 1.8
+  },
+  {
+   "id": "closing",
+   "type": "poster",
+   "status": "placed",
+   "objects": [
+    "RF_food_court_Story_closing"
+   ],
+   "mode": "wall",
+   "at": [
+    -8.295,
+    9.547,
+    1.451
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 2,
+   "what": "the closing notice",
+   "seconds": 0.8
+  },
+  {
+   "id": "tray2",
+   "type": "papers",
+   "status": "placed",
+   "objects": [
+    "RF_food_court_Story_tray2",
+    "RF_food_court_Story_tray2_00",
+    "RF_food_court_Story_tray2_01",
+    "RF_food_court_Story_tray2_02"
+   ],
+   "mode": "floor",
+   "at": [
+    -9.534,
+    -3.36,
+    0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "napkins blown under the benches",
+   "seconds": 3.1
+  }
+ ],
+ "devices": [],
+ "beats": [
+  {
+   "id": "entry",
+   "focus": [
+    "~^Table"
+   ],
+   "resolved": "['Table_10_frame', 'Table_10_top']"
+  },
+  {
+   "id": "tray",
+   "focus": [
+    "@prop:tray"
+   ],
+   "resolved": "['RF_food_court_Story_tray', 'RF_food_court_Story_tray_Meal', 'RF_food_court_Story_tray_Cup', 'RF_food_court_Story_tray_Receipt']"
+  },
+  {
+   "id": "shutters",
+   "focus": [
+    "~Stall_Shutter|Shutter",
+    "col:Stall_Shutter_1"
+   ],
+   "resolved": "['Stall_Shutter', 'Stall_Shutter_box', 'Stall_Shutter_lock']"
+  },
+  {
+   "id": "closing",
+   "focus": [
+    "@prop:closing"
+   ],
+   "resolved": "['RF_food_court_Story_closing']"
+  },
+  {
+   "id": "train",
+   "focus": [
+    "Kiddie_sheet",
+    "Kiddie_wheels"
+   ],
+   "resolved": "['Kiddie_sheet']"
+  },
+  {
+   "id": "tables",
+   "focus": [
+    "~^Table"
+   ],
+   "resolved": "['Table_10_frame', 'Table_10_top']"
+  },
+  {
+   "id": "bin",
+   "focus": [
+    "Bin_flap",
+    "Bin_top",
+    "Bin"
+   ],
+   "resolved": "['Bin_flap']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_leading",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_high"
+ ],
+ "seconds": 48.0
+}

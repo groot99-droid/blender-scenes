@@ -1,0 +1,165 @@
+{
+ "scene": "dr-tox-finale/the-march",
+ "props": [
+  {
+   "id": "tract_1",
+   "type": "tract",
+   "what": "A tract warm off the copier.",
+   "root": "RF_the_march_Lore_tract_1",
+   "at": [
+    -12.364,
+    8.0,
+    1.65
+   ],
+   "scenes": null,
+   "tries": 23,
+   "support": "RF_the_march_Prop_copier_copier-cart",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 42.5,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 0
+  },
+  {
+   "id": "tract_2",
+   "type": "tract",
+   "what": "A tract on the ground at camp.",
+   "root": "RF_the_march_Lore_tract_2",
+   "at": [
+    -14.0,
+    6.0,
+    1.2
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_the_march_Ground",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 19.0,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 5
+  },
+  {
+   "id": "tract_3",
+   "type": "tract",
+   "what": "Another.",
+   "root": "RF_the_march_Lore_tract_3",
+   "at": [
+    -10.5,
+    9.0,
+    1.2
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_the_march_Ground",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 8.0,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 3
+  },
+  {
+   "id": "kiosk_plate",
+   "type": "plaque",
+   "what": "The water kiosk's plate.",
+   "root": "RF_the_march_Lore_kiosk_plate",
+   "at": [
+    -93.83,
+    4.12,
+    1.3
+   ],
+   "scenes": null,
+   "tries": 3,
+   "support": "RF_the_march_Prop_kiosk_water-kiosk",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  }
+ ],
+ "screens": [
+  {
+   "id": "two_plagues",
+   "on": "prop:kiosk",
+   "made": [
+    "RF_the_march_UI_Screen_01"
+   ],
+   "centre": [
+    -93.827,
+    3.958,
+    1.5
+   ],
+   "png": "the-march__two_plagues.png",
+   "layout": null,
+   "what": "The kiosk's CRT: TWO PLAGUES."
+  }
+ ],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "kiosk",
+   "kind": [
+    "insert",
+    "ots"
+   ],
+   "esc_scene": "s3_station_after",
+   "focus": "screen:two_plagues"
+  },
+  {
+   "id": "tower",
+   "kind": "low",
+   "esc_scene": "s3_station_attack",
+   "focus": "['prop:tower', 'prop:barricade']"
+  },
+  {
+   "id": "copier",
+   "kind": "insert",
+   "esc_scene": "s3_march_camp",
+   "focus": "['prop:copier', 'lore:tract_1']"
+  },
+  {
+   "id": "crate",
+   "kind": "silhouette",
+   "esc_scene": "s3_march_eve",
+   "focus": "['prop:crate']"
+  },
+  {
+   "id": "road",
+   "kind": "leading",
+   "esc_scene": "s3_march_road",
+   "focus": "['prop:banner-1', 'prop:banner-2']"
+  },
+  {
+   "id": "front",
+   "kind": [
+    "low",
+    "establishing"
+   ],
+   "esc_scene": "s3_march_front",
+   "focus": "['prop:mast-1', 'piece:atrium-glass']"
+  }
+ ],
+ "problems": [
+  "lore prop crate_stencil left out: no wall in that direction; not a wall (normal z 0.36); not a wall (normal z 0.37); wall not flat under a corner",
+  "screen seals: no face met from (-16.0, 0.0, 1.3)",
+  "beat seals: none of screen:seals is in the set"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_entrance",
+  "RF_Cam_Story_02_insert",
+  "RF_Cam_Story_03_low",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_silhouette",
+  "RF_Cam_Story_06_leading",
+  "RF_Cam_Story_07_low",
+  "RF_Cam_Story_08_establishing"
+ ]
+}

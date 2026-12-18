@@ -1,0 +1,145 @@
+{
+ "scene": "key_room",
+ "family": "hotel",
+ "title": "The key room (floor 2)",
+ "fixes": [],
+ "added": [],
+ "props": [
+  {
+   "id": "log",
+   "type": "clipboard",
+   "status": "placed",
+   "objects": [
+    "RF_key_room_Story_log"
+   ],
+   "mode": "on",
+   "at": [
+    0.196,
+    -0.174,
+    0.9
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "the key log on the table",
+   "seconds": 0.7
+  },
+  {
+   "id": "note",
+   "type": "note",
+   "status": "placed",
+   "objects": [
+    "RF_key_room_Story_note"
+   ],
+   "mode": "on",
+   "at": [
+    5.715,
+    3.793,
+    0.945
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a note on the safe's top",
+   "seconds": 0.7
+  },
+  {
+   "id": "torch",
+   "type": "torch",
+   "status": "placed",
+   "objects": [
+    "RF_key_room_Story_torch"
+   ],
+   "mode": "on",
+   "at": [
+    -1.234,
+    0.266,
+    0.9
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.7,
+   "tried": 1,
+   "what": "a torch on the table",
+   "seconds": 0.7
+  }
+ ],
+ "devices": [
+  {
+   "kind": "control",
+   "sub": "switch",
+   "obj": "Switch",
+   "made": 5,
+   "center": [
+    0.76,
+    -5.0,
+    1.21
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "readout",
+   "obj": "Sign_rule_t",
+   "made": 0,
+   "center": [
+    -3.26,
+    -4.99,
+    1.7
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "hooks",
+   "focus": [
+    "Key_Hooks",
+    "~^Key_Hooks($|[_.])",
+    "col:Key_Hooks"
+   ],
+   "resolved": "{'min': [-4.0, 4.899999618530273, 1.0], 'max': [4.0, 5.0, 2.200000047683716], 'label': 'collider Key_Hooks'}"
+  },
+  {
+   "id": "cage",
+   "focus": [
+    "Key_Cage",
+    "~^Key_Cage($|[_.])",
+    "col:Key_Cage"
+   ],
+   "resolved": "{'min': [4.600000381469727, 2.8000001907348633, 0.0], 'max': [7.0, 5.0, 2.4000000953674316], 'label': 'collider Key_Cage'}"
+  },
+  {
+   "id": "safe",
+   "focus": [
+    "Safe",
+    "~^Safe($|[_.])",
+    "col:Safe"
+   ],
+   "resolved": "{'min': [5.400000095367432, 3.5999999046325684, 0.0], 'max': [6.599999904632568, 4.599999904632568, 1.2000000476837158], 'label': 'collider Safe'}"
+  },
+  {
+   "id": "log",
+   "focus": [
+    "@prop:log"
+   ],
+   "resolved": "['RF_key_room_Story_log']"
+  },
+  {
+   "id": "cabinets",
+   "focus": [
+    "Key_Cabinets_W",
+    "~^Key_Cabinets_W($|[_.])",
+    "col:Key_Cabinets_W"
+   ],
+   "resolved": "{'min': [-7.0, -3.0, 0.0], 'max': [-6.550000190734863, 3.0, 2.200000047683716], 'label': 'collider Key_Cabinets_W'}"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_reveal",
+  "RF_Cam_Story_05_low",
+  "RF_Cam_Story_06_insert",
+  "RF_Cam_Story_07_leading"
+ ],
+ "seconds": 13.6
+}

@@ -1,0 +1,342 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "rooms",
+ "scene": "crumb_cold",
+ "tag": "crumb_cold",
+ "tier": 2,
+ "built": "/workspace/job/out/wdi/crumb_cold/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 12:56:45",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 26.8,
+  "measure_after": 0.2,
+  "pack": 0.1,
+  "save": 0.2,
+  "total": 27.4
+ },
+ "tris_before": {
+  "objects": 25,
+  "tris": 263964,
+  "tris_with_instances": 263964
+ },
+ "script": "/workspace/job/refine/wdi/rooms/refine_rooms.py",
+ "refine": {
+  "changed": [
+   {
+    "replaced": [
+     "HM_Collision_room_crumb_cold"
+    ],
+    "why": "the walk collision mesh (no material: it rendered as white boxes round every piece); kept, hidden"
+   },
+   {
+    "replaced": [
+     "crumb_cold_Wall_S",
+     "crumb_cold_Wall_E",
+     "crumb_cold_Wall_N",
+     "crumb_cold_Wall_W"
+    ],
+    "why": "plaster with lath or brick at the fallen patches (setkit vic.plaster_wall)"
+   },
+   {
+    "what": "walls: hand-laid plaster, damp, soot, fallen patches",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "crumb_cold_Ceiling"
+    ],
+    "why": "sagging lath-and-plaster ceiling (setkit vic.ceiling)"
+   },
+   {
+    "what": "ceiling: lath and plaster, smoked over the flames",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "crumb_cold_Floor"
+    ],
+    "why": "separate worn boards or flagstones (setkit)"
+   },
+   {
+    "what": "floor: flagstones with trodden paths",
+    "objects": 3
+   },
+   {
+    "replaced": [
+     "crumb_cold_cf_compressor"
+    ],
+    "why": "cf.compressor: boarded bin with a plank lid (setkit timber)"
+   },
+   {
+    "what": "grit and dust along the walls (setkit scatter.lumps)",
+    "objects": 4
+   },
+   {
+    "replaced": [
+     "crumb_cold_cf_cold_shelf_0"
+    ],
+    "why": "cf.cold_shelf_0: the pale shelf unit -> dark oak back-bar shelving (setkit timber.shelving)"
+   },
+   {
+    "replaced": [
+     "crumb_cold_cf_cold_shelf_1"
+    ],
+    "why": "cf.cold_shelf_1: the pale shelf unit -> dark oak back-bar shelving (setkit timber.shelving)"
+   },
+   {
+    "replaced": [
+     "crumb_cold_cf_cold_shelf_2"
+    ],
+    "why": "cf.cold_shelf_2: the pale shelf unit -> dark oak back-bar shelving (setkit timber.shelving)"
+   },
+   {
+    "what": "144 bottles, jars, mugs, plates and bowls on the shelves and tables",
+    "objects": 2
+   },
+   {
+    "what": "a framed print (print_memorial_card.png) on the S wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (photo_woman_bonnet.png) on the S wall",
+    "objects": 5
+   },
+   {
+    "what": "a drop-dial clock on the E wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (print_landscape_church.png) on the S wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (print_prize_fighter.png) on the W wall",
+    "objects": 5
+   },
+   {
+    "what": "a printed bill (bill_licence.png) on the E wall",
+    "objects": 1
+   },
+   {
+    "what": "a printed bill (bill_ales.png) on the S wall",
+    "objects": 1
+   },
+   {
+    "what": "crates_sacks (catalogue model) against the S wall",
+    "objects": 2
+   },
+   {
+    "what": "a beaded matchboard dado 1.05 m high on every free stretch of wall (setkit vic.matchboard)",
+    "objects": 5
+   },
+   {
+    "what": "pewter tankards on a hanging rack against the W wall (wdi_tankard_rack)",
+    "objects": 2
+   },
+   {
+    "what": "4 cobwebs in the ceiling corners, at the beam ends and in the inglenook (curves, in code)",
+    "objects": 4
+   },
+   {
+    "what": "story round: 1 lore props placed and contact-checked (<= 5 mm), 0 period devices, 5 story cameras",
+    "objects": 1
+   },
+   {
+    "what": "builder materials relit (unlit export tree -> Principled, same image and factor)",
+    "materials": 13
+   }
+  ],
+  "kept": [
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     4.5,
+     -2.0,
+     1.6
+    ],
+    "target": [
+     -5.0,
+     0.3,
+     1.2
+    ],
+    "lens": 20.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     4.3,
+     -2.8,
+     1.8
+    ],
+    "target": [
+     -4.3,
+     2.8,
+     1.0
+    ],
+    "lens": 16.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     0.622,
+     0.658,
+     1.3
+    ],
+    "target": [
+     -1.549,
+     2.089,
+     0.9
+    ],
+    "lens": 28.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     1.131,
+     -1.526,
+     1.6
+    ],
+    "target": [
+     -1.549,
+     2.089,
+     0.9
+    ],
+    "lens": 24.0
+   },
+   "RF_Cam_Story_01_establishing"
+  ],
+  "lights": [
+   {
+    "name": "RF_Crumbcold_L_Lamp_cf_lt_lamp",
+    "watts": 28.0,
+    "at": [
+     0.5,
+     3.297,
+     1.93
+    ]
+   },
+   {
+    "name": "RF_Crumbcold_L_Fill_room",
+    "watts": 1.4,
+    "at": [
+     0.0,
+     0.0,
+     2.35
+    ]
+   },
+   {
+    "name": "RF_Crumbcold_L_Story_keyfill_StoryW_02_low",
+    "watts": 37.6,
+    "at": [
+     4.087,
+     1.822,
+     1.472
+    ]
+   },
+   {
+    "name": "RF_Crumbcold_L_Story_keyfill_StoryW_04_dutch",
+    "watts": 62.4,
+    "at": [
+     -3.854,
+     -1.348,
+     1.723
+    ]
+   }
+  ],
+  "notes": [
+   "table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+   "story: not placed: crock_paper (lost); milk_ice (rejected: pen 0.0 mm into , gap 1000.0 mm)",
+   "triangles in the project's meshes before: 260040",
+   "the walk GLB is not rebuilt from this file: the refined .blend is for stills and film; refine/wdi/check.sh proves the contract nodes did not move and runs the project's own checks"
+  ]
+ },
+ "added_objects": 74,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_silhouette",
+   "RF_Cam_Story_05_dutch",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 70,
+  "tris": 2331663,
+  "tris_with_instances": 2391159
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 152166688,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "crates_sacks",
+   "section": "scp_sets",
+   "file": "crates_sacks.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wdi_tankard_rack",
+   "section": "scp_sets",
+   "file": "wdi_tankard_rack.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 29 objects, 263964 triangles, 0 cameras",
+  "1s step ok: shell: walls",
+  "2s step ok: shell: ceiling",
+  "4s step ok: shell: floor",
+  "4s step ok: grey box cf.compressor",
+  "4s step ok: bar cloth",
+  "4s note: table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+  "4s step ok: grit",
+  "4s step ok: back bar cf.cold_shelf_0",
+  "5s step ok: back bar cf.cold_shelf_1",
+  "5s step ok: back bar cf.cold_shelf_2",
+  "10s step ok: shelf and table ware",
+  "10s step ok: print 0",
+  "10s step ok: print 1",
+  "11s step ok: wall clock",
+  "11s step ok: print 3",
+  "11s step ok: print 4",
+  "11s step ok: bill 0",
+  "11s step ok: bill 1",
+  "14s prop RF_crumb_cold_crates_sacks: 1 objects from crates_sacks.glb",
+  "14s step ok: clutter crates_sacks",
+  "15s step ok: dado",
+  "15s step ok: wall posts",
+  "17s prop RF_crumb_cold_wdi_tankard_rack: 1 objects from wdi_tankard_rack.glb",
+  "17s step ok: wdi_tankard_rack",
+  "17s step ok: cobwebs",
+  "17s step ok: dress",
+  "22s interface: found 0 devices: ",
+  "27s storycam: plan: 2 shots (8 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_insert, RF_Cam_StoryW_02_low, RF_Cam_StoryW_03_silhouette, RF_Cam_StoryW_04_dutch, RF_Cam_Wide)",
+  "27s storycam: set 10.4 x 7.2 x 2.8 m, interior, floor -0.01; 2 doors, 1 entries, 1 lights, 15 lamps, 0 mirrors",
+  "27s storycam: placed 1 of 1 shots (2806 rays)",
+  "27s note: story: not placed: crock_paper (lost); milk_ice (rejected: pen 0.0 mm into , gap 1000.0 mm)",
+  "27s step ok: story",
+  "27s step ok: relight",
+  "27s saved refined.blend: 263964 -> 2331663 triangles, 74 objects added"
+ ]
+}

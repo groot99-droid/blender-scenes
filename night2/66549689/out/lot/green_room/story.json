@@ -1,0 +1,127 @@
+{
+ "scene": "green_room",
+ "family": "hotel",
+ "title": "A floor 2 guest room",
+ "fixes": [],
+ "added": [
+  {
+   "id": "tv",
+   "status": "added",
+   "objects": [
+    "RF_green_room_UI_Screen_01",
+    "RF_green_room_UI_Screen_01_Bezel",
+    "RF_green_room_UI_Screen_01_Stand",
+    "RF_green_room_UI_Screen_01_Display",
+    "RF_green_room_UI_Screen_01_Glass",
+    "RF_green_room_UI_Screen_01_LED"
+   ]
+  }
+ ],
+ "props": [
+  {
+   "id": "card",
+   "type": "card",
+   "status": "placed",
+   "objects": [
+    "RF_green_room_Story_card"
+   ],
+   "mode": "floor",
+   "at": [
+    1.147,
+    6.367,
+    0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a CHECK OUT card on the bed",
+   "seconds": 0.2
+  },
+  {
+   "id": "key",
+   "type": "keycard",
+   "status": "placed",
+   "objects": [
+    "RF_green_room_Story_key"
+   ],
+   "mode": "on",
+   "at": [
+    -2.043,
+    3.909,
+    0.784
+   ],
+   "penetration_mm": 1.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "the room key",
+   "seconds": 0.2
+  },
+  {
+   "id": "mug",
+   "type": "mug",
+   "status": "placed",
+   "objects": [
+    "RF_green_room_Story_mug"
+   ],
+   "mode": "on",
+   "at": [
+    -2.016,
+    4.009,
+    0.784
+   ],
+   "penetration_mm": 2.67,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "a glass of water gone flat",
+   "seconds": 0.2
+  }
+ ],
+ "devices": [],
+ "beats": [
+  {
+   "id": "bed",
+   "focus": [
+    "~[Bb]ed"
+   ],
+   "resolved": "['Bed_Buttons', 'Bed_Head', 'Bed_Turn', 'Bed_Pillow_0']"
+  },
+  {
+   "id": "tv",
+   "focus": [
+    "@screen:tv|television|screen|monitor",
+    "@added:tv"
+   ],
+   "resolved": "<Item screen/lcd added 0.500x0.380>"
+  },
+  {
+   "id": "card",
+   "focus": [
+    "@prop:card"
+   ],
+   "resolved": "['RF_green_room_Story_card']"
+  },
+  {
+   "id": "window",
+   "focus": [
+    "~[Ww]indow"
+   ],
+   "resolved": null
+  },
+  {
+   "id": "key",
+   "focus": [
+    "@prop:key"
+   ],
+   "resolved": "['RF_green_room_Story_key']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_entrance",
+  "RF_Cam_Story_02_high",
+  "RF_Cam_Story_03_reveal",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_insert"
+ ],
+ "seconds": 5.4
+}

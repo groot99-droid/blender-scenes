@@ -1,0 +1,360 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "rooms",
+ "scene": "cj_cell",
+ "tag": "cj_cell",
+ "tier": 2,
+ "built": "/workspace/job/out/wdi/cj_cell/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 12:41:00",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 58.4,
+  "measure_after": 0.2,
+  "pack": 0.1,
+  "save": 0.2,
+  "total": 58.9
+ },
+ "tris_before": {
+  "objects": 18,
+  "tris": 123054,
+  "tris_with_instances": 123054
+ },
+ "script": "/workspace/job/refine/wdi/rooms/refine_rooms.py",
+ "refine": {
+  "changed": [
+   {
+    "replaced": [
+     "HM_Collision_room_cj_cell"
+    ],
+    "why": "the walk collision mesh (no material: it rendered as white boxes round every piece); kept, hidden"
+   },
+   {
+    "replaced": [
+     "cj_cell_Wall_S",
+     "cj_cell_Wall_E",
+     "cj_cell_Wall_N",
+     "cj_cell_Wall_W"
+    ],
+    "why": "plaster with lath or brick at the fallen patches (setkit vic.plaster_wall)"
+   },
+   {
+    "what": "walls: hand-laid plaster, damp, soot, fallen patches",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "cj_cell_Ceiling"
+    ],
+    "why": "sagging lath-and-plaster ceiling (setkit vic.ceiling)"
+   },
+   {
+    "what": "ceiling: lath and plaster, smoked over the flames",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "cj_cell_Floor"
+    ],
+    "why": "separate worn boards or flagstones (setkit)"
+   },
+   {
+    "what": "floor: flagstones with trodden paths",
+    "objects": 3
+   },
+   {
+    "replaced": [
+     "cj_cell_cj_lamp_flame"
+    ],
+    "why": "the flame cone -> a tallow candle with its flame (setkit metal.candle)"
+   },
+   {
+    "what": "lamp cj_lt_lamp: tallow candle on the candlestick",
+    "objects": 1
+   },
+   {
+    "what": "grit and dust along the walls (setkit scatter.lumps)",
+    "objects": 4
+   },
+   {
+    "what": "strewn straw",
+    "objects": 58
+   },
+   {
+    "what": "a framed print (print_prize_fighter.png) on the N wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (photo_man_cap.png) on the W wall",
+    "objects": 5
+   },
+   {
+    "what": "a drop-dial clock on the W wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (photo_woman_bonnet.png) on the E wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (print_bridge_river.png) on the N wall",
+    "objects": 5
+   },
+   {
+    "what": "a printed bill (bill_licence.png) on the E wall",
+    "objects": 1
+   },
+   {
+    "what": "a printed bill (bill_ales.png) on the S wall",
+    "objects": 1
+   },
+   {
+    "what": "crates_sacks (catalogue model) against the N wall",
+    "objects": 2
+   },
+   {
+    "what": "a beaded matchboard dado 1.05 m high on every free stretch of wall (setkit vic.matchboard)",
+    "objects": 4
+   },
+   {
+    "what": "pewter tankards on a hanging rack against the W wall (wdi_tankard_rack)",
+    "objects": 2
+   },
+   {
+    "what": "4 cobwebs in the ceiling corners, at the beam ends and in the inglenook (curves, in code)",
+    "objects": 4
+   },
+   {
+    "what": "story round: 4 lore props placed and contact-checked (<= 5 mm), 0 period devices, 6 story cameras",
+    "objects": 6
+   },
+   {
+    "what": "builder materials relit (unlit export tree -> Principled, same image and factor)",
+    "materials": 13
+   }
+  ],
+  "kept": [
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     -3.5,
+     1.5,
+     1.6
+    ],
+    "target": [
+     -3.5,
+     -3.0,
+     1.2
+    ],
+    "lens": 20.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     -4.3,
+     2.3,
+     1.8
+    ],
+    "target": [
+     4.3,
+     -2.3,
+     1.0
+    ],
+    "lens": 16.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     2.483,
+     1.297,
+     1.3
+    ],
+    "target": [
+     4.788,
+     2.5,
+     1.026
+    ],
+    "lens": 28.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     -0.868,
+     0.051,
+     1.6
+    ],
+    "target": [
+     3.625,
+     -0.212,
+     0.9
+    ],
+    "lens": 24.0
+   },
+   "RF_Cam_Story_01_establishing"
+  ],
+  "lights": [
+   {
+    "name": "RF_Cjcell_L_Moon",
+    "watts": 520.0,
+    "note": "the moon through its window; a weak sun for the night outside"
+   },
+   {
+    "name": "RF_Cjcell_L_Lamp_Candle_cj_lt_lamp",
+    "watts": 9.0,
+    "at": [
+     4.788,
+     2.5,
+     1.074
+    ]
+   },
+   {
+    "name": "RF_Cjcell_L_Lamp_pool_cj_lt_lamp",
+    "watts": 60.0,
+    "at": [
+     4.788,
+     2.5,
+     1.107
+    ]
+   },
+   {
+    "name": "RF_Cjcell_L_Fill_room",
+    "watts": 3.45,
+    "at": [
+     0.0,
+     0.0,
+     2.35
+    ]
+   },
+   {
+    "name": "RF_Cjcell_L_Story_kickfill_StoryW_02_insert",
+    "watts": 3.0,
+    "at": [
+     4.781,
+     1.199,
+     1.307
+    ]
+   },
+   {
+    "name": "RF_Cjcell_L_Story_kickfill_StoryW_03_insert",
+    "watts": 3.0,
+    "at": [
+     4.392,
+     0.145,
+     1.095
+    ]
+   },
+   {
+    "name": "RF_Cjcell_L_Story_kickfill_StoryW_04_insert",
+    "watts": 3.0,
+    "at": [
+     4.426,
+     0.398,
+     1.063
+    ]
+   },
+   {
+    "name": "RF_Cjcell_L_Story_keyfill_StoryW_05_low",
+    "watts": 23.7,
+    "at": [
+     -4.06,
+     -1.483,
+     1.086
+    ]
+   }
+  ],
+  "notes": [
+   "no model (grey boxes left as built): cj.barbell (Barbell: an iron bar with two cast plates, resting on a low wooden stand); cj.sparring_post (Sparring post: a leather-padded timber post on a cross foot)",
+   "table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+   "triangles in the project's meshes before: 122646",
+   "the walk GLB is not rebuilt from this file: the refined .blend is for stills and film; refine/wdi/check.sh proves the contract nodes did not move and runs the project's own checks"
+  ]
+ },
+ "added_objects": 136,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_silhouette",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 90,
+  "tris": 1326610,
+  "tris_with_instances": 2301418
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 119529820,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "crates_sacks",
+   "section": "scp_sets",
+   "file": "crates_sacks.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wdi_tankard_rack",
+   "section": "scp_sets",
+   "file": "wdi_tankard_rack.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 31 objects, 123054 triangles, 0 cameras",
+  "1s step ok: shell: walls",
+  "2s step ok: shell: ceiling",
+  "4s step ok: shell: floor",
+  "4s step ok: grey box cj.barbell",
+  "4s step ok: grey box cj.sparring_post",
+  "4s note: no model (grey boxes left as built): cj.barbell (Barbell: an iron bar with two cast plates, resting on a low wooden stand); cj.sparring_post (Sparring post: a leather-padded timber post on a cross foot)",
+  "4s step ok: candle cj_lt_lamp",
+  "4s step ok: bar cloth",
+  "4s note: table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+  "4s step ok: grit",
+  "4s step ok: straw",
+  "6s step ok: print 0",
+  "6s step ok: print 1",
+  "6s step ok: wall clock",
+  "6s step ok: print 3",
+  "6s step ok: print 4",
+  "6s step ok: bill 0",
+  "6s step ok: bill 1",
+  "6s prop RF_cj_cell_crates_sacks: 1 objects from crates_sacks.glb",
+  "6s step ok: clutter crates_sacks",
+  "7s step ok: dado",
+  "7s step ok: wall posts",
+  "9s prop RF_cj_cell_wdi_tankard_rack: 1 objects from wdi_tankard_rack.glb",
+  "9s step ok: wdi_tankard_rack",
+  "9s step ok: cobwebs",
+  "9s step ok: dress",
+  "43s interface: found 0 devices: ",
+  "54s storycam: plan: 2 shots (9 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_silhouette, RF_Cam_StoryW_02_insert, RF_Cam_StoryW_03_insert, RF_Cam_StoryW_04_insert, RF_Cam_StoryW_05_low, RF_Cam_Wide)",
+  "54s storycam: set 11.6 x 7.6 x 2.8 m, interior, floor -0.02; 0 doors, 10 entries, 4 lights, 9 lamps, 0 mirrors",
+  "58s storycam: placed 1 of 1 shots (2254 rays)",
+  "59s step ok: story",
+  "59s step ok: relight",
+  "59s saved refined.blend: 123054 -> 1326610 triangles, 136 objects added"
+ ]
+}

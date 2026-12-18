@@ -1,0 +1,180 @@
+{
+ "scene": "atrium",
+ "family": "hotel",
+ "title": "The atrium: the hotel's hub",
+ "fixes": [],
+ "added": [
+  {
+   "id": "callpanel",
+   "status": "not added: the set has one (elev|call)"
+  }
+ ],
+ "props": [
+  {
+   "id": "note",
+   "type": "note",
+   "status": "placed",
+   "objects": [
+    "RF_atrium_Story_note"
+   ],
+   "mode": "on",
+   "at": [
+    0.02,
+    5.08,
+    0.45
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a note on a bench",
+   "seconds": 4.5
+  },
+  {
+   "id": "tray",
+   "type": "meal",
+   "status": "placed",
+   "objects": [
+    "RF_atrium_Story_tray"
+   ],
+   "mode": "on",
+   "at": [
+    0.638,
+    -5.322,
+    0.45
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "room service left on the bench end",
+   "seconds": 4.7
+  }
+ ],
+ "devices": [
+  {
+   "kind": "control",
+   "sub": "button",
+   "obj": "decor_Car_Button_Lit_L0",
+   "made": 5,
+   "center": [
+    -0.95,
+    13.18,
+    1.37
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "button",
+   "obj": "decor_Car_Buttons_L0",
+   "made": 5,
+   "center": [
+    -0.95,
+    13.33,
+    1.27
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "panel",
+   "obj": "decor_Car_Panel_Bezel_L0",
+   "made": 6,
+   "center": [
+    -0.96,
+    13.33,
+    1.3
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "button",
+   "obj": "decor_Call_Button_L0",
+   "made": 5,
+   "center": [
+    -0.88,
+    14.02,
+    1.09
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "button",
+   "obj": "decor_Call_Button_L4",
+   "made": 5,
+   "center": [
+    -0.88,
+    14.02,
+    5.09
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "button",
+   "obj": "decor_Call_Button_L8",
+   "made": 5,
+   "center": [
+    -0.88,
+    14.02,
+    9.09
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "button",
+   "obj": "decor_Call_Button_L12",
+   "made": 5,
+   "center": [
+    -0.88,
+    14.02,
+    13.09
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "lift",
+   "focus": [
+    "~^Car_|Lift|Elevator",
+    "col:Car_Front_E_L"
+   ],
+   "resolved": "['Car_Floor_L0', 'Car_Kick_L0', 'Car_Walls_L0', 'LiftLeaf_R_Panel_L0']"
+  },
+  {
+   "id": "call",
+   "focus": [
+    "@control:elev|call|button",
+    "@added:callpanel"
+   ],
+   "resolved": "<Item control/button decor_Car_Button_Lit_L0 0.042x0.042>"
+  },
+  {
+   "id": "galleries",
+   "focus": [
+    "col:Gallery_12_N",
+    "~Gallery"
+   ],
+   "resolved": "{'min': [-18.0, 14.0, 11.700000762939453], 'max': [18.0, 18.0, 12.0], 'label': 'collider Gallery_12_N'}"
+  },
+  {
+   "id": "palm",
+   "focus": [
+    "~Palm|Planter",
+    "col:Palm_Planter_1"
+   ],
+   "resolved": "['Palm_Palm_2_trunk', 'Palm_Planter_2_lip', 'Palm_Planter_2_soil', 'Palm_Planter_2_box']"
+  },
+  {
+   "id": "note",
+   "focus": [
+    "@prop:note"
+   ],
+   "resolved": "['RF_atrium_Story_note']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_low",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_insert"
+ ],
+ "seconds": 172.7
+}

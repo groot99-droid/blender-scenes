@@ -1,0 +1,117 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "itn",
+ "project_name": "The Intern",
+ "family": "pilots",
+ "scene": "S8H_Underwater",
+ "tag": "S8H_Underwater",
+ "tier": 2,
+ "built": "/workspace/job/out/itn/S8H_Underwater/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 09:34:29",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.2,
+  "refine": 2.6,
+  "measure_after": 0.0,
+  "pack": 0.0,
+  "save": 0.0,
+  "total": 2.9
+ },
+ "tris_before": {
+  "objects": 5,
+  "tris": 612,
+  "tris_with_instances": 636
+ },
+ "script": "/workspace/job/refine/itn/pilots/refine_pilots.py",
+ "refine": {
+  "changed": [
+   "no people on a film set: UW_HandL, UW_HandR to RF_replaced",
+   "no people on a film set: UW_HandL, UW_HandR to RF_replaced",
+   "underwater: light from the surface, soft caustics on the tiles, the grate's sick blue below; hands removed (author's ruling)",
+   "film look: AgX, Medium High Contrast, exposure +0.4",
+   "contact test of every prop against the static geometry (903 assemblies, 5 mm): 0 dropped onto what is under them, 0 still floating (hung or noted)",
+   "glass lets light through (no caustics): 1 glass parts split off, 0 glass objects cast no shadow",
+   "story cameras: 3 (RF_Cam_Story_01_establishing, RF_Cam_Story_02_insert, RF_Cam_Story_03_low)",
+   "hand-placed story cameras: RF_Cam_Story_70_slip, RF_Cam_Story_71_pillars",
+   "cameras added where storycam found no place: RF_Cam_Story_90_grate, RF_Cam_Story_92_slip, RF_Cam_Story_80_across, RF_Cam_Story_82_across, RF_Cam_Story_84_across"
+  ],
+  "notes": [
+   "storycam: shot 2 (entrance, arrival) not placed: no candidates",
+   "storycam: shot 3 (high, grate) not placed: not high x64",
+   "storycam: shot 5 (leading, pillars) not placed: outside the set x24",
+   "storycam: shot 7 (insert, slip) not placed: a dark frame x8"
+  ],
+  "contacts": {
+   "assemblies": 903,
+   "dropped": [],
+   "floating": [],
+   "threshold_mm": 5.0
+  },
+  "cameras": [
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_low"
+  ],
+  "rf_objects_made": 5,
+  "kept": [],
+  "lights": []
+ },
+ "added_objects": 17,
+ "cameras": {
+  "kept": [
+   "UW_Cam"
+  ],
+  "added": [
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_70_slip",
+   "RF_Cam_Story_71_pillars",
+   "RF_Cam_Story_80_across",
+   "RF_Cam_Story_82_across",
+   "RF_Cam_Story_84_across",
+   "RF_Cam_Story_90_grate",
+   "RF_Cam_Story_92_slip"
+  ]
+ },
+ "tris_after": {
+  "objects": 7,
+  "tris": 12382,
+  "tris_with_instances": 12382
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 14116807,
+ "polyhaven": [
+  {
+   "id": "rust_coarse_01",
+   "type": "texture",
+   "title": "Rust Coarse 01",
+   "authors": "Dimitrios Savva, Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rust_coarse_01",
+   "in_catalogue": true,
+   "files": [
+    "rust_coarse_01_ao_2k.jpg",
+    "rust_coarse_01_arm_2k.jpg",
+    "rust_coarse_01_diff_2k.jpg",
+    "rust_coarse_01_disp_2k.jpg",
+    "rust_coarse_01_nor_gl_2k.jpg",
+    "rust_coarse_01_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 9 objects, 612 triangles, 1 cameras",
+  "0s ph_texture rust_coarse_01: ao, arm, diff, disp, nor_gl, rough",
+  "2s storycam: plan: 14 shots (0 cameras kept: none)",
+  "2s storycam: set 20.0 x 21.4 x 4.6 m, interior, floor -1.20; 0 doors, 0 entries, 2 lights, 1 lamps, 0 mirrors",
+  "3s storycam: placed 3 of 14 shots (36241 rays)",
+  "3s saved refined.blend: 612 -> 12382 triangles, 17 objects added"
+ ]
+}

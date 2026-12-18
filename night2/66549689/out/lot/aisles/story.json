@@ -1,0 +1,127 @@
+{
+ "scene": "aisles",
+ "family": "grocery",
+ "title": "The grocery's long aisles",
+ "fixes": [],
+ "added": [],
+ "props": [
+  {
+   "id": "trolley",
+   "type": "trolley",
+   "status": "placed",
+   "objects": [
+    "RF_aisles_Story_trolley",
+    "RF_aisles_Story_trolley_Mesh_0"
+   ],
+   "mode": "floor",
+   "at": [
+    9.27,
+    46.271,
+    0.002
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 1,
+   "what": "an abandoned trolley",
+   "seconds": 9.7
+  },
+  {
+   "id": "list",
+   "type": "note",
+   "status": "placed",
+   "objects": [
+    "RF_aisles_Story_list"
+   ],
+   "mode": "floor",
+   "at": [
+    -13.84,
+    46.273,
+    0.002
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a shopping list",
+   "seconds": 2.3
+  },
+  {
+   "id": "poster",
+   "type": "poster",
+   "status": "placed",
+   "objects": [
+    "RF_aisles_Story_poster"
+   ],
+   "mode": "wall",
+   "at": [
+    1.245,
+    45.3,
+    1.203
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 2,
+   "what": "a price poster on the endcap",
+   "seconds": 0.8
+  }
+ ],
+ "devices": [],
+ "beats": [
+  {
+   "id": "aisle",
+   "focus": [
+    "col:Gondola_E_1",
+    "~Gondola_E"
+   ],
+   "resolved": "{'min': [1.2000000476837158, 35.29999923706055, 0.0], 'max': [2.4000000953674316, 45.29999923706055, 1.899999976158142], 'label': 'collider Gondola_E_1'}"
+  },
+  {
+   "id": "trolley",
+   "focus": [
+    "@prop:trolley"
+   ],
+   "resolved": "['RF_aisles_Story_trolley', 'RF_aisles_Story_trolley_Mesh_0']"
+  },
+  {
+   "id": "mezz",
+   "focus": [
+    "col:Mezz_Front_Glass_1",
+    "~Mezz_Front"
+   ],
+   "resolved": "{'min': [-4.199999809265137, 23.799999237060547, 6.100000381469727], 'max': [-4.0, 44.20000076293945, 8.5], 'label': 'collider Mezz_Front_Glass_1'}"
+  },
+  {
+   "id": "corral",
+   "focus": [
+    "Cart_Corral",
+    "~^Cart_Corral($|[_.])",
+    "col:Cart_Corral"
+   ],
+   "resolved": "['Cart_Corral_Rails']"
+  },
+  {
+   "id": "list",
+   "focus": [
+    "@prop:list"
+   ],
+   "resolved": "['RF_aisles_Story_list']"
+  },
+  {
+   "id": "escalator",
+   "focus": [
+    "col:Step_escalator_up_1",
+    "~escalator"
+   ],
+   "resolved": "{'min': [-2.0, 15.799999237060547, 0.0], 'max': [-0.7999999523162842, 16.06999969482422, 0.25], 'label': 'collider Step_escalator_up_1'}"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_low",
+  "RF_Cam_Story_04_reveal",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_insert",
+  "RF_Cam_Story_07_low"
+ ],
+ "seconds": 61.9
+}

@@ -1,0 +1,207 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "endless-temple",
+ "scene": "endless-temple/village-well",
+ "tag": "village_well",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/endless-temple/village-well/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 07:34:41",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 1.7,
+  "measure_after": 0.0,
+  "pack": 0.0,
+  "save": 0.0,
+  "total": 1.9
+ },
+ "tris_before": {
+  "objects": 15,
+  "tris": 566,
+  "tris_with_instances": 566
+ },
+ "script": "/workspace/job/refine/esc/endless_temple/refine_endless_temple.py",
+ "refine": {
+  "fits": {
+   "fathers-waterskin": {
+    "model_dims_m": [
+     0.34,
+     0.161,
+     0.4
+    ],
+    "box_m": [
+     0.25,
+     0.12,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.36
+   }
+  },
+  "changed": [
+   "sand-floor -> floor as a dressed solid, soil",
+   "store-roof -> ceiling body, fabric",
+   "well-ring -> bevelled solid, stone",
+   "well-post -> family construction",
+   "well-post-bar -> bevelled solid, wood",
+   "store-wall -> family construction",
+   "store-door -> bevelled solid, wood",
+   "roof-gap -> bevelled solid, paint",
+   "hut-west -> bevelled solid, plaster",
+   "hut-west-roof -> bevelled solid, fabric",
+   "hut-east -> bevelled solid, plaster",
+   "hut-east-roof -> bevelled solid, fabric",
+   "hut-far -> bevelled solid, plaster",
+   "lamp-niche -> bevelled solid, paint",
+   "prop fathers-waterskin -> model waterskin",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 1 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 5 story cameras"
+  ],
+  "kept": [
+   "moon: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -8.45,
+     -6.45,
+     1.75
+    ],
+    "look_at": [
+     2.0,
+     1.1,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "s3_well_post",
+    "why": "the whole room from its far corner",
+    "openness": 8.43
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     3.283,
+     3.741,
+     1.22
+    ],
+    "look_at": [
+     4.0,
+     2.2,
+     0.22
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_well_post",
+    "why": "close on 'fathers-waterskin' (1 interactions)",
+    "openness": 0.07
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -4.6,
+     -1.8,
+     1.7
+    ],
+    "look_at": [
+     4.0,
+     2.2,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_well_post",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 8.0
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_reveal",
+   "RF_Cam_Story_05_leading",
+   "RF_Cam_Story_06_high"
+  ],
+  "lights": [
+   {
+    "scene": "s3_well_post",
+    "key": "full-moon",
+    "type": "SUN",
+    "energy": 0.9,
+    "world_strength": 0.35,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "exposure: every scene +0.8 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "story: lore prop rule_tablet left out: ok; sits 26.2 mm in RF_village_well_Shaft_store-wall; wall not flat under a corner",
+   "story: beat tablet: none of lore:rule_tablet is in the set",
+   "storycam: shot 4 (silhouette, post) not placed: outside the set x8, against or inside geometry x4",
+   "storycam: shot 5 (ots, gap) not placed: subject blocked x116, against or inside geometry x28, outside the set x16",
+   "storycam: shot 6 (insert, skin) not placed: against or inside geometry x135, subject not met by the centre ray x92, in the floor x25",
+   "story: camera RF_Cam_Story_03_low dropped: 0 of 15 rays blocked within 0.70 m, 10 meet back faces (inside a mesh)"
+  ]
+ },
+ "added_objects": 29,
+ "cameras": {
+  "kept": [
+   "s3_well_post"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_04_reveal",
+   "RF_Cam_Story_05_leading",
+   "RF_Cam_Story_06_high",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 18,
+  "tris": 84998,
+  "tris_with_instances": 84998
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 6325749,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "endless-temple/waterskin",
+   "section": "esc_comfy",
+   "file": "waterskin.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 21 objects, 566 triangles, 1 cameras",
+  "0s esc endless-temple/village-well: interior, 15 pieces, 1 props, 1 scenes, tier 3",
+  "1s prop RF_village_well_Prop_fathers-waterskin: 1 objects from waterskin.glb",
+  "1s props: 1 swapped, 0 without a usable model",
+  "1s story: PROBLEM lore prop rule_tablet left out: ok; sits 26.2 mm in RF_village_well_Shaft_store-wall; wall not flat under a corner",
+  "1s interface: found 0 devices: ",
+  "1s story: PROBLEM beat tablet: none of lore:rule_tablet is in the set",
+  "1s storycam: plan: 11 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "1s storycam: set 18.6 x 14.6 x 6.6 m, interior, floor 0.00; 2 doors, 1 entries, 2 lights, 1 lamps, 0 mirrors",
+  "2s storycam: placed 6 of 11 shots (18752 rays)",
+  "2s story: PROBLEM camera RF_Cam_Story_03_low dropped: 0 of 15 rays blocked within 0.70 m, 10 meet back faces (inside a mesh)",
+  "2s saved refined.blend: 566 -> 84998 triangles, 29 objects added"
+ ]
+}

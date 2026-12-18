@@ -1,0 +1,153 @@
+{
+ "scene": "roof",
+ "family": "hotel",
+ "title": "The roof at night",
+ "fixes": [],
+ "added": [],
+ "props": [
+  {
+   "id": "ledger",
+   "type": "letter",
+   "status": "placed",
+   "objects": [
+    "RF_roof_Story_ledger"
+   ],
+   "mode": "floor",
+   "at": [
+    -7.166,
+    10.4,
+    -0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "the save ledger",
+   "seconds": 0.1
+  },
+  {
+   "id": "mug",
+   "type": "mug",
+   "status": "placed",
+   "objects": [
+    "RF_roof_Story_mug"
+   ],
+   "mode": "on",
+   "at": [
+    -10.689,
+    10.569,
+    1.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "a mug on the counter",
+   "seconds": 0.1
+  },
+  {
+   "id": "poster",
+   "type": "poster",
+   "status": "placed",
+   "objects": [
+    "RF_roof_Story_poster"
+   ],
+   "mode": "wall",
+   "at": [
+    -5.027,
+    11.0,
+    1.45
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 1,
+   "what": "the safe house sign",
+   "seconds": 0.1
+  }
+ ],
+ "devices": [
+  {
+   "kind": "control",
+   "sub": "panel",
+   "obj": "HVAC_Panel",
+   "made": 6,
+   "center": [
+    -2.45,
+    -5.96,
+    0.73
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "knob",
+   "obj": "decor_SH_Desk_Knobs_roof",
+   "made": 5,
+   "center": [
+    -6.89,
+    10.68,
+    0.49
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "skyline",
+   "focus": [
+    "col:Parapet_N",
+    "~Parapet"
+   ],
+   "resolved": "{'min': [-12.300000190734863, 12.0, 0.0], 'max': [12.300000190734863, 12.299999237060547, 1.100000023841858], 'label': 'collider Parapet_N'}"
+  },
+  {
+   "id": "tank",
+   "focus": [
+    "Water_Tank",
+    "~^Water_Tank($|[_.])",
+    "col:Water_Tank"
+   ],
+   "resolved": "{'min': [8.0, 8.0, 0.0], 'max': [11.0, 11.0, 2.5], 'label': 'collider Water_Tank'}"
+  },
+  {
+   "id": "safe",
+   "focus": [
+    "col:SH_Wall_S_Head_roof",
+    "~SH_"
+   ],
+   "resolved": "{'min': [-8.5, 5.800000190734863, 2.1600000858306885], 'max': [-7.5, 6.0, 2.799999952316284], 'label': 'collider SH_Wall_S_Head_roof'}"
+  },
+  {
+   "id": "ledger",
+   "focus": [
+    "@prop:ledger"
+   ],
+   "resolved": "['RF_roof_Story_ledger']"
+  },
+  {
+   "id": "bulkhead",
+   "focus": [
+    "Stair_Bulkhead",
+    "~^Stair_Bulkhead($|[_.])",
+    "col:Stair_Bulkhead"
+   ],
+   "resolved": "{'min': [6.0, -10.0, 0.0], 'max': [10.0, -6.0, 2.799999952316284], 'label': 'collider Stair_Bulkhead'}"
+  }
+ ],
+ "core": [
+  [
+   -12.3,
+   -12.3,
+   -0.8
+  ],
+  [
+   12.3,
+   12.3,
+   11.7
+  ]
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_entrance",
+  "RF_Cam_Story_02_establishing",
+  "RF_Cam_Story_03_low",
+  "RF_Cam_Story_04_silhouette",
+  "RF_Cam_Story_05_insert"
+ ],
+ "seconds": 6.9
+}

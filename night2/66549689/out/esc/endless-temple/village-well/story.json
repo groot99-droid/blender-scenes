@@ -1,0 +1,70 @@
+{
+ "scene": "endless-temple/village-well",
+ "props": [
+  {
+   "id": "cord_door",
+   "type": "cloth",
+   "what": "A leaf-cord.",
+   "root": "RF_village_well_Lore_cord_door",
+   "at": [
+    4.296,
+    2.239,
+    1.0
+   ],
+   "scenes": null,
+   "tries": 5,
+   "support": "RF_village_well_ColumnMouldings_store-wall",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 0.0,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 2
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "post",
+   "kind": [
+    "low",
+    "silhouette"
+   ],
+   "esc_scene": null,
+   "focus": "['piece:well-post', 'piece:well-ring']"
+  },
+  {
+   "id": "gap",
+   "kind": "ots",
+   "esc_scene": null,
+   "focus": "['piece:roof-gap']"
+  },
+  {
+   "id": "skin",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "['prop:fathers-waterskin']"
+  },
+  {
+   "id": "niche",
+   "kind": "reveal",
+   "esc_scene": null,
+   "focus": "['piece:lamp-niche']"
+  }
+ ],
+ "problems": [
+  "lore prop rule_tablet left out: ok; sits 26.2 mm in RF_village_well_Shaft_store-wall; wall not flat under a corner",
+  "beat tablet: none of lore:rule_tablet is in the set",
+  "camera RF_Cam_Story_03_low dropped: 0 of 15 rays blocked within 0.70 m, 10 meet back faces (inside a mesh)"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_04_reveal",
+  "RF_Cam_Story_05_leading",
+  "RF_Cam_Story_06_high"
+ ]
+}

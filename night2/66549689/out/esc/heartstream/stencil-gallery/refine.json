@@ -1,0 +1,229 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "heartstream",
+ "scene": "heartstream/stencil-gallery",
+ "tag": "stencil_gallery",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/heartstream/stencil-gallery/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 08:09:07",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 152.5,
+  "measure_after": 0.1,
+  "pack": 0.0,
+  "save": 0.1,
+  "total": 152.7
+ },
+ "tris_before": {
+  "objects": 15,
+  "tris": 292,
+  "tris_with_instances": 292
+ },
+ "script": "/workspace/job/refine/esc/heartstream/refine_heartstream.py",
+ "refine": {
+  "fits": {
+   "pillar-north": {
+    "model_dims_m": [
+     2.071,
+     1.976,
+     3.0
+    ],
+    "box_m": [
+     0.8,
+     0.8,
+     3.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.59
+   },
+   "pillar-south": {
+    "model_dims_m": [
+     2.071,
+     1.976,
+     3.0
+    ],
+    "box_m": [
+     0.8,
+     0.8,
+     3.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.59
+   }
+  },
+  "changed": [
+   "wall-west -> bevelled solid, flesh",
+   "wall-east-right -> bevelled solid, flesh",
+   "wall-east-lintel -> bevelled solid, flesh",
+   "wall-east-left -> bevelled solid, flesh",
+   "wall-south -> bevelled solid, flesh",
+   "wall-stencils -> bevelled solid, flesh",
+   "floor -> floor as a dressed solid, bone",
+   "ceiling -> ceiling body, flesh",
+   "shaft-mouth -> bevelled solid, flesh",
+   "row-of-four -> bevelled solid, flesh",
+   "row-of-three -> bevelled solid, flesh",
+   "row-gap -> bevelled solid, flesh",
+   "row-bare -> bevelled solid, bone",
+   "13 shell solids roughened as bone/flesh/glow/liquid/membrane (246826 points)",
+   "prop pillar-north -> model membrane-pillar",
+   "prop pillar-south -> model membrane-pillar",
+   "film dressing: flakes on 2 floor patch(es)",
+   "film dressing: bonechips on 2 floor patch(es)",
+   "story: 0 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 3 story cameras"
+  ],
+  "kept": [
+   "light-east: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -10.9,
+     0.0,
+     1.5
+    ],
+    "look_at": [
+     5.6,
+     0.0,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "s3_stencil_gallery",
+    "why": "the whole room from its far corner",
+    "openness": 7.2
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     6.479,
+     0.553,
+     3.15
+    ],
+    "look_at": [
+     11.2,
+     2.2,
+     1.65
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_stencil_gallery",
+    "why": "close on 'pillar-north' (1 interactions)",
+    "openness": 6.86
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -8.0,
+     -1.5,
+     1.6
+    ],
+    "look_at": [
+     11.2,
+     0.0,
+     0.8
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_stencil_gallery",
+    "why": "from where the player first stands, at eye height"
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_high",
+   "RF_Cam_Story_03_silhouette"
+  ],
+  "lights": [
+   {
+    "scene": "s3_stencil_gallery",
+    "key": "from-the-bank",
+    "type": "AREA",
+    "energy": 1800,
+    "world_strength": 0.4,
+    "lights": 3,
+    "fills_above_a_tenth_of_the_key": [
+     "wall-wash"
+    ]
+   }
+  ],
+  "notes": [
+   "prop 'pillar-north': its model is deeper than its box and was moved out of the wall behind it",
+   "prop 'pillar-south': its model is deeper than its box and was moved out of the wall behind it",
+   "exposure: every scene +0.5 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "camera RF_Cam_Entrance: no clear place found for it",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "story: lore prop hand_1 left out: conform: surface under it steps 717 mm (an edge); conform: surface under it steps 824 mm (an edge); not a wall (normal z -0.51); not a wall (normal z 0.45); not a wall (normal z 0.46); ok; wall not flat under a corner",
+   "story: lore prop hand_2 left out: not a wall (normal z 0.36); not a wall (normal z 0.37); not a wall (normal z 0.42); not a wall (normal z 0.45); not a wall (normal z 0.46)",
+   "story: lore prop gap_spiral left out: conform: surface under it steps 352 mm (an edge); conform: surface under it steps 376 mm (an edge); conform: surface under it steps 377 mm (an edge); conform: surface under it steps 498 mm (an edge); conform: surface under it steps 501 mm (an edge); conform: the surface under it is too steep; ok",
+   "storycam: shot 2 (entrance, arrival) not placed: subject blocked x12",
+   "storycam: shot 3 (leading, wall) not placed: subject blocked x14, against or inside geometry x6, outside the set x2",
+   "storycam: shot 4 (reveal, wall) not placed: outside the set x54, subject blocked x51, against or inside geometry x15",
+   "storycam: shot 5 (insert, three) not placed: subject blocked x86, outside the set x85, against or inside geometry x59",
+   "storycam: shot 6 (low, bare) not placed: outside the set x80, subject blocked x76, against or inside geometry x34",
+   "storycam: shot 7 (ots, bare) not placed: outside the set x108, subject blocked x84, against or inside geometry x43"
+  ]
+ },
+ "added_objects": 41,
+ "cameras": {
+  "kept": [
+   "s3_stencil_gallery"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_high",
+   "RF_Cam_Story_03_silhouette",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 23,
+  "tris": 654240,
+  "tris_with_instances": 1111280
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 12711594,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "heartstream/membrane-pillar",
+   "section": "esc_comfy",
+   "file": "membrane-pillar.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 22 objects, 292 triangles, 1 cameras",
+  "0s esc heartstream/stencil-gallery: interior, 14 pieces, 2 props, 1 scenes, tier 3",
+  "30s prop RF_stencil_gallery_Prop_pillar-north: 1 objects from membrane-pillar.glb",
+  "30s props: 2 swapped, 0 without a usable model",
+  "38s story: PROBLEM lore prop hand_1 left out: conform: surface under it steps 717 mm (an edge); conform: surface under it steps 824 mm (an edge); not a wall (normal z -0.51); not a wall (normal z 0.45); not a wall (normal z 0.46); ok; wall not flat under a corner",
+  "38s story: PROBLEM lore prop hand_2 left out: not a wall (normal z 0.36); not a wall (normal z 0.37); not a wall (normal z 0.42); not a wall (normal z 0.45); not a wall (normal z 0.46)",
+  "43s story: PROBLEM lore prop gap_spiral left out: conform: surface under it steps 352 mm (an edge); conform: surface under it steps 376 mm (an edge); conform: surface under it steps 377 mm (an edge); conform: surface under it steps 498 mm (an edge); conform: surface under it steps 501 mm (an edge); conform: the surface under it is too steep; ok",
+  "43s interface: found 0 devices: ",
+  "43s storycam: plan: 16 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "43s storycam: set 24.6 x 10.6 x 7.6 m, interior, floor 0.01; 0 doors, 1 entries, 3 lights, 0 lamps, 0 mirrors",
+  "152s storycam: placed 3 of 16 shots (18867 rays)",
+  "153s saved refined.blend: 292 -> 654240 triangles, 41 objects added"
+ ]
+}

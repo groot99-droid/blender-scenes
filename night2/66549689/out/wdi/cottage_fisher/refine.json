@@ -1,0 +1,465 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "rooms",
+ "scene": "cottage_fisher",
+ "tag": "cottage_fisher",
+ "tier": 2,
+ "built": "/workspace/job/out/wdi/cottage_fisher/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 12:49:02",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 38.8,
+  "measure_after": 0.4,
+  "pack": 0.2,
+  "save": 0.4,
+  "total": 39.9
+ },
+ "tris_before": {
+  "objects": 26,
+  "tris": 209063,
+  "tris_with_instances": 209063
+ },
+ "script": "/workspace/job/refine/wdi/rooms/refine_rooms.py",
+ "refine": {
+  "changed": [
+   {
+    "replaced": [
+     "HM_Collision_room_cottage_fisher"
+    ],
+    "why": "the walk collision mesh (no material: it rendered as white boxes round every piece); kept, hidden"
+   },
+   {
+    "replaced": [
+     "cottage_fisher_Wall_S",
+     "cottage_fisher_Wall_E",
+     "cottage_fisher_Wall_N",
+     "cottage_fisher_Wall_W"
+    ],
+    "why": "plaster with lath or brick at the fallen patches (setkit vic.plaster_wall)"
+   },
+   {
+    "what": "walls: hand-laid plaster, damp, soot, fallen patches",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "cottage_fisher_Ceiling"
+    ],
+    "why": "sagging lath-and-plaster ceiling (setkit vic.ceiling)"
+   },
+   {
+    "what": "ceiling: lath and plaster, smoked over the flames",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "cottage_fisher_Floor"
+    ],
+    "why": "separate worn boards or flagstones (setkit)"
+   },
+   {
+    "what": "floor: nailed deal boards with trodden paths",
+    "objects": 3
+   },
+   {
+    "replaced": [
+     "cottage_fisher_fc_tool_rack"
+    ],
+    "why": "fc.tool_rack: open oak shelving (setkit timber.shelving)"
+   },
+   {
+    "replaced": [
+     "cottage_fisher_fc_dining_table_flame"
+    ],
+    "why": "the flame cone -> a tallow candle with its flame (setkit metal.candle)"
+   },
+   {
+    "what": "lamp fc_lt_lamp: tallow candle on the candlestick",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "cottage_fisher_fc_fireplace_e_glow"
+    ],
+    "why": "the coals' glow box -> a real fire (setkit fire)"
+   },
+   {
+    "what": "hearth fc.fireplace_e: smoke-blackened brick lining (Poly Haven), iron fireback, dogs, a crane with chain and kettle",
+    "objects": 9
+   },
+   {
+    "what": "hearth fc.fireplace_e: logs, embers and a flame volume",
+    "objects": 3
+   },
+   {
+    "what": "ware on the bar and the tables (setkit vic.ware)",
+    "objects": 1
+   },
+   {
+    "what": "grit and dust along the walls (setkit scatter.lumps)",
+    "objects": 4
+   },
+   {
+    "what": "cinders and ash before the hearth",
+    "objects": 4
+   },
+   {
+    "what": "3 bottles, jars, mugs, plates and bowls on the shelves and tables",
+    "objects": 2
+   },
+   {
+    "what": "a folded newspaper on a table",
+    "objects": 1
+   },
+   {
+    "what": "a framed print (print_bridge_river.png) on the S wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (print_landscape_church.png) on the S wall",
+    "objects": 5
+   },
+   {
+    "what": "a drop-dial clock on the W wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (photo_man_cap.png) on the E wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (print_memorial_card.png) on the E wall",
+    "objects": 5
+   },
+   {
+    "what": "1 more glasses, mugs and plates along the bar, a dog's bowl by the hearth",
+    "objects": 1
+   },
+   {
+    "what": "a printed bill (bill_reward.png) on the N wall",
+    "objects": 1
+   },
+   {
+    "what": "a printed bill (bill_train.png) on the S wall",
+    "objects": 1
+   },
+   {
+    "what": "crates_sacks (catalogue model) against the E wall",
+    "objects": 2
+   },
+   {
+    "what": "a beaded matchboard dado 1.05 m high on every free stretch of wall (setkit vic.matchboard)",
+    "objects": 6
+   },
+   {
+    "what": "pewter tankards on a hanging rack against the S wall (wdi_tankard_rack)",
+    "objects": 2
+   },
+   {
+    "what": "an iron coal scuttle by the hearth (wdi_spittoon_scuttle)",
+    "objects": 2
+   },
+   {
+    "what": "6 cobwebs in the ceiling corners, at the beam ends and in the inglenook (curves, in code)",
+    "objects": 6
+   },
+   {
+    "what": "a fowling piece on two forged hooks over the fire (wdi_fowling_piece, hooks setkit metal.bar)",
+    "objects": 4
+   },
+   {
+    "what": "a dealt hand of cards and coins laid on a table (wdi_cards_coins, turned flat)",
+    "objects": 2
+   },
+   {
+    "what": "crumbs and litter under the tables",
+    "objects": 4
+   },
+   {
+    "what": "story round: 2 lore props placed and contact-checked (<= 5 mm), 0 period devices, 5 story cameras",
+    "objects": 6
+   },
+   {
+    "what": "builder materials relit (unlit export tree -> Principled, same image and factor)",
+    "materials": 22
+   }
+  ],
+  "kept": [
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     -0.5,
+     -3.0,
+     1.6
+    ],
+    "target": [
+     -0.5,
+     3.5,
+     1.3
+    ],
+    "lens": 20.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     4.3,
+     -2.8,
+     1.8
+    ],
+    "target": [
+     -4.3,
+     2.8,
+     1.0
+    ],
+    "lens": 16.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     -2.137,
+     0.457,
+     1.3
+    ],
+    "target": [
+     -4.68,
+     1.0,
+     0.8
+    ],
+    "lens": 28.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     2.037,
+     0.918,
+     1.6
+    ],
+    "target": [
+     -2.449,
+     1.27,
+     0.9
+    ],
+    "lens": 24.0
+   },
+   "RF_Cam_Story_01_establishing"
+  ],
+  "lights": [
+   {
+    "name": "RF_Cottagefisher_L_Lamp_Candle_fc_lt_lamp",
+    "watts": 9.0,
+    "at": [
+     -0.7,
+     1.0,
+     1.1
+    ]
+   },
+   {
+    "name": "RF_Cottagefisher_L_Lamp_pool_fc_lt_lamp",
+    "watts": 60.0,
+    "at": [
+     -0.7,
+     1.0,
+     1.126
+    ]
+   },
+   {
+    "name": "RF_Cottagefisher_L_Fire_Fire_fc_lt_hearth_Flame",
+    "watts": 20.25,
+    "at": [
+     -4.62,
+     1.0,
+     0.382
+    ]
+   },
+   {
+    "name": "RF_Cottagefisher_L_Fire_key_fc_lt_hearth",
+    "watts": 96.94,
+    "at": [
+     -3.58,
+     1.0,
+     0.52
+    ]
+   },
+   {
+    "name": "RF_Cottagefisher_L_Fill_room",
+    "watts": 8.3,
+    "at": [
+     0.0,
+     0.0,
+     2.35
+    ]
+   },
+   {
+    "name": "RF_Cottagefisher_L_Story_keyfill_StoryW_01_reveal",
+    "watts": 69.1,
+    "at": [
+     1.954,
+     1.583,
+     2.484
+    ]
+   },
+   {
+    "name": "RF_Cottagefisher_L_Story_kickfill_StoryW_04_insert",
+    "watts": 3.0,
+    "at": [
+     -3.72,
+     -1.553,
+     1.033
+    ]
+   }
+  ],
+  "notes": [
+   "no model (grey boxes left as built): fc.nets (Fishing nets with cork floats and a coiled line, hung on wall pegs)",
+   "table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+   "storycam: shot 3 (leading, prints) not placed: no candidates",
+   "story: not placed: tide_book (rejected: pen 44.27 mm into cottage_fisher_fc_dining_table, gap 0.5 mm)",
+   "triangles in the project's meshes before: 207527",
+   "the walk GLB is not rebuilt from this file: the refined .blend is for stills and film; refine/wdi/check.sh proves the contract nodes did not move and runs the project's own checks"
+  ]
+ },
+ "added_objects": 111,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_reveal",
+   "RF_Cam_Story_03_dutch",
+   "RF_Cam_Story_04_silhouette",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 98,
+  "tris": 3349989,
+  "tris_with_instances": 3472229
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 299250874,
+ "polyhaven": [
+  {
+   "id": "castle_brick_07",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/castle_brick_07",
+   "in_catalogue": false,
+   "files": [
+    "castle_brick_07_ao_2k.jpg",
+    "castle_brick_07_arm_2k.jpg",
+    "castle_brick_07_diff_2k.jpg",
+    "castle_brick_07_disp_2k.jpg",
+    "castle_brick_07_nor_gl_2k.jpg",
+    "castle_brick_07_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "crates_sacks",
+   "section": "scp_sets",
+   "file": "crates_sacks.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wdi_cards_coins",
+   "section": "scp_sets",
+   "file": "wdi_cards_coins.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wdi_fowling_piece",
+   "section": "scp_sets",
+   "file": "wdi_fowling_piece.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wdi_spittoon_scuttle",
+   "section": "scp_sets",
+   "file": "wdi_spittoon_scuttle.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wdi_tankard_rack",
+   "section": "scp_sets",
+   "file": "wdi_tankard_rack.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 31 objects, 209063 triangles, 0 cameras",
+  "1s step ok: shell: walls",
+  "2s step ok: shell: ceiling",
+  "4s step ok: shell: floor",
+  "4s step ok: grey box fc.tool_rack",
+  "4s step ok: grey box fc.nets",
+  "4s note: no model (grey boxes left as built): fc.nets (Fishing nets with cork floats and a coiled line, hung on wall pegs)",
+  "4s step ok: candle fc_lt_lamp",
+  "5s ph_texture castle_brick_07: ao, arm, diff, disp, nor_gl, rough",
+  "8s step ok: hearth dress fc.fireplace_e",
+  "8s step ok: fire fc_lt_hearth",
+  "8s step ok: bar cloth",
+  "8s note: table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+  "8s step ok: ware",
+  "8s step ok: grit",
+  "8s step ok: cinders",
+  "8s step ok: shelf and table ware",
+  "9s step ok: newspaper",
+  "9s step ok: print 0",
+  "9s step ok: print 1",
+  "9s step ok: wall clock",
+  "9s step ok: print 3",
+  "9s step ok: print 4",
+  "9s step ok: bar ware",
+  "9s step ok: bill 0",
+  "9s step ok: bill 1",
+  "9s prop RF_cottage_fisher_crates_sacks: 1 objects from crates_sacks.glb",
+  "9s step ok: clutter crates_sacks",
+  "10s step ok: dado",
+  "10s step ok: wall posts",
+  "12s prop RF_cottage_fisher_wdi_tankard_rack: 1 objects from wdi_tankard_rack.glb",
+  "12s step ok: wdi_tankard_rack",
+  "16s prop RF_cottage_fisher_wdi_spittoon_scuttle: 1 objects from wdi_spittoon_scuttle.glb",
+  "16s step ok: coal scuttle",
+  "16s step ok: cobwebs",
+  "16s prop RF_cottage_fisher_wdi_fowling_piece: 1 objects from wdi_fowling_piece.glb",
+  "16s step ok: fowling piece",
+  "21s prop RF_cottage_fisher_wdi_cards_coins: 1 objects from wdi_cards_coins.glb",
+  "21s step ok: cards",
+  "21s step ok: crumbs",
+  "21s step ok: dress",
+  "25s interface: found 0 devices: ",
+  "36s storycam: plan: 3 shots (8 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_reveal, RF_Cam_StoryW_02_dutch, RF_Cam_StoryW_03_silhouette, RF_Cam_StoryW_04_insert, RF_Cam_Wide)",
+  "36s storycam: set 10.5 x 7.5 x 2.7 m, interior, floor -0.01; 2 doors, 1 entries, 2 lights, 21 lamps, 0 mirrors",
+  "39s storycam: placed 1 of 2 shots (3252 rays)",
+  "39s note: story: not placed: tide_book (rejected: pen 44.27 mm into cottage_fisher_fc_dining_table, gap 0.5 mm)",
+  "39s step ok: story",
+  "39s step ok: relight",
+  "40s saved refined.blend: 209063 -> 3349989 triangles, 111 objects added"
+ ]
+}

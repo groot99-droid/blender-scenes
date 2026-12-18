@@ -1,0 +1,91 @@
+{
+ "scene": "heartstream/singing-hollow",
+ "props": [
+  {
+   "id": "c1",
+   "type": "jar",
+   "what": "A bone counter piece.",
+   "root": "RF_singing_hollow_Lore_c1",
+   "at": [
+    -0.573,
+    -0.317,
+    0.152
+   ],
+   "scenes": null,
+   "tries": 33,
+   "support": "RF_singing_hollow_Prop_board-slab_board-slab.001",
+   "gap_mm": 0.4,
+   "spread_mm": 0.84,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 9
+  },
+  {
+   "id": "c2",
+   "type": "jar",
+   "what": "A bone counter piece.",
+   "root": "RF_singing_hollow_Lore_c2",
+   "at": [
+    0.162,
+    0.08,
+    0.555
+   ],
+   "scenes": null,
+   "tries": 4,
+   "support": "RF_singing_hollow_BoneChips_floor_1_0_piece",
+   "gap_mm": 0.4,
+   "spread_mm": 6.32,
+   "pen_mm": 2.32,
+   "pen_in": "RF_singing_hollow_BoneChips_floor_1_0_piece",
+   "tested": 8
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "slab",
+   "kind": [
+    "insert",
+    "high"
+   ],
+   "esc_scene": null,
+   "focus": "['prop:board-slab', 'lore:c1']"
+  },
+  {
+   "id": "growths",
+   "kind": [
+    "low",
+    "leading"
+   ],
+   "esc_scene": null,
+   "focus": "['prop:growth-1', 'prop:growth-2', 'prop:growth-12']"
+  },
+  {
+   "id": "crown",
+   "kind": "silhouette",
+   "esc_scene": null,
+   "focus": "['piece:dome-crown']"
+  },
+  {
+   "id": "ribs",
+   "kind": "reveal",
+   "esc_scene": null,
+   "focus": "['piece:rib-3', 'piece:rib-4']"
+  },
+  {
+   "id": "entrance",
+   "kind": "ots",
+   "esc_scene": null,
+   "focus": "['piece:entrance']"
+  }
+ ],
+ "problems": [
+  "lore prop growth_mark left out: surface under it steps 195 mm (an edge); the surface under it is too steep"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_low",
+  "RF_Cam_Story_02_dutch"
+ ]
+}

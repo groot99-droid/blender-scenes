@@ -1,0 +1,152 @@
+{
+ "scene": "motel_b",
+ "family": "hotel",
+ "title": "Motel room B (floor 1)",
+ "fixes": [],
+ "added": [
+  {
+   "id": "tv",
+   "status": "not added: the set has one (tv|television|screen|monitor)"
+  }
+ ],
+ "props": [
+  {
+   "id": "card",
+   "type": "card",
+   "status": "placed",
+   "objects": [
+    "RF_motel_b_Story_card"
+   ],
+   "mode": "on",
+   "at": [
+    -2.191,
+    4.801,
+    0.63
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a CHECK OUT card on the bed",
+   "seconds": 0.2
+  },
+  {
+   "id": "key",
+   "type": "keycard",
+   "status": "placed",
+   "objects": [
+    "RF_motel_b_Story_key"
+   ],
+   "mode": "on",
+   "at": [
+    1.793,
+    1.259,
+    1.36
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "the room key",
+   "seconds": 0.2
+  },
+  {
+   "id": "mug",
+   "type": "mug",
+   "status": "placed",
+   "objects": [
+    "RF_motel_b_Story_mug"
+   ],
+   "mode": "on",
+   "at": [
+    1.842,
+    1.401,
+    1.36
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "a glass of water gone flat",
+   "seconds": 0.2
+  }
+ ],
+ "devices": [
+  {
+   "kind": "screen",
+   "sub": "tv",
+   "obj": "TV",
+   "made": 5,
+   "center": [
+    2.0,
+    1.35,
+    0.94
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "tv",
+   "obj": "TV_Screen",
+   "made": 5,
+   "center": [
+    1.98,
+    1.56,
+    1.16
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "knob",
+   "obj": "TV_Knob",
+   "made": 5,
+   "center": [
+    2.22,
+    1.56,
+    1.03
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "bed",
+   "focus": [
+    "~[Bb]ed"
+   ],
+   "resolved": "['Bed_1_Head', 'Bed_1_Pillow', 'Bed_1_Turn', 'Bed_1_Sheet']"
+  },
+  {
+   "id": "tv",
+   "focus": [
+    "@screen:tv|television|screen|monitor",
+    "@added:tv"
+   ],
+   "resolved": "<Item screen/tv TV#0 0.543x0.481>"
+  },
+  {
+   "id": "card",
+   "focus": [
+    "@prop:card"
+   ],
+   "resolved": "['RF_motel_b_Story_card']"
+  },
+  {
+   "id": "window",
+   "focus": [
+    "~[Ww]indow"
+   ],
+   "resolved": null
+  },
+  {
+   "id": "key",
+   "focus": [
+    "@prop:key"
+   ],
+   "resolved": "['RF_motel_b_Story_key']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_insert"
+ ],
+ "seconds": 6.9
+}

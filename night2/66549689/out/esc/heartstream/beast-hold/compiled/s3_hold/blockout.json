@@ -1,0 +1,293 @@
+{
+  "game": "heartstream",
+  "location": "beast-hold",
+  "scene": "s3_hold",
+  "materials": {
+    "membrane-white": {
+      "color": [
+        0.9,
+        0.89,
+        0.92
+      ],
+      "roughness": 0.3,
+      "emission": 0.4
+    },
+    "red-glow": {
+      "color": [
+        0.878,
+        0.376,
+        0.227
+      ],
+      "roughness": 0.4,
+      "emission": 1.5
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "cylinder",
+      "role": "floor",
+      "size_m": [
+        15,
+        15,
+        0.3
+      ],
+      "location": [
+        0,
+        0,
+        -0.15
+      ],
+      "material": "membrane-white"
+    },
+    {
+      "id": "skin",
+      "shape": "sphere",
+      "role": "wall",
+      "size_m": [
+        15,
+        15,
+        20
+      ],
+      "location": [
+        0,
+        0,
+        0
+      ],
+      "material": "membrane-white",
+      "collide": false
+    },
+    {
+      "id": "fold-1",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        6,
+        0.6,
+        0.3
+      ],
+      "location": [
+        -2,
+        3,
+        0.15
+      ],
+      "material": "membrane-white"
+    },
+    {
+      "id": "fold-2",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        5,
+        0.6,
+        0.25
+      ],
+      "location": [
+        3,
+        -3.5,
+        0.12
+      ],
+      "material": "membrane-white",
+      "rotation_deg": [
+        0,
+        0,
+        30
+      ]
+    },
+    {
+      "id": "fold-3",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        4,
+        0.5,
+        0.25
+      ],
+      "location": [
+        -3.5,
+        -2,
+        0.12
+      ],
+      "material": "membrane-white",
+      "rotation_deg": [
+        0,
+        0,
+        -50
+      ]
+    },
+    {
+      "id": "raft-glow",
+      "shape": "sphere",
+      "role": "sky",
+      "size_m": [
+        6,
+        3,
+        1
+      ],
+      "location": [
+        0,
+        2,
+        13
+      ],
+      "material": "red-glow",
+      "collide": false
+    },
+    {
+      "id": "rib-1",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.25,
+        0.25,
+        7
+      ],
+      "location": [
+        6.6,
+        0.0,
+        3.5
+      ],
+      "material": "membrane-white",
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "collide": false
+    },
+    {
+      "id": "rib-2",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.25,
+        0.25,
+        7
+      ],
+      "location": [
+        3.3,
+        5.716,
+        3.5
+      ],
+      "material": "membrane-white",
+      "rotation_deg": [
+        0,
+        0,
+        60
+      ],
+      "collide": false
+    },
+    {
+      "id": "rib-3",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.25,
+        0.25,
+        7
+      ],
+      "location": [
+        -3.3,
+        5.716,
+        3.5
+      ],
+      "material": "membrane-white",
+      "rotation_deg": [
+        0,
+        0,
+        120
+      ],
+      "collide": false
+    },
+    {
+      "id": "rib-4",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.25,
+        0.25,
+        7
+      ],
+      "location": [
+        -6.6,
+        0.0,
+        3.5
+      ],
+      "material": "membrane-white",
+      "rotation_deg": [
+        0,
+        0,
+        180
+      ],
+      "collide": false
+    },
+    {
+      "id": "rib-5",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.25,
+        0.25,
+        7
+      ],
+      "location": [
+        -3.3,
+        -5.716,
+        3.5
+      ],
+      "material": "membrane-white",
+      "rotation_deg": [
+        0,
+        0,
+        240
+      ],
+      "collide": false
+    },
+    {
+      "id": "rib-6",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.25,
+        0.25,
+        7
+      ],
+      "location": [
+        3.3,
+        -5.716,
+        3.5
+      ],
+      "material": "membrane-white",
+      "rotation_deg": [
+        0,
+        0,
+        300
+      ],
+      "collide": false
+    }
+  ],
+  "light_colors": {
+    "skin-diffuse": [
+      0.95,
+      0.95,
+      1.0
+    ],
+    "raft-above": [
+      1.0,
+      0.5,
+      0.3
+    ]
+  },
+  "player_start": {
+    "location": [
+      0,
+      -1,
+      0
+    ],
+    "facing_deg": 0
+  },
+  "interactions": [
+    {
+      "prop": "old-hook",
+      "verb": "Look at the old hook"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+ "scene": "endless-temple/elaris-room",
+ "props": [
+  {
+   "id": "note_shelf",
+   "type": "note",
+   "what": "A slip of paper left on the shelf.",
+   "root": "RF_elaris_room_Lore_note_shelf",
+   "at": [
+    -1.4,
+    2.14,
+    2.645
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_elaris_room_Prop_bookshelf_bookshelf.001",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 0.0,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  },
+  {
+   "id": "bed_cup",
+   "type": "cup",
+   "what": "Last night's cup by the bed, a mint leaf in it.",
+   "root": "RF_elaris_room_Lore_bed_cup",
+   "at": [
+    2.3,
+    1.0,
+    -0.001
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_elaris_room_Floor_floor_Floor_boards",
+   "gap_mm": 0.4,
+   "spread_mm": 0.27,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 4
+  },
+  {
+   "id": "slippers_cloth",
+   "type": "cloth",
+   "what": "His slippers' cloth by the bed.",
+   "root": "RF_elaris_room_Lore_slippers_cloth",
+   "at": [
+    0.2,
+    1.0,
+    1.2
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_elaris_room_Floor_floor_Floor_boards",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 2,
+   "spread_mm": 0.5,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 2
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "beam",
+   "kind": [
+    "silhouette",
+    "leading"
+   ],
+   "esc_scene": null,
+   "focus": "['piece:window-arch']"
+  },
+  {
+   "id": "bed",
+   "kind": [
+    "high",
+    "low"
+   ],
+   "esc_scene": null,
+   "focus": "['piece:bed-frame', 'piece:blanket']"
+  },
+  {
+   "id": "hook",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "['piece:robe-hook']"
+  },
+  {
+   "id": "shelf",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "['prop:bookshelf', 'lore:note_shelf']"
+  },
+  {
+   "id": "door",
+   "kind": "ots",
+   "esc_scene": null,
+   "focus": "['piece:door-leaf']"
+  }
+ ],
+ "problems": [],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_silhouette",
+  "RF_Cam_Story_04_leading",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_insert",
+  "RF_Cam_Story_07_ots",
+  "RF_Cam_Story_08_leading",
+  "RF_Cam_Story_09_silhouette"
+ ]
+}

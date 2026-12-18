@@ -1,0 +1,5256 @@
+{
+ "version": 1,
+ "scene": "chapel",
+ "name": "St Brannock's",
+ "built": "2026-12-18 07:08:17",
+ "script": "tools/blender/meshy_room_build.py",
+ "source": {
+  "script": "tools/blender/meshy_room_build.py",
+  "scriptMd5": "2bc27b19a54bc31f922f3251f041ccb7",
+  "room": "tools/blender/meshy_rooms/chapel.json",
+  "roomMd5": "b105de0c4f6e24eb911bc31fa1c9510b",
+  "roomBakeMd5": "4f9c3875701a5dc570114f3bb28c1103",
+  "look": "tools/blender/meshy_looks/interior_fp.json",
+  "lookMd5": "a7cf9838667302c7edcf6986b2528cf1",
+  "lookBakeMd5": "3acc7a8b6eb250f8d62d5970117abec3",
+  "lookRoomMd5": "8e1c9d6928a7b33463e9e6d8db5aaaaf",
+  "kit": "tools/blender/meshy_interior_build.py",
+  "kitMd5": "8a7a0c0668084b48e9e4ec3a0c79126b",
+  "loader": "tools/blender/meshy_room_file.py",
+  "loaderMd5": "011a4a874ae7a3c174a0b55a00939dfc",
+  "roomSchema": "v2",
+  "layout": "default",
+  "argv": [
+   "--scene",
+   "chapel",
+   "--out",
+   "build",
+   "--no-bake"
+  ],
+  "blender": "5.2.1 LTS"
+ },
+ "layout": "default",
+ "layouts": {
+  "default": null,
+  "others": []
+ },
+ "light": {
+  "setting": "chapel",
+  "weights": {
+   "candle": 1.0,
+   "moon": 16.0,
+   "fill": 1.2
+  },
+  "numbers": {
+   "candle_wall": 49.7,
+   "far_wall": 23.2,
+   "far_wall_is": "Wall_S",
+   "far_over_candle": 0.467,
+   "moon_patch": 43.2,
+   "floor_round": 42.8,
+   "moon_over_floor": 1.009,
+   "dim_floor": 42.7
+  },
+  "settings": {
+   "last": {
+    "label": "as the last build",
+    "mix": {
+     "candle": 1.0,
+     "moon": 1.0,
+     "fill": 1.0
+    },
+    "note": "the lamps at the look's own powers (the build of 2026-11-15 that the re-check judged: candle 38 W, moon 0.9, fill 16 W near-white): the dim half lighter and calmer. By light_numbers: the far wall 0.44 of the candle wall, the moon's patch 1.25 times the floor round it"
+   },
+   "midway": {
+    "label": "midway",
+    "mix": {
+     "candle": 1.0,
+     "moon": 2.3,
+     "fill": 0.6
+    },
+    "note": "half way between the other two in those two numbers (the far wall over the candle wall, the moon's patch over the floor round it; the manifest's light.numbers has them for every build)"
+   },
+   "first": {
+    "label": "as the first build",
+    "mix": {
+     "candle": 1.0,
+     "moon": 3.5,
+     "fill": 0.3
+    },
+    "note": "the first build's contrast (it had a 7 W warm fill and let the dim half fall under ink): the fill at 0.3 and the moon at 3.5 times, so the far wall is 0.34 of the candle wall and the patch 1.75 times the floor (the first build: 0.36 and 1.62 by the same measure). The ink floor keeps the dim half's floor and furniture above ink, so the options differ most in the far walls, the ceiling's dim part and the moon's patch"
+   },
+   "chapel": {
+    "label": "the chapel",
+    "mix": {
+     "candle": 1.0,
+     "moon": 16.0,
+     "fill": 1.2
+    }
+   }
+  },
+  "note": "numbers: meshy_room_build.light_numbers (display luminance 0..255)",
+  "exposureFrom": [
+   "ch.lt_candles",
+   "ch.lt_candles_e",
+   "ch.lt_votives"
+  ],
+  "hosts": [
+   "ch.candle_stand_0",
+   "ch.candle_stand_1",
+   "ch.votive_rack"
+  ]
+ },
+ "spots": [
+  {
+   "id": "ch.confessional",
+   "kind": "hide",
+   "variant": "confessional",
+   "tile": [
+    1,
+    2
+   ],
+   "tileCentre": [
+    -7.5,
+    3.5
+   ],
+   "piece": "ch.confessional",
+   "centre": [
+    -7.519,
+    3.5
+   ],
+   "box": [
+    -7.98,
+    2.957,
+    0.0,
+    -7.059,
+    4.043,
+    2.1
+   ],
+   "fromTileM": 0.019,
+   "face": "E",
+   "bodyNearestM": {
+    "r0.30": 0.229,
+    "r0.35": 0.269,
+    "r0.40": 0.329
+   }
+  },
+  {
+   "id": "ch.crypt_niche",
+   "kind": "body",
+   "variant": "cryptNiche",
+   "tile": [
+    16,
+    1
+   ],
+   "tileCentre": [
+    7.5,
+    4.5
+   ],
+   "piece": "ch.crypt_niche",
+   "centre": [
+    7.5,
+    4.68
+   ],
+   "box": [
+    7.05,
+    4.38,
+    0.0,
+    7.95,
+    4.98,
+    1.0
+   ],
+   "fromTileM": 0.18,
+   "face": "S",
+   "bodyNearestM": {
+    "r0.30": 0.307,
+    "r0.35": 0.357,
+    "r0.40": 0.406
+   }
+  }
+ ],
+ "pillows": [],
+ "area": {
+  "name": "Area_room_chapel",
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "extras": {
+   "wdi_indoor": true,
+   "wdi_exposure": 6.3,
+   "wdi_baked": true,
+   "wdi_k": 0.06289589209865373,
+   "wdi_scene": "chapel",
+   "wdi_name": "St Brannock's",
+   "wdi_light_mode": "COMPAT",
+   "wdi_color0": "baked diffuse light (direct + indirect) x wdi_k, linear, FLOAT VEC3; unlit materials"
+  }
+ },
+ "bounds": {
+  "room": [
+   -8.0,
+   -5.0,
+   0.0,
+   8.0,
+   5.0,
+   4.5
+  ],
+  "wallThickness": 0.3
+ },
+ "openings": [
+  {
+   "id": "ch.door",
+   "kind": "door",
+   "side": "E",
+   "tile": [
+    17,
+    6
+   ],
+   "at": -0.5,
+   "a": -1.05,
+   "b": 0.05,
+   "z0": 0.0,
+   "z1": 2.4,
+   "style": "panel",
+   "portal": "ch.door",
+   "prop": null,
+   "outside": null,
+   "foot": [
+    8.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "ch.crypt",
+   "kind": "stairs",
+   "side": "S",
+   "tile": [
+    2,
+    11
+   ],
+   "at": -6.5,
+   "a": -6.95,
+   "b": -6.05,
+   "z0": null,
+   "z1": null,
+   "style": null,
+   "portal": "ch.crypt",
+   "prop": null,
+   "outside": null,
+   "foot": [
+    -6.5,
+    -5.0
+   ],
+   "flight": {
+    "well": [
+     -8.0,
+     -5.0,
+     -7.1,
+     -3.0
+    ],
+    "dir": "N",
+    "riser": 0.22,
+    "tread": 0.24,
+    "under": 1.0,
+    "rail": [
+     "N",
+     "E"
+    ],
+    "rail_h": 0.9,
+    "head": -5.0,
+    "length": 2.0,
+    "steps": [
+     [
+      0.0,
+      0.24,
+      -0.22
+     ],
+     [
+      0.24,
+      0.48,
+      -0.44
+     ],
+     [
+      0.48,
+      0.72,
+      -0.66
+     ],
+     [
+      0.72,
+      0.96,
+      -0.88
+     ],
+     [
+      0.96,
+      1.2,
+      -1.1
+     ],
+     [
+      1.2,
+      1.44,
+      -1.32
+     ],
+     [
+      1.44,
+      1.68,
+      -1.54
+     ],
+     [
+      1.68,
+      1.92,
+      -1.76
+     ],
+     [
+      1.92,
+      2.16,
+      -1.98
+     ],
+     [
+      2.16,
+      2.4,
+      -2.2
+     ],
+     [
+      2.4,
+      2.64,
+      -2.42
+     ],
+     [
+      2.64,
+      2.88,
+      -2.64
+     ],
+     [
+      2.88,
+      3.0,
+      -2.86
+     ]
+    ],
+    "bottom": -2.98,
+    "on_wall": [
+     "W",
+     "S"
+    ],
+    "box": [
+     -8.0,
+     -5.0,
+     0.0,
+     -7.03,
+     -2.93,
+     0.9
+    ],
+    "built": {
+     "id": "ch.crypt",
+     "steps": 13,
+     "bottom": -2.98,
+     "newels": 3,
+     "rail": [
+      "N",
+      "E"
+     ],
+     "box": [
+      -8.0,
+      -5.0,
+      0.0,
+      -7.03,
+      -2.93,
+      0.9
+     ]
+    }
+   }
+  },
+  {
+   "id": "ch.stained_glass_0",
+   "kind": "window",
+   "side": "N",
+   "tile": [
+    3,
+    0
+   ],
+   "at": -5.5,
+   "a": -5.85,
+   "b": -5.15,
+   "z0": 2.0,
+   "z1": 4.1,
+   "style": "lancet",
+   "portal": null,
+   "prop": "ch.stained_glass_0",
+   "outside": "sky",
+   "foot": [
+    -5.5,
+    5.0
+   ]
+  },
+  {
+   "id": "ch.stained_glass_1",
+   "kind": "window",
+   "side": "N",
+   "tile": [
+    7,
+    0
+   ],
+   "at": -1.5,
+   "a": -1.85,
+   "b": -1.15,
+   "z0": 2.0,
+   "z1": 4.1,
+   "style": "lancet",
+   "portal": null,
+   "prop": "ch.stained_glass_1",
+   "outside": "sky",
+   "foot": [
+    -1.5,
+    5.0
+   ]
+  },
+  {
+   "id": "ch.stained_glass_2",
+   "kind": "window",
+   "side": "N",
+   "tile": [
+    11,
+    0
+   ],
+   "at": 2.5,
+   "a": 2.15,
+   "b": 2.85,
+   "z0": 2.0,
+   "z1": 4.1,
+   "style": "lancet",
+   "portal": null,
+   "prop": "ch.stained_glass_2",
+   "outside": "sky",
+   "foot": [
+    2.5,
+    5.0
+   ]
+  },
+  {
+   "id": "ch.stained_glass_e_0",
+   "kind": "window",
+   "side": "W",
+   "tile": [
+    0,
+    4
+   ],
+   "at": 1.5,
+   "a": 1.15,
+   "b": 1.85,
+   "z0": 2.0,
+   "z1": 4.1,
+   "style": "lancet",
+   "portal": null,
+   "prop": "ch.stained_glass_e_0",
+   "outside": "sky",
+   "foot": [
+    -8.0,
+    1.5
+   ]
+  },
+  {
+   "id": "ch.stained_glass_e_1",
+   "kind": "window",
+   "side": "W",
+   "tile": [
+    0,
+    8
+   ],
+   "at": -2.5,
+   "a": -2.85,
+   "b": -2.15,
+   "z0": 2.0,
+   "z1": 4.1,
+   "style": "lancet",
+   "portal": null,
+   "prop": "ch.stained_glass_e_1",
+   "outside": "sky",
+   "foot": [
+    -8.0,
+    -2.5
+   ]
+  }
+ ],
+ "sceneFlags": {
+  "dark": false,
+  "silent": true
+ },
+ "spawns": [
+  {
+   "name": "Spawn_chapel_door",
+   "local": [
+    7.1,
+    -0.5,
+    0.0
+   ],
+   "facing": "w",
+   "label": "Inside the chapel door",
+   "district": "St Brannock's",
+   "tile": [
+    16,
+    6
+   ],
+   "moved": {
+    "fromM": [
+     7.5,
+     -0.5
+    ],
+    "sideRunBeforeM": 0.5,
+    "sideRunM": 0.9
+   }
+  },
+  {
+   "name": "Spawn_chapel_crypt",
+   "local": [
+    -6.5,
+    -4.1,
+    0.0
+   ],
+   "facing": "n",
+   "label": "At the head of the crypt stairs",
+   "district": "St Brannock's",
+   "tile": [
+    2,
+    10
+   ],
+   "moved": {
+    "fromM": [
+     -6.5,
+     -4.5
+    ],
+    "sideRunBeforeM": 0.5,
+    "sideRunM": 0.9
+   }
+  }
+ ],
+ "portals": [
+  {
+   "name": "Portal_ch.door",
+   "id": "ch.door",
+   "local": [
+    8.0,
+    -0.5,
+    0.0
+   ],
+   "to": "overworld",
+   "toSpawn": "chapel",
+   "kind": "door",
+   "tile": [
+    17,
+    6
+   ],
+   "placed": "door_foot",
+   "opening": "ch.door",
+   "noise": "door",
+   "oneWay": false,
+   "elevationDelta": 0
+  },
+  {
+   "name": "Portal_ch.crypt",
+   "id": "ch.crypt",
+   "local": [
+    -6.5,
+    -5.0,
+    0.0
+   ],
+   "to": "cellar",
+   "toSpawn": "crypt",
+   "kind": "stairs",
+   "tile": [
+    2,
+    11
+   ],
+   "placed": "marker_foot",
+   "opening": "ch.crypt",
+   "noise": "door",
+   "oneWay": false,
+   "elevationDelta": -3
+  }
+ ],
+ "lights": [
+  {
+   "name": "chapel_Light_ch_lt_candles",
+   "id": "ch.lt_candles",
+   "kind": "lamp",
+   "type": "POINT",
+   "location": [
+    -0.5,
+    4.5,
+    1.409
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 3.4593,
+   "gltfIntensity": 0.27528,
+   "role": "lamp",
+   "group": "candle",
+   "lightName": "ch.lt_candles",
+   "anchor": {
+    "piece": "ch.candle_stand_0",
+    "name": "flame"
+   },
+   "at": [
+    -0.5,
+    4.5,
+    1.397
+   ]
+  },
+  {
+   "name": "chapel_Light_ch_lt_candles_e",
+   "id": "ch.lt_candles_e",
+   "kind": "lamp",
+   "type": "POINT",
+   "location": [
+    1.5,
+    4.5,
+    1.409
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 3.4593,
+   "gltfIntensity": 0.27528,
+   "role": "lamp",
+   "group": "candle",
+   "lightName": "ch.lt_candles_e",
+   "anchor": {
+    "piece": "ch.candle_stand_1",
+    "name": "flame"
+   },
+   "at": [
+    1.5,
+    4.5,
+    1.397
+   ]
+  },
+  {
+   "name": "chapel_Light_ch_lt_votives",
+   "id": "ch.lt_votives",
+   "kind": "lamp",
+   "type": "POINT",
+   "location": [
+    6.5,
+    2.5,
+    1.087
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 1.8869,
+   "gltfIntensity": 0.15015,
+   "role": "lamp",
+   "group": "candle",
+   "lightName": "ch.lt_votives",
+   "anchor": {
+    "piece": "ch.votive_rack",
+    "name": "flame"
+   },
+   "at": [
+    6.5,
+    2.5,
+    1.075
+   ]
+  },
+  {
+   "name": "chapel_Light_ch_lt_moon_window",
+   "id": "ch.lt_moon_window",
+   "kind": "moon",
+   "type": "SPOT",
+   "location": [
+    1.805,
+    5.895,
+    3.738
+   ],
+   "color": [
+    0.21223075687885284,
+    0.3915724754333496,
+    1.0
+   ],
+   "energyW": 483.4577,
+   "gltfIntensity": 38.47234,
+   "role": "moon",
+   "group": "moon",
+   "lightName": "ch.lt_moon_window",
+   "window": "ch.stained_glass_2"
+  },
+  {
+   "name": "chapel_Light_ch_lt_moon_nave",
+   "id": "ch.lt_moon_nave",
+   "kind": "moon",
+   "type": "SPOT",
+   "location": [
+    -8.895,
+    -1.805,
+    3.738
+   ],
+   "color": [
+    0.21223075687885284,
+    0.3915724754333496,
+    1.0
+   ],
+   "energyW": 483.4576,
+   "gltfIntensity": 38.47234,
+   "role": "moon",
+   "group": "moon",
+   "lightName": "ch.lt_moon_nave",
+   "window": "ch.stained_glass_e_1"
+  }
+ ],
+ "lightsDropped": [
+  {
+   "id": "ch.lt_window_east",
+   "reason": "a day and dusk light: the walk is night"
+  }
+ ],
+ "bakeGroups": [
+  {
+   "group": "candle",
+   "lights": [
+    "ch.lt_candles",
+    "ch.lt_candles_e",
+    "ch.lt_votives"
+   ],
+   "vertices": 230906,
+   "seconds": null
+  },
+  {
+   "group": "moon",
+   "lights": [
+    "ch.lt_moon_window",
+    "ch.lt_moon_nave",
+    "world"
+   ],
+   "vertices": 230906,
+   "seconds": null
+  },
+  {
+   "group": "fill",
+   "lights": [
+    "fill panel"
+   ],
+   "vertices": 230906,
+   "seconds": null
+  }
+ ],
+ "glows": [
+  {
+   "name": "chapel_ch_votive_rack_glow",
+   "light": "ch.lt_votives",
+   "piece": "ch.votive_rack",
+   "shape": "cone",
+   "material": "M_flame",
+   "points": [
+    [
+     6.42,
+     2.8,
+     1.052
+    ],
+    [
+     6.42,
+     2.6,
+     1.052
+    ],
+    [
+     6.42,
+     2.4,
+     1.052
+    ],
+    [
+     6.42,
+     2.2,
+     1.052
+    ],
+    [
+     6.58,
+     2.7,
+     1.052
+    ],
+    [
+     6.58,
+     2.5,
+     1.052
+    ],
+    [
+     6.58,
+     2.3,
+     1.052
+    ]
+   ]
+  }
+ ],
+ "exposure": {
+  "E": 0.39624412022151856,
+  "E_pool": 0.39624412022151856,
+  "E_cap": 10.755283295257424,
+  "pool_p90": 0.1975816699412415,
+  "hot_p99": 0.7131533295930004,
+  "hot_p99_display": 0.5832665401719999,
+  "far_p2": 0.0004380841811925067,
+  "far_p10": 0.000531540672338588,
+  "ink_D": 0.01101676564186678,
+  "far_p2_over_ink": 0.015756737195162372,
+  "far_p10_over_ink": 0.019118121681044393,
+  "far_p10_display": 0.0,
+  "ink_display": 0.07902901960784313,
+  "pool_p90_each": [
+   0.197246,
+   0.197582,
+   0.040118
+  ],
+  "k": 0.06289589209865373,
+  "wdi_exposure": 6.300000000000001,
+  "ink_target_luma": 22.65,
+  "below_ink_vertices": 224357,
+  "total_vertices": 230906,
+  "below_ink_share": 0.9716,
+  "lilac_fixed_vertices": 0,
+  "purple_guard_vertices": 129,
+  "step_ratio": 2.5,
+  "step_raised_vertices": 562,
+  "hot_eased_vertices": 2181,
+  "share_at_floor": {
+   "chapel_Wall_S": 1.0,
+   "chapel_Wall_W": 1.0,
+   "chapel_Door_ch_door": 1.0,
+   "chapel_StairRail_ch_crypt": 1.0,
+   "chapel_ch_cot": 1.0,
+   "chapel_ch_confessional": 1.0,
+   "chapel_ch_crypt_niche": 1.0,
+   "chapel_ch_alms_box": 1.0,
+   "chapel_ch_font": 1.0,
+   "chapel_ch_pew_0": 1.0,
+   "chapel_ch_pew_0_back": 1.0,
+   "chapel_ch_pew_0_end_w": 1.0
+  },
+  "corners": {
+   "SW": {
+    "vertices": 1062,
+    "raw_median_ink": 0.1,
+    "raw_p5_ink": 0.04,
+    "lifted_median_ink": 1.15,
+    "lifted_p5_ink": 1.15,
+    "display_median": 0.092
+   },
+   "SE": {
+    "vertices": 1044,
+    "raw_median_ink": 0.11,
+    "raw_p5_ink": 0.02,
+    "lifted_median_ink": 1.15,
+    "lifted_p5_ink": 1.15,
+    "display_median": 0.093
+   },
+   "NW": {
+    "vertices": 689,
+    "raw_median_ink": 0.05,
+    "raw_p5_ink": 0.05,
+    "lifted_median_ink": 1.14,
+    "lifted_p5_ink": 1.14,
+    "display_median": 0.092
+   },
+   "NE": {
+    "vertices": 654,
+    "raw_median_ink": 0.51,
+    "raw_p5_ink": 0.11,
+    "lifted_median_ink": 1.27,
+    "lifted_p5_ink": 1.22,
+    "display_median": 0.103
+   }
+  },
+  "bakeSeconds": 0.0,
+  "samples": 0,
+  "light": "chapel",
+  "weights": {
+   "candle": 1.0,
+   "moon": 16.0,
+   "fill": 1.2
+  },
+  "lightNumbers": {
+   "candle_wall": 49.7,
+   "far_wall": 23.2,
+   "far_wall_is": "Wall_S",
+   "far_over_candle": 0.467,
+   "moon_patch": 43.2,
+   "floor_round": 42.8,
+   "moon_over_floor": 1.009,
+   "dim_floor": 42.7
+  }
+ },
+ "counts": {
+  "triangles": 420206,
+  "vertices": 233289
+ },
+ "perObject": {
+  "chapel_Floor": [
+   126560,
+   64521
+  ],
+  "chapel_Ceiling": [
+   32000,
+   16261
+  ],
+  "chapel_Wall_S": [
+   28800,
+   14766
+  ],
+  "chapel_Wall_E": [
+   16944,
+   9246
+  ],
+  "chapel_Wall_N": [
+   27592,
+   15087
+  ],
+  "chapel_Wall_W": [
+   17168,
+   9447
+  ],
+  "chapel_Door_ch_door": [
+   4044,
+   2080
+  ],
+  "chapel_DoorKnob_ch_door": [
+   472,
+   250
+  ],
+  "chapel_Window_ch_stained_glass_0": [
+   1410,
+   873
+  ],
+  "chapel_WindowGlass_ch_stained_glass_0": [
+   77,
+   63
+  ],
+  "chapel_Window_ch_stained_glass_1": [
+   1410,
+   873
+  ],
+  "chapel_WindowGlass_ch_stained_glass_1": [
+   77,
+   63
+  ],
+  "chapel_Window_ch_stained_glass_2": [
+   1410,
+   873
+  ],
+  "chapel_WindowGlass_ch_stained_glass_2": [
+   77,
+   63
+  ],
+  "chapel_Window_ch_stained_glass_e_0": [
+   1410,
+   873
+  ],
+  "chapel_WindowGlass_ch_stained_glass_e_0": [
+   77,
+   63
+  ],
+  "chapel_Window_ch_stained_glass_e_1": [
+   1410,
+   873
+  ],
+  "chapel_WindowGlass_ch_stained_glass_e_1": [
+   77,
+   63
+  ],
+  "chapel_Stairs_ch_crypt": [
+   13928,
+   6850
+  ],
+  "chapel_StairRail_ch_crypt": [
+   2168,
+   1133
+  ],
+  "chapel_Outside_Ground_N": [
+   6816,
+   3528
+  ],
+  "chapel_Outside_Sky_N": [
+   1872,
+   981
+  ],
+  "chapel_Outside_Ground_W": [
+   6816,
+   3528
+  ],
+  "chapel_Outside_Sky_W": [
+   1872,
+   981
+  ],
+  "chapel_ch_cot": [
+   896,
+   450
+  ],
+  "chapel_ch_confessional": [
+   30845,
+   20051
+  ],
+  "chapel_ch_flower_stand_0": [
+   10056,
+   6869
+  ],
+  "chapel_ch_lectern": [
+   512,
+   258
+  ],
+  "chapel_ch_candle_stand_0": [
+   8185,
+   6104
+  ],
+  "chapel_ch_candle_stand_0_flame": [
+   18,
+   11
+  ],
+  "chapel_ch_altar_main": [
+   1280,
+   642
+  ],
+  "chapel_ch_candle_stand_1": [
+   8185,
+   6104
+  ],
+  "chapel_ch_candle_stand_1_flame": [
+   18,
+   11
+  ],
+  "chapel_ch_pulpit": [
+   17591,
+   11771
+  ],
+  "chapel_ch_flower_stand_1": [
+   10056,
+   6869
+  ],
+  "chapel_ch_crypt_niche": [
+   768,
+   386
+  ],
+  "chapel_ch_hymn_board": [
+   176,
+   90
+  ],
+  "chapel_ch_memorial": [
+   176,
+   90
+  ],
+  "chapel_ch_bell_pull": [
+   260,
+   132
+  ],
+  "chapel_ch_votive_rack": [
+   512,
+   258
+  ],
+  "chapel_ch_alms_box": [
+   320,
+   162
+  ],
+  "chapel_ch_font": [
+   8029,
+   5694
+  ],
+  "chapel_ch_pew_0": [
+   1088,
+   546
+  ],
+  "chapel_ch_pew_0_back": [
+   1184,
+   594
+  ],
+  "chapel_ch_pew_0_front": [
+   1184,
+   594
+  ],
+  "chapel_ch_pew_0_end_w": [
+   320,
+   162
+  ],
+  "chapel_ch_pew_0_end_e": [
+   320,
+   162
+  ],
+  "chapel_ch_pew_1": [
+   1088,
+   546
+  ],
+  "chapel_ch_pew_1_back": [
+   1184,
+   594
+  ],
+  "chapel_ch_pew_1_front": [
+   1184,
+   594
+  ],
+  "chapel_ch_pew_1_end_w": [
+   320,
+   162
+  ],
+  "chapel_ch_pew_1_end_e": [
+   320,
+   162
+  ],
+  "chapel_ch_pew_2": [
+   1088,
+   546
+  ],
+  "chapel_ch_pew_2_back": [
+   1184,
+   594
+  ],
+  "chapel_ch_pew_2_front": [
+   1184,
+   594
+  ],
+  "chapel_ch_pew_2_end_w": [
+   320,
+   162
+  ],
+  "chapel_ch_pew_2_end_e": [
+   320,
+   162
+  ],
+  "chapel_ch_pew_3": [
+   1088,
+   546
+  ],
+  "chapel_ch_pew_3_back": [
+   1184,
+   594
+  ],
+  "chapel_ch_pew_3_front": [
+   1184,
+   594
+  ],
+  "chapel_ch_pew_3_end_w": [
+   320,
+   162
+  ],
+  "chapel_ch_pew_3_end_e": [
+   320,
+   162
+  ],
+  "chapel_ch_pew_4": [
+   1088,
+   546
+  ],
+  "chapel_ch_pew_4_back": [
+   1184,
+   594
+  ],
+  "chapel_ch_pew_4_front": [
+   1184,
+   594
+  ],
+  "chapel_ch_pew_4_end_w": [
+   320,
+   162
+  ],
+  "chapel_ch_pew_4_end_e": [
+   320,
+   162
+  ],
+  "chapel_ch_pew_5": [
+   1088,
+   546
+  ],
+  "chapel_ch_pew_5_back": [
+   1184,
+   594
+  ],
+  "chapel_ch_pew_5_front": [
+   1184,
+   594
+  ],
+  "chapel_ch_pew_5_end_w": [
+   320,
+   162
+  ],
+  "chapel_ch_pew_5_end_e": [
+   320,
+   162
+  ],
+  "chapel_ch_beam_w": [
+   1040,
+   522
+  ],
+  "chapel_ch_beam_c": [
+   1040,
+   522
+  ],
+  "chapel_ch_beam_e": [
+   1040,
+   522
+  ],
+  "chapel_ch_votive_rack_glow": [
+   140,
+   84
+  ]
+ },
+ "materials": [
+  {
+   "name": "chapel_M_floor",
+   "kind": "surface",
+   "image": "chapel_T_floor",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.88,
+    0.87,
+    0.82
+   ],
+   "albedo": [
+    0.0839,
+    0.0704,
+    0.0521
+   ],
+   "exported": null
+  },
+  {
+   "name": "chapel_M_wall",
+   "kind": "surface",
+   "image": "chapel_T_plaster",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.3198,
+    0.286,
+    0.213
+   ],
+   "albedo": [
+    0.2623,
+    0.2346,
+    0.1746
+   ],
+   "exported": null
+  },
+  {
+   "name": "chapel_M_ceiling",
+   "kind": "surface",
+   "image": "chapel_T_plaster",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.0881,
+    0.0625,
+    0.0419
+   ],
+   "albedo": [
+    0.0723,
+    0.0513,
+    0.0343
+   ],
+   "exported": null
+  },
+  {
+   "name": "chapel_M_wood",
+   "kind": "surface",
+   "image": "chapel_T_wood",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.0806,
+    0.0498,
+    0.0272
+   ],
+   "albedo": [
+    0.0685,
+    0.0423,
+    0.0232
+   ],
+   "exported": null
+  },
+  {
+   "name": "chapel_M_linen",
+   "kind": "cloth",
+   "image": "chapel_T_linen",
+   "imageSize": [
+    512,
+    513
+   ],
+   "factor": [
+    0.6944,
+    0.6346,
+    0.5112
+   ],
+   "albedo": [
+    0.5972,
+    0.5457,
+    0.4397
+   ],
+   "exported": null
+  },
+  {
+   "name": "chapel_M_brass",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.2623,
+    0.1441,
+    0.0319
+   ],
+   "albedo": [
+    0.2623,
+    0.1441,
+    0.0319
+   ],
+   "exported": null
+  },
+  {
+   "name": "chapel_M_iron",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.035,
+    0.034,
+    0.033
+   ],
+   "albedo": [
+    0.035,
+    0.034,
+    0.033
+   ],
+   "exported": null
+  },
+  {
+   "name": "chapel_M_stone",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.2051,
+    0.1946,
+    0.1683
+   ],
+   "albedo": [
+    0.2051,
+    0.1946,
+    0.1683
+   ],
+   "exported": null
+  },
+  {
+   "name": "chapel_M_snow",
+   "kind": "surface",
+   "image": "chapel_T_snow",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.8148,
+    0.855,
+    0.9131
+   ],
+   "albedo": [
+    0.7334,
+    0.7695,
+    0.8218
+   ],
+   "exported": null
+  },
+  {
+   "name": "chapel_M_flame",
+   "kind": "emit",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.9523809523809523,
+    0.5396825396825397,
+    0.20634920634920634
+   ]
+  },
+  {
+   "name": "chapel_M_sky",
+   "kind": "sky",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": null,
+   "exported": null
+  },
+  {
+   "name": "chapel_M_glass_lancet_1",
+   "kind": "glass",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.0007805969039735682,
+    0.002064910019494785,
+    0.007847923201725275
+   ]
+  },
+  {
+   "name": "chapel_M_glass_lancet_2",
+   "kind": "glass",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.016687954796890402,
+    0.006811359251779171,
+    0.0007196245607817607
+   ]
+  },
+  {
+   "name": "chapel_M_glass_lancet_3",
+   "kind": "glass",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.007728508314659022,
+    0.0006615247479460116,
+    0.0004570369533002751
+   ]
+  },
+  {
+   "name": "chapel_M_glass_lancet_4",
+   "kind": "glass",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.0022339263372910378,
+    0.00556050944118788,
+    0.0012088974463088477
+   ]
+  },
+  {
+   "name": "chapel_M_glass_lancet_5",
+   "kind": "glass",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.019824907465485424,
+    0.013365251317490254,
+    0.0019565191384114332
+   ]
+  },
+  {
+   "name": "chapel_M_glass_lancet_6",
+   "kind": "glass",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.001951492259933921,
+    0.005162275048736962,
+    0.019619808004313188
+   ]
+  },
+  {
+   "name": "chapel_M_glass_lancet_7",
+   "kind": "glass",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.04171988699222601,
+    0.017028398129447928,
+    0.0017990614019544023
+   ]
+  },
+  {
+   "name": "chapel_M_glass_lancet_8",
+   "kind": "glass",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.019321270786647558,
+    0.0016538118698650292,
+    0.001142592383250688
+   ]
+  },
+  {
+   "name": "chapel_M_glass_lancet_9",
+   "kind": "glass",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.0055848158432275944,
+    0.013901273602969699,
+    0.0030222436157721195
+   ]
+  },
+  {
+   "name": "chapel_M_glass_lancet_10",
+   "kind": "glass",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.04956226866371356,
+    0.03341312829372564,
+    0.004891297846028583
+   ]
+  },
+  {
+   "name": "chapel_M_box_cloth",
+   "kind": "surface",
+   "image": "chapel_T_wool",
+   "imageSize": [
+    256,
+    261
+   ],
+   "factor": [
+    0.2064,
+    0.1368,
+    0.1055
+   ],
+   "albedo": [
+    0.1651,
+    0.1095,
+    0.0844
+   ],
+   "exported": null
+  },
+  {
+   "name": "chapel_M_confessional_Material_0",
+   "kind": "surface",
+   "image": "chapel_T_confessional_Material_0",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1912,
+    0.088,
+    0.041
+   ],
+   "exported": null
+  },
+  {
+   "name": "chapel_M_side_table_tall_01",
+   "kind": "surface",
+   "image": "chapel_T_side_table_tall_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0558,
+    0.0304,
+    0.0152
+   ],
+   "exported": null
+  },
+  {
+   "name": "chapel_M_brass_vase_001",
+   "kind": "surface",
+   "image": "chapel_T_brass_vase_001",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.5623,
+    0.4115,
+    0.192
+   ],
+   "exported": null
+  },
+  {
+   "name": "chapel_M_box_brass",
+   "kind": "surface",
+   "image": "chapel_T_box_stone",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.3278,
+    0.1802,
+    0.0399
+   ],
+   "albedo": [
+    0.2623,
+    0.1441,
+    0.0319
+   ],
+   "exported": null
+  },
+  {
+   "name": "chapel_M_wooden_candlestick",
+   "kind": "surface",
+   "image": "chapel_T_wooden_candlestick",
+   "imageSize": [
+    256,
+    256
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1412,
+    0.085,
+    0.0484
+   ],
+   "exported": null
+  },
+  {
+   "name": "chapel_M_pulpit_Material_0",
+   "kind": "surface",
+   "image": "chapel_T_pulpit_Material_0",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.144,
+    0.1217,
+    0.1014
+   ],
+   "exported": null
+  },
+  {
+   "name": "chapel_M_stone_wall",
+   "kind": "surface",
+   "image": "chapel_T_stone_wall",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.92,
+    0.9,
+    0.86
+   ],
+   "albedo": [
+    0.0876,
+    0.0727,
+    0.0545
+   ],
+   "exported": null
+  },
+  {
+   "name": "chapel_M_box_marble",
+   "kind": "surface",
+   "image": "chapel_T_box_stone",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.78,
+    0.7301,
+    0.6361
+   ],
+   "albedo": [
+    0.624,
+    0.5841,
+    0.5089
+   ],
+   "exported": null
+  },
+  {
+   "name": "chapel_M_box_net",
+   "kind": "surface",
+   "image": "chapel_T_linen",
+   "imageSize": [
+    512,
+    513
+   ],
+   "factor": [
+    0.2426,
+    0.1778,
+    0.0981
+   ],
+   "albedo": [
+    0.2086,
+    0.1529,
+    0.0844
+   ],
+   "exported": null
+  },
+  {
+   "name": "chapel_M_box_iron",
+   "kind": "surface",
+   "image": "chapel_T_box_stone",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.1368,
+    0.1368,
+    0.1494
+   ],
+   "albedo": [
+    0.1095,
+    0.1095,
+    0.1195
+   ],
+   "exported": null
+  },
+  {
+   "name": "chapel_M_font_Material_0",
+   "kind": "surface",
+   "image": "chapel_T_font_Material_0",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1221,
+    0.1263,
+    0.1316
+   ],
+   "exported": null
+  }
+ ],
+ "pieces": [
+  {
+   "id": "ch.cot",
+   "slug": "box",
+   "size": [
+    1.85,
+    0.8,
+    0.45
+   ],
+   "box": [
+    -7.98,
+    4.15,
+    0.0,
+    -6.13,
+    4.95,
+    0.45
+   ],
+   "centre": [
+    -7.055,
+    4.55
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -7.055,
+    4.55
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     1.85,
+     0.8,
+     0.45
+    ],
+    "label": "Iron cot: the sexton's narrow cot under a grey blanket"
+   },
+   "tile": [
+    1,
+    1
+   ],
+   "tileCentre": [
+    -7.5,
+    4.5
+   ],
+   "fromTileM": 0.448,
+   "fromTileXY": [
+    0.445,
+    0.05
+   ],
+   "refXY": [
+    -7.5,
+    4.5
+   ],
+   "fromRefM": 0.448
+  },
+  {
+   "id": "ch.confessional",
+   "slug": "confessional",
+   "size": [
+    0.921,
+    1.086,
+    2.1
+   ],
+   "box": [
+    -7.98,
+    2.957,
+    0.0,
+    -7.059,
+    4.043,
+    2.1
+   ],
+   "centre": [
+    -7.519,
+    3.5
+   ],
+   "face": "E",
+   "place": [
+    "wall",
+    "W",
+    3.5
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "confessional",
+    "size": 2.1
+   },
+   "tile": [
+    1,
+    2
+   ],
+   "tileCentre": [
+    -7.5,
+    3.5
+   ],
+   "fromTileM": 0.019,
+   "fromTileXY": [
+    -0.019,
+    0.0
+   ],
+   "refXY": [
+    -7.5,
+    3.5
+   ],
+   "fromRefM": 0.019
+  },
+  {
+   "id": "ch.flower_stand_0",
+   "slug": "side_table_tall_01",
+   "size": [
+    0.384,
+    0.384,
+    1.315
+   ],
+   "box": [
+    -4.692,
+    4.308,
+    0.0,
+    -4.308,
+    4.692,
+    1.315
+   ],
+   "centre": [
+    -4.5,
+    4.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -4.5,
+    4.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "side_table_tall_01",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "tile": [
+    4,
+    1
+   ],
+   "tileCentre": [
+    -4.5,
+    4.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    -4.5,
+    4.5
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "ch.lectern",
+   "slug": "box",
+   "size": [
+    0.55,
+    0.5,
+    1.2
+   ],
+   "box": [
+    -3.775,
+    4.25,
+    0.0,
+    -3.225,
+    4.75,
+    1.2
+   ],
+   "centre": [
+    -3.5,
+    4.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -3.5,
+    4.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.55,
+     0.5,
+     1.2
+    ],
+    "label": "Lectern: the brass eagle lectern, the great Bible open on its wings"
+   },
+   "tile": [
+    5,
+    1
+   ],
+   "tileCentre": [
+    -3.5,
+    4.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    -3.5,
+    4.5
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "ch.candle_stand_0",
+   "slug": "side_table_tall_01",
+   "size": [
+    0.538,
+    0.538,
+    1.382
+   ],
+   "box": [
+    -0.769,
+    4.231,
+    0.0,
+    -0.231,
+    4.769,
+    1.382
+   ],
+   "centre": [
+    -0.5,
+    4.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -0.5,
+    4.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "side_table_tall_01",
+    "scale": 1.4,
+    "lod": 0.5,
+    "extras": [
+     "flame"
+    ]
+   },
+   "tile": [
+    8,
+    1
+   ],
+   "tileCentre": [
+    -0.5,
+    4.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    -0.5,
+    4.5
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "ch.altar_main",
+   "slug": "box",
+   "size": [
+    1.2,
+    0.7,
+    1.0
+   ],
+   "box": [
+    -0.1,
+    4.15,
+    0.0,
+    1.1,
+    4.85,
+    1.0
+   ],
+   "centre": [
+    0.5,
+    4.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    0.5,
+    4.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     1.2,
+     0.7,
+     1.0
+    ],
+    "label": "Altar (8D's altar): a stone table under a white linen cloth, a brass cross on it"
+   },
+   "tile": [
+    9,
+    1
+   ],
+   "tileCentre": [
+    0.5,
+    4.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    0.5,
+    4.5
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "ch.candle_stand_1",
+   "slug": "side_table_tall_01",
+   "size": [
+    0.538,
+    0.538,
+    1.382
+   ],
+   "box": [
+    1.231,
+    4.231,
+    0.0,
+    1.769,
+    4.769,
+    1.382
+   ],
+   "centre": [
+    1.5,
+    4.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    1.5,
+    4.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "side_table_tall_01",
+    "scale": 1.4,
+    "lod": 0.5,
+    "extras": [
+     "flame"
+    ]
+   },
+   "tile": [
+    10,
+    1
+   ],
+   "tileCentre": [
+    1.5,
+    4.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    1.5,
+    4.5
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "ch.pulpit",
+   "slug": "pulpit",
+   "size": [
+    1.073,
+    0.881,
+    2.4
+   ],
+   "box": [
+    3.963,
+    4.059,
+    0.0,
+    5.037,
+    4.941,
+    2.4
+   ],
+   "centre": [
+    4.5,
+    4.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    4.5,
+    4.5
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "pulpit",
+    "size": 2.4
+   },
+   "tile": [
+    13,
+    1
+   ],
+   "tileCentre": [
+    4.5,
+    4.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    4.5,
+    4.5
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "ch.flower_stand_1",
+   "slug": "side_table_tall_01",
+   "size": [
+    0.384,
+    0.384,
+    1.315
+   ],
+   "box": [
+    5.308,
+    4.308,
+    0.0,
+    5.692,
+    4.692,
+    1.315
+   ],
+   "centre": [
+    5.5,
+    4.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    5.5,
+    4.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "side_table_tall_01",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "tile": [
+    14,
+    1
+   ],
+   "tileCentre": [
+    5.5,
+    4.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    5.5,
+    4.5
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "ch.crypt_niche",
+   "slug": "box",
+   "size": [
+    0.9,
+    0.6,
+    1.0
+   ],
+   "box": [
+    7.05,
+    4.38,
+    0.0,
+    7.95,
+    4.98,
+    1.0
+   ],
+   "centre": [
+    7.5,
+    4.68
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    7.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.9,
+     0.6,
+     1.0
+    ],
+    "label": "Crypt niche: a stone burial recess in the corner, its slab pulled aside (the body spot)"
+   },
+   "tile": [
+    16,
+    1
+   ],
+   "tileCentre": [
+    7.5,
+    4.5
+   ],
+   "fromTileM": 0.18,
+   "fromTileXY": [
+    0.0,
+    0.18
+   ],
+   "refXY": [
+    7.5,
+    4.5
+   ],
+   "fromRefM": 0.18
+  },
+  {
+   "id": "ch.hymn_board",
+   "slug": "box",
+   "size": [
+    0.5,
+    0.05,
+    0.8
+   ],
+   "box": [
+    -2.75,
+    4.93,
+    1.4,
+    -2.25,
+    4.98,
+    2.2
+   ],
+   "centre": [
+    -2.5,
+    4.955
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -2.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.5,
+     0.05,
+     0.8
+    ],
+    "label": "Hymn board: the numbers of the last service on their cards"
+   },
+   "tile": [
+    6,
+    0
+   ],
+   "tileCentre": [
+    -2.5,
+    5.5
+   ],
+   "fromTileM": 0.545,
+   "fromTileXY": [
+    0.0,
+    -0.545
+   ],
+   "refXY": [
+    -2.5,
+    5.5
+   ],
+   "fromRefM": 0.545,
+   "rise": 1.4
+  },
+  {
+   "id": "ch.memorial",
+   "slug": "box",
+   "size": [
+    0.7,
+    0.05,
+    0.5
+   ],
+   "box": [
+    3.15,
+    4.93,
+    1.5,
+    3.85,
+    4.98,
+    2.0
+   ],
+   "centre": [
+    3.5,
+    4.955
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    3.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.7,
+     0.05,
+     0.5
+    ],
+    "label": "Memorial tablet: a marble plaque to the drowned of the parish"
+   },
+   "tile": [
+    12,
+    0
+   ],
+   "tileCentre": [
+    3.5,
+    5.5
+   ],
+   "fromTileM": 0.545,
+   "fromTileXY": [
+    0.0,
+    -0.545
+   ],
+   "refXY": [
+    3.5,
+    5.5
+   ],
+   "fromRefM": 0.545,
+   "rise": 1.5
+  },
+  {
+   "id": "ch.bell_pull",
+   "slug": "box",
+   "size": [
+    0.05,
+    0.05,
+    3.3
+   ],
+   "box": [
+    6.475,
+    4.825,
+    1.15,
+    6.525,
+    4.875,
+    4.45
+   ],
+   "centre": [
+    6.5,
+    4.85
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    6.5,
+    4.85
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.05,
+     0.05,
+     3.3
+    ],
+    "label": "Bell pull: the bell's line down from the tower, its woollen sally, a torn glove caught in it"
+   },
+   "refXY": [
+    6.5,
+    5.5
+   ],
+   "fromRefM": 0.65,
+   "rise": 1.15,
+   "decor": true,
+   "covers": [
+    "ch.rope"
+   ]
+  },
+  {
+   "id": "ch.votive_rack",
+   "slug": "box",
+   "size": [
+    0.4,
+    0.9,
+    1.05
+   ],
+   "box": [
+    6.3,
+    2.05,
+    0.0,
+    6.7,
+    2.95,
+    1.05
+   ],
+   "centre": [
+    6.5,
+    2.5
+   ],
+   "face": "W",
+   "place": [
+    "at",
+    6.5,
+    2.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.9,
+     0.4,
+     1.05
+    ],
+    "label": "Votive rack: an iron stand with rows of small candles in their cups",
+    "anchors": {
+     "flame": [
+      0.0,
+      0.0,
+      1.075
+     ]
+    }
+   },
+   "tile": [
+    15,
+    3
+   ],
+   "tileCentre": [
+    6.5,
+    2.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    6.5,
+    2.5
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "ch.alms_box",
+   "slug": "box",
+   "size": [
+    0.3,
+    0.3,
+    1.0
+   ],
+   "box": [
+    7.68,
+    -2.65,
+    0.0,
+    7.98,
+    -2.35,
+    1.0
+   ],
+   "centre": [
+    7.83,
+    -2.5
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    -2.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.3,
+     0.3,
+     1.0
+    ],
+    "label": "Alms box: an iron-bound poor box on its oak post"
+   },
+   "tile": [
+    16,
+    8
+   ],
+   "tileCentre": [
+    7.5,
+    -2.5
+   ],
+   "fromTileM": 0.33,
+   "fromTileXY": [
+    0.33,
+    0.0
+   ],
+   "refXY": [
+    7.5,
+    -2.5
+   ],
+   "fromRefM": 0.33
+  },
+  {
+   "id": "ch.font",
+   "slug": "font",
+   "size": [
+    0.814,
+    0.815,
+    1.0
+   ],
+   "box": [
+    6.093,
+    -3.908,
+    0.0,
+    6.907,
+    -3.092,
+    1.0
+   ],
+   "centre": [
+    6.5,
+    -3.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    6.5,
+    -3.5
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "font",
+    "size": 1.0
+   },
+   "tile": [
+    15,
+    9
+   ],
+   "tileCentre": [
+    6.5,
+    -3.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    6.5,
+    -3.5
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "ch.pew_0",
+   "slug": "box",
+   "size": [
+    3.82,
+    0.38,
+    0.45
+   ],
+   "box": [
+    -3.91,
+    2.14,
+    0.0,
+    -0.09,
+    2.52,
+    0.45
+   ],
+   "centre": [
+    -2.0,
+    2.33
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -2.0,
+    2.33
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     3.82,
+     0.38,
+     0.45
+    ],
+    "label": "Box pew: the oak bench seat",
+    "finish": "wood"
+   },
+   "tile": [
+    5,
+    3
+   ],
+   "tileCentre": [
+    -3.5,
+    2.5
+   ],
+   "fromTileM": 1.51,
+   "fromTileXY": [
+    1.5,
+    -0.17
+   ],
+   "refXY": [
+    -2.0,
+    2.5
+   ],
+   "fromRefM": 0.17
+  },
+  {
+   "id": "ch.pew_0_back",
+   "slug": "box",
+   "size": [
+    3.82,
+    0.06,
+    1.0
+   ],
+   "box": [
+    -3.91,
+    2.07,
+    0.0,
+    -0.09,
+    2.13,
+    1.0
+   ],
+   "centre": [
+    -2.0,
+    2.1
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -2.0,
+    2.1
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     3.82,
+     0.06,
+     1.0
+    ],
+    "label": "Box pew: its panelled back",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ch.pew_0_front",
+   "slug": "box",
+   "size": [
+    3.82,
+    0.06,
+    0.95
+   ],
+   "box": [
+    -3.91,
+    2.89,
+    0.0,
+    -0.09,
+    2.95,
+    0.95
+   ],
+   "centre": [
+    -2.0,
+    2.92
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -2.0,
+    2.92
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     3.82,
+     0.06,
+     0.95
+    ],
+    "label": "Box pew: its panelled front",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ch.pew_0_end_w",
+   "slug": "box",
+   "size": [
+    0.06,
+    0.9,
+    1.05
+   ],
+   "box": [
+    -3.99,
+    2.06,
+    0.0,
+    -3.93,
+    2.96,
+    1.05
+   ],
+   "centre": [
+    -3.96,
+    2.51
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -3.96,
+    2.51
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.06,
+     0.9,
+     1.05
+    ],
+    "label": "Box pew: its end board",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ch.pew_0_end_e",
+   "slug": "box",
+   "size": [
+    0.06,
+    0.9,
+    1.05
+   ],
+   "box": [
+    -0.07,
+    2.06,
+    0.0,
+    -0.01,
+    2.96,
+    1.05
+   ],
+   "centre": [
+    -0.04,
+    2.51
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -0.04,
+    2.51
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.06,
+     0.9,
+     1.05
+    ],
+    "label": "Box pew: its end board",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ch.pew_1",
+   "slug": "box",
+   "size": [
+    3.82,
+    0.38,
+    0.45
+   ],
+   "box": [
+    1.09,
+    2.14,
+    0.0,
+    4.91,
+    2.52,
+    0.45
+   ],
+   "centre": [
+    3.0,
+    2.33
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    3.0,
+    2.33
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     3.82,
+     0.38,
+     0.45
+    ],
+    "label": "Box pew: the oak bench seat",
+    "finish": "wood"
+   },
+   "tile": [
+    10,
+    3
+   ],
+   "tileCentre": [
+    1.5,
+    2.5
+   ],
+   "fromTileM": 1.51,
+   "fromTileXY": [
+    1.5,
+    -0.17
+   ],
+   "refXY": [
+    3.0,
+    2.5
+   ],
+   "fromRefM": 0.17
+  },
+  {
+   "id": "ch.pew_1_back",
+   "slug": "box",
+   "size": [
+    3.82,
+    0.06,
+    1.0
+   ],
+   "box": [
+    1.09,
+    2.07,
+    0.0,
+    4.91,
+    2.13,
+    1.0
+   ],
+   "centre": [
+    3.0,
+    2.1
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    3.0,
+    2.1
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     3.82,
+     0.06,
+     1.0
+    ],
+    "label": "Box pew: its panelled back",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ch.pew_1_front",
+   "slug": "box",
+   "size": [
+    3.82,
+    0.06,
+    0.95
+   ],
+   "box": [
+    1.09,
+    2.89,
+    0.0,
+    4.91,
+    2.95,
+    0.95
+   ],
+   "centre": [
+    3.0,
+    2.92
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    3.0,
+    2.92
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     3.82,
+     0.06,
+     0.95
+    ],
+    "label": "Box pew: its panelled front",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ch.pew_1_end_w",
+   "slug": "box",
+   "size": [
+    0.06,
+    0.9,
+    1.05
+   ],
+   "box": [
+    1.01,
+    2.06,
+    0.0,
+    1.07,
+    2.96,
+    1.05
+   ],
+   "centre": [
+    1.04,
+    2.51
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    1.04,
+    2.51
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.06,
+     0.9,
+     1.05
+    ],
+    "label": "Box pew: its end board",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ch.pew_1_end_e",
+   "slug": "box",
+   "size": [
+    0.06,
+    0.9,
+    1.05
+   ],
+   "box": [
+    4.93,
+    2.06,
+    0.0,
+    4.99,
+    2.96,
+    1.05
+   ],
+   "centre": [
+    4.96,
+    2.51
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    4.96,
+    2.51
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.06,
+     0.9,
+     1.05
+    ],
+    "label": "Box pew: its end board",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ch.pew_2",
+   "slug": "box",
+   "size": [
+    3.82,
+    0.38,
+    0.45
+   ],
+   "box": [
+    -3.91,
+    0.14,
+    0.0,
+    -0.09,
+    0.52,
+    0.45
+   ],
+   "centre": [
+    -2.0,
+    0.33
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -2.0,
+    0.33
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     3.82,
+     0.38,
+     0.45
+    ],
+    "label": "Box pew: the oak bench seat",
+    "finish": "wood"
+   },
+   "tile": [
+    5,
+    5
+   ],
+   "tileCentre": [
+    -3.5,
+    0.5
+   ],
+   "fromTileM": 1.51,
+   "fromTileXY": [
+    1.5,
+    -0.17
+   ],
+   "refXY": [
+    -2.0,
+    0.5
+   ],
+   "fromRefM": 0.17
+  },
+  {
+   "id": "ch.pew_2_back",
+   "slug": "box",
+   "size": [
+    3.82,
+    0.06,
+    1.0
+   ],
+   "box": [
+    -3.91,
+    0.07,
+    0.0,
+    -0.09,
+    0.13,
+    1.0
+   ],
+   "centre": [
+    -2.0,
+    0.1
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -2.0,
+    0.1
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     3.82,
+     0.06,
+     1.0
+    ],
+    "label": "Box pew: its panelled back",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ch.pew_2_front",
+   "slug": "box",
+   "size": [
+    3.82,
+    0.06,
+    0.95
+   ],
+   "box": [
+    -3.91,
+    0.89,
+    0.0,
+    -0.09,
+    0.95,
+    0.95
+   ],
+   "centre": [
+    -2.0,
+    0.92
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -2.0,
+    0.92
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     3.82,
+     0.06,
+     0.95
+    ],
+    "label": "Box pew: its panelled front",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ch.pew_2_end_w",
+   "slug": "box",
+   "size": [
+    0.06,
+    0.9,
+    1.05
+   ],
+   "box": [
+    -3.99,
+    0.06,
+    0.0,
+    -3.93,
+    0.96,
+    1.05
+   ],
+   "centre": [
+    -3.96,
+    0.51
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -3.96,
+    0.51
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.06,
+     0.9,
+     1.05
+    ],
+    "label": "Box pew: its end board",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ch.pew_2_end_e",
+   "slug": "box",
+   "size": [
+    0.06,
+    0.9,
+    1.05
+   ],
+   "box": [
+    -0.07,
+    0.06,
+    0.0,
+    -0.01,
+    0.96,
+    1.05
+   ],
+   "centre": [
+    -0.04,
+    0.51
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -0.04,
+    0.51
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.06,
+     0.9,
+     1.05
+    ],
+    "label": "Box pew: its end board",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ch.pew_3",
+   "slug": "box",
+   "size": [
+    3.82,
+    0.38,
+    0.45
+   ],
+   "box": [
+    1.09,
+    0.14,
+    0.0,
+    4.91,
+    0.52,
+    0.45
+   ],
+   "centre": [
+    3.0,
+    0.33
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    3.0,
+    0.33
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     3.82,
+     0.38,
+     0.45
+    ],
+    "label": "Box pew: the oak bench seat",
+    "finish": "wood"
+   },
+   "tile": [
+    10,
+    5
+   ],
+   "tileCentre": [
+    1.5,
+    0.5
+   ],
+   "fromTileM": 1.51,
+   "fromTileXY": [
+    1.5,
+    -0.17
+   ],
+   "refXY": [
+    3.0,
+    0.5
+   ],
+   "fromRefM": 0.17
+  },
+  {
+   "id": "ch.pew_3_back",
+   "slug": "box",
+   "size": [
+    3.82,
+    0.06,
+    1.0
+   ],
+   "box": [
+    1.09,
+    0.07,
+    0.0,
+    4.91,
+    0.13,
+    1.0
+   ],
+   "centre": [
+    3.0,
+    0.1
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    3.0,
+    0.1
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     3.82,
+     0.06,
+     1.0
+    ],
+    "label": "Box pew: its panelled back",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ch.pew_3_front",
+   "slug": "box",
+   "size": [
+    3.82,
+    0.06,
+    0.95
+   ],
+   "box": [
+    1.09,
+    0.89,
+    0.0,
+    4.91,
+    0.95,
+    0.95
+   ],
+   "centre": [
+    3.0,
+    0.92
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    3.0,
+    0.92
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     3.82,
+     0.06,
+     0.95
+    ],
+    "label": "Box pew: its panelled front",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ch.pew_3_end_w",
+   "slug": "box",
+   "size": [
+    0.06,
+    0.9,
+    1.05
+   ],
+   "box": [
+    1.01,
+    0.06,
+    0.0,
+    1.07,
+    0.96,
+    1.05
+   ],
+   "centre": [
+    1.04,
+    0.51
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    1.04,
+    0.51
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.06,
+     0.9,
+     1.05
+    ],
+    "label": "Box pew: its end board",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ch.pew_3_end_e",
+   "slug": "box",
+   "size": [
+    0.06,
+    0.9,
+    1.05
+   ],
+   "box": [
+    4.93,
+    0.06,
+    0.0,
+    4.99,
+    0.96,
+    1.05
+   ],
+   "centre": [
+    4.96,
+    0.51
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    4.96,
+    0.51
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.06,
+     0.9,
+     1.05
+    ],
+    "label": "Box pew: its end board",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ch.pew_4",
+   "slug": "box",
+   "size": [
+    3.82,
+    0.38,
+    0.45
+   ],
+   "box": [
+    -3.91,
+    -1.86,
+    0.0,
+    -0.09,
+    -1.48,
+    0.45
+   ],
+   "centre": [
+    -2.0,
+    -1.67
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -2.0,
+    -1.67
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     3.82,
+     0.38,
+     0.45
+    ],
+    "label": "Box pew: the oak bench seat",
+    "finish": "wood"
+   },
+   "tile": [
+    5,
+    7
+   ],
+   "tileCentre": [
+    -3.5,
+    -1.5
+   ],
+   "fromTileM": 1.51,
+   "fromTileXY": [
+    1.5,
+    -0.17
+   ],
+   "refXY": [
+    -2.0,
+    -1.5
+   ],
+   "fromRefM": 0.17
+  },
+  {
+   "id": "ch.pew_4_back",
+   "slug": "box",
+   "size": [
+    3.82,
+    0.06,
+    1.0
+   ],
+   "box": [
+    -3.91,
+    -1.93,
+    0.0,
+    -0.09,
+    -1.87,
+    1.0
+   ],
+   "centre": [
+    -2.0,
+    -1.9
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -2.0,
+    -1.9
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     3.82,
+     0.06,
+     1.0
+    ],
+    "label": "Box pew: its panelled back",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ch.pew_4_front",
+   "slug": "box",
+   "size": [
+    3.82,
+    0.06,
+    0.95
+   ],
+   "box": [
+    -3.91,
+    -1.11,
+    0.0,
+    -0.09,
+    -1.05,
+    0.95
+   ],
+   "centre": [
+    -2.0,
+    -1.08
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -2.0,
+    -1.08
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     3.82,
+     0.06,
+     0.95
+    ],
+    "label": "Box pew: its panelled front",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ch.pew_4_end_w",
+   "slug": "box",
+   "size": [
+    0.06,
+    0.9,
+    1.05
+   ],
+   "box": [
+    -3.99,
+    -1.94,
+    0.0,
+    -3.93,
+    -1.04,
+    1.05
+   ],
+   "centre": [
+    -3.96,
+    -1.49
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -3.96,
+    -1.49
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.06,
+     0.9,
+     1.05
+    ],
+    "label": "Box pew: its end board",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ch.pew_4_end_e",
+   "slug": "box",
+   "size": [
+    0.06,
+    0.9,
+    1.05
+   ],
+   "box": [
+    -0.07,
+    -1.94,
+    0.0,
+    -0.01,
+    -1.04,
+    1.05
+   ],
+   "centre": [
+    -0.04,
+    -1.49
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -0.04,
+    -1.49
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.06,
+     0.9,
+     1.05
+    ],
+    "label": "Box pew: its end board",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ch.pew_5",
+   "slug": "box",
+   "size": [
+    3.82,
+    0.38,
+    0.45
+   ],
+   "box": [
+    1.09,
+    -1.86,
+    0.0,
+    4.91,
+    -1.48,
+    0.45
+   ],
+   "centre": [
+    3.0,
+    -1.67
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    3.0,
+    -1.67
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     3.82,
+     0.38,
+     0.45
+    ],
+    "label": "Box pew: the oak bench seat",
+    "finish": "wood"
+   },
+   "tile": [
+    10,
+    7
+   ],
+   "tileCentre": [
+    1.5,
+    -1.5
+   ],
+   "fromTileM": 1.51,
+   "fromTileXY": [
+    1.5,
+    -0.17
+   ],
+   "refXY": [
+    3.0,
+    -1.5
+   ],
+   "fromRefM": 0.17
+  },
+  {
+   "id": "ch.pew_5_back",
+   "slug": "box",
+   "size": [
+    3.82,
+    0.06,
+    1.0
+   ],
+   "box": [
+    1.09,
+    -1.93,
+    0.0,
+    4.91,
+    -1.87,
+    1.0
+   ],
+   "centre": [
+    3.0,
+    -1.9
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    3.0,
+    -1.9
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     3.82,
+     0.06,
+     1.0
+    ],
+    "label": "Box pew: its panelled back",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ch.pew_5_front",
+   "slug": "box",
+   "size": [
+    3.82,
+    0.06,
+    0.95
+   ],
+   "box": [
+    1.09,
+    -1.11,
+    0.0,
+    4.91,
+    -1.05,
+    0.95
+   ],
+   "centre": [
+    3.0,
+    -1.08
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    3.0,
+    -1.08
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     3.82,
+     0.06,
+     0.95
+    ],
+    "label": "Box pew: its panelled front",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ch.pew_5_end_w",
+   "slug": "box",
+   "size": [
+    0.06,
+    0.9,
+    1.05
+   ],
+   "box": [
+    1.01,
+    -1.94,
+    0.0,
+    1.07,
+    -1.04,
+    1.05
+   ],
+   "centre": [
+    1.04,
+    -1.49
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    1.04,
+    -1.49
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.06,
+     0.9,
+     1.05
+    ],
+    "label": "Box pew: its end board",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ch.pew_5_end_e",
+   "slug": "box",
+   "size": [
+    0.06,
+    0.9,
+    1.05
+   ],
+   "box": [
+    4.93,
+    -1.94,
+    0.0,
+    4.99,
+    -1.04,
+    1.05
+   ],
+   "centre": [
+    4.96,
+    -1.49
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    4.96,
+    -1.49
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.06,
+     0.9,
+     1.05
+    ],
+    "label": "Box pew: its end board",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ch.beam_w",
+   "slug": "box",
+   "size": [
+    0.22,
+    9.98,
+    0.28
+   ],
+   "box": [
+    -3.61,
+    -4.99,
+    3.6,
+    -3.39,
+    4.99,
+    3.88
+   ],
+   "centre": [
+    -3.5,
+    0.0
+   ],
+   "face": "E",
+   "place": [
+    "at",
+    -3.5,
+    0.0
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     9.98,
+     0.22,
+     0.28
+    ],
+    "label": "Tie beam",
+    "finish": "wood"
+   },
+   "rise": 3.6,
+   "decor": true
+  },
+  {
+   "id": "ch.beam_c",
+   "slug": "box",
+   "size": [
+    0.22,
+    9.98,
+    0.28
+   ],
+   "box": [
+    0.39,
+    -4.99,
+    3.6,
+    0.61,
+    4.99,
+    3.88
+   ],
+   "centre": [
+    0.5,
+    0.0
+   ],
+   "face": "E",
+   "place": [
+    "at",
+    0.5,
+    0.0
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     9.98,
+     0.22,
+     0.28
+    ],
+    "label": "Tie beam",
+    "finish": "wood"
+   },
+   "rise": 3.6,
+   "decor": true
+  },
+  {
+   "id": "ch.beam_e",
+   "slug": "box",
+   "size": [
+    0.22,
+    9.98,
+    0.28
+   ],
+   "box": [
+    4.39,
+    -4.99,
+    3.6,
+    4.61,
+    4.99,
+    3.88
+   ],
+   "centre": [
+    4.5,
+    0.0
+   ],
+   "face": "E",
+   "place": [
+    "at",
+    4.5,
+    0.0
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     9.98,
+     0.22,
+     0.28
+    ],
+    "label": "Tie beam",
+    "finish": "wood"
+   },
+   "rise": 3.6,
+   "decor": true
+  }
+ ],
+ "greyBoxes": [
+  {
+   "id": "ch.cot",
+   "label": "Iron cot: the sexton's narrow cot under a grey blanket",
+   "size": [
+    1.85,
+    0.8,
+    0.45
+   ],
+   "box": [
+    -7.98,
+    4.15,
+    0.0,
+    -6.13,
+    4.95,
+    0.45
+   ]
+  },
+  {
+   "id": "ch.lectern",
+   "label": "Lectern: the brass eagle lectern, the great Bible open on its wings",
+   "size": [
+    0.55,
+    0.5,
+    1.2
+   ],
+   "box": [
+    -3.775,
+    4.25,
+    0.0,
+    -3.225,
+    4.75,
+    1.2
+   ]
+  },
+  {
+   "id": "ch.altar_main",
+   "label": "Altar (8D's altar): a stone table under a white linen cloth, a brass cross on it",
+   "size": [
+    1.2,
+    0.7,
+    1.0
+   ],
+   "box": [
+    -0.1,
+    4.15,
+    0.0,
+    1.1,
+    4.85,
+    1.0
+   ]
+  },
+  {
+   "id": "ch.crypt_niche",
+   "label": "Crypt niche: a stone burial recess in the corner, its slab pulled aside (the body spot)",
+   "size": [
+    0.9,
+    0.6,
+    1.0
+   ],
+   "box": [
+    7.05,
+    4.38,
+    0.0,
+    7.95,
+    4.98,
+    1.0
+   ]
+  },
+  {
+   "id": "ch.hymn_board",
+   "label": "Hymn board: the numbers of the last service on their cards",
+   "size": [
+    0.5,
+    0.05,
+    0.8
+   ],
+   "box": [
+    -2.75,
+    4.93,
+    1.4,
+    -2.25,
+    4.98,
+    2.2
+   ]
+  },
+  {
+   "id": "ch.memorial",
+   "label": "Memorial tablet: a marble plaque to the drowned of the parish",
+   "size": [
+    0.7,
+    0.05,
+    0.5
+   ],
+   "box": [
+    3.15,
+    4.93,
+    1.5,
+    3.85,
+    4.98,
+    2.0
+   ]
+  },
+  {
+   "id": "ch.bell_pull",
+   "label": "Bell pull: the bell's line down from the tower, its woollen sally, a torn glove caught in it",
+   "size": [
+    0.05,
+    0.05,
+    3.3
+   ],
+   "box": [
+    6.475,
+    4.825,
+    1.15,
+    6.525,
+    4.875,
+    4.45
+   ]
+  },
+  {
+   "id": "ch.votive_rack",
+   "label": "Votive rack: an iron stand with rows of small candles in their cups",
+   "size": [
+    0.9,
+    0.4,
+    1.05
+   ],
+   "box": [
+    6.3,
+    2.05,
+    0.0,
+    6.7,
+    2.95,
+    1.05
+   ]
+  },
+  {
+   "id": "ch.alms_box",
+   "label": "Alms box: an iron-bound poor box on its oak post",
+   "size": [
+    0.3,
+    0.3,
+    1.0
+   ],
+   "box": [
+    7.68,
+    -2.65,
+    0.0,
+    7.98,
+    -2.35,
+    1.0
+   ]
+  },
+  {
+   "id": "ch.pew_0",
+   "label": "Box pew: the oak bench seat",
+   "size": [
+    3.82,
+    0.38,
+    0.45
+   ],
+   "box": [
+    -3.91,
+    2.14,
+    0.0,
+    -0.09,
+    2.52,
+    0.45
+   ]
+  },
+  {
+   "id": "ch.pew_0_back",
+   "label": "Box pew: its panelled back",
+   "size": [
+    3.82,
+    0.06,
+    1.0
+   ],
+   "box": [
+    -3.91,
+    2.07,
+    0.0,
+    -0.09,
+    2.13,
+    1.0
+   ]
+  },
+  {
+   "id": "ch.pew_0_front",
+   "label": "Box pew: its panelled front",
+   "size": [
+    3.82,
+    0.06,
+    0.95
+   ],
+   "box": [
+    -3.91,
+    2.89,
+    0.0,
+    -0.09,
+    2.95,
+    0.95
+   ]
+  },
+  {
+   "id": "ch.pew_0_end_w",
+   "label": "Box pew: its end board",
+   "size": [
+    0.06,
+    0.9,
+    1.05
+   ],
+   "box": [
+    -3.99,
+    2.06,
+    0.0,
+    -3.93,
+    2.96,
+    1.05
+   ]
+  },
+  {
+   "id": "ch.pew_0_end_e",
+   "label": "Box pew: its end board",
+   "size": [
+    0.06,
+    0.9,
+    1.05
+   ],
+   "box": [
+    -0.07,
+    2.06,
+    0.0,
+    -0.01,
+    2.96,
+    1.05
+   ]
+  },
+  {
+   "id": "ch.pew_1",
+   "label": "Box pew: the oak bench seat",
+   "size": [
+    3.82,
+    0.38,
+    0.45
+   ],
+   "box": [
+    1.09,
+    2.14,
+    0.0,
+    4.91,
+    2.52,
+    0.45
+   ]
+  },
+  {
+   "id": "ch.pew_1_back",
+   "label": "Box pew: its panelled back",
+   "size": [
+    3.82,
+    0.06,
+    1.0
+   ],
+   "box": [
+    1.09,
+    2.07,
+    0.0,
+    4.91,
+    2.13,
+    1.0
+   ]
+  },
+  {
+   "id": "ch.pew_1_front",
+   "label": "Box pew: its panelled front",
+   "size": [
+    3.82,
+    0.06,
+    0.95
+   ],
+   "box": [
+    1.09,
+    2.89,
+    0.0,
+    4.91,
+    2.95,
+    0.95
+   ]
+  },
+  {
+   "id": "ch.pew_1_end_w",
+   "label": "Box pew: its end board",
+   "size": [
+    0.06,
+    0.9,
+    1.05
+   ],
+   "box": [
+    1.01,
+    2.06,
+    0.0,
+    1.07,
+    2.96,
+    1.05
+   ]
+  },
+  {
+   "id": "ch.pew_1_end_e",
+   "label": "Box pew: its end board",
+   "size": [
+    0.06,
+    0.9,
+    1.05
+   ],
+   "box": [
+    4.93,
+    2.06,
+    0.0,
+    4.99,
+    2.96,
+    1.05
+   ]
+  },
+  {
+   "id": "ch.pew_2",
+   "label": "Box pew: the oak bench seat",
+   "size": [
+    3.82,
+    0.38,
+    0.45
+   ],
+   "box": [
+    -3.91,
+    0.14,
+    0.0,
+    -0.09,
+    0.52,
+    0.45
+   ]
+  },
+  {
+   "id": "ch.pew_2_back",
+   "label": "Box pew: its panelled back",
+   "size": [
+    3.82,
+    0.06,
+    1.0
+   ],
+   "box": [
+    -3.91,
+    0.07,
+    0.0,
+    -0.09,
+    0.13,
+    1.0
+   ]
+  },
+  {
+   "id": "ch.pew_2_front",
+   "label": "Box pew: its panelled front",
+   "size": [
+    3.82,
+    0.06,
+    0.95
+   ],
+   "box": [
+    -3.91,
+    0.89,
+    0.0,
+    -0.09,
+    0.95,
+    0.95
+   ]
+  },
+  {
+   "id": "ch.pew_2_end_w",
+   "label": "Box pew: its end board",
+   "size": [
+    0.06,
+    0.9,
+    1.05
+   ],
+   "box": [
+    -3.99,
+    0.06,
+    0.0,
+    -3.93,
+    0.96,
+    1.05
+   ]
+  },
+  {
+   "id": "ch.pew_2_end_e",
+   "label": "Box pew: its end board",
+   "size": [
+    0.06,
+    0.9,
+    1.05
+   ],
+   "box": [
+    -0.07,
+    0.06,
+    0.0,
+    -0.01,
+    0.96,
+    1.05
+   ]
+  },
+  {
+   "id": "ch.pew_3",
+   "label": "Box pew: the oak bench seat",
+   "size": [
+    3.82,
+    0.38,
+    0.45
+   ],
+   "box": [
+    1.09,
+    0.14,
+    0.0,
+    4.91,
+    0.52,
+    0.45
+   ]
+  },
+  {
+   "id": "ch.pew_3_back",
+   "label": "Box pew: its panelled back",
+   "size": [
+    3.82,
+    0.06,
+    1.0
+   ],
+   "box": [
+    1.09,
+    0.07,
+    0.0,
+    4.91,
+    0.13,
+    1.0
+   ]
+  },
+  {
+   "id": "ch.pew_3_front",
+   "label": "Box pew: its panelled front",
+   "size": [
+    3.82,
+    0.06,
+    0.95
+   ],
+   "box": [
+    1.09,
+    0.89,
+    0.0,
+    4.91,
+    0.95,
+    0.95
+   ]
+  },
+  {
+   "id": "ch.pew_3_end_w",
+   "label": "Box pew: its end board",
+   "size": [
+    0.06,
+    0.9,
+    1.05
+   ],
+   "box": [
+    1.01,
+    0.06,
+    0.0,
+    1.07,
+    0.96,
+    1.05
+   ]
+  },
+  {
+   "id": "ch.pew_3_end_e",
+   "label": "Box pew: its end board",
+   "size": [
+    0.06,
+    0.9,
+    1.05
+   ],
+   "box": [
+    4.93,
+    0.06,
+    0.0,
+    4.99,
+    0.96,
+    1.05
+   ]
+  },
+  {
+   "id": "ch.pew_4",
+   "label": "Box pew: the oak bench seat",
+   "size": [
+    3.82,
+    0.38,
+    0.45
+   ],
+   "box": [
+    -3.91,
+    -1.86,
+    0.0,
+    -0.09,
+    -1.48,
+    0.45
+   ]
+  },
+  {
+   "id": "ch.pew_4_back",
+   "label": "Box pew: its panelled back",
+   "size": [
+    3.82,
+    0.06,
+    1.0
+   ],
+   "box": [
+    -3.91,
+    -1.93,
+    0.0,
+    -0.09,
+    -1.87,
+    1.0
+   ]
+  },
+  {
+   "id": "ch.pew_4_front",
+   "label": "Box pew: its panelled front",
+   "size": [
+    3.82,
+    0.06,
+    0.95
+   ],
+   "box": [
+    -3.91,
+    -1.11,
+    0.0,
+    -0.09,
+    -1.05,
+    0.95
+   ]
+  },
+  {
+   "id": "ch.pew_4_end_w",
+   "label": "Box pew: its end board",
+   "size": [
+    0.06,
+    0.9,
+    1.05
+   ],
+   "box": [
+    -3.99,
+    -1.94,
+    0.0,
+    -3.93,
+    -1.04,
+    1.05
+   ]
+  },
+  {
+   "id": "ch.pew_4_end_e",
+   "label": "Box pew: its end board",
+   "size": [
+    0.06,
+    0.9,
+    1.05
+   ],
+   "box": [
+    -0.07,
+    -1.94,
+    0.0,
+    -0.01,
+    -1.04,
+    1.05
+   ]
+  },
+  {
+   "id": "ch.pew_5",
+   "label": "Box pew: the oak bench seat",
+   "size": [
+    3.82,
+    0.38,
+    0.45
+   ],
+   "box": [
+    1.09,
+    -1.86,
+    0.0,
+    4.91,
+    -1.48,
+    0.45
+   ]
+  },
+  {
+   "id": "ch.pew_5_back",
+   "label": "Box pew: its panelled back",
+   "size": [
+    3.82,
+    0.06,
+    1.0
+   ],
+   "box": [
+    1.09,
+    -1.93,
+    0.0,
+    4.91,
+    -1.87,
+    1.0
+   ]
+  },
+  {
+   "id": "ch.pew_5_front",
+   "label": "Box pew: its panelled front",
+   "size": [
+    3.82,
+    0.06,
+    0.95
+   ],
+   "box": [
+    1.09,
+    -1.11,
+    0.0,
+    4.91,
+    -1.05,
+    0.95
+   ]
+  },
+  {
+   "id": "ch.pew_5_end_w",
+   "label": "Box pew: its end board",
+   "size": [
+    0.06,
+    0.9,
+    1.05
+   ],
+   "box": [
+    1.01,
+    -1.94,
+    0.0,
+    1.07,
+    -1.04,
+    1.05
+   ]
+  },
+  {
+   "id": "ch.pew_5_end_e",
+   "label": "Box pew: its end board",
+   "size": [
+    0.06,
+    0.9,
+    1.05
+   ],
+   "box": [
+    4.93,
+    -1.94,
+    0.0,
+    4.99,
+    -1.04,
+    1.05
+   ]
+  },
+  {
+   "id": "ch.beam_w",
+   "label": "Tie beam",
+   "size": [
+    9.98,
+    0.22,
+    0.28
+   ],
+   "box": [
+    -3.61,
+    -4.99,
+    3.6,
+    -3.39,
+    4.99,
+    3.88
+   ]
+  },
+  {
+   "id": "ch.beam_c",
+   "label": "Tie beam",
+   "size": [
+    9.98,
+    0.22,
+    0.28
+   ],
+   "box": [
+    0.39,
+    -4.99,
+    3.6,
+    0.61,
+    4.99,
+    3.88
+   ]
+  },
+  {
+   "id": "ch.beam_e",
+   "label": "Tie beam",
+   "size": [
+    9.98,
+    0.22,
+    0.28
+   ],
+   "box": [
+    4.39,
+    -4.99,
+    3.6,
+    4.61,
+    4.99,
+    3.88
+   ]
+  }
+ ],
+ "coverage": {
+  "ch.cot": {
+   "by": "piece",
+   "id": "ch.cot"
+  },
+  "ch.confessional": {
+   "by": "piece",
+   "id": "ch.confessional"
+  },
+  "ch.flower_stand_0": {
+   "by": "piece",
+   "id": "ch.flower_stand_0"
+  },
+  "ch.lectern": {
+   "by": "piece",
+   "id": "ch.lectern"
+  },
+  "ch.candle_stand_0": {
+   "by": "piece",
+   "id": "ch.candle_stand_0"
+  },
+  "ch.altar_main": {
+   "by": "piece",
+   "id": "ch.altar_main"
+  },
+  "ch.candle_stand_1": {
+   "by": "piece",
+   "id": "ch.candle_stand_1"
+  },
+  "ch.pulpit": {
+   "by": "piece",
+   "id": "ch.pulpit"
+  },
+  "ch.flower_stand_1": {
+   "by": "piece",
+   "id": "ch.flower_stand_1"
+  },
+  "ch.crypt_niche": {
+   "by": "piece",
+   "id": "ch.crypt_niche"
+  },
+  "ch.hymn_board": {
+   "by": "piece",
+   "id": "ch.hymn_board"
+  },
+  "ch.memorial": {
+   "by": "piece",
+   "id": "ch.memorial"
+  },
+  "ch.votive_rack": {
+   "by": "piece",
+   "id": "ch.votive_rack"
+  },
+  "ch.alms_box": {
+   "by": "piece",
+   "id": "ch.alms_box"
+  },
+  "ch.font": {
+   "by": "piece",
+   "id": "ch.font"
+  },
+  "ch.pew_0": {
+   "by": "piece",
+   "id": "ch.pew_0"
+  },
+  "ch.pew_1": {
+   "by": "piece",
+   "id": "ch.pew_1"
+  },
+  "ch.pew_2": {
+   "by": "piece",
+   "id": "ch.pew_2"
+  },
+  "ch.pew_3": {
+   "by": "piece",
+   "id": "ch.pew_3"
+  },
+  "ch.pew_4": {
+   "by": "piece",
+   "id": "ch.pew_4"
+  },
+  "ch.pew_5": {
+   "by": "piece",
+   "id": "ch.pew_5"
+  },
+  "ch.stained_glass_0": {
+   "by": "opening",
+   "id": "ch.stained_glass_0"
+  },
+  "ch.stained_glass_1": {
+   "by": "opening",
+   "id": "ch.stained_glass_1"
+  },
+  "ch.stained_glass_2": {
+   "by": "opening",
+   "id": "ch.stained_glass_2"
+  },
+  "ch.stained_glass_e_0": {
+   "by": "opening",
+   "id": "ch.stained_glass_e_0"
+  },
+  "ch.stained_glass_e_1": {
+   "by": "opening",
+   "id": "ch.stained_glass_e_1"
+  },
+  "ch.rope": {
+   "by": "covers",
+   "id": "ch.bell_pull"
+  }
+ },
+ "skip": {},
+ "noColor0": [
+  "ch.candle_stand_0:flame",
+  "ch.candle_stand_1:flame",
+  "ch.stained_glass_0:glass",
+  "ch.stained_glass_1:glass",
+  "ch.stained_glass_2:glass",
+  "ch.stained_glass_e_0:glass",
+  "ch.stained_glass_e_1:glass",
+  "ch.votive_rack:glow:ch.lt_votives",
+  "sky_n",
+  "sky_w"
+ ],
+ "collision": {
+  "name": "HM_Collision_room_chapel",
+  "boxes": 211,
+  "triangles": 2532,
+  "boxesSha1": "dc686835fa6911db9891a7885908082dc7f12c62"
+ },
+ "walk": {
+  "r0.30": {
+   "spawnFree": true,
+   "reachableShare": 0.559,
+   "tilesReached": 120,
+   "tilesNotReached": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     1,
+     10
+    ]
+   ],
+   "portalNearestReachM": 0.31,
+   "portalFires": true,
+   "pieceNearestM": {
+    "ch.cot": 0.24,
+    "ch.confessional": 0.229,
+    "ch.flower_stand_0": 0.21,
+    "ch.lectern": 0.308,
+    "ch.candle_stand_0": 0.171,
+    "ch.altar_main": 0.308,
+    "ch.candle_stand_1": 0.181,
+    "ch.pulpit": 0.088,
+    "ch.flower_stand_1": 0.21,
+    "ch.crypt_niche": 0.307,
+    "ch.hymn_board": 0.306,
+    "ch.memorial": 0.306,
+    "ch.bell_pull": 0.307,
+    "ch.votive_rack": 0.307,
+    "ch.alms_box": 0.307,
+    "ch.font": 0.145,
+    "ch.pew_0": 0.39,
+    "ch.pew_0_back": 0.32,
+    "ch.pew_0_front": 0.32,
+    "ch.pew_0_end_w": 0.307,
+    "ch.pew_0_end_e": 0.31,
+    "ch.pew_1": 0.39,
+    "ch.pew_1_back": 0.32,
+    "ch.pew_1_front": 0.32,
+    "ch.pew_1_end_w": 0.307,
+    "ch.pew_1_end_e": 0.31,
+    "ch.pew_2": 0.39,
+    "ch.pew_2_back": 0.32,
+    "ch.pew_2_front": 0.32,
+    "ch.pew_2_end_w": 0.307,
+    "ch.pew_2_end_e": 0.31,
+    "ch.pew_3": 0.39,
+    "ch.pew_3_back": 0.32,
+    "ch.pew_3_front": 0.32,
+    "ch.pew_3_end_w": 0.307,
+    "ch.pew_3_end_e": 0.31,
+    "ch.pew_4": 0.39,
+    "ch.pew_4_back": 0.32,
+    "ch.pew_4_front": 0.32,
+    "ch.pew_4_end_w": 0.307,
+    "ch.pew_4_end_e": 0.31,
+    "ch.pew_5": 0.39,
+    "ch.pew_5_back": 0.32,
+    "ch.pew_5_front": 0.32,
+    "ch.pew_5_end_w": 0.307,
+    "ch.pew_5_end_e": 0.31,
+    "ch.beam_w": 0.0,
+    "ch.beam_c": 0.0,
+    "ch.beam_e": 0.0
+   },
+   "byPortal": [
+    0.31,
+    0.31
+   ]
+  },
+  "r0.35": {
+   "spawnFree": true,
+   "reachableShare": 0.52,
+   "tilesReached": 120,
+   "tilesNotReached": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     1,
+     10
+    ]
+   ],
+   "portalNearestReachM": 0.37,
+   "portalFires": true,
+   "pieceNearestM": {
+    "ch.cot": 0.26,
+    "ch.confessional": 0.269,
+    "ch.flower_stand_0": 0.252,
+    "ch.lectern": 0.358,
+    "ch.candle_stand_0": 0.214,
+    "ch.altar_main": 0.357,
+    "ch.candle_stand_1": 0.228,
+    "ch.pulpit": 0.133,
+    "ch.flower_stand_1": 0.266,
+    "ch.crypt_niche": 0.357,
+    "ch.hymn_board": 0.36,
+    "ch.memorial": 0.358,
+    "ch.bell_pull": 0.355,
+    "ch.votive_rack": 0.357,
+    "ch.alms_box": 0.357,
+    "ch.font": 0.202,
+    "ch.pew_0": 0.43,
+    "ch.pew_0_back": 0.36,
+    "ch.pew_0_front": 0.36,
+    "ch.pew_0_end_w": 0.357,
+    "ch.pew_0_end_e": 0.359,
+    "ch.pew_1": 0.43,
+    "ch.pew_1_back": 0.36,
+    "ch.pew_1_front": 0.36,
+    "ch.pew_1_end_w": 0.357,
+    "ch.pew_1_end_e": 0.359,
+    "ch.pew_2": 0.43,
+    "ch.pew_2_back": 0.36,
+    "ch.pew_2_front": 0.36,
+    "ch.pew_2_end_w": 0.357,
+    "ch.pew_2_end_e": 0.359,
+    "ch.pew_3": 0.43,
+    "ch.pew_3_back": 0.36,
+    "ch.pew_3_front": 0.36,
+    "ch.pew_3_end_w": 0.357,
+    "ch.pew_3_end_e": 0.359,
+    "ch.pew_4": 0.43,
+    "ch.pew_4_back": 0.36,
+    "ch.pew_4_front": 0.36,
+    "ch.pew_4_end_w": 0.357,
+    "ch.pew_4_end_e": 0.359,
+    "ch.pew_5": 0.43,
+    "ch.pew_5_back": 0.36,
+    "ch.pew_5_front": 0.36,
+    "ch.pew_5_end_w": 0.357,
+    "ch.pew_5_end_e": 0.359,
+    "ch.beam_w": 0.0,
+    "ch.beam_c": 0.0,
+    "ch.beam_e": 0.0
+   },
+   "byPortal": [
+    0.35,
+    0.37
+   ]
+  },
+  "r0.40": {
+   "spawnFree": true,
+   "reachableShare": 0.475,
+   "tilesReached": 120,
+   "tilesNotReached": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     1,
+     10
+    ]
+   ],
+   "portalNearestReachM": 0.41,
+   "portalFires": true,
+   "pieceNearestM": {
+    "ch.cot": 0.279,
+    "ch.confessional": 0.329,
+    "ch.flower_stand_0": 0.308,
+    "ch.lectern": 0.407,
+    "ch.candle_stand_0": 0.27,
+    "ch.altar_main": 0.406,
+    "ch.candle_stand_1": 0.28,
+    "ch.pulpit": 0.186,
+    "ch.flower_stand_1": 0.31,
+    "ch.crypt_niche": 0.406,
+    "ch.hymn_board": 0.412,
+    "ch.memorial": 0.408,
+    "ch.bell_pull": 0.409,
+    "ch.votive_rack": 0.406,
+    "ch.alms_box": 0.407,
+    "ch.font": 0.258,
+    "ch.pew_0": 0.49,
+    "ch.pew_0_back": 0.42,
+    "ch.pew_0_front": 0.42,
+    "ch.pew_0_end_w": 0.406,
+    "ch.pew_0_end_e": 0.41,
+    "ch.pew_1": 0.49,
+    "ch.pew_1_back": 0.42,
+    "ch.pew_1_front": 0.42,
+    "ch.pew_1_end_w": 0.406,
+    "ch.pew_1_end_e": 0.41,
+    "ch.pew_2": 0.49,
+    "ch.pew_2_back": 0.42,
+    "ch.pew_2_front": 0.42,
+    "ch.pew_2_end_w": 0.406,
+    "ch.pew_2_end_e": 0.41,
+    "ch.pew_3": 0.49,
+    "ch.pew_3_back": 0.42,
+    "ch.pew_3_front": 0.42,
+    "ch.pew_3_end_w": 0.406,
+    "ch.pew_3_end_e": 0.41,
+    "ch.pew_4": 0.49,
+    "ch.pew_4_back": 0.42,
+    "ch.pew_4_front": 0.42,
+    "ch.pew_4_end_w": 0.406,
+    "ch.pew_4_end_e": 0.41,
+    "ch.pew_5": 0.49,
+    "ch.pew_5_back": 0.42,
+    "ch.pew_5_front": 0.42,
+    "ch.pew_5_end_w": 0.406,
+    "ch.pew_5_end_e": 0.41,
+    "ch.beam_w": 0.0,
+    "ch.beam_c": 0.0,
+    "ch.beam_e": 0.0
+   },
+   "byPortal": [
+    0.41,
+    0.41
+   ]
+  }
+ },
+ "checks": {
+  "intersections": [],
+  "floating": [
+   {
+    "id": "ch.hymn_board",
+    "bottomZ": 1.4
+   },
+   {
+    "id": "ch.memorial",
+    "bottomZ": 1.5
+   },
+   {
+    "id": "ch.bell_pull",
+    "bottomZ": 1.15
+   },
+   {
+    "id": "ch.beam_w",
+    "bottomZ": 3.6
+   },
+   {
+    "id": "ch.beam_c",
+    "bottomZ": 3.6
+   },
+   {
+    "id": "ch.beam_e",
+    "bottomZ": 3.6
+   }
+  ],
+  "backed": {
+   "ch.cot": {
+    "N": 0.05,
+    "W": 0.02
+   },
+   "ch.confessional": {
+    "W": 0.02
+   },
+   "ch.flower_stand_0": {},
+   "ch.lectern": {},
+   "ch.candle_stand_0": {
+    "N": 0.231
+   },
+   "ch.altar_main": {
+    "N": 0.15
+   },
+   "ch.candle_stand_1": {
+    "N": 0.231
+   },
+   "ch.pulpit": {
+    "N": 0.059
+   },
+   "ch.flower_stand_1": {},
+   "ch.crypt_niche": {
+    "N": 0.02,
+    "E": 0.05
+   },
+   "ch.hymn_board": {
+    "N": 0.02
+   },
+   "ch.memorial": {
+    "N": 0.02
+   },
+   "ch.bell_pull": {
+    "N": 0.125
+   },
+   "ch.votive_rack": {},
+   "ch.alms_box": {
+    "E": 0.02
+   },
+   "ch.font": {},
+   "ch.pew_0": {},
+   "ch.pew_0_back": {},
+   "ch.pew_0_front": {},
+   "ch.pew_0_end_w": {},
+   "ch.pew_0_end_e": {},
+   "ch.pew_1": {},
+   "ch.pew_1_back": {},
+   "ch.pew_1_front": {},
+   "ch.pew_1_end_w": {},
+   "ch.pew_1_end_e": {},
+   "ch.pew_2": {},
+   "ch.pew_2_back": {},
+   "ch.pew_2_front": {},
+   "ch.pew_2_end_w": {},
+   "ch.pew_2_end_e": {},
+   "ch.pew_3": {},
+   "ch.pew_3_back": {},
+   "ch.pew_3_front": {},
+   "ch.pew_3_end_w": {},
+   "ch.pew_3_end_e": {},
+   "ch.pew_4": {},
+   "ch.pew_4_back": {},
+   "ch.pew_4_front": {},
+   "ch.pew_4_end_w": {},
+   "ch.pew_4_end_e": {},
+   "ch.pew_5": {},
+   "ch.pew_5_back": {},
+   "ch.pew_5_front": {},
+   "ch.pew_5_end_w": {},
+   "ch.pew_5_end_e": {},
+   "ch.beam_w": {
+    "N": 0.01,
+    "S": 0.01
+   },
+   "ch.beam_c": {
+    "N": 0.01,
+    "S": 0.01
+   },
+   "ch.beam_e": {
+    "N": 0.01,
+    "S": 0.01
+   }
+  }
+ },
+ "notes": [],
+ "polyHaven": {
+  "models": [
+   "brass_vase_01",
+   "side_table_tall_01",
+   "wooden_candlestick"
+  ],
+  "textures": [
+   "beige_wall_001",
+   "dark_wood",
+   "poly_wool_herringbone",
+   "rock_wall_08",
+   "rough_linen",
+   "snow_02"
+  ]
+ },
+ "meshy": [
+  "confessional",
+  "pulpit",
+  "font"
+ ],
+ "needsOwner": [
+  {
+   "id": "ch.confessional",
+   "what": "spot",
+   "piece": "ch.confessional",
+   "fromM": 0.019,
+   "moved": null,
+   "show": false
+  },
+  {
+   "id": "ch.crypt_niche",
+   "what": "spot",
+   "piece": "ch.crypt_niche",
+   "fromM": 0.18,
+   "moved": null,
+   "show": false
+  }
+ ],
+ "seconds": 253.5
+}

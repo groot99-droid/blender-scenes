@@ -1,0 +1,71 @@
+{
+ "scene": "heartstream/narrow-vessel",
+ "props": [
+  {
+   "id": "underside",
+   "type": "decal",
+   "what": "The Underside: a sign cut inside the gift's grip.",
+   "root": "RF_narrow_vessel_Lore_underside",
+   "at": [
+    0.109,
+    -15.561,
+    1.207
+   ],
+   "scenes": null,
+   "tries": 3,
+   "support": "RF_narrow_vessel_Solid_stream",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 0.5,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 0
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "gift",
+   "kind": [
+    "insert",
+    "high"
+   ],
+   "esc_scene": "s3_vessel",
+   "focus": "['prop:gift-hook', 'prop:gift-comb']"
+  },
+  {
+   "id": "glow",
+   "kind": [
+    "leading",
+    "silhouette"
+   ],
+   "esc_scene": "s3_vessel",
+   "focus": "['piece:glow-ahead']"
+  },
+  {
+   "id": "vault",
+   "kind": "low",
+   "esc_scene": "s3_vessel",
+   "focus": "['piece:vault-west']"
+  },
+  {
+   "id": "ledge",
+   "kind": "ots",
+   "esc_scene": "s3_vessel",
+   "focus": "['piece:ledge']"
+  }
+ ],
+ "problems": [
+  "lore prop old_mark left out: conform: the surface under it is too steep; not a wall (normal z 0.36); not a wall (normal z 0.56); ok; wall not flat under a corner",
+  "beat mark: none of lore:old_mark is in the set"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_dutch"
+ ]
+}

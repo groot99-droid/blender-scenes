@@ -1,0 +1,250 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "heartstream",
+ "scene": "heartstream/shaft-foot",
+ "tag": "shaft_foot",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/heartstream/shaft-foot/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 07:52:51",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 73.1,
+  "measure_after": 0.1,
+  "pack": 0.0,
+  "save": 0.1,
+  "total": 73.3
+ },
+ "tris_before": {
+  "objects": 19,
+  "tris": 228,
+  "tris_with_instances": 228
+ },
+ "script": "/workspace/job/refine/esc/heartstream/refine_heartstream.py",
+ "refine": {
+  "fits": {
+   "pillar-east": {
+    "model_dims_m": [
+     2.071,
+     1.976,
+     3.0
+    ],
+    "box_m": [
+     0.8,
+     0.8,
+     3.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.59
+   },
+   "pillar-west": {
+    "model_dims_m": [
+     2.071,
+     1.976,
+     3.0
+    ],
+    "box_m": [
+     0.8,
+     0.8,
+     3.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.59
+   }
+  },
+  "changed": [
+   "wall-west -> bevelled solid, flesh",
+   "wall-east -> bevelled solid, flesh",
+   "wall-south-left -> bevelled solid, flesh",
+   "wall-south-lintel -> bevelled solid, flesh",
+   "wall-south-right -> bevelled solid, flesh",
+   "wall-north -> bevelled solid, flesh",
+   "floor -> floor as a dressed solid, bone",
+   "floor-marrow -> floor as a dressed solid, flesh",
+   "blue-band -> bevelled solid, flesh",
+   "hold-1 -> bevelled solid, flesh",
+   "hold-2 -> bevelled solid, flesh",
+   "hold-3 -> bevelled solid, flesh",
+   "hold-4 -> bevelled solid, flesh",
+   "hold-5 -> bevelled solid, flesh",
+   "hold-6 -> bevelled solid, flesh",
+   "hold-7 -> bevelled solid, flesh",
+   "hold-8 -> bevelled solid, flesh",
+   "17 shell solids roughened as bone/flesh/glow/liquid/membrane (230930 points)",
+   "prop pillar-east -> model membrane-pillar",
+   "prop pillar-west -> model membrane-pillar",
+   "film dressing: flakes on 4 floor patch(es)",
+   "film dressing: bonechips on 4 floor patch(es)",
+   "story: 1 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 7 story cameras"
+  ],
+  "kept": [
+   "light-above: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     8.638,
+     12.339,
+     3.2
+    ],
+    "look_at": [
+     0.0,
+     2.3,
+     1.0
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_shaft",
+    "why": "the place from a little above head height",
+    "openness": 10.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -0.271,
+     -2.124,
+     3.15
+    ],
+    "look_at": [
+     -2.4,
+     2.4,
+     1.65
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_shaft",
+    "why": "close on 'pillar-west' (1 interactions)",
+    "openness": 5.18
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     -1.5,
+     1.6
+    ],
+    "look_at": [
+     0,
+     2,
+     6
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s3_shaft",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 7.26
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     3.852,
+     9.002,
+     2.1
+    ],
+    "look_at": [
+     0.0,
+     2.3,
+     0.5
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "s3_shaft",
+    "why": "the largest group of props (2: pillar-west, pillar-east)",
+    "openness": 7.96
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_leading",
+   "RF_Cam_Story_05_leading",
+   "RF_Cam_Story_06_low",
+   "RF_Cam_Story_07_dutch"
+  ],
+  "lights": [
+   {
+    "scene": "s3_shaft",
+    "key": "from-above",
+    "type": "SPOT",
+    "energy": 2500,
+    "world_strength": 0.4,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "exposure: every scene +0.5 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "story: lore prop hold_mark left out: conform: the surface under it is too steep; not a wall (normal z -0.46); not a wall (normal z -0.57); not a wall (normal z -0.58); ok",
+   "story: beat mark: none of lore:hold_mark is in the set",
+   "storycam: shot 5 (silhouette, up) not placed: subject blocked x8, outside the set x4",
+   "storycam: shot 6 (high, band) not placed: outside the set x28, subject blocked x20, against or inside geometry x15",
+   "storycam: shot 7 (insert, pillar) not placed: against or inside geometry x80, subject not met by the centre ray x67, outside the set x30"
+  ]
+ },
+ "added_objects": 68,
+ "cameras": {
+  "kept": [
+   "s3_shaft"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_leading",
+   "RF_Cam_Story_05_leading",
+   "RF_Cam_Story_06_low",
+   "RF_Cam_Story_07_dutch",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 36,
+  "tris": 623650,
+  "tris_with_instances": 796130
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 11867732,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "heartstream/membrane-pillar",
+   "section": "esc_comfy",
+   "file": "membrane-pillar.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 25 objects, 228 triangles, 1 cameras",
+  "0s esc heartstream/shaft-foot: exterior, 18 pieces, 2 props, 1 scenes, tier 3",
+  "29s prop RF_shaft_foot_Prop_pillar-east: 1 objects from membrane-pillar.glb",
+  "29s props: 2 swapped, 0 without a usable model",
+  "32s story: PROBLEM lore prop hold_mark left out: conform: the surface under it is too steep; not a wall (normal z -0.46); not a wall (normal z -0.57); not a wall (normal z -0.58); ok",
+  "34s interface: found 0 devices: ",
+  "34s story: PROBLEM beat mark: none of lore:hold_mark is in the set",
+  "34s storycam: plan: 14 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "34s storycam: set 6.6 x 6.6 x 10.6 m, exterior, floor 0.00; 0 doors, 1 entries, 2 lights, 0 lamps, 0 mirrors",
+  "73s storycam: placed 7 of 14 shots (19646 rays)",
+  "73s saved refined.blend: 228 -> 623650 triangles, 68 objects added"
+ ]
+}

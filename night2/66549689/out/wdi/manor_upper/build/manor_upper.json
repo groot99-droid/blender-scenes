@@ -1,0 +1,3599 @@
+{
+ "version": 1,
+ "scene": "manor_upper",
+ "name": "Vane Manor, upstairs",
+ "built": "2026-12-17 21:33:05",
+ "script": "tools/blender/meshy_room_build.py",
+ "source": {
+  "script": "tools/blender/meshy_room_build.py",
+  "scriptMd5": "2bc27b19a54bc31f922f3251f041ccb7",
+  "room": "tools/blender/meshy_rooms/manor_upper.json",
+  "roomMd5": "ee6782646b24d05eacf03542d351a46e",
+  "roomBakeMd5": "13a19e960f3d0b95564107efb9bf94b4",
+  "look": "tools/blender/meshy_looks/interior_fp.json",
+  "lookMd5": "a7cf9838667302c7edcf6986b2528cf1",
+  "lookBakeMd5": "3acc7a8b6eb250f8d62d5970117abec3",
+  "lookRoomMd5": "39ee368de39da2c20acbd3eb00c3aef7",
+  "kit": "tools/blender/meshy_interior_build.py",
+  "kitMd5": "8a7a0c0668084b48e9e4ec3a0c79126b",
+  "loader": "tools/blender/meshy_room_file.py",
+  "loaderMd5": "011a4a874ae7a3c174a0b55a00939dfc",
+  "roomSchema": "v2",
+  "layout": "default",
+  "argv": [
+   "--scene",
+   "manor_upper",
+   "--out",
+   "build",
+   "--no-bake"
+  ],
+  "blender": "5.2.1 LTS"
+ },
+ "layout": "default",
+ "layouts": {
+  "default": null,
+  "others": []
+ },
+ "light": {
+  "setting": "manor",
+  "weights": {
+   "candle": 1.0,
+   "moon": 3.0,
+   "fill": 0.5
+  },
+  "numbers": {
+   "candle_wall": 43.8,
+   "far_wall": 26.1,
+   "far_wall_is": "Wall_E",
+   "far_over_candle": 0.596,
+   "moon_patch": 40.4,
+   "floor_round": 37.2,
+   "moon_over_floor": 1.086,
+   "dim_floor": 36.3
+  },
+  "settings": {
+   "last": {
+    "label": "as the last build",
+    "mix": {
+     "candle": 1.0,
+     "moon": 1.0,
+     "fill": 1.0
+    },
+    "note": "the lamps at the look's own powers (the build of 2026-11-15 that the re-check judged: candle 38 W, moon 0.9, fill 16 W near-white): the dim half lighter and calmer. By light_numbers: the far wall 0.44 of the candle wall, the moon's patch 1.25 times the floor round it"
+   },
+   "midway": {
+    "label": "midway",
+    "mix": {
+     "candle": 1.0,
+     "moon": 2.3,
+     "fill": 0.6
+    },
+    "note": "half way between the other two in those two numbers (the far wall over the candle wall, the moon's patch over the floor round it; the manifest's light.numbers has them for every build)"
+   },
+   "first": {
+    "label": "as the first build",
+    "mix": {
+     "candle": 1.0,
+     "moon": 3.5,
+     "fill": 0.3
+    },
+    "note": "the first build's contrast (it had a 7 W warm fill and let the dim half fall under ink): the fill at 0.3 and the moon at 3.5 times, so the far wall is 0.34 of the candle wall and the patch 1.75 times the floor (the first build: 0.36 and 1.62 by the same measure). The ink floor keeps the dim half's floor and furniture above ink, so the options differ most in the far walls, the ceiling's dim part and the moon's patch"
+   },
+   "manor": {
+    "label": "the manor upstairs",
+    "mix": {
+     "candle": 1.0,
+     "moon": 3.0,
+     "fill": 0.5
+    }
+   }
+  },
+  "note": "numbers: meshy_room_build.light_numbers (display luminance 0..255)",
+  "exposureFrom": [
+   "mu.lt_lamp",
+   "mu.lt_lamp_e",
+   "mu.lt_landing",
+   "mu.lt_nook"
+  ],
+  "hosts": [
+   "mu.nightstand_0",
+   "mu.nightstand_1",
+   "mu.lamp_table_0",
+   "mu.lamp_table_1"
+  ]
+ },
+ "spots": [
+  {
+   "id": "mu.under_bed_w",
+   "kind": "hide",
+   "variant": "underBed",
+   "tile": [
+    3,
+    2
+   ],
+   "tileCentre": [
+    -8.5,
+    3.5
+   ],
+   "piece": "mu.bed",
+   "centre": [
+    -8.5,
+    4.011
+   ],
+   "box": [
+    -9.21,
+    3.042,
+    0.0,
+    -7.79,
+    4.98,
+    1.677
+   ],
+   "fromTileM": 0.511,
+   "face": "S",
+   "bodyNearestM": {
+    "r0.30": 0.264,
+    "r0.35": 0.32,
+    "r0.40": 0.362
+   },
+   "gapUnderM": 0.22
+  },
+  {
+   "id": "mu.under_bed_e",
+   "kind": "hide",
+   "variant": "underBed",
+   "tile": [
+    8,
+    2
+   ],
+   "tileCentre": [
+    -3.5,
+    3.5
+   ],
+   "piece": "mu.bed_e",
+   "centre": [
+    -3.5,
+    4.011
+   ],
+   "box": [
+    -4.21,
+    3.042,
+    0.0,
+    -2.79,
+    4.98,
+    1.677
+   ],
+   "fromTileM": 0.511,
+   "face": "S",
+   "bodyNearestM": {
+    "r0.30": 0.264,
+    "r0.35": 0.32,
+    "r0.40": 0.362
+   },
+   "gapUnderM": 0.22
+  },
+  {
+   "id": "mu.attic_hatch",
+   "kind": "hide",
+   "variant": "atticHatch",
+   "tile": [
+    20,
+    1
+   ],
+   "tileCentre": [
+    8.5,
+    4.5
+   ],
+   "piece": "mu.attic_hatch",
+   "centre": [
+    8.5,
+    4.3
+   ],
+   "box": [
+    8.1,
+    3.9,
+    2.95,
+    8.9,
+    4.7,
+    3.0
+   ],
+   "fromTileM": 0.2,
+   "face": "S",
+   "bodyNearestM": {
+    "r0.30": 0.0,
+    "r0.35": 0.0,
+    "r0.40": 0.0
+   }
+  }
+ ],
+ "pillows": [
+  {
+   "grid_top": [
+    32,
+    27
+   ],
+   "grid_under": [
+    55,
+    52
+   ],
+   "lattice": [
+    124,
+    106
+   ],
+   "steep_thresholds": [
+    0.0656,
+    0.0215
+   ],
+   "verts": 3724,
+   "faces": 7444,
+   "passes": 4,
+   "bedding_edge_samples": 17827,
+   "air_over_1cm_share": 0.0502,
+   "air_max": 0.128,
+   "air_median": 0.003,
+   "least_clearance": 0.00248,
+   "thick_min": 0.018,
+   "thick_max": 0.1475,
+   "top_max": 0.8459,
+   "bedding": [
+    0.622,
+    0.796
+   ]
+  },
+  {
+   "grid_top": [
+    32,
+    27
+   ],
+   "grid_under": [
+    58,
+    53
+   ],
+   "lattice": [
+    124,
+    106
+   ],
+   "steep_thresholds": [
+    0.0656,
+    0.0215
+   ],
+   "verts": 3938,
+   "faces": 7872,
+   "passes": 4,
+   "bedding_edge_samples": 18453,
+   "air_over_1cm_share": 0.0472,
+   "air_max": 0.1259,
+   "air_median": 0.003,
+   "least_clearance": 0.00248,
+   "thick_min": 0.0181,
+   "thick_max": 0.1488,
+   "top_max": 0.8418,
+   "bedding": [
+    0.624,
+    0.781
+   ]
+  }
+ ],
+ "area": {
+  "name": "Area_room_manor_upper",
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "extras": {
+   "wdi_indoor": true,
+   "wdi_exposure": 6.3,
+   "wdi_baked": true,
+   "wdi_k": 0.27235922247501476,
+   "wdi_scene": "manor_upper",
+   "wdi_name": "Vane Manor, upstairs",
+   "wdi_light_mode": "COMPAT",
+   "wdi_color0": "baked diffuse light (direct + indirect) x wdi_k, linear, FLOAT VEC3; unlit materials"
+  }
+ },
+ "bounds": {
+  "room": [
+   -11.0,
+   -5.0,
+   0.0,
+   11.0,
+   5.0,
+   3.0
+  ],
+  "wallThickness": 0.3
+ },
+ "openings": [
+  {
+   "id": "mu.stairs",
+   "kind": "stairs",
+   "side": "S",
+   "tile": [
+    12,
+    11
+   ],
+   "at": 0.5,
+   "a": 0.05,
+   "b": 0.95,
+   "z0": null,
+   "z1": null,
+   "style": null,
+   "portal": "mu.stairs",
+   "prop": null,
+   "outside": null,
+   "foot": [
+    0.5,
+    -5.0
+   ],
+   "flight": {
+    "well": [
+     -2.0,
+     -5.0,
+     0.0,
+     -4.0
+    ],
+    "dir": "W",
+    "riser": 0.19,
+    "tread": 0.25,
+    "under": 1.0,
+    "rail": [
+     "N",
+     "E",
+     "W"
+    ],
+    "rail_h": 0.9,
+    "head": 0.0,
+    "length": 2.0,
+    "steps": [
+     [
+      0.0,
+      0.25,
+      -0.19
+     ],
+     [
+      0.25,
+      0.5,
+      -0.38
+     ],
+     [
+      0.5,
+      0.75,
+      -0.57
+     ],
+     [
+      0.75,
+      1.0,
+      -0.76
+     ],
+     [
+      1.0,
+      1.25,
+      -0.95
+     ],
+     [
+      1.25,
+      1.5,
+      -1.14
+     ],
+     [
+      1.5,
+      1.75,
+      -1.33
+     ],
+     [
+      1.75,
+      2.0,
+      -1.52
+     ],
+     [
+      2.0,
+      2.25,
+      -1.71
+     ],
+     [
+      2.25,
+      2.5,
+      -1.9
+     ],
+     [
+      2.5,
+      2.75,
+      -2.09
+     ],
+     [
+      2.75,
+      3.0,
+      -2.28
+     ]
+    ],
+    "bottom": -2.4,
+    "on_wall": [
+     "S"
+    ],
+    "box": [
+     -2.07,
+     -5.0,
+     0.0,
+     0.07,
+     -3.93,
+     0.9
+    ],
+    "built": {
+     "id": "mu.stairs",
+     "steps": 12,
+     "bottom": -2.4,
+     "newels": 4,
+     "rail": [
+      "N",
+      "E",
+      "W"
+     ],
+     "box": [
+      -2.07,
+      -5.0,
+      0.0,
+      0.07,
+      -3.93,
+      0.9
+     ]
+    }
+   }
+  },
+  {
+   "id": "mu.balcony",
+   "kind": "door",
+   "side": "E",
+   "tile": [
+    23,
+    5
+   ],
+   "at": 0.5,
+   "a": 0.05,
+   "b": 0.95,
+   "z0": 0.0,
+   "z1": 2.15,
+   "style": "panel",
+   "portal": "mu.balcony",
+   "prop": null,
+   "outside": null,
+   "foot": [
+    11.0,
+    0.5
+   ]
+  },
+  {
+   "id": "mu.draped_window_0",
+   "kind": "window",
+   "side": "N",
+   "tile": [
+    6,
+    0
+   ],
+   "at": -5.5,
+   "a": -5.95,
+   "b": -5.05,
+   "z0": 0.75,
+   "z1": 2.3,
+   "style": "sash",
+   "portal": null,
+   "prop": "mu.draped_window_0",
+   "outside": "snow",
+   "foot": [
+    -5.5,
+    5.0
+   ]
+  },
+  {
+   "id": "mu.draped_window_1",
+   "kind": "window",
+   "side": "N",
+   "tile": [
+    16,
+    0
+   ],
+   "at": 4.5,
+   "a": 4.05,
+   "b": 4.95,
+   "z0": 0.75,
+   "z1": 2.3,
+   "style": "sash",
+   "portal": null,
+   "prop": "mu.draped_window_1",
+   "outside": "sky",
+   "foot": [
+    4.5,
+    5.0
+   ]
+  }
+ ],
+ "sceneFlags": {
+  "dark": false
+ },
+ "spawns": [
+  {
+   "name": "Spawn_manor_upper_stairs",
+   "local": [
+    0.5,
+    -4.1,
+    0.0
+   ],
+   "facing": "n",
+   "label": "At the top of the stairs",
+   "district": "Vane Manor, upstairs",
+   "tile": [
+    12,
+    10
+   ],
+   "moved": {
+    "fromM": [
+     0.5,
+     -4.5
+    ],
+    "sideRunBeforeM": 0.5,
+    "sideRunM": 0.9
+   }
+  }
+ ],
+ "portals": [
+  {
+   "name": "Portal_mu.stairs",
+   "id": "mu.stairs",
+   "local": [
+    0.5,
+    -5.0,
+    0.0
+   ],
+   "to": "manor_hall",
+   "toSpawn": "stairs",
+   "kind": "stairs",
+   "tile": [
+    12,
+    11
+   ],
+   "placed": "marker_foot",
+   "opening": "mu.stairs",
+   "noise": "door",
+   "oneWay": false,
+   "elevationDelta": -3
+  },
+  {
+   "name": "Portal_mu.balcony",
+   "id": "mu.balcony",
+   "local": [
+    11.0,
+    0.5,
+    0.0
+   ],
+   "to": "overworld",
+   "toSpawn": "balcony_drop",
+   "kind": "drop",
+   "tile": [
+    23,
+    5
+   ],
+   "placed": "door_foot",
+   "opening": "mu.balcony",
+   "noise": "oneWayDrop",
+   "oneWay": true,
+   "elevationDelta": -3
+  }
+ ],
+ "lights": [
+  {
+   "name": "manor_upper_Light_mu_lt_lamp",
+   "id": "mu.lt_lamp",
+   "kind": "lamp",
+   "type": "POINT",
+   "location": [
+    -7.45,
+    4.77,
+    0.977
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 10.3497,
+   "gltfIntensity": 0.8236,
+   "role": "lamp",
+   "group": "candle",
+   "lightName": "mu.lt_lamp",
+   "anchor": {
+    "piece": "mu.nightstand_0",
+    "name": "flame"
+   },
+   "at": [
+    -7.45,
+    4.7704,
+    0.9652
+   ]
+  },
+  {
+   "name": "manor_upper_Light_mu_lt_lamp_e",
+   "id": "mu.lt_lamp_e",
+   "kind": "lamp",
+   "type": "POINT",
+   "location": [
+    -2.45,
+    4.77,
+    0.977
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 10.3497,
+   "gltfIntensity": 0.8236,
+   "role": "lamp",
+   "group": "candle",
+   "lightName": "mu.lt_lamp_e",
+   "anchor": {
+    "piece": "mu.nightstand_1",
+    "name": "flame"
+   },
+   "at": [
+    -2.45,
+    4.7704,
+    0.9652
+   ]
+  },
+  {
+   "name": "manor_upper_Light_mu_lt_landing",
+   "id": "mu.lt_landing",
+   "kind": "lamp",
+   "type": "POINT",
+   "location": [
+    2.5,
+    -4.788,
+    1.038
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 10.3497,
+   "gltfIntensity": 0.8236,
+   "role": "lamp",
+   "group": "candle",
+   "lightName": "mu.lt_landing",
+   "anchor": {
+    "piece": "mu.lamp_table_0",
+    "name": "flame"
+   },
+   "at": [
+    2.5,
+    -4.788,
+    1.026
+   ]
+  },
+  {
+   "name": "manor_upper_Light_mu_lt_moon",
+   "id": "mu.lt_moon",
+   "kind": "moon",
+   "type": "SPOT",
+   "location": [
+    4.763,
+    6.193,
+    2.161
+   ],
+   "color": [
+    0.21223075687885284,
+    0.3915724754333496,
+    1.0
+   ],
+   "energyW": 153.6622,
+   "gltfIntensity": 12.22805,
+   "role": "moon",
+   "group": "moon",
+   "lightName": "mu.lt_moon",
+   "window": "mu.draped_window_1"
+  },
+  {
+   "name": "manor_upper_Light_mu_lt_nook",
+   "id": "mu.lt_nook",
+   "kind": "lamp",
+   "type": "POINT",
+   "location": [
+    5.5,
+    2.5,
+    1.038
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 10.3497,
+   "gltfIntensity": 0.8236,
+   "role": "lamp",
+   "group": "candle",
+   "lightName": "mu.lt_nook",
+   "anchor": {
+    "piece": "mu.lamp_table_1",
+    "name": "flame"
+   },
+   "at": [
+    5.5,
+    2.5,
+    1.026
+   ]
+  }
+ ],
+ "lightsDropped": [
+  {
+   "id": "mu.lt_window_w",
+   "reason": "a day and dusk light: the walk is night"
+  },
+  {
+   "id": "mu.lt_window_e",
+   "reason": "a day and dusk light: the walk is night"
+  }
+ ],
+ "bakeGroups": [
+  {
+   "group": "candle",
+   "lights": [
+    "mu.lt_lamp",
+    "mu.lt_lamp_e",
+    "mu.lt_landing",
+    "mu.lt_nook"
+   ],
+   "vertices": 450558,
+   "seconds": null
+  },
+  {
+   "group": "moon",
+   "lights": [
+    "mu.lt_moon",
+    "world"
+   ],
+   "vertices": 450558,
+   "seconds": null
+  },
+  {
+   "group": "fill",
+   "lights": [
+    "fill panel"
+   ],
+   "vertices": 450558,
+   "seconds": null
+  }
+ ],
+ "glows": [],
+ "exposure": {
+  "E": 1.7158631015925931,
+  "E_pool": 1.7158631015925931,
+  "E_cap": 14.869760710927705,
+  "pool_p90": 0.045627518247288855,
+  "hot_p99": 0.5158231017861199,
+  "hot_p99_display": 0.7742846737349436,
+  "far_p2": 0.0004036329529769038,
+  "far_p10": 0.0005172458385021713,
+  "ink_D": 0.01101676564186678,
+  "far_p2_over_ink": 0.06286590031178795,
+  "far_p10_over_ink": 0.08056112634050798,
+  "far_p10_display": 0.0011382097496216504,
+  "ink_display": 0.07902901960784313,
+  "pool_p90_each": [
+   0.045014,
+   0.045628,
+   0.041957,
+   0.028553
+  ],
+  "k": 0.27235922247501476,
+  "wdi_exposure": 6.300000000000001,
+  "ink_target_luma": 22.65,
+  "below_ink_vertices": 382780,
+  "total_vertices": 450558,
+  "below_ink_share": 0.8496,
+  "lilac_fixed_vertices": 0,
+  "purple_guard_vertices": 0,
+  "step_ratio": 2.5,
+  "step_raised_vertices": 5515,
+  "hot_eased_vertices": 10315,
+  "share_at_floor": {
+   "manor_upper_Door_mu_balcony": 1.0,
+   "manor_upper_StairRail_mu_stairs": 1.0,
+   "manor_upper_mu_study_wall_Skirting": 1.0,
+   "manor_upper_mu_study_wall_PictureRail": 1.0,
+   "manor_upper_Door_mu_study_door": 1.0,
+   "manor_upper_mu_linen_press": 1.0,
+   "manor_upper_mu_attic_hatch": 1.0,
+   "manor_upper_mu_decor_settle": 1.0,
+   "manor_upper_mu_rug_landing": 0.99,
+   "manor_upper_Outside_Ground": 0.976,
+   "manor_upper_mu_rug_beds": 0.971,
+   "manor_upper_Swag_mu_draped_window_0": 0.956
+  },
+  "corners": {
+   "SE": {
+    "vertices": 1119,
+    "raw_median_ink": 0.29,
+    "raw_p5_ink": 0.06,
+    "lifted_median_ink": 1.24,
+    "lifted_p5_ink": 1.18,
+    "display_median": 0.101
+   },
+   "NW": {
+    "vertices": 400,
+    "raw_median_ink": 0.29,
+    "raw_p5_ink": 0.17,
+    "lifted_median_ink": 1.84,
+    "lifted_p5_ink": 1.17,
+    "display_median": 0.146
+   }
+  },
+  "bakeSeconds": 0.0,
+  "samples": 0,
+  "light": "manor",
+  "weights": {
+   "candle": 1.0,
+   "moon": 3.0,
+   "fill": 0.5
+  },
+  "lightNumbers": {
+   "candle_wall": 43.8,
+   "far_wall": 26.1,
+   "far_wall_is": "Wall_E",
+   "far_over_candle": 0.596,
+   "moon_patch": 40.4,
+   "floor_round": 37.2,
+   "moon_over_floor": 1.086,
+   "dim_floor": 36.3
+  }
+ },
+ "counts": {
+  "triangles": 697820,
+  "vertices": 451643
+ },
+ "perObject": {
+  "manor_upper_Floor": [
+   174400,
+   88641
+  ],
+  "manor_upper_Ceiling": [
+   44000,
+   22321
+  ],
+  "manor_upper_Wall_S": [
+   29040,
+   14994
+  ],
+  "manor_upper_Wall_E": [
+   12772,
+   7035
+  ],
+  "manor_upper_Wall_N": [
+   28768,
+   15435
+  ],
+  "manor_upper_Wall_W": [
+   13200,
+   6834
+  ],
+  "manor_upper_Skirting": [
+   11032,
+   6306
+  ],
+  "manor_upper_PictureRail": [
+   7680,
+   4480
+  ],
+  "manor_upper_Cornice": [
+   13936,
+   7600
+  ],
+  "manor_upper_Door_mu_balcony": [
+   3596,
+   1848
+  ],
+  "manor_upper_DoorKnob_mu_balcony": [
+   472,
+   250
+  ],
+  "manor_upper_Window_mu_draped_window_0": [
+   1836,
+   1059
+  ],
+  "manor_upper_WindowGlass_mu_draped_window_0": [
+   8,
+   16
+  ],
+  "manor_upper_SillSnow_mu_draped_window_0": [
+   192,
+   384
+  ],
+  "manor_upper_WindowArchitrave_mu_draped_window_0": [
+   664,
+   325
+  ],
+  "manor_upper_Curtains_mu_draped_window_0": [
+   6720,
+   3528
+  ],
+  "manor_upper_CurtainRod_mu_draped_window_0": [
+   852,
+   436
+  ],
+  "manor_upper_Swag_mu_draped_window_0": [
+   720,
+   407
+  ],
+  "manor_upper_Window_mu_draped_window_1": [
+   1836,
+   1059
+  ],
+  "manor_upper_WindowGlass_mu_draped_window_1": [
+   8,
+   16
+  ],
+  "manor_upper_SillSnow_mu_draped_window_1": [
+   192,
+   384
+  ],
+  "manor_upper_WindowArchitrave_mu_draped_window_1": [
+   664,
+   325
+  ],
+  "manor_upper_Curtains_mu_draped_window_1": [
+   6720,
+   3528
+  ],
+  "manor_upper_CurtainRod_mu_draped_window_1": [
+   852,
+   436
+  ],
+  "manor_upper_Swag_mu_draped_window_1": [
+   720,
+   407
+  ],
+  "manor_upper_Stairs_mu_stairs": [
+   8504,
+   4199
+  ],
+  "manor_upper_StairRail_mu_stairs": [
+   2848,
+   1486
+  ],
+  "manor_upper_Outside_Ground": [
+   10440,
+   5368
+  ],
+  "manor_upper_Outside_Fence": [
+   2184,
+   1456
+  ],
+  "manor_upper_Outside_Houses": [
+   7382,
+   15053
+  ],
+  "manor_upper_Outside_LitWindow": [
+   2,
+   4
+  ],
+  "manor_upper_Outside_Pines": [
+   11248,
+   24620
+  ],
+  "manor_upper_Outside_Sky": [
+   1872,
+   981
+  ],
+  "manor_upper_Outside_Moon": [
+   22,
+   24
+  ],
+  "manor_upper_mu_study_wall": [
+   15136,
+   8194
+  ],
+  "manor_upper_mu_study_wall_Skirting": [
+   1960,
+   1124
+  ],
+  "manor_upper_mu_study_wall_PictureRail": [
+   1450,
+   847
+  ],
+  "manor_upper_mu_study_wall_Cornice": [
+   2730,
+   1490
+  ],
+  "manor_upper_Door_mu_study_door": [
+   3348,
+   1720
+  ],
+  "manor_upper_DoorKnob_mu_study_door": [
+   472,
+   250
+  ],
+  "manor_upper_mu_bed": [
+   21944,
+   17953
+  ],
+  "manor_upper_mu_bed_coverlet": [
+   4620,
+   2466
+  ],
+  "manor_upper_mu_bed_pillows": [
+   15316,
+   7662
+  ],
+  "manor_upper_mu_bed_e": [
+   21944,
+   17953
+  ],
+  "manor_upper_mu_bed_e_coverlet": [
+   4620,
+   2466
+  ],
+  "manor_upper_mu_bed_e_pillows": [
+   15316,
+   7662
+  ],
+  "manor_upper_mu_nightstand_0": [
+   5974,
+   4367
+  ],
+  "manor_upper_mu_nightstand_0_flame": [
+   18,
+   11
+  ],
+  "manor_upper_mu_writing_desk": [
+   1764,
+   1048
+  ],
+  "manor_upper_mu_nightstand_1": [
+   5974,
+   4367
+  ],
+  "manor_upper_mu_nightstand_1_flame": [
+   18,
+   11
+  ],
+  "manor_upper_mu_dressing_table": [
+   21524,
+   16621
+  ],
+  "manor_upper_mu_dressing_table_cloth": [
+   7806,
+   4116
+  ],
+  "manor_upper_mu_vane_portrait": [
+   18289,
+   10050
+  ],
+  "manor_upper_mu_washstand": [
+   14992,
+   10703
+  ],
+  "manor_upper_mu_bookcase": [
+   17384,
+   10534
+  ],
+  "manor_upper_mu_bookcase_b": [
+   22630,
+   13885
+  ],
+  "manor_upper_mu_linen_press": [
+   23361,
+   18752
+  ],
+  "manor_upper_mu_linen_press_linen": [
+   3462,
+   1885
+  ],
+  "manor_upper_mu_blanket_chest_0": [
+   5499,
+   12113
+  ],
+  "manor_upper_mu_blanket_chest_1": [
+   5499,
+   12113
+  ],
+  "manor_upper_mu_lamp_table_1": [
+   7883,
+   5953
+  ],
+  "manor_upper_mu_lamp_table_1_flame": [
+   18,
+   11
+  ],
+  "manor_upper_mu_armchair": [
+   2121,
+   1611
+  ],
+  "manor_upper_mu_lamp_table_0": [
+   7883,
+   5953
+  ],
+  "manor_upper_mu_lamp_table_0_flame": [
+   18,
+   11
+  ],
+  "manor_upper_mu_attic_hatch": [
+   320,
+   162
+  ],
+  "manor_upper_mu_rug_beds": [
+   3936,
+   2149
+  ],
+  "manor_upper_mu_rug_landing": [
+   5312,
+   2853
+  ],
+  "manor_upper_mu_decor_settle": [
+   1897,
+   1332
+  ]
+ },
+ "materials": [
+  {
+   "name": "manor_upper_M_floor",
+   "kind": "surface",
+   "image": "manor_upper_T_floor",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.8,
+    0.92,
+    0.72
+   ],
+   "albedo": [
+    0.0847,
+    0.0683,
+    0.0364
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_wall",
+   "kind": "surface",
+   "image": "manor_upper_T_plaster",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.1902,
+    0.213,
+    0.1458
+   ],
+   "albedo": [
+    0.1559,
+    0.1746,
+    0.1195
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_ceiling",
+   "kind": "surface",
+   "image": "manor_upper_T_plaster",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.8201,
+    0.7692,
+    0.6579
+   ],
+   "albedo": [
+    0.6724,
+    0.6308,
+    0.5395
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_paint",
+   "kind": "surface",
+   "image": "manor_upper_T_plaster",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.7609,
+    0.6809,
+    0.5096
+   ],
+   "albedo": [
+    0.624,
+    0.5583,
+    0.4179
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_wood",
+   "kind": "surface",
+   "image": "manor_upper_T_wood",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.0567,
+    0.0272,
+    0.0129
+   ],
+   "albedo": [
+    0.0482,
+    0.0232,
+    0.011
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_linen",
+   "kind": "cloth",
+   "image": "manor_upper_T_linen",
+   "imageSize": [
+    512,
+    513
+   ],
+   "factor": [
+    0.6944,
+    0.6346,
+    0.5112
+   ],
+   "albedo": [
+    0.5972,
+    0.5457,
+    0.4397
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_curtain",
+   "kind": "cloth",
+   "image": "manor_upper_T_wool",
+   "imageSize": [
+    256,
+    261
+   ],
+   "factor": [
+    0.0602,
+    0.0766,
+    0.0565
+   ],
+   "albedo": [
+    0.0482,
+    0.0612,
+    0.0452
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_coverlet",
+   "kind": "cloth",
+   "image": "manor_upper_T_coverlet",
+   "imageSize": [
+    338,
+    512
+   ],
+   "factor": [
+    1.0,
+    0.97,
+    0.9
+   ],
+   "albedo": [
+    0.0614,
+    0.0597,
+    0.0614
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_black_cloth",
+   "kind": "cloth",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.052,
+    0.05,
+    0.05
+   ],
+   "albedo": [
+    0.052,
+    0.05,
+    0.05
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_brass",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.2623,
+    0.1441,
+    0.0319
+   ],
+   "albedo": [
+    0.2623,
+    0.1441,
+    0.0319
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_iron",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.035,
+    0.034,
+    0.033
+   ],
+   "albedo": [
+    0.035,
+    0.034,
+    0.033
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_stone",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.2051,
+    0.1946,
+    0.1683
+   ],
+   "albedo": [
+    0.2051,
+    0.1946,
+    0.1683
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_snow",
+   "kind": "surface",
+   "image": "manor_upper_T_snow",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.8148,
+    0.855,
+    0.9131
+   ],
+   "albedo": [
+    0.7334,
+    0.7695,
+    0.8218
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_outside_wall",
+   "kind": "surface",
+   "image": "manor_upper_T_wood",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.1022,
+    0.0762,
+    0.0578
+   ],
+   "albedo": [
+    0.0685,
+    0.0513,
+    0.0395
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_glass",
+   "kind": "glass",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.0031746031746031746,
+    0.0041269841269841265,
+    0.006349206349206349
+   ]
+  },
+  {
+   "name": "manor_upper_M_flame",
+   "kind": "emit",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.9523809523809523,
+    0.5396825396825397,
+    0.20634920634920634
+   ]
+  },
+  {
+   "name": "manor_upper_M_lit_window",
+   "kind": "emit",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.23809523809523808,
+    0.11428571428571427,
+    0.03809523809523809
+   ]
+  },
+  {
+   "name": "manor_upper_M_sky",
+   "kind": "sky",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": null,
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_fisher_cottage_Material_0",
+   "kind": "surface",
+   "image": "manor_upper_T_fisher_cottage_Material_0",
+   "imageSize": [
+    256,
+    256
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1468,
+    0.1221,
+    0.1023
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_Frosted_Hearth_Cabin_Material_0",
+   "kind": "surface",
+   "image": "manor_upper_T_Frosted_Hearth_Cabin_Material_0",
+   "imageSize": [
+    256,
+    256
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0683,
+    0.0663,
+    0.0618
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_mother_moll_hut_Material_0",
+   "kind": "surface",
+   "image": "manor_upper_T_mother_moll_hut_Material_0",
+   "imageSize": [
+    256,
+    256
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1652,
+    0.1339,
+    0.1101
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_pine_tall_Material_0",
+   "kind": "surface",
+   "image": "manor_upper_T_pine_tall_Material_0",
+   "imageSize": [
+    256,
+    256
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1608,
+    0.1634,
+    0.1505
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_pine_short_Material_0",
+   "kind": "surface",
+   "image": "manor_upper_T_pine_short_Material_0",
+   "imageSize": [
+    256,
+    256
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.2326,
+    0.2367,
+    0.2299
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_moon",
+   "kind": "emit",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.4126984126984127,
+    0.44444444444444436,
+    0.49206349206349204
+   ]
+  },
+  {
+   "name": "manor_upper_M_GothicBed_01",
+   "kind": "surface",
+   "image": "manor_upper_T_GothicBed_01",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.2249,
+    0.155,
+    0.1091
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_ClassicNightstand_01",
+   "kind": "surface",
+   "image": "manor_upper_T_ClassicNightstand_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0503,
+    0.0287,
+    0.014
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_wooden_candlestick",
+   "kind": "surface",
+   "image": "manor_upper_T_wooden_candlestick",
+   "imageSize": [
+    256,
+    256
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1412,
+    0.085,
+    0.0484
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_wooden_table_02",
+   "kind": "surface",
+   "image": "manor_upper_T_wooden_table_02",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.129,
+    0.0681,
+    0.0328
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_ClassicConsole_01",
+   "kind": "surface",
+   "image": "manor_upper_T_ClassicConsole_01",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.042,
+    0.0275,
+    0.0174
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_ornate_mirror_01",
+   "kind": "surface",
+   "image": "manor_upper_T_ornate_mirror_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.427,
+    0.3808,
+    0.3368
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_fancy_picture_frame_02",
+   "kind": "surface",
+   "image": "manor_upper_T_fancy_picture_frame_02",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1582,
+    0.095,
+    0.0378
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_fancy_picture_frame_02_canvas",
+   "kind": "surface",
+   "image": "manor_upper_T_fancy_picture_frame_02_canvas",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.314,
+    0.2792,
+    0.2427
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_marble",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.5776,
+    0.5395,
+    0.4678
+   ],
+   "albedo": [
+    0.5776,
+    0.5395,
+    0.4678
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_GothicCommode_01",
+   "kind": "surface",
+   "image": "manor_upper_T_GothicCommode_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0758,
+    0.0353,
+    0.0163
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_brass_pot_02",
+   "kind": "surface",
+   "image": "manor_upper_T_brass_pot_02",
+   "imageSize": [
+    256,
+    256
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.3989,
+    0.2269,
+    0.0988
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_jug_01",
+   "kind": "surface",
+   "image": "manor_upper_T_jug_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.797,
+    0.7928,
+    0.6933
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_wooden_bookshelf_worn",
+   "kind": "surface",
+   "image": "manor_upper_T_wooden_bookshelf_worn",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.236,
+    0.1703,
+    0.1217
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_marble_bust_01",
+   "kind": "surface",
+   "image": "manor_upper_T_marble_bust_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.3951,
+    0.353,
+    0.2882
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_GothicCabinet_01",
+   "kind": "surface",
+   "image": "manor_upper_T_GothicCabinet_01",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.057,
+    0.0331,
+    0.0173
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_kit_chest_Material_0",
+   "kind": "surface",
+   "image": "manor_upper_T_kit_chest_Material_0",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0951,
+    0.0631,
+    0.0538
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_side_table_tall_01",
+   "kind": "surface",
+   "image": "manor_upper_T_side_table_tall_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0558,
+    0.0304,
+    0.0152
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_GreenChair_01",
+   "kind": "surface",
+   "image": "manor_upper_T_GreenChair_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0333,
+    0.0262,
+    0.0177
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_rug",
+   "kind": "surface",
+   "image": "manor_upper_T_rug",
+   "imageSize": [
+    768,
+    531
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.2247,
+    0.116,
+    0.0594
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_rug_2",
+   "kind": "surface",
+   "image": "manor_upper_T_rug_2",
+   "imageSize": [
+    768,
+    480
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.222,
+    0.1103,
+    0.0552
+   ],
+   "exported": null
+  },
+  {
+   "name": "manor_upper_M_painted_wooden_bench",
+   "kind": "surface",
+   "image": "manor_upper_T_painted_wooden_bench",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0526,
+    0.0286,
+    0.016
+   ],
+   "exported": null
+  }
+ ],
+ "pieces": [
+  {
+   "id": "mu.study_wall",
+   "slug": "wall",
+   "size": [
+    6.0,
+    5.0,
+    3.0
+   ],
+   "box": [
+    -11.0,
+    -5.0,
+    0.0,
+    -5.0,
+    0.0,
+    3.0
+   ],
+   "centre": [
+    -8.0,
+    -2.5
+   ],
+   "face": null,
+   "place": [],
+   "spec": {
+    "model": "wall",
+    "outline": [
+     [
+      -11.0,
+      0.0
+     ],
+     [
+      -5.0,
+      0.0
+     ],
+     [
+      -5.0,
+      -3.0
+     ],
+     [
+      -6.0,
+      -3.0
+     ],
+     [
+      -6.0,
+      -5.0
+     ],
+     [
+      -11.0,
+      -5.0
+     ]
+    ]
+   },
+   "decor": true
+  },
+  {
+   "id": "mu.study_door",
+   "slug": "door",
+   "size": [
+    0.978,
+    0.364,
+    2.195
+   ],
+   "box": [
+    -5.985,
+    -3.064,
+    0.0,
+    -5.007,
+    -2.7,
+    2.195
+   ],
+   "centre": [
+    -5.496,
+    -2.882
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -5.5,
+    -3.0
+   ],
+   "spec": {
+    "model": "door",
+    "in": "mu.study_wall",
+    "width": 0.78,
+    "height": 2.1,
+    "knob": "E"
+   },
+   "tile": [
+    6,
+    8
+   ],
+   "tileCentre": [
+    -5.5,
+    -2.5
+   ],
+   "fromTileM": 0.382,
+   "fromTileXY": [
+    0.004,
+    -0.382
+   ],
+   "refXY": [
+    -5.5,
+    -2.5
+   ],
+   "fromRefM": 0.382,
+   "made": {
+    "wall": "mu.study_wall",
+    "face": "S",
+    "at": 0.5,
+    "width": 0.78,
+    "height": 2.1,
+    "knob": "E",
+    "foot": [
+     -5.5,
+     -3.0
+    ]
+   }
+  },
+  {
+   "id": "mu.bed",
+   "slug": "GothicBed_01",
+   "size": [
+    1.419,
+    1.938,
+    1.677
+   ],
+   "box": [
+    -9.21,
+    3.042,
+    0.0,
+    -7.79,
+    4.98,
+    1.677
+   ],
+   "centre": [
+    -8.5,
+    4.011
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -8.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "GothicBed_01",
+    "scale": 0.95,
+    "bed": true,
+    "lod": 0.7
+   },
+   "tile": [
+    3,
+    1
+   ],
+   "tileCentre": [
+    -8.5,
+    4.5
+   ],
+   "fromTileM": 0.489,
+   "fromTileXY": [
+    0.0,
+    -0.489
+   ],
+   "refXY": [
+    -8.5,
+    4.5
+   ],
+   "fromRefM": 0.489
+  },
+  {
+   "id": "mu.bed_e",
+   "slug": "GothicBed_01",
+   "size": [
+    1.419,
+    1.938,
+    1.677
+   ],
+   "box": [
+    -4.21,
+    3.042,
+    0.0,
+    -2.79,
+    4.98,
+    1.677
+   ],
+   "centre": [
+    -3.5,
+    4.011
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -3.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "GothicBed_01",
+    "scale": 0.95,
+    "bed": true,
+    "lod": 0.7
+   },
+   "refXY": [
+    -3.5,
+    3.5
+   ],
+   "fromRefM": 0.511,
+   "decor": true,
+   "covers": [
+    "mu.under_bed_e"
+   ]
+  },
+  {
+   "id": "mu.nightstand_0",
+   "slug": "ClassicNightstand_01",
+   "size": [
+    0.564,
+    0.422,
+    0.95
+   ],
+   "box": [
+    -7.732,
+    4.558,
+    0.0,
+    -7.168,
+    4.98,
+    0.95
+   ],
+   "centre": [
+    -7.45,
+    4.769
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -7.45
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "ClassicNightstand_01",
+    "scale": 1.0,
+    "lod": 0.22,
+    "extras": [
+     "flame"
+    ]
+   },
+   "tile": [
+    4,
+    1
+   ],
+   "tileCentre": [
+    -7.5,
+    4.5
+   ],
+   "fromTileM": 0.274,
+   "fromTileXY": [
+    0.05,
+    0.269
+   ],
+   "refXY": [
+    -7.5,
+    4.5
+   ],
+   "fromRefM": 0.274
+  },
+  {
+   "id": "mu.writing_desk",
+   "slug": "wooden_table_02",
+   "size": [
+    1.134,
+    0.706,
+    0.799
+   ],
+   "box": [
+    -6.167,
+    4.274,
+    0.0,
+    -5.033,
+    4.98,
+    0.799
+   ],
+   "centre": [
+    -5.6,
+    4.627
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -5.6
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_table_02",
+    "scale": 1.0,
+    "lod": 0.7
+   },
+   "tile": [
+    8,
+    0
+   ],
+   "tileCentre": [
+    -3.5,
+    5.5
+   ],
+   "fromTileM": 2.274,
+   "fromTileXY": [
+    -2.1,
+    -0.873
+   ],
+   "refXY": [
+    -3.5,
+    5.5
+   ],
+   "fromRefM": 2.274,
+   "moved": "2.1 m west of its tile (8,0): that tile is the head of the east bed (mu.bed_e); the desk stands under the west window instead, between her nightstand and his bed"
+  },
+  {
+   "id": "mu.nightstand_1",
+   "slug": "ClassicNightstand_01",
+   "size": [
+    0.564,
+    0.422,
+    0.95
+   ],
+   "box": [
+    -2.732,
+    4.558,
+    0.0,
+    -2.168,
+    4.98,
+    0.95
+   ],
+   "centre": [
+    -2.45,
+    4.769
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -2.45
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "ClassicNightstand_01",
+    "scale": 1.0,
+    "lod": 0.22,
+    "extras": [
+     "flame"
+    ]
+   },
+   "tile": [
+    9,
+    1
+   ],
+   "tileCentre": [
+    -2.5,
+    4.5
+   ],
+   "fromTileM": 0.274,
+   "fromTileXY": [
+    0.05,
+    0.269
+   ],
+   "refXY": [
+    -2.5,
+    4.5
+   ],
+   "fromRefM": 0.274
+  },
+  {
+   "id": "mu.dressing_table",
+   "slug": "ClassicConsole_01",
+   "size": [
+    1.234,
+    0.471,
+    1.503
+   ],
+   "box": [
+    -10.98,
+    4.509,
+    0.0,
+    -9.746,
+    4.98,
+    1.503
+   ],
+   "centre": [
+    -10.363,
+    4.744
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    "W"
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "ClassicConsole_01",
+    "scale": 0.8,
+    "extras": [],
+    "lod": 0.7
+   },
+   "tile": [
+    1,
+    1
+   ],
+   "tileCentre": [
+    -10.5,
+    4.5
+   ],
+   "fromTileM": 0.28,
+   "fromTileXY": [
+    0.137,
+    0.244
+   ],
+   "refXY": [
+    -10.5,
+    4.5
+   ],
+   "fromRefM": 0.28
+  },
+  {
+   "id": "mu.vane_portrait",
+   "slug": "fancy_picture_frame_02",
+   "size": [
+    0.661,
+    0.089,
+    0.771
+   ],
+   "box": [
+    -0.83,
+    4.891,
+    1.45,
+    -0.17,
+    4.98,
+    2.221
+   ],
+   "centre": [
+    -0.5,
+    4.935
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -0.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "fancy_picture_frame_02",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "tile": [
+    11,
+    0
+   ],
+   "tileCentre": [
+    -0.5,
+    5.5
+   ],
+   "fromTileM": 0.565,
+   "fromTileXY": [
+    0.0,
+    -0.565
+   ],
+   "refXY": [
+    -0.5,
+    5.5
+   ],
+   "fromRefM": 0.565,
+   "rise": 1.45
+  },
+  {
+   "id": "mu.washstand",
+   "slug": "GothicCommode_01",
+   "size": [
+    0.925,
+    0.447,
+    1.242
+   ],
+   "box": [
+    1.037,
+    4.533,
+    0.0,
+    1.963,
+    4.98,
+    1.242
+   ],
+   "centre": [
+    1.5,
+    4.756
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    1.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "GothicCommode_01",
+    "scale": 0.75,
+    "extras": [
+     "marble"
+    ]
+   },
+   "tile": [
+    13,
+    1
+   ],
+   "tileCentre": [
+    1.5,
+    4.5
+   ],
+   "fromTileM": 0.256,
+   "fromTileXY": [
+    0.0,
+    0.256
+   ],
+   "refXY": [
+    1.5,
+    4.5
+   ],
+   "fromRefM": 0.256
+  },
+  {
+   "id": "mu.bookcase",
+   "slug": "wooden_bookshelf_worn",
+   "size": [
+    0.962,
+    0.407,
+    1.444
+   ],
+   "box": [
+    5.519,
+    4.573,
+    0.0,
+    6.481,
+    4.98,
+    1.444
+   ],
+   "centre": [
+    6.0,
+    4.777
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    6.0
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_bookshelf_worn",
+    "scale": 0.7,
+    "lod": 0.5
+   },
+   "tile": [
+    17,
+    1
+   ],
+   "tileCentre": [
+    5.5,
+    4.5
+   ],
+   "fromTileM": 0.571,
+   "fromTileXY": [
+    0.5,
+    0.277
+   ],
+   "refXY": [
+    5.5,
+    4.5
+   ],
+   "fromRefM": 0.571,
+   "moved": "0.5 m east along the north wall (D4): at its tile's centre (5.5) it stood in the moon window's curtain (to x 5.47)"
+  },
+  {
+   "id": "mu.bookcase_b",
+   "slug": "wooden_bookshelf_worn",
+   "size": [
+    0.962,
+    0.407,
+    1.96
+   ],
+   "box": [
+    6.519,
+    4.573,
+    0.0,
+    7.481,
+    4.98,
+    1.96
+   ],
+   "centre": [
+    7.0,
+    4.777
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    7.0
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_bookshelf_worn",
+    "scale": 0.7,
+    "lod": 0.5
+   },
+   "tile": [
+    18,
+    1
+   ],
+   "tileCentre": [
+    6.5,
+    4.5
+   ],
+   "fromTileM": 0.571,
+   "fromTileXY": [
+    0.5,
+    0.277
+   ],
+   "refXY": [
+    6.5,
+    4.5
+   ],
+   "fromRefM": 0.571,
+   "moved": "0.5 m east along the north wall (D4), with the first bookcase"
+  },
+  {
+   "id": "mu.linen_press",
+   "slug": "GothicCabinet_01",
+   "size": [
+    1.532,
+    0.903,
+    2.1
+   ],
+   "box": [
+    9.448,
+    4.077,
+    0.0,
+    10.98,
+    4.98,
+    2.1
+   ],
+   "centre": [
+    10.214,
+    4.528
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    "E"
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "GothicCabinet_01",
+    "tall": 2.1,
+    "doors": {
+     "GothicCabinet_01_door1": -118.0,
+     "GothicCabinet_01_door2": 0.0,
+     "GothicCabinet_01_door3": 0.0,
+     "GothicCabinet_01_door4": 0.0
+    },
+    "extras": [],
+    "sheets": [
+     0.1,
+     0.66,
+     -0.38,
+     0.02,
+     2.05
+    ],
+    "lod": 0.6
+   },
+   "tile": [
+    22,
+    1
+   ],
+   "tileCentre": [
+    10.5,
+    4.5
+   ],
+   "fromTileM": 0.287,
+   "fromTileXY": [
+    -0.286,
+    0.028
+   ],
+   "refXY": [
+    10.5,
+    4.5
+   ],
+   "fromRefM": 0.287
+  },
+  {
+   "id": "mu.blanket_chest_0",
+   "slug": "kit_chest",
+   "size": [
+    0.912,
+    0.557,
+    0.617
+   ],
+   "box": [
+    -8.956,
+    2.415,
+    0.0,
+    -8.044,
+    2.972,
+    0.617
+   ],
+   "centre": [
+    -8.5,
+    2.694
+   ],
+   "face": "S",
+   "place": [
+    "beside",
+    "mu.bed",
+    "S",
+    -8.5
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "kit_chest",
+    "size": 0.9,
+    "lod": 0.5
+   },
+   "tile": [
+    3,
+    3
+   ],
+   "tileCentre": [
+    -8.5,
+    2.5
+   ],
+   "fromTileM": 0.194,
+   "fromTileXY": [
+    0.0,
+    0.194
+   ],
+   "refXY": [
+    -8.5,
+    2.5
+   ],
+   "fromRefM": 0.194
+  },
+  {
+   "id": "mu.blanket_chest_1",
+   "slug": "kit_chest",
+   "size": [
+    0.912,
+    0.557,
+    0.617
+   ],
+   "box": [
+    -3.956,
+    2.415,
+    0.0,
+    -3.044,
+    2.972,
+    0.617
+   ],
+   "centre": [
+    -3.5,
+    2.694
+   ],
+   "face": "S",
+   "place": [
+    "beside",
+    "mu.bed_e",
+    "S",
+    -3.5
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "kit_chest",
+    "size": 0.9,
+    "lod": 0.5
+   },
+   "tile": [
+    8,
+    3
+   ],
+   "tileCentre": [
+    -3.5,
+    2.5
+   ],
+   "fromTileM": 0.194,
+   "fromTileXY": [
+    0.0,
+    0.194
+   ],
+   "refXY": [
+    -3.5,
+    2.5
+   ],
+   "fromRefM": 0.194
+  },
+  {
+   "id": "mu.lamp_table_1",
+   "slug": "side_table_tall_01",
+   "size": [
+    0.384,
+    0.384,
+    1.011
+   ],
+   "box": [
+    5.308,
+    2.308,
+    0.0,
+    5.692,
+    2.692,
+    1.011
+   ],
+   "centre": [
+    5.5,
+    2.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    5.5,
+    2.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "side_table_tall_01",
+    "scale": 1.0,
+    "centre": true,
+    "extras": [
+     "flame"
+    ],
+    "lod": 0.5
+   },
+   "tile": [
+    17,
+    3
+   ],
+   "tileCentre": [
+    5.5,
+    2.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    5.5,
+    2.5
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "mu.armchair",
+   "slug": "GreenChair_01",
+   "size": [
+    0.672,
+    0.664,
+    1.058
+   ],
+   "box": [
+    6.164,
+    2.168,
+    0.0,
+    6.836,
+    2.832,
+    1.058
+   ],
+   "centre": [
+    6.5,
+    2.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    6.5,
+    2.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "GreenChair_01",
+    "scale": 1.0,
+    "lod": 0.4
+   },
+   "tile": [
+    18,
+    3
+   ],
+   "tileCentre": [
+    6.5,
+    2.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    6.5,
+    2.5
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "mu.lamp_table_0",
+   "slug": "side_table_tall_01",
+   "size": [
+    0.384,
+    0.384,
+    1.011
+   ],
+   "box": [
+    2.308,
+    -4.98,
+    0.0,
+    2.692,
+    -4.596,
+    1.011
+   ],
+   "centre": [
+    2.5,
+    -4.788
+   ],
+   "face": "N",
+   "place": [
+    "wall",
+    "S",
+    2.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "side_table_tall_01",
+    "scale": 1.0,
+    "centre": true,
+    "extras": [
+     "flame"
+    ],
+    "lod": 0.5
+   },
+   "tile": [
+    14,
+    10
+   ],
+   "tileCentre": [
+    2.5,
+    -4.5
+   ],
+   "fromTileM": 0.288,
+   "fromTileXY": [
+    0.0,
+    -0.288
+   ],
+   "refXY": [
+    2.5,
+    -4.5
+   ],
+   "fromRefM": 0.288
+  },
+  {
+   "id": "mu.attic_hatch",
+   "slug": "box",
+   "size": [
+    0.8,
+    0.8,
+    0.05
+   ],
+   "box": [
+    8.1,
+    3.9,
+    2.95,
+    8.9,
+    4.7,
+    3.0
+   ],
+   "centre": [
+    8.5,
+    4.3
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    8.5,
+    4.3
+   ],
+   "spec": {
+    "model": "box",
+    "finish": "wood",
+    "size": [
+     0.8,
+     0.8,
+     0.05
+    ],
+    "label": "Attic hatch: a boarded trap in the ceiling"
+   },
+   "tile": [
+    20,
+    1
+   ],
+   "tileCentre": [
+    8.5,
+    4.5
+   ],
+   "fromTileM": 0.2,
+   "fromTileXY": [
+    0.0,
+    -0.2
+   ],
+   "refXY": [
+    8.5,
+    4.5
+   ],
+   "fromRefM": 0.2,
+   "rise": 2.95
+  },
+  {
+   "id": "mu.rug_beds",
+   "slug": "rug",
+   "size": [
+    2.6,
+    1.8,
+    0.006
+   ],
+   "box": [
+    -7.3,
+    0.5,
+    0.0,
+    -4.7,
+    2.3,
+    0.006
+   ],
+   "centre": [
+    -6.0,
+    1.4
+   ],
+   "face": null,
+   "place": [
+    "at",
+    -6.0,
+    1.4
+   ],
+   "spec": {
+    "model": "rug",
+    "size": [
+     2.6,
+     1.8
+    ]
+   },
+   "decor": true
+  },
+  {
+   "id": "mu.rug_landing",
+   "slug": "rug",
+   "size": [
+    3.2,
+    2.0,
+    0.006
+   ],
+   "box": [
+    3.4,
+    -3.2,
+    0.0,
+    6.6,
+    -1.2,
+    0.006
+   ],
+   "centre": [
+    5.0,
+    -2.2
+   ],
+   "face": null,
+   "place": [
+    "at",
+    5.0,
+    -2.2
+   ],
+   "spec": {
+    "model": "rug",
+    "size": [
+     3.2,
+     2.0
+    ]
+   },
+   "decor": true
+  },
+  {
+   "id": "mu.decor.settle",
+   "slug": "painted_wooden_bench",
+   "size": [
+    1.167,
+    0.498,
+    0.892
+   ],
+   "box": [
+    6.416,
+    -4.98,
+    0.0,
+    7.584,
+    -4.482,
+    0.892
+   ],
+   "centre": [
+    7.0,
+    -4.731
+   ],
+   "face": "N",
+   "place": [
+    "wall",
+    "S",
+    7.0
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "painted_wooden_bench",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "decor": true
+  }
+ ],
+ "greyBoxes": [
+  {
+   "id": "mu.attic_hatch",
+   "label": "Attic hatch: a boarded trap in the ceiling",
+   "size": [
+    0.8,
+    0.8,
+    0.05
+   ],
+   "box": [
+    8.1,
+    3.9,
+    2.95,
+    8.9,
+    4.7,
+    3.0
+   ]
+  }
+ ],
+ "coverage": {
+  "mu.study_door": {
+   "by": "piece",
+   "id": "mu.study_door"
+  },
+  "mu.bed": {
+   "by": "piece",
+   "id": "mu.bed"
+  },
+  "mu.nightstand_0": {
+   "by": "piece",
+   "id": "mu.nightstand_0"
+  },
+  "mu.writing_desk": {
+   "by": "piece",
+   "id": "mu.writing_desk"
+  },
+  "mu.nightstand_1": {
+   "by": "piece",
+   "id": "mu.nightstand_1"
+  },
+  "mu.dressing_table": {
+   "by": "piece",
+   "id": "mu.dressing_table"
+  },
+  "mu.vane_portrait": {
+   "by": "piece",
+   "id": "mu.vane_portrait"
+  },
+  "mu.washstand": {
+   "by": "piece",
+   "id": "mu.washstand"
+  },
+  "mu.bookcase": {
+   "by": "piece",
+   "id": "mu.bookcase"
+  },
+  "mu.bookcase_b": {
+   "by": "piece",
+   "id": "mu.bookcase_b"
+  },
+  "mu.linen_press": {
+   "by": "piece",
+   "id": "mu.linen_press"
+  },
+  "mu.blanket_chest_0": {
+   "by": "piece",
+   "id": "mu.blanket_chest_0"
+  },
+  "mu.blanket_chest_1": {
+   "by": "piece",
+   "id": "mu.blanket_chest_1"
+  },
+  "mu.lamp_table_1": {
+   "by": "piece",
+   "id": "mu.lamp_table_1"
+  },
+  "mu.armchair": {
+   "by": "piece",
+   "id": "mu.armchair"
+  },
+  "mu.lamp_table_0": {
+   "by": "piece",
+   "id": "mu.lamp_table_0"
+  },
+  "mu.attic_hatch": {
+   "by": "piece",
+   "id": "mu.attic_hatch"
+  },
+  "mu.draped_window_0": {
+   "by": "opening",
+   "id": "mu.draped_window_0"
+  },
+  "mu.draped_window_1": {
+   "by": "opening",
+   "id": "mu.draped_window_1"
+  },
+  "mu.under_bed_e": {
+   "by": "covers",
+   "id": "mu.bed_e"
+  },
+  "mu.under_bed_w": {
+   "by": "underBed",
+   "id": "mu.bed"
+  }
+ },
+ "skip": {},
+ "noColor0": [
+  "lit_window",
+  "moon_disc",
+  "mu.draped_window_0:glass",
+  "mu.draped_window_1:glass",
+  "mu.lamp_table_0:flame",
+  "mu.lamp_table_1:flame",
+  "mu.nightstand_0:flame",
+  "mu.nightstand_1:flame",
+  "sky"
+ ],
+ "collision": {
+  "name": "HM_Collision_room_manor_upper",
+  "boxes": 330,
+  "triangles": 3960,
+  "boxesSha1": "7ffb14feaf3615bd91a8d9253ccc3ae613b870a9"
+ },
+ "walk": {
+  "r0.30": {
+   "spawnFree": true,
+   "reachableShare": 0.684,
+   "tilesReached": 171,
+   "tilesNotReached": [
+    [
+     3,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     21,
+     1
+    ],
+    [
+     10,
+     10
+    ],
+    [
+     11,
+     10
+    ]
+   ],
+   "portalNearestReachM": 0.31,
+   "portalFires": true,
+   "pieceNearestM": {
+    "mu.study_wall": 0.0,
+    "mu.study_door": 0.246,
+    "mu.bed": 0.264,
+    "mu.bed_e": 0.264,
+    "mu.nightstand_0": 0.298,
+    "mu.writing_desk": 0.306,
+    "mu.nightstand_1": 0.298,
+    "mu.dressing_table": 0.192,
+    "mu.vane_portrait": 0.301,
+    "mu.washstand": 0.306,
+    "mu.bookcase": 0.288,
+    "mu.bookcase_b": 0.307,
+    "mu.linen_press": 0.287,
+    "mu.blanket_chest_0": 0.257,
+    "mu.blanket_chest_1": 0.257,
+    "mu.lamp_table_1": 0.21,
+    "mu.armchair": 0.201,
+    "mu.lamp_table_0": 0.215,
+    "mu.attic_hatch": 0.0,
+    "mu.decor.settle": 0.306
+   },
+   "byPortal": [
+    0.31,
+    0.31
+   ]
+  },
+  "r0.35": {
+   "spawnFree": true,
+   "reachableShare": 0.666,
+   "tilesReached": 169,
+   "tilesNotReached": [
+    [
+     3,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     21,
+     1
+    ],
+    [
+     10,
+     10
+    ],
+    [
+     11,
+     10
+    ],
+    [
+     18,
+     10
+    ],
+    [
+     19,
+     10
+    ]
+   ],
+   "portalNearestReachM": 0.37,
+   "portalFires": true,
+   "pieceNearestM": {
+    "mu.study_wall": 0.0,
+    "mu.study_door": 0.286,
+    "mu.bed": 0.32,
+    "mu.bed_e": 0.32,
+    "mu.nightstand_0": 0.348,
+    "mu.writing_desk": 0.358,
+    "mu.nightstand_1": 0.348,
+    "mu.dressing_table": 0.257,
+    "mu.vane_portrait": 0.354,
+    "mu.washstand": 0.357,
+    "mu.bookcase": 0.339,
+    "mu.bookcase_b": 0.36,
+    "mu.linen_press": 0.327,
+    "mu.blanket_chest_0": 0.297,
+    "mu.blanket_chest_1": 0.297,
+    "mu.lamp_table_1": 0.252,
+    "mu.armchair": 0.219,
+    "mu.lamp_table_0": 0.272,
+    "mu.attic_hatch": 0.0,
+    "mu.decor.settle": 0.358
+   },
+   "byPortal": [
+    0.37,
+    0.35
+   ]
+  },
+  "r0.40": {
+   "spawnFree": true,
+   "reachableShare": 0.648,
+   "tilesReached": 168,
+   "tilesNotReached": [
+    [
+     3,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     21,
+     1
+    ],
+    [
+     10,
+     10
+    ],
+    [
+     11,
+     10
+    ],
+    [
+     18,
+     10
+    ],
+    [
+     19,
+     10
+    ]
+   ],
+   "portalNearestReachM": 0.41,
+   "portalFires": true,
+   "pieceNearestM": {
+    "mu.study_wall": 0.0,
+    "mu.study_door": 0.346,
+    "mu.bed": 0.362,
+    "mu.bed_e": 0.362,
+    "mu.nightstand_0": 0.396,
+    "mu.writing_desk": 0.406,
+    "mu.nightstand_1": 0.396,
+    "mu.dressing_table": 0.327,
+    "mu.vane_portrait": 0.401,
+    "mu.washstand": 0.406,
+    "mu.bookcase": 0.389,
+    "mu.bookcase_b": 0.409,
+    "mu.linen_press": 0.387,
+    "mu.blanket_chest_0": 0.331,
+    "mu.blanket_chest_1": 0.331,
+    "mu.lamp_table_1": 0.308,
+    "mu.armchair": 0.24,
+    "mu.lamp_table_0": 0.314,
+    "mu.attic_hatch": 0.0,
+    "mu.decor.settle": 0.406
+   },
+   "byPortal": [
+    0.41,
+    0.41
+   ]
+  }
+ },
+ "checks": {
+  "intersections": [
+   {
+    "a": "mu.study_wall",
+    "b": "mu.study_door",
+    "overlapM": [
+     0.978,
+     0.364,
+     2.195
+    ]
+   }
+  ],
+  "floating": [
+   {
+    "id": "mu.vane_portrait",
+    "bottomZ": 1.45
+   },
+   {
+    "id": "mu.attic_hatch",
+    "bottomZ": 2.95
+   }
+  ],
+  "backed": {
+   "mu.study_wall": {
+    "S": 0.0,
+    "W": 0.0
+   },
+   "mu.study_door": {},
+   "mu.bed": {
+    "N": 0.02
+   },
+   "mu.bed_e": {
+    "N": 0.02
+   },
+   "mu.nightstand_0": {
+    "N": 0.02
+   },
+   "mu.writing_desk": {
+    "N": 0.02
+   },
+   "mu.nightstand_1": {
+    "N": 0.02
+   },
+   "mu.dressing_table": {
+    "N": 0.02,
+    "W": 0.02
+   },
+   "mu.vane_portrait": {
+    "N": 0.02
+   },
+   "mu.washstand": {
+    "N": 0.02
+   },
+   "mu.bookcase": {
+    "N": 0.02
+   },
+   "mu.bookcase_b": {
+    "N": 0.02
+   },
+   "mu.linen_press": {
+    "N": 0.02,
+    "E": 0.02
+   },
+   "mu.blanket_chest_0": {},
+   "mu.blanket_chest_1": {},
+   "mu.lamp_table_1": {},
+   "mu.armchair": {},
+   "mu.lamp_table_0": {
+    "S": 0.02
+   },
+   "mu.attic_hatch": {},
+   "mu.decor.settle": {
+    "S": 0.02
+   }
+  }
+ },
+ "notes": [],
+ "polyHaven": {
+  "models": [
+   "ClassicConsole_01",
+   "ClassicNightstand_01",
+   "GothicBed_01",
+   "GothicCabinet_01",
+   "GothicCommode_01",
+   "GreenChair_01",
+   "brass_pot_02",
+   "fancy_picture_frame_02",
+   "jug_01",
+   "marble_bust_01",
+   "ornate_mirror_01",
+   "painted_wooden_bench",
+   "side_table_tall_01",
+   "wooden_bookshelf_worn",
+   "wooden_candlestick",
+   "wooden_table_02"
+  ],
+  "textures": [
+   "beige_wall_001",
+   "dark_wood",
+   "dirty_carpet",
+   "floral_jacquard",
+   "old_wood_floor",
+   "poly_wool_herringbone",
+   "rough_linen",
+   "snow_02"
+  ]
+ },
+ "meshy": [
+  "kit_chest",
+  "kit_chest",
+  "Frosted_Hearth_Cabin",
+  "fisher_cottage",
+  "mother_moll_hut",
+  "pine_short",
+  "pine_tall"
+ ],
+ "needsOwner": [
+  {
+   "id": "mu.attic_hatch",
+   "what": "spot",
+   "piece": "mu.attic_hatch",
+   "fromM": 0.2,
+   "moved": null,
+   "show": false
+  },
+  {
+   "id": "mu.study_door",
+   "what": "task",
+   "piece": "mu.study_door",
+   "fromM": 0.382,
+   "moved": null,
+   "show": false
+  },
+  {
+   "id": "mu.under_bed_e",
+   "what": "spot",
+   "piece": "mu.bed_e",
+   "fromM": 0.511,
+   "moved": null,
+   "show": false
+  },
+  {
+   "id": "mu.under_bed_w",
+   "what": "spot",
+   "piece": "mu.bed",
+   "fromM": 0.511,
+   "moved": null,
+   "show": false
+  }
+ ],
+ "seconds": 139.9
+}

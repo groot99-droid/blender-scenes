@@ -1,0 +1,305 @@
+{
+  "game": "heartstream",
+  "location": "narrow-vessel",
+  "scene": "s3_vessel_open",
+  "materials": {
+    "tissue-pink": {
+      "color": [
+        0.85,
+        0.42,
+        0.42
+      ],
+      "roughness": 0.45
+    },
+    "crimson-deep": {
+      "color": [
+        0.478,
+        0.063,
+        0.125
+      ],
+      "roughness": 0.45
+    },
+    "blood-water": {
+      "color": [
+        0.702,
+        0.125,
+        0.18
+      ],
+      "roughness": 0.1,
+      "emission": 0.8
+    },
+    "membrane-red": {
+      "color": [
+        0.702,
+        0.125,
+        0.18
+      ],
+      "roughness": 0.3,
+      "emission": 0.9
+    },
+    "red-glow": {
+      "color": [
+        0.878,
+        0.376,
+        0.227
+      ],
+      "roughness": 0.4,
+      "emission": 1.5
+    }
+  },
+  "pieces": [
+    {
+      "id": "ledge",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        1.0,
+        40,
+        0.4
+      ],
+      "location": [
+        -1.0,
+        0,
+        0.2
+      ],
+      "material": "tissue-pink"
+    },
+    {
+      "id": "stream-bed",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        2.0,
+        40,
+        0.1
+      ],
+      "location": [
+        0.5,
+        0,
+        -0.1
+      ],
+      "material": "crimson-deep"
+    },
+    {
+      "id": "stream",
+      "shape": "box",
+      "role": "water",
+      "size_m": [
+        2.0,
+        40,
+        0.1
+      ],
+      "location": [
+        0.5,
+        0,
+        0.05
+      ],
+      "material": "blood-water",
+      "collide": false
+    },
+    {
+      "id": "wall-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        40,
+        3.2
+      ],
+      "location": [
+        -1.65,
+        0,
+        1.6
+      ],
+      "material": "membrane-red"
+    },
+    {
+      "id": "wall-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        40,
+        3.2
+      ],
+      "location": [
+        1.65,
+        0,
+        1.6
+      ],
+      "material": "membrane-red"
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        3.6,
+        40,
+        0.3
+      ],
+      "location": [
+        0,
+        0,
+        3.35
+      ],
+      "material": "membrane-red"
+    },
+    {
+      "id": "vault-west",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.8,
+        40,
+        0.8
+      ],
+      "location": [
+        -1.3,
+        0,
+        2.9
+      ],
+      "material": "membrane-red",
+      "rotation_deg": [
+        0,
+        45,
+        0
+      ]
+    },
+    {
+      "id": "vault-east",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.8,
+        40,
+        0.8
+      ],
+      "location": [
+        1.3,
+        0,
+        2.9
+      ],
+      "material": "membrane-red",
+      "rotation_deg": [
+        0,
+        45,
+        0
+      ]
+    },
+    {
+      "id": "vein-1",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.05,
+        40,
+        0.05
+      ],
+      "location": [
+        -1.49,
+        0,
+        1.8
+      ],
+      "material": "red-glow",
+      "collide": false
+    },
+    {
+      "id": "vein-2",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.05,
+        40,
+        0.05
+      ],
+      "location": [
+        1.49,
+        0,
+        2.2
+      ],
+      "material": "red-glow",
+      "collide": false
+    },
+    {
+      "id": "glow-ahead",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        3,
+        0.1,
+        3
+      ],
+      "location": [
+        0,
+        19.95,
+        1.5
+      ],
+      "material": "red-glow",
+      "collide": false
+    },
+    {
+      "id": "behind",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        3,
+        0.2,
+        3.2
+      ],
+      "location": [
+        0,
+        -20.1,
+        1.6
+      ],
+      "material": "membrane-red"
+    }
+  ],
+  "light_colors": {
+    "glow-ahead": [
+      1.0,
+      0.35,
+      0.25
+    ],
+    "stream": [
+      0.878,
+      0.376,
+      0.227
+    ],
+    "blue-wall": [
+      0.5,
+      0.7,
+      0.88
+    ]
+  },
+  "player_start": {
+    "location": [
+      0.5,
+      -16,
+      0.1
+    ],
+    "facing_deg": 0
+  },
+  "interactions": [
+    {
+      "prop": "gift-hook",
+      "verb": "Open the hand"
+    },
+    {
+      "prop": "gift-awl",
+      "verb": "Open the hand"
+    },
+    {
+      "prop": "gift-comb",
+      "verb": "Open the hand"
+    },
+    {
+      "prop": "gift-scraper",
+      "verb": "Open the hand"
+    },
+    {
+      "prop": "gift-flute",
+      "verb": "Open the hand"
+    }
+  ]
+}
