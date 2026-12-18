@@ -1,0 +1,329 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "caves",
+ "scene": "under_adit",
+ "tag": "under_adit",
+ "tier": 3,
+ "built": "/workspace/job/out/wdi/under_adit/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 01:37:51",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 16.3,
+  "measure_after": 0.1,
+  "pack": 0.1,
+  "save": 0.5,
+  "total": 17.1
+ },
+ "tris_before": {
+  "objects": 30,
+  "tris": 164091,
+  "tris_with_instances": 164091
+ },
+ "script": "/workspace/job/refine/wdi/caves/refine_caves.py",
+ "refine": {
+  "changed": [
+   {
+    "replaced": [
+     "HM_Collision_under_adit"
+    ],
+    "why": "the walk collision mesh (no material); kept, hidden"
+   },
+   {
+    "what": "shell smoothed (Laplacian, 8 iterations): the stripes were the marching-cubes grid; 68% of the sampled shell vertices sat on its 0.125 m levels"
+   },
+   {
+    "what": "builder materials relit (unlit export tree -> Principled, same image and factor)",
+    "materials": 18
+   },
+   {
+    "what": "cave materials: palette albedo (_tint) on the scans' relief, wet gloss from _wet; iron and water fixed",
+    "tinted": 14,
+    "iron": 1,
+    "water": 0,
+    "ph_rock": 8,
+    "wall": "seaside_rock",
+    "floor": "rocks_ground_02"
+   },
+   {
+    "replaced": [
+     "um_adit_form_rock_limestone",
+     "um_adit_form_speleothem_flowstone"
+    ],
+    "why": "smooth builder cones and pillars -> rippled stalactites, rimmed stalagmites, columns (rebuilt in place); the rest of each object kept in an RF copy"
+   },
+   {
+    "what": "formations: 6 speleothems rebuilt (1 columns), 0 drops; the rest of 2 formation objects kept as built",
+    "objects": 3
+   },
+   {
+    "what": "hewn oak sets in the mine drifts: 10",
+    "objects": 1
+   },
+   {
+    "what": "dead grass and bracken at the wall foot in the mouth: 8 tufts",
+    "objects": 4
+   },
+   {
+    "what": "Lamp_0: an oil lamp on an iron crook (Spawn_undermere_adit)",
+    "objects": 2
+   },
+   {
+    "what": "Lamp_1: an oil lamp on an iron crook (Spawn_undermere_mouth_adit)",
+    "objects": 2
+   },
+   {
+    "what": "Lamp_2: an oil lamp on an iron crook (Spawn_undermere_seam_adit_domes_a_1)",
+    "objects": 2
+   },
+   {
+    "what": "Lamp_3: an oil lamp on an iron crook (Spawn_undermere_seam_levels_adit_b_1)",
+    "objects": 2
+   },
+   {
+    "what": "the builder's light points as film lights: the gate lamp and 1 fill points (at most 10 W, a twentieth of a lamp)"
+   },
+   {
+    "what": "true rock displacement: 10 shell chunks near the cameras subdivided (simple, render level 1)"
+   },
+   {
+    "what": "the night through the mouth: a cool moon spot from outside and a torn mist in the mouth",
+    "objects": 1
+   },
+   {
+    "what": "a thin damp haze through the section (depth)",
+    "objects": 1
+   }
+  ],
+  "kept": [
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     126.6,
+     4.5,
+     5.503
+    ],
+    "target": [
+     130.839,
+     11.284,
+     5.153
+    ],
+    "lens": 20.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     140.649,
+     14.212,
+     5.235
+    ],
+    "target": [
+     150.0,
+     17.5,
+     4.546
+    ],
+    "lens": 16.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     147.605,
+     16.612,
+     4.976
+    ],
+    "target": [
+     143.805,
+     16.612,
+     4.624
+    ],
+    "lens": 35.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     126.6,
+     4.5,
+     5.503
+    ],
+    "target": [
+     130.839,
+     11.284,
+     5.503
+    ],
+    "lens": 22.0
+   }
+  ],
+  "lights": [
+   {
+    "name": "RF_Underadit_L_Moon_mouth",
+    "watts": 2600.0,
+    "note": "the night through the mouth"
+   },
+   {
+    "name": "RF_Underadit_L_Lamp_Lamp_0",
+    "watts": 260.0,
+    "at": [
+     144.013,
+     16.492,
+     4.832
+    ]
+   },
+   {
+    "name": "RF_Underadit_L_Lamp_Lamp_1",
+    "watts": 260.0,
+    "at": [
+     129.14,
+     8.226,
+     4.947
+    ]
+   },
+   {
+    "name": "RF_Underadit_L_Lamp_Lamp_2",
+    "watts": 260.0,
+    "at": [
+     164.798,
+     25.885,
+     7.043
+    ]
+   },
+   {
+    "name": "RF_Underadit_L_Lamp_Lamp_3",
+    "watts": 260.0,
+    "at": [
+     155.491,
+     20.525,
+     5.451
+    ]
+   },
+   {
+    "name": "RF_Underadit_L_Lamp_gate",
+    "watts": 90.0,
+    "at": [
+     125.25,
+     4.5,
+     6.15
+    ]
+   },
+   {
+    "name": "RF_Underadit_L_Fill_0",
+    "watts": 1.5,
+    "at": [
+     155.653,
+     26.225,
+     7.3
+    ]
+   }
+  ],
+  "notes": [
+   "step failed: rubble: TypeError: float() argument must be a string or a real number, not 'list'",
+   "step failed: straws: TypeError: float() argument must be a string or a real number, not 'list'",
+   "roots: no roof 2.4 to 7 m over the floor within 14 m of the mouth",
+   "step failed: leftovers: TypeError: float() argument must be a string or a real number, not 'list'",
+   "camera Entrance: no view open for 7 m; the most open is 4.9 m",
+   "camera Wide: no view open for 10 m; the most open is 5.7 m",
+   "camera Group: no view open for 5 m; the most open is 4.4 m",
+   "triangles in the project's meshes before: 148020",
+   "the section's walk GLB is the builder's own (light baked for the viewer); this file is for stills and film, lit by real lamps on the builder's lit-copy materials",
+   "steps that failed and were left out: rubble, straws, leftovers"
+  ]
+ },
+ "added_objects": 29,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 43,
+  "tris": 203960,
+  "tris_with_instances": 207912
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 54909889,
+ "polyhaven": [
+  {
+   "id": "rocks_ground_02",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rocks_ground_02",
+   "in_catalogue": false,
+   "files": [
+    "rocks_ground_02_ao_2k.jpg",
+    "rocks_ground_02_arm_2k.jpg",
+    "rocks_ground_02_diff_2k.jpg",
+    "rocks_ground_02_disp_2k.jpg",
+    "rocks_ground_02_nor_gl_2k.jpg",
+    "rocks_ground_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "seaside_rock",
+   "type": "texture",
+   "title": "Seaside Rock",
+   "authors": "Dimitrios Savva",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/seaside_rock",
+   "in_catalogue": true,
+   "files": [
+    "seaside_rock_ao_2k.jpg",
+    "seaside_rock_arm_2k.jpg",
+    "seaside_rock_diff_2k.jpg",
+    "seaside_rock_disp_2k.jpg",
+    "seaside_rock_nor_gl_2k.jpg",
+    "seaside_rock_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 48 objects, 164091 triangles, 0 cameras",
+  "0s shell steps: 68% of the vertices of 6 chunks lie on a 0.125 m level in z (about 4 % would by chance)",
+  "2s step ok: smooth shell",
+  "3s section adit (limestone): 18 shell chunks, 26 solid objects, 4 spawns, 3 portals, 3 traverse zones, 1 mouths",
+  "3s step ok: relight",
+  "3s ph_texture seaside_rock: ao, arm, diff, disp, nor_gl, rough",
+  "3s ph_texture rocks_ground_02: ao, arm, diff, disp, nor_gl, rough",
+  "9s step ok: cave materials",
+  "9s formation object um_adit_form_rock_limestone: 14 pieces",
+  "9s um_adit_form_rock_limestone: 24 vertices of flat pools turned to still water",
+  "9s formation object um_adit_form_speleothem_flowstone: 14 pieces",
+  "10s um_adit_form_speleothem_flowstone: 188 vertices of flat pools turned to still water",
+  "10s step ok: formations",
+  "10s note: step failed: rubble: TypeError: float() argument must be a string or a real number, not 'list'",
+  "10s Traceback (most recent call last):\n  File \"/workspace/job/refine/wdi/wdi_common.py\", line 111, in step\n    out = fn(*a, **kw)\n  File \"/workspace/job/refine/wdi/caves/refine_caves.py\", line 935, in rubble\n    for c, width, _geo in C.samples(1.3):\n                          ~~~~~~~~~^^^^^\n  File \"/workspace/job/refine/wdi/caves/refine_caves.py\", line 211, in samples\n    out.append((a + (b - a) * (i + 0.5) / n, float(p.get(\"width\", 2.0)), p.get(\"geology\") or self.geo))\n                                             ~~~~~^^^^^^^^^^^^^^^^^^^^^\nTypeError: float() argument must be a string or a real number, not 'list'\n",
+  "10s note: step failed: straws: TypeError: float() argument must be a string or a real number, not 'list'",
+  "10s Traceback (most recent call last):\n  File \"/workspace/job/refine/wdi/wdi_common.py\", line 111, in step\n    out = fn(*a, **kw)\n  File \"/workspace/job/refine/wdi/caves/refine_caves.py\", line 1011, in straws\n    for c, _w, geo in C.samples(1.6):\n                      ~~~~~~~~~^^^^^\n  File \"/workspace/job/refine/wdi/caves/refine_caves.py\", line 211, in samples\n    out.append((a + (b - a) * (i + 0.5) / n, float(p.get(\"width\", 2.0)), p.get(\"geology\") or self.geo))\n                                             ~~~~~^^^^^^^^^^^^^^^^^^^^^\nTypeError: float() argument must be a string or a real number, not 'list'\n",
+  "10s step ok: drift timber",
+  "10s note: roots: no roof 2.4 to 7 m over the floor within 14 m of the mouth",
+  "10s step ok: roots",
+  "10s step ok: mouth life",
+  "10s note: step failed: leftovers: TypeError: float() argument must be a string or a real number, not 'list'",
+  "10s Traceback (most recent call last):\n  File \"/workspace/job/refine/wdi/wdi_common.py\", line 111, in step\n    out = fn(*a, **kw)\n  File \"/workspace/job/refine/wdi/caves/refine_caves.py\", line 1245, in leftovers\n    spots = C.wall_spots(rs, 0.6, 12, near=near[0], within=near[1])\n  File \"/workspace/job/refine/wdi/caves/refine_caves.py\", line 154, in wall_spots\n    samples = self.samples(2.0)\n  File \"/workspace/job/refine/wdi/caves/refine_caves.py\", line 211, in samples\n    out.append((a + (b - a) * (i + 0.5) / n, float(p.get(\"width\", 2.0)), p.get(\"geology\") or self.geo))\n                                             ~~~~~^^^^^^^^^^^^^^^^^^^^^\nTypeError: float() argument must be a string or a real number, not 'list'\n",
+  "11s step ok: lamps",
+  "11s step ok: project lights",
+  "13s note: camera Entrance: no view open for 7 m; the most open is 4.9 m",
+  "13s note: camera Wide: no view open for 10 m; the most open is 5.7 m",
+  "13s note: camera Group: no view open for 5 m; the most open is 4.4 m",
+  "13s step ok: cameras",
+  "16s step ok: displacement",
+  "16s step ok: moon mouth",
+  "16s step ok: haze",
+  "17s saved refined.blend: 164091 -> 203960 triangles, 29 objects added"
+ ]
+}

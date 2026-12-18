@@ -1,0 +1,150 @@
+{
+ "scene": "wing_entertainment",
+ "family": "mall",
+ "title": "The entertainment wing",
+ "fixes": [],
+ "added": [],
+ "props": [
+  {
+   "id": "poster",
+   "type": "poster",
+   "status": "placed",
+   "objects": [
+    "RF_wing_entertainment_Story_poster"
+   ],
+   "mode": "wall",
+   "at": [
+    15.491,
+    6.878,
+    1.453
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 8,
+   "what": "a hoarding poster",
+   "seconds": 1.4
+  },
+  {
+   "id": "clip",
+   "type": "clipboard",
+   "status": "placed",
+   "objects": [
+    "RF_wing_entertainment_Story_clip"
+   ],
+   "mode": "floor",
+   "at": [
+    -11.204,
+    -6.244,
+    0.003
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "a works clipboard on the scaffold boards",
+   "seconds": 0.3
+  },
+  {
+   "id": "cone",
+   "type": "cone",
+   "status": "placed",
+   "objects": [
+    "RF_wing_entertainment_Story_cone"
+   ],
+   "mode": "floor",
+   "at": [
+    -19.478,
+    2.798,
+    0.0
+   ],
+   "penetration_mm": 0.3,
+   "gap_mm": 0.0,
+   "tried": 1,
+   "what": "a cone under the scaffold",
+   "seconds": 0.3
+  }
+ ],
+ "devices": [
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Screen_west_0_Glass",
+   "made": 0,
+   "center": [
+    -19.97,
+    2.55,
+    1.4
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Screen_west_1_Glass",
+   "made": 0,
+   "center": [
+    -19.97,
+    -2.55,
+    1.4
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "concourse",
+   "focus": [
+    "col:Wing_Floor",
+    "~Wing_Floor"
+   ],
+   "resolved": "{'min': [-20.200000762939453, -7.199999809265137, -0.30000001192092896], 'max': [20.200000762939453, 7.199999809265137, 0.0], 'label': 'collider Wing_Floor'}"
+  },
+  {
+   "id": "scaffold",
+   "focus": [
+    "~Scaffold_.*_Deck",
+    "~Scaffold"
+   ],
+   "resolved": "['Scaffold_ent_NW_Boards', 'Scaffold_ent_NW_Tubes', 'Scaffold_ent_NW_Std_1_1', 'Scaffold_ent_NW_Std_2_1']"
+  },
+  {
+   "id": "sheeted",
+   "focus": [
+    "Sheeted_ClawMachine_1",
+    "~^Sheeted_ClawMachine_1($|[_.])",
+    "col:Sheeted_ClawMachine_1"
+   ],
+   "resolved": "{'min': [3.1999998092651367, 3.5999999046325684, 0.0], 'max': [4.800000190734863, 4.599999904632568, 1.899999976158142], 'label': 'collider Sheeted_ClawMachine_"
+  },
+  {
+   "id": "shutters",
+   "focus": [
+    "col:Shutter_N_1",
+    "~Shutter"
+   ],
+   "resolved": "{'min': [-18.399999618530273, 6.880000114440918, 0.0], 'max': [-13.600000381469727, 7.0, 3.200000047683716], 'label': 'collider Shutter_N_1'}"
+  },
+  {
+   "id": "poster",
+   "focus": [
+    "@prop:poster"
+   ],
+   "resolved": "['RF_wing_entertainment_Story_poster']"
+  },
+  {
+   "id": "extra",
+   "focus": [
+    "Sheeted_KiddieRide_Horse",
+    "~^Sheeted_KiddieRide_Horse($|[_.])",
+    "col:Sheeted_KiddieRide_Horse"
+   ],
+   "resolved": "['Sheeted_KiddieRide_Horse_-5', 'Sheeted_KiddieRide_Horse_-5_Base']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_leading",
+  "RF_Cam_Story_04_low",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_high"
+ ],
+ "seconds": 19.8
+}

@@ -1,0 +1,366 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "caves",
+ "scene": "under_reach",
+ "tag": "under_reach",
+ "tier": 3,
+ "built": "/workspace/job/out/wdi/under_reach/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 11:33:18",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.1,
+  "import_script": 0.0,
+  "refine": 18.9,
+  "measure_after": 0.1,
+  "pack": 0.0,
+  "save": 0.2,
+  "total": 19.3
+ },
+ "tris_before": {
+  "objects": 26,
+  "tris": 430481,
+  "tris_with_instances": 430481
+ },
+ "script": "/workspace/job/refine/wdi/caves/refine_caves.py",
+ "refine": {
+  "changed": [
+   {
+    "replaced": [
+     "HM_Collision_under_reach"
+    ],
+    "why": "the walk collision mesh (no material); kept, hidden"
+   },
+   {
+    "what": "shell smoothed (Laplacian, 8 iterations): the stripes were the marching-cubes grid; 65% of the sampled shell vertices sat on its 0.125 m levels"
+   },
+   {
+    "what": "builder materials relit (unlit export tree -> Principled, same image and factor)",
+    "materials": 10
+   },
+   {
+    "what": "cave materials: palette albedo (_tint) on the scans' relief, wet gloss from _wet; iron and water fixed",
+    "tinted": 9,
+    "iron": 0,
+    "water": 1,
+    "ph_rock": 6,
+    "wall": "seaside_rock",
+    "floor": "brown_mud_rocks_01"
+   },
+   {
+    "replaced": [
+     "um_reach_form_rock_lakeclay",
+     "um_reach_form_speleothem_flowstone"
+    ],
+    "why": "smooth builder cones and pillars -> rippled stalactites, rimmed stalagmites, columns (rebuilt in place); the rest of each object kept in an RF copy"
+   },
+   {
+    "what": "formations: 255 speleothems rebuilt (0 columns), 135 drops; the rest of 2 formation objects kept as built",
+    "objects": 5
+   },
+   {
+    "what": "rubble and scree at the wall foot: 325 stones, 15 fallen blocks (instanced)",
+    "objects": 14
+   },
+   {
+    "what": "Lamp_0: an oil lamp on an iron crook (Spawn_undermere_reach)",
+    "objects": 2
+   },
+   {
+    "what": "Lamp_1: an oil lamp on an iron crook (Spawn_undermere_seam_reach_bottom_a_1)",
+    "objects": 2
+   },
+   {
+    "what": "Lamp_2: an oil lamp on an iron crook (Spawn_undermere_seam_reach_spar_a_1)",
+    "objects": 2
+   },
+   {
+    "what": "Lamp_3: an oil lamp on an iron crook (Spawn_undermere_seam_river_reach_b_1)",
+    "objects": 2
+   },
+   {
+    "what": "the builder's light points as film lights: the gate lamp and 7 fill points (at most 10 W, a twentieth of a lamp)"
+   },
+   {
+    "what": "true rock displacement: 8 shell chunks near the cameras subdivided (simple, render level 1)"
+   },
+   {
+    "what": "story round: 0 lore props placed and contact-checked (<= 5 mm), 0 period devices, 4 story cameras",
+    "objects": 0
+   },
+   {
+    "what": "a thin damp haze through the section (depth)",
+    "objects": 1
+   }
+  ],
+  "kept": [
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     59.248,
+     -25.274,
+     -30.1
+    ],
+    "target": [
+     66.766,
+     -22.537,
+     -30.45
+    ],
+    "lens": 20.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     96.375,
+     -33.9,
+     -33.199
+    ],
+    "target": [
+     101.375,
+     -33.9,
+     -34.0
+    ],
+    "lens": 16.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     61.645,
+     -22.786,
+     -30.378
+    ],
+    "target": [
+     64.936,
+     -24.686,
+     -30.85
+    ],
+    "lens": 35.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     99.72,
+     -33.9,
+     -33.4
+    ],
+    "target": [
+     91.72,
+     -33.9,
+     -33.4
+    ],
+    "lens": 22.0
+   }
+  ],
+  "lights": [
+   {
+    "name": "RF_Underreach_L_Lamp_Lamp_0",
+    "watts": 260.0,
+    "at": [
+     64.816,
+     -24.478,
+     -30.642
+    ]
+   },
+   {
+    "name": "RF_Underreach_L_Lamp_Lamp_1",
+    "watts": 260.0,
+    "at": [
+     94.986,
+     -34.035,
+     -33.647
+    ]
+   },
+   {
+    "name": "RF_Underreach_L_Lamp_Lamp_2",
+    "watts": 260.0,
+    "at": [
+     75.831,
+     -21.703,
+     -31.329
+    ]
+   },
+   {
+    "name": "RF_Underreach_L_Lamp_Lamp_3",
+    "watts": 260.0,
+    "at": [
+     34.129,
+     -29.6,
+     -28.902
+    ]
+   },
+   {
+    "name": "RF_Underreach_L_Fill_0",
+    "watts": 0.76,
+    "at": [
+     34.959,
+     -25.42,
+     -25.648
+    ]
+   },
+   {
+    "name": "RF_Underreach_L_Fill_1",
+    "watts": 0.76,
+    "at": [
+     45.192,
+     -26.623,
+     -26.16
+    ]
+   },
+   {
+    "name": "RF_Underreach_L_Fill_2",
+    "watts": 0.76,
+    "at": [
+     55.398,
+     -25.959,
+     -26.67
+    ]
+   },
+   {
+    "name": "RF_Underreach_L_Fill_3",
+    "watts": 0.76,
+    "at": [
+     65.382,
+     -22.847,
+     -27.223
+    ]
+   },
+   {
+    "name": "RF_Underreach_L_Fill_4",
+    "watts": 0.76,
+    "at": [
+     75.449,
+     -20.092,
+     -27.772
+    ]
+   },
+   {
+    "name": "RF_Underreach_L_Fill_5",
+    "watts": 0.76,
+    "at": [
+     84.844,
+     -24.528,
+     -28.484
+    ]
+   },
+   {
+    "name": "RF_Underreach_L_Fill_6",
+    "watts": 0.76,
+    "at": [
+     94.041,
+     -29.278,
+     -29.757
+    ]
+   }
+  ],
+  "notes": [
+   "straws: no calcite roof between 2.7 and 11 m over a walking floor",
+   "leftovers: a natural section away from the gates and the mine: none (the story puts nobody here)",
+   "camera Wide: no view open for 10 m; the most open is 5.1 m",
+   "storycam: shot 1 (establishing, place) not placed: outside the set x31, a blank wall x1",
+   "storycam: shot 2 (entrance, arrival) not placed: closed frame x3, outside the set x3, a blank wall x2",
+   "story: not placed: slick (lost)",
+   "triangles in the project's meshes before: 418892",
+   "the section's walk GLB is the builder's own (light baked for the viewer); this file is for stills and film, lit by real lamps on the builder's lit-copy materials"
+  ]
+ },
+ "added_objects": 47,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Story_02_silhouette",
+   "RF_Cam_Story_03_leading",
+   "RF_Cam_Story_04_ots",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 43,
+  "tris": 662086,
+  "tris_with_instances": 781686
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 58205126,
+ "polyhaven": [
+  {
+   "id": "brown_mud_rocks_01",
+   "type": "texture",
+   "title": "Brown Mud Rocks 01",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/brown_mud_rocks_01",
+   "in_catalogue": true,
+   "files": [
+    "brown_mud_rocks_01_ao_2k.jpg",
+    "brown_mud_rocks_01_arm_2k.jpg",
+    "brown_mud_rocks_01_diff_2k.jpg",
+    "brown_mud_rocks_01_disp_2k.jpg",
+    "brown_mud_rocks_01_nor_gl_2k.jpg",
+    "brown_mud_rocks_01_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "seaside_rock",
+   "type": "texture",
+   "title": "Seaside Rock",
+   "authors": "Dimitrios Savva",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/seaside_rock",
+   "in_catalogue": true,
+   "files": [
+    "seaside_rock_ao_2k.jpg",
+    "seaside_rock_arm_2k.jpg",
+    "seaside_rock_diff_2k.jpg",
+    "seaside_rock_disp_2k.jpg",
+    "seaside_rock_nor_gl_2k.jpg",
+    "seaside_rock_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 46 objects, 430481 triangles, 0 cameras",
+  "0s shell steps: 65% of the vertices of 6 chunks lie on a 0.125 m level in z (about 4 % would by chance)",
+  "2s step ok: smooth shell",
+  "3s section reach (lakeclay): 22 shell chunks, 24 solid objects, 4 spawns, 3 portals, 2 traverse zones, 0 mouths",
+  "3s step ok: relight",
+  "4s ph_texture seaside_rock: ao, arm, diff, disp, nor_gl, rough",
+  "4s ph_texture brown_mud_rocks_01: ao, arm, diff, disp, nor_gl, rough",
+  "6s step ok: cave materials",
+  "6s formation object um_reach_form_rock_lakeclay: 207 pieces",
+  "6s um_reach_form_rock_lakeclay: 816 vertices of flat pools turned to still water",
+  "6s formation object um_reach_form_speleothem_flowstone: 274 pieces",
+  "8s um_reach_form_speleothem_flowstone: 188 vertices of flat pools turned to still water",
+  "9s step ok: formations",
+  "9s step ok: rubble",
+  "9s note: straws: no calcite roof between 2.7 and 11 m over a walking floor",
+  "9s step ok: straws",
+  "9s step ok: drift timber",
+  "9s note: leftovers: a natural section away from the gates and the mine: none (the story puts nobody here)",
+  "9s step ok: leftovers",
+  "9s step ok: lamps",
+  "9s step ok: project lights",
+  "11s note: camera Wide: no view open for 10 m; the most open is 5.1 m",
+  "11s step ok: cameras",
+  "16s step ok: displacement",
+  "16s interface: found 0 devices: ",
+  "19s storycam: plan: 2 shots (8 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_silhouette, RF_Cam_StoryW_02_leading, RF_Cam_StoryW_03_ots, RF_Cam_StoryW_04_low, RF_Cam_Wide)",
+  "19s storycam: set 129.7 x 36.4 x 35.9 m, exterior, floor -35.40; 0 doors, 4 entries, 0 lights, 4 lamps, 0 mirrors",
+  "19s storycam: placed 0 of 2 shots (863 rays)",
+  "19s note: story: not placed: slick (lost)",
+  "19s step ok: story",
+  "19s step ok: haze",
+  "19s saved refined.blend: 430481 -> 662086 triangles, 47 objects added"
+ ]
+}

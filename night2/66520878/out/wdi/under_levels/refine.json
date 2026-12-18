@@ -1,0 +1,308 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "caves",
+ "scene": "under_levels",
+ "tag": "under_levels",
+ "tier": 3,
+ "built": "/workspace/job/out/wdi/under_levels/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 01:39:37",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.2,
+  "import_script": 0.0,
+  "refine": 32.5,
+  "measure_after": 0.2,
+  "pack": 0.0,
+  "save": 0.8,
+  "total": 33.8
+ },
+ "tris_before": {
+  "objects": 53,
+  "tris": 476201,
+  "tris_with_instances": 476201
+ },
+ "script": "/workspace/job/refine/wdi/caves/refine_caves.py",
+ "refine": {
+  "changed": [
+   {
+    "replaced": [
+     "HM_Collision_under_levels"
+    ],
+    "why": "the walk collision mesh (no material); kept, hidden"
+   },
+   {
+    "what": "shell smoothed (Laplacian, 8 iterations): the stripes were the marching-cubes grid; 62% of the sampled shell vertices sat on its 0.125 m levels"
+   },
+   {
+    "what": "builder materials relit (unlit export tree -> Principled, same image and factor)",
+    "materials": 15
+   },
+   {
+    "what": "cave materials: palette albedo (_tint) on the scans' relief, wet gloss from _wet; iron and water fixed",
+    "tinted": 14,
+    "iron": 0,
+    "water": 1,
+    "ph_rock": 10,
+    "wall": "rock_boulder_cracked",
+    "floor": "rocks_ground_04"
+   },
+   {
+    "replaced": [
+     "um_levels_form_rock_granite",
+     "um_levels_form_speleothem_flowstone"
+    ],
+    "why": "smooth builder cones and pillars -> rippled stalactites, rimmed stalagmites, columns (rebuilt in place); the rest of each object kept in an RF copy"
+   },
+   {
+    "what": "formations: 15 speleothems rebuilt (0 columns), 0 drops; the rest of 2 formation objects kept as built",
+    "objects": 3
+   },
+   {
+    "what": "hewn oak sets in the mine drifts: 61",
+    "objects": 1
+   },
+   {
+    "what": "Lamp_0: an oil lamp on an iron crook (Spawn_undermere_levels)",
+    "objects": 2
+   },
+   {
+    "what": "Lamp_1: an oil lamp on an iron crook (Spawn_undermere_seam_levels_adit_a_1)",
+    "objects": 2
+   },
+   {
+    "what": "Lamp_2: an oil lamp on an iron crook (Spawn_undermere_seam_spar_levels_b_1)",
+    "objects": 2
+   },
+   {
+    "what": "Lamp_3: an oil lamp on an iron crook (Spawn_undermere_seam_white_levels_b_1)",
+    "objects": 2
+   },
+   {
+    "what": "the builder's light points as film lights: the gate lamp and 2 fill points (at most 10 W, a twentieth of a lamp)"
+   },
+   {
+    "what": "true rock displacement: 13 shell chunks near the cameras subdivided (simple, render level 1)"
+   },
+   {
+    "what": "a thin damp haze through the section (depth)",
+    "objects": 1
+   }
+  ],
+  "kept": [
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     99.85,
+     9.5,
+     -15.965
+    ],
+    "target": [
+     107.85,
+     9.5,
+     -16.315
+    ],
+    "lens": 20.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     142.01,
+     7.15,
+     -3.2
+    ],
+    "target": [
+     126.47,
+     1.57,
+     -16.001
+    ],
+    "lens": 16.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     125.265,
+     0.58,
+     -15.499
+    ],
+    "target": [
+     123.365,
+     3.871,
+     -15.962
+    ],
+    "lens": 35.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     110.8,
+     -18.48,
+     -36.6
+    ],
+    "target": [
+     110.8,
+     -10.48,
+     -36.6
+    ],
+    "lens": 22.0
+   }
+  ],
+  "lights": [
+   {
+    "name": "RF_Underlevels_L_Lamp_Lamp_0",
+    "watts": 260.0,
+    "at": [
+     123.245,
+     3.664,
+     -15.754
+    ]
+   },
+   {
+    "name": "RF_Underlevels_L_Lamp_Lamp_1",
+    "watts": 260.0,
+    "at": [
+     155.496,
+     8.213,
+     4.927
+    ]
+   },
+   {
+    "name": "RF_Underlevels_L_Lamp_Lamp_2",
+    "watts": 260.0,
+    "at": [
+     105.902,
+     14.103,
+     -28.454
+    ]
+   },
+   {
+    "name": "RF_Underlevels_L_Lamp_Lamp_3",
+    "watts": 260.0,
+    "at": [
+     105.482,
+     9.692,
+     -16.14
+    ]
+   },
+   {
+    "name": "RF_Underlevels_L_Fill_0",
+    "watts": 0.6,
+    "at": [
+     145.0,
+     21.2,
+     0.94
+    ]
+   },
+   {
+    "name": "RF_Underlevels_L_Fill_1",
+    "watts": 1.5,
+    "at": [
+     143.2,
+     19.0,
+     -4.1
+    ]
+   }
+  ],
+  "notes": [
+   "step failed: rubble: TypeError: float() argument must be a string or a real number, not 'list'",
+   "step failed: straws: TypeError: float() argument must be a string or a real number, not 'list'",
+   "step failed: leftovers: TypeError: float() argument must be a string or a real number, not 'list'",
+   "camera Entrance: no view open for 7 m; the most open is 5.9 m",
+   "camera Wide: no view open for 10 m; the most open is 6.1 m",
+   "triangles in the project's meshes before: 434450",
+   "the section's walk GLB is the builder's own (light baked for the viewer); this file is for stills and film, lit by real lamps on the builder's lit-copy materials",
+   "steps that failed and were left out: rubble, straws, leftovers"
+  ]
+ },
+ "added_objects": 23,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 63,
+  "tris": 604216,
+  "tris_with_instances": 604216
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 62369370,
+ "polyhaven": [
+  {
+   "id": "rock_boulder_cracked",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_boulder_cracked",
+   "in_catalogue": false,
+   "files": [
+    "rock_boulder_cracked_ao_2k.jpg",
+    "rock_boulder_cracked_arm_2k.jpg",
+    "rock_boulder_cracked_diff_2k.jpg",
+    "rock_boulder_cracked_disp_2k.jpg",
+    "rock_boulder_cracked_nor_gl_2k.jpg",
+    "rock_boulder_cracked_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rocks_ground_04",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rocks_ground_04",
+   "in_catalogue": false,
+   "files": [
+    "rocks_ground_04_ao_2k.jpg",
+    "rocks_ground_04_arm_2k.jpg",
+    "rocks_ground_04_diff_2k.jpg",
+    "rocks_ground_04_disp_2k.jpg",
+    "rocks_ground_04_nor_gl_2k.jpg",
+    "rocks_ground_04_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 73 objects, 476201 triangles, 0 cameras",
+  "0s shell steps: 62% of the vertices of 6 chunks lie on a 0.125 m level in z (about 4 % would by chance)",
+  "7s step ok: smooth shell",
+  "10s section levels (granite): 48 shell chunks, 51 solid objects, 5 spawns, 4 portals, 3 traverse zones, 0 mouths",
+  "10s step ok: relight",
+  "11s ph_texture rock_boulder_cracked: ao, arm, diff, disp, nor_gl, rough",
+  "11s ph_texture rocks_ground_04: ao, arm, diff, disp, nor_gl, rough",
+  "18s step ok: cave materials",
+  "18s formation object um_levels_form_rock_granite: 102 pieces",
+  "19s um_levels_form_rock_granite: 288 vertices of flat pools turned to still water",
+  "19s formation object um_levels_form_speleothem_flowstone: 16 pieces",
+  "19s step ok: formations",
+  "19s note: step failed: rubble: TypeError: float() argument must be a string or a real number, not 'list'",
+  "19s Traceback (most recent call last):\n  File \"/workspace/job/refine/wdi/wdi_common.py\", line 111, in step\n    out = fn(*a, **kw)\n  File \"/workspace/job/refine/wdi/caves/refine_caves.py\", line 935, in rubble\n    for c, width, _geo in C.samples(1.3):\n                          ~~~~~~~~~^^^^^\n  File \"/workspace/job/refine/wdi/caves/refine_caves.py\", line 211, in samples\n    out.append((a + (b - a) * (i + 0.5) / n, float(p.get(\"width\", 2.0)), p.get(\"geology\") or self.geo))\n                                             ~~~~~^^^^^^^^^^^^^^^^^^^^^\nTypeError: float() argument must be a string or a real number, not 'list'\n",
+  "19s note: step failed: straws: TypeError: float() argument must be a string or a real number, not 'list'",
+  "19s Traceback (most recent call last):\n  File \"/workspace/job/refine/wdi/wdi_common.py\", line 111, in step\n    out = fn(*a, **kw)\n  File \"/workspace/job/refine/wdi/caves/refine_caves.py\", line 1011, in straws\n    for c, _w, geo in C.samples(1.6):\n                      ~~~~~~~~~^^^^^\n  File \"/workspace/job/refine/wdi/caves/refine_caves.py\", line 211, in samples\n    out.append((a + (b - a) * (i + 0.5) / n, float(p.get(\"width\", 2.0)), p.get(\"geology\") or self.geo))\n                                             ~~~~~^^^^^^^^^^^^^^^^^^^^^\nTypeError: float() argument must be a string or a real number, not 'list'\n",
+  "20s step ok: drift timber",
+  "20s note: step failed: leftovers: TypeError: float() argument must be a string or a real number, not 'list'",
+  "20s Traceback (most recent call last):\n  File \"/workspace/job/refine/wdi/wdi_common.py\", line 111, in step\n    out = fn(*a, **kw)\n  File \"/workspace/job/refine/wdi/caves/refine_caves.py\", line 1245, in leftovers\n    spots = C.wall_spots(rs, 0.6, 12, near=near[0], within=near[1])\n  File \"/workspace/job/refine/wdi/caves/refine_caves.py\", line 154, in wall_spots\n    samples = self.samples(2.0)\n  File \"/workspace/job/refine/wdi/caves/refine_caves.py\", line 211, in samples\n    out.append((a + (b - a) * (i + 0.5) / n, float(p.get(\"width\", 2.0)), p.get(\"geology\") or self.geo))\n                                             ~~~~~^^^^^^^^^^^^^^^^^^^^^\nTypeError: float() argument must be a string or a real number, not 'list'\n",
+  "21s step ok: lamps",
+  "21s step ok: project lights",
+  "24s note: camera Entrance: no view open for 7 m; the most open is 5.9 m",
+  "24s note: camera Wide: no view open for 10 m; the most open is 6.1 m",
+  "24s step ok: cameras",
+  "33s step ok: displacement",
+  "33s step ok: haze",
+  "34s saved refined.blend: 476201 -> 604216 triangles, 23 objects added"
+ ]
+}
