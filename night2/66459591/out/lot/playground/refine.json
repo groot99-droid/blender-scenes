@@ -1,0 +1,111 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "overworld",
+ "scene": "playground",
+ "tag": "playground",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/playground/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-17 22:28:20",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 336.9,
+  "measure_after": 0.9,
+  "pack": 0.0,
+  "save": 0.5,
+  "total": 338.4
+ },
+ "tris_before": {
+  "objects": 242,
+  "tris": 82648,
+  "tris_with_instances": 82648
+ },
+ "script": "/workspace/job/refine/lot/overworld/refine_overworld.py",
+ "refine": {
+  "changed": [
+   "ground cover within 45 m of the arrival point: 19635 short grass clumps (a sward) round the arrival and the group, 8274 grass tufts, 3839 of them at the feet of hedges, trunks and posts, 68 pebbles on the paths",
+   "160000 privet sprigs (a twig and 8 leaves each) over 7 hedges, 5 mm out of the art: the hedges are leaves, not green boxes",
+   "beyond the edge walls: a ring of turf 30 m wide rising into low hills, and 64 pastel trees in two rows (4 variants: tapered trunk, boughs, leaf sprigs; collection instances); never reachable, named decor_",
+   "8 signs in the game's 5 x 7 pixel font rebuilt as painted boards with raised lettering in a real typeface: MORE TO COME, PLAYGROUND, SPORTS",
+   "260 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts",
+   "film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%",
+   "surface life spliced into 28 of the scene's 29 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "arrises rounded on 78 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 154 left: scaled, smooth or soft things)"
+  ],
+  "kept": [
+   "108 colliders, every layout empty (Link_, Arrive_, Marker_, Spot_, DoorLeaf_), the Play_ parts, the Art, Layout and Export collections: unmoved; the blob crowns are hidden from render only (RF_replaced), never deleted"
+  ],
+  "cameras": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Wide",
+   "RF_Cam_Group",
+   "RF_Cam_Detail"
+  ],
+  "lights": [
+   {
+    "name": "Sun",
+    "kind": "SUN",
+    "role": "key (film: low, warm, against the view)",
+    "watts": 4.5
+   }
+  ],
+  "notes": [
+   "scene read: 232 Art meshes, 29 materials, 108 colliders from COL_ objects (5 ground, 58 standing, 12 wall, 4 edge boxes), 20 layout points, 1 lights that render, 0 cameras",
+   "no Poly Haven asset was added by this script",
+   "left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops"
+  ],
+  "timings": {
+   "cameras": 0.1,
+   "ground cover": 21.9,
+   "hedge leaves": 49.3,
+   "turf ring": 0.9,
+   "crowns": 0.0,
+   "signs": 2.1,
+   "litter": 261.7,
+   "film light": 0.0,
+   "surface life": 0.1,
+   "bevels": 0.0
+  }
+ },
+ "added_objects": 389,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 525,
+  "tris": 241270,
+  "tris_with_instances": 15939250
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 17969210,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 400 objects, 82648 triangles, 0 cameras",
+  "0s note: scene read: 232 Art meshes, 29 materials, 108 colliders from COL_ objects (5 ground, 58 standing, 12 wall, 4 edge boxes), 20 layout points, 1 lights that render, 0 cameras",
+  "22s changed: ground cover within 45 m of the arrival point: 19635 short grass clumps (a sward) round the arrival and the group, 8274 grass tufts, 3839 of them at the feet of hedges, trunks and posts, 68 pebbles on the paths",
+  "71s changed: 160000 privet sprigs (a twig and 8 leaves each) over 7 hedges, 5 mm out of the art: the hedges are leaves, not green boxes",
+  "72s changed: beyond the edge walls: a ring of turf 30 m wide rising into low hills, and 64 pastel trees in two rows (4 variants: tapered trunk, boughs, leaf sprigs; collection instances); never reachable, named decor_",
+  "75s changed: 8 signs in the game's 5 x 7 pixel font rebuilt as painted boards with raised lettering in a real typeface: MORE TO COME, PLAYGROUND, SPORTS",
+  "336s changed: 260 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts",
+  "336s changed: film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%",
+  "337s changed: surface life spliced into 28 of the scene's 29 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "337s changed: arrises rounded on 78 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 154 left: scaled, smooth or soft things)",
+  "337s note: no Poly Haven asset was added by this script",
+  "337s note: left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops",
+  "338s saved refined.blend: 82648 -> 241270 triangles, 389 objects added"
+ ]
+}

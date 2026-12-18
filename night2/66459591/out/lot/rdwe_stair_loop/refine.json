@@ -1,0 +1,165 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "rdwe",
+ "scene": "rdwe_stair_loop",
+ "tag": "rdwe_stair_loop",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/rdwe_stair_loop/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 12:31:20",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 2.8,
+  "measure_after": 0.0,
+  "pack": 0.0,
+  "save": 0.2,
+  "total": 3.0
+ },
+ "tris_before": {
+  "objects": 23,
+  "tris": 9660,
+  "tris_with_instances": 9660
+ },
+ "script": "/workspace/job/refine/lot/rdwe/refine_rdwe.py",
+ "refine": {
+  "changed": [
+   "90 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets), drifted against the walls",
+   "surface life spliced into 10 of the scene's 12 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "arrises rounded on 2 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 12 left: scaled, smooth or soft things)",
+   "dust laid on 1 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+   "1 faceted round objects of the scene (lamp bases, vases, bowls) shaded smooth",
+   "film light: 1 glowing faces of the dead fittings switched to a dead grey diffuser, so the dark bays read as dark",
+   "film light: 1 of the scene's 5 lamps dead and the rest 1.20 x, so the room falls into pools of light and shadow; the world's fill cut to 35%",
+   "story prop chalk (chalk) on Stair_Tread: Chalk on the landing floor: 13? (invented) [0.0 mm into anything, 1 tries]",
+   "story round: 1 lore props, 0 devices, 8 story cameras (10 RF_Cam_* in all) from 6 beats of rdwe/story/rdwe_stair_loop.json"
+  ],
+  "kept": [
+   "camera 1_arrival",
+   "camera 2_wide",
+   "camera 3_detail",
+   "camera plan",
+   "5 lights of the scene (its own light set, as saved)",
+   "every door, DoorLeaf_, Link_ and Arrive_ (no true exit: the exits stay fixed), the rooms' angles and distortions, the Art, Doors and Layout collections"
+  ],
+  "cameras": [
+   "RF_Cam_Wide",
+   "RF_Cam_Entrance"
+  ],
+  "lights": [
+   {
+    "name": "decor_Pendant_L",
+    "kind": "POINT",
+    "role": "key (the scene's own)",
+    "watts": 80.0
+   }
+  ],
+  "notes": [
+   "scene read: 14 Art meshes, 12 materials, 46 colliders from COL_ objects (8 wall, 3 floor, 0 ceiling, 8 furniture boxes), 8 layout points, 5 lights that render, 4 cameras",
+   "a room that is wrong on purpose: no joinery added along its walls, its angles and proportions left exactly as built",
+   "cameras not placed (no clear spot found): RF_Cam_Detail, RF_Cam_Group",
+   "no wall faces found from the colliders: shell mouldings left out",
+   "story devices found: ",
+   "no Poly Haven asset was added by this script",
+   "left out: replacing the rooms' furniture with catalogue models, soft furnishings, lettering (none of the rooms checked uses a pixel font)"
+  ],
+  "checks": {
+   "story_props": {
+    "chalk": {
+     "label": "chalk",
+     "surface": "Stair_Tread",
+     "z": 3.0,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    }
+   },
+   "story": {
+    "beats": 6,
+    "props": 1,
+    "cameras": [
+     "RF_Cam_Story_01_establishing",
+     "RF_Cam_Story_02_insert",
+     "RF_Cam_Story_03_leading",
+     "RF_Cam_Story_04_high",
+     "RF_Cam_Story_05_reveal",
+     "RF_Cam_Story_06_reveal",
+     "RF_Cam_Story_07_insert",
+     "RF_Cam_Story_08_low"
+    ],
+    "rf_cameras": 10,
+    "hazards": []
+   }
+  }
+ },
+ "added_objects": 101,
+ "cameras": {
+  "kept": [
+   "1_arrival",
+   "2_wide",
+   "3_detail",
+   "plan"
+  ],
+  "added": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_leading",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_reveal",
+   "RF_Cam_Story_06_reveal",
+   "RF_Cam_Story_07_insert",
+   "RF_Cam_Story_08_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 114,
+  "tris": 29996,
+  "tris_with_instances": 29996
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 2989205,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 147 objects, 9660 triangles, 4 cameras",
+  "0s note: scene read: 14 Art meshes, 12 materials, 46 colliders from COL_ objects (8 wall, 3 floor, 0 ceiling, 8 furniture boxes), 8 layout points, 5 lights that render, 4 cameras",
+  "0s note: a room that is wrong on purpose: no joinery added along its walls, its angles and proportions left exactly as built",
+  "0s note: cameras not placed (no clear spot found): RF_Cam_Detail, RF_Cam_Group",
+  "0s changed: 90 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets), drifted against the walls",
+  "0s note: no wall faces found from the colliders: shell mouldings left out",
+  "0s changed: surface life spliced into 10 of the scene's 12 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "0s changed: arrises rounded on 2 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 12 left: scaled, smooth or soft things)",
+  "0s changed: dust laid on 1 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+  "0s changed: 1 faceted round objects of the scene (lamp bases, vases, bowls) shaded smooth",
+  "0s changed: film light: 1 glowing faces of the dead fittings switched to a dead grey diffuser, so the dark bays read as dark",
+  "0s changed: film light: 1 of the scene's 5 lamps dead and the rest 1.20 x, so the room falls into pools of light and shadow; the world's fill cut to 35%",
+  "0s interface: found 0 devices: ",
+  "0s note: story devices found: ",
+  "0s changed: story prop chalk (chalk) on Stair_Tread: Chalk on the landing floor: 13? (invented) [0.0 mm into anything, 1 tries]",
+  "1s story: camera try place/establishing: 96 candidates, placed, 0.2s",
+  "1s story: camera try count/insert: 140 candidates, placed, 0.3s",
+  "2s story: camera try stairs/leading: 40 candidates, placed, 0.2s",
+  "2s story: camera try top/reveal: 120 candidates, none, 0.2s",
+  "2s story: camera try top/high: 64 candidates, placed, 0.1s",
+  "2s story: camera try side/reveal: 120 candidates, placed, 0.1s",
+  "2s story: camera try window/silhouette: 30 candidates, none, 0.0s",
+  "2s story: camera try window/low: 192 candidates, none, 0.0s",
+  "2s story: camera try window/reveal: 120 candidates, placed, 0.1s",
+  "3s story: camera try chalk/insert: 105 candidates, placed, 0.3s",
+  "3s story: camera try stairs/low: 192 candidates, placed, 0.2s",
+  "3s story: camera try side/reflection: 0 candidates, none, 0.0s",
+  "3s story: cameras: 8 story shots placed (budget 12, 2 kept)",
+  "3s changed: story round: 1 lore props, 0 devices, 8 story cameras (10 RF_Cam_* in all) from 6 beats of rdwe/story/rdwe_stair_loop.json",
+  "3s note: no Poly Haven asset was added by this script",
+  "3s note: left out: replacing the rooms' furniture with catalogue models, soft furnishings, lettering (none of the rooms checked uses a pixel font)",
+  "3s saved refined.blend: 9660 -> 29996 triangles, 101 objects added"
+ ]
+}

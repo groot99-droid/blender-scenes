@@ -1,0 +1,102 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "city",
+ "scene": "street",
+ "tag": "street",
+ "tier": 0,
+ "built": "/workspace/job/out/lot/street/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-17 18:14:24",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.1,
+  "refine": 2.2,
+  "measure_after": 0.0,
+  "pack": 0.0,
+  "save": 0.1,
+  "total": 2.4
+ },
+ "tris_before": {
+  "objects": 304,
+  "tris": 23045,
+  "tris_with_instances": 23045
+ },
+ "script": "/workspace/job/refine/lot/city/refine_city.py",
+ "refine": {
+  "changed": [
+   "a painted plinth course on 29 plain lengths of the street fronts (373 m), never across a shop window or a door",
+   "13 service pipes on clips",
+   "14 lamp posts given a base collar, an inspection plate and a band (their heads and lenses are the scene's own Lamp_Emit)",
+   "28 wall units above head height (condensers on brackets, louvred vents, alarm boxes) and 3 cable runs on clips",
+   "surface life spliced into 34 of the scene's 38 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "ground life within 42 m of the arrival point: 2058 grit, 449 leaves, 41 paper, 3 manholes, 5 puddles",
+   "arrises rounded on 224 of the scene's own meshes (a Bevel modifier RF_bevel, 8 mm, 2 segments; 45 left: scaled, smooth or soft things)"
+  ],
+  "kept": [
+   "1 lights of the scene (its own day set, as saved); key: Sun",
+   "contract sweep: every added piece is dressing by check_layout's own rules (inside a collider + 5 cm, above head height, or under 0.2 m)",
+   "31 colliders, every marker, door spot and link, the Art, Standins and Export collections, the scene's sun, sky and lamps: unmoved",
+   "what the page draws itself is still left out: door signs, status lamps, shutters, the PHARMACY sign, pedestrians, bins, the bus"
+  ],
+  "cameras": [
+   "RF_Cam_Wide",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Detail"
+  ],
+  "lights": [
+   {
+    "name": "Sun",
+    "kind": "SUN",
+    "role": "key (the scene's own)",
+    "watts": 4.0
+   }
+  ],
+  "notes": [
+   "scene read: 269 Art meshes, 38 materials, 31 colliders from street.json (code-first scene) (11 building, 14 lamp post, 0 wall, 1 ground, 1 other boxes), 9 layout points, 1 lights that render, 0 cameras",
+   "the scene had no active camera: RF_Cam_Wide was made active so a render has one",
+   "no Poly Haven asset was added by this script",
+   "left out: roof plant, fire escapes, street furniture that would need a collider (bins, bollards, parked cars), weeds, wet-road sheen, night set; fronts further than the dressing radius from the arrival point keep only the material wear"
+  ]
+ },
+ "added_objects": 889,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 1189,
+  "tris": 103081,
+  "tris_with_instances": 103081
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 4884553,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 366 objects, 23045 triangles, 0 cameras",
+  "0s note: scene read: 269 Art meshes, 38 materials, 31 colliders from street.json (code-first scene) (11 building, 14 lamp post, 0 wall, 1 ground, 1 other boxes), 9 layout points, 1 lights that render, 0 cameras",
+  "1s changed: a painted plinth course on 29 plain lengths of the street fronts (373 m), never across a shop window or a door",
+  "1s changed: 13 service pipes on clips",
+  "1s changed: 14 lamp posts given a base collar, an inspection plate and a band (their heads and lenses are the scene's own Lamp_Emit)",
+  "1s changed: 28 wall units above head height (condensers on brackets, louvred vents, alarm boxes) and 3 cable runs on clips",
+  "1s changed: surface life spliced into 34 of the scene's 38 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "2s changed: ground life within 42 m of the arrival point: 2058 grit, 449 leaves, 41 paper, 3 manholes, 5 puddles",
+  "2s note: the scene had no active camera: RF_Cam_Wide was made active so a render has one",
+  "2s changed: arrises rounded on 224 of the scene's own meshes (a Bevel modifier RF_bevel, 8 mm, 2 segments; 45 left: scaled, smooth or soft things)",
+  "2s note: no Poly Haven asset was added by this script",
+  "2s note: left out: roof plant, fire escapes, street furniture that would need a collider (bins, bollards, parked cars), weeds, wet-road sheen, night set; fronts further than the dressing radius from the arrival point keep only the material wear",
+  "2s saved refined.blend: 23045 -> 103081 triangles, 889 objects added"
+ ]
+}

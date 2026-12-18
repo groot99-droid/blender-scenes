@@ -1,0 +1,194 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "overworld",
+ "scene": "sports",
+ "tag": "sports",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/sports/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 00:25:30",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.1,
+  "refine": 48.8,
+  "measure_after": 1.2,
+  "pack": 0.0,
+  "save": 0.3,
+  "total": 50.4
+ },
+ "tris_before": {
+  "objects": 121,
+  "tris": 23712,
+  "tris_with_instances": 23712
+ },
+ "script": "/workspace/job/refine/lot/overworld/refine_overworld.py",
+ "refine": {
+  "changed": [
+   "ground cover within 45 m of the arrival point: 8360 short grass clumps (a sward) round the arrival and the group, 7115 grass tufts, 4742 of them at the feet of hedges, trunks and posts, 71 pebbles on the paths",
+   "260 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts",
+   "the paths relaid in 412 concrete flags 600 x 600 x 40 mm (broken bond, 6 mm joints, rocked and settled, chipped arrises, 5 % cracked) with a Poly Haven concrete face",
+   "the lawn's flat colour replaced by a real ground (MAT_rf_ow_ground_aerial_grass_rock: grass, earth and stones, Poly Haven) on 1 material slots",
+   "1 painted-steel materials of the equipment given a chipped, climbed-on paint surface (Poly Haven normal)",
+   "160000 privet sprigs (a twig and 8 leaves each) over 6 hedges, 5 mm out of the art: the hedges are leaves, not green boxes",
+   "beyond the edge walls: a ring of turf 30 m wide rising into low hills, and 64 pastel trees in two rows (4 variants: tapered trunk, boughs, leaf sprigs; collection instances); never reachable, named decor_",
+   "8 signs in the game's 5 x 7 pixel font rebuilt as painted boards with raised lettering in a real typeface: BASKETBALL, PLAYGROUND, RACETRACK, SPORTS, TENNIS",
+   "film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%",
+   "surface life spliced into 17 of the scene's 21 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "arrises rounded on 45 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 73 left: scaled, smooth or soft things)"
+  ],
+  "kept": [
+   "49 colliders, every layout empty (Link_, Arrive_, Marker_, Spot_, DoorLeaf_), the Play_ parts, the Art, Layout and Export collections: unmoved; the blob crowns are hidden from render only (RF_replaced), never deleted"
+  ],
+  "cameras": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Wide",
+   "RF_Cam_Group",
+   "RF_Cam_Detail"
+  ],
+  "lights": [
+   {
+    "name": "Sun",
+    "kind": "SUN",
+    "role": "key (film: low, warm, against the view)",
+    "watts": 4.5
+   }
+  ],
+  "notes": [
+   "scene read: 118 Art meshes, 21 materials, 49 colliders from COL_ objects (1 ground, 30 standing, 11 wall, 4 edge boxes), 8 layout points, 1 lights that render, 0 cameras",
+   "no Poly Haven asset was added by this script",
+   "left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops"
+  ],
+  "timings": {
+   "cameras": 0.1,
+   "ground cover": 7.7,
+   "litter": 0.1,
+   "paving": 7.9,
+   "real ground": 0.0,
+   "equipment finish": 0.0,
+   "equipment boxes": 0.0,
+   "hedge leaves": 31.4,
+   "turf ring": 0.2,
+   "crowns": 0.0,
+   "signs": 1.0,
+   "film light": 0.0,
+   "surface life": 0.1,
+   "bevels": 0.0
+  }
+ },
+ "added_objects": 392,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 407,
+  "tris": 234386,
+  "tris_with_instances": 12506946
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 37260728,
+ "polyhaven": [
+  {
+   "id": "aerial_grass_rock",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/aerial_grass_rock",
+   "in_catalogue": false,
+   "files": [
+    "aerial_grass_rock_ao_2k.jpg",
+    "aerial_grass_rock_arm_2k.jpg",
+    "aerial_grass_rock_diff_2k.jpg",
+    "aerial_grass_rock_disp_2k.jpg",
+    "aerial_grass_rock_nor_gl_2k.jpg",
+    "aerial_grass_rock_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "concrete_floor_02",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/concrete_floor_02",
+   "in_catalogue": true,
+   "files": [
+    "concrete_floor_02_ao_2k.jpg",
+    "concrete_floor_02_arm_2k.jpg",
+    "concrete_floor_02_diff_2k.jpg",
+    "concrete_floor_02_disp_2k.jpg",
+    "concrete_floor_02_nor_gl_2k.jpg",
+    "concrete_floor_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "green_metal_rust",
+   "type": "texture",
+   "title": "Green Metal Rust",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/green_metal_rust",
+   "in_catalogue": true,
+   "files": [
+    "green_metal_rust_ao_2k.jpg",
+    "green_metal_rust_arm_2k.jpg",
+    "green_metal_rust_diff_2k.jpg",
+    "green_metal_rust_disp_2k.jpg",
+    "green_metal_rust_nor_gl_2k.jpg",
+    "green_metal_rust_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "wood_planks_grey",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wood_planks_grey",
+   "in_catalogue": false,
+   "files": [
+    "wood_planks_grey_ao_2k.jpg",
+    "wood_planks_grey_arm_2k.jpg",
+    "wood_planks_grey_diff_2k.jpg",
+    "wood_planks_grey_disp_2k.jpg",
+    "wood_planks_grey_nor_gl_2k.jpg",
+    "wood_planks_grey_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 200 objects, 23712 triangles, 0 cameras",
+  "0s note: scene read: 118 Art meshes, 21 materials, 49 colliders from COL_ objects (1 ground, 30 standing, 11 wall, 4 edge boxes), 8 layout points, 1 lights that render, 0 cameras",
+  "8s changed: ground cover within 45 m of the arrival point: 8360 short grass clumps (a sward) round the arrival and the group, 7115 grass tufts, 4742 of them at the feet of hedges, trunks and posts, 71 pebbles on the paths",
+  "8s changed: 260 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts",
+  "8s ph_texture concrete_floor_02: ao, arm, diff, disp, nor_gl, rough",
+  "16s changed: the paths relaid in 412 concrete flags 600 x 600 x 40 mm (broken bond, 6 mm joints, rocked and settled, chipped arrises, 5 % cracked) with a Poly Haven concrete face",
+  "16s ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough",
+  "16s changed: the lawn's flat colour replaced by a real ground (MAT_rf_ow_ground_aerial_grass_rock: grass, earth and stones, Poly Haven) on 1 material slots",
+  "16s ph_texture green_metal_rust: ao, arm, diff, disp, nor_gl, rough",
+  "16s changed: 1 painted-steel materials of the equipment given a chipped, climbed-on paint surface (Poly Haven normal)",
+  "16s ph_texture wood_planks_grey: ao, arm, diff, disp, nor_gl, rough",
+  "47s changed: 160000 privet sprigs (a twig and 8 leaves each) over 6 hedges, 5 mm out of the art: the hedges are leaves, not green boxes",
+  "48s changed: beyond the edge walls: a ring of turf 30 m wide rising into low hills, and 64 pastel trees in two rows (4 variants: tapered trunk, boughs, leaf sprigs; collection instances); never reachable, named decor_",
+  "49s changed: 8 signs in the game's 5 x 7 pixel font rebuilt as painted boards with raised lettering in a real typeface: BASKETBALL, PLAYGROUND, RACETRACK, SPORTS, TENNIS",
+  "49s changed: film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%",
+  "49s changed: surface life spliced into 17 of the scene's 21 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "49s changed: arrises rounded on 45 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 73 left: scaled, smooth or soft things)",
+  "49s note: no Poly Haven asset was added by this script",
+  "49s note: left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops",
+  "50s saved refined.blend: 23712 -> 234386 triangles, 392 objects added"
+ ]
+}
