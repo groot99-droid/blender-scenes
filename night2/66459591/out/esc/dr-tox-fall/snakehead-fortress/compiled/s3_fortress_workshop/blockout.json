@@ -1,0 +1,334 @@
+{
+  "game": "dr-tox-fall",
+  "location": "snakehead-fortress",
+  "scene": "s3_fortress_workshop",
+  "materials": {
+    "concrete": {
+      "color": [
+        0.37,
+        0.45,
+        0.46
+      ],
+      "roughness": 0.9
+    },
+    "concrete-dark": {
+      "color": [
+        0.2,
+        0.24,
+        0.25
+      ],
+      "roughness": 0.92
+    },
+    "rock": {
+      "color": [
+        0.28,
+        0.27,
+        0.25
+      ],
+      "roughness": 0.97
+    },
+    "steel": {
+      "color": [
+        0.45,
+        0.48,
+        0.49
+      ],
+      "roughness": 0.5,
+      "metallic": 0.7
+    },
+    "glass": {
+      "color": [
+        0.7,
+        0.78,
+        0.8
+      ],
+      "roughness": 0.1
+    },
+    "daylight": {
+      "color": [
+        0.78,
+        0.8,
+        0.8
+      ],
+      "roughness": 0.8,
+      "emission": 1.2
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        44,
+        32,
+        0.2
+      ],
+      "location": [
+        0,
+        0,
+        -0.1
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "wall-south",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        44,
+        0.3,
+        7
+      ],
+      "location": [
+        0,
+        -16.15,
+        3.5
+      ],
+      "material": "concrete-dark"
+    },
+    {
+      "id": "wall-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        32,
+        7
+      ],
+      "location": [
+        -22.15,
+        0,
+        3.5
+      ],
+      "material": "concrete-dark"
+    },
+    {
+      "id": "wall-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        32,
+        7
+      ],
+      "location": [
+        22.15,
+        0,
+        3.5
+      ],
+      "material": "concrete-dark"
+    },
+    {
+      "id": "ceiling-archive",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        44,
+        22,
+        0.3
+      ],
+      "location": [
+        0,
+        -5,
+        7.15
+      ],
+      "material": "concrete-dark"
+    },
+    {
+      "id": "cavern-floor",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        44,
+        10,
+        0.6
+      ],
+      "location": [
+        0,
+        11,
+        -0.3
+      ],
+      "material": "rock"
+    },
+    {
+      "id": "cavern-wall",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        44,
+        0.6,
+        7
+      ],
+      "location": [
+        0,
+        16.3,
+        3.5
+      ],
+      "material": "rock"
+    },
+    {
+      "id": "cavern-roof",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        34,
+        10,
+        0.6
+      ],
+      "location": [
+        -5,
+        11,
+        7.3
+      ],
+      "material": "rock"
+    },
+    {
+      "id": "breach",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        8,
+        6,
+        0.4
+      ],
+      "location": [
+        17,
+        11,
+        7.2
+      ],
+      "material": "daylight"
+    },
+    {
+      "id": "archive-row-1",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        18,
+        0.8,
+        2.0
+      ],
+      "location": [
+        0,
+        -4,
+        1.0
+      ],
+      "material": "steel"
+    },
+    {
+      "id": "archive-row-2",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        18,
+        0.8,
+        2.0
+      ],
+      "location": [
+        0,
+        0,
+        1.0
+      ],
+      "material": "steel"
+    },
+    {
+      "id": "archive-row-3",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        18,
+        0.8,
+        2.0
+      ],
+      "location": [
+        0,
+        4,
+        1.0
+      ],
+      "material": "steel"
+    },
+    {
+      "id": "bay-partition",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.2,
+        10,
+        3.0
+      ],
+      "location": [
+        -13,
+        -10,
+        1.5
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "cell-fronts",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.15,
+        14,
+        3.0
+      ],
+      "location": [
+        14,
+        -3,
+        1.5
+      ],
+      "material": "glass"
+    },
+    {
+      "id": "rubble",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        5,
+        4,
+        1.2
+      ],
+      "location": [
+        17,
+        11,
+        0.6
+      ],
+      "material": "rock"
+    }
+  ],
+  "light_colors": {
+    "vise-lamp": [
+      1.0,
+      0.62,
+      0.22
+    ],
+    "work-lamp": [
+      1.0,
+      0.62,
+      0.22
+    ]
+  },
+  "player_start": {
+    "location": [
+      10.5,
+      -11,
+      0
+    ],
+    "facing_deg": 210
+  },
+  "interactions": [
+    {
+      "prop": "names",
+      "verb": "Read the names"
+    },
+    {
+      "prop": "bench",
+      "verb": "Make the batch"
+    },
+    {
+      "prop": "vise",
+      "verb": "Seat the gauntlet",
+      "leads_to": "s1_manifold_1"
+    }
+  ]
+}

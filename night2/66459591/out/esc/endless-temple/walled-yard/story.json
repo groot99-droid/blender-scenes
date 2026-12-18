@@ -1,0 +1,95 @@
+{
+ "scene": "endless-temple/walled-yard",
+ "props": [
+  {
+   "id": "offering",
+   "type": "cup",
+   "what": "An offering bowl on the shrine heap.",
+   "root": "RF_walled_yard_Lore_offering",
+   "at": [
+    -1.609,
+    3.211,
+    0.591
+   ],
+   "scenes": null,
+   "tries": 6,
+   "support": "RF_walled_yard_Prop_shrine-heap_stone-cairn",
+   "gap_mm": 0.4,
+   "spread_mm": 52.52,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  },
+  {
+   "id": "cane_mark",
+   "type": "stain",
+   "what": "Where the cane struck the ground.",
+   "root": "RF_walled_yard_Lore_cane_mark",
+   "at": [
+    0.038,
+    0.512,
+    1.2
+   ],
+   "scenes": null,
+   "tries": 2,
+   "support": "RF_walled_yard_Ground",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 20.5,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "lizard",
+   "kind": [
+    "insert",
+    "low"
+   ],
+   "esc_scene": null,
+   "focus": "['piece:painted-lizard']"
+  },
+  {
+   "id": "bench",
+   "kind": "reveal",
+   "esc_scene": null,
+   "focus": "['piece:bench']"
+  },
+  {
+   "id": "heap",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "['prop:shrine-heap', 'lore:offering']"
+  },
+  {
+   "id": "sky",
+   "kind": "high",
+   "esc_scene": null,
+   "focus": "['piece:stone-block']"
+  },
+  {
+   "id": "walls",
+   "kind": "silhouette",
+   "esc_scene": null,
+   "focus": "['piece:bench']"
+  }
+ ],
+ "problems": [],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_low",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_high",
+  "RF_Cam_Story_07_leading",
+  "RF_Cam_Story_08_high",
+  "RF_Cam_Story_09_low"
+ ]
+}

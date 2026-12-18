@@ -1,0 +1,482 @@
+{
+  "game": "heartstream",
+  "location": "singing-hollow",
+  "scene": "s3_hollow",
+  "materials": {
+    "marrow-deep": {
+      "color": [
+        0.118,
+        0.208,
+        0.341
+      ],
+      "roughness": 0.6,
+      "emission": 0.15
+    },
+    "marrow-tissue": {
+      "color": [
+        0.184,
+        0.365,
+        0.549
+      ],
+      "roughness": 0.5,
+      "emission": 0.3
+    },
+    "marrow-glow": {
+      "color": [
+        0.498,
+        0.698,
+        0.878
+      ],
+      "roughness": 0.3,
+      "emission": 1.0
+    },
+    "marrow-floor": {
+      "color": [
+        0.62,
+        0.66,
+        0.74
+      ],
+      "roughness": 0.35
+    },
+    "shaft-dark": {
+      "color": [
+        0.03,
+        0.04,
+        0.07
+      ],
+      "roughness": 0.9
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "cylinder",
+      "role": "floor",
+      "size_m": [
+        20,
+        20,
+        0.2
+      ],
+      "location": [
+        0,
+        0,
+        -0.1
+      ],
+      "material": "marrow-floor"
+    },
+    {
+      "id": "floor-centre",
+      "shape": "cylinder",
+      "role": "floor",
+      "size_m": [
+        9,
+        9,
+        0.04
+      ],
+      "location": [
+        0,
+        0,
+        0.0
+      ],
+      "material": "marrow-tissue"
+    },
+    {
+      "id": "dome",
+      "shape": "sphere",
+      "role": "ceiling",
+      "size_m": [
+        20.6,
+        20.6,
+        20.6
+      ],
+      "location": [
+        0,
+        0,
+        0
+      ],
+      "material": "marrow-tissue",
+      "collide": false
+    },
+    {
+      "id": "dome-crown",
+      "shape": "cylinder",
+      "role": "trim",
+      "size_m": [
+        2,
+        2,
+        0.4
+      ],
+      "location": [
+        0,
+        0,
+        9.6
+      ],
+      "material": "marrow-glow",
+      "collide": false
+    },
+    {
+      "id": "entrance",
+      "shape": "cylinder",
+      "role": "opening",
+      "size_m": [
+        2.4,
+        2.4,
+        0.6
+      ],
+      "location": [
+        0,
+        -9.8,
+        1.4
+      ],
+      "material": "shaft-dark",
+      "rotation_deg": [
+        90,
+        0,
+        0
+      ],
+      "collide": false
+    },
+    {
+      "id": "rib-1",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.4,
+        0.4,
+        6
+      ],
+      "location": [
+        9.369,
+        2.511,
+        3
+      ],
+      "material": "marrow-deep",
+      "rotation_deg": [
+        0,
+        0,
+        15
+      ]
+    },
+    {
+      "id": "rib-2",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.4,
+        0.4,
+        6
+      ],
+      "location": [
+        6.859,
+        6.859,
+        3
+      ],
+      "material": "marrow-deep",
+      "rotation_deg": [
+        0,
+        0,
+        45
+      ]
+    },
+    {
+      "id": "rib-3",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.4,
+        0.4,
+        6
+      ],
+      "location": [
+        2.511,
+        9.369,
+        3
+      ],
+      "material": "marrow-deep",
+      "rotation_deg": [
+        0,
+        0,
+        75
+      ]
+    },
+    {
+      "id": "rib-4",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.4,
+        0.4,
+        6
+      ],
+      "location": [
+        -2.511,
+        9.369,
+        3
+      ],
+      "material": "marrow-deep",
+      "rotation_deg": [
+        0,
+        0,
+        105
+      ]
+    },
+    {
+      "id": "rib-5",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.4,
+        0.4,
+        6
+      ],
+      "location": [
+        -6.859,
+        6.859,
+        3
+      ],
+      "material": "marrow-deep",
+      "rotation_deg": [
+        0,
+        0,
+        135
+      ]
+    },
+    {
+      "id": "rib-6",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.4,
+        0.4,
+        6
+      ],
+      "location": [
+        -9.369,
+        2.511,
+        3
+      ],
+      "material": "marrow-deep",
+      "rotation_deg": [
+        0,
+        0,
+        165
+      ]
+    },
+    {
+      "id": "rib-7",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.4,
+        0.4,
+        6
+      ],
+      "location": [
+        -9.369,
+        -2.511,
+        3
+      ],
+      "material": "marrow-deep",
+      "rotation_deg": [
+        0,
+        0,
+        195
+      ]
+    },
+    {
+      "id": "rib-8",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.4,
+        0.4,
+        6
+      ],
+      "location": [
+        -6.859,
+        -6.859,
+        3
+      ],
+      "material": "marrow-deep",
+      "rotation_deg": [
+        0,
+        0,
+        225
+      ]
+    },
+    {
+      "id": "rib-9",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.4,
+        0.4,
+        6
+      ],
+      "location": [
+        -2.511,
+        -9.369,
+        3
+      ],
+      "material": "marrow-deep",
+      "rotation_deg": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "rib-10",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.4,
+        0.4,
+        6
+      ],
+      "location": [
+        2.511,
+        -9.369,
+        3
+      ],
+      "material": "marrow-deep",
+      "rotation_deg": [
+        0,
+        0,
+        285
+      ]
+    },
+    {
+      "id": "rib-11",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.4,
+        0.4,
+        6
+      ],
+      "location": [
+        6.859,
+        -6.859,
+        3
+      ],
+      "material": "marrow-deep",
+      "rotation_deg": [
+        0,
+        0,
+        315
+      ]
+    },
+    {
+      "id": "rib-12",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.4,
+        0.4,
+        6
+      ],
+      "location": [
+        9.369,
+        -2.511,
+        3
+      ],
+      "material": "marrow-deep",
+      "rotation_deg": [
+        0,
+        0,
+        345
+      ]
+    }
+  ],
+  "light_colors": {
+    "dome-glow": [
+      0.5,
+      0.7,
+      0.88
+    ],
+    "bloom-1": [
+      0.55,
+      0.7,
+      1.0
+    ],
+    "bloom-4": [
+      0.7,
+      0.55,
+      1.0
+    ],
+    "bloom-7": [
+      0.55,
+      0.7,
+      1.0
+    ],
+    "bloom-10": [
+      0.7,
+      0.55,
+      1.0
+    ]
+  },
+  "player_start": {
+    "location": [
+      0,
+      -4,
+      0
+    ],
+    "facing_deg": 0
+  },
+  "interactions": [
+    {
+      "prop": "growth-1",
+      "verb": "Hum"
+    },
+    {
+      "prop": "growth-2",
+      "verb": "Hum"
+    },
+    {
+      "prop": "growth-3",
+      "verb": "Hum"
+    },
+    {
+      "prop": "growth-4",
+      "verb": "Hum"
+    },
+    {
+      "prop": "growth-5",
+      "verb": "Hum"
+    },
+    {
+      "prop": "growth-6",
+      "verb": "Hum"
+    },
+    {
+      "prop": "growth-7",
+      "verb": "Hum"
+    },
+    {
+      "prop": "growth-8",
+      "verb": "Hum"
+    },
+    {
+      "prop": "growth-9",
+      "verb": "Hum"
+    },
+    {
+      "prop": "growth-10",
+      "verb": "Hum"
+    },
+    {
+      "prop": "growth-11",
+      "verb": "Hum"
+    },
+    {
+      "prop": "growth-12",
+      "verb": "Hum"
+    },
+    {
+      "prop": "board-slab",
+      "verb": "Gather at the board",
+      "leads_to": "s1_song_1"
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "endless-temple",
+ "scene": "endless-temple/walled-yard",
+ "tag": "walled_yard",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/endless-temple/walled-yard/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 11:09:42",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 1.6,
+  "measure_after": 0.0,
+  "pack": 0.0,
+  "save": 0.1,
+  "total": 1.8
+ },
+ "tris_before": {
+  "objects": 11,
+  "tris": 132,
+  "tris_with_instances": 132
+ },
+ "script": "/workspace/job/refine/esc/endless_temple/refine_endless_temple.py",
+ "refine": {
+  "fits": {
+   "shrine-heap": {
+    "model_dims_m": [
+     1.297,
+     1.282,
+     1.2
+    ],
+    "box_m": [
+     0.4,
+     0.4,
+     0.6
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.5,
+    "worst_side_ratio": 1.62
+   }
+  },
+  "changed": [
+   "wall-west -> bevelled solid, plaster",
+   "wall-east-front -> bevelled solid, plaster",
+   "wall-east-lintel -> bevelled solid, plaster",
+   "wall-east-back -> bevelled solid, plaster",
+   "wall-south -> bevelled solid, plaster",
+   "wall-north -> bevelled solid, plaster",
+   "floor -> part of the ground sheet (soil)",
+   "bench -> bevelled solid, wood",
+   "painted-lizard -> bevelled solid, paint",
+   "stone-block -> bevelled solid, stone",
+   "prop shrine-heap -> model stone-cairn",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 2 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 9 story cameras"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -14.746,
+     1.647,
+     3.2
+    ],
+    "look_at": [
+     -1.6,
+     3.25,
+     1.0
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_seclusion",
+    "why": "the place from a little above head height",
+    "openness": 9.25
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -0.048,
+     1.836,
+     1.0
+    ],
+    "look_at": [
+     -1.6,
+     3.25,
+     0.33
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_seclusion",
+    "why": "close on 'shrine-heap' (0 interactions)",
+    "openness": 2.51
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     2.78,
+     1.6
+    ],
+    "look_at": [
+     0.0,
+     -2.0,
+     1.4
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s3_seclusion",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 3.91
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_high",
+   "RF_Cam_Story_07_leading",
+   "RF_Cam_Story_08_high",
+   "RF_Cam_Story_09_low"
+  ],
+  "lights": [
+   {
+    "scene": "s3_seclusion",
+    "key": "dusk-sun",
+    "type": "SUN",
+    "energy": 2.0,
+    "world_strength": 0.5,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "exposure: every scene +0.8 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 5 (reveal, bench) not placed: subject blocked x44, against or inside geometry x25, outside the set x12",
+   "storycam: shot 8 (silhouette, walls) not placed: subject blocked x10, outside the set x2"
+  ]
+ },
+ "added_objects": 31,
+ "cameras": {
+  "kept": [
+   "s3_seclusion"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_high",
+   "RF_Cam_Story_07_leading",
+   "RF_Cam_Story_08_high",
+   "RF_Cam_Story_09_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 15,
+  "tris": 105568,
+  "tris_with_instances": 105568
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 6831324,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "endless-temple/stone-cairn",
+   "section": "esc_comfy",
+   "file": "stone-cairn.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 15 objects, 132 triangles, 1 cameras",
+  "0s esc endless-temple/walled-yard: exterior, 10 pieces, 1 props, 1 scenes, tier 3",
+  "0s ground: 81 x 81 lines, 6241 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m",
+  "1s prop RF_walled_yard_Prop_shrine-heap: 1 objects from stone-cairn.glb",
+  "1s props: 1 swapped, 0 without a usable model",
+  "1s interface: found 0 devices: ",
+  "1s storycam: plan: 15 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "1s storycam: set 8.6 x 8.6 x 4.6 m, exterior, floor -0.23; 0 doors, 1 entries, 2 lights, 0 lamps, 0 mirrors",
+  "2s storycam: placed 9 of 15 shots (32572 rays)",
+  "2s saved refined.blend: 132 -> 105568 triangles, 31 objects added"
+ ]
+}

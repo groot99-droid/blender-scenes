@@ -1,0 +1,91 @@
+{
+  "assets": [
+    {
+      "name": "shrine-heap",
+      "glb": "models/stone-cairn.glb",
+      "target_height_m": 0.6,
+      "location": [
+        -1.6,
+        3.25,
+        0.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "dusk-sun",
+      "type": "SUN",
+      "location": [
+        -6.0,
+        0.0,
+        6.0
+      ],
+      "energy": 2.0,
+      "size": 1,
+      "look_at": [
+        2.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "violet-sky",
+      "type": "AREA",
+      "location": [
+        0.0,
+        0.0,
+        6.0
+      ],
+      "energy": 300,
+      "size": 8,
+      "look_at": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      0.0,
+      2.9,
+      0.95
+    ],
+    "look_at": [
+      0.0,
+      -2.0,
+      1.4
+    ],
+    "lens_mm": 28
+  },
+  "world": {
+    "color": [
+      0.42,
+      0.3,
+      0.55
+    ],
+    "strength": 0.5
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_seclusion.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_seclusion.blend",
+    "glb": "s3_seclusion.glb",
+    "include_floor": false
+  }
+}

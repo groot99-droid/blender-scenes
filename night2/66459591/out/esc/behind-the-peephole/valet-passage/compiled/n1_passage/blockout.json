@@ -1,0 +1,618 @@
+{
+  "game": "behind-the-peephole",
+  "location": "valet-passage",
+  "scene": "n1_passage",
+  "materials": {
+    "bottle-green": {
+      "color": [
+        0.18,
+        0.275,
+        0.196
+      ],
+      "roughness": 0.9
+    },
+    "varnish": {
+      "color": [
+        0.29,
+        0.18,
+        0.11
+      ],
+      "roughness": 0.45
+    },
+    "floorboards": {
+      "color": [
+        0.353,
+        0.263,
+        0.188
+      ],
+      "roughness": 0.7
+    },
+    "runner": {
+      "color": [
+        0.42,
+        0.353,
+        0.243
+      ],
+      "roughness": 0.95
+    },
+    "lightwell-glass": {
+      "color": [
+        0.62,
+        0.686,
+        0.749
+      ],
+      "roughness": 0.1,
+      "emission": 0.4
+    },
+    "brass": {
+      "color": [
+        0.69,
+        0.553,
+        0.341
+      ],
+      "roughness": 0.35,
+      "metallic": 0.8
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        64.0,
+        1.4,
+        0.1
+      ],
+      "location": [
+        0,
+        0,
+        -0.05
+      ],
+      "material": "floorboards"
+    },
+    {
+      "id": "runner",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        62.0,
+        0.7,
+        0.01
+      ],
+      "location": [
+        0,
+        -0.1,
+        0.005
+      ],
+      "material": "runner",
+      "collide": false
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        64.0,
+        1.4,
+        0.1
+      ],
+      "location": [
+        0,
+        0,
+        2.45
+      ],
+      "material": "varnish"
+    },
+    {
+      "id": "wall-north",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        64.0,
+        0.15,
+        2.4
+      ],
+      "location": [
+        0,
+        0.775,
+        1.2
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "wainscot-north",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        64.0,
+        0.03,
+        0.9
+      ],
+      "location": [
+        0,
+        0.685,
+        0.45
+      ],
+      "material": "varnish"
+    },
+    {
+      "id": "dado-north",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        64.0,
+        0.05,
+        0.05
+      ],
+      "location": [
+        0,
+        0.675,
+        0.92
+      ],
+      "material": "varnish"
+    },
+    {
+      "id": "wall-south-lower",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        64.0,
+        0.15,
+        1.7
+      ],
+      "location": [
+        0,
+        -0.775,
+        0.85
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "wall-south-upper",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        64.0,
+        0.15,
+        0.2
+      ],
+      "location": [
+        0,
+        -0.775,
+        2.3
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "wainscot-south",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        64.0,
+        0.03,
+        0.9
+      ],
+      "location": [
+        0,
+        -0.685,
+        0.45
+      ],
+      "material": "varnish"
+    },
+    {
+      "id": "wall-south-band-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        20.0,
+        0.15,
+        0.5
+      ],
+      "location": [
+        -22.0,
+        -0.775,
+        1.95
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "wall-south-pier-1",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.5,
+        0.15,
+        0.5
+      ],
+      "location": [
+        -10.75,
+        -0.775,
+        1.95
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "wall-south-pier-2",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.5,
+        0.15,
+        0.5
+      ],
+      "location": [
+        -9.25,
+        -0.775,
+        1.95
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "wall-south-band-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        40.0,
+        0.15,
+        0.5
+      ],
+      "location": [
+        12.0,
+        -0.775,
+        1.95
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "lightwell-window-1",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        1.0,
+        0.05,
+        0.5
+      ],
+      "location": [
+        -11.5,
+        -0.7,
+        1.95
+      ],
+      "material": "lightwell-glass",
+      "collide": false
+    },
+    {
+      "id": "lightwell-window-2",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        1.0,
+        0.05,
+        0.5
+      ],
+      "location": [
+        -10.0,
+        -0.7,
+        1.95
+      ],
+      "material": "lightwell-glass",
+      "collide": false
+    },
+    {
+      "id": "lightwell-window-3",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        1.0,
+        0.05,
+        0.5
+      ],
+      "location": [
+        -8.5,
+        -0.7,
+        1.95
+      ],
+      "material": "lightwell-glass",
+      "collide": false
+    },
+    {
+      "id": "wall-west-north",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        0.3,
+        2.4
+      ],
+      "location": [
+        -32.075,
+        0.55,
+        1.2
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "wall-west-south",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        0.3,
+        2.4
+      ],
+      "location": [
+        -32.075,
+        -0.55,
+        1.2
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "wall-west-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        0.8,
+        0.35
+      ],
+      "location": [
+        -32.075,
+        0,
+        2.225
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "office-door-leaf",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.05,
+        0.8,
+        2.05
+      ],
+      "location": [
+        -32.075,
+        0,
+        1.025
+      ],
+      "material": "varnish"
+    },
+    {
+      "id": "wall-east-north",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        0.3,
+        2.4
+      ],
+      "location": [
+        32.075,
+        0.55,
+        1.2
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "wall-east-south",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        0.3,
+        2.4
+      ],
+      "location": [
+        32.075,
+        -0.55,
+        1.2
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "wall-east-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        0.8,
+        0.35
+      ],
+      "location": [
+        32.075,
+        0,
+        2.225
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "stair-door-leaf",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.05,
+        0.8,
+        2.05
+      ],
+      "location": [
+        32.075,
+        0,
+        1.025
+      ],
+      "material": "varnish"
+    },
+    {
+      "id": "loose-board-1",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.18,
+        1.2,
+        0.012
+      ],
+      "location": [
+        7.2,
+        0,
+        0.006
+      ],
+      "material": "varnish",
+      "collide": false
+    },
+    {
+      "id": "loose-board-2",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.18,
+        1.2,
+        0.012
+      ],
+      "location": [
+        7.65,
+        0,
+        0.006
+      ],
+      "material": "varnish",
+      "collide": false
+    },
+    {
+      "id": "loose-board-3",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.18,
+        1.2,
+        0.012
+      ],
+      "location": [
+        8.1,
+        0,
+        0.006
+      ],
+      "material": "varnish",
+      "collide": false
+    },
+    {
+      "id": "loose-board-4",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.18,
+        1.2,
+        0.012
+      ],
+      "location": [
+        8.55,
+        0,
+        0.006
+      ],
+      "material": "varnish",
+      "collide": false
+    },
+    {
+      "id": "valet-plate",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.3,
+        0.01,
+        0.1
+      ],
+      "location": [
+        31.4,
+        0.68,
+        1.6
+      ],
+      "material": "brass",
+      "collide": false
+    }
+  ],
+  "light_colors": {
+    "sconce-04": [
+      1.0,
+      0.66,
+      0.33
+    ],
+    "sconce-20": [
+      1.0,
+      0.66,
+      0.33
+    ],
+    "sconce-28": [
+      1.0,
+      0.66,
+      0.33
+    ],
+    "sconce-36": [
+      1.0,
+      0.66,
+      0.33
+    ],
+    "sconce-52": [
+      1.0,
+      0.66,
+      0.33
+    ],
+    "sconce-60": [
+      1.0,
+      0.66,
+      0.33
+    ],
+    "rose-401-glow": [
+      1.0,
+      0.66,
+      0.33
+    ],
+    "rose-402-glow": [
+      1.0,
+      0.66,
+      0.33
+    ],
+    "rose-403-glow": [
+      1.0,
+      0.66,
+      0.33
+    ],
+    "rose-404-glow": [
+      1.0,
+      0.66,
+      0.33
+    ],
+    "rose-405-glow": [
+      1.0,
+      0.66,
+      0.33
+    ],
+    "rose-406-glow": [
+      1.0,
+      0.66,
+      0.33
+    ],
+    "lightwell-night": [
+      0.62,
+      0.72,
+      0.85
+    ]
+  },
+  "player_start": {
+    "location": [
+      30.6,
+      0,
+      0
+    ],
+    "facing_deg": 90
+  },
+  "interactions": [
+    {
+      "prop": "rose-406",
+      "verb": "Look",
+      "leads_to": "n1_first_look"
+    },
+    {
+      "prop": "lost-property",
+      "verb": "Try the cabinet (locked)"
+    }
+  ]
+}

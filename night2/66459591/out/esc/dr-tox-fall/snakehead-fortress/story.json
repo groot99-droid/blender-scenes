@@ -1,0 +1,137 @@
+{
+ "scene": "dr-tox-fall/snakehead-fortress",
+ "props": [
+  {
+   "id": "batch_log",
+   "type": "note",
+   "what": "The batch log under the lamp.",
+   "root": "RF_snakehead_fortress_Lore_batch_log",
+   "at": [
+    -17.303,
+    -11.596,
+    1.85
+   ],
+   "scenes": null,
+   "tries": 13,
+   "support": "RF_snakehead_fortress_Prop_bench_batch-bench",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 12.9,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 2
+  },
+  {
+   "id": "fort_vial",
+   "type": "vial",
+   "what": "A finished vial.",
+   "root": "RF_snakehead_fortress_Lore_fort_vial",
+   "at": [
+    -16.729,
+    -11.582,
+    0.806
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_snakehead_fortress_Prop_bench_batch-bench",
+   "gap_mm": 0.4,
+   "spread_mm": 1.57,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 3
+  },
+  {
+   "id": "fort_syringe",
+   "type": "syringe",
+   "what": "The lead-shielded syringe.",
+   "root": "RF_snakehead_fortress_Lore_fort_syringe",
+   "at": [
+    -16.88,
+    -11.404,
+    0.801
+   ],
+   "scenes": null,
+   "tries": 7,
+   "support": "RF_snakehead_fortress_Prop_bench_batch-bench",
+   "gap_mm": 0.4,
+   "spread_mm": 0.47,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 3
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "lamp",
+   "kind": [
+    "silhouette",
+    "low"
+   ],
+   "esc_scene": "s3_fortress_lamp",
+   "focus": "['prop:lamp', 'prop:bench']"
+  },
+  {
+   "id": "log",
+   "kind": "insert",
+   "esc_scene": "s3_fortress_bench",
+   "focus": "['lore:batch_log', 'lore:fort_syringe']"
+  },
+  {
+   "id": "names",
+   "kind": [
+    "insert",
+    "reveal"
+   ],
+   "esc_scene": "s3_fortress_workshop",
+   "focus": "['prop:names', 'lore:name_card_1']"
+  },
+  {
+   "id": "vise",
+   "kind": "insert",
+   "esc_scene": "s3_fortress_workshop",
+   "focus": "['prop:vise']"
+  },
+  {
+   "id": "cells",
+   "kind": "reflection",
+   "esc_scene": null,
+   "focus": "['piece:cell-fronts']"
+  },
+  {
+   "id": "hall",
+   "kind": "high",
+   "esc_scene": "s3_fortress_rite",
+   "focus": "['prop:cot-2', 'prop:cot-3']"
+  },
+  {
+   "id": "blades",
+   "kind": "insert",
+   "esc_scene": "s3_fortress_following",
+   "focus": "['prop:blades']"
+  },
+  {
+   "id": "breach",
+   "kind": "ots",
+   "esc_scene": "s3_fortress_lamp",
+   "focus": "['piece:breach', 'piece:rubble']"
+  }
+ ],
+ "problems": [
+  "lore prop name_card_1 left out: wall not flat under a corner",
+  "lore prop name_card_2 left out: wall not flat under a corner",
+  "lore prop blanket left out: surface under it steps 567 mm (an edge); surface under it steps 568 mm (an edge); surface under it steps 569 mm (an edge); surface under it steps 570 mm (an edge); the surface under it is too steep"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_low",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_reveal",
+  "RF_Cam_Story_06_insert",
+  "RF_Cam_Story_07_high"
+ ]
+}

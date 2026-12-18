@@ -1,0 +1,451 @@
+{
+  "game": "endless-temple",
+  "location": "pantry",
+  "scene": "s3_pantry_c8",
+  "materials": {
+    "stone-floor": {
+      "color": [
+        0.35,
+        0.3,
+        0.25
+      ],
+      "roughness": 0.95
+    },
+    "plaster": {
+      "color": [
+        0.58,
+        0.48,
+        0.34
+      ],
+      "roughness": 0.9
+    },
+    "dark-walnut": {
+      "color": [
+        0.25,
+        0.16,
+        0.1
+      ],
+      "roughness": 0.75
+    },
+    "iron": {
+      "color": [
+        0.15,
+        0.14,
+        0.13
+      ],
+      "roughness": 0.5,
+      "metallic": 0.8
+    },
+    "amber-glass": {
+      "color": [
+        0.95,
+        0.7,
+        0.35
+      ],
+      "roughness": 0.1,
+      "emission": 0.6
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        6.0,
+        4.0,
+        0.1
+      ],
+      "location": [
+        0.0,
+        0.0,
+        -0.05
+      ],
+      "material": "stone-floor"
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        6.0,
+        4.0,
+        0.1
+      ],
+      "location": [
+        0.0,
+        0.0,
+        4.05
+      ],
+      "material": "dark-walnut"
+    },
+    {
+      "id": "wall-north",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        6.0,
+        0.15,
+        4.0
+      ],
+      "location": [
+        0.0,
+        2.075,
+        2.0
+      ],
+      "material": "plaster"
+    },
+    {
+      "id": "wall-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        4.0,
+        4.0
+      ],
+      "location": [
+        3.075,
+        0.0,
+        2.0
+      ],
+      "material": "plaster"
+    },
+    {
+      "id": "wall-west-low",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        4.0,
+        2.6
+      ],
+      "location": [
+        -3.075,
+        0.0,
+        1.3
+      ],
+      "material": "plaster"
+    },
+    {
+      "id": "wall-west-high",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        4.0,
+        0.6
+      ],
+      "location": [
+        -3.075,
+        0.0,
+        3.7
+      ],
+      "material": "plaster"
+    },
+    {
+      "id": "wall-west-front",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        2.6,
+        0.8
+      ],
+      "location": [
+        -3.075,
+        -0.7,
+        3.0
+      ],
+      "material": "plaster"
+    },
+    {
+      "id": "wall-west-back",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        0.6,
+        0.8
+      ],
+      "location": [
+        -3.075,
+        1.7,
+        3.0
+      ],
+      "material": "plaster"
+    },
+    {
+      "id": "window-small",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        0.05,
+        0.8,
+        0.8
+      ],
+      "location": [
+        -3.0,
+        1.0,
+        3.0
+      ],
+      "material": "amber-glass",
+      "collide": false
+    },
+    {
+      "id": "wall-south-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        2.4,
+        0.15,
+        4.0
+      ],
+      "location": [
+        -1.8,
+        -2.075,
+        2.0
+      ],
+      "material": "plaster"
+    },
+    {
+      "id": "wall-south-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        2.4,
+        0.15,
+        4.0
+      ],
+      "location": [
+        1.8,
+        -2.075,
+        2.0
+      ],
+      "material": "plaster"
+    },
+    {
+      "id": "wall-south-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1.2,
+        0.15,
+        0.8
+      ],
+      "location": [
+        0.0,
+        -2.075,
+        3.6
+      ],
+      "material": "plaster"
+    },
+    {
+      "id": "stove",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.8,
+        0.6,
+        1.2
+      ],
+      "location": [
+        -2.4,
+        -1.0,
+        0.6
+      ],
+      "material": "iron"
+    },
+    {
+      "id": "table",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        1.2,
+        0.6,
+        0.85
+      ],
+      "location": [
+        2.2,
+        -1.2,
+        0.425
+      ],
+      "material": "dark-walnut"
+    },
+    {
+      "id": "ledge-north-1",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        5.6,
+        0.4,
+        0.04
+      ],
+      "location": [
+        0.0,
+        1.8,
+        0.88
+      ],
+      "material": "dark-walnut"
+    },
+    {
+      "id": "ledge-north-2",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        5.6,
+        0.4,
+        0.04
+      ],
+      "location": [
+        0.0,
+        1.8,
+        1.58
+      ],
+      "material": "dark-walnut"
+    },
+    {
+      "id": "ledge-north-3",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        5.6,
+        0.4,
+        0.04
+      ],
+      "location": [
+        0.0,
+        1.8,
+        2.28
+      ],
+      "material": "dark-walnut"
+    },
+    {
+      "id": "ledge-north-4",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        5.6,
+        0.4,
+        0.04
+      ],
+      "location": [
+        0.0,
+        1.8,
+        2.98
+      ],
+      "material": "dark-walnut"
+    },
+    {
+      "id": "ledge-east-1",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.4,
+        2.6,
+        0.04
+      ],
+      "location": [
+        2.8,
+        0.6,
+        0.88
+      ],
+      "material": "dark-walnut"
+    },
+    {
+      "id": "ledge-east-2",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.4,
+        2.6,
+        0.04
+      ],
+      "location": [
+        2.8,
+        0.6,
+        1.58
+      ],
+      "material": "dark-walnut"
+    },
+    {
+      "id": "ledge-east-3",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.4,
+        2.6,
+        0.04
+      ],
+      "location": [
+        2.8,
+        0.6,
+        2.28
+      ],
+      "material": "dark-walnut"
+    },
+    {
+      "id": "ledge-west-1",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.4,
+        2.4,
+        0.04
+      ],
+      "location": [
+        -2.8,
+        0.7,
+        1.28
+      ],
+      "material": "dark-walnut"
+    },
+    {
+      "id": "ledge-west-2",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.4,
+        2.4,
+        0.04
+      ],
+      "location": [
+        -2.8,
+        0.7,
+        1.98
+      ],
+      "material": "dark-walnut"
+    }
+  ],
+  "light_colors": {
+    "candle": [
+      1.0,
+      0.7,
+      0.4
+    ],
+    "window-night": [
+      0.45,
+      0.55,
+      0.8
+    ]
+  },
+  "player_start": {
+    "location": [
+      0.0,
+      -1.5,
+      0.0
+    ],
+    "facing_deg": 0.0
+  },
+  "interactions": [
+    {
+      "prop": "kettle",
+      "verb": "Put the kettle on"
+    },
+    {
+      "prop": "tin-last",
+      "verb": "Take down the last tin",
+      "leads_to": "g_tea_c8"
+    }
+  ]
+}

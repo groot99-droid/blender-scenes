@@ -1,0 +1,155 @@
+{
+  "assets": [
+    {
+      "name": "mirror",
+      "glb": "models/dressing-mirror.glb",
+      "target_height_m": 2.2,
+      "location": [
+        0,
+        74.6,
+        3.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        180
+      ],
+      "ground": true
+    },
+    {
+      "name": "insignia",
+      "glb": "models/insignia-case.glb",
+      "target_height_m": 0.15,
+      "location": [
+        2.5,
+        74,
+        4.1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": false
+    },
+    {
+      "name": "lectern",
+      "glb": "models/ceremony-lectern.glb",
+      "target_height_m": 1.2,
+      "location": [
+        0,
+        56,
+        3
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "screen-west",
+      "glb": "models/broadcast-screen.glb",
+      "target_height_m": 40.0,
+      "location": [
+        -60,
+        20,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        60
+      ],
+      "ground": true
+    },
+    {
+      "name": "screen-east",
+      "glb": "models/broadcast-screen.glb",
+      "target_height_m": 40.0,
+      "location": [
+        60,
+        20,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -60
+      ],
+      "ground": true
+    },
+    {
+      "name": "screen-south",
+      "glb": "models/broadcast-screen.glb",
+      "target_height_m": 40.0,
+      "location": [
+        0,
+        -70,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "amber-warm",
+      "type": "AREA",
+      "location": [
+        0,
+        71,
+        6
+      ],
+      "energy": 600,
+      "size": 3,
+      "look_at": [
+        0,
+        74,
+        4
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      0,
+      70,
+      4.7
+    ],
+    "look_at": [
+      0,
+      74.6,
+      4.4
+    ],
+    "lens_mm": 50
+  },
+  "world": {
+    "color": [
+      0.55,
+      0.4,
+      0.25
+    ],
+    "strength": 0.5
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_spire_mirror.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_spire_mirror.blend",
+    "glb": "s3_spire_mirror.glb",
+    "include_floor": false
+  }
+}

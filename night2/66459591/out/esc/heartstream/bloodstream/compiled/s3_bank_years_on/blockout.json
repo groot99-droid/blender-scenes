@@ -1,0 +1,335 @@
+{
+  "game": "heartstream",
+  "location": "bloodstream",
+  "scene": "s3_bank_years_on",
+  "materials": {
+    "crimson-deep": {
+      "color": [
+        0.478,
+        0.063,
+        0.125
+      ],
+      "roughness": 0.45
+    },
+    "crimson": {
+      "color": [
+        0.702,
+        0.125,
+        0.18
+      ],
+      "roughness": 0.4
+    },
+    "blood-water": {
+      "color": [
+        0.702,
+        0.125,
+        0.18
+      ],
+      "roughness": 0.1,
+      "emission": 0.8
+    },
+    "blood-calm": {
+      "color": [
+        0.478,
+        0.063,
+        0.125
+      ],
+      "roughness": 0.02,
+      "emission": 0.5
+    },
+    "red-glow": {
+      "color": [
+        0.878,
+        0.376,
+        0.227
+      ],
+      "roughness": 0.4,
+      "emission": 1.5
+    }
+  },
+  "pieces": [
+    {
+      "id": "riverbed",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        1200,
+        120,
+        0.5
+      ],
+      "location": [
+        0,
+        0,
+        -0.45
+      ],
+      "material": "crimson-deep"
+    },
+    {
+      "id": "river",
+      "shape": "box",
+      "role": "water",
+      "size_m": [
+        1200,
+        100,
+        0.2
+      ],
+      "location": [
+        0,
+        0,
+        -0.1
+      ],
+      "material": "blood-water",
+      "collide": false
+    },
+    {
+      "id": "cliff-north",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1200,
+        4,
+        60
+      ],
+      "location": [
+        0,
+        61,
+        30.0
+      ],
+      "material": "crimson"
+    },
+    {
+      "id": "cliff-south",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1200,
+        4,
+        60
+      ],
+      "location": [
+        0,
+        -61,
+        30.0
+      ],
+      "material": "crimson"
+    },
+    {
+      "id": "rim-north",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        1200,
+        2,
+        1
+      ],
+      "location": [
+        0,
+        60,
+        60
+      ],
+      "material": "red-glow",
+      "collide": false
+    },
+    {
+      "id": "rim-south",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        1200,
+        2,
+        1
+      ],
+      "location": [
+        0,
+        -60,
+        60
+      ],
+      "material": "red-glow",
+      "collide": false
+    },
+    {
+      "id": "bank-landing",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        160,
+        22,
+        1.0
+      ],
+      "location": [
+        -500,
+        -48,
+        0.5
+      ],
+      "material": "crimson-deep"
+    },
+    {
+      "id": "calm-pool",
+      "shape": "cylinder",
+      "role": "water",
+      "size_m": [
+        30,
+        16,
+        0.25
+      ],
+      "location": [
+        -470,
+        -36,
+        0.02
+      ],
+      "material": "blood-calm",
+      "collide": false
+    },
+    {
+      "id": "shaft-exit",
+      "shape": "cylinder",
+      "role": "opening",
+      "size_m": [
+        5,
+        5,
+        1
+      ],
+      "location": [
+        -540,
+        -58.6,
+        3.5
+      ],
+      "material": "red-glow",
+      "rotation_deg": [
+        90,
+        0,
+        0
+      ],
+      "collide": false
+    },
+    {
+      "id": "headland-1",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        80,
+        30,
+        3
+      ],
+      "location": [
+        -300,
+        42,
+        1.5
+      ],
+      "material": "crimson-deep"
+    },
+    {
+      "id": "headland-2",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        90,
+        28,
+        3
+      ],
+      "location": [
+        -60,
+        -43,
+        1.5
+      ],
+      "material": "crimson-deep"
+    },
+    {
+      "id": "headland-3",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        80,
+        30,
+        3
+      ],
+      "location": [
+        200,
+        42,
+        1.5
+      ],
+      "material": "crimson-deep"
+    },
+    {
+      "id": "headland-4",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        90,
+        28,
+        3
+      ],
+      "location": [
+        420,
+        -43,
+        1.5
+      ],
+      "material": "crimson-deep"
+    },
+    {
+      "id": "upstream",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        2,
+        100,
+        40
+      ],
+      "location": [
+        -599,
+        0,
+        20
+      ],
+      "material": "crimson-deep",
+      "collide": false
+    },
+    {
+      "id": "downstream",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        2,
+        100,
+        40
+      ],
+      "location": [
+        599,
+        0,
+        20
+      ],
+      "material": "crimson-deep",
+      "collide": false
+    }
+  ],
+  "light_colors": {
+    "canyon-sky": [
+      1.0,
+      0.6,
+      0.5
+    ],
+    "water-glow": [
+      1.0,
+      0.35,
+      0.25
+    ],
+    "flank-patch": [
+      0.91,
+      0.86,
+      0.77
+    ]
+  },
+  "player_start": {
+    "location": [
+      -520,
+      -46,
+      1.0
+    ],
+    "facing_deg": 312
+  },
+  "interactions": [
+    {
+      "prop": "raft",
+      "verb": "Lay your hand on the mark"
+    }
+  ]
+}

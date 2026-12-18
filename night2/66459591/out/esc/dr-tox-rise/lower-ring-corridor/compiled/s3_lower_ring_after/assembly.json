@@ -1,0 +1,187 @@
+{
+  "assets": [
+    {
+      "name": "transport",
+      "glb": "models/armoured-transport.glb",
+      "target_height_m": 3.2,
+      "location": [
+        -30,
+        2,
+        1.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        90
+      ],
+      "ground": true
+    },
+    {
+      "name": "emitter-1",
+      "glb": "models/barrier-emitter.glb",
+      "target_height_m": 1.4,
+      "location": [
+        -10,
+        4,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "emitter-2",
+      "glb": "models/barrier-emitter.glb",
+      "target_height_m": 1.4,
+      "location": [
+        5,
+        -3,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "emitter-3",
+      "glb": "models/barrier-emitter.glb",
+      "target_height_m": 1.4,
+      "location": [
+        20,
+        4,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "scaffold",
+      "glb": "models/collapsed-scaffold.glb",
+      "target_height_m": 5.0,
+      "location": [
+        12,
+        -4,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        15
+      ],
+      "ground": true
+    },
+    {
+      "name": "crate-1",
+      "glb": "models/supply-crate.glb",
+      "target_height_m": 0.8,
+      "location": [
+        28,
+        5,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "crate-2",
+      "glb": "models/supply-crate.glb",
+      "target_height_m": 0.8,
+      "location": [
+        29.5,
+        5.5,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        30
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "daylight-shaft",
+      "type": "AREA",
+      "location": [
+        10,
+        0,
+        11.5
+      ],
+      "energy": 3500,
+      "size": 6,
+      "look_at": [
+        10,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "wall-light",
+      "type": "AREA",
+      "location": [
+        5,
+        0,
+        3
+      ],
+      "energy": 600,
+      "size": 4,
+      "look_at": [
+        5,
+        -3,
+        1
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      0,
+      4,
+      1.7
+    ],
+    "look_at": [
+      5,
+      -3,
+      1.0
+    ],
+    "lens_mm": 35
+  },
+  "world": {
+    "color": [
+      0.25,
+      0.3,
+      0.31
+    ],
+    "strength": 0.45
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_lower_ring_after.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_lower_ring_after.blend",
+    "glb": "s3_lower_ring_after.glb",
+    "include_floor": false
+  }
+}

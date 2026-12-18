@@ -1,0 +1,263 @@
+{
+  "game": "dr-tox-rise",
+  "location": "idaho-river-town",
+  "scene": "s3_river_night",
+  "materials": {
+    "grass-dry": {
+      "color": [
+        0.48,
+        0.5,
+        0.4
+      ],
+      "roughness": 0.95
+    },
+    "asphalt": {
+      "color": [
+        0.3,
+        0.32,
+        0.33
+      ],
+      "roughness": 0.95
+    },
+    "river": {
+      "color": [
+        0.28,
+        0.34,
+        0.33
+      ],
+      "roughness": 0.1
+    },
+    "earth": {
+      "color": [
+        0.3,
+        0.26,
+        0.22
+      ],
+      "roughness": 1.0
+    },
+    "concrete": {
+      "color": [
+        0.37,
+        0.45,
+        0.46
+      ],
+      "roughness": 0.9
+    },
+    "brick": {
+      "color": [
+        0.45,
+        0.3,
+        0.26
+      ],
+      "roughness": 0.9
+    },
+    "steel": {
+      "color": [
+        0.5,
+        0.52,
+        0.53
+      ],
+      "roughness": 0.45,
+      "metallic": 0.8
+    },
+    "concrete-dark": {
+      "color": [
+        0.2,
+        0.24,
+        0.25
+      ],
+      "roughness": 0.92
+    }
+  },
+  "pieces": [
+    {
+      "id": "bank",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        120,
+        30,
+        1
+      ],
+      "location": [
+        0,
+        15,
+        -0.5
+      ],
+      "material": "grass-dry"
+    },
+    {
+      "id": "street",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        120,
+        50,
+        0.2
+      ],
+      "location": [
+        0,
+        -25,
+        -0.1
+      ],
+      "material": "asphalt"
+    },
+    {
+      "id": "river",
+      "shape": "box",
+      "role": "water",
+      "size_m": [
+        120,
+        24,
+        0.2
+      ],
+      "location": [
+        0,
+        30,
+        -0.4
+      ],
+      "material": "river",
+      "collide": false
+    },
+    {
+      "id": "far-bank",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        120,
+        6,
+        3
+      ],
+      "location": [
+        0,
+        39,
+        0.5
+      ],
+      "material": "earth"
+    },
+    {
+      "id": "headwall",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        8,
+        2,
+        4
+      ],
+      "location": [
+        20,
+        38,
+        2.5
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "storefronts-west",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        50,
+        10,
+        8
+      ],
+      "location": [
+        -30,
+        -40,
+        4
+      ],
+      "material": "brick"
+    },
+    {
+      "id": "storefronts-east",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        50,
+        10,
+        8
+      ],
+      "location": [
+        30,
+        -40,
+        4
+      ],
+      "material": "brick"
+    },
+    {
+      "id": "water-tower",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        6,
+        6,
+        18
+      ],
+      "location": [
+        -50,
+        -30,
+        9
+      ],
+      "material": "steel"
+    },
+    {
+      "id": "fence",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        100,
+        0.1,
+        1.8
+      ],
+      "location": [
+        0,
+        16,
+        0.9
+      ],
+      "material": "steel",
+      "collide": true
+    },
+    {
+      "id": "sky",
+      "shape": "plane",
+      "role": "sky",
+      "size_m": [
+        400,
+        400,
+        0
+      ],
+      "location": [
+        0,
+        0,
+        60
+      ],
+      "material": "concrete-dark"
+    }
+  ],
+  "light_colors": {
+    "red-flare": [
+      0.9,
+      0.12,
+      0.1
+    ],
+    "porch": [
+      1.0,
+      0.82,
+      0.55
+    ]
+  },
+  "player_start": {
+    "location": [
+      0,
+      10,
+      0
+    ],
+    "facing_deg": 0
+  },
+  "interactions": [
+    {
+      "prop": "pipe",
+      "verb": "Watch the pipe",
+      "leads_to": "s3_hospital_walkout"
+    }
+  ]
+}

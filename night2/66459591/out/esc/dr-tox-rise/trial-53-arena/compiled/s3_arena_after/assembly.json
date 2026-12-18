@@ -1,0 +1,123 @@
+{
+  "assets": [
+    {
+      "name": "rack",
+      "glb": "models/training-blade-rack.glb",
+      "target_height_m": 1.4,
+      "location": [
+        -12,
+        -14.5,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "blade-reese",
+      "glb": "models/training-blade.glb",
+      "target_height_m": 0.04,
+      "location": [
+        -4,
+        -2,
+        0.02
+      ],
+      "rotation_deg": [
+        90,
+        0,
+        30
+      ],
+      "ground": true
+    },
+    {
+      "name": "blade-cally",
+      "glb": "models/training-blade.glb",
+      "target_height_m": 0.04,
+      "location": [
+        4,
+        -2,
+        0.02
+      ],
+      "rotation_deg": [
+        90,
+        0,
+        140
+      ],
+      "ground": true
+    },
+    {
+      "name": "speaker-north",
+      "glb": "models/wall-speaker.glb",
+      "target_height_m": 0.4,
+      "location": [
+        0,
+        14.8,
+        8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        180
+      ],
+      "ground": false
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "emergency-red",
+      "type": "POINT",
+      "location": [
+        -10,
+        -14,
+        3
+      ],
+      "energy": 500,
+      "size": 0.5,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      0,
+      -12,
+      6
+    ],
+    "look_at": [
+      0,
+      0,
+      0
+    ],
+    "lens_mm": 28
+  },
+  "world": {
+    "color": [
+      0.05,
+      0.03,
+      0.03
+    ],
+    "strength": 0.15
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_arena_after.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_arena_after.blend",
+    "glb": "s3_arena_after.glb",
+    "include_floor": false
+  }
+}

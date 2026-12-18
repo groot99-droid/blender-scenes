@@ -1,0 +1,118 @@
+{
+  "assets": [
+    {
+      "name": "pillar-north",
+      "glb": "models/membrane-pillar.glb",
+      "target_height_m": 3.0,
+      "location": [
+        11.2,
+        2.2,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "pillar-south",
+      "glb": "models/membrane-pillar.glb",
+      "target_height_m": 3.0,
+      "location": [
+        11.2,
+        -2.2,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "from-the-bank",
+      "type": "AREA",
+      "location": [
+        11.5,
+        0,
+        2.5
+      ],
+      "energy": 1800,
+      "size": 3,
+      "look_at": [
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "wall-wash",
+      "type": "AREA",
+      "location": [
+        0,
+        -3,
+        5
+      ],
+      "energy": 500,
+      "size": 8,
+      "look_at": [
+        0,
+        5,
+        2.5
+      ]
+    },
+    {
+      "name": "shaft-heat",
+      "type": "POINT",
+      "location": [
+        -9.5,
+        -1,
+        0.6
+      ],
+      "energy": 200,
+      "size": 1.5
+    }
+  ],
+  "camera": {
+    "location": [
+      -6,
+      -3.8,
+      2.4
+    ],
+    "look_at": [
+      0,
+      5,
+      2.2
+    ],
+    "lens_mm": 24
+  },
+  "world": {
+    "color": [
+      0.3,
+      0.12,
+      0.08
+    ],
+    "strength": 0.4
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_stencil_gallery.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_stencil_gallery.blend",
+    "glb": "s3_stencil_gallery.glb",
+    "include_floor": false
+  }
+}

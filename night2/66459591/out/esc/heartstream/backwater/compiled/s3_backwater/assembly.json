@@ -1,0 +1,219 @@
+{
+  "assets": [
+    {
+      "name": "old-raft",
+      "glb": "models/raft.glb",
+      "target_height_m": 1.8,
+      "location": [
+        -12,
+        -24,
+        0.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        90
+      ],
+      "ground": true
+    },
+    {
+      "name": "finished-board",
+      "glb": "models/counter-board.glb",
+      "target_height_m": 0.12,
+      "location": [
+        -12,
+        -24,
+        0.6
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "keep-left",
+      "glb": "models/counter-piece.glb",
+      "target_height_m": 0.06,
+      "location": [
+        -12.42,
+        -24,
+        0.72
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "keep-right",
+      "glb": "models/counter-piece.glb",
+      "target_height_m": 0.06,
+      "location": [
+        -11.58,
+        -24,
+        0.72
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "left-hook",
+      "glb": "models/gift-hook.glb",
+      "target_height_m": 0.22,
+      "location": [
+        -12.45,
+        -24.5,
+        0.6
+      ],
+      "rotation_deg": [
+        90,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "left-awl",
+      "glb": "models/gift-awl.glb",
+      "target_height_m": 0.18,
+      "location": [
+        -12.15,
+        -24.5,
+        0.6
+      ],
+      "rotation_deg": [
+        90,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "left-comb",
+      "glb": "models/gift-comb.glb",
+      "target_height_m": 0.08,
+      "location": [
+        -11.85,
+        -24.5,
+        0.6
+      ],
+      "rotation_deg": [
+        90,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "left-flute",
+      "glb": "models/gift-flute.glb",
+      "target_height_m": 0.25,
+      "location": [
+        -11.55,
+        -24.5,
+        0.6
+      ],
+      "rotation_deg": [
+        90,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "flat-grey",
+      "type": "AREA",
+      "location": [
+        0,
+        0,
+        17
+      ],
+      "energy": 12000,
+      "size": 50,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "river-through-the-mouth",
+      "type": "AREA",
+      "location": [
+        39,
+        0,
+        3
+      ],
+      "energy": 6000,
+      "size": 10,
+      "look_at": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "on-the-board",
+      "type": "SPOT",
+      "location": [
+        -12,
+        -22,
+        5
+      ],
+      "energy": 600,
+      "size": 1.5,
+      "look_at": [
+        -12,
+        -24,
+        0.6
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      -4,
+      -12,
+      5
+    ],
+    "look_at": [
+      -12,
+      -24,
+      0.8
+    ],
+    "lens_mm": 32
+  },
+  "world": {
+    "color": [
+      0.4,
+      0.36,
+      0.36
+    ],
+    "strength": 0.5
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_backwater.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_backwater.blend",
+    "glb": "s3_backwater.glb",
+    "include_floor": false
+  }
+}

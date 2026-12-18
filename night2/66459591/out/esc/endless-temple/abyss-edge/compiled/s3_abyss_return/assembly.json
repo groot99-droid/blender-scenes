@@ -1,0 +1,134 @@
+{
+  "assets": [
+    {
+      "name": "cairn-flat-stones",
+      "glb": "models/stone-cairn.glb",
+      "target_height_m": 1.0,
+      "location": [
+        -5.0,
+        3.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "black-book",
+      "glb": "models/black-book.glb",
+      "target_height_m": 0.38,
+      "location": [
+        0.3,
+        -2.6,
+        0.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "candle",
+      "glb": "models/candlestick.glb",
+      "target_height_m": 0.3,
+      "location": [
+        -0.4,
+        -1.4,
+        0.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "mist-glow",
+      "type": "AREA",
+      "location": [
+        0.0,
+        9.0,
+        -3.0
+      ],
+      "energy": 400,
+      "size": 12,
+      "look_at": [
+        0.0,
+        9.0,
+        6.0
+      ]
+    },
+    {
+      "name": "cold-fill",
+      "type": "AREA",
+      "location": [
+        0.0,
+        -4.0,
+        10.0
+      ],
+      "energy": 60,
+      "size": 8,
+      "look_at": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "candle",
+      "type": "POINT",
+      "location": [
+        -0.4,
+        -1.4,
+        0.55
+      ],
+      "energy": 25,
+      "size": 0.05
+    }
+  ],
+  "camera": {
+    "location": [
+      0.0,
+      -2.0,
+      2.3
+    ],
+    "look_at": [
+      0.0,
+      6.0,
+      0.4
+    ],
+    "lens_mm": 24
+  },
+  "world": {
+    "color": [
+      0.04,
+      0.06,
+      0.1
+    ],
+    "strength": 0.2
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_abyss_return.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_abyss_return.blend",
+    "glb": "s3_abyss_return.glb",
+    "include_floor": false
+  }
+}

@@ -1,0 +1,237 @@
+{
+ "scene": "dr-tox-finale/final-arcology",
+ "project": "esc",
+ "family": "dr-tox-finale",
+ "blend": "/workspace/job/out/esc/dr-tox-finale/final-arcology/refined.blend",
+ "timings": {
+  "survey": 1.0,
+  "interior_test": 31.5,
+  "plan_fit": 3.5,
+  "light_overhead": 2.9,
+  "render_overhead": 218.0,
+  "light_map": 3.2,
+  "render_map": 445.6,
+  "annotate": 0.2,
+  "total": 705.9
+ },
+ "esc_frame": 1,
+ "own_content": {
+  "objects": 31,
+  "box": [
+   -40.0,
+   40.0,
+   -28.9,
+   29.0
+  ]
+ },
+ "loose_pieces_left_out": 0,
+ "cameras_left_out_of_bound": 1,
+ "bound": {
+  "x": [
+   -40.0,
+   29.98
+  ],
+  "y": [
+   -15.43,
+   30.25
+  ],
+  "floor": 0.0,
+  "top_p95": 29.65,
+  "region": [
+   -64.0,
+   64.0,
+   -52.9,
+   53.0
+  ],
+  "cameras_from": "RF_Cam",
+  "cameras": 3,
+  "objects_in_bound": 45,
+  "camera_points": {
+   "RF_Cam_Wide": [
+    38.9,
+    -28.9,
+    1.5
+   ],
+   "RF_Cam_Detail": [
+    -13.29,
+    -9.17,
+    2.38
+   ],
+   "RF_Cam_Entrance": [
+    1.5,
+    7.0,
+    1.6
+   ]
+  },
+  "interior_trim": {
+   "x": [
+    -40.0,
+    39.9
+   ],
+   "y": [
+    -29.9,
+    30.25
+   ]
+  },
+  "final": {
+   "x": [
+    -40.37,
+    40.27
+   ],
+   "y": [
+    -30.59,
+    30.51
+   ]
+  }
+ },
+ "hidden": {
+  "fog_volumes": [
+   "RF_final_arcology_Haze"
+  ],
+  "world_volume_removed": false,
+  "enclosures": [],
+  "collision_meshes": []
+ },
+ "ray_points": {
+  "on_floor": 576,
+  "all": 576,
+  "used": 576
+ },
+ "yard_rays": 0.781,
+ "overhead_cut_above_floor": 2.2,
+ "kind": "interior",
+ "kind_why": "rays: 73% of the floor is under a ceiling or roof",
+ "cover": 0.733,
+ "auto_kind": "interior",
+ "ceiling_z": 29.25,
+ "cut_height": 2.3,
+ "cut_above_floor": 2.3,
+ "shader_cut_materials": 41,
+ "overhead_hidden": {
+  "from_camera": 3,
+  "instances_hidden": 0,
+  "cut": 4,
+  "cut_examples": [
+   "RF_final_arcology_PropSolid_panel",
+   "RF_final_arcology_WallCore_glass-wall",
+   "RF_final_arcology_WallCore_atrium-back",
+   "RF_final_arcology_GlassWallMullions"
+  ],
+  "hidden_examples": [
+   "RF_final_arcology_WallCore_plinth-face",
+   "RF_final_arcology_Solid_atrium-roof",
+   "RF_final_arcology_Battens_atrium-light"
+  ],
+  "still_standing_above_cut": [
+   [
+    26.0,
+    "RF_final_arcology_Diffusers_atrium-light",
+    "object"
+   ],
+   [
+    16.0,
+    "RF_final_arcology_Solid_vent-bank",
+    "object"
+   ],
+   [
+    10.0,
+    "RF_final_arcology_Prop_vent_exhaust-vent",
+    "object"
+   ]
+  ]
+ },
+ "device": "GPU",
+ "plan_fit": {
+  "probe_px": [
+   320,
+   241
+  ],
+  "region": [
+   -67.97,
+   67.87,
+   -50.95,
+   51.3
+  ],
+  "set_share": 0.346,
+  "components": 1,
+  "kept": 1,
+  "spills": 0,
+  "refit": [
+   -40.37,
+   40.27,
+   -30.59,
+   30.51
+  ],
+  "hidden_outside": 0,
+  "hidden_outside_examples": []
+ },
+ "overhead_pitch": 60.0,
+ "cameras": {
+  "overhead": {
+   "name": "OV_Overhead",
+   "location": [
+    -0.05,
+    -29.051,
+    51.304
+   ],
+   "rotation_euler_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "type": "PERSP",
+   "clip": [
+    0.58,
+    2232.1
+   ],
+   "res": [
+    1920,
+    1080
+   ],
+   "lens": 18.0,
+   "shift": [
+    0.0006,
+    -0.0577
+   ],
+   "pitch_deg": 60.0,
+   "azimuth_deg": 270,
+   "distance": 58.03
+  },
+  "map": {
+   "name": "OV_Map",
+   "location": [
+    -0.05,
+    -0.037,
+    32.0
+   ],
+   "rotation_euler_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "type": "ORTHO",
+   "clip": [
+    29.7,
+    232.0
+   ],
+   "res": [
+    1920,
+    1556
+   ],
+   "ortho_scale": 90.495
+  }
+ },
+ "light": {
+  "overhead": {
+   "set_mean": 0.168,
+   "set_share_of_frame": 0.625,
+   "fill": false
+  },
+  "map": {
+   "set_mean": 0.169,
+   "set_share_of_frame": 0.73,
+   "fill": false
+  }
+ },
+ "map_px_per_m": 21.217
+}

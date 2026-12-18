@@ -1,0 +1,122 @@
+{
+ "scene": "dr-tox-rise/lower-ring-corridor",
+ "props": [
+  {
+   "id": "rcc_plate",
+   "type": "plaque",
+   "what": "The plate on the emitter, stamped RCC.",
+   "root": "RF_lower_ring_corridor_Lore_rcc_plate",
+   "at": [
+    5.36,
+    -5.999,
+    1.0
+   ],
+   "scenes": null,
+   "tries": 6,
+   "support": "RF_lower_ring_corridor_Solid_shopfront-row",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 2
+  },
+  {
+   "id": "canister_1",
+   "type": "bottle",
+   "what": "A spent smoke canister.",
+   "root": "RF_lower_ring_corridor_Lore_canister_1",
+   "at": [
+    -6.0,
+    -1.0,
+    0.0
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_lower_ring_corridor_Solid_floor",
+   "gap_mm": 0.4,
+   "spread_mm": 0.0,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 10
+  },
+  {
+   "id": "canister_2",
+   "type": "bottle",
+   "what": "Another.",
+   "root": "RF_lower_ring_corridor_Lore_canister_2",
+   "at": [
+    1.5,
+    2.0,
+    0.0
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_lower_ring_corridor_Solid_floor",
+   "gap_mm": 0.4,
+   "spread_mm": 0.0,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 10
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "ramp",
+   "kind": [
+    "leading",
+    "establishing"
+   ],
+   "esc_scene": "s3_lower_ring",
+   "focus": "['piece:ramp']"
+  },
+  {
+   "id": "her",
+   "kind": [
+    "reveal",
+    "low"
+   ],
+   "esc_scene": "s3_lower_ring",
+   "focus": "['prop:scaffold']"
+  },
+  {
+   "id": "plate",
+   "kind": "insert",
+   "esc_scene": "s3_lower_ring_after",
+   "focus": "lore:rcc_plate"
+  },
+  {
+   "id": "walls",
+   "kind": "ots",
+   "esc_scene": "s3_lower_ring_after",
+   "focus": "['prop:emitter-2', 'prop:emitter-3']"
+  },
+  {
+   "id": "transport",
+   "kind": "low",
+   "esc_scene": null,
+   "focus": "['prop:transport']"
+  },
+  {
+   "id": "canister",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "lore:canister_1"
+  }
+ ],
+ "problems": [
+  "lore prop crate_stencil left out: not a wall (normal z 0.39); wall not flat under a corner"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_entrance",
+  "RF_Cam_Story_02_leading",
+  "RF_Cam_Story_03_establishing",
+  "RF_Cam_Story_04_reveal",
+  "RF_Cam_Story_05_low",
+  "RF_Cam_Story_06_insert",
+  "RF_Cam_Story_07_low",
+  "RF_Cam_Story_08_insert"
+ ]
+}

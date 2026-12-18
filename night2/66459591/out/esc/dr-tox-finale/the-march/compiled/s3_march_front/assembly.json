@@ -1,0 +1,171 @@
+{
+  "assets": [
+    {
+      "name": "tower",
+      "glb": "models/water-tower.glb",
+      "target_height_m": 12.0,
+      "location": [
+        -100,
+        10,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "banner-1",
+      "glb": "models/banner-pole.glb",
+      "target_height_m": 3.6,
+      "location": [
+        30,
+        0,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        90
+      ],
+      "ground": true
+    },
+    {
+      "name": "banner-2",
+      "glb": "models/banner-pole.glb",
+      "target_height_m": 3.6,
+      "location": [
+        78,
+        0,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        90
+      ],
+      "ground": true
+    },
+    {
+      "name": "cart-2",
+      "glb": "models/march-handcart.glb",
+      "target_height_m": 1.2,
+      "location": [
+        34,
+        -4,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        90
+      ],
+      "ground": true
+    },
+    {
+      "name": "mast-1",
+      "glb": "models/floodlight-mast.glb",
+      "target_height_m": 9.0,
+      "location": [
+        98,
+        -20,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "mast-2",
+      "glb": "models/floodlight-mast.glb",
+      "target_height_m": 9.0,
+      "location": [
+        98,
+        20,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "dusk",
+      "type": "SUN",
+      "location": [
+        -60,
+        0,
+        6
+      ],
+      "energy": 1.2,
+      "size": 1,
+      "look_at": [
+        80,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "floods",
+      "type": "AREA",
+      "location": [
+        98,
+        0,
+        9
+      ],
+      "energy": 4000,
+      "size": 30,
+      "look_at": [
+        90,
+        0,
+        0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      74,
+      0,
+      1.6
+    ],
+    "look_at": [
+      104,
+      0,
+      4
+    ],
+    "lens_mm": 35
+  },
+  "world": {
+    "color": [
+      0.35,
+      0.38,
+      0.4
+    ],
+    "strength": 0.5
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_march_front.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_march_front.blend",
+    "glb": "s3_march_front.glb",
+    "include_floor": false
+  }
+}

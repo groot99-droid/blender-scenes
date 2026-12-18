@@ -1,0 +1,296 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "dr-tox-rise",
+ "scene": "dr-tox-rise/trial-53-arena",
+ "tag": "trial_53_arena",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/dr-tox-rise/trial-53-arena/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 10:47:46",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 3.5,
+  "measure_after": 0.0,
+  "pack": 0.0,
+  "save": 0.1,
+  "total": 3.7
+ },
+ "tris_before": {
+  "objects": 14,
+  "tris": 168,
+  "tris_with_instances": 168
+ },
+ "script": "/workspace/job/refine/esc/dr_tox_rise/refine_dr_tox_rise.py",
+ "refine": {
+  "fits": {
+   "rack": {
+    "model_dims_m": [
+     1.6,
+     0.236,
+     1.361
+    ],
+    "box_m": [
+     1.6,
+     0.5,
+     1.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0289,
+    "worst_side_ratio": 2.06
+   },
+   "blade-cally": {
+    "model_dims_m": [
+     0.184,
+     0.7,
+     0.099
+    ],
+    "box_m": [
+     0.08,
+     0.7,
+     0.04
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.57
+   },
+   "blade-reese": {
+    "model_dims_m": [
+     0.184,
+     0.7,
+     0.099
+    ],
+    "box_m": [
+     0.08,
+     0.7,
+     0.04
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.57
+   },
+   "speaker-north": {
+    "model_dims_m": [
+     0.4,
+     0.246,
+     0.545
+    ],
+    "box_m": [
+     0.4,
+     0.2,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.7345,
+    "worst_side_ratio": 1.36
+   }
+  },
+  "changed": [
+   "wall-west -> bevelled solid, stone",
+   "wall-east -> bevelled solid, stone",
+   "wall-south -> bevelled solid, stone",
+   "wall-north -> bevelled solid, stone",
+   "floor-west -> poured slabs with saw cuts",
+   "floor-east -> poured slabs with saw cuts",
+   "ceiling -> ceiling body, stone",
+   "seam -> bevelled solid, metal",
+   "gallery-glass -> family construction",
+   "door -> bevelled solid, metal",
+   "cast plinths along 2 concrete wall stretches",
+   "10 cast pilasters along the long concrete walls",
+   "prop rack -> model training-blade-rack",
+   "prop blade-cally -> model training-blade",
+   "prop blade-reese -> model training-blade",
+   "prop speaker-north -> model wall-speaker",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 2 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 9 story cameras"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     13.9,
+     13.9,
+     1.5
+    ],
+    "look_at": [
+     -5.25,
+     -0.462,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "s3_arena",
+    "why": "the whole room from its far corner",
+    "openness": 8.01
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     1.865,
+     -2.854,
+     1.02
+    ],
+    "look_at": [
+     4.0,
+     -2.0,
+     0.042
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_arena",
+    "why": "close on 'blade-cally' (1 interactions)",
+    "openness": 3.49
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -4.0,
+     -3.0,
+     1.6
+    ],
+    "look_at": [
+     -3.0,
+     -0.925,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_arena",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 7.75
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_ots",
+   "RF_Cam_Story_08_high",
+   "RF_Cam_Story_09_low"
+  ],
+  "lights": [
+   {
+    "scene": "s3_arena",
+    "key": "flood-north",
+    "type": "SPOT",
+    "energy": 6000,
+    "world_strength": 0.5,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": [
+     "flood-south"
+    ]
+   },
+   {
+    "scene": "s3_arena_after",
+    "key": "emergency-red",
+    "type": "POINT",
+    "energy": 500,
+    "world_strength": 0.15,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "prop 'blade-cally' moved -0.022 m to stand on what is under it",
+   "prop 'blade-reese' moved -0.020 m to stand on what is under it",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 3 (leading, seam) not placed: outside the set x8",
+   "storycam: shot 7 (low, speaker) not placed: outside the set x92, subject share 0.00 off x80, against or inside geometry x20",
+   "storycam: shot 8 (reflection, gallery) not placed: no candidates"
+  ]
+ },
+ "added_objects": 44,
+ "cameras": {
+  "kept": [
+   "s3_arena",
+   "s3_arena_after"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_ots",
+   "RF_Cam_Story_08_high",
+   "RF_Cam_Story_09_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 22,
+  "tris": 338342,
+  "tris_with_instances": 338342
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 18133581,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "dr-tox-rise/training-blade",
+   "section": "esc_comfy",
+   "file": "training-blade.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-rise/training-blade-rack",
+   "section": "esc_comfy",
+   "file": "training-blade-rack.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/wall-speaker",
+   "section": "esc_comfy",
+   "file": "wall-speaker.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 24 objects, 168 triangles, 2 cameras",
+  "0s esc dr-tox-rise/trial-53-arena: interior, 10 pieces, 4 props, 2 scenes, tier 3",
+  "1s prop RF_trial_53_arena_Prop_rack: 1 objects from training-blade-rack.glb",
+  "1s prop RF_trial_53_arena_Prop_blade-cally: 1 objects from training-blade.glb",
+  "2s prop RF_trial_53_arena_Prop_speaker-north: 1 objects from wall-speaker.glb",
+  "2s props: 4 swapped, 0 without a usable model",
+  "2s interface: found 0 devices: ",
+  "2s storycam: plan: 17 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "2s storycam: set 30.6 x 30.6 x 12.6 m, interior, floor -0.08; 1 doors, 1 entries, 2 lights, 0 lamps, 0 mirrors",
+  "4s storycam: placed 9 of 17 shots (2133 rays)",
+  "4s saved refined.blend: 168 -> 338342 triangles, 44 objects added"
+ ]
+}

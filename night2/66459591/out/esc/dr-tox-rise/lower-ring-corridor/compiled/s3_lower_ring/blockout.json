@@ -1,0 +1,185 @@
+{
+  "game": "dr-tox-rise",
+  "location": "lower-ring-corridor",
+  "scene": "s3_lower_ring",
+  "materials": {
+    "asphalt": {
+      "color": [
+        0.3,
+        0.32,
+        0.33
+      ],
+      "roughness": 0.95
+    },
+    "concrete": {
+      "color": [
+        0.37,
+        0.45,
+        0.46
+      ],
+      "roughness": 0.9
+    },
+    "concrete-dark": {
+      "color": [
+        0.2,
+        0.24,
+        0.25
+      ],
+      "roughness": 0.92
+    },
+    "glass": {
+      "color": [
+        0.55,
+        0.62,
+        0.63
+      ],
+      "roughness": 0.05,
+      "metallic": 0.0
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        80,
+        16,
+        0.2
+      ],
+      "location": [
+        0,
+        0,
+        -0.1
+      ],
+      "material": "asphalt"
+    },
+    {
+      "id": "wall-north",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        80,
+        0.3,
+        12
+      ],
+      "location": [
+        0,
+        8.15,
+        6.0
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "wall-south",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        80,
+        0.3,
+        12
+      ],
+      "location": [
+        0,
+        -8.15,
+        6.0
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        80,
+        16,
+        0.2
+      ],
+      "location": [
+        0,
+        0,
+        12.1
+      ],
+      "material": "concrete-dark"
+    },
+    {
+      "id": "ramp",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        10,
+        16,
+        1
+      ],
+      "location": [
+        -35,
+        0,
+        0.5
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "shopfront-row",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        60,
+        2,
+        4
+      ],
+      "location": [
+        0,
+        -7,
+        2
+      ],
+      "material": "concrete-dark"
+    },
+    {
+      "id": "daylight-slot",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        6,
+        2,
+        0.3
+      ],
+      "location": [
+        10,
+        0,
+        12
+      ],
+      "material": "glass"
+    }
+  ],
+  "light_colors": {
+    "transport-lights": [
+      0.92,
+      0.96,
+      0.96
+    ],
+    "daylight-shaft": [
+      0.86,
+      0.88,
+      0.86
+    ]
+  },
+  "player_start": {
+    "location": [
+      -25,
+      0,
+      1.0
+    ],
+    "facing_deg": 270
+  },
+  "interactions": [
+    {
+      "prop": "emitter-1",
+      "verb": "Raise the first wall",
+      "leads_to": "s2_barrier_1"
+    },
+    {
+      "prop": "scaffold",
+      "verb": "Look at her"
+    }
+  ]
+}

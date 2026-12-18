@@ -1,0 +1,223 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "man-eater",
+ "scene": "man-eater/the-pens",
+ "tag": "the_pens",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/man-eater/the-pens/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-17 22:56:53",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 15.7,
+  "measure_after": 0.1,
+  "pack": 0.0,
+  "save": 0.3,
+  "total": 16.2
+ },
+ "tris_before": {
+  "objects": 29,
+  "tris": 460,
+  "tris_with_instances": 460
+ },
+ "script": "/workspace/job/refine/esc/man_eater/refine_man_eater.py",
+ "refine": {
+  "fits": {
+   "pump-end": {
+    "model_dims_m": [
+     0.725,
+     0.606,
+     1.9
+    ],
+    "box_m": [
+     0.5,
+     0.5,
+     1.9
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.45
+   },
+   "stand-first": {
+    "model_dims_m": [
+     0.725,
+     0.606,
+     1.9
+    ],
+    "box_m": [
+     0.5,
+     0.5,
+     1.9
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.45
+   }
+  },
+  "changed": [
+   "wall-west-south -> bevelled solid, concrete",
+   "wall-west-lintel -> bevelled solid, concrete",
+   "wall-west-north -> bevelled solid, concrete",
+   "wall-east -> bevelled solid, concrete",
+   "wall-south -> bevelled solid, concrete",
+   "glass-head -> bevelled solid, concrete",
+   "wall-north -> bevelled solid, concrete",
+   "floor -> floor as a dressed solid, concrete",
+   "ceiling -> ceiling body, concrete",
+   "frost-floor -> bevelled solid, snow",
+   "light-rail -> bevelled solid, metal",
+   "tube-line -> bevelled solid, paint",
+   "list-scratched -> bevelled solid, paint",
+   "pier-1 -> bevelled solid, concrete",
+   "pier-2 -> bevelled solid, concrete",
+   "pier-3 -> bevelled solid, concrete",
+   "pier-4 -> bevelled solid, concrete",
+   "pier-5 -> bevelled solid, concrete",
+   "pier-6 -> bevelled solid, concrete",
+   "pier-7 -> bevelled solid, concrete",
+   "pier-8 -> bevelled solid, concrete",
+   "pier-9 -> bevelled solid, concrete",
+   "pier-10 -> bevelled solid, concrete",
+   "pier-11 -> bevelled solid, concrete",
+   "pier-12 -> bevelled solid, concrete",
+   "pier-13 -> bevelled solid, concrete",
+   "1 shell solids roughened as rock/snow (92326 points)",
+   "prop pump-end -> model tube-stand",
+   "prop stand-first -> model tube-stand",
+   "film dressing: grit on 2 floor patch(es)",
+   "film dressing: scraps on 2 floor patch(es)",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene"
+  ],
+  "kept": [
+   "glass-front: kept as built (emissive glass)",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     9.45,
+     -1.9,
+     1.5
+    ],
+    "look_at": [
+     0.525,
+     -0.325,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "n6_pens",
+    "why": "the whole room from its far corner",
+    "openness": 4.55
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     13.9,
+     -1.763,
+     2.455
+    ],
+    "look_at": [
+     18.6,
+     -1.8,
+     1.045
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "n6_pens",
+    "why": "close on 'pump-end' (1 interactions)",
+    "openness": 5.97
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -19.428,
+     -1.5,
+     1.6
+    ],
+    "look_at": [
+     1.05,
+     -0.65,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "n6_pens",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 5.89
+   }
+  ],
+  "lights": [
+   {
+    "scene": "n6_pens",
+    "key": "work-1",
+    "type": "SPOT",
+    "energy": 300,
+    "world_strength": 0.15,
+    "lights": 4,
+    "fills_above_a_tenth_of_the_key": [
+     "work-2",
+     "work-3",
+     "work-4"
+    ]
+   }
+  ],
+  "notes": [
+   "prop 'pump-end' moved +0.059 m to stand on what is under it",
+   "prop 'stand-first' moved +0.039 m to stand on what is under it",
+   "exposure: every scene +0.6 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "still blockout primitives: glass-front",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)"
+  ]
+ },
+ "added_objects": 51,
+ "cameras": {
+  "kept": [
+   "n6_pens"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 37,
+  "tris": 348462,
+  "tris_with_instances": 640782
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 8338448,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "man-eater/tube-stand",
+   "section": "esc_comfy",
+   "file": "tube-stand.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 37 objects, 460 triangles, 1 cameras",
+  "0s esc man-eater/the-pens: interior, 27 pieces, 2 props, 1 scenes, tier 3",
+  "12s prop RF_the_pens_Prop_pump-end: 1 objects from tube-stand.glb",
+  "13s props: 2 swapped, 0 without a usable model",
+  "16s saved refined.blend: 460 -> 348462 triangles, 51 objects added"
+ ]
+}

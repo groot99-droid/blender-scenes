@@ -1,0 +1,253 @@
+{
+  "game": "dr-tox-rise",
+  "location": "snakehead-archive",
+  "scene": "s3_archive_empty",
+  "materials": {
+    "concrete": {
+      "color": [
+        0.37,
+        0.45,
+        0.46
+      ],
+      "roughness": 0.9
+    },
+    "concrete-dark": {
+      "color": [
+        0.2,
+        0.24,
+        0.25
+      ],
+      "roughness": 0.92
+    },
+    "earth": {
+      "color": [
+        0.3,
+        0.26,
+        0.22
+      ],
+      "roughness": 1.0
+    },
+    "glass": {
+      "color": [
+        0.55,
+        0.62,
+        0.63
+      ],
+      "roughness": 0.05,
+      "metallic": 0.0
+    },
+    "blue-emergency": {
+      "color": [
+        0.3,
+        0.45,
+        0.8
+      ],
+      "roughness": 0.5,
+      "emission": 1.5
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        40,
+        30,
+        0.2
+      ],
+      "location": [
+        0,
+        0,
+        -0.1
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "wall-north",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        40,
+        0.3,
+        6
+      ],
+      "location": [
+        0,
+        15.15,
+        3.0
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "wall-south",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        40,
+        0.3,
+        6
+      ],
+      "location": [
+        0,
+        -15.15,
+        3.0
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "wall-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        30,
+        6
+      ],
+      "location": [
+        20.15,
+        0,
+        3.0
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "wall-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        30,
+        6
+      ],
+      "location": [
+        -20.15,
+        0,
+        3.0
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        40,
+        30,
+        0.2
+      ],
+      "location": [
+        0,
+        0,
+        6.1
+      ],
+      "material": "concrete-dark"
+    },
+    {
+      "id": "breach",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        4,
+        4,
+        0.3
+      ],
+      "location": [
+        -15,
+        10,
+        6
+      ],
+      "material": "earth"
+    },
+    {
+      "id": "rubble",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        5,
+        5,
+        1.2
+      ],
+      "location": [
+        -15,
+        10,
+        0.6
+      ],
+      "material": "earth"
+    },
+    {
+      "id": "bay-partition",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.2,
+        10,
+        3
+      ],
+      "location": [
+        12,
+        -10,
+        1.5
+      ],
+      "material": "concrete-dark"
+    },
+    {
+      "id": "cell-glass",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        20,
+        0.2,
+        3
+      ],
+      "location": [
+        0,
+        14.5,
+        1.5
+      ],
+      "material": "glass"
+    },
+    {
+      "id": "emergency-strip",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        36,
+        0.1,
+        0.1
+      ],
+      "location": [
+        0,
+        -14.9,
+        5.6
+      ],
+      "material": "blue-emergency"
+    }
+  ],
+  "light_colors": {
+    "work-lamp": [
+      1.0,
+      0.68,
+      0.25
+    ]
+  },
+  "player_start": {
+    "location": [
+      4,
+      7,
+      0
+    ],
+    "facing_deg": 10
+  },
+  "interactions": [
+    {
+      "prop": "tank",
+      "verb": "Look at the dry tank"
+    },
+    {
+      "prop": "locker",
+      "verb": "Open the locker",
+      "leads_to": "s1_cage_3"
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "game": "dr-tox-fall",
+  "location": "spire-gala",
+  "scene": "s3_gala_annex",
+  "materials": {
+    "floor-pale": {
+      "color": [
+        0.82,
+        0.8,
+        0.76
+      ],
+      "roughness": 0.3
+    },
+    "glass": {
+      "color": [
+        0.75,
+        0.82,
+        0.84
+      ],
+      "roughness": 0.05
+    },
+    "frosted": {
+      "color": [
+        0.88,
+        0.9,
+        0.9
+      ],
+      "roughness": 0.6
+    },
+    "steel": {
+      "color": [
+        0.55,
+        0.57,
+        0.58
+      ],
+      "roughness": 0.4,
+      "metallic": 0.7
+    },
+    "white": {
+      "color": [
+        0.92,
+        0.93,
+        0.92
+      ],
+      "roughness": 0.5
+    },
+    "city": {
+      "color": [
+        0.36,
+        0.45,
+        0.47
+      ],
+      "roughness": 1.0,
+      "emission": 0.4
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        80,
+        50,
+        0.3
+      ],
+      "location": [
+        0,
+        0,
+        -0.15
+      ],
+      "material": "floor-pale"
+    },
+    {
+      "id": "glass-north",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        80,
+        0.2,
+        24
+      ],
+      "location": [
+        0,
+        19.0,
+        12.0
+      ],
+      "material": "glass"
+    },
+    {
+      "id": "balcony",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        40,
+        6,
+        0.3
+      ],
+      "location": [
+        0,
+        22.0,
+        -0.15
+      ],
+      "material": "floor-pale"
+    },
+    {
+      "id": "glass-south",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        80,
+        0.2,
+        24
+      ],
+      "location": [
+        0,
+        -25.0,
+        12.0
+      ],
+      "material": "glass"
+    },
+    {
+      "id": "wall-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        50,
+        24
+      ],
+      "location": [
+        -40.0,
+        0,
+        12.0
+      ],
+      "material": "white"
+    },
+    {
+      "id": "wall-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        50,
+        24
+      ],
+      "location": [
+        40.0,
+        0,
+        12.0
+      ],
+      "material": "white"
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        80,
+        50,
+        0.3
+      ],
+      "location": [
+        0,
+        0,
+        24
+      ],
+      "material": "white"
+    },
+    {
+      "id": "annex-glass",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.2,
+        14,
+        4
+      ],
+      "location": [
+        -30,
+        -8,
+        2
+      ],
+      "material": "frosted"
+    },
+    {
+      "id": "annex-floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        10,
+        14,
+        0.1
+      ],
+      "location": [
+        -35,
+        -8,
+        0.05
+      ],
+      "material": "white"
+    },
+    {
+      "id": "dais",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        10,
+        5,
+        0.6
+      ],
+      "location": [
+        0,
+        10,
+        0.3
+      ],
+      "material": "white"
+    },
+    {
+      "id": "city-below",
+      "shape": "box",
+      "role": "sky",
+      "size_m": [
+        320,
+        1,
+        80
+      ],
+      "location": [
+        0,
+        225.0,
+        -30
+      ],
+      "material": "city"
+    }
+  ],
+  "light_colors": {
+    "annex-warm": [
+      1.0,
+      0.9,
+      0.78
+    ]
+  },
+  "player_start": {
+    "location": [
+      -33,
+      -6,
+      0
+    ],
+    "facing_deg": 240
+  },
+  "interactions": [
+    {
+      "prop": "mirror",
+      "verb": "Look"
+    },
+    {
+      "prop": "chair",
+      "verb": "Open the file",
+      "leads_to": "s1_persona_1"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+ "scene": "heartstream/marrow-caverns",
+ "props": [
+  {
+   "id": "stone_ring",
+   "type": "decal",
+   "what": "A mark on the mark stone: the ring.",
+   "root": "RF_marrow_caverns_Lore_stone_ring",
+   "at": [
+    -0.08,
+    3.024,
+    1.355
+   ],
+   "scenes": null,
+   "tries": 8,
+   "support": "RF_marrow_caverns_Prop_mark-stone_mark-stone.001",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 34.7,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 0
+  },
+  {
+   "id": "stone_fork",
+   "type": "decal",
+   "what": "A mark on the mark stone: the fork.",
+   "root": "RF_marrow_caverns_Lore_stone_fork",
+   "at": [
+    0.119,
+    2.988,
+    1.355
+   ],
+   "scenes": null,
+   "tries": 5,
+   "support": "RF_marrow_caverns_Prop_mark-stone_mark-stone.001",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 45.3,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 0
+  },
+  {
+   "id": "oldest_wave",
+   "type": "decal",
+   "what": "The oldest board's rim: the wave.",
+   "root": "RF_marrow_caverns_Lore_oldest_wave",
+   "at": [
+    28.559,
+    -12.119,
+    1.326
+   ],
+   "scenes": null,
+   "tries": 10,
+   "support": "RF_marrow_caverns_Solid_floor",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 3.6,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 4
+  },
+  {
+   "id": "moved",
+   "type": "jar",
+   "what": "The counter the small one moved.",
+   "root": "RF_marrow_caverns_Lore_moved",
+   "at": [
+    0.213,
+    -2.006,
+    0.093
+   ],
+   "scenes": null,
+   "tries": 9,
+   "support": "RF_marrow_caverns_Prop_board-group_counter-board",
+   "gap_mm": 0.4,
+   "spread_mm": 0.22,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "alcoves",
+   "kind": [
+    "high",
+    "reveal"
+   ],
+   "esc_scene": "s3_marrow",
+   "focus": "['prop:pod-seat-1', 'prop:pod-seat-2']"
+  },
+  {
+   "id": "hall",
+   "kind": [
+    "leading",
+    "low"
+   ],
+   "esc_scene": "s3_marrow",
+   "focus": "['prop:rack-1', 'prop:rack-2', 'prop:board-hall-3']"
+  },
+  {
+   "id": "oldest",
+   "kind": "insert",
+   "esc_scene": "s3_marrow",
+   "focus": "['prop:board-hall-1', 'lore:oldest_wave']"
+  },
+  {
+   "id": "stone",
+   "kind": "insert",
+   "esc_scene": "s3_marrow",
+   "focus": "['prop:mark-stone', 'lore:stone_ring']"
+  },
+  {
+   "id": "board",
+   "kind": "insert",
+   "esc_scene": "s3_marrow",
+   "focus": "['prop:board-group', 'lore:moved']"
+  },
+  {
+   "id": "lamps",
+   "kind": "silhouette",
+   "esc_scene": "s3_lamps",
+   "focus": "['prop:lamp-2', 'prop:lamp-1']"
+  },
+  {
+   "id": "pillar",
+   "kind": "low",
+   "esc_scene": "s3_marrow_after",
+   "focus": "['prop:pillar-wall']"
+  }
+ ],
+ "problems": [
+  "lore prop chips left out: ok; sits 56.3 mm in RF_marrow_caverns_Flakes_floor_0_0; surface under it steps 109 mm (an edge); surface under it steps 110 mm (an edge); the surface under it is too steep"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_high",
+  "RF_Cam_Story_04_low",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_insert",
+  "RF_Cam_Story_07_insert",
+  "RF_Cam_Story_08_low"
+ ]
+}

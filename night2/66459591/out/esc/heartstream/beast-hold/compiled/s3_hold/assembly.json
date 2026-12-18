@@ -1,0 +1,86 @@
+{
+  "assets": [
+    {
+      "name": "old-hook",
+      "glb": "models/old-carved-hook.glb",
+      "target_height_m": 0.22,
+      "location": [
+        1.5,
+        -1,
+        0
+      ],
+      "rotation_deg": [
+        90,
+        0,
+        30
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "skin-diffuse",
+      "type": "AREA",
+      "location": [
+        0,
+        0,
+        9
+      ],
+      "energy": 1200,
+      "size": 10,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "raft-above",
+      "type": "POINT",
+      "location": [
+        0,
+        2,
+        12
+      ],
+      "energy": 3000,
+      "size": 2
+    }
+  ],
+  "camera": {
+    "location": [
+      0,
+      -6.5,
+      3
+    ],
+    "look_at": [
+      0,
+      0,
+      1.5
+    ],
+    "lens_mm": 28
+  },
+  "world": {
+    "color": [
+      0.85,
+      0.84,
+      0.86
+    ],
+    "strength": 0.8
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_hold.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_hold.blend",
+    "glb": "s3_hold.glb",
+    "include_floor": false
+  }
+}

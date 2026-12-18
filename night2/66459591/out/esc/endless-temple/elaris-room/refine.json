@@ -1,0 +1,199 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "endless-temple",
+ "scene": "endless-temple/elaris-room",
+ "tag": "elaris_room",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/endless-temple/elaris-room/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 10:48:54",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 11.2,
+  "measure_after": 0.1,
+  "pack": 0.0,
+  "save": 0.4,
+  "total": 11.9
+ },
+ "tris_before": {
+  "objects": 19,
+  "tris": 228,
+  "tris_with_instances": 228
+ },
+ "script": "/workspace/job/refine/esc/endless_temple/refine_endless_temple.py",
+ "refine": {
+  "fits": {
+   "bookshelf": {
+    "model_dims_m": [
+     2.323,
+     0.929,
+     3.2
+    ],
+    "box_m": [
+     1.5,
+     0.375,
+     2.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.75,
+    "worst_side_ratio": 1.86
+   }
+  },
+  "changed": [
+   "wall-west-front -> wall core under plaster",
+   "wall-west-lintel -> wall core under plaster",
+   "wall-west-back -> wall core under plaster",
+   "wall-east-front -> wall core under plaster",
+   "wall-east-head -> wall core under plaster",
+   "wall-east-sill -> wall core under plaster",
+   "wall-east-back -> wall core under plaster",
+   "wall-south -> wall core under plaster",
+   "wall-north -> wall core under plaster",
+   "floor -> nailed boards",
+   "ceiling -> ceiling body, wood",
+   "door-leaf -> bevelled solid, wood",
+   "bed-frame -> bevelled solid, wood",
+   "bed-headboard -> bevelled solid, wood",
+   "bed-footboard -> bevelled solid, wood",
+   "blanket -> bevelled solid, paint",
+   "robe-hook -> bevelled solid, wood",
+   "prop bookshelf -> model bookshelf",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 3 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 10 story cameras"
+  ],
+  "kept": [
+   "wall run Run_x-308_-250: 3 boxes kept as dressed cores behind the new faces",
+   "wall run Run_x308_-250: 4 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y-258_-300: 1 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y258_-300: 1 boxes kept as dressed cores behind the new faces",
+   "window-arch: kept as built (it lights the scene)",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     2.19,
+     -1.691,
+     1.749
+    ],
+    "look_at": [
+     -0.7,
+     1.075,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "s3_room_morning",
+    "why": "the whole room from its far corner",
+    "openness": 5.11
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -2.5,
+     -1.2,
+     1.6
+    ],
+    "look_at": [
+     -1.4,
+     2.15,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_room_morning",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 4.22
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_leading",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_insert",
+   "RF_Cam_Story_08_ots",
+   "RF_Cam_Story_09_leading",
+   "RF_Cam_Story_10_high"
+  ],
+  "lights": [
+   {
+    "scene": "s3_room_morning",
+    "key": "sunbeam",
+    "type": "SPOT",
+    "energy": 1600,
+    "world_strength": 0.35,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "prop 'bookshelf': its model is deeper than its box and was moved out of the wall behind it",
+   "exposure: every scene +0.8 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "camera RF_Cam_Detail: no clear place found for it",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 3 (silhouette, beam) not placed: outside the set x6, not backlit x4, foreground covers 22% of the frame x2"
+  ]
+ },
+ "added_objects": 51,
+ "cameras": {
+  "kept": [
+   "s3_room_morning"
+  ],
+  "added": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_leading",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_insert",
+   "RF_Cam_Story_08_ots",
+   "RF_Cam_Story_09_leading",
+   "RF_Cam_Story_10_high",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 35,
+  "tris": 330393,
+  "tris_with_instances": 330393
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 55802947,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "endless-temple/bookshelf",
+   "section": "esc_comfy",
+   "file": "bookshelf.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 23 objects, 228 triangles, 1 cameras",
+  "0s esc endless-temple/elaris-room: interior, 18 pieces, 1 props, 1 scenes, tier 3",
+  "10s prop RF_elaris_room_Prop_bookshelf: 1 objects from bookshelf.glb",
+  "10s props: 1 swapped, 0 without a usable model",
+  "11s interface: found 0 devices: ",
+  "11s storycam: plan: 16 shots (2 cameras kept: RF_Cam_Entrance, RF_Cam_Wide)",
+  "11s storycam: set 6.6 x 5.6 x 4.6 m, interior, floor -0.01; 1 doors, 1 entries, 2 lights, 1 lamps, 0 mirrors",
+  "11s storycam: placed 10 of 16 shots (25212 rays)",
+  "12s saved refined.blend: 228 -> 330393 triangles, 51 objects added"
+ ]
+}

@@ -1,0 +1,462 @@
+{
+  "game": "heartstream",
+  "location": "delta",
+  "scene": "s3_delta",
+  "materials": {
+    "crimson-deep": {
+      "color": [
+        0.478,
+        0.063,
+        0.125
+      ],
+      "roughness": 0.45
+    },
+    "crimson": {
+      "color": [
+        0.702,
+        0.125,
+        0.18
+      ],
+      "roughness": 0.4
+    },
+    "blood-water": {
+      "color": [
+        0.702,
+        0.125,
+        0.18
+      ],
+      "roughness": 0.1,
+      "emission": 0.8
+    },
+    "shaft-dark": {
+      "color": [
+        0.03,
+        0.04,
+        0.07
+      ],
+      "roughness": 0.9
+    }
+  },
+  "pieces": [
+    {
+      "id": "bed",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        600,
+        120,
+        0.5
+      ],
+      "location": [
+        0,
+        0,
+        -0.45
+      ],
+      "material": "crimson-deep"
+    },
+    {
+      "id": "channel-main",
+      "shape": "box",
+      "role": "water",
+      "size_m": [
+        250,
+        40,
+        0.2
+      ],
+      "location": [
+        -175,
+        0,
+        -0.1
+      ],
+      "material": "blood-water",
+      "collide": false
+    },
+    {
+      "id": "channel-middle",
+      "shape": "box",
+      "role": "water",
+      "size_m": [
+        350,
+        22,
+        0.2
+      ],
+      "location": [
+        125,
+        0,
+        -0.1
+      ],
+      "material": "blood-water",
+      "collide": false
+    },
+    {
+      "id": "channel-left",
+      "shape": "box",
+      "role": "water",
+      "size_m": [
+        352,
+        20,
+        0.2
+      ],
+      "location": [
+        125,
+        -20,
+        -0.1
+      ],
+      "material": "blood-water",
+      "rotation_deg": [
+        0,
+        0,
+        -6.52
+      ],
+      "collide": false
+    },
+    {
+      "id": "channel-right",
+      "shape": "box",
+      "role": "water",
+      "size_m": [
+        352,
+        20,
+        0.2
+      ],
+      "location": [
+        125,
+        20,
+        -0.1
+      ],
+      "material": "blood-water",
+      "rotation_deg": [
+        0,
+        0,
+        6.52
+      ],
+      "collide": false
+    },
+    {
+      "id": "island-left",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        166,
+        9,
+        2
+      ],
+      "location": [
+        217,
+        -15.7,
+        1
+      ],
+      "material": "crimson-deep",
+      "rotation_deg": [
+        0,
+        0,
+        -3.28
+      ]
+    },
+    {
+      "id": "island-right",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        166,
+        9,
+        2
+      ],
+      "location": [
+        217,
+        15.7,
+        1
+      ],
+      "material": "crimson-deep",
+      "rotation_deg": [
+        0,
+        0,
+        3.28
+      ]
+    },
+    {
+      "id": "bank-left",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        600,
+        16,
+        2
+      ],
+      "location": [
+        0,
+        -52,
+        1
+      ],
+      "material": "crimson-deep"
+    },
+    {
+      "id": "bank-right",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        600,
+        16,
+        2
+      ],
+      "location": [
+        0,
+        52,
+        1
+      ],
+      "material": "crimson-deep"
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        600,
+        120,
+        1
+      ],
+      "location": [
+        0,
+        0,
+        25.5
+      ],
+      "material": "crimson-deep"
+    },
+    {
+      "id": "wall-left",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        600,
+        1,
+        25
+      ],
+      "location": [
+        0,
+        -60.5,
+        12.5
+      ],
+      "material": "crimson-deep"
+    },
+    {
+      "id": "wall-right",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        600,
+        1,
+        25
+      ],
+      "location": [
+        0,
+        60.5,
+        12.5
+      ],
+      "material": "crimson-deep"
+    },
+    {
+      "id": "far-wall-1",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1,
+        11,
+        18
+      ],
+      "location": [
+        300.5,
+        -54.5,
+        9
+      ],
+      "material": "crimson-deep"
+    },
+    {
+      "id": "far-wall-2",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1,
+        22,
+        18
+      ],
+      "location": [
+        300.5,
+        -20,
+        9
+      ],
+      "material": "crimson-deep"
+    },
+    {
+      "id": "far-wall-3",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1,
+        22,
+        18
+      ],
+      "location": [
+        300.5,
+        20,
+        9
+      ],
+      "material": "crimson-deep"
+    },
+    {
+      "id": "far-wall-4",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1,
+        11,
+        18
+      ],
+      "location": [
+        300.5,
+        54.5,
+        9
+      ],
+      "material": "crimson-deep"
+    },
+    {
+      "id": "far-wall-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1,
+        120,
+        7
+      ],
+      "location": [
+        300.5,
+        0,
+        21.5
+      ],
+      "material": "crimson-deep"
+    },
+    {
+      "id": "upstream",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        1,
+        40,
+        20
+      ],
+      "location": [
+        -299.5,
+        0,
+        10
+      ],
+      "material": "crimson",
+      "collide": false
+    },
+    {
+      "id": "mouth-1",
+      "shape": "cylinder",
+      "role": "opening",
+      "size_m": [
+        18,
+        18,
+        1
+      ],
+      "location": [
+        300,
+        -40,
+        9
+      ],
+      "material": "shaft-dark",
+      "rotation_deg": [
+        0,
+        90,
+        0
+      ],
+      "collide": false
+    },
+    {
+      "id": "mouth-2",
+      "shape": "cylinder",
+      "role": "opening",
+      "size_m": [
+        18,
+        18,
+        1
+      ],
+      "location": [
+        300,
+        0,
+        9
+      ],
+      "material": "shaft-dark",
+      "rotation_deg": [
+        0,
+        90,
+        0
+      ],
+      "collide": false
+    },
+    {
+      "id": "mouth-3",
+      "shape": "cylinder",
+      "role": "opening",
+      "size_m": [
+        18,
+        18,
+        1
+      ],
+      "location": [
+        300,
+        40,
+        9
+      ],
+      "material": "shaft-dark",
+      "rotation_deg": [
+        0,
+        90,
+        0
+      ],
+      "collide": false
+    }
+  ],
+  "light_colors": {
+    "water-glow": [
+      1.0,
+      0.35,
+      0.25
+    ],
+    "rim": [
+      0.878,
+      0.376,
+      0.227
+    ],
+    "junction-glow": [
+      1.0,
+      0.35,
+      0.25
+    ]
+  },
+  "player_start": {
+    "location": [
+      -200,
+      0,
+      0.6
+    ],
+    "facing_deg": 270
+  },
+  "interactions": [
+    {
+      "prop": "oar-bow-left",
+      "verb": "Row on the beat"
+    },
+    {
+      "prop": "fold-6",
+      "verb": "Choose a branch",
+      "leads_to": "s1_chart_2"
+    },
+    {
+      "prop": "raft",
+      "verb": "Ship oars and sing",
+      "leads_to": "s1_song_2"
+    }
+  ]
+}

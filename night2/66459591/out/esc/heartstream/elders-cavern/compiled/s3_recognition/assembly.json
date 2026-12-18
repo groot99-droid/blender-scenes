@@ -1,0 +1,198 @@
+{
+  "assets": [
+    {
+      "name": "elders-bench",
+      "glb": "models/elders-bench.glb",
+      "target_height_m": 1.0,
+      "location": [
+        -13,
+        2,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        90
+      ],
+      "ground": true
+    },
+    {
+      "name": "lamp-mouth-left",
+      "glb": "models/marrow-lamp.glb",
+      "target_height_m": 0.9,
+      "location": [
+        -3,
+        14.6,
+        3.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        180
+      ],
+      "ground": false
+    },
+    {
+      "name": "lamp-mouth-right",
+      "glb": "models/marrow-lamp.glb",
+      "target_height_m": 0.9,
+      "location": [
+        3,
+        14.6,
+        3.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        180
+      ],
+      "ground": false
+    },
+    {
+      "name": "lamp-far-left",
+      "glb": "models/marrow-lamp.glb",
+      "target_height_m": 0.9,
+      "location": [
+        -6,
+        14.6,
+        4.6
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        180
+      ],
+      "ground": false
+    },
+    {
+      "name": "lamp-far-right",
+      "glb": "models/marrow-lamp.glb",
+      "target_height_m": 0.9,
+      "location": [
+        6,
+        14.6,
+        4.6
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        180
+      ],
+      "ground": false
+    },
+    {
+      "name": "lamp-east",
+      "glb": "models/marrow-lamp.glb",
+      "target_height_m": 0.9,
+      "location": [
+        14.4,
+        -4,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        90
+      ],
+      "ground": true
+    },
+    {
+      "name": "lamp-west",
+      "glb": "models/marrow-lamp.glb",
+      "target_height_m": 0.9,
+      "location": [
+        -14.4,
+        -6,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -90
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "vault-glow",
+      "type": "AREA",
+      "location": [
+        0,
+        0,
+        16
+      ],
+      "energy": 9000,
+      "size": 24,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "shaft-red",
+      "type": "SPOT",
+      "location": [
+        0,
+        15.5,
+        1.8
+      ],
+      "energy": 1500,
+      "size": 1.5,
+      "look_at": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "name": "lamps",
+      "type": "POINT",
+      "location": [
+        0,
+        14,
+        4
+      ],
+      "energy": 150,
+      "size": 0.4
+    }
+  ],
+  "camera": {
+    "location": [
+      0,
+      -14,
+      3
+    ],
+    "look_at": [
+      0,
+      0,
+      1.5
+    ],
+    "lens_mm": 28
+  },
+  "world": {
+    "color": [
+      0.03,
+      0.05,
+      0.14
+    ],
+    "strength": 0.5
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_recognition.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_recognition.blend",
+    "glb": "s3_recognition.glb",
+    "include_floor": false
+  }
+}

@@ -1,0 +1,453 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "dr-tox-rise",
+ "scene": "dr-tox-rise/lower-ring-corridor",
+ "tag": "lower_ring_corridor",
+ "tier": 2,
+ "built": "/workspace/job/out/esc/dr-tox-rise/lower-ring-corridor/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 10:44:10",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 45.1,
+  "measure_after": 0.2,
+  "pack": 0.0,
+  "save": 0.2,
+  "total": 45.6
+ },
+ "tris_before": {
+  "objects": 14,
+  "tris": 168,
+  "tris_with_instances": 168
+ },
+ "script": "/workspace/job/refine/esc/dr_tox_rise/refine_dr_tox_rise.py",
+ "refine": {
+  "fits": {
+   "scaffold": {
+    "model_dims_m": [
+     6.0,
+     6.544,
+     6.916
+    ],
+    "box_m": [
+     6.0,
+     3.0,
+     5.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.723,
+    "worst_side_ratio": 1.58
+   },
+   "crate-1": {
+    "model_dims_m": [
+     1.2,
+     0.77,
+     0.772
+    ],
+    "box_m": [
+     1.2,
+     0.8,
+     0.8
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0247,
+    "worst_side_ratio": 1.02
+   },
+   "crate-2": {
+    "model_dims_m": [
+     1.2,
+     0.77,
+     0.772
+    ],
+    "box_m": [
+     1.2,
+     0.8,
+     0.8
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0247,
+    "worst_side_ratio": 1.02
+   },
+   "emitter-1": {
+    "model_dims_m": [
+     0.806,
+     0.972,
+     1.4
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     1.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.62
+   },
+   "emitter-2": {
+    "model_dims_m": [
+     0.806,
+     0.972,
+     1.4
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     1.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.62
+   },
+   "emitter-3": {
+    "model_dims_m": [
+     0.806,
+     0.972,
+     1.4
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     1.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.62
+   },
+   "transport": {
+    "model_dims_m": [
+     3.795,
+     8.0,
+     3.714
+    ],
+    "box_m": [
+     3.0,
+     8.0,
+     3.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.8798,
+    "worst_side_ratio": 1.14
+   }
+  },
+  "changed": [
+   "wall-south -> bevelled solid, stone",
+   "wall-north -> bevelled solid, stone",
+   "floor -> floor as a dressed solid, asphalt",
+   "ceiling -> ceiling body, stone",
+   "ramp -> bevelled solid, stone",
+   "shopfront-row -> bevelled solid, stone",
+   "daylight-slot -> bevelled solid, glass",
+   "cast plinths along 2 concrete wall stretches",
+   "26 cast pilasters along the long concrete walls",
+   "prop scaffold -> model collapsed-scaffold",
+   "prop crate-1 -> model supply-crate",
+   "prop crate-2 -> model supply-crate",
+   "prop emitter-1 -> model barrier-emitter",
+   "prop emitter-2 -> model barrier-emitter",
+   "prop emitter-3 -> model barrier-emitter",
+   "prop transport -> model armoured-transport",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "dressing: 16 catalogue models stood along the walls",
+   "dressing: 13 catalogue models set down in the cameras' views",
+   "film-set clutter: 230 pieces lying on the floors",
+   "story: 3 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 8 story cameras"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     38.9,
+     0.0,
+     1.5
+    ],
+    "look_at": [
+     3.893,
+     0.964,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "s3_lower_ring",
+    "why": "the whole room from its far corner",
+    "openness": 8.02
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -6.3,
+     4.0,
+     1.88
+    ],
+    "look_at": [
+     -10.0,
+     4.0,
+     0.77
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_lower_ring",
+    "why": "close on 'emitter-1' (1 interactions)",
+    "openness": 7.31
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -25.0,
+     0.0,
+     2.6
+    ],
+    "look_at": [
+     7.786,
+     1.929,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_lower_ring",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 9.78
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     25.454,
+     6.42,
+     1.45
+    ],
+    "look_at": [
+     28.75,
+     5.25,
+     0.5
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "s3_lower_ring",
+    "why": "the largest group of props (2: crate-1, crate-2)",
+    "openness": 6.43
+   },
+   "RF_Cam_Story_01_entrance",
+   "RF_Cam_Story_02_leading",
+   "RF_Cam_Story_03_establishing",
+   "RF_Cam_Story_04_reveal",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_low",
+   "RF_Cam_Story_08_insert"
+  ],
+  "lights": [
+   {
+    "scene": "s3_lower_ring",
+    "key": "daylight-shaft",
+    "type": "AREA",
+    "energy": 4000,
+    "world_strength": 0.5,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s3_lower_ring_after",
+    "key": "daylight-shaft",
+    "type": "AREA",
+    "energy": 3500,
+    "world_strength": 0.45,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": [
+     "wall-light"
+    ]
+   }
+  ],
+  "notes": [
+   "prop 'emitter-1' moved -0.200 m to stand on what is under it",
+   "prop 'emitter-2' moved -0.200 m to stand on what is under it",
+   "prop 'emitter-3' moved -0.200 m to stand on what is under it",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "story: lore prop crate_stencil left out: not a wall (normal z 0.39); wall not flat under a corner",
+   "storycam: shot 7 (ots, walls) not placed: subject share 1.00 off x52, subject share 0.00 off x42, a blank wall x15"
+  ]
+ },
+ "added_objects": 149,
+ "cameras": {
+  "kept": [
+   "s3_lower_ring",
+   "s3_lower_ring_after"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_entrance",
+   "RF_Cam_Story_02_leading",
+   "RF_Cam_Story_03_establishing",
+   "RF_Cam_Story_04_reveal",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_low",
+   "RF_Cam_Story_08_insert",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 58,
+  "tris": 2892076,
+  "tris_with_instances": 6029196
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 73400572,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "dr-tox-fall/dented-bucket",
+   "section": "esc_comfy",
+   "file": "dented-bucket.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "dr-tox-fall/sandbag-pile",
+   "section": "esc_comfy",
+   "file": "sandbag-pile.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 6
+  },
+  {
+   "id": "dr-tox-fall/steel-shelving-rack",
+   "section": "esc_comfy",
+   "file": "steel-shelving-rack.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-finale/crt-monitor-cart",
+   "section": "esc_comfy",
+   "file": "crt-monitor-cart.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/armoured-transport",
+   "section": "esc_comfy",
+   "file": "armoured-transport.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/barrier-emitter",
+   "section": "esc_comfy",
+   "file": "barrier-emitter.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "dr-tox-rise/broken-barricade",
+   "section": "esc_comfy",
+   "file": "broken-barricade.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/collapsed-scaffold",
+   "section": "esc_comfy",
+   "file": "collapsed-scaffold.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/road-flare",
+   "section": "esc_comfy",
+   "file": "road-flare.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-rise/salvaged-tools-bundle",
+   "section": "esc_comfy",
+   "file": "salvaged-tools-bundle.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-rise/supply-crate",
+   "section": "esc_comfy",
+   "file": "supply-crate.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 7
+  },
+  {
+   "id": "dr-tox-rise/water-drum",
+   "section": "esc_comfy",
+   "file": "water-drum.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 7
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 26 objects, 168 triangles, 2 cameras",
+  "0s esc dr-tox-rise/lower-ring-corridor: interior, 7 pieces, 7 props, 2 scenes, tier 2",
+  "1s prop RF_lower_ring_corridor_Prop_scaffold: 1 objects from collapsed-scaffold.glb",
+  "1s prop RF_lower_ring_corridor_Prop_crate-1: 1 objects from supply-crate.glb",
+  "2s prop RF_lower_ring_corridor_Prop_emitter-1: 1 objects from barrier-emitter.glb",
+  "2s prop RF_lower_ring_corridor_Prop_transport: 1 objects from armoured-transport.glb",
+  "2s props: 7 swapped, 0 without a usable model",
+  "3s prop RF_lower_ring_corridor_Dressing_water-drum_0: 1 objects from water-drum.glb",
+  "4s prop RF_lower_ring_corridor_Dressing_sandbag-pile_0: 1 objects from sandbag-pile.glb",
+  "4s prop RF_lower_ring_corridor_Dressing_steel-shelving-rack_0: 1 objects from steel-shelving-rack.glb",
+  "5s prop RF_lower_ring_corridor_Dressing_broken-barricade_0: 1 objects from broken-barricade.glb",
+  "5s prop RF_lower_ring_corridor_Dressing_crt-monitor-cart_0: 1 objects from crt-monitor-cart.glb",
+  "6s prop RF_lower_ring_corridor_Dressing_salvaged-tools-bundle_0: 1 objects from salvaged-tools-bundle.glb",
+  "6s prop RF_lower_ring_corridor_Floor_dented-bucket_0: 1 objects from dented-bucket.glb",
+  "7s prop RF_lower_ring_corridor_Floor_road-flare_0: 1 objects from road-flare.glb",
+  "44s story: PROBLEM lore prop crate_stencil left out: not a wall (normal z 0.39); wall not flat under a corner",
+  "44s interface: found 0 devices: ",
+  "44s storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "44s storycam: set 80.6 x 16.6 x 12.6 m, interior, floor 0.00; 0 doors, 2 entries, 2 lights, 0 lamps, 0 mirrors",
+  "45s storycam: placed 8 of 16 shots (10283 rays)",
+  "46s saved refined.blend: 168 -> 2892076 triangles, 149 objects added"
+ ]
+}

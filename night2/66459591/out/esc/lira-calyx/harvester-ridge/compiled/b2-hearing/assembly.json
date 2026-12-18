@@ -1,0 +1,123 @@
+{
+  "assets": [
+    {
+      "name": "harvester",
+      "glb": "models/prototype-harvester.glb",
+      "target_height_m": 9.0,
+      "location": [
+        12,
+        20,
+        6
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "gauge",
+      "glb": "models/strain-gauge.glb",
+      "target_height_m": 0.2,
+      "location": [
+        12,
+        4.6,
+        2.6
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": false
+    },
+    {
+      "name": "exhibits",
+      "glb": "models/specimen-shelf.glb",
+      "target_height_m": 1.6,
+      "location": [
+        -25,
+        -11,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "overcast",
+      "type": "SUN",
+      "location": [
+        0,
+        -30,
+        50
+      ],
+      "energy": 1.8,
+      "size": 10,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "harvester-dust",
+      "type": "AREA",
+      "location": [
+        12,
+        14,
+        12
+      ],
+      "energy": 3000,
+      "size": 12,
+      "look_at": [
+        12,
+        8,
+        0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      -11.424,
+      -28.197,
+      2.65
+    ],
+    "look_at": [
+      -8.373,
+      -21.346,
+      1.4
+    ],
+    "lens_mm": 31
+  },
+  "world": {
+    "color": [
+      0.604,
+      0.627,
+      0.643
+    ],
+    "strength": 0.5
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "b2-hearing.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "b2-hearing.blend",
+    "glb": "b2-hearing.glb",
+    "include_floor": false
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "game": "endless-temple",
+  "location": "unlit-gallery",
+  "scene": "s3_unlit_gallery",
+  "materials": {
+    "dark-wood": {
+      "color": [
+        0.06,
+        0.07,
+        0.1
+      ],
+      "roughness": 0.8
+    },
+    "stone": {
+      "color": [
+        0.08,
+        0.09,
+        0.12
+      ],
+      "roughness": 0.95
+    },
+    "frost": {
+      "color": [
+        0.8,
+        0.88,
+        0.95
+      ],
+      "roughness": 0.4,
+      "emission": 0.1
+    },
+    "void": {
+      "color": [
+        0.01,
+        0.015,
+        0.03
+      ],
+      "roughness": 1.0
+    }
+  },
+  "pieces": [
+    {
+      "id": "walkway",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        20.0,
+        3.45,
+        0.2
+      ],
+      "location": [
+        0.0,
+        0.125,
+        -0.1
+      ],
+      "material": "stone"
+    },
+    {
+      "id": "shelf-backing",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        20.0,
+        0.2,
+        5.0
+      ],
+      "location": [
+        0.0,
+        1.95,
+        2.5
+      ],
+      "material": "dark-wood"
+    },
+    {
+      "id": "shelf-cornice",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        20.0,
+        0.55,
+        1.6
+      ],
+      "location": [
+        0.0,
+        1.6,
+        4.2
+      ],
+      "material": "dark-wood"
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        20.0,
+        3.7,
+        0.2
+      ],
+      "location": [
+        0.0,
+        0.15,
+        5.1
+      ],
+      "material": "dark-wood"
+    },
+    {
+      "id": "balustrade",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        20.0,
+        0.15,
+        1.0
+      ],
+      "location": [
+        0.0,
+        -1.55,
+        0.5
+      ],
+      "material": "dark-wood"
+    },
+    {
+      "id": "void-below",
+      "shape": "plane",
+      "role": "sky",
+      "size_m": [
+        40.0,
+        30.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        -16.0,
+        -15.0
+      ],
+      "material": "void",
+      "collide": false
+    },
+    {
+      "id": "wall-west-south",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        1.5,
+        5.0
+      ],
+      "location": [
+        -10.15,
+        -0.85,
+        2.5
+      ],
+      "material": "dark-wood"
+    },
+    {
+      "id": "wall-west-north",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        1.0,
+        5.0
+      ],
+      "location": [
+        -10.15,
+        1.35,
+        2.5
+      ],
+      "material": "dark-wood"
+    },
+    {
+      "id": "wall-west-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        0.95,
+        1.8
+      ],
+      "location": [
+        -10.15,
+        0.375,
+        4.1
+      ],
+      "material": "dark-wood"
+    },
+    {
+      "id": "wall-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        3.7,
+        5.0
+      ],
+      "location": [
+        10.15,
+        0.15,
+        2.5
+      ],
+      "material": "dark-wood"
+    },
+    {
+      "id": "frost-rime",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        2.0,
+        0.05,
+        0.03
+      ],
+      "location": [
+        2.0,
+        1.33,
+        3.25
+      ],
+      "material": "frost",
+      "collide": false
+    },
+    {
+      "id": "lamp-post-1",
+      "shape": "cylinder",
+      "role": "trim",
+      "size_m": [
+        0.15,
+        0.15,
+        1.25
+      ],
+      "location": [
+        -6.0,
+        -1.55,
+        0.625
+      ],
+      "material": "dark-wood"
+    },
+    {
+      "id": "lamp-post-2",
+      "shape": "cylinder",
+      "role": "trim",
+      "size_m": [
+        0.15,
+        0.15,
+        1.25
+      ],
+      "location": [
+        -2.0,
+        -1.55,
+        0.625
+      ],
+      "material": "dark-wood"
+    },
+    {
+      "id": "lamp-post-3",
+      "shape": "cylinder",
+      "role": "trim",
+      "size_m": [
+        0.15,
+        0.15,
+        1.25
+      ],
+      "location": [
+        2.0,
+        -1.55,
+        0.625
+      ],
+      "material": "dark-wood"
+    },
+    {
+      "id": "lamp-post-4",
+      "shape": "cylinder",
+      "role": "trim",
+      "size_m": [
+        0.15,
+        0.15,
+        1.25
+      ],
+      "location": [
+        6.0,
+        -1.55,
+        0.625
+      ],
+      "material": "dark-wood"
+    }
+  ],
+  "light_colors": {
+    "carried-candle": [
+      1.0,
+      0.72,
+      0.4
+    ],
+    "frost-glint": [
+      0.8,
+      0.88,
+      0.95
+    ]
+  },
+  "player_start": {
+    "location": [
+      -9.0,
+      0.3,
+      0.0
+    ],
+    "facing_deg": -84.4
+  },
+  "interactions": [
+    {
+      "prop": "black-book",
+      "verb": "Lift the frosted book",
+      "leads_to": "g_clasp_c8"
+    }
+  ]
+}

@@ -1,0 +1,526 @@
+{
+  "game": "behind-the-peephole",
+  "location": "lobby",
+  "scene": "end_wrong_picture",
+  "materials": {
+    "marble-cream": {
+      "color": [
+        0.847,
+        0.824,
+        0.753
+      ],
+      "roughness": 0.15
+    },
+    "marble-green": {
+      "color": [
+        0.184,
+        0.29,
+        0.235
+      ],
+      "roughness": 0.15
+    },
+    "cream-paint": {
+      "color": [
+        0.851,
+        0.812,
+        0.706
+      ],
+      "roughness": 0.8
+    },
+    "bottle-green": {
+      "color": [
+        0.18,
+        0.275,
+        0.196
+      ],
+      "roughness": 0.9
+    },
+    "brass": {
+      "color": [
+        0.69,
+        0.553,
+        0.341
+      ],
+      "roughness": 0.35,
+      "metallic": 0.8
+    },
+    "lightwell-glass": {
+      "color": [
+        0.62,
+        0.686,
+        0.749
+      ],
+      "roughness": 0.1,
+      "emission": 0.4
+    },
+    "mahogany": {
+      "color": [
+        0.263,
+        0.125,
+        0.102
+      ],
+      "roughness": 0.4
+    },
+    "varnish": {
+      "color": [
+        0.29,
+        0.18,
+        0.11
+      ],
+      "roughness": 0.45
+    }
+  },
+  "pieces": [
+    {
+      "id": "marble-floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        20.0,
+        14.0,
+        0.1
+      ],
+      "location": [
+        0,
+        0,
+        -0.05
+      ],
+      "material": "marble-cream"
+    },
+    {
+      "id": "marble-band-x",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        18.0,
+        0.6,
+        0.005
+      ],
+      "location": [
+        0,
+        -1.0,
+        0.003
+      ],
+      "material": "marble-green",
+      "collide": false
+    },
+    {
+      "id": "marble-band-y",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.6,
+        12.0,
+        0.005
+      ],
+      "location": [
+        -2.0,
+        0,
+        0.003
+      ],
+      "material": "marble-green",
+      "collide": false
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        20.0,
+        14.0,
+        0.2
+      ],
+      "location": [
+        0,
+        0,
+        9.1
+      ],
+      "material": "cream-paint"
+    },
+    {
+      "id": "wall-north",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        20.0,
+        0.3,
+        9.0
+      ],
+      "location": [
+        0,
+        7.15,
+        4.5
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "wall-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        14.0,
+        9.0
+      ],
+      "location": [
+        10.15,
+        0,
+        4.5
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "wall-west-south",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        4.4,
+        9.0
+      ],
+      "location": [
+        -10.15,
+        -4.8,
+        4.5
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "wall-west-north",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        6.4,
+        9.0
+      ],
+      "location": [
+        -10.15,
+        3.8,
+        4.5
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "wall-west-over-door",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        3.2,
+        5.6
+      ],
+      "location": [
+        -10.15,
+        -1.0,
+        6.2
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "revolving-door",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        2.6,
+        2.6,
+        3.0
+      ],
+      "location": [
+        -9.4,
+        -1.0,
+        1.5
+      ],
+      "material": "brass"
+    },
+    {
+      "id": "wall-south-low",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        20.0,
+        0.3,
+        1.0
+      ],
+      "location": [
+        0,
+        -7.15,
+        0.5
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "wall-south-high",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        20.0,
+        0.3,
+        3.0
+      ],
+      "location": [
+        0,
+        -7.15,
+        7.5
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "wall-south-pier-1",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        4.0,
+        0.3,
+        5.0
+      ],
+      "location": [
+        -8.0,
+        -7.15,
+        3.5
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "wall-south-pier-2",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        3.0,
+        0.3,
+        5.0
+      ],
+      "location": [
+        -2.5,
+        -7.15,
+        3.5
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "wall-south-pier-3",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        9.0,
+        0.3,
+        5.0
+      ],
+      "location": [
+        5.5,
+        -7.15,
+        3.5
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "tall-window-1",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        2.0,
+        0.05,
+        5.0
+      ],
+      "location": [
+        -5.0,
+        -7.0,
+        3.5
+      ],
+      "material": "lightwell-glass",
+      "collide": false
+    },
+    {
+      "id": "tall-window-2",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        2.0,
+        0.05,
+        5.0
+      ],
+      "location": [
+        0.0,
+        -7.0,
+        3.5
+      ],
+      "material": "lightwell-glass",
+      "collide": false
+    },
+    {
+      "id": "mezzanine-north",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        20.0,
+        2.0,
+        0.3
+      ],
+      "location": [
+        0,
+        6.0,
+        4.35
+      ],
+      "material": "mahogany"
+    },
+    {
+      "id": "mezzanine-east",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        2.4,
+        12.0,
+        0.3
+      ],
+      "location": [
+        8.8,
+        -1.0,
+        4.35
+      ],
+      "material": "mahogany"
+    },
+    {
+      "id": "rail-north",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        17.6,
+        0.12,
+        1.0
+      ],
+      "location": [
+        -1.2,
+        5.0,
+        5.0
+      ],
+      "material": "mahogany"
+    },
+    {
+      "id": "rail-east",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.12,
+        12.0,
+        1.0
+      ],
+      "location": [
+        7.6,
+        -1.0,
+        5.0
+      ],
+      "material": "mahogany"
+    },
+    {
+      "id": "column-north-1",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.5,
+        0.5,
+        4.5
+      ],
+      "location": [
+        -4.0,
+        5.0,
+        2.25
+      ],
+      "material": "marble-green"
+    },
+    {
+      "id": "column-north-2",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.5,
+        0.5,
+        4.5
+      ],
+      "location": [
+        5.0,
+        5.0,
+        2.25
+      ],
+      "material": "marble-green"
+    },
+    {
+      "id": "pigeonholes",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        5.0,
+        0.3,
+        2.0
+      ],
+      "location": [
+        2.0,
+        6.85,
+        2.1
+      ],
+      "material": "varnish"
+    },
+    {
+      "id": "palm-1",
+      "shape": "cone",
+      "role": "structure",
+      "size_m": [
+        1.0,
+        1.0,
+        2.2
+      ],
+      "location": [
+        -6.5,
+        5.6,
+        1.1
+      ],
+      "material": "marble-green"
+    },
+    {
+      "id": "palm-2",
+      "shape": "cone",
+      "role": "structure",
+      "size_m": [
+        1.0,
+        1.0,
+        2.2
+      ],
+      "location": [
+        -3.0,
+        5.6,
+        1.1
+      ],
+      "material": "marble-green"
+    }
+  ],
+  "light_colors": {
+    "revolving-door-dawn": [
+      0.74,
+      0.79,
+      0.84
+    ],
+    "window-dawn-1": [
+      0.74,
+      0.79,
+      0.84
+    ],
+    "window-dawn-2": [
+      0.74,
+      0.79,
+      0.84
+    ],
+    "chandelier": [
+      1.0,
+      0.72,
+      0.4
+    ]
+  },
+  "player_start": {
+    "location": [
+      0.5,
+      2.6,
+      0
+    ],
+    "facing_deg": 90
+  },
+  "interactions": []
+}

@@ -1,0 +1,499 @@
+{
+  "game": "lira-calyx",
+  "location": "cinder-reach-archive",
+  "scene": "b2-archive",
+  "materials": {
+    "floor-concrete": {
+      "color": [
+        0.541,
+        0.439,
+        0.282
+      ],
+      "roughness": 0.6
+    },
+    "wall-ochre": {
+      "color": [
+        0.753,
+        0.518,
+        0.22
+      ],
+      "roughness": 0.85
+    },
+    "ceiling": {
+      "color": [
+        0.353,
+        0.267,
+        0.157
+      ],
+      "roughness": 0.9
+    },
+    "skylight": {
+      "color": [
+        1.0,
+        0.941,
+        0.784
+      ],
+      "roughness": 0.2,
+      "emission": 1.5
+    },
+    "puddle": {
+      "color": [
+        0.478,
+        0.408,
+        0.314
+      ],
+      "roughness": 0.05
+    },
+    "vitrine-glass": {
+      "color": [
+        0.847,
+        0.878,
+        0.878
+      ],
+      "roughness": 0.05
+    },
+    "steel": {
+      "color": [
+        0.29,
+        0.29,
+        0.282
+      ],
+      "roughness": 0.6,
+      "metallic": 0.7
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        50,
+        30,
+        0.2
+      ],
+      "location": [
+        0,
+        0,
+        -0.1
+      ],
+      "material": "floor-concrete"
+    },
+    {
+      "id": "wall-north",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        50,
+        0.4,
+        10
+      ],
+      "location": [
+        0,
+        15.2,
+        5
+      ],
+      "material": "wall-ochre"
+    },
+    {
+      "id": "wall-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.4,
+        30,
+        10
+      ],
+      "location": [
+        -25.2,
+        0,
+        5
+      ],
+      "material": "wall-ochre"
+    },
+    {
+      "id": "wall-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.4,
+        30,
+        10
+      ],
+      "location": [
+        25.2,
+        0,
+        5
+      ],
+      "material": "wall-ochre"
+    },
+    {
+      "id": "wall-south-w",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        23.5,
+        0.4,
+        10
+      ],
+      "location": [
+        -13.25,
+        -15.2,
+        5
+      ],
+      "material": "wall-ochre"
+    },
+    {
+      "id": "wall-south-e",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        23.5,
+        0.4,
+        10
+      ],
+      "location": [
+        13.25,
+        -15.2,
+        5
+      ],
+      "material": "wall-ochre"
+    },
+    {
+      "id": "wall-south-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        3,
+        0.4,
+        6.5
+      ],
+      "location": [
+        0,
+        -15.2,
+        6.75
+      ],
+      "material": "wall-ochre"
+    },
+    {
+      "id": "ceiling-south",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        50,
+        13,
+        0.4
+      ],
+      "location": [
+        0,
+        -8.5,
+        10.2
+      ],
+      "material": "ceiling"
+    },
+    {
+      "id": "ceiling-north",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        50,
+        13,
+        0.4
+      ],
+      "location": [
+        0,
+        8.5,
+        10.2
+      ],
+      "material": "ceiling"
+    },
+    {
+      "id": "ceiling-mid-1",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        7.5,
+        4,
+        0.4
+      ],
+      "location": [
+        -21.25,
+        0,
+        10.2
+      ],
+      "material": "ceiling"
+    },
+    {
+      "id": "ceiling-mid-2",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        5.0,
+        4,
+        0.4
+      ],
+      "location": [
+        -12.0,
+        0,
+        10.2
+      ],
+      "material": "ceiling"
+    },
+    {
+      "id": "ceiling-mid-3",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        5.0,
+        4,
+        0.4
+      ],
+      "location": [
+        -4.0,
+        0,
+        10.2
+      ],
+      "material": "ceiling"
+    },
+    {
+      "id": "ceiling-mid-4",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        5.0,
+        4,
+        0.4
+      ],
+      "location": [
+        4.0,
+        0,
+        10.2
+      ],
+      "material": "ceiling"
+    },
+    {
+      "id": "ceiling-mid-5",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        5.0,
+        4,
+        0.4
+      ],
+      "location": [
+        12.0,
+        0,
+        10.2
+      ],
+      "material": "ceiling"
+    },
+    {
+      "id": "ceiling-mid-6",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        7.5,
+        4,
+        0.4
+      ],
+      "location": [
+        21.25,
+        0,
+        10.2
+      ],
+      "material": "ceiling"
+    },
+    {
+      "id": "skylight-1",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        3,
+        4,
+        0.1
+      ],
+      "location": [
+        -16,
+        0,
+        10.2
+      ],
+      "material": "skylight",
+      "collide": false
+    },
+    {
+      "id": "skylight-2",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        3,
+        4,
+        0.1
+      ],
+      "location": [
+        -8,
+        0,
+        10.2
+      ],
+      "material": "skylight",
+      "collide": false
+    },
+    {
+      "id": "skylight-3",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        3,
+        4,
+        0.1
+      ],
+      "location": [
+        0,
+        0,
+        10.2
+      ],
+      "material": "skylight",
+      "collide": false
+    },
+    {
+      "id": "skylight-4",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        3,
+        4,
+        0.1
+      ],
+      "location": [
+        8,
+        0,
+        10.2
+      ],
+      "material": "skylight",
+      "collide": false
+    },
+    {
+      "id": "skylight-5",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        3,
+        4,
+        0.1
+      ],
+      "location": [
+        16,
+        0,
+        10.2
+      ],
+      "material": "skylight",
+      "collide": false
+    },
+    {
+      "id": "puddle",
+      "shape": "box",
+      "role": "water",
+      "size_m": [
+        10,
+        5,
+        0.02
+      ],
+      "location": [
+        -2,
+        -4,
+        0.01
+      ],
+      "material": "puddle"
+    },
+    {
+      "id": "vitrine-plinth",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        3.4,
+        2.6,
+        0.25
+      ],
+      "location": [
+        0,
+        6,
+        0.125
+      ],
+      "material": "steel"
+    },
+    {
+      "id": "vitrine-glass",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        3.2,
+        2.4,
+        2.4
+      ],
+      "location": [
+        0,
+        6,
+        1.45
+      ],
+      "material": "vitrine-glass",
+      "collide": false
+    }
+  ],
+  "light_colors": {
+    "skylight-sun": [
+      1.0,
+      0.91,
+      0.722
+    ],
+    "shaft-1": [
+      1.0,
+      0.91,
+      0.722
+    ],
+    "shaft-2": [
+      1.0,
+      0.91,
+      0.722
+    ],
+    "shaft-3": [
+      1.0,
+      0.91,
+      0.722
+    ],
+    "light-table-glow": [
+      0.941,
+      0.957,
+      1.0
+    ]
+  },
+  "player_start": {
+    "location": [
+      0,
+      -12.5,
+      0
+    ],
+    "facing_deg": 0
+  },
+  "interactions": [
+    {
+      "prop": "drawers-1",
+      "verb": "Pull a drawer"
+    },
+    {
+      "prop": "drawers-6",
+      "verb": "Pull a drawer"
+    },
+    {
+      "prop": "drawers-10",
+      "verb": "Pull a drawer"
+    },
+    {
+      "prop": "light-table",
+      "verb": "Match the lattice drawing"
+    },
+    {
+      "prop": "fragment",
+      "verb": "Lay the fragment on the glass",
+      "leads_to": "b2-assay-2"
+    }
+  ]
+}

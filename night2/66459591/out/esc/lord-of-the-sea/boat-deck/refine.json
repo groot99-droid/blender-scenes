@@ -1,0 +1,324 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "lord-of-the-sea",
+ "scene": "lord-of-the-sea/boat-deck",
+ "tag": "boat_deck",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/lord-of-the-sea/boat-deck/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 11:43:29",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 25.1,
+  "measure_after": 0.0,
+  "pack": 0.0,
+  "save": 0.1,
+  "total": 25.3
+ },
+ "tris_before": {
+  "objects": 26,
+  "tris": 1596,
+  "tris_with_instances": 1596
+ },
+ "script": "/workspace/job/refine/esc/lord_of_the_sea/refine_lord_of_the_sea.py",
+ "refine": {
+  "fits": {
+   "dinghy": {
+    "model_dims_m": [
+     1.678,
+     3.2,
+     1.381
+    ],
+    "box_m": [
+     1.4,
+     3.2,
+     0.6
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.7129,
+    "worst_side_ratio": 1.64
+   },
+   "rope-dinghy-line": {
+    "model_dims_m": [
+     0.6,
+     0.57,
+     0.066
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     0.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.4711,
+    "worst_side_ratio": 2.06
+   },
+   "rope-mast": {
+    "model_dims_m": [
+     0.6,
+     0.57,
+     0.066
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     0.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.4711,
+    "worst_side_ratio": 2.06
+   },
+   "lantern-mast": {
+    "model_dims_m": [
+     0.213,
+     0.225,
+     0.4
+    ],
+    "box_m": [
+     0.2,
+     0.2,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.12
+   }
+  },
+  "changed": [
+   "transom -> bevelled solid, wood",
+   "bow-bulwark -> bevelled solid, wood",
+   "bulwark-port -> bevelled solid, wood",
+   "bulwark-stbd-aft -> bevelled solid, wood",
+   "bulwark-stbd-fore -> bevelled solid, wood",
+   "deck -> nailed boards",
+   "bow-deck -> nailed boards",
+   "hull-below -> bevelled solid, wood",
+   "rail-stbd-aft -> family construction",
+   "rail-stbd-fore -> family construction",
+   "gangway -> bevelled solid, wood",
+   "bowsprit -> family construction",
+   "hatch-coaming -> bevelled solid, wood",
+   "mast -> family construction",
+   "yard -> family construction",
+   "furled-sail -> bevelled solid, fabric",
+   "sail-patch -> bevelled solid, fabric",
+   "sea -> open water, 241 x 161 lines, swell 0.30 m",
+   "sea -> family construction",
+   "prop dinghy -> model dinghy",
+   "prop rope-dinghy-line -> model rope-coil",
+   "prop rope-mast -> model rope-coil",
+   "prop oar-1 -> bevelled stand-in",
+   "prop oar-2 -> bevelled stand-in",
+   "prop lantern-mast -> model ship-lantern",
+   "film light: 1 practical(s) in lantern/lamp props",
+   "film dressing: wrack on 4 floor patch(es)",
+   "film dressing: shells on 3 floor patch(es)",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: 2 of 2 things the story leaves behind built and seated",
+   "story: black flecks lifted in 4 baked textures: Material_0 (metal flecks 2.1%), Material_0 (normal map 0.7% steep: strength 1.0 -> 0.3), Material_0.004 (normal map 1.0% steep: strength 1.0 -> 0.3), Material_0.001 (normal map 3.2% steep: strength 1.0 -> 0.3)",
+   "story cameras: 6 placed from 5 beats",
+   "contact fix: RF_boat_deck_PropFit_dinghy lifted 7 mm",
+   "contact fix: RF_boat_deck_PropFit_rope-dinghy-line lifted 2 mm out of RF_boat_deck_Floor_deck_Floor_boards",
+   "contact fix: RF_boat_deck_PropFit_rope-mast lifted 1 mm out of RF_boat_deck_Floor_deck_Floor_boards"
+  ],
+  "kept": [
+   "headland-far: sky backdrop, as built",
+   "beach-far: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -8.843,
+     -7.555,
+     3.65
+    ],
+    "look_at": [
+     1.5,
+     0.717,
+     1.45
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s-deck-dinghy",
+    "why": "the place from a little above head height",
+    "openness": 10.19
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -0.329,
+     0.883,
+     1.012
+    ],
+    "look_at": [
+     1.6,
+     1.7,
+     0.11
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s-deck-dinghy",
+    "why": "close on 'rope-dinghy-line' (1 interactions)",
+    "openness": 2.8
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -4.0,
+     -0.8,
+     1.6
+    ],
+    "look_at": [
+     2.0,
+     1.0,
+     0.5
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s-deck-dinghy",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 0.81
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     -6.631,
+     2.227,
+     2.55
+    ],
+    "look_at": [
+     1.5,
+     0.717,
+     0.95
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "s-deck-dinghy",
+    "why": "the largest group of props (6: dinghy, oar-1, oar-2, rope-mast, rope-dinghy-line, lantern-mast)",
+    "openness": 9.4
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_high",
+   "RF_Cam_Story_04_reveal",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_insert"
+  ],
+  "lights": [
+   {
+    "scene": "s-deck-dinghy",
+    "key": "sun-dawn",
+    "type": "SUN",
+    "energy": 3.5,
+    "world_strength": 0.6,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "1 water piece(s) as open water with swell and chop",
+   "exposure: every scene +0.4 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "no model: oar-1 (oar): model rejected by the fit: proportions: a side is off by x3.7 after the best fit; oar-2 (oar): model rejected by the fit: proportions: a side is off by x3.7 after the best fit",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 6 (silhouette, mast) not placed: outside the set x4, mostly sky x2",
+   "storycam: shot 8 (leading, bow) not placed: no candidates"
+  ]
+ },
+ "added_objects": 77,
+ "cameras": {
+  "kept": [
+   "s-deck-dinghy"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_high",
+   "RF_Cam_Story_04_reveal",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 46,
+  "tris": 514213,
+  "tris_with_instances": 596053
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 46276435,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "lord-of-the-sea/dinghy",
+   "section": "esc_comfy",
+   "file": "dinghy.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/oar",
+   "section": "esc_comfy",
+   "file": "oar.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "lord-of-the-sea/rope-coil",
+   "section": "esc_comfy",
+   "file": "rope-coil.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "lord-of-the-sea/ship-lantern",
+   "section": "esc_comfy",
+   "file": "ship-lantern.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 33 objects, 1596 triangles, 1 cameras",
+  "0s esc lord-of-the-sea/boat-deck: exterior, 20 pieces, 6 props, 1 scenes, tier 3",
+  "2s prop RF_boat_deck_Prop_dinghy: 1 objects from dinghy.glb",
+  "3s prop RF_boat_deck_Prop_rope-dinghy-line: 1 objects from rope-coil.glb",
+  "3s prop RF_boat_deck_Prop_oar-1: 1 objects from oar.glb",
+  "4s prop RF_boat_deck_Prop_oar-2: 1 objects from oar.glb",
+  "4s prop RF_boat_deck_Prop_lantern-mast: 1 objects from ship-lantern.glb",
+  "4s props: 4 swapped, 2 without a usable model",
+  "13s interface: found 0 devices: ",
+  "13s storycam: plan: 15 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "13s storycam: set 14.6 x 5.1 x 10.6 m, exterior, floor -0.12; 1 doors, 1 entries, 3 lights, 0 lamps, 0 mirrors",
+  "23s storycam: placed 6 of 15 shots (15252 rays)",
+  "25s saved refined.blend: 1596 -> 514213 triangles, 77 objects added"
+ ]
+}

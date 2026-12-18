@@ -1,0 +1,240 @@
+{
+  "game": "heartstream",
+  "location": "backwater",
+  "scene": "s3_backwater",
+  "materials": {
+    "crimson-deep": {
+      "color": [
+        0.478,
+        0.063,
+        0.125
+      ],
+      "roughness": 0.45
+    },
+    "backwater-grey-rose": {
+      "color": [
+        0.549,
+        0.478,
+        0.471
+      ],
+      "roughness": 0.25
+    },
+    "red-glow": {
+      "color": [
+        0.878,
+        0.376,
+        0.227
+      ],
+      "roughness": 0.4,
+      "emission": 1.5
+    }
+  },
+  "pieces": [
+    {
+      "id": "bed",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        80,
+        60,
+        0.5
+      ],
+      "location": [
+        0,
+        0,
+        -0.45
+      ],
+      "material": "crimson-deep"
+    },
+    {
+      "id": "pool",
+      "shape": "box",
+      "role": "water",
+      "size_m": [
+        76,
+        56,
+        0.2
+      ],
+      "location": [
+        0,
+        0,
+        -0.1
+      ],
+      "material": "backwater-grey-rose",
+      "collide": false
+    },
+    {
+      "id": "wall-south",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        80,
+        1,
+        18
+      ],
+      "location": [
+        0,
+        -30.5,
+        9
+      ],
+      "material": "crimson-deep"
+    },
+    {
+      "id": "wall-north",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        80,
+        1,
+        18
+      ],
+      "location": [
+        0,
+        30.5,
+        9
+      ],
+      "material": "crimson-deep"
+    },
+    {
+      "id": "wall-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1,
+        60,
+        18
+      ],
+      "location": [
+        -40.5,
+        0,
+        9
+      ],
+      "material": "crimson-deep"
+    },
+    {
+      "id": "wall-east-left",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1,
+        24,
+        18
+      ],
+      "location": [
+        40.5,
+        18,
+        9
+      ],
+      "material": "crimson-deep"
+    },
+    {
+      "id": "wall-east-right",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1,
+        24,
+        18
+      ],
+      "location": [
+        40.5,
+        -18,
+        9
+      ],
+      "material": "crimson-deep"
+    },
+    {
+      "id": "wall-east-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1,
+        12,
+        10
+      ],
+      "location": [
+        40.5,
+        0,
+        13
+      ],
+      "material": "crimson-deep"
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        80,
+        60,
+        1
+      ],
+      "location": [
+        0,
+        0,
+        18.5
+      ],
+      "material": "crimson-deep"
+    },
+    {
+      "id": "river-glow",
+      "shape": "box",
+      "role": "sky",
+      "size_m": [
+        0.5,
+        12,
+        8
+      ],
+      "location": [
+        44,
+        0,
+        4
+      ],
+      "material": "red-glow",
+      "collide": false
+    }
+  ],
+  "light_colors": {
+    "flat-grey": [
+      0.86,
+      0.8,
+      0.79
+    ],
+    "river-through-the-mouth": [
+      1.0,
+      0.35,
+      0.25
+    ],
+    "on-the-board": [
+      0.91,
+      0.88,
+      0.82
+    ]
+  },
+  "player_start": {
+    "location": [
+      -6,
+      -16,
+      0.6
+    ],
+    "facing_deg": 217
+  },
+  "interactions": [
+    {
+      "prop": "keep-left",
+      "verb": "Look at the keep"
+    },
+    {
+      "prop": "keep-right",
+      "verb": "Look at the other keep"
+    },
+    {
+      "prop": "left-hook",
+      "verb": "Look at the four gifts"
+    },
+    {
+      "prop": "old-raft",
+      "verb": "Row back to the fork",
+      "leads_to": "s1_chart_2"
+    }
+  ]
+}

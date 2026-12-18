@@ -1,0 +1,219 @@
+{
+  "game": "dr-tox-fall",
+  "location": "relief-hall",
+  "scene": "s3_relief_queue",
+  "materials": {
+    "concrete": {
+      "color": [
+        0.42,
+        0.5,
+        0.5
+      ],
+      "roughness": 0.9
+    },
+    "concrete-dark": {
+      "color": [
+        0.24,
+        0.28,
+        0.29
+      ],
+      "roughness": 0.92
+    },
+    "tube": {
+      "color": [
+        0.9,
+        0.93,
+        0.92
+      ],
+      "roughness": 0.4,
+      "emission": 2.0
+    },
+    "steel": {
+      "color": [
+        0.45,
+        0.48,
+        0.49
+      ],
+      "roughness": 0.5,
+      "metallic": 0.6
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        60,
+        28,
+        0.2
+      ],
+      "location": [
+        0,
+        0,
+        -0.1
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "wall-north",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        60,
+        0.3,
+        10
+      ],
+      "location": [
+        0,
+        14.15,
+        5.0
+      ],
+      "material": "concrete-dark"
+    },
+    {
+      "id": "wall-south",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        60,
+        0.3,
+        10
+      ],
+      "location": [
+        0,
+        -14.15,
+        5.0
+      ],
+      "material": "concrete-dark"
+    },
+    {
+      "id": "wall-back",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        28,
+        10
+      ],
+      "location": [
+        -30.15,
+        0,
+        5.0
+      ],
+      "material": "concrete-dark"
+    },
+    {
+      "id": "wall-front",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        28,
+        10
+      ],
+      "location": [
+        30.15,
+        0,
+        5.0
+      ],
+      "material": "concrete-dark"
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        60,
+        28,
+        0.3
+      ],
+      "location": [
+        0,
+        0,
+        10.15
+      ],
+      "material": "concrete-dark"
+    },
+    {
+      "id": "back-door",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        0.2,
+        1.4,
+        2.3
+      ],
+      "location": [
+        -30.0,
+        -8,
+        1.15
+      ],
+      "material": "steel"
+    },
+    {
+      "id": "tubes-1",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        56,
+        0.2,
+        0.1
+      ],
+      "location": [
+        0,
+        -6,
+        9.6
+      ],
+      "material": "tube",
+      "collide": false
+    },
+    {
+      "id": "tubes-2",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        56,
+        0.2,
+        0.1
+      ],
+      "location": [
+        0,
+        6,
+        9.6
+      ],
+      "material": "tube",
+      "collide": false
+    }
+  ],
+  "light_colors": {
+    "tubes": [
+      0.86,
+      0.92,
+      0.9
+    ]
+  },
+  "player_start": {
+    "location": [
+      28,
+      11,
+      0
+    ],
+    "facing_deg": 225
+  },
+  "interactions": [
+    {
+      "prop": "dispenser-1",
+      "verb": "Read the plate"
+    },
+    {
+      "prop": "board",
+      "verb": "Take a number"
+    },
+    {
+      "prop": "rail-1",
+      "verb": "Go down the queue",
+      "leads_to": "s2_crowd_1"
+    }
+  ]
+}

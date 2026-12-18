@@ -1,0 +1,282 @@
+{
+  "game": "dr-tox-altrulan",
+  "location": "metabolic-city",
+  "scene": "s3_city_night",
+  "materials": {
+    "stone": {
+      "color": [
+        0.6,
+        0.58,
+        0.52
+      ],
+      "roughness": 0.9
+    },
+    "glass": {
+      "color": [
+        0.55,
+        0.66,
+        0.6
+      ],
+      "roughness": 0.1,
+      "metallic": 0.1
+    },
+    "vine": {
+      "color": [
+        0.37,
+        0.42,
+        0.23
+      ],
+      "roughness": 0.8
+    },
+    "fungus": {
+      "color": [
+        0.81,
+        0.9,
+        0.92
+      ],
+      "roughness": 0.6,
+      "emission": 1.5
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        80,
+        60,
+        0.3
+      ],
+      "location": [
+        0,
+        0,
+        -0.15
+      ],
+      "material": "stone"
+    },
+    {
+      "id": "wall-n",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        80,
+        1,
+        30
+      ],
+      "location": [
+        0,
+        30,
+        15
+      ],
+      "material": "glass"
+    },
+    {
+      "id": "wall-s",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        80,
+        1,
+        30
+      ],
+      "location": [
+        0,
+        -30,
+        15
+      ],
+      "material": "glass"
+    },
+    {
+      "id": "wall-e",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1,
+        60,
+        30
+      ],
+      "location": [
+        40,
+        0,
+        15
+      ],
+      "material": "glass"
+    },
+    {
+      "id": "wall-w",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1,
+        60,
+        30
+      ],
+      "location": [
+        -40,
+        0,
+        15
+      ],
+      "material": "glass"
+    },
+    {
+      "id": "roof",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        80,
+        60,
+        0.5
+      ],
+      "location": [
+        0,
+        0,
+        30.25
+      ],
+      "material": "glass"
+    },
+    {
+      "id": "gate",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        10,
+        2,
+        9
+      ],
+      "location": [
+        0,
+        -30,
+        4.5
+      ],
+      "material": "stone"
+    },
+    {
+      "id": "mezzanine",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        60,
+        12,
+        0.6
+      ],
+      "location": [
+        0,
+        22,
+        6
+      ],
+      "material": "stone"
+    },
+    {
+      "id": "vine-rib-1",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        2.4,
+        2.4,
+        30
+      ],
+      "location": [
+        -30,
+        -10,
+        15
+      ],
+      "material": "vine"
+    },
+    {
+      "id": "vine-rib-2",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        2.4,
+        2.4,
+        30
+      ],
+      "location": [
+        30,
+        -10,
+        15
+      ],
+      "material": "vine"
+    },
+    {
+      "id": "vine-rib-3",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        2.4,
+        2.4,
+        30
+      ],
+      "location": [
+        -30,
+        14,
+        15
+      ],
+      "material": "vine"
+    },
+    {
+      "id": "vine-rib-4",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        2.4,
+        2.4,
+        30
+      ],
+      "location": [
+        30,
+        14,
+        15
+      ],
+      "material": "vine"
+    },
+    {
+      "id": "fungus-shelf",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        20,
+        0.6,
+        1.2
+      ],
+      "location": [
+        -20,
+        29.3,
+        4
+      ],
+      "material": "fungus"
+    }
+  ],
+  "light_colors": {
+    "fungus": [
+      0.81,
+      0.9,
+      0.92
+    ],
+    "oil-lamp": [
+      0.95,
+      0.72,
+      0.4
+    ]
+  },
+  "player_start": {
+    "location": [
+      -25.5,
+      17.5,
+      0
+    ],
+    "facing_deg": 300
+  },
+  "interactions": [
+    {
+      "prop": "bowl",
+      "verb": "Fill his bowl"
+    },
+    {
+      "prop": "board",
+      "verb": "Set out the pieces",
+      "leads_to": "s1_mill_1"
+    }
+  ]
+}

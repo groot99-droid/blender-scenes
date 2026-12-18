@@ -1,0 +1,250 @@
+{
+ "scene": "behind-the-peephole/back-office",
+ "project": "esc",
+ "family": "behind-the-peephole",
+ "blend": "/workspace/job/out/esc/behind-the-peephole/back-office/refined.blend",
+ "timings": {
+  "survey": 0.2,
+  "interior_test": 5.9,
+  "plan_fit": 2.2,
+  "light_overhead": 1.7,
+  "render_overhead": 23.3,
+  "light_map": 3.9,
+  "render_map": 21.3,
+  "annotate": 0.2,
+  "total": 59.0
+ },
+ "esc_frame": 1,
+ "own_content": {
+  "objects": 42,
+  "box": [
+   -2.7,
+   2.7,
+   -2.2,
+   2.1
+  ]
+ },
+ "loose_pieces_left_out": 0,
+ "cameras_left_out_of_bound": 0,
+ "bound": {
+  "x": [
+   -3.68,
+   3.69
+  ],
+  "y": [
+   -3.19,
+   2.15
+  ],
+  "floor": -0.09,
+  "top_p95": 2.8,
+  "region": [
+   -12.7,
+   12.7,
+   -12.2,
+   12.1
+  ],
+  "cameras_from": "RF_Cam",
+  "cameras": 4,
+  "objects_in_bound": 47,
+  "camera_points": {
+   "RF_Cam_Wide": [
+    1.69,
+    -1.19,
+    1.75
+   ],
+   "RF_Cam_Detail": [
+    -1.68,
+    -0.7,
+    1.3
+   ],
+   "RF_Cam_Entrance": [
+    -1.65,
+    -0.84,
+    1.57
+   ],
+   "RF_Cam_Group": [
+    0.71,
+    0.15,
+    1.45
+   ]
+  },
+  "interior_trim": {
+   "x": [
+    -3.52,
+    3.52
+   ],
+   "y": [
+    -3.01,
+    2.15
+   ]
+  },
+  "final": {
+   "x": [
+    -2.98,
+    2.72
+   ],
+   "y": [
+    -2.48,
+    2.2
+   ]
+  }
+ },
+ "hidden": {
+  "fog_volumes": [
+   "RF_back_office_Haze"
+  ],
+  "world_volume_removed": false,
+  "enclosures": [],
+  "collision_meshes": []
+ },
+ "ray_points": {
+  "on_floor": 394,
+  "all": 576,
+  "used": 394
+ },
+ "yard_rays": 0.75,
+ "overhead_cut_above_floor": 2.2,
+ "kind": "interior",
+ "kind_why": "rays: 90% of the floor is under a ceiling or roof",
+ "cover": 0.904,
+ "auto_kind": "interior",
+ "ceiling_z": 2.79,
+ "cut_height": 2.21,
+ "cut_above_floor": 2.3,
+ "shader_cut_materials": 41,
+ "overhead_hidden": {
+  "from_camera": 3,
+  "instances_hidden": 0,
+  "cut": 16,
+  "cut_examples": [
+   "bo-frosted-window",
+   "RF_back_office_Wall_x-258_-200_p_Plaster",
+   "RF_back_office_WallCore_wall-west-south",
+   "RF_back_office_WallCore_wall-west-lintel",
+   "RF_back_office_WallCore_wall-west-north",
+   "RF_back_office_Run_x-258_-200_Open0_Frame",
+   "RF_back_office_Wall_x258_-200_n_Plaster",
+   "RF_back_office_WallCore_wall-east-south",
+   "RF_back_office_WallCore_wall-east-north",
+   "RF_back_office_Run_x258_-200_Open0_Frame",
+   "RF_back_office_Wall_y-208_-250_p_Plaster",
+   "RF_back_office_WallCore_wall-south",
+   "RF_back_office_Wall_y208_-250_n_Plaster",
+   "RF_back_office_WallCore_wall-north",
+   "RF_back_office_Solid_wall-clock",
+   "RF_back_office_GlazingBars"
+  ],
+  "hidden_examples": [
+   "RF_back_office_WallCore_wall-east-high",
+   "RF_back_office_Solid_ceiling",
+   "RF_back_office_Ceiling_ceiling_Ceiling"
+  ],
+  "still_standing_above_cut": []
+ },
+ "device": "GPU",
+ "plan_fit": {
+  "probe_px": [
+   320,
+   285
+  ],
+  "region": [
+   -8.52,
+   8.52,
+   -8.01,
+   7.15
+  ],
+  "set_share": 0.098,
+  "components": 1,
+  "kept": 1,
+  "spills": 0,
+  "refit": [
+   -2.98,
+   2.72,
+   -2.48,
+   2.2
+  ],
+  "hidden_outside": 0,
+  "hidden_outside_examples": []
+ },
+ "overhead_pitch": 60.0,
+ "cameras": {
+  "overhead": {
+   "name": "OV_Overhead",
+   "location": [
+    -0.13,
+    2.326,
+    5.282
+   ],
+   "rotation_euler_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "type": "PERSP",
+   "clip": [
+    0.1,
+    2019.7
+   ],
+   "res": [
+    1920,
+    1080
+   ],
+   "lens": 18.0,
+   "shift": [
+    -0.0224,
+    -0.0187
+   ],
+   "pitch_deg": 60.0,
+   "azimuth_deg": 90,
+   "distance": 4.94
+  },
+  "map": {
+   "name": "OV_Map",
+   "location": [
+    -0.13,
+    -0.141,
+    4.9
+   ],
+   "rotation_euler_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "type": "ORTHO",
+   "clip": [
+    2.692,
+    205.0
+   ],
+   "res": [
+    1920,
+    1674
+   ],
+   "ortho_scale": 6.393
+  }
+ },
+ "light": {
+  "overhead": {
+   "set_mean": 0.194,
+   "set_share_of_frame": 0.641,
+   "fill": false
+  },
+  "map": {
+   "set_mean": 0.088,
+   "set_share_of_frame": 0.709,
+   "fill": true,
+   "tries": [
+    [
+     1.5,
+     0.361
+    ],
+    [
+     0.95,
+     0.298
+    ]
+   ],
+   "sun_strength": 0.948,
+   "set_mean_after": 0.298
+  }
+ },
+ "map_px_per_m": 300.331
+}

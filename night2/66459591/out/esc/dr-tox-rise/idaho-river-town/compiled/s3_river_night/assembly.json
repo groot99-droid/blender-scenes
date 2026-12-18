@@ -1,0 +1,155 @@
+{
+  "assets": [
+    {
+      "name": "pipe",
+      "glb": "models/outflow-pipe.glb",
+      "target_height_m": 2.2,
+      "location": [
+        20,
+        36,
+        1.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        180
+      ],
+      "ground": true
+    },
+    {
+      "name": "bike-dale",
+      "glb": "models/child-bicycle.glb",
+      "target_height_m": 0.8,
+      "location": [
+        -6,
+        -8,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        70
+      ],
+      "ground": true
+    },
+    {
+      "name": "sawhorse-store",
+      "glb": "models/quarantine-sawhorse.glb",
+      "target_height_m": 1.1,
+      "location": [
+        -18,
+        -34,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "sawhorse-bank",
+      "glb": "models/quarantine-sawhorse.glb",
+      "target_height_m": 1.1,
+      "location": [
+        8,
+        12,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        10
+      ],
+      "ground": true
+    },
+    {
+      "name": "notice-post",
+      "glb": "models/town-notice-post.glb",
+      "target_height_m": 2.0,
+      "location": [
+        4,
+        -30,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "red-flare",
+      "type": "POINT",
+      "location": [
+        22,
+        34,
+        3
+      ],
+      "energy": 400,
+      "size": 0.5,
+      "look_at": [
+        20,
+        36,
+        1
+      ]
+    },
+    {
+      "name": "porch",
+      "type": "POINT",
+      "location": [
+        -20,
+        -34,
+        3
+      ],
+      "energy": 120,
+      "size": 0.5,
+      "look_at": [
+        -20,
+        -30,
+        0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      0,
+      8,
+      1.0
+    ],
+    "look_at": [
+      20,
+      36,
+      1
+    ],
+    "lens_mm": 28
+  },
+  "world": {
+    "color": [
+      0.05,
+      0.07,
+      0.08
+    ],
+    "strength": 0.2
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_river_night.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_river_night.blend",
+    "glb": "s3_river_night.glb",
+    "include_floor": false
+  }
+}

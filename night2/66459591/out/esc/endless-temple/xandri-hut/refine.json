@@ -1,0 +1,240 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "endless-temple",
+ "scene": "endless-temple/xandri-hut",
+ "tag": "xandri_hut",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/endless-temple/xandri-hut/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-17 22:49:07",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 12.9,
+  "measure_after": 0.0,
+  "pack": 0.0,
+  "save": 0.2,
+  "total": 13.1
+ },
+ "tris_before": {
+  "objects": 22,
+  "tris": 1996,
+  "tris_with_instances": 1996
+ },
+ "script": "/workspace/job/refine/esc/endless_temple/refine_endless_temple.py",
+ "refine": {
+  "fits": {
+   "pack": {
+    "model_dims_m": [
+     1.89,
+     1.411,
+     1.899
+    ],
+    "box_m": [
+     0.4,
+     0.25,
+     0.55
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.2897,
+    "worst_side_ratio": 1.63
+   },
+   "waterskin": {
+    "model_dims_m": [
+     0.34,
+     0.161,
+     0.4
+    ],
+    "box_m": [
+     0.25,
+     0.12,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.36
+   },
+   "mirror": {
+    "model_dims_m": [
+     0.333,
+     0.074,
+     0.4
+    ],
+    "box_m": [
+     0.3,
+     0.03,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.57
+   }
+  },
+  "changed": [
+   "wall-5 -> bevelled solid, soil",
+   "wall-1 -> bevelled solid, soil",
+   "door-jamb-west -> bevelled solid, soil",
+   "door-jamb-east -> bevelled solid, soil",
+   "wall-3 -> bevelled solid, soil",
+   "floor -> floor as a dressed solid, soil",
+   "dome -> ceiling body, fabric",
+   "wall-2 -> bevelled solid, soil",
+   "wall-4 -> bevelled solid, soil",
+   "wall-6 -> bevelled solid, soil",
+   "wall-8 -> bevelled solid, soil",
+   "pole-1 -> family construction",
+   "pole-2 -> family construction",
+   "pole-3 -> family construction",
+   "pole-4 -> family construction",
+   "bedroll -> bevelled solid, fabric",
+   "stool -> bevelled solid, wood",
+   "pitcher -> bevelled solid, plaster",
+   "wash-bowl -> bevelled solid, plaster",
+   "prop pack -> model travel-pack",
+   "prop waterskin -> model waterskin",
+   "prop mirror -> model hut-mirror",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -0.643,
+     0.84,
+     1.493
+    ],
+    "look_at": [
+     0.618,
+     -0.09,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "s3_hut_night",
+    "why": "the whole room from its far corner",
+    "openness": 2.57
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     0.349,
+     -0.455,
+     2.032
+    ],
+    "look_at": [
+     1.41,
+     0.81,
+     1.72
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_hut_night",
+    "why": "close on 'mirror' (1 interactions)",
+    "openness": 2.41
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -0.0,
+     -1.062,
+     1.522
+    ],
+    "look_at": [
+     1.237,
+     -0.18,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_hut_night",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": -0.28
+   }
+  ],
+  "lights": [
+   {
+    "scene": "s3_hut_night",
+    "key": "moon-shaft-a",
+    "type": "SPOT",
+    "energy": 160,
+    "world_strength": 0.25,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": [
+     "moon-shaft-b"
+    ]
+   }
+  ],
+  "notes": [
+   "prop 'pack' moved -0.100 m to stand on what is under it",
+   "exposure: every scene +0.8 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "camera RF_Cam_Group: no clear place found for it",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)"
+  ]
+ },
+ "added_objects": 32,
+ "cameras": {
+  "kept": [
+   "s3_hut_night"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 23,
+  "tris": 218124,
+  "tris_with_instances": 218124
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 24422489,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "endless-temple/hut-mirror",
+   "section": "esc_comfy",
+   "file": "hut-mirror.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/waterskin",
+   "section": "esc_comfy",
+   "file": "waterskin.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 29 objects, 1996 triangles, 1 cameras",
+  "0s esc endless-temple/xandri-hut: interior, 19 pieces, 3 props, 1 scenes, tier 3",
+  "12s prop RF_xandri_hut_Prop_pack: from esc_canvas_pack.glb, 816970 triangles (decimated)",
+  "12s prop RF_xandri_hut_Prop_waterskin: 1 objects from waterskin.glb",
+  "13s prop RF_xandri_hut_Prop_mirror: 1 objects from hut-mirror.glb",
+  "13s props: 3 swapped, 0 without a usable model",
+  "13s saved refined.blend: 1996 -> 218124 triangles, 32 objects added"
+ ]
+}

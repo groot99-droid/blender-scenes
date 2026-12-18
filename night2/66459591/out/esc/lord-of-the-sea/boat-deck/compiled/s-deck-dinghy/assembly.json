@@ -1,0 +1,171 @@
+{
+  "assets": [
+    {
+      "name": "dinghy",
+      "glb": "models/dinghy.glb",
+      "target_height_m": 0.6,
+      "location": [
+        3.0,
+        1.15,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        90
+      ],
+      "ground": true
+    },
+    {
+      "name": "oar-1",
+      "glb": "models/oar.glb",
+      "target_height_m": 2.4,
+      "location": [
+        2.6,
+        0.9,
+        0.25
+      ],
+      "rotation_deg": [
+        0,
+        90,
+        5
+      ],
+      "ground": true
+    },
+    {
+      "name": "oar-2",
+      "glb": "models/oar.glb",
+      "target_height_m": 2.4,
+      "location": [
+        3.2,
+        1.4,
+        0.25
+      ],
+      "rotation_deg": [
+        0,
+        90,
+        -5
+      ],
+      "ground": true
+    },
+    {
+      "name": "rope-mast",
+      "glb": "models/rope-coil.glb",
+      "target_height_m": 0.2,
+      "location": [
+        -0.4,
+        -0.6,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "rope-dinghy-line",
+      "glb": "models/rope-coil.glb",
+      "target_height_m": 0.2,
+      "location": [
+        1.6,
+        1.7,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "lantern-mast",
+      "glb": "models/ship-lantern.glb",
+      "target_height_m": 0.4,
+      "location": [
+        -1.0,
+        -0.25,
+        2.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": false
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "sun-dawn",
+      "type": "SUN",
+      "location": [
+        40,
+        60,
+        8
+      ],
+      "energy": 3.5,
+      "size": 0.02,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "sky-fill",
+      "type": "AREA",
+      "location": [
+        0,
+        0,
+        12
+      ],
+      "energy": 60,
+      "size": 10,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      -10.5,
+      -3.5,
+      6.0
+    ],
+    "look_at": [
+      2.0,
+      1.0,
+      0.5
+    ],
+    "lens_mm": 28
+  },
+  "world": {
+    "color": [
+      0.75,
+      0.55,
+      0.3
+    ],
+    "strength": 0.6
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s-deck-dinghy.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s-deck-dinghy.blend",
+    "glb": "s-deck-dinghy.glb",
+    "include_floor": false
+  }
+}

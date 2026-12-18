@@ -1,0 +1,229 @@
+{
+ "scene": "heartstream/shared-chamber",
+ "project": "esc",
+ "family": "heartstream",
+ "blend": "/workspace/job/out/esc/heartstream/shared-chamber/refined.blend",
+ "timings": {
+  "survey": 0.1,
+  "interior_test": 1.9,
+  "plan_fit": 2.3,
+  "light_overhead": 1.5,
+  "render_overhead": 89.5,
+  "light_map": 0.9,
+  "render_map": 186.9,
+  "annotate": 0.3,
+  "total": 283.4
+ },
+ "esc_frame": 1,
+ "own_content": {
+  "objects": 19,
+  "box": [
+   -4.5,
+   4.5,
+   -4.5,
+   4.5
+  ]
+ },
+ "loose_pieces_left_out": 4,
+ "cameras_left_out_of_bound": 0,
+ "bound": {
+  "x": [
+   -5.3,
+   4.9
+  ],
+  "y": [
+   -4.9,
+   4.54
+  ],
+  "floor": 0.2,
+  "top_p95": 6.13,
+  "region": [
+   -14.5,
+   14.5,
+   -14.5,
+   14.5
+  ],
+  "cameras_from": "RF_Cam",
+  "cameras": 4,
+  "objects_in_bound": 23,
+  "camera_points": {
+   "RF_Cam_Wide": [
+    2.9,
+    -2.9,
+    1.5
+   ],
+   "RF_Cam_Detail": [
+    0.43,
+    -0.71,
+    2.0
+   ],
+   "RF_Cam_Entrance": [
+    -3.3,
+    -0.0,
+    1.6
+   ],
+   "RF_Cam_Group": [
+    0.2,
+    1.59,
+    2.48
+   ]
+  },
+  "interior_trim": {
+   "x": [
+    -5.26,
+    4.9
+   ],
+   "y": [
+    -4.9,
+    4.54
+   ]
+  },
+  "final": {
+   "x": [
+    -4.59,
+    4.61
+   ],
+   "y": [
+    -4.6,
+    4.61
+   ]
+  }
+ },
+ "hidden": {
+  "fog_volumes": [],
+  "world_volume_removed": false,
+  "enclosures": [],
+  "collision_meshes": []
+ },
+ "ray_points": {
+  "on_floor": 479,
+  "all": 576,
+  "used": 479
+ },
+ "yard_rays": 0.562,
+ "overhead_cut_above_floor": 2.2,
+ "kind": "interior",
+ "kind_why": "rays: 100% of the floor is under a ceiling or roof",
+ "cover": 1.0,
+ "auto_kind": "interior",
+ "ceiling_z": 5.98,
+ "cut_height": 2.5,
+ "cut_above_floor": 2.3,
+ "shader_cut_materials": 22,
+ "overhead_hidden": {
+  "from_camera": 3,
+  "instances_hidden": 0,
+  "cut": 9,
+  "cut_examples": [
+   "RF_shared_chamber_WallCore_wall-west-left",
+   "RF_shared_chamber_WallCore_wall-west-right",
+   "RF_shared_chamber_WallCore_wall-east-left",
+   "RF_shared_chamber_WallCore_wall-east-right",
+   "RF_shared_chamber_WallCore_wall-south",
+   "RF_shared_chamber_WallCore_wall-north",
+   "RF_shared_chamber_Solid_column",
+   "RF_shared_chamber_Solid_mouth-west",
+   "RF_shared_chamber_Solid_mouth-east"
+  ],
+  "hidden_examples": [
+   "RF_shared_chamber_WallCore_wall-west-lintel",
+   "RF_shared_chamber_WallCore_wall-east-lintel",
+   "RF_shared_chamber_Solid_ceiling"
+  ],
+  "still_standing_above_cut": []
+ },
+ "device": "GPU",
+ "plan_fit": {
+  "probe_px": [
+   320,
+   308
+  ],
+  "region": [
+   -10.26,
+   9.9,
+   -9.9,
+   9.54
+  ],
+  "set_share": 0.204,
+  "components": 1,
+  "kept": 1,
+  "spills": 0,
+  "refit": [
+   -4.59,
+   4.61,
+   -4.6,
+   4.61
+  ],
+  "hidden_outside": 0,
+  "hidden_outside_examples": []
+ },
+ "overhead_pitch": 60.0,
+ "cameras": {
+  "overhead": {
+   "name": "OV_Overhead",
+   "location": [
+    -4.53,
+    0.008,
+    8.992
+   ],
+   "rotation_euler_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "type": "PERSP",
+   "clip": [
+    0.1,
+    2036.3
+   ],
+   "res": [
+    1920,
+    1080
+   ],
+   "lens": 18.0,
+   "shift": [
+    0.0008,
+    -0.0334
+   ],
+   "pitch_deg": 60.0,
+   "azimuth_deg": 180,
+   "distance": 9.08
+  },
+  "map": {
+   "name": "OV_Map",
+   "location": [
+    0.008,
+    0.008,
+    8.335
+   ],
+   "rotation_euler_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "type": "ORTHO",
+   "clip": [
+    5.834,
+    208.1
+   ],
+   "res": [
+    1833,
+    1920
+   ],
+   "ortho_scale": 10.831
+  }
+ },
+ "light": {
+  "overhead": {
+   "set_mean": 0.132,
+   "set_share_of_frame": 0.537,
+   "fill": false
+  },
+  "map": {
+   "set_mean": 0.109,
+   "set_share_of_frame": 0.714,
+   "fill": false
+  }
+ },
+ "map_px_per_m": 177.271
+}

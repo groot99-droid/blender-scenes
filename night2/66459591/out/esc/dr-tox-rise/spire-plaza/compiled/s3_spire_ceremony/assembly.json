@@ -1,0 +1,171 @@
+{
+  "assets": [
+    {
+      "name": "mirror",
+      "glb": "models/dressing-mirror.glb",
+      "target_height_m": 2.2,
+      "location": [
+        0,
+        74.6,
+        3.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        180
+      ],
+      "ground": true
+    },
+    {
+      "name": "insignia",
+      "glb": "models/insignia-case.glb",
+      "target_height_m": 0.15,
+      "location": [
+        2.5,
+        74,
+        4.1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": false
+    },
+    {
+      "name": "lectern",
+      "glb": "models/ceremony-lectern.glb",
+      "target_height_m": 1.2,
+      "location": [
+        0,
+        56,
+        3
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "screen-west",
+      "glb": "models/broadcast-screen.glb",
+      "target_height_m": 40.0,
+      "location": [
+        -60,
+        20,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        60
+      ],
+      "ground": true
+    },
+    {
+      "name": "screen-east",
+      "glb": "models/broadcast-screen.glb",
+      "target_height_m": 40.0,
+      "location": [
+        60,
+        20,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -60
+      ],
+      "ground": true
+    },
+    {
+      "name": "screen-south",
+      "glb": "models/broadcast-screen.glb",
+      "target_height_m": 40.0,
+      "location": [
+        0,
+        -70,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "glass-day",
+      "type": "SUN",
+      "location": [
+        -60,
+        -80,
+        120
+      ],
+      "energy": 3.5,
+      "size": 1,
+      "look_at": [
+        0,
+        60,
+        0
+      ]
+    },
+    {
+      "name": "screen-wash",
+      "type": "AREA",
+      "location": [
+        0,
+        30,
+        20
+      ],
+      "energy": 40000,
+      "size": 30,
+      "look_at": [
+        0,
+        60,
+        3
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      0,
+      58,
+      4.8
+    ],
+    "look_at": [
+      0,
+      0,
+      6
+    ],
+    "lens_mm": 28
+  },
+  "world": {
+    "color": [
+      0.5,
+      0.48,
+      0.42
+    ],
+    "strength": 0.8
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_spire_ceremony.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_spire_ceremony.blend",
+    "glb": "s3_spire_ceremony.glb",
+    "include_floor": false
+  }
+}

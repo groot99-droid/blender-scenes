@@ -1,0 +1,203 @@
+{
+  "assets": [
+    {
+      "name": "stack-1",
+      "glb": "models/vent-stack.glb",
+      "target_height_m": 14.0,
+      "location": [
+        -42,
+        -28,
+        12.3
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "stack-2",
+      "glb": "models/vent-stack.glb",
+      "target_height_m": 14.0,
+      "location": [
+        20,
+        26,
+        10
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "rig",
+      "glb": "models/dispersal-rig.glb",
+      "target_height_m": 1.8,
+      "location": [
+        -36,
+        -18,
+        12.3
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        30
+      ],
+      "ground": true
+    },
+    {
+      "name": "drone",
+      "glb": "models/camera-drone.glb",
+      "target_height_m": 0.4,
+      "location": [
+        -30,
+        -14,
+        15
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": false
+    },
+    {
+      "name": "truck",
+      "glb": "models/service-truck.glb",
+      "target_height_m": 3.0,
+      "location": [
+        -22,
+        -3,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        90
+      ],
+      "ground": true
+    },
+    {
+      "name": "stall-1",
+      "glb": "models/market-stall.glb",
+      "target_height_m": 2.4,
+      "location": [
+        -5,
+        3,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "stall-2",
+      "glb": "models/market-stall.glb",
+      "target_height_m": 2.4,
+      "location": [
+        4,
+        -3,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        180
+      ],
+      "ground": true
+    },
+    {
+      "name": "stall-3",
+      "glb": "models/market-stall.glb",
+      "target_height_m": 2.4,
+      "location": [
+        14,
+        3,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "stall-4",
+      "glb": "models/market-stall.glb",
+      "target_height_m": 2.4,
+      "location": [
+        26,
+        -3,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        180
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "dawn",
+      "type": "SUN",
+      "location": [
+        80,
+        -60,
+        30
+      ],
+      "energy": 1.8,
+      "size": 1,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      -14,
+      0,
+      1.8
+    ],
+    "look_at": [
+      10,
+      0,
+      3.0
+    ],
+    "lens_mm": 28
+  },
+  "world": {
+    "color": [
+      0.55,
+      0.58,
+      0.5
+    ],
+    "strength": 0.6
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_bloom_morning.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_bloom_morning.blend",
+    "glb": "s3_bloom_morning.glb",
+    "include_floor": false
+  }
+}

@@ -1,0 +1,278 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "dr-tox-rise",
+ "scene": "dr-tox-rise/spire-plaza",
+ "tag": "spire_plaza",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/dr-tox-rise/spire-plaza/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-17 22:46:03",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 3.9,
+  "measure_after": 0.0,
+  "pack": 0.0,
+  "save": 0.2,
+  "total": 4.2
+ },
+ "tris_before": {
+  "objects": 16,
+  "tris": 192,
+  "tris_with_instances": 192
+ },
+ "script": "/workspace/job/refine/esc/dr_tox_rise/refine_dr_tox_rise.py",
+ "refine": {
+  "fits": {
+   "lectern": {
+    "model_dims_m": [
+     0.679,
+     0.619,
+     1.2
+    ],
+    "box_m": [
+     1.0,
+     0.6,
+     1.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.47
+   },
+   "mirror": {
+    "model_dims_m": [
+     0.956,
+     0.866,
+     2.2
+    ],
+    "box_m": [
+     1.2,
+     0.4,
+     2.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.16
+   },
+   "insignia": {
+    "model_dims_m": [
+     0.4,
+     0.427,
+     0.433
+    ],
+    "box_m": [
+     0.4,
+     0.3,
+     0.15
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6244,
+    "worst_side_ratio": 1.8
+   }
+  },
+  "changed": [
+   "ready-room-west -> bevelled solid, stone",
+   "ready-room-east -> bevelled solid, stone",
+   "ready-room-back -> bevelled solid, stone",
+   "ready-room-floor -> poured slabs with saw cuts",
+   "plaza-floor -> floor as a dressed solid, stone",
+   "platform -> bevelled solid, stone",
+   "tower-west -> family construction",
+   "tower-east -> family construction",
+   "skybridge -> family construction",
+   "barriers -> bevelled solid, metal",
+   "cast plinths along 6 concrete wall stretches",
+   "prop screen-east -> bevelled stand-in",
+   "prop screen-south -> bevelled stand-in",
+   "prop screen-west -> bevelled stand-in",
+   "prop lectern -> model ceremony-lectern",
+   "prop mirror -> model dressing-mirror",
+   "prop insignia -> model insignia-case",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     1.962,
+     61.076,
+     6.85
+    ],
+    "look_at": [
+     1.25,
+     74.3,
+     4.65
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_spire_mirror",
+    "why": "the place from a little above head height",
+    "openness": 10.39
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     4.001,
+     74.798,
+     6.991
+    ],
+    "look_at": [
+     2.5,
+     74.0,
+     4.182
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_spire_mirror",
+    "why": "close on 'insignia' (1 interactions)",
+    "openness": 4.42
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     70.5,
+     4.8
+    ],
+    "look_at": [
+     0,
+     74.6,
+     4.4
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s3_spire_mirror",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 5.32
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     -3.2,
+     69.897,
+     5.75
+    ],
+    "look_at": [
+     1.25,
+     74.3,
+     4.15
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "s3_spire_mirror",
+    "why": "the largest group of props (2: mirror, insignia)",
+    "openness": 7.13
+   }
+  ],
+  "lights": [
+   {
+    "scene": "s3_spire_mirror",
+    "key": "amber-warm",
+    "type": "AREA",
+    "energy": 600,
+    "world_strength": 0.5,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s3_spire_ceremony",
+    "key": "screen-wash",
+    "type": "AREA",
+    "energy": 40000,
+    "world_strength": 0.8,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "no model: screen-east (broadcast-screen): model rejected by the fit: proportions: a side is off by x4.0 after the best fit; screen-south (broadcast-screen): model rejected by the fit: proportions: a side is off by x4.0 after the best fit; screen-west (broadcast-screen): model rejected by the fit: proportions: a side is off by x4.0 after the best fit",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)"
+  ]
+ },
+ "added_objects": 31,
+ "cameras": {
+  "kept": [
+   "s3_spire_ceremony",
+   "s3_spire_mirror"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 21,
+  "tris": 276084,
+  "tris_with_instances": 276084
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 19602936,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "dr-tox-rise/broadcast-screen",
+   "section": "esc_comfy",
+   "file": "broadcast-screen.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "dr-tox-rise/ceremony-lectern",
+   "section": "esc_comfy",
+   "file": "ceremony-lectern.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/dressing-mirror",
+   "section": "esc_comfy",
+   "file": "dressing-mirror.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/insignia-case",
+   "section": "esc_comfy",
+   "file": "insignia-case.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 27 objects, 192 triangles, 2 cameras",
+  "0s esc dr-tox-rise/spire-plaza: exterior, 10 pieces, 6 props, 2 scenes, tier 3",
+  "1s prop RF_spire_plaza_Prop_screen-east: 1 objects from broadcast-screen.glb",
+  "2s prop RF_spire_plaza_Prop_screen-south: 1 objects from broadcast-screen.glb",
+  "2s prop RF_spire_plaza_Prop_screen-west: 1 objects from broadcast-screen.glb",
+  "3s prop RF_spire_plaza_Prop_lectern: 1 objects from ceremony-lectern.glb",
+  "3s prop RF_spire_plaza_Prop_mirror: 1 objects from dressing-mirror.glb",
+  "4s prop RF_spire_plaza_Prop_insignia: 1 objects from insignia-case.glb",
+  "4s props: 3 swapped, 3 without a usable model",
+  "4s saved refined.blend: 192 -> 276084 triangles, 31 objects added"
+ ]
+}

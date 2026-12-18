@@ -1,0 +1,287 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "endless-temple",
+ "scene": "endless-temple/clerk-office",
+ "tag": "clerk_office",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/endless-temple/clerk-office/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-17 22:47:35",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 6.0,
+  "measure_after": 0.0,
+  "pack": 0.0,
+  "save": 0.5,
+  "total": 6.5
+ },
+ "tris_before": {
+  "objects": 33,
+  "tris": 396,
+  "tris_with_instances": 396
+ },
+ "script": "/workspace/job/refine/esc/endless_temple/refine_endless_temple.py",
+ "refine": {
+  "fits": {
+   "clerks-chair": {
+    "model_dims_m": [
+     0.769,
+     0.694,
+     1.5
+    ],
+    "box_m": [
+     0.7,
+     0.7,
+     1.5
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.1
+   },
+   "chair-loft": {
+    "model_dims_m": [
+     0.769,
+     0.694,
+     1.5
+    ],
+    "box_m": [
+     0.7,
+     0.7,
+     1.5
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.1
+   },
+   "loft-bell": {
+    "model_dims_m": [
+     0.941,
+     0.73,
+     1.1
+    ],
+    "box_m": [
+     0.9,
+     0.9,
+     1.1
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.23
+   }
+  },
+  "changed": [
+   "wall-west-front -> wall core under plaster",
+   "wall-west-high -> wall core under plaster",
+   "wall-west-low -> wall core under plaster",
+   "wall-west-back -> wall core under plaster",
+   "wall-east-low -> bevelled solid, stone",
+   "wall-east-up-front -> bevelled solid, plaster",
+   "wall-east-head -> bevelled solid, plaster",
+   "wall-east-sill -> bevelled solid, plaster",
+   "wall-east-up-back -> bevelled solid, plaster",
+   "wall-south-west -> bevelled solid, stone",
+   "wall-south-lintel -> bevelled solid, plaster",
+   "wall-south-east -> bevelled solid, stone",
+   "wall-north -> bevelled solid, stone",
+   "floor -> nailed boards",
+   "loft-floor -> nailed boards",
+   "roof -> ceiling body, wood",
+   "loft-slats -> bevelled solid, paint",
+   "loft-rail -> bevelled solid, wood",
+   "lectern -> bevelled solid, wood",
+   "charter -> bevelled solid, stone",
+   "stair-1 -> family construction",
+   "stair-2 -> family construction",
+   "stair-3 -> family construction",
+   "stair-4 -> family construction",
+   "stair-5 -> family construction",
+   "stair-6 -> family construction",
+   "stair-7 -> family construction",
+   "stair-8 -> family construction",
+   "prop clerks-chair -> model clerks-chair",
+   "prop day-book -> bevelled stand-in",
+   "prop quill -> bevelled stand-in",
+   "prop chair-loft -> model clerks-chair",
+   "prop day-book-loft -> bevelled stand-in",
+   "prop loft-bell -> model loft-bell",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show"
+  ],
+  "kept": [
+   "wall run Run_x-408_-300: 4 boxes kept as dressed cores behind the new faces",
+   "rain-window: kept as built (it lights the scene)",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -3.19,
+     -2.2,
+     1.749
+    ],
+    "look_at": [
+     0.171,
+     0.55,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "s3_clerk_office",
+    "why": "the whole room from its far corner",
+    "openness": 5.85
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     0.403,
+     1.67,
+     2.1
+    ],
+    "look_at": [
+     -1.6,
+     2.3,
+     1.155
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_clerk_office",
+    "why": "close on 'day-book' (2 interactions)",
+    "openness": 3.41
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -2.0,
+     -2.5,
+     1.6
+    ],
+    "look_at": [
+     0.342,
+     1.1,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_clerk_office",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 3.04
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     -1.095,
+     -1.019,
+     2.183
+    ],
+    "look_at": [
+     -1.25,
+     1.933,
+     1.233
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "s3_clerk_office",
+    "why": "the largest group of props (3: day-book, quill, clerks-chair)",
+    "openness": 4.6
+   }
+  ],
+  "lights": [
+   {
+    "scene": "s3_clerk_office",
+    "key": "rain-window",
+    "type": "AREA",
+    "energy": 60,
+    "world_strength": 0.25,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s3_hollin_choice",
+    "key": "lightning",
+    "type": "AREA",
+    "energy": 3000,
+    "world_strength": 0.2,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "exposure: every scene +0.8 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "no model: day-book (day-book): no model: prop 'endless-temple/day-book' is not in props.json; quill (quill-pen): model rejected by the fit: proportions: a side is off by x3.0 after the best fit; day-book-loft (day-book): no model: prop 'endless-temple/day-book' is not in props.json",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)"
+  ]
+ },
+ "added_objects": 62,
+ "cameras": {
+  "kept": [
+   "s3_clerk_office",
+   "s3_hollin_choice"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 50,
+  "tris": 396606,
+  "tris_with_instances": 396606
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 40875929,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "endless-temple/clerks-chair",
+   "section": "esc_comfy",
+   "file": "clerks-chair.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "endless-temple/loft-bell",
+   "section": "esc_comfy",
+   "file": "loft-bell.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/quill-pen",
+   "section": "esc_comfy",
+   "file": "quill-pen.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 49 objects, 396 triangles, 2 cameras",
+  "0s esc endless-temple/clerk-office: interior, 29 pieces, 6 props, 2 scenes, tier 3",
+  "5s prop RF_clerk_office_Prop_clerks-chair: 1 objects from clerks-chair.glb",
+  "5s prop RF_clerk_office_Prop_quill: 1 objects from quill-pen.glb",
+  "6s prop RF_clerk_office_Prop_loft-bell: 1 objects from loft-bell.glb",
+  "6s props: 3 swapped, 3 without a usable model",
+  "7s saved refined.blend: 396 -> 396606 triangles, 62 objects added"
+ ]
+}

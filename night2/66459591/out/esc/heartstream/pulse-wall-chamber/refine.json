@@ -1,0 +1,304 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "heartstream",
+ "scene": "heartstream/pulse-wall-chamber",
+ "tag": "pulse_wall_chamber",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/heartstream/pulse-wall-chamber/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-17 22:50:39",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 29.7,
+  "measure_after": 0.1,
+  "pack": 0.0,
+  "save": 0.2,
+  "total": 30.0
+ },
+ "tris_before": {
+  "objects": 19,
+  "tris": 340,
+  "tris_with_instances": 340
+ },
+ "script": "/workspace/job/refine/esc/heartstream/refine_heartstream.py",
+ "refine": {
+  "fits": {
+   "lamp-left": {
+    "model_dims_m": [
+     0.562,
+     0.709,
+     0.9
+    ],
+    "box_m": [
+     0.533,
+     0.533,
+     1.6
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.7778,
+    "worst_side_ratio": 2.36
+   },
+   "lamp-back": {
+    "model_dims_m": [
+     0.562,
+     0.709,
+     0.9
+    ],
+    "box_m": [
+     0.3,
+     0.3,
+     0.9
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.36
+   },
+   "lamp-right": {
+    "model_dims_m": [
+     0.562,
+     0.709,
+     0.9
+    ],
+    "box_m": [
+     0.3,
+     0.3,
+     0.9
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.36
+   },
+   "bowl-side": {
+    "model_dims_m": [
+     0.22,
+     0.221,
+     0.106
+    ],
+    "box_m": [
+     0.22,
+     0.22,
+     0.1
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.98,
+    "worst_side_ratio": 1.03
+   },
+   "bowl-wall": {
+    "model_dims_m": [
+     0.22,
+     0.221,
+     0.106
+    ],
+    "box_m": [
+     0.22,
+     0.22,
+     0.1
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.98,
+    "worst_side_ratio": 1.03
+   }
+  },
+  "changed": [
+   "wall-west -> bevelled solid, flesh",
+   "wall-east -> bevelled solid, flesh",
+   "wall-south-left -> bevelled solid, flesh",
+   "wall-south-lintel -> bevelled solid, flesh",
+   "wall-south-right -> bevelled solid, flesh",
+   "wall-north-left -> bevelled solid, flesh",
+   "wall-north-above -> bevelled solid, flesh",
+   "wall-north-below -> bevelled solid, flesh",
+   "wall-north-right -> bevelled solid, flesh",
+   "floor -> floor as a dressed solid, bone",
+   "ceiling -> ceiling body, flesh",
+   "pulse-wall -> bevelled solid, membrane",
+   "vault-west -> bevelled solid, flesh",
+   "vault-east -> bevelled solid, flesh",
+   "14 shell solids roughened as bone/flesh/glow/liquid/membrane (226202 points)",
+   "prop lamp-left -> model marrow-lamp",
+   "prop lamp-back -> model marrow-lamp",
+   "prop lamp-right -> model marrow-lamp",
+   "prop bowl-side -> model bone-bowl",
+   "prop bowl-wall -> model bone-bowl",
+   "film light: 3 practical(s) in lamp/lantern/glow props",
+   "film dressing: flakes on 4 floor patch(es)",
+   "film dressing: bonechips on 4 floor patch(es)"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     5.129,
+     -3.926,
+     1.744
+    ],
+    "look_at": [
+     -0.16,
+     0.81,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "s3_marrow_pulse",
+    "why": "the whole room from its far corner",
+    "openness": 8.35
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -4.065,
+     1.279,
+     1.305
+    ],
+    "look_at": [
+     -5.6,
+     3.5,
+     0.495
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_marrow_pulse",
+    "why": "close on 'lamp-back' (0 interactions)",
+    "openness": 3.46
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     4.846,
+     3.307,
+     1.45
+    ],
+    "look_at": [
+     4.4,
+     1.35,
+     0.5
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "s3_marrow_pulse",
+    "why": "the largest group of props (2: lamp-right, bowl-side)",
+    "openness": 4.09
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     -2.0,
+     1.6
+    ],
+    "look_at": [
+     -0.32,
+     1.62,
+     0.8
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_marrow_pulse",
+    "why": "from where the player first stands, at eye height"
+   }
+  ],
+  "lights": [
+   {
+    "scene": "s3_marrow_pulse",
+    "key": "behind-wall",
+    "type": "AREA",
+    "energy": 400,
+    "world_strength": 0.3,
+    "lights": 3,
+    "fills_above_a_tenth_of_the_key": [
+     "blue"
+    ]
+   },
+   {
+    "scene": "s3_wall_at_night",
+    "key": "behind-wall",
+    "type": "AREA",
+    "energy": 260,
+    "world_strength": 0.3,
+    "lights": 3,
+    "fills_above_a_tenth_of_the_key": [
+     "blue"
+    ]
+   }
+  ],
+  "notes": [
+   "exposure: every scene +0.5 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "camera RF_Cam_Entrance: no clear place found for it",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)"
+  ]
+ },
+ "added_objects": 68,
+ "cameras": {
+  "kept": [
+   "s3_marrow_pulse",
+   "s3_wall_at_night"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 35,
+  "tris": 853628,
+  "tris_with_instances": 1581068
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 16614136,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "heartstream/bone-bowl",
+   "section": "esc_comfy",
+   "file": "bone-bowl.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "heartstream/marrow-lamp",
+   "section": "esc_comfy",
+   "file": "marrow-lamp.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 31 objects, 340 triangles, 2 cameras",
+  "0s esc heartstream/pulse-wall-chamber: interior, 14 pieces, 5 props, 2 scenes, tier 3",
+  "22s prop RF_pulse_wall_chamber_Prop_lamp-left: 1 objects from marrow-lamp.glb",
+  "23s prop RF_pulse_wall_chamber_Prop_bowl-side: 1 objects from bone-bowl.glb",
+  "23s props: 5 swapped, 0 without a usable model",
+  "30s saved refined.blend: 340 -> 853628 triangles, 68 objects added"
+ ]
+}

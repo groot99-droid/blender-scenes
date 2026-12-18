@@ -1,0 +1,91 @@
+{
+  "assets": [
+    {
+      "name": "bookshelf",
+      "glb": "models/bookshelf.glb",
+      "target_height_m": 2.4,
+      "location": [
+        -1.4,
+        2.15,
+        0.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "sunbeam",
+      "type": "SPOT",
+      "location": [
+        4.6,
+        1.55,
+        3.4
+      ],
+      "energy": 1600,
+      "size": 0.3,
+      "look_at": [
+        -1.4,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "name": "bounce",
+      "type": "AREA",
+      "location": [
+        0.0,
+        0.0,
+        3.9
+      ],
+      "energy": 80,
+      "size": 3,
+      "look_at": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      0.6,
+      0.8,
+      2.3
+    ],
+    "look_at": [
+      -2.0,
+      -0.6,
+      0.3
+    ],
+    "lens_mm": 24
+  },
+  "world": {
+    "color": [
+      0.85,
+      0.7,
+      0.45
+    ],
+    "strength": 0.35
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_room_morning.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_room_morning.blend",
+    "glb": "s3_room_morning.glb",
+    "include_floor": false
+  }
+}

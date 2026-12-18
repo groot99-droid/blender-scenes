@@ -1,0 +1,230 @@
+{
+ "scene": "dr-tox-rise/hospital-room",
+ "project": "esc",
+ "family": "dr-tox-rise",
+ "blend": "/workspace/job/out/esc/dr-tox-rise/hospital-room/refined.blend",
+ "timings": {
+  "survey": 0.6,
+  "interior_test": 12.9,
+  "plan_fit": 3.7,
+  "light_overhead": 2.6,
+  "render_overhead": 143.5,
+  "light_map": 1.8,
+  "render_map": 130.0,
+  "annotate": 0.2,
+  "total": 295.4
+ },
+ "esc_frame": 2,
+ "own_content": {
+  "objects": 42,
+  "box": [
+   -4.1,
+   4.2,
+   -3.1,
+   3.2
+  ]
+ },
+ "loose_pieces_left_out": 0,
+ "cameras_left_out_of_bound": 0,
+ "bound": {
+  "x": [
+   -5.19,
+   4.15
+  ],
+  "y": [
+   -4.19,
+   3.72
+  ],
+  "floor": 0.27,
+  "top_p95": 3.2,
+  "region": [
+   -14.1,
+   14.2,
+   -13.1,
+   13.2
+  ],
+  "cameras_from": "RF_Cam",
+  "cameras": 4,
+  "objects_in_bound": 46,
+  "camera_points": {
+   "RF_Cam_Wide": [
+    -3.19,
+    -2.19,
+    1.75
+   ],
+   "RF_Cam_Detail": [
+    0.06,
+    -0.72,
+    2.0
+   ],
+   "RF_Cam_Entrance": [
+    0.0,
+    -1.5,
+    1.6
+   ],
+   "RF_Cam_Group": [
+    -0.05,
+    1.72,
+    2.08
+   ]
+  },
+  "interior_trim": {
+   "x": [
+    -5.19,
+    4.15
+   ],
+   "y": [
+    -3.97,
+    3.72
+   ]
+  },
+  "final": {
+   "x": [
+    -4.39,
+    4.38
+   ],
+   "y": [
+    -3.35,
+    3.34
+   ]
+  }
+ },
+ "hidden": {
+  "fog_volumes": [
+   "RF_hospital_room_Haze"
+  ],
+  "world_volume_removed": false,
+  "enclosures": [],
+  "collision_meshes": []
+ },
+ "ray_points": {
+  "on_floor": 438,
+  "all": 576,
+  "used": 438
+ },
+ "yard_rays": 0.594,
+ "overhead_cut_above_floor": 2.2,
+ "kind": "interior",
+ "kind_why": "rays: 100% of the floor is under a ceiling or roof",
+ "cover": 1.0,
+ "auto_kind": "interior",
+ "ceiling_z": 3.19,
+ "cut_height": 2.57,
+ "cut_above_floor": 2.3,
+ "shader_cut_materials": 36,
+ "overhead_hidden": {
+  "from_camera": 3,
+  "instances_hidden": 0,
+  "cut": 8,
+  "cut_examples": [
+   "RF_hospital_room_Wall_x-415_-300_p_Plaster",
+   "RF_hospital_room_WallCore_wall-west",
+   "RF_hospital_room_Wall_x415_-300_n_Plaster",
+   "RF_hospital_room_WallCore_wall-east",
+   "RF_hospital_room_Wall_y-315_-400_p_Plaster",
+   "RF_hospital_room_WallCore_wall-south",
+   "RF_hospital_room_Wall_y315_-400_n_Plaster",
+   "RF_hospital_room_WallCore_wall-north"
+  ],
+  "hidden_examples": [
+   "RF_hospital_room_Solid_ceiling",
+   "RF_hospital_room_Ceiling_ceiling_Ceiling",
+   "RF_hospital_room_Solid_fluoro-1"
+  ],
+  "still_standing_above_cut": []
+ },
+ "device": "GPU",
+ "plan_fit": {
+  "probe_px": [
+   320,
+   293
+  ],
+  "region": [
+   -10.19,
+   9.15,
+   -8.97,
+   8.72
+  ],
+  "set_share": 0.165,
+  "components": 1,
+  "kept": 1,
+  "spills": 0,
+  "refit": [
+   -4.39,
+   4.38,
+   -3.35,
+   3.34
+  ],
+  "hidden_outside": 0,
+  "hidden_outside_examples": []
+ },
+ "overhead_pitch": 60.0,
+ "cameras": {
+  "overhead": {
+   "name": "OV_Overhead",
+   "location": [
+    -0.004,
+    -3.656,
+    7.549
+   ],
+   "rotation_euler_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "type": "PERSP",
+   "clip": [
+    0.1,
+    2029.2
+   ],
+   "res": [
+    1920,
+    1080
+   ],
+   "lens": 18.0,
+   "shift": [
+    0.0004,
+    -0.0184
+   ],
+   "pitch_deg": 60.0,
+   "azimuth_deg": 270,
+   "distance": 7.3
+  },
+  "map": {
+   "name": "OV_Map",
+   "location": [
+    -0.004,
+    -0.005,
+    5.4
+   ],
+   "rotation_euler_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "type": "ORTHO",
+   "clip": [
+    2.828,
+    205.1
+   ],
+   "res": [
+    1920,
+    1568
+   ],
+   "ortho_scale": 9.835
+  }
+ },
+ "light": {
+  "overhead": {
+   "set_mean": 0.371,
+   "set_share_of_frame": 0.624,
+   "fill": false
+  },
+  "map": {
+   "set_mean": 0.405,
+   "set_share_of_frame": 0.71,
+   "fill": false
+  }
+ },
+ "map_px_per_m": 195.218
+}

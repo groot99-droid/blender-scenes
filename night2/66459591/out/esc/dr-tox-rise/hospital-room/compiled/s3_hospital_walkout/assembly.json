@@ -1,0 +1,139 @@
+{
+  "assets": [
+    {
+      "name": "bed",
+      "glb": "models/isolation-bed.glb",
+      "target_height_m": 2.1,
+      "location": [
+        -2.2,
+        0.8,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "bench",
+      "glb": "models/bench-rig.glb",
+      "target_height_m": 1.5,
+      "location": [
+        2.4,
+        2.4,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        180
+      ],
+      "ground": true
+    },
+    {
+      "name": "vial",
+      "glb": "models/amber-vial.glb",
+      "target_height_m": 0.12,
+      "location": [
+        2.2,
+        2.35,
+        0.95
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "syringe",
+      "glb": "models/lead-shielded-syringe.glb",
+      "target_height_m": 0.06,
+      "location": [
+        2.6,
+        2.3,
+        0.95
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        90
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "fluoro",
+      "type": "AREA",
+      "location": [
+        0,
+        0,
+        3.1
+      ],
+      "energy": 300,
+      "size": 3,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "corridor",
+      "type": "AREA",
+      "location": [
+        0,
+        -3.5,
+        1.6
+      ],
+      "energy": 200,
+      "size": 2,
+      "look_at": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      -2,
+      -2,
+      1.7
+    ],
+    "look_at": [
+      3.0,
+      3.0,
+      1.2
+    ],
+    "lens_mm": 50
+  },
+  "world": {
+    "color": [
+      0.86,
+      0.88,
+      0.87
+    ],
+    "strength": 0.7
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_hospital_walkout.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_hospital_walkout.blend",
+    "glb": "s3_hospital_walkout.glb",
+    "include_floor": false
+  }
+}

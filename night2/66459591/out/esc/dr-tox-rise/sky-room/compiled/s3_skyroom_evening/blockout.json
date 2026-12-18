@@ -1,0 +1,236 @@
+{
+  "game": "dr-tox-rise",
+  "location": "sky-room",
+  "scene": "s3_skyroom_evening",
+  "materials": {
+    "concrete": {
+      "color": [
+        0.37,
+        0.45,
+        0.46
+      ],
+      "roughness": 0.9
+    },
+    "sky-paint": {
+      "color": [
+        0.42,
+        0.62,
+        0.82
+      ],
+      "roughness": 0.85
+    },
+    "field-paint": {
+      "color": [
+        0.42,
+        0.62,
+        0.36
+      ],
+      "roughness": 0.85
+    },
+    "steel": {
+      "color": [
+        0.5,
+        0.52,
+        0.53
+      ],
+      "roughness": 0.45,
+      "metallic": 0.8
+    },
+    "concrete-dark": {
+      "color": [
+        0.2,
+        0.24,
+        0.25
+      ],
+      "roughness": 0.92
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        18,
+        14,
+        0.2
+      ],
+      "location": [
+        0,
+        0,
+        -0.1
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "wall-north",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        18,
+        0.3,
+        4
+      ],
+      "location": [
+        0,
+        7.15,
+        2.0
+      ],
+      "material": "sky-paint"
+    },
+    {
+      "id": "wall-south",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        18,
+        0.3,
+        4
+      ],
+      "location": [
+        0,
+        -7.15,
+        2.0
+      ],
+      "material": "sky-paint"
+    },
+    {
+      "id": "wall-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        14,
+        4
+      ],
+      "location": [
+        9.15,
+        0,
+        2.0
+      ],
+      "material": "sky-paint"
+    },
+    {
+      "id": "wall-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        14,
+        4
+      ],
+      "location": [
+        -9.15,
+        0,
+        2.0
+      ],
+      "material": "sky-paint"
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        18,
+        14,
+        0.2
+      ],
+      "location": [
+        0,
+        0,
+        4.1
+      ],
+      "material": "sky-paint"
+    },
+    {
+      "id": "field-band-north",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        18,
+        0.05,
+        1.2
+      ],
+      "location": [
+        0,
+        6.95,
+        0.6
+      ],
+      "material": "field-paint"
+    },
+    {
+      "id": "field-band-south",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        18,
+        0.05,
+        1.2
+      ],
+      "location": [
+        0,
+        -6.95,
+        0.6
+      ],
+      "material": "field-paint"
+    },
+    {
+      "id": "door",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        1.2,
+        0.1,
+        2.2
+      ],
+      "location": [
+        0,
+        -7.0,
+        1.1
+      ],
+      "material": "steel"
+    },
+    {
+      "id": "drain",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.4,
+        0.4,
+        0.02
+      ],
+      "location": [
+        0,
+        0,
+        0.01
+      ],
+      "material": "steel"
+    }
+  ],
+  "light_colors": {
+    "corridor-blue": [
+      0.45,
+      0.6,
+      1.0
+    ]
+  },
+  "player_start": {
+    "location": [
+      1,
+      -4,
+      0
+    ],
+    "facing_deg": 0
+  },
+  "interactions": [
+    {
+      "prop": "mat",
+      "verb": "Make a figure, four hands",
+      "leads_to": "s1_cradle_2"
+    },
+    {
+      "prop": "bunk-2",
+      "verb": "Climb into the bunk"
+    }
+  ]
+}

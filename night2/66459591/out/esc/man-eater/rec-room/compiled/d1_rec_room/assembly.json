@@ -1,0 +1,118 @@
+{
+  "assets": [
+    {
+      "name": "table",
+      "glb": "models/round-table.glb",
+      "target_height_m": 0.75,
+      "location": [
+        0,
+        0.3,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "deck",
+      "glb": "models/card-deck.glb",
+      "target_height_m": 0.02,
+      "location": [
+        0.1,
+        0.25,
+        0.75
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "stove",
+      "glb": "models/wood-stove.glb",
+      "target_height_m": 1.8,
+      "location": [
+        2.3,
+        -2.3,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        45
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "bulb",
+      "type": "POINT",
+      "location": [
+        0,
+        0.3,
+        2.4
+      ],
+      "energy": 90,
+      "size": 0.08
+    },
+    {
+      "name": "window-cold",
+      "type": "AREA",
+      "location": [
+        0,
+        2.8,
+        3.7
+      ],
+      "energy": 25,
+      "size": 2.4,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      2.4,
+      0.6,
+      1.66
+    ],
+    "look_at": [
+      0,
+      0.3,
+      0.8
+    ],
+    "lens_mm": 24
+  },
+  "world": {
+    "color": [
+      0.353,
+      0.31,
+      0.369
+    ],
+    "strength": 0.12
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "d1_rec_room.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "d1_rec_room.blend",
+    "glb": "d1_rec_room.glb",
+    "include_floor": false
+  }
+}

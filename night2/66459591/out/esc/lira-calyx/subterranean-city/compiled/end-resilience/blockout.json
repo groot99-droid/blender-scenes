@@ -1,0 +1,568 @@
+{
+  "game": "lira-calyx",
+  "location": "subterranean-city",
+  "scene": "end-resilience",
+  "materials": {
+    "floor-pale": {
+      "color": [
+        0.784,
+        0.816,
+        0.8
+      ],
+      "roughness": 0.8
+    },
+    "cavern": {
+      "color": [
+        0.11,
+        0.227,
+        0.22
+      ],
+      "roughness": 0.95
+    },
+    "house-plaster": {
+      "color": [
+        0.722,
+        0.769,
+        0.753
+      ],
+      "roughness": 0.9
+    },
+    "shelving": {
+      "color": [
+        0.078,
+        0.086,
+        0.086
+      ],
+      "roughness": 0.9
+    },
+    "pipe": {
+      "color": [
+        0.659,
+        0.69,
+        0.675
+      ],
+      "roughness": 0.5,
+      "metallic": 0.6
+    },
+    "cage": {
+      "color": [
+        0.125,
+        0.141,
+        0.133
+      ],
+      "roughness": 0.5,
+      "metallic": 0.8
+    },
+    "core-glow": {
+      "color": [
+        0.416,
+        0.878,
+        0.784
+      ],
+      "roughness": 0.2,
+      "emission": 4.0
+    },
+    "vault-black": {
+      "color": [
+        0.043,
+        0.043,
+        0.047
+      ],
+      "roughness": 0.95
+    },
+    "catalogue-white": {
+      "color": [
+        0.902,
+        0.929,
+        0.949
+      ],
+      "roughness": 0.5
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        200,
+        60,
+        0.4
+      ],
+      "location": [
+        0,
+        0,
+        -0.2
+      ],
+      "material": "floor-pale"
+    },
+    {
+      "id": "cavern-roof",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        200,
+        60,
+        2
+      ],
+      "location": [
+        0,
+        0,
+        41
+      ],
+      "material": "cavern"
+    },
+    {
+      "id": "cavern-north",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        200,
+        4,
+        40
+      ],
+      "location": [
+        0,
+        32,
+        20
+      ],
+      "material": "cavern"
+    },
+    {
+      "id": "cavern-south",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        200,
+        4,
+        40
+      ],
+      "location": [
+        0,
+        -32,
+        20
+      ],
+      "material": "cavern"
+    },
+    {
+      "id": "house-shelf",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        130,
+        12,
+        10
+      ],
+      "location": [
+        -5,
+        22,
+        13
+      ],
+      "material": "house-plaster"
+    },
+    {
+      "id": "pipe-run-1",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        130,
+        0.6,
+        0.6
+      ],
+      "location": [
+        -5,
+        -29.5,
+        3
+      ],
+      "material": "pipe"
+    },
+    {
+      "id": "pipe-run-2",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        130,
+        0.6,
+        0.6
+      ],
+      "location": [
+        -5,
+        -29.5,
+        5
+      ],
+      "material": "pipe"
+    },
+    {
+      "id": "record-bay-1",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        24,
+        3,
+        8
+      ],
+      "location": [
+        -50,
+        14,
+        4
+      ],
+      "material": "shelving"
+    },
+    {
+      "id": "record-bay-2",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        24,
+        3,
+        8
+      ],
+      "location": [
+        -20,
+        14,
+        4
+      ],
+      "material": "shelving"
+    },
+    {
+      "id": "record-bay-3",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        24,
+        3,
+        8
+      ],
+      "location": [
+        10,
+        14,
+        4
+      ],
+      "material": "shelving"
+    },
+    {
+      "id": "record-bay-4",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        24,
+        3,
+        8
+      ],
+      "location": [
+        40,
+        14,
+        4
+      ],
+      "material": "shelving"
+    },
+    {
+      "id": "cage-lamp-1",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        6,
+        6,
+        7
+      ],
+      "location": [
+        -30,
+        0,
+        28
+      ],
+      "material": "cage",
+      "collide": false
+    },
+    {
+      "id": "core-orb-1",
+      "shape": "sphere",
+      "role": "trim",
+      "size_m": [
+        4,
+        4,
+        4
+      ],
+      "location": [
+        -30,
+        0,
+        28
+      ],
+      "material": "core-glow",
+      "collide": false
+    },
+    {
+      "id": "cage-lamp-2",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        6,
+        6,
+        7
+      ],
+      "location": [
+        0,
+        0,
+        28
+      ],
+      "material": "cage",
+      "collide": false
+    },
+    {
+      "id": "core-orb-2",
+      "shape": "sphere",
+      "role": "trim",
+      "size_m": [
+        4,
+        4,
+        4
+      ],
+      "location": [
+        0,
+        0,
+        28
+      ],
+      "material": "core-glow",
+      "collide": false
+    },
+    {
+      "id": "cage-lamp-3",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        6,
+        6,
+        7
+      ],
+      "location": [
+        30,
+        0,
+        28
+      ],
+      "material": "cage",
+      "collide": false
+    },
+    {
+      "id": "core-orb-3",
+      "shape": "sphere",
+      "role": "trim",
+      "size_m": [
+        4,
+        4,
+        4
+      ],
+      "location": [
+        30,
+        0,
+        28
+      ],
+      "material": "core-glow",
+      "collide": false
+    },
+    {
+      "id": "vault-wall-w",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.6,
+        27.5,
+        12
+      ],
+      "location": [
+        60,
+        -16.25,
+        6
+      ],
+      "material": "vault-black"
+    },
+    {
+      "id": "vault-wall-e",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.6,
+        27.5,
+        12
+      ],
+      "location": [
+        60,
+        16.25,
+        6
+      ],
+      "material": "vault-black"
+    },
+    {
+      "id": "vault-door-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.6,
+        5,
+        9.5
+      ],
+      "location": [
+        60,
+        0,
+        7.25
+      ],
+      "material": "vault-black"
+    },
+    {
+      "id": "vault-side-n",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        40,
+        0.6,
+        12
+      ],
+      "location": [
+        80,
+        12.5,
+        6
+      ],
+      "material": "vault-black"
+    },
+    {
+      "id": "vault-side-s",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        40,
+        0.6,
+        12
+      ],
+      "location": [
+        80,
+        -12.5,
+        6
+      ],
+      "material": "vault-black"
+    },
+    {
+      "id": "vault-ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        40,
+        25.6,
+        0.5
+      ],
+      "location": [
+        80,
+        0,
+        12.25
+      ],
+      "material": "vault-black"
+    },
+    {
+      "id": "catalogue-wall-w",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.6,
+        27.5,
+        10
+      ],
+      "location": [
+        -70,
+        -16.25,
+        5
+      ],
+      "material": "catalogue-white"
+    },
+    {
+      "id": "catalogue-wall-e",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.6,
+        27.5,
+        10
+      ],
+      "location": [
+        -70,
+        16.25,
+        5
+      ],
+      "material": "catalogue-white"
+    },
+    {
+      "id": "catalogue-door-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.6,
+        5,
+        7.5
+      ],
+      "location": [
+        -70,
+        0,
+        6.25
+      ],
+      "material": "catalogue-white"
+    },
+    {
+      "id": "catalogue-ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        30,
+        60,
+        0.5
+      ],
+      "location": [
+        -85,
+        0,
+        10.25
+      ],
+      "material": "catalogue-white"
+    },
+    {
+      "id": "catalogue-bench",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        6,
+        1.4,
+        0.9
+      ],
+      "location": [
+        -88,
+        0,
+        0.45
+      ],
+      "material": "catalogue-white"
+    }
+  ],
+  "light_colors": {
+    "hall-panel-1": [
+      0.957,
+      0.973,
+      1.0
+    ],
+    "hall-panel-2": [
+      0.957,
+      0.973,
+      1.0
+    ]
+  },
+  "player_start": {
+    "location": [
+      -78,
+      -3,
+      0
+    ],
+    "facing_deg": 90
+  },
+  "interactions": [
+    {
+      "prop": "catalogue-seal",
+      "verb": "Look at the seal"
+    },
+    {
+      "prop": "catalogue-case",
+      "verb": "Close the book, or keep going"
+    }
+  ]
+}

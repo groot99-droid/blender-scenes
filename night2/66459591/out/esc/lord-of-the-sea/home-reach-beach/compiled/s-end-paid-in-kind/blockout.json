@@ -1,0 +1,340 @@
+{
+  "game": "lord-of-the-sea",
+  "location": "home-reach-beach",
+  "scene": "s-end-paid-in-kind",
+  "materials": {
+    "sand": {
+      "color": [
+        0.851,
+        0.769,
+        0.604
+      ],
+      "roughness": 0.95
+    },
+    "wet-sand": {
+      "color": [
+        0.659,
+        0.58,
+        0.424
+      ],
+      "roughness": 0.4
+    },
+    "sea": {
+      "color": [
+        0.184,
+        0.42,
+        0.369
+      ],
+      "roughness": 0.1
+    },
+    "foam": {
+      "color": [
+        0.91,
+        0.949,
+        0.933
+      ],
+      "roughness": 0.6
+    },
+    "forest": {
+      "color": [
+        0.184,
+        0.243,
+        0.145
+      ],
+      "roughness": 0.95
+    },
+    "rock": {
+      "color": [
+        0.353,
+        0.337,
+        0.314
+      ],
+      "roughness": 0.9
+    },
+    "weed": {
+      "color": [
+        0.29,
+        0.227,
+        0.133
+      ],
+      "roughness": 0.9
+    },
+    "hull": {
+      "color": [
+        0.227,
+        0.165,
+        0.11
+      ],
+      "roughness": 0.85
+    },
+    "island": {
+      "color": [
+        0.431,
+        0.416,
+        0.4
+      ],
+      "roughness": 0.95
+    },
+    "glass-lane": {
+      "color": [
+        0.561,
+        0.702,
+        0.761
+      ],
+      "roughness": 0.05
+    }
+  },
+  "pieces": [
+    {
+      "id": "sand",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        220,
+        36,
+        0.5
+      ],
+      "location": [
+        0,
+        -12,
+        -0.25
+      ],
+      "material": "sand"
+    },
+    {
+      "id": "dune-bank",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        220,
+        6,
+        2.5
+      ],
+      "location": [
+        0,
+        -27,
+        1.25
+      ],
+      "material": "sand"
+    },
+    {
+      "id": "tideline-band",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        220,
+        6,
+        0.1
+      ],
+      "location": [
+        0,
+        9,
+        -0.05
+      ],
+      "material": "wet-sand"
+    },
+    {
+      "id": "seaweed-line",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        160,
+        0.6,
+        0.05
+      ],
+      "location": [
+        10,
+        5.6,
+        0.02
+      ],
+      "material": "weed"
+    },
+    {
+      "id": "surf",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        220,
+        1.2,
+        0.15
+      ],
+      "location": [
+        0,
+        13.0,
+        0.05
+      ],
+      "material": "foam",
+      "collide": false
+    },
+    {
+      "id": "sea",
+      "shape": "box",
+      "role": "water",
+      "size_m": [
+        220,
+        18,
+        0
+      ],
+      "location": [
+        0,
+        21,
+        -0.1
+      ],
+      "material": "sea"
+    },
+    {
+      "id": "headland-west",
+      "shape": "sphere",
+      "role": "terrain",
+      "size_m": [
+        50,
+        40,
+        28
+      ],
+      "location": [
+        -100,
+        6,
+        0
+      ],
+      "material": "forest"
+    },
+    {
+      "id": "headland-west-rocks",
+      "shape": "sphere",
+      "role": "terrain",
+      "size_m": [
+        12,
+        8,
+        4
+      ],
+      "location": [
+        -82,
+        22,
+        0
+      ],
+      "material": "rock"
+    },
+    {
+      "id": "headland-east",
+      "shape": "sphere",
+      "role": "terrain",
+      "size_m": [
+        30,
+        24,
+        12
+      ],
+      "location": [
+        104,
+        18,
+        0
+      ],
+      "material": "rock"
+    },
+    {
+      "id": "anchored-boat",
+      "shape": "box",
+      "role": "sky",
+      "size_m": [
+        4,
+        16,
+        18
+      ],
+      "location": [
+        30,
+        160,
+        0
+      ],
+      "material": "hull"
+    },
+    {
+      "id": "island-west",
+      "shape": "sphere",
+      "role": "sky",
+      "size_m": [
+        80,
+        30,
+        20
+      ],
+      "location": [
+        -60,
+        400,
+        0
+      ],
+      "material": "island"
+    },
+    {
+      "id": "island-east",
+      "shape": "sphere",
+      "role": "sky",
+      "size_m": [
+        60,
+        20,
+        10
+      ],
+      "location": [
+        260,
+        420,
+        0
+      ],
+      "material": "island"
+    },
+    {
+      "id": "open-sea",
+      "shape": "box",
+      "role": "sky",
+      "size_m": [
+        1200,
+        800,
+        0
+      ],
+      "location": [
+        0,
+        400,
+        -0.1
+      ],
+      "material": "sea"
+    },
+    {
+      "id": "glass-lane",
+      "shape": "box",
+      "role": "sky",
+      "size_m": [
+        30,
+        400,
+        0
+      ],
+      "location": [
+        60,
+        400,
+        0.0
+      ],
+      "material": "glass-lane"
+    }
+  ],
+  "light_colors": {
+    "sun-dawn": [
+      0.906,
+      0.663,
+      0.231
+    ],
+    "haze": [
+      1.0,
+      0.85,
+      0.55
+    ]
+  },
+  "player_start": {
+    "location": [
+      8,
+      7,
+      0
+    ],
+    "facing_deg": 0
+  },
+  "interactions": [
+    {
+      "prop": "tideline-stone",
+      "verb": "Stir: a ripple"
+    }
+  ]
+}

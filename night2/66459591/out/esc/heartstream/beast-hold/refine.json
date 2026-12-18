@@ -1,0 +1,215 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "heartstream",
+ "scene": "heartstream/beast-hold",
+ "tag": "beast_hold",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/heartstream/beast-hold/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 11:08:10",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 259.6,
+  "measure_after": 0.1,
+  "pack": 0.0,
+  "save": 0.0,
+  "total": 259.9
+ },
+ "tris_before": {
+  "objects": 12,
+  "tris": 1204,
+  "tris_with_instances": 1204
+ },
+ "script": "/workspace/job/refine/esc/heartstream/refine_heartstream.py",
+ "refine": {
+  "fits": {
+   "old-hook": {
+    "model_dims_m": [
+     0.217,
+     0.043,
+     0.22
+    ],
+    "box_m": [
+     0.06,
+     0.03,
+     0.22
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.5264,
+    "worst_side_ratio": 1.9
+   }
+  },
+  "changed": [
+   "floor -> floor as a dressed solid, membrane",
+   "skin -> bevelled solid, membrane",
+   "fold-1 -> bevelled solid, membrane",
+   "fold-2 -> bevelled solid, membrane",
+   "fold-3 -> bevelled solid, membrane",
+   "rib-1 -> bevelled solid, membrane",
+   "rib-2 -> bevelled solid, membrane",
+   "rib-3 -> bevelled solid, membrane",
+   "rib-4 -> bevelled solid, membrane",
+   "rib-5 -> bevelled solid, membrane",
+   "rib-6 -> bevelled solid, membrane",
+   "11 shell solids roughened as bone/flesh/glow/liquid/membrane (66424 points)",
+   "prop old-hook -> model old-carved-hook",
+   "film dressing: flakes on 4 floor patch(es)",
+   "film dressing: bonechips on 4 floor patch(es)",
+   "story: 3 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 8 story cameras"
+  ],
+  "kept": [
+   "raft-glow: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     2.432,
+     -14.211,
+     3.2
+    ],
+    "look_at": [
+     1.5,
+     -1.0,
+     1.0
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_hold",
+    "why": "the place from a little above head height",
+    "openness": 3.46
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     1.147,
+     -2.293,
+     1.0
+    ],
+    "look_at": [
+     1.5,
+     -1.0,
+     0.121
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_hold",
+    "why": "close on 'old-hook' (2 interactions)",
+    "openness": 2.4
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     -1.0,
+     1.6
+    ],
+    "look_at": [
+     0,
+     0,
+     1.5
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s3_hold",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 7.57
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_leading",
+   "RF_Cam_Story_06_dutch",
+   "RF_Cam_Story_07_leading",
+   "RF_Cam_Story_08_low"
+  ],
+  "lights": [
+   {
+    "scene": "s3_hold",
+    "key": "raft-above",
+    "type": "POINT",
+    "energy": 3000,
+    "world_strength": 0.8,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s3_hold_turn",
+    "key": "skin-diffuse",
+    "type": "AREA",
+    "energy": 900,
+    "world_strength": 0.8,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "prop 'old-hook' moved +0.033 m to stand on what is under it",
+   "exposure: every scene +0.5 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 4 (low, hook) not placed: not low x80, subject share 0.00 off x72, subject share 0.01 off x28",
+   "storycam: shot 5 (high, ribs) not placed: outside the set x35, not high x29",
+   "storycam: shot 7 (silhouette, glow) not placed: outside the set x12"
+  ]
+ },
+ "added_objects": 63,
+ "cameras": {
+  "kept": [
+   "s3_hold",
+   "s3_hold_turn"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_leading",
+   "RF_Cam_Story_06_dutch",
+   "RF_Cam_Story_07_leading",
+   "RF_Cam_Story_08_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 31,
+  "tris": 214492,
+  "tris_with_instances": 1300092
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 8172012,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "heartstream/old-carved-hook",
+   "section": "esc_comfy",
+   "file": "old-carved-hook.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 23 objects, 1204 triangles, 2 cameras",
+  "0s esc heartstream/beast-hold: exterior, 12 pieces, 1 props, 2 scenes, tier 3",
+  "3s prop RF_beast_hold_Prop_old-hook: 1 objects from old-carved-hook.glb",
+  "3s props: 1 swapped, 0 without a usable model",
+  "12s interface: found 0 devices: ",
+  "12s storycam: plan: 15 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "12s storycam: set 15.6 x 15.6 x 10.6 m, interior, floor 0.03; 0 doors, 2 entries, 2 lights, 0 lamps, 0 mirrors",
+  "258s storycam: placed 8 of 15 shots (5239 rays)",
+  "260s saved refined.blend: 1204 -> 214492 triangles, 63 objects added"
+ ]
+}

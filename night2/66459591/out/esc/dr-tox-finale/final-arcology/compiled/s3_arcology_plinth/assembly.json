@@ -1,0 +1,171 @@
+{
+  "assets": [
+    {
+      "name": "panel",
+      "glb": "models/atrium-glass-panel.glb",
+      "target_height_m": 10.0,
+      "location": [
+        0,
+        0.6,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "vent",
+      "glb": "models/exhaust-vent.glb",
+      "target_height_m": 4.0,
+      "location": [
+        -20,
+        -3.5,
+        8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": false
+    },
+    {
+      "name": "cistern",
+      "glb": "models/cistern-tank.glb",
+      "target_height_m": 1.6,
+      "location": [
+        -12,
+        -14,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "shanty-1",
+      "glb": "models/shanty-shelter.glb",
+      "target_height_m": 2.4,
+      "location": [
+        -26,
+        -12,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "shanty-2",
+      "glb": "models/shanty-shelter.glb",
+      "target_height_m": 2.4,
+      "location": [
+        -30,
+        -20,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        30
+      ],
+      "ground": true
+    },
+    {
+      "name": "shanty-3",
+      "glb": "models/shanty-shelter.glb",
+      "target_height_m": 2.4,
+      "location": [
+        -18,
+        -24,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -20
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "exhaust-haze",
+      "type": "AREA",
+      "location": [
+        -20,
+        -4,
+        14
+      ],
+      "energy": 2500,
+      "size": 20,
+      "look_at": [
+        -20,
+        -15,
+        0
+      ]
+    },
+    {
+      "name": "sky",
+      "type": "SUN",
+      "location": [
+        0,
+        -30,
+        30
+      ],
+      "energy": 1.5,
+      "size": 1,
+      "look_at": [
+        0,
+        -15,
+        0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      -8,
+      -18,
+      1.6
+    ],
+    "look_at": [
+      -20,
+      -3.5,
+      7
+    ],
+    "lens_mm": 35
+  },
+  "world": {
+    "color": [
+      0.42,
+      0.44,
+      0.44
+    ],
+    "strength": 0.5
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_arcology_plinth.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_arcology_plinth.blend",
+    "glb": "s3_arcology_plinth.glb",
+    "include_floor": false
+  }
+}

@@ -1,0 +1,160 @@
+{
+ "scene": "endless-temple/temple-halls",
+ "props": [
+  {
+   "id": "duty_list",
+   "type": "note",
+   "what": "Elaris's duty list on the table.",
+   "root": "RF_temple_halls_Lore_duty_list",
+   "at": [
+    5.48,
+    -2.744,
+    1.266
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_temple_halls_Table_reading-table_P_wood",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 0.1,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 5
+  },
+  {
+   "id": "spine_label",
+   "type": "label",
+   "what": "Yesterday's book, named.",
+   "root": "RF_temple_halls_Lore_spine_label",
+   "at": [
+    6.7,
+    -2.2,
+    1.5
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_temple_halls_Table_reading-table_P_wood",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 0.0,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 5
+  },
+  {
+   "id": "ink_seep",
+   "type": "stain",
+   "what": "Ink seeping from a shelf.",
+   "root": "RF_temple_halls_Lore_ink_seep",
+   "at": [
+    -2.0,
+    7.6,
+    1.2
+   ],
+   "scenes": [
+    "s3_halls_c7"
+   ],
+   "tries": 1,
+   "support": "RF_temple_halls_Floor_floor_Floor_boards",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 2,
+   "spread_mm": 7.0,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 10
+  },
+  {
+   "id": "pot",
+   "type": "mug",
+   "what": "The teapot.",
+   "root": "RF_temple_halls_Lore_pot",
+   "at": [
+    6.39,
+    -2.624,
+    0.947
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_temple_halls_Table_reading-table_P_wood",
+   "gap_mm": 0.4,
+   "spread_mm": 0.44,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 6
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "chair",
+   "kind": [
+    "silhouette",
+    "reveal"
+   ],
+   "esc_scene": "s3_halls_c1",
+   "focus": "['prop:reading-chair']"
+  },
+  {
+   "id": "sandbook",
+   "kind": "insert",
+   "esc_scene": "s3_halls_c1",
+   "focus": "['prop:sand-book']"
+  },
+  {
+   "id": "clock",
+   "kind": [
+    "insert",
+    "low"
+   ],
+   "esc_scene": "s3_halls_c1",
+   "focus": "['prop:cuckoo-clock']"
+  },
+  {
+   "id": "lizard",
+   "kind": "insert",
+   "esc_scene": "s3_halls_c1",
+   "focus": "['prop:lizard-plate']"
+  },
+  {
+   "id": "stacks",
+   "kind": [
+    "leading",
+    "high"
+   ],
+   "esc_scene": "s3_halls_c5",
+   "focus": "['piece:shelves-north-low', 'prop:ladder-gallery']"
+  },
+  {
+   "id": "cup",
+   "kind": "insert",
+   "esc_scene": "s3_last_cup",
+   "focus": "['prop:teacup']"
+  },
+  {
+   "id": "window",
+   "kind": "ots",
+   "esc_scene": "s3_halls_c7",
+   "focus": "['piece:great-window']"
+  }
+ ],
+ "problems": [
+  "lore prop sand_drift left out: the surface under it is too steep",
+  "beat drift: none of lore:sand_drift is in the set"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_silhouette",
+  "RF_Cam_Story_04_reveal",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_insert",
+  "RF_Cam_Story_07_low",
+  "RF_Cam_Story_08_leading",
+  "RF_Cam_Story_09_high"
+ ]
+}

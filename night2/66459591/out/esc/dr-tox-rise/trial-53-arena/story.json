@@ -1,0 +1,104 @@
+{
+ "scene": "dr-tox-rise/trial-53-arena",
+ "props": [
+  {
+   "id": "stencil",
+   "type": "decal",
+   "what": "The trial number painted on the floor.",
+   "root": "RF_trial_53_arena_Lore_stencil",
+   "at": [
+    -8.0,
+    6.0,
+    1.2
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_trial_53_arena_FloorSlabs_floor-west",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 0.0,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 2
+  },
+  {
+   "id": "rack_tag",
+   "type": "label",
+   "what": "The rack's tag.",
+   "root": "RF_trial_53_arena_Lore_rack_tag",
+   "at": [
+    -12.0,
+    -14.999,
+    1.1
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_trial_53_arena_WallCore_wall-south",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 2
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "seam",
+   "kind": [
+    "leading",
+    "low"
+   ],
+   "esc_scene": "s3_arena",
+   "focus": "['piece:seam']"
+  },
+  {
+   "id": "blades",
+   "kind": [
+    "high",
+    "insert"
+   ],
+   "esc_scene": "s3_arena_after",
+   "focus": "['prop:blade-reese', 'prop:blade-cally']"
+  },
+  {
+   "id": "speaker",
+   "kind": "low",
+   "esc_scene": "s3_arena_after",
+   "focus": "['prop:speaker-north']"
+  },
+  {
+   "id": "gallery",
+   "kind": "reflection",
+   "esc_scene": null,
+   "focus": "['piece:gallery-glass']"
+  },
+  {
+   "id": "rack",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "['prop:rack', 'lore:rack_tag']"
+  },
+  {
+   "id": "door",
+   "kind": "ots",
+   "esc_scene": "s3_arena_after",
+   "focus": "['piece:door']"
+  }
+ ],
+ "problems": [],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_low",
+  "RF_Cam_Story_04_high",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_insert",
+  "RF_Cam_Story_07_ots",
+  "RF_Cam_Story_08_high",
+  "RF_Cam_Story_09_low"
+ ]
+}

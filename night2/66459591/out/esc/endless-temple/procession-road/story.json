@@ -1,0 +1,100 @@
+{
+ "scene": "endless-temple/procession-road",
+ "props": [
+  {
+   "id": "vows",
+   "type": "paper",
+   "what": "The vows on the scroll.",
+   "root": "RF_procession_road_Lore_vows",
+   "at": [
+    149.609,
+    0.039,
+    2.05
+   ],
+   "scenes": null,
+   "tries": 3,
+   "support": "RF_procession_road_Prop_last-sheet_scribe-scroll.001",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 2,
+   "spread_mm": 44.6,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  },
+  {
+   "id": "last_ink",
+   "type": "stain",
+   "what": "A blot on the last sheet where the hand shook.",
+   "root": "RF_procession_road_Lore_last_ink",
+   "at": [
+    216.5,
+    0.0,
+    0.35
+   ],
+   "scenes": [
+    "s3_procession_choice"
+   ],
+   "tries": 1,
+   "support": "RF_procession_road_Prop_last-sheet_scribe-scroll",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 30.9,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 2
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "road",
+   "kind": [
+    "leading",
+    "establishing"
+   ],
+   "esc_scene": "s3_procession_road",
+   "focus": "['piece:road', 'prop:lantern-3']"
+  },
+  {
+   "id": "wagon",
+   "kind": [
+    "low",
+    "reveal"
+   ],
+   "esc_scene": "s3_scribe_wagon",
+   "focus": "['piece:wagon-body', 'piece:wagon-canopy']"
+  },
+  {
+   "id": "vows",
+   "kind": "insert",
+   "esc_scene": "s3_scribe_wagon",
+   "focus": "['prop:scroll', 'lore:vows']"
+  },
+  {
+   "id": "lantern",
+   "kind": "silhouette",
+   "esc_scene": "s3_scribe_wagon",
+   "focus": "['prop:lantern-wagon']"
+  },
+  {
+   "id": "edge",
+   "kind": [
+    "insert",
+    "ots"
+   ],
+   "esc_scene": "s3_procession_choice",
+   "focus": "['prop:last-sheet', 'prop:quill-cliff']"
+  }
+ ],
+ "problems": [
+  "lore prop ink_spill left out: the surface under it is too steep"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_low",
+  "RF_Cam_Story_02_dutch"
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "endless-temple",
+ "scene": "endless-temple/storyteller-hut",
+ "tag": "storyteller_hut",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/endless-temple/storyteller-hut/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-17 23:29:29",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 7.4,
+  "measure_after": 0.1,
+  "pack": 0.0,
+  "save": 0.7,
+  "total": 8.5
+ },
+ "tris_before": {
+  "objects": 24,
+  "tris": 1684,
+  "tris_with_instances": 1684
+ },
+ "script": "/workspace/job/refine/esc/endless_temple/refine_endless_temple.py",
+ "refine": {
+  "fits": {
+   "firepit": {
+    "model_dims_m": [
+     1.2,
+     1.21,
+     0.326
+    ],
+    "box_m": [
+     1.8,
+     1.8,
+     0.45
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.4555,
+    "worst_side_ratio": 1.05
+   }
+  },
+  "changed": [
+   "wall-5 -> bevelled solid, plaster",
+   "wall-1 -> bevelled solid, plaster",
+   "wall-7 -> bevelled solid, plaster",
+   "door-jamb-west -> bevelled solid, plaster",
+   "door-lintel -> bevelled solid, plaster",
+   "door-jamb-east -> bevelled solid, plaster",
+   "path-out -> rock mass (indoor terrain), soil",
+   "floor -> floor as a dressed solid, soil",
+   "dome -> ceiling body, fabric",
+   "wall-2 -> bevelled solid, plaster",
+   "wall-4 -> bevelled solid, plaster",
+   "wall-6 -> bevelled solid, plaster",
+   "wall-8 -> bevelled solid, plaster",
+   "smoke-hole -> bevelled solid, paint",
+   "storyteller-seat -> bevelled solid, wood",
+   "stool-west -> bevelled solid, wood",
+   "stool-east -> bevelled solid, wood",
+   "mat-1 -> bevelled solid, fabric",
+   "mat-2 -> bevelled solid, fabric",
+   "mat-4 -> bevelled solid, fabric",
+   "mat-5 -> bevelled solid, fabric",
+   "mat-6 -> bevelled solid, fabric",
+   "mat-8 -> bevelled solid, fabric",
+   "prop firepit -> model campfire-ring",
+   "light 'fire': logs, embers and flame at its foot, in 3 scene(s)",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -1.83,
+     3.608,
+     1.712
+    ],
+    "look_at": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "s3_village_return",
+    "why": "the whole room from its far corner",
+    "openness": 6.01
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     1.443,
+     3.781,
+     1.801
+    ],
+    "look_at": [
+     0.0,
+     0.0,
+     0.247
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_village_return",
+    "why": "close on 'firepit' (2 interactions)",
+    "openness": 5.52
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     3.985,
+     1.647
+    ],
+    "look_at": [
+     0.0,
+     0.0,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_village_return",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 3.91
+   }
+  ],
+  "lights": [
+   {
+    "scene": "s3_circle",
+    "key": "fire",
+    "type": "POINT",
+    "energy": 450,
+    "world_strength": 0.3,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s3_village_return",
+    "key": "dusk-sun",
+    "type": "SUN",
+    "energy": 1.5,
+    "world_strength": 0.4,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "e_returned",
+    "key": "fire",
+    "type": "POINT",
+    "energy": 450,
+    "world_strength": 0.3,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "exposure: every scene +0.8 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)"
+  ]
+ },
+ "added_objects": 35,
+ "cameras": {
+  "kept": [
+   "e_returned",
+   "s3_circle",
+   "s3_village_return"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 29,
+  "tris": 167484,
+  "tris_with_instances": 179004
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 8003090,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "endless-temple/campfire-ring",
+   "section": "esc_comfy",
+   "file": "campfire-ring.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 37 objects, 1684 triangles, 3 cameras",
+  "0s esc endless-temple/storyteller-hut: interior, 23 pieces, 1 props, 3 scenes, tier 3",
+  "4s prop RF_storyteller_hut_Prop_firepit: 1 objects from campfire-ring.glb",
+  "4s props: 1 swapped, 0 without a usable model",
+  "8s saved refined.blend: 1684 -> 167484 triangles, 35 objects added"
+ ]
+}

@@ -1,0 +1,139 @@
+{
+  "assets": [
+    {
+      "name": "rack",
+      "glb": "models/training-blade-rack.glb",
+      "target_height_m": 1.4,
+      "location": [
+        -12,
+        -14.5,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "blade-reese",
+      "glb": "models/training-blade.glb",
+      "target_height_m": 0.04,
+      "location": [
+        -4,
+        -2,
+        0.02
+      ],
+      "rotation_deg": [
+        90,
+        0,
+        30
+      ],
+      "ground": true
+    },
+    {
+      "name": "blade-cally",
+      "glb": "models/training-blade.glb",
+      "target_height_m": 0.04,
+      "location": [
+        4,
+        -2,
+        0.02
+      ],
+      "rotation_deg": [
+        90,
+        0,
+        140
+      ],
+      "ground": true
+    },
+    {
+      "name": "speaker-north",
+      "glb": "models/wall-speaker.glb",
+      "target_height_m": 0.4,
+      "location": [
+        0,
+        14.8,
+        8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        180
+      ],
+      "ground": false
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "flood-north",
+      "type": "SPOT",
+      "location": [
+        0,
+        12,
+        11
+      ],
+      "energy": 6000,
+      "size": 3,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "flood-south",
+      "type": "SPOT",
+      "location": [
+        0,
+        -12,
+        11
+      ],
+      "energy": 6000,
+      "size": 3,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      -6,
+      -6,
+      1.5
+    ],
+    "look_at": [
+      3,
+      2,
+      1.2
+    ],
+    "lens_mm": 35
+  },
+  "world": {
+    "color": [
+      0.5,
+      0.55,
+      0.56
+    ],
+    "strength": 0.5
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_arena.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_arena.blend",
+    "glb": "s3_arena.glb",
+    "include_floor": false
+  }
+}
