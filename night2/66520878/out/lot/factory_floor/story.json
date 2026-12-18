@@ -1,0 +1,229 @@
+{
+ "scene": "factory_floor",
+ "family": "store",
+ "title": "The factory floor at 330 Hallam Row",
+ "fixes": [
+  {
+   "do": "retex",
+   "objs": [
+    "Belt_Control"
+   ],
+   "slots": 1,
+   "mat": "enclosure"
+  },
+  {
+   "do": "hide",
+   "objs": [
+    "Belt_Stop",
+    "Belt_Run"
+   ]
+  },
+  {
+   "do": "retex",
+   "objs": [
+    "decor_reject_chute"
+   ],
+   "slots": 1,
+   "mat": "zinc"
+  }
+ ],
+ "added": [
+  {
+   "id": "control",
+   "status": "added",
+   "objects": [
+    "RF_factory_floor_UI_Panel_01",
+    "RF_factory_floor_UI_Panel_01_Plate",
+    "RF_factory_floor_UI_Panel_01_Screws",
+    "RF_factory_floor_UI_Panel_01_Keys0",
+    "RF_factory_floor_UI_Panel_01_Keys1",
+    "RF_factory_floor_UI_Panel_01_Keys2"
+   ]
+  },
+  {
+   "id": "count",
+   "status": "added",
+   "objects": [
+    "RF_factory_floor_UI_Screen_01",
+    "RF_factory_floor_UI_Screen_01_Bezel",
+    "RF_factory_floor_UI_Screen_01_Display",
+    "RF_factory_floor_UI_Screen_01_Glass",
+    "RF_factory_floor_UI_Screen_01_LED"
+   ]
+  }
+ ],
+ "props": [
+  {
+   "id": "heap",
+   "type": "heap",
+   "status": "placed",
+   "mode": "inside",
+   "objects": [
+    "RF_factory_floor_Story_heap"
+   ],
+   "at": [
+    9.185,
+    3.0,
+    0.121
+   ],
+   "penetration_mm": 4.71,
+   "gap_mm": 0.5,
+   "what": "the parts that reached the end: gears, bolts and springs piled in the reject skip",
+   "inside": [
+    0.93,
+    1.24
+   ]
+  },
+  {
+   "id": "timesheet",
+   "type": "clipboard",
+   "status": "placed",
+   "objects": [
+    "RF_factory_floor_Story_timesheet"
+   ],
+   "mode": "wall",
+   "at": [
+    -2.524,
+    -6.979,
+    1.5
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 1,
+   "what": "the shift's timesheet on the notice board",
+   "seconds": 0.1
+  },
+  {
+   "id": "mug",
+   "type": "mug",
+   "status": "placed",
+   "objects": [
+    "RF_factory_floor_Story_mug"
+   ],
+   "mode": "on",
+   "at": [
+    -9.17,
+    -4.826,
+    0.144
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "a mug on the pallet",
+   "seconds": 0.4
+  },
+  {
+   "id": "gloves",
+   "type": "papers",
+   "status": "placed",
+   "objects": [
+    "RF_factory_floor_Story_gloves",
+    "RF_factory_floor_Story_gloves_00",
+    "RF_factory_floor_Story_gloves_01"
+   ],
+   "mode": "floor",
+   "at": [
+    5.064,
+    -1.41,
+    -0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a dropped job sheet",
+   "seconds": 1.3
+  }
+ ],
+ "devices": [
+  {
+   "kind": "sign",
+   "sub": "exit",
+   "obj": "Exit_SignFace",
+   "made": 0,
+   "center": [
+    0.0,
+    -6.93,
+    3.22
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "panel",
+   "obj": "Belt_Control",
+   "made": 0,
+   "center": [
+    -8.32,
+    2.44,
+    1.12
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "arrival",
+   "focus": [
+    "Belt_Rollers",
+    "decor_reject_skip"
+   ],
+   "resolved": "['Belt_Rollers']"
+  },
+  {
+   "id": "belt",
+   "focus": [
+    "Belt_Rollers",
+    "Belt_Stringers"
+   ],
+   "resolved": "['Belt_Rollers']"
+  },
+  {
+   "id": "bins",
+   "focus": [
+    "Bin_gears_Body",
+    "Bin_bolts_Body",
+    "Bin_springs_Body"
+   ],
+   "resolved": "['Bin_gears_Body']"
+  },
+  {
+   "id": "reject",
+   "focus": [
+    "@prop:heap"
+   ],
+   "resolved": "['RF_factory_floor_Story_heap']"
+  },
+  {
+   "id": "control",
+   "focus": [
+    "@added:control",
+    "Belt_Control"
+   ],
+   "resolved": "<Item control/[{'x': 0.0, 'y': 0.075, 'w': 0.06, 'h': 0.06, 'legend': 'START', 'shape': 'round', 'cap': [0.08, 0.45, 0.12], 'ink': [0.95, 0.95, 0.92], 'wear': 0"
+  },
+  {
+   "id": "timesheet",
+   "focus": [
+    "@prop:timesheet"
+   ],
+   "resolved": "['RF_factory_floor_Story_timesheet']"
+  },
+  {
+   "id": "crane",
+   "focus": [
+    "Crane_Hook",
+    "Crane_Bridge"
+   ],
+   "resolved": "['Crane_Hook']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_leading",
+  "RF_Cam_Story_04_high",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_insert",
+  "RF_Cam_Story_07_insert",
+  "RF_Cam_Story_08_low"
+ ],
+ "seconds": 28.2
+}

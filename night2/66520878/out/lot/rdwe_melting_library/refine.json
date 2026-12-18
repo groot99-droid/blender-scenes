@@ -1,0 +1,179 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "rdwe",
+ "scene": "rdwe_melting_library",
+ "tag": "rdwe_melting_library",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/rdwe_melting_library/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 10:48:49",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 3.6,
+  "measure_after": 0.0,
+  "pack": 0.0,
+  "save": 0.1,
+  "total": 3.8
+ },
+ "tris_before": {
+  "objects": 55,
+  "tris": 15712,
+  "tris_with_instances": 15712
+ },
+ "script": "/workspace/job/refine/lot/rdwe/refine_rdwe.py",
+ "refine": {
+  "changed": [
+   "90 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets), drifted against the walls",
+   "10 switch and socket plates on the walls",
+   "surface life spliced into 13 of the scene's 15 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "1243 grains of grit and fluff along the foot of the walls, bunched in the corners",
+   "arrises rounded on 17 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 36 left: scaled, smooth or soft things)",
+   "dust laid on 1 light-fitting materials (grey on every upward surface, broken by noise) and 18 strands of old cobweb on the chandelier",
+   "9 cardboard cartons against the walls (open or taped, some stacked)",
+   "walked paths worn into 2 floor materials (a mask image of the shortest ways from the arrival point to every door and spot)",
+   "6 faceted round objects of the scene (lamp bases, vases, bowls) shaded smooth",
+   "film light: 40 glowing faces of the dead fittings switched to a dead grey diffuser, so the dark bays read as dark",
+   "film light: 1 of the scene's 7 lamps dead and the rest 1.20 x, so the room falls into pools of light and shadow; the world's fill cut to 35%",
+   "story prop fallen (page) on decor_Open_Book: A fallen book page: the first line every book has. (invented) [0.0 mm into anything, 1 tries]",
+   "story round: 1 lore props, 0 devices, 6 story cameras (10 RF_Cam_* in all) from 6 beats of rdwe/story/rdwe_melting_library.json"
+  ],
+  "kept": [
+   "camera 1_arrival",
+   "camera 2_wide",
+   "camera 3_detail",
+   "camera plan",
+   "7 lights of the scene (its own light set, as saved)",
+   "every door, DoorLeaf_, Link_ and Arrive_ (no true exit: the exits stay fixed), the rooms' angles and distortions, the Art, Doors and Layout collections"
+  ],
+  "cameras": [
+   "RF_Cam_Wide",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Detail"
+  ],
+  "lights": [
+   {
+    "name": "Chandelier",
+    "kind": "POINT",
+    "role": "key (the scene's own)",
+    "watts": 160.0
+   }
+  ],
+  "notes": [
+   "scene read: 53 Art meshes, 15 materials, 22 colliders from COL_ objects (12 wall, 1 floor, 1 ceiling, 8 furniture boxes), 7 layout points, 7 lights that render, 4 cameras",
+   "a room that is wrong on purpose: no joinery added along its walls, its angles and proportions left exactly as built",
+   "story devices found: ",
+   "story beat sag (low) has no shot: low: not low x148, in the floor x24, against or inside geometry x20; reveal: outside the set x68, against or inside geometry x11, no near shape at the frame's side x8; high: not high x41, outside the set x19, in the floor x4; low: subject share 1.00 off x115, outside the set x32, against or inside g",
+   "story beat drips (insert) has no shot: insert: outside the set x20, against or inside geometry x20, subject cut by the frame edge x15; reveal: outside the set x35, against or inside geometry x16, no near shape at the frame's side x8; high: not high x49, outside the set x8, in the floor x7; insert: subject not met by the centre ray x75, o",
+   "no Poly Haven asset was added by this script",
+   "left out: replacing the rooms' furniture with catalogue models, soft furnishings, lettering (none of the rooms checked uses a pixel font)"
+  ],
+  "checks": {
+   "story_props": {
+    "fallen": {
+     "label": "fallen",
+     "surface": "decor_Open_Book",
+     "z": 0.78,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    }
+   },
+   "story": {
+    "beats": 6,
+    "props": 1,
+    "cameras": [
+     "RF_Cam_Story_01_establishing",
+     "RF_Cam_Story_02_insert",
+     "RF_Cam_Story_03_insert",
+     "RF_Cam_Story_04_reveal",
+     "RF_Cam_Story_05_reveal",
+     "RF_Cam_Story_06_leading"
+    ],
+    "rf_cameras": 10,
+    "hazards": []
+   }
+  }
+ },
+ "added_objects": 123,
+ "cameras": {
+  "kept": [
+   "1_arrival",
+   "2_wide",
+   "3_detail",
+   "plan"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_reveal",
+   "RF_Cam_Story_05_reveal",
+   "RF_Cam_Story_06_leading",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 167,
+  "tris": 46012,
+  "tris_with_instances": 70872
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 2540517,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 110 objects, 15712 triangles, 4 cameras",
+  "0s note: scene read: 53 Art meshes, 15 materials, 22 colliders from COL_ objects (12 wall, 1 floor, 1 ceiling, 8 furniture boxes), 7 layout points, 7 lights that render, 4 cameras",
+  "0s note: a room that is wrong on purpose: no joinery added along its walls, its angles and proportions left exactly as built",
+  "0s changed: 90 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets), drifted against the walls",
+  "0s changed: 10 switch and socket plates on the walls",
+  "0s changed: surface life spliced into 13 of the scene's 15 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "0s changed: 1243 grains of grit and fluff along the foot of the walls, bunched in the corners",
+  "0s changed: arrises rounded on 17 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 36 left: scaled, smooth or soft things)",
+  "0s changed: dust laid on 1 light-fitting materials (grey on every upward surface, broken by noise) and 18 strands of old cobweb on the chandelier",
+  "0s changed: 9 cardboard cartons against the walls (open or taped, some stacked)",
+  "1s changed: walked paths worn into 2 floor materials (a mask image of the shortest ways from the arrival point to every door and spot)",
+  "1s changed: 6 faceted round objects of the scene (lamp bases, vases, bowls) shaded smooth",
+  "1s changed: film light: 40 glowing faces of the dead fittings switched to a dead grey diffuser, so the dark bays read as dark",
+  "1s changed: film light: 1 of the scene's 7 lamps dead and the rest 1.20 x, so the room falls into pools of light and shadow; the world's fill cut to 35%",
+  "1s interface: found 0 devices: ",
+  "1s note: story devices found: ",
+  "1s changed: story prop fallen (page) on decor_Open_Book: A fallen book page: the first line every book has. (invented) [0.0 mm into anything, 1 tries]",
+  "1s story: camera try place/establishing: 96 candidates, placed, 0.1s",
+  "1s story: camera try sag/low: 192 candidates, none, 0.0s",
+  "1s story: camera try sag/reveal: 120 candidates, none, 0.1s",
+  "1s story: camera try sag/high: 64 candidates, none, 0.0s",
+  "1s story: camera try sag/low: 192 candidates, none, 0.2s",
+  "1s story: camera try sag/reveal: 120 candidates, none, 0.0s",
+  "1s story: camera try sag/high: 64 candidates, none, 0.0s",
+  "1s note: story beat sag (low) has no shot: low: not low x148, in the floor x24, against or inside geometry x20; reveal: outside the set x68, against or inside geometry x11, no near shape at the frame's side x8; high: not high x41, outside the set x19, in the floor x4; low: subject share 1.00 off x115, outside the set x32, against or inside g",
+  "2s story: camera try open/insert: 140 candidates, placed, 0.4s",
+  "2s story: camera try fallen/insert: 105 candidates, placed, 0.2s",
+  "2s story: camera try arch/reveal: 120 candidates, placed, 0.3s",
+  "3s story: camera try globe/reveal: 120 candidates, placed, 0.3s",
+  "3s story: camera try drips/insert: 105 candidates, none, 0.4s",
+  "3s story: camera try drips/reveal: 120 candidates, none, 0.3s",
+  "3s story: camera try drips/high: 64 candidates, none, 0.0s",
+  "3s story: camera try drips/insert: 105 candidates, none, 0.1s",
+  "3s story: camera try drips/reveal: 120 candidates, none, 0.0s",
+  "3s story: camera try drips/high: 64 candidates, none, 0.0s",
+  "3s note: story beat drips (insert) has no shot: insert: outside the set x20, against or inside geometry x20, subject cut by the frame edge x15; reveal: outside the set x35, against or inside geometry x16, no near shape at the frame's side x8; high: not high x49, outside the set x8, in the floor x7; insert: subject not met by the centre ray x75, o",
+  "4s story: camera try arch/leading: 38 candidates, placed, 0.1s",
+  "4s story: cameras: 6 story shots placed (budget 10, 4 kept)",
+  "4s changed: story round: 1 lore props, 0 devices, 6 story cameras (10 RF_Cam_* in all) from 6 beats of rdwe/story/rdwe_melting_library.json",
+  "4s note: no Poly Haven asset was added by this script",
+  "4s note: left out: replacing the rooms' furniture with catalogue models, soft furnishings, lettering (none of the rooms checked uses a pixel font)",
+  "4s saved refined.blend: 15712 -> 46012 triangles, 123 objects added"
+ ]
+}

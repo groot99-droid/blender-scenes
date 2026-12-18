@@ -1,0 +1,166 @@
+{
+ "scene": "basement",
+ "family": "grocery",
+ "title": "The grocery's basement",
+ "fixes": [],
+ "added": [],
+ "props": [
+  {
+   "id": "log",
+   "type": "clipboard",
+   "status": "placed",
+   "objects": [
+    "RF_basement_Story_log"
+   ],
+   "mode": "floor",
+   "at": [
+    17.425,
+    -0.017,
+    0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "the temperature log",
+   "seconds": 1.2
+  },
+  {
+   "id": "torch",
+   "type": "torch",
+   "status": "placed",
+   "objects": [
+    "RF_basement_Story_torch"
+   ],
+   "mode": "floor",
+   "at": [
+    34.061,
+    0.066,
+    0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.7,
+   "tried": 1,
+   "what": "a torch on the floor",
+   "seconds": 1.3
+  },
+  {
+   "id": "puddle",
+   "type": "stain",
+   "status": "placed",
+   "objects": [
+    "RF_basement_Story_puddle"
+   ],
+   "mode": "floor",
+   "at": [
+    41.054,
+    1.857,
+    0.1
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "water under the chiller",
+   "seconds": 1.0
+  },
+  {
+   "id": "tag",
+   "type": "label",
+   "status": "placed",
+   "objects": [
+    "RF_basement_Story_tag"
+   ],
+   "mode": "wall",
+   "at": [
+    41.7,
+    -0.09,
+    1.4
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 1,
+   "what": "a lockout tag on the panel",
+   "seconds": 0.3
+  }
+ ],
+ "devices": [
+  {
+   "kind": "control",
+   "sub": "elevator",
+   "obj": "Lift_Call",
+   "made": 10,
+   "center": [
+    40.85,
+    -10.16,
+    1.22
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "panel",
+   "obj": "Car_Panel",
+   "made": 6,
+   "center": [
+    40.99,
+    -10.9,
+    1.3
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "panels",
+   "focus": [
+    "@control:",
+    "Electrical_Panels",
+    "col:Electrical_Panels"
+   ],
+   "resolved": "<Item control/elevator Lift_Call 0.200x0.350>"
+  },
+  {
+   "id": "freezer",
+   "focus": [
+    "col:Freezer_1_Wall_S_1",
+    "~Freezer"
+   ],
+   "resolved": "{'min': [12.200000762939453, -3.0, 0.0], 'max': [14.5, -2.8000001907348633, 3.0], 'label': 'collider Freezer_1_Wall_S_1'}"
+  },
+  {
+   "id": "boiler",
+   "focus": [
+    "col:Boiler_1",
+    "~Boiler"
+   ],
+   "resolved": "{'min': [30.0, 2.4000000953674316, 0.0], 'max': [32.0, 4.400000095367432, 2.5999999046325684], 'label': 'collider Boiler_1'}"
+  },
+  {
+   "id": "log",
+   "focus": [
+    "@prop:log"
+   ],
+   "resolved": "['RF_basement_Story_log']"
+  },
+  {
+   "id": "torch",
+   "focus": [
+    "@prop:torch"
+   ],
+   "resolved": "['RF_basement_Story_torch']"
+  },
+  {
+   "id": "puddle",
+   "focus": [
+    "@prop:puddle",
+    "Chiller"
+   ],
+   "resolved": "['RF_basement_Story_puddle']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_insert",
+  "RF_Cam_Story_03_low",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_insert"
+ ],
+ "seconds": 28.4
+}

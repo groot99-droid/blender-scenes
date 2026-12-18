@@ -1,0 +1,158 @@
+{
+ "scene": "clue_room",
+ "family": "hotel",
+ "title": "The clue room (floor 3)",
+ "fixes": [],
+ "added": [],
+ "props": [
+  {
+   "id": "map",
+   "type": "map",
+   "status": "placed",
+   "objects": [
+    "RF_clue_room_Story_map"
+   ],
+   "mode": "floor",
+   "at": [
+    -0.944,
+    2.87,
+    -0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a floor plan with an X",
+   "seconds": 0.3
+  },
+  {
+   "id": "photo1",
+   "type": "photo",
+   "status": "placed",
+   "objects": [
+    "RF_clue_room_Story_photo1"
+   ],
+   "mode": "floor",
+   "at": [
+    -1.171,
+    3.789,
+    -0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a photograph of the grocery",
+   "seconds": 0.3
+  },
+  {
+   "id": "photo2",
+   "type": "photo",
+   "status": "placed",
+   "objects": [
+    "RF_clue_room_Story_photo2"
+   ],
+   "mode": "floor",
+   "at": [
+    -1.046,
+    4.0,
+    -0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 3,
+   "what": "a photograph of the lab's B2 door",
+   "seconds": 0.3
+  },
+  {
+   "id": "file",
+   "type": "case_file",
+   "status": "placed",
+   "objects": [
+    "RF_clue_room_Story_file"
+   ],
+   "mode": "floor",
+   "at": [
+    -0.785,
+    3.24,
+    0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 4,
+   "what": "an intake file",
+   "seconds": 0.3
+  },
+  {
+   "id": "papers",
+   "type": "papers",
+   "status": "placed",
+   "objects": [
+    "RF_clue_room_Story_papers",
+    "RF_clue_room_Story_papers_00",
+    "RF_clue_room_Story_papers_01",
+    "RF_clue_room_Story_papers_02",
+    "RF_clue_room_Story_papers_03",
+    "RF_clue_room_Story_papers_04",
+    "RF_clue_room_Story_papers_05"
+   ],
+   "mode": "floor",
+   "at": [
+    -1.731,
+    4.469,
+    0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 2,
+   "what": "papers on the floor",
+   "seconds": 0.2
+  }
+ ],
+ "devices": [],
+ "beats": [
+  {
+   "id": "board",
+   "focus": [
+    "~[Pp]in|[Bb]oard|[Cc]ork"
+   ],
+   "resolved": "['decor_pin_heads', 'Pinboard_Cork', 'decor_pin_paper_2', 'decor_pin_paper_7']"
+  },
+  {
+   "id": "map",
+   "focus": [
+    "@prop:map"
+   ],
+   "resolved": "['RF_clue_room_Story_map']"
+  },
+  {
+   "id": "photos",
+   "focus": [
+    "@prop:photo1"
+   ],
+   "resolved": "['RF_clue_room_Story_photo1']"
+  },
+  {
+   "id": "file",
+   "focus": [
+    "@prop:file"
+   ],
+   "resolved": "['RF_clue_room_Story_file']"
+  },
+  {
+   "id": "lamp",
+   "focus": [
+    "~[Ll]amp",
+    "~[Dd]esk"
+   ],
+   "resolved": "['DeskLamp_Base', 'DeskLamp_Stem', 'DeskLamp_Glow', 'DeskLamp_Shade']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_entrance",
+  "RF_Cam_Story_02_reveal",
+  "RF_Cam_Story_03_low",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_insert"
+ ],
+ "seconds": 6.6
+}

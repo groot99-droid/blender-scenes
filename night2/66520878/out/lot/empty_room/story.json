@@ -1,0 +1,94 @@
+{
+ "scene": "empty_room",
+ "family": "hotel",
+ "title": "The empty room (floor 3)",
+ "fixes": [],
+ "added": [],
+ "props": [
+  {
+   "id": "notice",
+   "type": "letter",
+   "status": "placed",
+   "objects": [
+    "RF_empty_room_Story_notice"
+   ],
+   "mode": "floor",
+   "at": [
+    1.801,
+    6.118,
+    0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a notice on the chair seat",
+   "seconds": 0.4
+  },
+  {
+   "id": "photo",
+   "type": "photo",
+   "status": "placed",
+   "objects": [
+    "RF_empty_room_Story_photo"
+   ],
+   "mode": "floor",
+   "at": [
+    1.912,
+    4.204,
+    0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a photograph face up on the floor",
+   "seconds": 0.2
+  }
+ ],
+ "devices": [],
+ "beats": [
+  {
+   "id": "chair",
+   "focus": [
+    "~[Cc]hair"
+   ],
+   "resolved": "['RF_EmptyRoom_Chair_00_P_wood']"
+  },
+  {
+   "id": "bulb",
+   "focus": [
+    "~[Bb]ulb|[Cc]ord|[Ll]amp"
+   ],
+   "resolved": "['Bulb', 'Bulb_Holder', 'Cord']"
+  },
+  {
+   "id": "notice",
+   "focus": [
+    "@prop:notice"
+   ],
+   "resolved": "['RF_empty_room_Story_notice']"
+  },
+  {
+   "id": "window",
+   "focus": [
+    "~[Ww]indow|[Cc]urtain"
+   ],
+   "resolved": "['decor_curtain_0', 'decor_curtain_rail', 'decor_curtain_1']"
+  },
+  {
+   "id": "stain",
+   "focus": [
+    "~[Ss]tain"
+   ],
+   "resolved": "['decor_bed_stain']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_low",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_high"
+ ],
+ "seconds": 3.6
+}
