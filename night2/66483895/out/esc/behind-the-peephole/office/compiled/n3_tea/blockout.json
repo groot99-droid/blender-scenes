@@ -1,0 +1,442 @@
+{
+  "game": "behind-the-peephole",
+  "location": "office",
+  "scene": "n3_tea",
+  "materials": {
+    "bottle-green": {
+      "color": [
+        0.18,
+        0.275,
+        0.196
+      ],
+      "roughness": 0.9
+    },
+    "varnish": {
+      "color": [
+        0.29,
+        0.18,
+        0.11
+      ],
+      "roughness": 0.45
+    },
+    "cream-paint": {
+      "color": [
+        0.851,
+        0.812,
+        0.706
+      ],
+      "roughness": 0.8
+    },
+    "floorboards": {
+      "color": [
+        0.353,
+        0.263,
+        0.188
+      ],
+      "roughness": 0.7
+    },
+    "lightwell-glass": {
+      "color": [
+        0.62,
+        0.686,
+        0.749
+      ],
+      "roughness": 0.1,
+      "emission": 0.4
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        4.0,
+        3.0,
+        0.1
+      ],
+      "location": [
+        0,
+        0,
+        -0.05
+      ],
+      "material": "floorboards"
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        4.0,
+        3.0,
+        0.1
+      ],
+      "location": [
+        0,
+        0,
+        2.65
+      ],
+      "material": "cream-paint"
+    },
+    {
+      "id": "wall-south",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        4.0,
+        0.15,
+        2.6
+      ],
+      "location": [
+        0,
+        -1.575,
+        1.3
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "wall-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        3.0,
+        2.6
+      ],
+      "location": [
+        -2.075,
+        0,
+        1.3
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "wall-north-lower",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        4.0,
+        0.15,
+        2.1
+      ],
+      "location": [
+        0,
+        1.575,
+        1.05
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "wall-north-upper",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        4.0,
+        0.15,
+        0.15
+      ],
+      "location": [
+        0,
+        1.575,
+        2.525
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "wall-north-left",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1.9,
+        0.15,
+        0.35
+      ],
+      "location": [
+        -1.05,
+        1.575,
+        2.275
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "wall-north-right",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.9,
+        0.15,
+        0.35
+      ],
+      "location": [
+        1.55,
+        1.575,
+        2.275
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "lightwell-window",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        1.2,
+        0.05,
+        0.35
+      ],
+      "location": [
+        0.5,
+        1.5,
+        2.275
+      ],
+      "material": "lightwell-glass",
+      "collide": false
+    },
+    {
+      "id": "wall-east-south",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        0.5,
+        2.6
+      ],
+      "location": [
+        2.075,
+        -1.25,
+        1.3
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "wall-east-north",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        1.7,
+        2.6
+      ],
+      "location": [
+        2.075,
+        0.65,
+        1.3
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "wall-east-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        0.8,
+        0.55
+      ],
+      "location": [
+        2.075,
+        -0.6,
+        2.325
+      ],
+      "material": "bottle-green"
+    },
+    {
+      "id": "office-door-leaf",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.05,
+        0.8,
+        2.05
+      ],
+      "location": [
+        2.03,
+        -0.6,
+        1.025
+      ],
+      "material": "varnish"
+    },
+    {
+      "id": "linen-shelf-1",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.35,
+        2.0,
+        0.03
+      ],
+      "location": [
+        -1.825,
+        -0.2,
+        0.35
+      ],
+      "material": "cream-paint"
+    },
+    {
+      "id": "linen-shelf-2",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.35,
+        2.0,
+        0.03
+      ],
+      "location": [
+        -1.825,
+        -0.2,
+        0.7
+      ],
+      "material": "cream-paint"
+    },
+    {
+      "id": "linen-shelf-3",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.35,
+        2.0,
+        0.03
+      ],
+      "location": [
+        -1.825,
+        -0.2,
+        1.05
+      ],
+      "material": "cream-paint"
+    },
+    {
+      "id": "linen-shelf-4",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.35,
+        2.0,
+        0.03
+      ],
+      "location": [
+        -1.825,
+        -0.2,
+        1.4
+      ],
+      "material": "cream-paint"
+    },
+    {
+      "id": "linen-shelf-5",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.35,
+        2.0,
+        0.03
+      ],
+      "location": [
+        -1.825,
+        -0.2,
+        1.75
+      ],
+      "material": "cream-paint"
+    },
+    {
+      "id": "linen-shelf-6",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.35,
+        2.0,
+        0.03
+      ],
+      "location": [
+        -1.825,
+        -0.2,
+        2.1
+      ],
+      "material": "cream-paint"
+    },
+    {
+      "id": "shelf-upright-south",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.35,
+        0.04,
+        2.2
+      ],
+      "location": [
+        -1.825,
+        -1.22,
+        1.1
+      ],
+      "material": "cream-paint"
+    },
+    {
+      "id": "shelf-upright-north",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.35,
+        0.04,
+        2.2
+      ],
+      "location": [
+        -1.825,
+        0.82,
+        1.1
+      ],
+      "material": "cream-paint"
+    },
+    {
+      "id": "skirting",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        4.0,
+        0.02,
+        0.12
+      ],
+      "location": [
+        0,
+        1.49,
+        0.06
+      ],
+      "material": "varnish"
+    }
+  ],
+  "light_colors": {
+    "desk-lamp": [
+      1.0,
+      0.66,
+      0.33
+    ],
+    "lightwell-slot": [
+      0.62,
+      0.72,
+      0.85
+    ]
+  },
+  "player_start": {
+    "location": [
+      0.6,
+      0.5,
+      0
+    ],
+    "facing_deg": 128
+  },
+  "interactions": [
+    {
+      "prop": "office-chair",
+      "verb": "Sit and drink the tea"
+    },
+    {
+      "prop": "kettle",
+      "verb": "Ask Lew about the floor"
+    },
+    {
+      "prop": "coat-stand",
+      "verb": "Stand by the door and listen"
+    },
+    {
+      "prop": "logbook",
+      "verb": "Go back to the shift",
+      "leads_to": "n3_shift_eye"
+    }
+  ]
+}

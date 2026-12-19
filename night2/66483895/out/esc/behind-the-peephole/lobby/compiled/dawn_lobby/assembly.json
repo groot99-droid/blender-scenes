@@ -1,0 +1,182 @@
+{
+  "assets": [
+    {
+      "name": "chandelier",
+      "glb": "models/chandelier.glb",
+      "target_height_m": 2.5,
+      "location": [
+        -3.0,
+        -1.0,
+        6.6
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": false
+    },
+    {
+      "name": "reception-desk",
+      "glb": "models/reception-desk.glb",
+      "target_height_m": 1.15,
+      "location": [
+        2.0,
+        4.3,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "armchair-1",
+      "glb": "models/lobby-armchair.glb",
+      "target_height_m": 0.95,
+      "location": [
+        -8.7,
+        2.0,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        90
+      ],
+      "ground": true
+    },
+    {
+      "name": "armchair-2",
+      "glb": "models/lobby-armchair.glb",
+      "target_height_m": 0.95,
+      "location": [
+        -8.7,
+        3.1,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        90
+      ],
+      "ground": true
+    },
+    {
+      "name": "luggage-trolley",
+      "glb": "models/luggage-trolley.glb",
+      "target_height_m": 1.8,
+      "location": [
+        -5.0,
+        5.4,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "revolving-door-dawn",
+      "type": "AREA",
+      "location": [
+        -9.5,
+        -1.0,
+        2.0
+      ],
+      "energy": 400,
+      "size": 3.0,
+      "look_at": [
+        0,
+        -1.0,
+        0.5
+      ]
+    },
+    {
+      "name": "window-dawn-1",
+      "type": "AREA",
+      "location": [
+        -5.0,
+        -6.6,
+        3.5
+      ],
+      "energy": 300,
+      "size": 2.0,
+      "look_at": [
+        -5.0,
+        2.0,
+        0
+      ]
+    },
+    {
+      "name": "window-dawn-2",
+      "type": "AREA",
+      "location": [
+        0.0,
+        -6.6,
+        3.5
+      ],
+      "energy": 300,
+      "size": 2.0,
+      "look_at": [
+        0.0,
+        2.0,
+        0
+      ]
+    },
+    {
+      "name": "chandelier",
+      "type": "POINT",
+      "location": [
+        -3.0,
+        -1.0,
+        6.6
+      ],
+      "energy": 600,
+      "size": 1.0
+    }
+  ],
+  "camera": {
+    "location": [
+      8.5,
+      -2.0,
+      6.12
+    ],
+    "look_at": [
+      -7.0,
+      0.5,
+      0.5
+    ],
+    "lens_mm": 35
+  },
+  "world": {
+    "color": [
+      0.24,
+      0.27,
+      0.28
+    ],
+    "strength": 0.3
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "dawn_lobby.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "dawn_lobby.blend",
+    "glb": "dawn_lobby.glb",
+    "include_floor": false
+  }
+}
