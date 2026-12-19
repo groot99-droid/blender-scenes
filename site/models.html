@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Characters and props · ROSW film sets</title>
+<meta name="description" content="The rigged characters and the props made for the ROSW film sets, each with a 3D preview you can turn, light and play.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0a09">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/models.css">
+<script type="importmap">
+{ "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+               "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/" } }
+</script>
+</head>
+<body>
+<a class="skip" href="#cast">Skip to the characters</a>
+
+<header class="site-header">
+  <div class="wrap site-header__in">
+    <a class="wordmark" href="index.html" aria-label="ROSW film sets, home"><b>ROSW</b><span>Film sets</span></a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#scenes">Scenes</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="models.html" aria-current="page">Models</a>
+      <a class="nav__opt" href="index.html#tools">Tools</a>
+      <a class="nav__opt" href="index.html#membership">Membership</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="wrap models-head">
+    <h1 class="display">The cast and the props</h1>
+    <p class="lede">Open any of them to turn it around and change the light. The characters also play their movements.</p>
+    <p class="models-jump"><a class="btn" href="#cast">Characters</a><a class="btn btn--ghost" href="#props-title">Props</a></p>
+  </section>
+
+  <section class="section section--tight wrap" id="cast" aria-labelledby="cast-title">
+    <div class="section-head">
+      <h2 class="display" id="cast-title">Characters</h2>
+      <p class="lede muted">Ten figures, rigged in Blender and ready to pose. All of them can stand, look around, point and raise a hand, and nine can also walk. Every finger bends on its own, and coats and skirts swing with the body. SCP-049 has a seated interview set of his own.</p>
+    </div>
+    <div class="tiles tiles--cast" id="characters"><p class="muted">Loading the characters.</p></div>
+  </section>
+
+  <section class="section section--tight wrap" aria-labelledby="props-title">
+    <div class="section-head">
+      <h2 class="display" id="props-title">Props</h2>
+      <p class="lede muted">Furniture, street goods, laboratory gear and tombs. In the finished sets, some of these gave way to more detailed versions built for the room.</p>
+    </div>
+    <div class="chips" id="filters" role="group" aria-label="Show props from"></div>
+    <div class="tiles tiles--props" id="props"></div>
+  </section>
+
+  <section class="section section--tight wrap credits" aria-labelledby="credits-title">
+    <h2 class="display" id="credits-title">Credits and licence</h2>
+    <div>
+      <ul>
+        <li>The models on this page were generated with Meshy. The character rigs and movements were finished in Blender.</li>
+        <li>SCP-049 is based on SCP Foundation material (scp-wiki.wikidot.com), licensed CC BY-SA 3.0.</li>
+      </ul>
+      <p class="licence"><b>Not settled</b>Licence terms for paid downloads: to be confirmed.</p>
+    </div>
+  </section>
+</main>
+
+<dialog class="viewer" id="viewer" aria-labelledby="v-name" data-look="studio">
+  <div class="viewer__stage">
+    <canvas id="v-canvas" role="img" aria-label="3D preview. Drag to turn, scroll or pinch to zoom."></canvas>
+    <p class="viewer__state" id="v-state" role="status"></p>
+    <p class="viewer__hint">Drag to turn. Scroll to zoom.</p>
+  </div>
+  <div class="viewer__side">
+    <div class="viewer__bar">
+      <button class="x" id="v-prev" type="button" aria-label="Previous model"></button>
+      <button class="x" id="v-next" type="button" aria-label="Next model"></button>
+      <button class="x viewer__close" id="v-close" type="button" aria-label="Close the preview"></button>
+    </div>
+    <div>
+      <h2 class="display" id="v-name"></h2>
+      <p class="viewer__from" id="v-group"></p>
+    </div>
+    <p class="viewer__desc" id="v-desc"></p>
+    <div id="v-clips-box">
+      <div class="viewer__label"><h3>Movement</h3><button class="viewer__text" id="v-pause" type="button">Pause</button></div>
+      <div class="chips" id="v-clips" role="group" aria-label="Movement"></div>
+    </div>
+    <div>
+      <div class="viewer__label"><h3>Light</h3><button class="viewer__text" id="v-home" type="button">Reset view</button></div>
+      <div class="chips" id="v-looks" role="group" aria-label="Light"></div>
+    </div>
+    <dl class="facts" id="v-facts"></dl>
+  </div>
+</dialog>
+
+<footer class="site-footer">
+  <div class="wrap site-footer__in">
+    <p><b>ROSW.</b> Local preview. Models shown here are lighter than the project files.</p>
+    <p><a href="index.html#membership">Paid access is planned and not open yet.</a></p>
+  </div>
+</footer>
+
+<script src="js/common.js"></script>
+<script type="module" src="js/models.js"></script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ROSW · Film sets for Blender</title>
+<meta name="description" content="Film-quality Blender sets for gothic horror: Frankenstein's castle, Whitechapel 1888 and an SCP containment site.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0a09">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/models.css">
+</head>
+<body>
+<a class="skip" href="#scenes">Skip to the scenes</a>
+
+<header class="site-header">
+  <div class="wrap site-header__in">
+    <a class="wordmark" href="index.html" aria-label="ROSW film sets, home"><b>ROSW</b><span>Film sets</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#scenes">Scenes</a>
+      <a href="#projects">Projects</a>
+      <a href="models.html">Models</a>
+      <a class="nav__opt" href="#tools">Tools</a>
+      <a class="nav__opt" href="#membership">Membership</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <img class="hero__img" id="hero-img" alt="" decoding="async" fetchpriority="high">
+    <div class="wrap hero__in">
+      <p class="eyebrow eyebrow--ember">Film sets for Blender</p>
+      <h1 class="display" id="hero-title">Sets built to be <em>filmed.</em></h1>
+      <p class="lede">Gothic horror locations made in Blender to film quality: a castle, a district of Victorian London, a containment site. Each one is a whole project you can open, light and render.</p>
+      <div class="hero__actions">
+        <a class="btn" href="#scenes">See the scenes</a>
+        <a class="btn btn--ghost" href="#membership">Membership</a>
+      </div>
+    </div>
+    <p class="hero__cap" id="hero-cap" hidden></p>
+  </section>
+
+  <section class="section wrap" aria-label="What this is">
+    <p class="statement">Ten sets, the first nine all rebuilt to the standard of <em>The Great Hall</em>: timber with real joinery, cloth that hangs by simulation, stone and glass modelled piece by piece. Every one can be walked through, and the characters and props have previews of their own. New today: <em>the Underground Laboratory</em> under Dorset Street.</p>
+  </section>
+
+  <section class="section section--tight wrap" id="scenes" aria-labelledby="scenes-title">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">The catalogue</p>
+        <h2 class="display" id="scenes-title">Scenes</h2>
+      </div>
+      <p class="lede muted">Three stories, told in rooms and streets. Open a scene for its stills, its facts and, where one has been baked, a version you can walk through in the browser.</p>
+    </div>
+    <div class="cards" id="cards" aria-live="polite">
+      <p class="muted" id="cards-state">Loading the scenes.</p>
+    </div>
+    <noscript><p class="muted">This preview reads its scenes from a data file and needs JavaScript to show them.</p></noscript>
+  </section>
+
+  <section class="section section--tight section--rule wrap" id="projects" aria-labelledby="projects-title">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Being refined</p>
+        <h2 class="display" id="projects-title">Projects</h2>
+      </div>
+      <p class="lede muted">Three game worlds, their scenes being refined to film quality. Each page shows the pilot scenes so far, before and after.</p>
+    </div>
+    <div class="cards cards--projects" id="project-cards"></div>
+  </section>
+
+  <section class="section section--tight wrap" id="cast" aria-labelledby="cast-title">
+    <div class="section-head">
+      <h2 class="display" id="cast-title">The cast</h2>
+      <p class="lede muted">Ten characters, rigged and ready to pose, and the props made for their world. Open one to turn it around, change the light and watch it move.</p>
+    </div>
+    <div class="tiles tiles--cast" id="cast-tiles"></div>
+    <p class="tiles-more"><a class="btn" href="models.html">All characters and props</a></p>
+  </section>
+
+  <section class="section wrap" aria-labelledby="offer-title">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">What membership will hold</p>
+        <h2 class="display" id="offer-title">Three shelves</h2>
+      </div>
+      <p class="lede muted">The scenes and the models are here to look at now. The tools are still being prepared.</p>
+    </div>
+    <div class="offer">
+      <article class="offer__item" id="scenes-about">
+        <p class="eyebrow eyebrow--ember">In the catalogue</p>
+        <h3 class="display">Scenes</h3>
+        <p>Every scene as a complete Blender project: the scripts that build it, its textures and art, its models, and the render settings behind the stills.</p>
+        <p><a href="#scenes">Back to the catalogue</a></p>
+      </article>
+      <article class="offer__item" id="library">
+        <p class="eyebrow eyebrow--ember">Open to preview</p>
+        <h3 class="display">Model library</h3>
+        <p>The characters and props made for these sets, each with a 3D preview of its own.</p>
+        <p><a href="models.html">Open the model library</a></p>
+      </article>
+      <article class="offer__item" id="tools">
+        <p class="eyebrow eyebrow--moon">In preparation</p>
+        <h3 class="display">Tools</h3>
+        <p>The refined tools built while making the sets.</p>
+        <ul>
+          <li>A GPU-rental plugin for Blender renders</li>
+          <li>A film-set building method</li>
+          <li>A prop-generation workflow</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section member" id="membership" aria-labelledby="member-title">
+    <div class="wrap member__in">
+      <div>
+        <p class="eyebrow">Membership</p>
+        <h2 class="display" id="member-title">Planned. <em>Not open yet.</em></h2>
+      </div>
+      <div>
+        <p class="lede">Paid access to the scenes, the model library and the tools is planned.</p>
+        <p class="muted">It is not open. There is nothing to sign up for today and no price has been set. Until it opens, downloads stay closed and this site is a preview of the work.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap site-footer__in">
+    <p><b>ROSW.</b> Local preview. Stills shown here are working frames, not final renders.</p>
+    <p>Scenes featuring SCP-049 are based on SCP Foundation material (scp-wiki.wikidot.com), licensed CC BY-SA 3.0. Credits are listed on each scene page.</p>
+  </div>
+</footer>
+
+<script src="js/common.js"></script>
+<script src="js/index.js"></script>
+</body>
+</html>
