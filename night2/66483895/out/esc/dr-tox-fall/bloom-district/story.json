@@ -1,0 +1,105 @@
+{
+ "scene": "dr-tox-fall/bloom-district",
+ "props": [
+  {
+   "id": "mask",
+   "type": "cloth",
+   "what": "A dropped mask on the street.",
+   "root": "RF_bloom_district_Lore_mask",
+   "at": [
+    1.5,
+    -1.2,
+    1.2
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_bloom_district_Ground",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 1.0,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 2
+  }
+ ],
+ "screens": [
+  {
+   "id": "rig_screen",
+   "on": "prop:rig",
+   "made": [
+    "RF_bloom_district_UI_Screen_01"
+   ],
+   "centre": [
+    -35.881,
+    -18.142,
+    13.561
+   ],
+   "png": "bloom-district__rig_screen.png",
+   "layout": null,
+   "what": "The rig's screen: her photograph and CATALYST."
+  }
+ ],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "street",
+   "kind": [
+    "leading",
+    "establishing"
+   ],
+   "esc_scene": "s3_bloom_morning",
+   "focus": "['prop:stall-1', 'prop:stall-2']"
+  },
+  {
+   "id": "truck",
+   "kind": "low",
+   "esc_scene": "s3_bloom_morning",
+   "focus": "['prop:truck']"
+  },
+  {
+   "id": "mask",
+   "kind": "insert",
+   "esc_scene": "s3_bloom_after",
+   "focus": "lore:mask"
+  },
+  {
+   "id": "rig",
+   "kind": [
+    "insert",
+    "low"
+   ],
+   "esc_scene": "s3_bloom_rooftop",
+   "focus": "['prop:rig', 'lore:rig_plate']"
+  },
+  {
+   "id": "screen",
+   "kind": "insert",
+   "esc_scene": "s3_bloom_rooftop",
+   "focus": "screen:rig_screen"
+  },
+  {
+   "id": "drone",
+   "kind": "silhouette",
+   "esc_scene": "s3_bloom_rooftop",
+   "focus": "['prop:drone', 'prop:stack-1']"
+  }
+ ],
+ "problems": [
+  "lore prop rig_plate left out: not a wall (normal z -0.95); wall not flat under a corner",
+  "lore prop stall_sign left out: not a wall (normal z 0.44)",
+  "lore prop poster left out: not a wall (normal z 0.44)",
+  "beat poster: none of lore:poster is in the set"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_entrance",
+  "RF_Cam_Story_02_low",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_low",
+  "RF_Cam_Story_06_insert",
+  "RF_Cam_Story_07_dutch",
+  "RF_Cam_Story_08_low"
+ ]
+}

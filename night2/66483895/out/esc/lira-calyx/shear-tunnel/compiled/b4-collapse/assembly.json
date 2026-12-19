@@ -1,0 +1,150 @@
+{
+  "assets": [
+    {
+      "name": "lamp-lira",
+      "glb": "models/hand-lamp.glb",
+      "target_height_m": 0.32,
+      "location": [
+        -24.5,
+        1.2,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "crystals-west",
+      "glb": "models/crystal-cluster.glb",
+      "target_height_m": 0.7,
+      "location": [
+        -14,
+        1.5,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "crystals-mid",
+      "glb": "models/crystal-cluster.glb",
+      "target_height_m": 0.7,
+      "location": [
+        4,
+        -1.5,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "crystals-east",
+      "glb": "models/crystal-cluster.glb",
+      "target_height_m": 0.7,
+      "location": [
+        20,
+        1.5,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "core-strobe",
+      "type": "AREA",
+      "location": [
+        29.5,
+        0,
+        2.5
+      ],
+      "energy": 4000,
+      "size": 3.5,
+      "look_at": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "core-violet",
+      "type": "POINT",
+      "location": [
+        26,
+        0,
+        3.5
+      ],
+      "energy": 800,
+      "size": 1.0
+    },
+    {
+      "name": "lira-lamp",
+      "type": "SPOT",
+      "location": [
+        26,
+        -0.3,
+        1.5
+      ],
+      "energy": 60,
+      "size": 0.1,
+      "look_at": [
+        14,
+        0,
+        0.3
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      29.5,
+      -0.0,
+      2.65
+    ],
+    "look_at": [
+      22.0,
+      0.0,
+      1.4
+    ],
+    "lens_mm": 31
+  },
+  "world": {
+    "color": [
+      0.165,
+      0.125,
+      0.22
+    ],
+    "strength": 0.15
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "b4-collapse.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "b4-collapse.blend",
+    "glb": "b4-collapse.glb",
+    "include_floor": false
+  }
+}

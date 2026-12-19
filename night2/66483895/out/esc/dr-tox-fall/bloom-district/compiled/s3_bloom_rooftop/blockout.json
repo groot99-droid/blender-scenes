@@ -1,0 +1,169 @@
+{
+  "game": "dr-tox-fall",
+  "location": "bloom-district",
+  "scene": "s3_bloom_rooftop",
+  "materials": {
+    "street": {
+      "color": [
+        0.36,
+        0.38,
+        0.37
+      ],
+      "roughness": 0.95
+    },
+    "brick": {
+      "color": [
+        0.42,
+        0.38,
+        0.34
+      ],
+      "roughness": 0.92
+    },
+    "gravel": {
+      "color": [
+        0.5,
+        0.5,
+        0.47
+      ],
+      "roughness": 1.0
+    },
+    "haze": {
+      "color": [
+        0.75,
+        0.72,
+        0.6
+      ],
+      "roughness": 1.0,
+      "emission": 0.3
+    }
+  },
+  "pieces": [
+    {
+      "id": "street",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        100,
+        12,
+        0.2
+      ],
+      "location": [
+        0,
+        0,
+        -0.1
+      ],
+      "material": "street"
+    },
+    {
+      "id": "block-north",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        100,
+        30,
+        10
+      ],
+      "location": [
+        0,
+        22,
+        5
+      ],
+      "material": "brick"
+    },
+    {
+      "id": "block-south",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        70,
+        30,
+        10
+      ],
+      "location": [
+        15,
+        -22,
+        5
+      ],
+      "material": "brick"
+    },
+    {
+      "id": "source-block",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        30,
+        30,
+        12
+      ],
+      "location": [
+        -35,
+        -22,
+        6
+      ],
+      "material": "brick"
+    },
+    {
+      "id": "source-roof",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        30,
+        30,
+        0.3
+      ],
+      "location": [
+        -35,
+        -22,
+        12.15
+      ],
+      "material": "gravel"
+    },
+    {
+      "id": "haze-layer",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        100,
+        70,
+        0.5
+      ],
+      "location": [
+        0,
+        0,
+        8
+      ],
+      "material": "haze",
+      "collide": false
+    }
+  ],
+  "light_colors": {
+    "rust-dawn": [
+      0.8,
+      0.5,
+      0.25
+    ]
+  },
+  "player_start": {
+    "location": [
+      -26,
+      -30,
+      12.3
+    ],
+    "facing_deg": 320
+  },
+  "interactions": [
+    {
+      "prop": "rig",
+      "verb": "Read the plate"
+    },
+    {
+      "prop": "drone",
+      "verb": "Dart the drone"
+    },
+    {
+      "prop": "stack-1",
+      "verb": "Go down",
+      "leads_to": "s3_fortress_rite"
+    }
+  ]
+}

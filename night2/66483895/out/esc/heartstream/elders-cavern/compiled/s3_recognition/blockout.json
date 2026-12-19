@@ -1,0 +1,549 @@
+{
+  "game": "heartstream",
+  "location": "elders-cavern",
+  "scene": "s3_recognition",
+  "materials": {
+    "ivory": {
+      "color": [
+        0.91,
+        0.863,
+        0.769
+      ],
+      "roughness": 0.85
+    },
+    "marrow-deep": {
+      "color": [
+        0.118,
+        0.208,
+        0.341
+      ],
+      "roughness": 0.6,
+      "emission": 0.15
+    },
+    "marrow-tissue": {
+      "color": [
+        0.184,
+        0.365,
+        0.549
+      ],
+      "roughness": 0.5,
+      "emission": 0.3
+    },
+    "red-glow": {
+      "color": [
+        0.878,
+        0.376,
+        0.227
+      ],
+      "roughness": 0.4,
+      "emission": 1.5
+    },
+    "tissue-pink": {
+      "color": [
+        0.85,
+        0.42,
+        0.42
+      ],
+      "roughness": 0.45
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        30,
+        30,
+        0.1
+      ],
+      "location": [
+        0,
+        0,
+        -0.05
+      ],
+      "material": "ivory"
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        30,
+        30,
+        0.4
+      ],
+      "location": [
+        0,
+        0,
+        18.2
+      ],
+      "material": "marrow-deep"
+    },
+    {
+      "id": "wall-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.6,
+        30,
+        18
+      ],
+      "location": [
+        -15.3,
+        0,
+        9.0
+      ],
+      "material": "marrow-tissue"
+    },
+    {
+      "id": "wall-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.6,
+        30,
+        18
+      ],
+      "location": [
+        15.3,
+        0,
+        9.0
+      ],
+      "material": "marrow-tissue"
+    },
+    {
+      "id": "wall-north-left",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        13.5,
+        0.6,
+        18
+      ],
+      "location": [
+        -8.25,
+        15.3,
+        9.0
+      ],
+      "material": "marrow-tissue"
+    },
+    {
+      "id": "wall-north-right",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        13.5,
+        0.6,
+        18
+      ],
+      "location": [
+        8.25,
+        15.3,
+        9.0
+      ],
+      "material": "marrow-tissue"
+    },
+    {
+      "id": "wall-north-above",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        3,
+        0.6,
+        14.7
+      ],
+      "location": [
+        0,
+        15.3,
+        10.65
+      ],
+      "material": "marrow-tissue"
+    },
+    {
+      "id": "wall-north-lip",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        3,
+        0.6,
+        0.3
+      ],
+      "location": [
+        0,
+        15.3,
+        0.15
+      ],
+      "material": "marrow-tissue"
+    },
+    {
+      "id": "shaft-mouth",
+      "shape": "cylinder",
+      "role": "opening",
+      "size_m": [
+        3,
+        3,
+        0.4
+      ],
+      "location": [
+        0,
+        15.1,
+        1.8
+      ],
+      "material": "red-glow",
+      "rotation_deg": [
+        90,
+        0,
+        0
+      ],
+      "collide": false
+    },
+    {
+      "id": "shaft-lining",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        3.6,
+        3.6,
+        2
+      ],
+      "location": [
+        0,
+        16.6,
+        1.8
+      ],
+      "material": "tissue-pink",
+      "rotation_deg": [
+        90,
+        0,
+        0
+      ],
+      "collide": false
+    },
+    {
+      "id": "wall-south-left",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        13,
+        0.6,
+        18
+      ],
+      "location": [
+        -8.5,
+        -15.3,
+        9.0
+      ],
+      "material": "marrow-tissue"
+    },
+    {
+      "id": "wall-south-right",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        13,
+        0.6,
+        18
+      ],
+      "location": [
+        8.5,
+        -15.3,
+        9.0
+      ],
+      "material": "marrow-tissue"
+    },
+    {
+      "id": "wall-south-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        4,
+        0.6,
+        14
+      ],
+      "location": [
+        0,
+        -15.3,
+        11
+      ],
+      "material": "marrow-tissue"
+    },
+    {
+      "id": "rib-1-beam",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        30,
+        1,
+        1.5
+      ],
+      "location": [
+        0,
+        -12,
+        16.8
+      ],
+      "material": "marrow-tissue"
+    },
+    {
+      "id": "rib-1-west",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        1,
+        1,
+        16
+      ],
+      "location": [
+        -14.5,
+        -12,
+        8
+      ],
+      "material": "marrow-tissue"
+    },
+    {
+      "id": "rib-1-east",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        1,
+        1,
+        16
+      ],
+      "location": [
+        14.5,
+        -12,
+        8
+      ],
+      "material": "marrow-tissue"
+    },
+    {
+      "id": "rib-2-beam",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        30,
+        1,
+        1.5
+      ],
+      "location": [
+        0,
+        -6,
+        16.8
+      ],
+      "material": "marrow-tissue"
+    },
+    {
+      "id": "rib-2-west",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        1,
+        1,
+        16
+      ],
+      "location": [
+        -14.5,
+        -6,
+        8
+      ],
+      "material": "marrow-tissue"
+    },
+    {
+      "id": "rib-2-east",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        1,
+        1,
+        16
+      ],
+      "location": [
+        14.5,
+        -6,
+        8
+      ],
+      "material": "marrow-tissue"
+    },
+    {
+      "id": "rib-3-beam",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        30,
+        1,
+        1.5
+      ],
+      "location": [
+        0,
+        0,
+        16.8
+      ],
+      "material": "marrow-tissue"
+    },
+    {
+      "id": "rib-3-west",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        1,
+        1,
+        16
+      ],
+      "location": [
+        -14.5,
+        0,
+        8
+      ],
+      "material": "marrow-tissue"
+    },
+    {
+      "id": "rib-3-east",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        1,
+        1,
+        16
+      ],
+      "location": [
+        14.5,
+        0,
+        8
+      ],
+      "material": "marrow-tissue"
+    },
+    {
+      "id": "rib-4-beam",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        30,
+        1,
+        1.5
+      ],
+      "location": [
+        0,
+        6,
+        16.8
+      ],
+      "material": "marrow-tissue"
+    },
+    {
+      "id": "rib-4-west",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        1,
+        1,
+        16
+      ],
+      "location": [
+        -14.5,
+        6,
+        8
+      ],
+      "material": "marrow-tissue"
+    },
+    {
+      "id": "rib-4-east",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        1,
+        1,
+        16
+      ],
+      "location": [
+        14.5,
+        6,
+        8
+      ],
+      "material": "marrow-tissue"
+    },
+    {
+      "id": "rib-5-beam",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        30,
+        1,
+        1.5
+      ],
+      "location": [
+        0,
+        12,
+        16.8
+      ],
+      "material": "marrow-tissue"
+    },
+    {
+      "id": "rib-5-west",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        1,
+        1,
+        16
+      ],
+      "location": [
+        -14.5,
+        12,
+        8
+      ],
+      "material": "marrow-tissue"
+    },
+    {
+      "id": "rib-5-east",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        1,
+        1,
+        16
+      ],
+      "location": [
+        14.5,
+        12,
+        8
+      ],
+      "material": "marrow-tissue"
+    }
+  ],
+  "light_colors": {
+    "vault-glow": [
+      0.5,
+      0.7,
+      0.88
+    ],
+    "shaft-red": [
+      1.0,
+      0.35,
+      0.25
+    ],
+    "lamps": [
+      1.0,
+      0.66,
+      0.3
+    ]
+  },
+  "player_start": {
+    "location": [
+      0,
+      -8,
+      0
+    ],
+    "facing_deg": 0
+  },
+  "interactions": [
+    {
+      "prop": "lamp-mouth-left",
+      "verb": "Climb",
+      "leads_to": "s3_shaft"
+    },
+    {
+      "prop": "elders-bench",
+      "verb": "Sit",
+      "leads_to": "s3_marrow_after"
+    }
+  ]
+}

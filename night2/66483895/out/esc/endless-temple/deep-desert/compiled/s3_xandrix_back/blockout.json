@@ -1,0 +1,205 @@
+{
+  "game": "endless-temple",
+  "location": "deep-desert",
+  "scene": "s3_xandrix_back",
+  "materials": {
+    "bleached-sand": {
+      "color": [
+        0.93,
+        0.85,
+        0.66
+      ],
+      "roughness": 0.95
+    },
+    "wave-shadow": {
+      "color": [
+        0.8,
+        0.65,
+        0.45
+      ],
+      "roughness": 0.95
+    },
+    "packed-track": {
+      "color": [
+        0.96,
+        0.9,
+        0.75
+      ],
+      "roughness": 0.7
+    },
+    "haze": {
+      "color": [
+        0.98,
+        0.96,
+        0.88
+      ],
+      "roughness": 1.0,
+      "emission": 0.6
+    }
+  },
+  "pieces": [
+    {
+      "id": "sand-floor",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        600.0,
+        600.0,
+        1.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        -0.5
+      ],
+      "material": "bleached-sand"
+    },
+    {
+      "id": "wave-south",
+      "shape": "sphere",
+      "role": "terrain",
+      "size_m": [
+        200.0,
+        25.0,
+        6.0
+      ],
+      "location": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "material": "wave-shadow"
+    },
+    {
+      "id": "wave-west",
+      "shape": "sphere",
+      "role": "terrain",
+      "size_m": [
+        180.0,
+        30.0,
+        8.0
+      ],
+      "location": [
+        -80.0,
+        -60.0,
+        0.0
+      ],
+      "material": "bleached-sand"
+    },
+    {
+      "id": "wave-east",
+      "shape": "sphere",
+      "role": "terrain",
+      "size_m": [
+        220.0,
+        30.0,
+        7.0
+      ],
+      "location": [
+        100.0,
+        40.0,
+        0.0
+      ],
+      "material": "wave-shadow"
+    },
+    {
+      "id": "crest",
+      "shape": "sphere",
+      "role": "terrain",
+      "size_m": [
+        160.0,
+        40.0,
+        22.0
+      ],
+      "location": [
+        0.0,
+        170.0,
+        0.0
+      ],
+      "material": "bleached-sand"
+    },
+    {
+      "id": "crest-shoulder",
+      "shape": "sphere",
+      "role": "terrain",
+      "size_m": [
+        120.0,
+        30.0,
+        14.0
+      ],
+      "location": [
+        -140.0,
+        190.0,
+        0.0
+      ],
+      "material": "bleached-sand"
+    },
+    {
+      "id": "herd-track",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        600.0,
+        8.0,
+        0.05
+      ],
+      "location": [
+        0.0,
+        255.0,
+        0.03
+      ],
+      "material": "packed-track",
+      "collide": false
+    },
+    {
+      "id": "sand-hollow",
+      "shape": "cylinder",
+      "role": "trim",
+      "size_m": [
+        40.0,
+        18.0,
+        0.05
+      ],
+      "location": [
+        60.0,
+        -100.0,
+        0.02
+      ],
+      "material": "wave-shadow",
+      "collide": false
+    },
+    {
+      "id": "white-horizon",
+      "shape": "plane",
+      "role": "sky",
+      "size_m": [
+        2000.0,
+        0.0,
+        120.0
+      ],
+      "location": [
+        0.0,
+        700.0,
+        40.0
+      ],
+      "material": "haze",
+      "collide": false
+    }
+  ],
+  "light_colors": {
+    "white-sun": [
+      1.0,
+      1.0,
+      0.97
+    ]
+  },
+  "player_start": {
+    "location": [
+      0.0,
+      255.0,
+      6.0
+    ],
+    "facing_deg": 0.0
+  },
+  "interactions": []
+}

@@ -1,0 +1,416 @@
+{
+  "game": "stuffed-ones",
+  "location": "cabin-kitchen",
+  "scene": "a1_dinner",
+  "materials": {
+    "cedar-plank": {
+      "color": [
+        0.42,
+        0.259,
+        0.149
+      ],
+      "roughness": 0.9
+    },
+    "worn-pine": {
+      "color": [
+        0.722,
+        0.58,
+        0.416
+      ],
+      "roughness": 0.85
+    },
+    "cabinet-cream": {
+      "color": [
+        0.902,
+        0.863,
+        0.761
+      ],
+      "roughness": 0.7
+    },
+    "plaster": {
+      "color": [
+        0.788,
+        0.725,
+        0.604
+      ],
+      "roughness": 0.95
+    },
+    "window-glass": {
+      "color": [
+        0.85,
+        0.87,
+        0.88
+      ],
+      "roughness": 0.1,
+      "emission": 0.5
+    },
+    "bulb": {
+      "color": [
+        1.0,
+        0.85,
+        0.6
+      ],
+      "roughness": 0.3,
+      "emission": 4.0
+    },
+    "shade": {
+      "color": [
+        0.929,
+        0.91,
+        0.847
+      ],
+      "roughness": 0.8,
+      "emission": 0.8
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        5.0,
+        4.0,
+        0.1
+      ],
+      "location": [
+        0,
+        0,
+        -0.05
+      ],
+      "material": "worn-pine"
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        5.0,
+        4.0,
+        0.1
+      ],
+      "location": [
+        0,
+        0,
+        2.45
+      ],
+      "material": "plaster"
+    },
+    {
+      "id": "wall-north-0",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1.8,
+        0.15,
+        2.4
+      ],
+      "location": [
+        -1.6,
+        2.075,
+        1.2
+      ],
+      "material": "cedar-plank"
+    },
+    {
+      "id": "wall-north-1-sill",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.8,
+        0.15,
+        1.05
+      ],
+      "location": [
+        -0.3,
+        2.075,
+        0.525
+      ],
+      "material": "cedar-plank"
+    },
+    {
+      "id": "wall-north-2-head",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.8,
+        0.15,
+        0.55
+      ],
+      "location": [
+        -0.3,
+        2.075,
+        2.125
+      ],
+      "material": "cedar-plank"
+    },
+    {
+      "id": "wall-north-3-glass",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        0.8,
+        0.03,
+        0.8
+      ],
+      "location": [
+        -0.3,
+        2.075,
+        1.45
+      ],
+      "material": "window-glass",
+      "collide": false
+    },
+    {
+      "id": "wall-north-4",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        2.4,
+        0.15,
+        2.4
+      ],
+      "location": [
+        1.3,
+        2.075,
+        1.2
+      ],
+      "material": "cedar-plank"
+    },
+    {
+      "id": "wall-east-0",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        0.5,
+        2.4
+      ],
+      "location": [
+        2.575,
+        -1.75,
+        1.2
+      ],
+      "material": "cedar-plank"
+    },
+    {
+      "id": "wall-east-1-head",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        1.0,
+        0.3
+      ],
+      "location": [
+        2.575,
+        -1.0,
+        2.25
+      ],
+      "material": "cedar-plank"
+    },
+    {
+      "id": "wall-east-2",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        2.5,
+        2.4
+      ],
+      "location": [
+        2.575,
+        0.75,
+        1.2
+      ],
+      "material": "cedar-plank"
+    },
+    {
+      "id": "wall-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        4.0,
+        2.4
+      ],
+      "location": [
+        -2.575,
+        0,
+        1.2
+      ],
+      "material": "cedar-plank"
+    },
+    {
+      "id": "wall-south",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        5.0,
+        0.15,
+        2.4
+      ],
+      "location": [
+        0,
+        -2.075,
+        1.2
+      ],
+      "material": "cedar-plank"
+    },
+    {
+      "id": "counter",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        2.9,
+        0.6,
+        0.9
+      ],
+      "location": [
+        -0.45,
+        1.7,
+        0.45
+      ],
+      "material": "cabinet-cream"
+    },
+    {
+      "id": "fridge",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.7,
+        0.7,
+        1.5
+      ],
+      "location": [
+        -2.15,
+        1.6,
+        0.75
+      ],
+      "material": "cabinet-cream"
+    },
+    {
+      "id": "wall-shelf-left",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.9,
+        0.2,
+        0.04
+      ],
+      "location": [
+        -1.4,
+        1.9,
+        1.6
+      ],
+      "material": "cabinet-cream"
+    },
+    {
+      "id": "wall-shelf-right",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.9,
+        0.2,
+        0.04
+      ],
+      "location": [
+        0.8,
+        1.9,
+        1.6
+      ],
+      "material": "cabinet-cream"
+    },
+    {
+      "id": "bare-bulb",
+      "shape": "sphere",
+      "role": "trim",
+      "size_m": [
+        0.08,
+        0.08,
+        0.1
+      ],
+      "location": [
+        -1.6,
+        1.92,
+        1.9
+      ],
+      "material": "bulb",
+      "collide": false
+    },
+    {
+      "id": "pendant-shade",
+      "shape": "cone",
+      "role": "trim",
+      "size_m": [
+        0.5,
+        0.5,
+        0.25
+      ],
+      "location": [
+        1.2,
+        -0.4,
+        1.55
+      ],
+      "material": "shade",
+      "collide": false
+    },
+    {
+      "id": "pendant-cord",
+      "shape": "cylinder",
+      "role": "trim",
+      "size_m": [
+        0.01,
+        0.01,
+        0.75
+      ],
+      "location": [
+        1.2,
+        -0.4,
+        2.02
+      ],
+      "material": "plaster",
+      "collide": false
+    }
+  ],
+  "light_colors": {
+    "pendant": [
+      1.0,
+      0.72,
+      0.45
+    ],
+    "bulb": [
+      1.0,
+      0.72,
+      0.45
+    ],
+    "fire-spill": [
+      1.0,
+      0.55,
+      0.25
+    ]
+  },
+  "player_start": {
+    "location": [
+      1.6,
+      -1.05,
+      0
+    ],
+    "facing_deg": 0
+  },
+  "interactions": [
+    {
+      "prop": "bowl-5",
+      "verb": "Eat the chili"
+    },
+    {
+      "prop": "table",
+      "verb": "Watch the counting game"
+    },
+    {
+      "prop": "chair-apart",
+      "verb": "Sit apart and mend the strap",
+      "leads_to": "a1_stitch_strap"
+    }
+  ]
+}

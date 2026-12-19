@@ -1,0 +1,115 @@
+{
+ "scene": "endless-temple/xandri-hut",
+ "props": [
+  {
+   "id": "cord_hut",
+   "type": "cloth",
+   "what": "His father's leaf-cord on the bedroll.",
+   "root": "RF_xandri_hut_Lore_cord_hut",
+   "at": [
+    -0.24,
+    0.3,
+    0.37
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_xandri_hut_Solid_bedroll",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 0.0,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  },
+  {
+   "id": "knife_hut",
+   "type": "pencil",
+   "what": "A small knife laid out.",
+   "root": "RF_xandri_hut_Lore_knife_hut",
+   "at": [
+    -0.96,
+    0.3,
+    0.12
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_xandri_hut_Solid_bedroll",
+   "gap_mm": 0.4,
+   "spread_mm": 0.0,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 2
+  },
+  {
+   "id": "splash",
+   "type": "stain",
+   "what": "Water splashed from the wash bowl.",
+   "root": "RF_xandri_hut_Lore_splash",
+   "at": [
+    -0.027,
+    0.658,
+    1.0
+   ],
+   "scenes": null,
+   "tries": 18,
+   "support": "RF_xandri_hut_Solid_bedroll",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 0.0,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 2
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "mirror",
+   "kind": [
+    "reflection",
+    "insert"
+   ],
+   "esc_scene": null,
+   "focus": "['prop:mirror']"
+  },
+  {
+   "id": "pack",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "['prop:pack', 'lore:cord_hut']"
+  },
+  {
+   "id": "bowl",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "['piece:wash-bowl', 'piece:pitcher']"
+  },
+  {
+   "id": "roof",
+   "kind": "silhouette",
+   "esc_scene": null,
+   "focus": "['piece:pole-2']"
+  },
+  {
+   "id": "bedroll",
+   "kind": "high",
+   "esc_scene": null,
+   "focus": "['piece:bedroll']"
+  }
+ ],
+ "problems": [],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_high",
+  "RF_Cam_Story_06_high",
+  "RF_Cam_Story_07_low",
+  "RF_Cam_Story_08_dutch"
+ ]
+}

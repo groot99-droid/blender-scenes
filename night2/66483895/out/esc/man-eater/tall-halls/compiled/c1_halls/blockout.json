@@ -1,0 +1,526 @@
+{
+  "game": "man-eater",
+  "location": "tall-halls",
+  "scene": "c1_halls",
+  "materials": {
+    "concrete": {
+      "color": [
+        0.45,
+        0.45,
+        0.44
+      ],
+      "roughness": 0.95
+    },
+    "frosted-glass": {
+      "color": [
+        0.86,
+        0.88,
+        0.86
+      ],
+      "roughness": 0.3,
+      "emission": 0.8
+    },
+    "ink": {
+      "color": [
+        0.106,
+        0.114,
+        0.122
+      ],
+      "roughness": 0.9
+    },
+    "wall-cream": {
+      "color": [
+        0.851,
+        0.824,
+        0.749
+      ],
+      "roughness": 0.9
+    },
+    "wall-green": {
+      "color": [
+        0.369,
+        0.451,
+        0.388
+      ],
+      "roughness": 0.9
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        1.22,
+        118.78,
+        0.1
+      ],
+      "location": [
+        0,
+        -0.61,
+        -0.05
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "floor-corner",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        2.39,
+        1.22,
+        0.1
+      ],
+      "location": [
+        1.805,
+        58.17,
+        -0.05
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        1.22,
+        118.78,
+        0.1
+      ],
+      "location": [
+        0,
+        -0.61,
+        4.62
+      ],
+      "material": "wall-cream"
+    },
+    {
+      "id": "ceiling-corner",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        2.39,
+        1.22,
+        0.1
+      ],
+      "location": [
+        1.805,
+        58.17,
+        4.62
+      ],
+      "material": "wall-cream"
+    },
+    {
+      "id": "wall-west-lower",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        118.78,
+        2.0
+      ],
+      "location": [
+        -0.685,
+        -0.61,
+        1.0
+      ],
+      "material": "wall-green"
+    },
+    {
+      "id": "wall-west-upper",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        118.78,
+        2.57
+      ],
+      "location": [
+        -0.685,
+        -0.61,
+        3.285
+      ],
+      "material": "wall-cream"
+    },
+    {
+      "id": "wall-east-lower",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        117.56,
+        2.0
+      ],
+      "location": [
+        0.685,
+        -1.22,
+        1.0
+      ],
+      "material": "wall-green"
+    },
+    {
+      "id": "wall-east-upper",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        117.56,
+        2.57
+      ],
+      "location": [
+        0.685,
+        -1.22,
+        3.285
+      ],
+      "material": "wall-cream"
+    },
+    {
+      "id": "wall-north-lower",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        3.91,
+        0.15,
+        2.0
+      ],
+      "location": [
+        1.195,
+        58.855,
+        1.0
+      ],
+      "material": "wall-green"
+    },
+    {
+      "id": "wall-north-upper",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        3.91,
+        0.15,
+        2.57
+      ],
+      "location": [
+        1.195,
+        58.855,
+        3.285
+      ],
+      "material": "wall-cream"
+    },
+    {
+      "id": "wall-leg-south-lower",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        2.39,
+        0.15,
+        2.0
+      ],
+      "location": [
+        1.805,
+        57.485,
+        1.0
+      ],
+      "material": "wall-green"
+    },
+    {
+      "id": "wall-leg-south-upper",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        2.39,
+        0.15,
+        2.57
+      ],
+      "location": [
+        1.805,
+        57.485,
+        3.285
+      ],
+      "material": "wall-cream"
+    },
+    {
+      "id": "wall-yard-end-lower",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1.52,
+        0.15,
+        2.0
+      ],
+      "location": [
+        0.0,
+        -60.075,
+        1.0
+      ],
+      "material": "wall-green"
+    },
+    {
+      "id": "wall-yard-end-upper",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1.52,
+        0.15,
+        2.57
+      ],
+      "location": [
+        0.0,
+        -60.075,
+        3.285
+      ],
+      "material": "wall-cream"
+    },
+    {
+      "id": "stair-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        1.22,
+        0.37
+      ],
+      "location": [
+        3.075,
+        58.17,
+        4.385
+      ],
+      "material": "wall-cream"
+    },
+    {
+      "id": "window-1",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        0.05,
+        0.9,
+        0.6
+      ],
+      "location": [
+        0.61,
+        -45,
+        3.5
+      ],
+      "material": "frosted-glass",
+      "collide": false
+    },
+    {
+      "id": "window-2",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        0.05,
+        0.9,
+        0.6
+      ],
+      "location": [
+        0.61,
+        -20,
+        3.5
+      ],
+      "material": "frosted-glass",
+      "collide": false
+    },
+    {
+      "id": "window-3",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        0.05,
+        0.9,
+        0.6
+      ],
+      "location": [
+        0.61,
+        5,
+        3.5
+      ],
+      "material": "frosted-glass",
+      "collide": false
+    },
+    {
+      "id": "window-4",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        0.05,
+        0.9,
+        0.6
+      ],
+      "location": [
+        0.61,
+        30,
+        3.5
+      ],
+      "material": "frosted-glass",
+      "collide": false
+    },
+    {
+      "id": "window-5",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        0.05,
+        0.9,
+        0.6
+      ],
+      "location": [
+        0.61,
+        50,
+        3.5
+      ],
+      "material": "frosted-glass",
+      "collide": false
+    },
+    {
+      "id": "window-corner",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        0.9,
+        0.05,
+        0.7
+      ],
+      "location": [
+        1.3,
+        58.78,
+        3.5
+      ],
+      "material": "frosted-glass",
+      "collide": false
+    },
+    {
+      "id": "rail-west",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.05,
+        118.78,
+        0.05
+      ],
+      "location": [
+        -0.58,
+        -0.61,
+        2.0
+      ],
+      "material": "wall-cream"
+    },
+    {
+      "id": "rail-east",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.05,
+        117.56,
+        0.05
+      ],
+      "location": [
+        0.58,
+        -1.22,
+        2.0
+      ],
+      "material": "wall-cream"
+    },
+    {
+      "id": "claw-marks-bunk",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.01,
+        3.0,
+        1.0
+      ],
+      "location": [
+        0.6,
+        30,
+        3.6
+      ],
+      "material": "ink",
+      "collide": false
+    },
+    {
+      "id": "claw-marks-west",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.01,
+        2.5,
+        1.2
+      ],
+      "location": [
+        -0.6,
+        12,
+        3.5
+      ],
+      "material": "ink",
+      "collide": false
+    },
+    {
+      "id": "claw-marks-corner",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.01,
+        1.2,
+        3.2
+      ],
+      "location": [
+        -0.6,
+        57.6,
+        2.9
+      ],
+      "material": "ink",
+      "collide": false
+    }
+  ],
+  "light_colors": {
+    "strip-1": [
+      0.92,
+      1.0,
+      0.9
+    ],
+    "strip-2": [
+      0.92,
+      1.0,
+      0.9
+    ],
+    "strip-3": [
+      0.92,
+      1.0,
+      0.9
+    ],
+    "strip-4": [
+      0.92,
+      1.0,
+      0.9
+    ],
+    "strip-5": [
+      0.92,
+      1.0,
+      0.9
+    ],
+    "strip-6": [
+      0.92,
+      1.0,
+      0.9
+    ]
+  },
+  "player_start": {
+    "location": [
+      0,
+      -58,
+      0.0
+    ],
+    "facing_deg": 0
+  },
+  "interactions": [
+    {
+      "prop": "door-1",
+      "verb": "Look at the two handles"
+    },
+    {
+      "prop": "door-bunk",
+      "verb": "Go in",
+      "leads_to": "c1_bunk"
+    }
+  ]
+}

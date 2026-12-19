@@ -1,0 +1,86 @@
+{
+  "assets": [
+    {
+      "name": "truck",
+      "glb": "models/army-truck.glb",
+      "target_height_m": 3.0,
+      "location": [
+        1.2,
+        -0.5,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        180
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "yard-lamp",
+      "type": "POINT",
+      "location": [
+        3.2,
+        4.2,
+        2.75
+      ],
+      "energy": 180,
+      "size": 0.2
+    },
+    {
+      "name": "snow-fill",
+      "type": "AREA",
+      "location": [
+        -2.4,
+        0.5,
+        2.8
+      ],
+      "energy": 40,
+      "size": 3,
+      "look_at": [
+        0.9,
+        2.1,
+        1.3
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      -0.55,
+      1.9,
+      1.98
+    ],
+    "look_at": [
+      1.7,
+      2.62,
+      1.5
+    ],
+    "lens_mm": 24
+  },
+  "world": {
+    "color": [
+      0.12,
+      0.14,
+      0.2
+    ],
+    "strength": 0.12
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "n3_glovebox.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "n3_glovebox.blend",
+    "glb": "n3_glovebox.glb",
+    "include_floor": false
+  }
+}

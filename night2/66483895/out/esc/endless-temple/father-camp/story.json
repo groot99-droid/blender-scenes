@@ -1,0 +1,103 @@
+{
+ "scene": "endless-temple/father-camp",
+ "props": [
+  {
+   "id": "leaf_shoes",
+   "type": "cloth",
+   "what": "Old leaves tied as shoes, worn through.",
+   "root": "RF_father_camp_Lore_leaf_shoes",
+   "at": [
+    -3.0,
+    -0.8,
+    1.2
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_father_camp_Ground",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 14.8,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 5
+  },
+  {
+   "id": "cup_camp",
+   "type": "cup",
+   "what": "The cup set down at the third mark.",
+   "root": "RF_father_camp_Lore_cup_camp",
+   "at": [
+    1.2,
+    -0.6,
+    0.001
+   ],
+   "scenes": [
+    "s3_camp_mark_c6"
+   ],
+   "tries": 1,
+   "support": "RF_father_camp_Ground",
+   "gap_mm": 0.4,
+   "spread_mm": 4.02,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 7
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "pole",
+   "kind": [
+    "low",
+    "silhouette"
+   ],
+   "esc_scene": "s3_father_camp",
+   "focus": "['prop:marker-pole']"
+  },
+  {
+   "id": "journal",
+   "kind": "insert",
+   "esc_scene": "s3_father_camp",
+   "focus": "['prop:journal', 'lore:journal_page']"
+  },
+  {
+   "id": "ring",
+   "kind": "high",
+   "esc_scene": "s3_ring_of_stones",
+   "focus": "['piece:ring-stone-1', 'piece:ring-stone-6']"
+  },
+  {
+   "id": "fire",
+   "kind": "insert",
+   "esc_scene": "s3_ring_of_stones",
+   "focus": "['prop:camp-fire', 'lore:ash']"
+  },
+  {
+   "id": "cairns",
+   "kind": "ots",
+   "esc_scene": "s3_herd_final",
+   "focus": "['prop:cairn-camp', 'prop:cairn-home']"
+  },
+  {
+   "id": "shoes",
+   "kind": "insert",
+   "esc_scene": "s3_father_camp",
+   "focus": "lore:leaf_shoes"
+  }
+ ],
+ "problems": [
+  "lore prop journal_page left out: ok; sits 24.6 mm in RF_father_camp_Solid_flat-stone; sits 5.6 mm in RF_father_camp_Solid_flat-stone; sloped top not planar: 100.0 mm; sloped top not planar: 100.5 mm; sloped top not planar: 56.7 mm; sloped top not planar: 58.5 mm; sloped top not planar: 59.1 mm; sloped top not planar: 59.3 mm; slope",
+  "lore prop ash left out: the surface under it is too steep"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_low",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_silhouette",
+  "RF_Cam_Story_06_low"
+ ]
+}

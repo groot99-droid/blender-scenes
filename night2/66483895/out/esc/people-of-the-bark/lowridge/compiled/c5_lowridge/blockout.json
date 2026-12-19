@@ -1,0 +1,207 @@
+{
+  "game": "people-of-the-bark",
+  "location": "lowridge",
+  "scene": "c5_lowridge",
+  "materials": {
+    "bark-umber": {
+      "color": [
+        0.353,
+        0.243,
+        0.169
+      ],
+      "roughness": 0.95
+    },
+    "bark-damp": {
+      "color": [
+        0.2,
+        0.15,
+        0.11
+      ],
+      "roughness": 0.8
+    },
+    "crack-dark": {
+      "color": [
+        0.06,
+        0.04,
+        0.03
+      ],
+      "roughness": 1.0
+    },
+    "lichen-sage": {
+      "color": [
+        0.56,
+        0.64,
+        0.48
+      ],
+      "roughness": 0.9
+    },
+    "paper-wall": {
+      "color": [
+        0.85,
+        0.8,
+        0.69
+      ],
+      "roughness": 0.7
+    },
+    "frost": {
+      "color": [
+        0.85,
+        0.92,
+        0.97
+      ],
+      "roughness": 0.3
+    }
+  },
+  "pieces": [
+    {
+      "id": "bark-slab",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        0.1,
+        0.02,
+        0.08
+      ],
+      "location": [
+        0,
+        0.02,
+        0.04
+      ],
+      "material": "bark-damp"
+    },
+    {
+      "id": "street-ledge",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        0.09,
+        0.008,
+        0.002
+      ],
+      "location": [
+        0,
+        0.006,
+        0.018
+      ],
+      "material": "bark-umber"
+    },
+    {
+      "id": "upper-ledge",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.05,
+        0.006,
+        0.002
+      ],
+      "location": [
+        -0.02,
+        0.007,
+        0.04
+      ],
+      "material": "bark-umber"
+    },
+    {
+      "id": "long-crack",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        0.006,
+        0.004,
+        0.06
+      ],
+      "location": [
+        0.012,
+        0.009,
+        0.05
+      ],
+      "material": "crack-dark",
+      "collide": false
+    },
+    {
+      "id": "crack-road",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.008,
+        0.006,
+        0.001
+      ],
+      "location": [
+        0.012,
+        0.007,
+        0.03
+      ],
+      "rotation_deg": [
+        0,
+        12,
+        0
+      ],
+      "material": "bark-umber"
+    },
+    {
+      "id": "sorrels-wall",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.012,
+        0.0006,
+        0.012
+      ],
+      "location": [
+        0.036,
+        0.0097,
+        0.026
+      ],
+      "material": "paper-wall"
+    },
+    {
+      "id": "lichen-patch",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.014,
+        0.0005,
+        0.02
+      ],
+      "location": [
+        -0.04,
+        0.0098,
+        0.05
+      ],
+      "material": "lichen-sage",
+      "collide": false
+    }
+  ],
+  "light_colors": {
+    "winter-dusk": [
+      0.7,
+      0.8,
+      1.0
+    ],
+    "pells-light": [
+      1.0,
+      0.55,
+      0.2
+    ]
+  },
+  "player_start": {
+    "location": [
+      0.012,
+      0.006,
+      0.05
+    ],
+    "facing_deg": 180
+  },
+  "interactions": [
+    {
+      "prop": "pells-lantern",
+      "verb": "Take the lantern down the crack",
+      "leads_to": "c5_run"
+    },
+    {
+      "prop": "low-lantern-2",
+      "verb": "Hold a light over the street that settled"
+    }
+  ]
+}

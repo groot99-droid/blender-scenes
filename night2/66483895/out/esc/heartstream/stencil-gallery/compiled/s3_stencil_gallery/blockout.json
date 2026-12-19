@@ -1,0 +1,320 @@
+{
+  "game": "heartstream",
+  "location": "stencil-gallery",
+  "scene": "s3_stencil_gallery",
+  "materials": {
+    "ivory-chalk": {
+      "color": [
+        0.93,
+        0.9,
+        0.84
+      ],
+      "roughness": 0.95
+    },
+    "stencil-wall": {
+      "color": [
+        0.85,
+        0.76,
+        0.64
+      ],
+      "roughness": 0.9
+    },
+    "ochre-red": {
+      "color": [
+        0.702,
+        0.125,
+        0.18
+      ],
+      "roughness": 0.8
+    },
+    "tissue-pink": {
+      "color": [
+        0.85,
+        0.42,
+        0.42
+      ],
+      "roughness": 0.45
+    },
+    "shaft-dark": {
+      "color": [
+        0.03,
+        0.04,
+        0.07
+      ],
+      "roughness": 0.9
+    },
+    "red-glow": {
+      "color": [
+        0.878,
+        0.376,
+        0.227
+      ],
+      "roughness": 0.4,
+      "emission": 1.5
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        24,
+        10,
+        0.2
+      ],
+      "location": [
+        0,
+        0,
+        -0.1
+      ],
+      "material": "ivory-chalk"
+    },
+    {
+      "id": "shaft-mouth",
+      "shape": "cylinder",
+      "role": "opening",
+      "size_m": [
+        3,
+        3,
+        0.1
+      ],
+      "location": [
+        -9.5,
+        -1,
+        0.02
+      ],
+      "material": "shaft-dark",
+      "collide": false
+    },
+    {
+      "id": "wall-stencils",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        24,
+        0.6,
+        7
+      ],
+      "location": [
+        0,
+        5.3,
+        3.5
+      ],
+      "material": "stencil-wall"
+    },
+    {
+      "id": "wall-south",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        24,
+        0.6,
+        7
+      ],
+      "location": [
+        0,
+        -5.3,
+        3.5
+      ],
+      "material": "tissue-pink"
+    },
+    {
+      "id": "wall-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.6,
+        10,
+        7
+      ],
+      "location": [
+        -12.3,
+        0,
+        3.5
+      ],
+      "material": "tissue-pink"
+    },
+    {
+      "id": "wall-east-left",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.6,
+        3.2,
+        7
+      ],
+      "location": [
+        12.3,
+        3.4,
+        3.5
+      ],
+      "material": "tissue-pink"
+    },
+    {
+      "id": "wall-east-right",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.6,
+        3.2,
+        7
+      ],
+      "location": [
+        12.3,
+        -3.4,
+        3.5
+      ],
+      "material": "tissue-pink"
+    },
+    {
+      "id": "wall-east-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.6,
+        3.6,
+        3
+      ],
+      "location": [
+        12.3,
+        0,
+        5.5
+      ],
+      "material": "tissue-pink"
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        24,
+        10,
+        0.4
+      ],
+      "location": [
+        0,
+        0,
+        7.2
+      ],
+      "material": "tissue-pink"
+    },
+    {
+      "id": "light-east",
+      "shape": "box",
+      "role": "sky",
+      "size_m": [
+        0.2,
+        3.6,
+        4
+      ],
+      "location": [
+        13.2,
+        0,
+        2
+      ],
+      "material": "red-glow",
+      "collide": false
+    },
+    {
+      "id": "row-of-four",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        3.2,
+        0.05,
+        0.5
+      ],
+      "location": [
+        -4,
+        4.98,
+        2.2
+      ],
+      "material": "ochre-red",
+      "collide": false
+    },
+    {
+      "id": "row-of-three",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        2.4,
+        0.05,
+        0.5
+      ],
+      "location": [
+        1.6,
+        4.98,
+        2.2
+      ],
+      "material": "ochre-red",
+      "collide": false
+    },
+    {
+      "id": "row-gap",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.7,
+        0.05,
+        0.5
+      ],
+      "location": [
+        3.25,
+        4.98,
+        2.2
+      ],
+      "material": "stencil-wall",
+      "collide": false
+    },
+    {
+      "id": "row-bare",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        3.2,
+        0.05,
+        0.5
+      ],
+      "location": [
+        0,
+        4.98,
+        1.5
+      ],
+      "material": "ivory-chalk",
+      "collide": false
+    }
+  ],
+  "light_colors": {
+    "from-the-bank": [
+      1.0,
+      0.55,
+      0.3
+    ],
+    "wall-wash": [
+      0.95,
+      0.85,
+      0.7
+    ],
+    "shaft-heat": [
+      1.0,
+      0.35,
+      0.25
+    ]
+  },
+  "player_start": {
+    "location": [
+      -8,
+      -1.5,
+      0
+    ],
+    "facing_deg": 60
+  },
+  "interactions": [
+    {
+      "prop": "pillar-north",
+      "verb": "Stand at the bare row",
+      "leads_to": "s2_stencil_wall"
+    }
+  ]
+}

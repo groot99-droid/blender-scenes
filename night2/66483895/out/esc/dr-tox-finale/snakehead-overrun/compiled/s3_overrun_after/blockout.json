@@ -1,0 +1,430 @@
+{
+  "game": "dr-tox-finale",
+  "location": "snakehead-overrun",
+  "scene": "s3_overrun_after",
+  "materials": {
+    "concrete": {
+      "color": [
+        0.4,
+        0.47,
+        0.47
+      ],
+      "roughness": 0.9
+    },
+    "rock": {
+      "color": [
+        0.3,
+        0.29,
+        0.27
+      ],
+      "roughness": 0.95
+    },
+    "paint": {
+      "color": [
+        0.85,
+        0.83,
+        0.78
+      ],
+      "roughness": 0.8
+    },
+    "tube": {
+      "color": [
+        0.9,
+        0.93,
+        0.92
+      ],
+      "roughness": 0.4,
+      "emission": 1.5
+    },
+    "glass": {
+      "color": [
+        0.7,
+        0.8,
+        0.82
+      ],
+      "roughness": 0.1
+    },
+    "sky": {
+      "color": [
+        0.6,
+        0.64,
+        0.64
+      ],
+      "roughness": 1.0,
+      "emission": 1.0
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        48,
+        36,
+        0.2
+      ],
+      "location": [
+        0,
+        0,
+        -0.1
+      ],
+      "material": "rock"
+    },
+    {
+      "id": "corridor-floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        3,
+        10,
+        0.2
+      ],
+      "location": [
+        0,
+        -20,
+        -0.1
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "corridor-wall-w",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        10,
+        3.2
+      ],
+      "location": [
+        -1.65,
+        -20,
+        1.6
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "corridor-wall-e",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        10,
+        3.2
+      ],
+      "location": [
+        1.65,
+        -20,
+        1.6
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "corridor-tube",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.2,
+        8,
+        0.1
+      ],
+      "location": [
+        0,
+        -20,
+        3.1
+      ],
+      "material": "tube"
+    },
+    {
+      "id": "painted-lines-w",
+      "shape": "plane",
+      "role": "trim",
+      "size_m": [
+        0.01,
+        8,
+        1.2
+      ],
+      "location": [
+        -1.48,
+        -20,
+        1.8
+      ],
+      "material": "paint",
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "painted-lines-e",
+      "shape": "plane",
+      "role": "trim",
+      "size_m": [
+        0.01,
+        8,
+        1.2
+      ],
+      "location": [
+        1.48,
+        -20,
+        1.8
+      ],
+      "material": "paint",
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "cavern-wall-n",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        48,
+        1.0,
+        8
+      ],
+      "location": [
+        0,
+        18.5,
+        4
+      ],
+      "material": "rock"
+    },
+    {
+      "id": "cavern-wall-w",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1.0,
+        36,
+        8
+      ],
+      "location": [
+        -24.5,
+        0,
+        4
+      ],
+      "material": "rock"
+    },
+    {
+      "id": "cavern-wall-e",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1.0,
+        36,
+        8
+      ],
+      "location": [
+        24.5,
+        0,
+        4
+      ],
+      "material": "rock"
+    },
+    {
+      "id": "cavern-wall-s",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        48,
+        1.0,
+        8
+      ],
+      "location": [
+        0,
+        -15.5,
+        4
+      ],
+      "material": "rock"
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        48,
+        36,
+        0.6
+      ],
+      "location": [
+        0,
+        0,
+        8.3
+      ],
+      "material": "rock"
+    },
+    {
+      "id": "breach",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        6,
+        4,
+        0.8
+      ],
+      "location": [
+        0,
+        14,
+        8.2
+      ],
+      "material": "sky"
+    },
+    {
+      "id": "breach-stair",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        3,
+        6,
+        4
+      ],
+      "location": [
+        0,
+        15,
+        2
+      ],
+      "material": "rock",
+      "rotation_deg": [
+        20,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "name-ring",
+      "shape": "cylinder",
+      "role": "trim",
+      "size_m": [
+        10,
+        10,
+        0.05
+      ],
+      "location": [
+        0,
+        17.9,
+        4.2
+      ],
+      "material": "paint",
+      "rotation_deg": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "cell-1",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        3,
+        3,
+        3
+      ],
+      "location": [
+        21,
+        -9,
+        1.5
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "cell-2",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        3,
+        3,
+        3
+      ],
+      "location": [
+        21,
+        -4,
+        1.5
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "cell-3",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        3,
+        3,
+        3
+      ],
+      "location": [
+        21,
+        1,
+        1.5
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "cell-tank",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        3,
+        3,
+        3
+      ],
+      "location": [
+        21,
+        6,
+        1.5
+      ],
+      "material": "glass"
+    },
+    {
+      "id": "bay-wall",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        10,
+        3.5
+      ],
+      "location": [
+        -15,
+        -9,
+        1.75
+      ],
+      "material": "concrete"
+    }
+  ],
+  "light_colors": {
+    "breach-day": [
+      0.78,
+      0.84,
+      0.84
+    ],
+    "lamp": [
+      1.0,
+      0.62,
+      0.22
+    ]
+  },
+  "player_start": {
+    "location": [
+      0,
+      1,
+      0
+    ],
+    "facing_deg": 0
+  },
+  "interactions": [
+    {
+      "prop": "lectern",
+      "verb": "Read the tract"
+    },
+    {
+      "prop": "cot-2",
+      "verb": "Go up after them",
+      "leads_to": "s3_station_attack"
+    }
+  ]
+}

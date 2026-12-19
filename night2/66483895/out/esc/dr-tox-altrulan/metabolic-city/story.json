@@ -1,0 +1,99 @@
+{
+ "scene": "dr-tox-altrulan/metabolic-city",
+ "props": [
+  {
+   "id": "brass_rubbing",
+   "type": "paper",
+   "what": "A rubbing of the brass, for the child.",
+   "root": "RF_metabolic_city_Lore_brass_rubbing",
+   "at": [
+    -10.0,
+    18.0,
+    2.649
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_metabolic_city_Prop_stall-1_market-stall",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 5.6,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  },
+  {
+   "id": "bowl_water",
+   "type": "cup",
+   "what": "Water in the Ghost's bowl.",
+   "root": "RF_metabolic_city_Lore_bowl_water",
+   "at": [
+    -28.0,
+    22.5,
+    0.177
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_metabolic_city_Prop_bowl_water-bowl",
+   "gap_mm": 0.4,
+   "spread_mm": 0.71,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 3
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "gate",
+   "kind": [
+    "establishing",
+    "low"
+   ],
+   "esc_scene": "s3_city_gate",
+   "focus": "['piece:gate', 'prop:node-1']"
+  },
+  {
+   "id": "node",
+   "kind": "insert",
+   "esc_scene": "s3_city_gate",
+   "focus": "['prop:node-2']"
+  },
+  {
+   "id": "market",
+   "kind": "leading",
+   "esc_scene": "s3_city_market",
+   "focus": "['prop:stall-1', 'prop:stall-2', 'prop:lamp-3']"
+  },
+  {
+   "id": "bowl",
+   "kind": "insert",
+   "esc_scene": "s3_city_night",
+   "focus": "['prop:bowl', 'lore:bowl_water']"
+  },
+  {
+   "id": "board",
+   "kind": "high",
+   "esc_scene": "s3_city_night",
+   "focus": "['prop:board', 'prop:mat-1']"
+  }
+ ],
+ "problems": [
+  "lore prop brass_face left out: wall not flat under a corner",
+  "lore prop price_slate left out: conform: the surface under it is too steep; not a wall (normal z -0.90); not a wall (normal z 0.83); ok; wall not flat under a corner",
+  "beat brass: none of lore:brass_face is in the set"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_entrance",
+  "RF_Cam_Story_02_establishing",
+  "RF_Cam_Story_03_low",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_high",
+  "RF_Cam_Story_07_silhouette",
+  "RF_Cam_Story_08_low",
+  "RF_Cam_Story_09_dutch"
+ ]
+}

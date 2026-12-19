@@ -1,0 +1,97 @@
+{
+ "scene": "endless-temple/hollin-streets",
+ "props": [
+  {
+   "id": "office_notice",
+   "type": "note",
+   "what": "A notice on the office door.",
+   "root": "RF_hollin_streets_Lore_office_notice",
+   "at": [
+    44.899,
+    0.0,
+    1.5
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_hollin_streets_Solid_office-door",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  },
+  {
+   "id": "puddle_lane",
+   "type": "stain",
+   "what": "Standing rain in the east lane.",
+   "root": "RF_hollin_streets_Lore_puddle_lane",
+   "at": [
+    20.0,
+    0.0,
+    1.2
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_hollin_streets_Ground",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 6.7,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "street",
+   "kind": [
+    "leading",
+    "establishing"
+   ],
+   "esc_scene": null,
+   "focus": "['piece:houses-north-mid', 'piece:houses-south-mid']"
+  },
+  {
+   "id": "tower",
+   "kind": "low",
+   "esc_scene": null,
+   "focus": "['piece:bell-tower', 'piece:tower-slats']"
+  },
+  {
+   "id": "gutter",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "['piece:gutter-north']"
+  },
+  {
+   "id": "umbrella",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "['prop:umbrella']"
+  },
+  {
+   "id": "door",
+   "kind": "ots",
+   "esc_scene": null,
+   "focus": "['piece:office-door', 'lore:office_notice']"
+  },
+  {
+   "id": "window",
+   "kind": "silhouette",
+   "esc_scene": null,
+   "focus": "['piece:lamp-window-b']"
+  }
+ ],
+ "problems": [],
+ "cameras": [
+  "RF_Cam_Story_01_low",
+  "RF_Cam_Story_02_insert",
+  "RF_Cam_Story_03_dutch",
+  "RF_Cam_Story_04_high",
+  "RF_Cam_Story_05_reveal"
+ ]
+}

@@ -1,0 +1,246 @@
+{
+  "assets": [
+    {
+      "name": "table",
+      "glb": "models/folding-field-table.glb",
+      "target_height_m": 0.75,
+      "location": [
+        -10,
+        -17,
+        8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "journal",
+      "glb": "models/field-journal.glb",
+      "target_height_m": 0.24,
+      "location": [
+        -10.2,
+        -17,
+        8.75
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "glow-meter",
+      "glb": "models/river-glow-meter.glb",
+      "target_height_m": 1.2,
+      "location": [
+        -42,
+        -20,
+        8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "siren",
+      "glb": "models/flood-siren.glb",
+      "target_height_m": 2.2,
+      "location": [
+        -38,
+        -26,
+        8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        270
+      ],
+      "ground": true
+    },
+    {
+      "name": "relay",
+      "glb": "models/relay-beacon.glb",
+      "target_height_m": 1.6,
+      "location": [
+        -36,
+        1,
+        14
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "shelf",
+      "glb": "models/specimen-shelf.glb",
+      "target_height_m": 1.6,
+      "location": [
+        -13.5,
+        -21.3,
+        8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        180
+      ],
+      "ground": true
+    },
+    {
+      "name": "packet",
+      "glb": "models/threat-packet.glb",
+      "target_height_m": 0.32,
+      "location": [
+        -10,
+        -21.1,
+        8
+      ],
+      "rotation_deg": [
+        90,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "crystals-1",
+      "glb": "models/crystal-cluster.glb",
+      "target_height_m": 0.7,
+      "location": [
+        25,
+        -27,
+        8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "crystals-2",
+      "glb": "models/crystal-cluster.glb",
+      "target_height_m": 0.7,
+      "location": [
+        30,
+        6,
+        14
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "crystals-3",
+      "glb": "models/crystal-cluster.glb",
+      "target_height_m": 0.7,
+      "location": [
+        12,
+        25,
+        20
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "bench-lamp",
+      "type": "POINT",
+      "location": [
+        -10.4,
+        -16.8,
+        9.3
+      ],
+      "energy": 40,
+      "size": 0.15
+    },
+    {
+      "name": "river-glow",
+      "type": "AREA",
+      "location": [
+        -52,
+        0,
+        1.5
+      ],
+      "energy": 4000,
+      "size": 6,
+      "look_at": [
+        -52,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "moon",
+      "type": "SUN",
+      "location": [
+        0,
+        30,
+        40
+      ],
+      "energy": 0.15,
+      "size": 1.0,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      -4.5,
+      -16.0,
+      10.65
+    ],
+    "look_at": [
+      -12.0,
+      -16.0,
+      9.4
+    ],
+    "lens_mm": 31
+  },
+  "world": {
+    "color": [
+      0.039,
+      0.078,
+      0.094
+    ],
+    "strength": 0.12
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "b1-terrace-night.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "b1-terrace-night.blend",
+    "glb": "b1-terrace-night.glb",
+    "include_floor": false
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "game": "dr-tox-finale",
+  "location": "the-march",
+  "scene": "s3_station_after",
+  "materials": {
+    "dust": {
+      "color": [
+        0.5,
+        0.48,
+        0.44
+      ],
+      "roughness": 1.0
+    },
+    "road": {
+      "color": [
+        0.36,
+        0.37,
+        0.36
+      ],
+      "roughness": 0.95
+    },
+    "concrete": {
+      "color": [
+        0.44,
+        0.5,
+        0.5
+      ],
+      "roughness": 0.9
+    },
+    "glass": {
+      "color": [
+        0.62,
+        0.72,
+        0.74
+      ],
+      "roughness": 0.08,
+      "metallic": 0.1
+    },
+    "tarp": {
+      "color": [
+        0.42,
+        0.45,
+        0.4
+      ],
+      "roughness": 0.9
+    },
+    "fence": {
+      "color": [
+        0.35,
+        0.36,
+        0.37
+      ],
+      "roughness": 0.6,
+      "metallic": 0.5
+    },
+    "sky": {
+      "color": [
+        0.66,
+        0.68,
+        0.66
+      ],
+      "roughness": 1.0,
+      "emission": 1.0
+    }
+  },
+  "pieces": [
+    {
+      "id": "plain",
+      "shape": "plane",
+      "role": "terrain",
+      "size_m": [
+        240,
+        120,
+        0
+      ],
+      "location": [
+        0,
+        0,
+        0
+      ],
+      "material": "dust"
+    },
+    {
+      "id": "road",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        236,
+        8,
+        0.1
+      ],
+      "location": [
+        0,
+        0,
+        0.05
+      ],
+      "material": "road"
+    },
+    {
+      "id": "plinth",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        8,
+        120,
+        30
+      ],
+      "location": [
+        116,
+        0,
+        15
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "atrium-glass",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        0.6,
+        24,
+        18
+      ],
+      "location": [
+        111.7,
+        0,
+        12
+      ],
+      "material": "glass"
+    },
+    {
+      "id": "gate",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        0.6,
+        8,
+        5
+      ],
+      "location": [
+        111.6,
+        0,
+        2.5
+      ],
+      "material": "fence"
+    },
+    {
+      "id": "fence-n",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.2,
+        50,
+        3
+      ],
+      "location": [
+        104,
+        35,
+        1.5
+      ],
+      "material": "fence"
+    },
+    {
+      "id": "fence-s",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.2,
+        50,
+        3
+      ],
+      "location": [
+        104,
+        -35,
+        1.5
+      ],
+      "material": "fence"
+    },
+    {
+      "id": "tent-1",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        5,
+        4,
+        2.5
+      ],
+      "location": [
+        -20,
+        14,
+        1.25
+      ],
+      "material": "tarp"
+    },
+    {
+      "id": "tent-2",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        5,
+        4,
+        2.5
+      ],
+      "location": [
+        -4,
+        18,
+        1.25
+      ],
+      "material": "tarp"
+    },
+    {
+      "id": "tent-3",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        5,
+        4,
+        2.5
+      ],
+      "location": [
+        -24,
+        -12,
+        1.25
+      ],
+      "material": "tarp"
+    },
+    {
+      "id": "shanties",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        4,
+        60,
+        3
+      ],
+      "location": [
+        109,
+        0,
+        1.5
+      ],
+      "material": "tarp"
+    },
+    {
+      "id": "sky",
+      "shape": "sphere",
+      "role": "sky",
+      "size_m": [
+        400,
+        400,
+        200
+      ],
+      "location": [
+        0,
+        0,
+        0
+      ],
+      "material": "sky"
+    }
+  ],
+  "light_colors": {
+    "day": [
+      0.78,
+      0.84,
+      0.84
+    ],
+    "crt": [
+      0.7,
+      0.85,
+      0.9
+    ]
+  },
+  "player_start": {
+    "location": [
+      -90,
+      3,
+      0
+    ],
+    "facing_deg": 270
+  },
+  "interactions": [
+    {
+      "prop": "kiosk",
+      "verb": "Watch the broadcast",
+      "leads_to": "s3_snakehead_bench"
+    }
+  ]
+}

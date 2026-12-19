@@ -1,0 +1,82 @@
+{
+ "scene": "endless-temple/abyss-edge",
+ "props": [
+  {
+   "id": "wax_drips",
+   "type": "stain",
+   "what": "Wax dripped on the rock by the candle.",
+   "root": "RF_abyss_edge_Lore_wax_drips",
+   "at": [
+    -0.173,
+    -1.4,
+    1.0
+   ],
+   "scenes": [
+    "s3_abyss_return"
+   ],
+   "tries": 1,
+   "support": "RF_abyss_edge_Ground",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 0.0,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 2
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "edge",
+   "kind": [
+    "ots",
+    "low"
+   ],
+   "esc_scene": "s3_abyss_dream",
+   "focus": "['piece:frost-lip', 'piece:crack']"
+  },
+  {
+   "id": "candle",
+   "kind": [
+    "insert",
+    "silhouette"
+   ],
+   "esc_scene": "s3_abyss_return",
+   "focus": "['prop:candle', 'prop:black-book']"
+  },
+  {
+   "id": "cairn",
+   "kind": "insert",
+   "esc_scene": "s3_abyss_return",
+   "focus": "['prop:cairn-flat-stones', 'lore:star_names']"
+  },
+  {
+   "id": "overhang",
+   "kind": "high",
+   "esc_scene": "s3_abyss_dream",
+   "focus": "['piece:ledge-overhang']"
+  },
+  {
+   "id": "boulders",
+   "kind": "leading",
+   "esc_scene": "s3_abyss_dream",
+   "focus": "['piece:boulder-west', 'piece:boulder-east']"
+  }
+ ],
+ "problems": [
+  "lore prop star_names left out: the surface under it is too steep"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_low",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_high",
+  "RF_Cam_Story_06_dutch",
+  "RF_Cam_Story_07_silhouette",
+  "RF_Cam_Story_08_high"
+ ]
+}

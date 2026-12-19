@@ -1,0 +1,126 @@
+{
+ "scene": "dr-tox-rise/idaho-river-town",
+ "props": [
+  {
+   "id": "chalk_count",
+   "type": "decal",
+   "what": "June's chalk numbers on the kerb: counting down to her birthday.",
+   "root": "RF_idaho_river_town_Lore_chalk_count",
+   "at": [
+    -4.2,
+    -11.5,
+    1.2
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_idaho_river_town_Ground",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 2.4,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 7
+  },
+  {
+   "id": "sheet_door",
+   "type": "paper",
+   "what": "Quarantine sheeting over a store door.",
+   "root": "RF_idaho_river_town_Lore_sheet_door",
+   "at": [
+    -22.0,
+    -34.999,
+    1.5
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_idaho_river_town_Solid_storefronts-west",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 3
+  },
+  {
+   "id": "minnows",
+   "type": "bottle",
+   "what": "Hollis's jar of minnows by the bank.",
+   "root": "RF_idaho_river_town_Lore_minnows",
+   "at": [
+    7.0,
+    11.3,
+    -0.0
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_idaho_river_town_Ground",
+   "gap_mm": 0.4,
+   "spread_mm": 1.59,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 5
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "bike",
+   "kind": [
+    "insert",
+    "low"
+   ],
+   "esc_scene": "s3_river_town",
+   "focus": "['prop:bike-dale']"
+  },
+  {
+   "id": "chalk",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "lore:chalk_count"
+  },
+  {
+   "id": "notice",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "['lore:notice_q', 'prop:notice-post']"
+  },
+  {
+   "id": "doors",
+   "kind": "reveal",
+   "esc_scene": null,
+   "focus": "lore:sheet_door"
+  },
+  {
+   "id": "pipe",
+   "kind": [
+    "silhouette",
+    "low"
+   ],
+   "esc_scene": "s3_river_night",
+   "focus": "['prop:pipe']"
+  },
+  {
+   "id": "bank",
+   "kind": "ots",
+   "esc_scene": null,
+   "focus": "['prop:sawhorse-bank', 'lore:minnows']"
+  }
+ ],
+ "problems": [
+  "lore prop notice_q left out: no wall in that direction; wall not flat under a corner",
+  "lore prop notice_water left out: no wall in that direction; not a wall (normal z 0.41); wall not flat under a corner",
+  "lore prop sludge left out: the surface under it is too steep"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_low",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_insert",
+  "RF_Cam_Story_07_low",
+  "RF_Cam_Story_08_dutch"
+ ]
+}

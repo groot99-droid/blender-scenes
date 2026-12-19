@@ -1,0 +1,215 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "endless-temple",
+ "scene": "endless-temple/hollin-streets",
+ "tag": "hollin_streets",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/endless-temple/hollin-streets/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 10:48:17",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 8.1,
+  "measure_after": 0.1,
+  "pack": 0.0,
+  "save": 0.3,
+  "total": 8.6
+ },
+ "tris_before": {
+  "objects": 26,
+  "tris": 362,
+  "tris_with_instances": 362
+ },
+ "script": "/workspace/job/refine/esc/endless_temple/refine_endless_temple.py",
+ "refine": {
+  "fits": {
+   "umbrella": {
+    "model_dims_m": [
+     1.1,
+     1.178,
+     1.138
+    ],
+    "box_m": [
+     1.1,
+     1.1,
+     0.95
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.8348,
+    "worst_side_ratio": 1.2
+   }
+  },
+  "changed": [
+   "cobbles -> part of the ground sheet (stone)",
+   "gutter-north -> water surface over a lowered bed",
+   "gutter-south -> water surface over a lowered bed",
+   "houses-north-west -> bevelled solid, stone",
+   "roof-north-west -> bevelled solid, stone",
+   "houses-north-mid -> bevelled solid, plaster",
+   "roof-north-mid -> bevelled solid, stone",
+   "houses-north-east -> bevelled solid, stone",
+   "roof-north-east -> bevelled solid, stone",
+   "houses-south-west -> bevelled solid, stone",
+   "roof-south-west -> bevelled solid, stone",
+   "houses-south-mid -> bevelled solid, plaster",
+   "roof-south-mid -> bevelled solid, stone",
+   "houses-south-east -> bevelled solid, stone",
+   "roof-south-east -> bevelled solid, stone",
+   "office -> bevelled solid, stone",
+   "bell-tower -> bevelled solid, stone",
+   "tower-spire -> bevelled solid, stone",
+   "tower-slats -> bevelled solid, wood",
+   "office-door -> bevelled solid, wood",
+   "prop umbrella -> model clerk-umbrella",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 2 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 5 story cameras"
+  ],
+  "kept": [
+   "lamp-window-a: kept as built (emissive glass)",
+   "lamp-window-b: kept as built (emissive glass)",
+   "lamp-window-c: kept as built (emissive glass)",
+   "lamp-window-d: kept as built (emissive glass)",
+   "office-window: kept as built (emissive glass)",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     31.191,
+     -2.628,
+     3.2
+    ],
+    "look_at": [
+     43.6,
+     2.0,
+     1.0
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_hollin_streets",
+    "why": "the place from a little above head height",
+    "openness": 9.58
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     43.663,
+     -1.099,
+     1.452
+    ],
+    "look_at": [
+     43.6,
+     2.0,
+     0.522
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_hollin_streets",
+    "why": "close on 'umbrella' (1 interactions)",
+    "openness": 4.88
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -55.0,
+     0.0,
+     1.6
+    ],
+    "look_at": [
+     44.0,
+     0.0,
+     4.0
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s3_hollin_streets",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 9.41
+   },
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_dutch",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_reveal"
+  ],
+  "lights": [
+   {
+    "scene": "s3_hollin_streets",
+    "key": "storm-light",
+    "type": "SUN",
+    "energy": 0.6,
+    "world_strength": 0.35,
+    "lights": 4,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "exposure: every scene +0.8 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "still blockout primitives: lamp-window-a, lamp-window-b, lamp-window-c, lamp-window-d, office-window",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 1 (entrance, arrival) not placed: foreground covers 40% of the frame x6, foreground covers 44% of the frame x2",
+   "storycam: shot 2 (leading, street) not placed: no candidates",
+   "storycam: shot 3 (establishing, street) not placed: subject blocked x48, too few things in frame x12, foreground covers 31% of the frame x8",
+   "storycam: shot 5 (insert, gutter) not placed: outside the set x220, subject blocked x20",
+   "storycam: shot 7 (ots, door) not placed: a blank wall x69, subject blocked x51, against or inside geometry x41",
+   "storycam: shot 8 (silhouette, window) not placed: inside a closed mesh x8, subject share 0.67 off x2, subject share 0.64 off x1"
+  ]
+ },
+ "added_objects": 37,
+ "cameras": {
+  "kept": [
+   "s3_hollin_streets"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_dutch",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_reveal",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 30,
+  "tris": 378887,
+  "tris_with_instances": 378887
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 11524276,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "endless-temple/clerk-umbrella",
+   "section": "esc_comfy",
+   "file": "clerk-umbrella.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 33 objects, 362 triangles, 1 cameras",
+  "0s esc endless-temple/hollin-streets: exterior, 25 pieces, 1 props, 1 scenes, tier 3",
+  "2s ground: 467 x 289 lines, 133455 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m",
+  "2s prop RF_hollin_streets_Prop_umbrella: 1 objects from clerk-umbrella.glb",
+  "3s props: 1 swapped, 0 without a usable model",
+  "4s interface: found 0 devices: ",
+  "4s storycam: plan: 15 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "4s storycam: set 120.6 x 40.6 x 20.6 m, interior, floor 0.00; 1 doors, 1 entries, 4 lights, 5 lamps, 0 mirrors",
+  "8s storycam: placed 5 of 15 shots (43917 rays)",
+  "9s saved refined.blend: 362 -> 378887 triangles, 37 objects added"
+ ]
+}

@@ -1,0 +1,139 @@
+{
+  "assets": [
+    {
+      "name": "lamp-west",
+      "glb": "models/work-lamp.glb",
+      "target_height_m": 2.0,
+      "location": [
+        -2.8,
+        -0.6,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -125
+      ],
+      "ground": true
+    },
+    {
+      "name": "lamp-south",
+      "glb": "models/work-lamp.glb",
+      "target_height_m": 2.0,
+      "location": [
+        0.4,
+        -2.2,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        180
+      ],
+      "ground": true
+    },
+    {
+      "name": "lamp-east",
+      "glb": "models/work-lamp.glb",
+      "target_height_m": 2.0,
+      "location": [
+        3.2,
+        -0.2,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        125
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "work-west",
+      "type": "SPOT",
+      "location": [
+        -2.8,
+        -0.6,
+        1.9
+      ],
+      "energy": 450,
+      "size": 0.3,
+      "look_at": [
+        0,
+        1.5,
+        0.3
+      ]
+    },
+    {
+      "name": "work-south",
+      "type": "SPOT",
+      "location": [
+        0.4,
+        -2.2,
+        1.9
+      ],
+      "energy": 450,
+      "size": 0.3,
+      "look_at": [
+        0,
+        1.5,
+        0.3
+      ]
+    },
+    {
+      "name": "work-east",
+      "type": "SPOT",
+      "location": [
+        3.2,
+        -0.2,
+        1.9
+      ],
+      "energy": 450,
+      "size": 0.3,
+      "look_at": [
+        0,
+        1.5,
+        0.3
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      0,
+      1.6,
+      2.2
+    ],
+    "look_at": [
+      0,
+      -4,
+      1.8
+    ],
+    "lens_mm": 24
+  },
+  "world": {
+    "color": [
+      0.03,
+      0.025,
+      0.04
+    ],
+    "strength": 0.1
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "e_cave.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "e_cave.blend",
+    "glb": "e_cave.glb",
+    "include_floor": false
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "game": "dr-tox-altrulan",
+  "location": "glass-mountains",
+  "scene": "s3_mountains_foot",
+  "materials": {
+    "dust": {
+      "color": [
+        0.62,
+        0.57,
+        0.48
+      ],
+      "roughness": 0.95
+    },
+    "road": {
+      "color": [
+        0.5,
+        0.48,
+        0.44
+      ],
+      "roughness": 0.9
+    },
+    "glass": {
+      "color": [
+        0.62,
+        0.72,
+        0.74
+      ],
+      "roughness": 0.08,
+      "metallic": 0.1
+    },
+    "vine": {
+      "color": [
+        0.37,
+        0.42,
+        0.23
+      ],
+      "roughness": 0.8
+    },
+    "stone": {
+      "color": [
+        0.81,
+        0.77,
+        0.68
+      ],
+      "roughness": 0.85
+    }
+  },
+  "pieces": [
+    {
+      "id": "plain",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        160,
+        120,
+        0.3
+      ],
+      "location": [
+        0,
+        0,
+        -0.15
+      ],
+      "material": "dust"
+    },
+    {
+      "id": "road",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        8,
+        56,
+        0.1
+      ],
+      "location": [
+        0,
+        -32,
+        0.05
+      ],
+      "material": "road"
+    },
+    {
+      "id": "plaza",
+      "shape": "cylinder",
+      "role": "floor",
+      "size_m": [
+        30,
+        30,
+        0.12
+      ],
+      "location": [
+        0,
+        0,
+        0.06
+      ],
+      "material": "stone"
+    },
+    {
+      "id": "tower-1",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        40,
+        30,
+        100
+      ],
+      "location": [
+        0,
+        40,
+        50
+      ],
+      "material": "glass"
+    },
+    {
+      "id": "tower-2",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        30,
+        30,
+        80
+      ],
+      "location": [
+        -52,
+        46,
+        40
+      ],
+      "material": "glass"
+    },
+    {
+      "id": "tower-3",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        30,
+        30,
+        90
+      ],
+      "location": [
+        52,
+        46,
+        45
+      ],
+      "material": "glass"
+    },
+    {
+      "id": "vine-face",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        36,
+        0.8,
+        98
+      ],
+      "location": [
+        0,
+        24.6,
+        49
+      ],
+      "material": "vine"
+    },
+    {
+      "id": "crown-floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        30,
+        22,
+        0.6
+      ],
+      "location": [
+        0,
+        40,
+        100.3
+      ],
+      "material": "stone"
+    },
+    {
+      "id": "crown-arch",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        30,
+        1,
+        8
+      ],
+      "location": [
+        0,
+        51,
+        104.6
+      ],
+      "material": "glass"
+    }
+  ],
+  "light_colors": {
+    "sun": [
+      0.95,
+      0.93,
+      0.86
+    ]
+  },
+  "player_start": {
+    "location": [
+      0,
+      -38,
+      0
+    ],
+    "facing_deg": 0
+  },
+  "interactions": [
+    {
+      "prop": "stone",
+      "verb": "Lay a hand on the way-stone"
+    },
+    {
+      "prop": "mast-1",
+      "verb": "Climb to the bells",
+      "leads_to": "s1_peal_1"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "assets": [
+    {
+      "name": "platform-viewpoint",
+      "glb": "models/memory-platform.glb",
+      "target_height_m": 4.0,
+      "location": [
+        0,
+        -60,
+        116
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": false
+    },
+    {
+      "name": "platform-drift",
+      "glb": "models/memory-platform.glb",
+      "target_height_m": 4.0,
+      "location": [
+        70,
+        40,
+        150
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        20
+      ],
+      "ground": false
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "new-stars",
+      "type": "SUN",
+      "location": [
+        0,
+        200,
+        190
+      ],
+      "energy": 0.4,
+      "size": 1,
+      "rotation_deg": [
+        -50,
+        0,
+        180
+      ]
+    },
+    {
+      "name": "unknown-star",
+      "type": "POINT",
+      "location": [
+        70,
+        60,
+        185
+      ],
+      "energy": 1500000.0,
+      "size": 3
+    },
+    {
+      "name": "realm-glow",
+      "type": "AREA",
+      "location": [
+        0,
+        0,
+        60
+      ],
+      "energy": 400000.0,
+      "size": 200,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      0,
+      -60,
+      121.5
+    ],
+    "look_at": [
+      40,
+      160,
+      170
+    ],
+    "lens_mm": 24
+  },
+  "world": {
+    "color": [
+      0.051,
+      0.055,
+      0.078
+    ],
+    "strength": 0.08
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s_end_architect.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s_end_architect.blend",
+    "glb": "s_end_architect.glb",
+    "include_floor": false
+  }
+}

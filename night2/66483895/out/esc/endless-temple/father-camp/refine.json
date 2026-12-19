@@ -1,0 +1,348 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "endless-temple",
+ "scene": "endless-temple/father-camp",
+ "tag": "father_camp",
+ "tier": 2,
+ "built": "/workspace/job/out/esc/endless-temple/father-camp/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 10:43:36",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 47.3,
+  "measure_after": 0.0,
+  "pack": 0.0,
+  "save": 0.2,
+  "total": 47.7
+ },
+ "tris_before": {
+  "objects": 19,
+  "tris": 11604,
+  "tris_with_instances": 11604
+ },
+ "script": "/workspace/job/refine/esc/endless_temple/refine_endless_temple.py",
+ "refine": {
+  "fits": {
+   "camp-fire": {
+    "model_dims_m": [
+     1.2,
+     1.21,
+     0.326
+    ],
+    "box_m": [
+     1.2,
+     1.2,
+     0.3
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9704,
+    "worst_side_ratio": 1.05
+   },
+   "cairn-camp": {
+    "model_dims_m": [
+     1.297,
+     1.282,
+     1.2
+    ],
+    "box_m": [
+     0.8,
+     0.8,
+     1.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.62
+   },
+   "cairn-home": {
+    "model_dims_m": [
+     1.297,
+     1.282,
+     1.2
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     0.9
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.75,
+    "worst_side_ratio": 1.62
+   },
+   "marker-pole": {
+    "model_dims_m": [
+     0.8,
+     0.753,
+     2.6
+    ],
+    "box_m": [
+     0.4,
+     0.4,
+     2.6
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.0
+   }
+  },
+  "changed": [
+   "sand-floor -> part of the ground sheet (soil)",
+   "dune-back -> part of the ground sheet (soil)",
+   "dune-west -> part of the ground sheet (soil)",
+   "ring-stone-1 -> broken boulder",
+   "ring-stone-2 -> broken boulder",
+   "ring-stone-3 -> broken boulder",
+   "ring-stone-4 -> broken boulder",
+   "ring-stone-5 -> broken boulder",
+   "ring-stone-6 -> broken boulder",
+   "ring-stone-7 -> broken boulder",
+   "ring-stone-8 -> broken boulder",
+   "ring-stone-9 -> broken boulder",
+   "ring-stone-10 -> broken boulder",
+   "flat-stone -> bevelled solid, stone",
+   "prop camp-fire -> model campfire-ring",
+   "prop cairn-camp -> model stone-cairn",
+   "prop cairn-home -> model stone-cairn",
+   "prop marker-pole -> model marker-pole",
+   "prop journal -> bevelled stand-in",
+   "light 'fire': logs, embers and flame at its foot, in 1 scene(s)",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "film-set clutter: 55 pieces lying on the floors",
+   "story: 2 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 6 story cameras"
+  ],
+  "kept": [
+   "far-dunes: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -20.859,
+     0.515,
+     3.2
+    ],
+    "look_at": [
+     -0.2,
+     1.337,
+     1.0
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_ring_of_stones",
+    "why": "the place from a little above head height",
+    "openness": 9.8
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     0.0,
+     -3.3,
+     1.155
+    ],
+    "look_at": [
+     0.0,
+     0.0,
+     0.165
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_ring_of_stones",
+    "why": "close on 'camp-fire' (2 interactions)",
+    "openness": 5.32
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     3.0,
+     -8.0,
+     1.6
+    ],
+    "look_at": [
+     -3.0,
+     1.0,
+     1.0
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s3_ring_of_stones",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 8.78
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     -10.907,
+     12.777,
+     4.219
+    ],
+    "look_at": [
+     -0.2,
+     1.337,
+     0.5
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "s3_ring_of_stones",
+    "why": "the largest group of props (4: marker-pole, journal, camp-fire, cairn-camp)",
+    "openness": 9.54
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_silhouette",
+   "RF_Cam_Story_06_low"
+  ],
+  "lights": [
+   {
+    "scene": "s3_father_camp",
+    "key": "sunset",
+    "type": "SUN",
+    "energy": 2.5,
+    "world_strength": 0.5,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s3_father_walk",
+    "key": "old-sun",
+    "type": "SUN",
+    "energy": 3.0,
+    "world_strength": 0.6,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s3_camp_mark_c6",
+    "key": "fire",
+    "type": "POINT",
+    "energy": 500,
+    "world_strength": 0.3,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s3_ring_of_stones",
+    "key": "first-light",
+    "type": "AREA",
+    "energy": 300,
+    "world_strength": 0.25,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s3_herd_final",
+    "key": "dawn",
+    "type": "SUN",
+    "energy": 2.0,
+    "world_strength": 0.5,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "exposure: every scene +0.8 stops on the project's rig value (the rig was matched to white proxies)",
+   "no model: journal (father-journal): no model: prop 'endless-temple/father-journal' is not in props.json",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "story: lore prop journal_page left out: ok; sits 24.6 mm in RF_father_camp_Solid_flat-stone; sits 5.6 mm in RF_father_camp_Solid_flat-stone; sloped top not planar: 100.0 mm; sloped top not planar: 100.5 mm; sloped top not planar: 56.7 mm; sloped top not planar: 58.5 mm; sloped top not planar: 59.1 mm; sloped top not planar: 59.3 mm; slope",
+   "story: lore prop ash left out: the surface under it is too steep",
+   "storycam: shot 4 (silhouette, pole) not placed: no candidates",
+   "storycam: shot 5 (insert, journal) not placed: subject blocked x82, subject cut by the frame edge x39, against or inside geometry x12",
+   "storycam: shot 6 (high, ring) not placed: subject blocked x63, not high x1",
+   "storycam: shot 7 (insert, fire) not placed: subject not met by the centre ray x140",
+   "storycam: shot 8 (ots, cairns) not placed: subject share 0.00 off x50, subject share 1.00 off x25, subject share 0.78 off x12"
+  ]
+ },
+ "added_objects": 63,
+ "cameras": {
+  "kept": [
+   "s3_camp_mark_c6",
+   "s3_father_camp",
+   "s3_father_walk",
+   "s3_herd_final",
+   "s3_ring_of_stones"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_silhouette",
+   "RF_Cam_Story_06_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 27,
+  "tris": 537110,
+  "tris_with_instances": 617990
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 24904302,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "endless-temple/campfire-ring",
+   "section": "esc_comfy",
+   "file": "campfire-ring.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/marker-pole",
+   "section": "esc_comfy",
+   "file": "marker-pole.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/stone-cairn",
+   "section": "esc_comfy",
+   "file": "stone-cairn.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 45 objects, 11604 triangles, 5 cameras",
+  "0s esc endless-temple/father-camp: exterior, 15 pieces, 5 props, 5 scenes, tier 2",
+  "1s ground: 323 x 316 lines, 93140 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m",
+  "2s prop RF_father_camp_Prop_camp-fire: 1 objects from campfire-ring.glb",
+  "2s prop RF_father_camp_Prop_cairn-camp: 1 objects from stone-cairn.glb",
+  "3s prop RF_father_camp_Prop_marker-pole: 1 objects from marker-pole.glb",
+  "3s props: 4 swapped, 1 without a usable model",
+  "8s story: PROBLEM lore prop journal_page left out: ok; sits 24.6 mm in RF_father_camp_Solid_flat-stone; sits 5.6 mm in RF_father_camp_Solid_flat-stone; sloped top not planar: 100.0 mm; sloped top not planar: 100.5 mm; sloped top not planar: 56.7 mm; sloped top not planar: 58.5 mm; sloped top not planar: 59.1 mm; sloped top not planar: 59.3 mm; slope",
+  "10s story: PROBLEM lore prop ash left out: the surface under it is too steep",
+  "10s interface: found 0 devices: ",
+  "10s storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "10s storycam: set 30.6 x 30.6 x 10.6 m, exterior, floor -0.00; 0 doors, 5 entries, 2 lights, 0 lamps, 0 mirrors",
+  "47s storycam: placed 6 of 16 shots (4561 rays)",
+  "48s saved refined.blend: 11604 -> 537110 triangles, 63 objects added"
+ ]
+}

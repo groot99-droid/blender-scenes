@@ -1,0 +1,219 @@
+{
+  "assets": [
+    {
+      "name": "handler-1",
+      "glb": "models/air-handler.glb",
+      "target_height_m": 6.0,
+      "location": [
+        -6,
+        6,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "handler-2",
+      "glb": "models/air-handler.glb",
+      "target_height_m": 6.0,
+      "location": [
+        6,
+        6,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "switchboard",
+      "glb": "models/switchboard-console.glb",
+      "target_height_m": 2.2,
+      "location": [
+        -6,
+        -3,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "balance",
+      "glb": "models/balance-scale.glb",
+      "target_height_m": 0.9,
+      "location": [
+        2,
+        -2,
+        0.9
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": false
+    },
+    {
+      "name": "lamp",
+      "glb": "models/core-lamp.glb",
+      "target_height_m": 0.7,
+      "location": [
+        3,
+        -2.5,
+        0.9
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": false
+    },
+    {
+      "name": "door",
+      "glb": "models/hub-door.glb",
+      "target_height_m": 3.0,
+      "location": [
+        0,
+        -11,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "rail-1",
+      "glb": "models/gallery-rail.glb",
+      "target_height_m": 1.1,
+      "location": [
+        0,
+        -20,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "rail-2",
+      "glb": "models/gallery-rail.glb",
+      "target_height_m": 1.1,
+      "location": [
+        0,
+        20,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        180
+      ],
+      "ground": true
+    },
+    {
+      "name": "hatch",
+      "glb": "models/duct-hatch.glb",
+      "target_height_m": 1.2,
+      "location": [
+        0,
+        -22.5,
+        1.4
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": false
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "lamp",
+      "type": "SPOT",
+      "location": [
+        3,
+        -2.5,
+        2.4
+      ],
+      "energy": 500,
+      "size": 1.0,
+      "look_at": [
+        2,
+        -2,
+        0.9
+      ]
+    },
+    {
+      "name": "plant-soft",
+      "type": "AREA",
+      "location": [
+        0,
+        6,
+        18
+      ],
+      "energy": 1200,
+      "size": 20,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      4.5,
+      -5,
+      1.5
+    ],
+    "look_at": [
+      2,
+      -2,
+      1.0
+    ],
+    "lens_mm": 50
+  },
+  "world": {
+    "color": [
+      0.05,
+      0.05,
+      0.06
+    ],
+    "strength": 0.15
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_hub_core.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_hub_core.blend",
+    "glb": "s3_hub_core.glb",
+    "include_floor": false
+  }
+}

@@ -1,0 +1,133 @@
+{
+ "scene": "cinema_lobby",
+ "family": "hotel",
+ "title": "The mall's cinema lobby",
+ "fixes": [],
+ "added": [
+  {
+   "id": "board",
+   "status": "not added: no surface met"
+  }
+ ],
+ "props": [
+  {
+   "id": "tickets",
+   "type": "ticket",
+   "status": "placed",
+   "objects": [
+    "RF_cinema_lobby_Story_tickets"
+   ],
+   "mode": "on",
+   "at": [
+    -6.521,
+    -5.947,
+    2.6
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "two ticket stubs",
+   "seconds": 0.9
+  },
+  {
+   "id": "tickets2",
+   "type": "ticket",
+   "status": "placed",
+   "objects": [
+    "RF_cinema_lobby_Story_tickets2"
+   ],
+   "mode": "on",
+   "at": [
+    6.339,
+    6.439,
+    1.1
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a ticket on the counter",
+   "seconds": 1.1
+  },
+  {
+   "id": "receipt",
+   "type": "receipt",
+   "status": "placed",
+   "objects": [
+    "RF_cinema_lobby_Story_receipt"
+   ],
+   "mode": "on",
+   "at": [
+    -6.129,
+    6.544,
+    1.52
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 2,
+   "what": "a till receipt",
+   "seconds": 1.2
+  }
+ ],
+ "devices": [],
+ "beats": [
+  {
+   "id": "box",
+   "focus": [
+    "@screen:",
+    "col:Box_Office",
+    "~Box_Office"
+   ],
+   "resolved": "{'min': [-10.0, -6.5, 0.0], 'max': [-6.5, -3.5, 2.5999999046325684], 'label': 'collider Box_Office'}"
+  },
+  {
+   "id": "tickets",
+   "focus": [
+    "@prop:tickets"
+   ],
+   "resolved": "['RF_cinema_lobby_Story_tickets']"
+  },
+  {
+   "id": "doors",
+   "focus": [
+    "col:Screen_1_Door",
+    "~Screen_1"
+   ],
+   "resolved": "{'min': [-12.0, 0.0, 0.0], 'max': [-11.939998626708984, 2.0, 2.4000000953674316], 'label': 'collider Screen_1_Door'}"
+  },
+  {
+   "id": "standee",
+   "focus": [
+    "Sheeted_Cardboard_Standee",
+    "~^Sheeted_Cardboard_Standee($|[_.])",
+    "col:Sheeted_Cardboard_Standee"
+   ],
+   "resolved": "{'min': [-11.5, 3.4000000953674316, 0.0], 'max': [-10.5, 4.0, 1.899999976158142], 'label': 'collider Sheeted_Cardboard_Standee'}"
+  },
+  {
+   "id": "balcony",
+   "focus": [
+    "col:Balcony_Slab",
+    "~Balcony"
+   ],
+   "resolved": "{'min': [-12.0, 5.0, 2.6999998092651367], 'max': [12.0, 8.0, 3.0], 'label': 'collider Balcony_Slab'}"
+  },
+  {
+   "id": "fridge",
+   "focus": [
+    "Drinks_Fridge",
+    "~^Drinks_Fridge($|[_.])",
+    "col:Drinks_Fridge"
+   ],
+   "resolved": "['Drinks_Fridge']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_low",
+  "RF_Cam_Story_06_silhouette"
+ ],
+ "seconds": 64.9
+}

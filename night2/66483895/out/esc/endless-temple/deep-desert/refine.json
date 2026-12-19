@@ -1,0 +1,276 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "endless-temple",
+ "scene": "endless-temple/deep-desert",
+ "tag": "deep_desert",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/endless-temple/deep-desert/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 10:48:07",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 21.0,
+  "measure_after": 0.2,
+  "pack": 0.0,
+  "save": 1.0,
+  "total": 22.3
+ },
+ "tris_before": {
+  "objects": 12,
+  "tris": 4996,
+  "tris_with_instances": 4996
+ },
+ "script": "/workspace/job/refine/esc/endless_temple/refine_endless_temple.py",
+ "refine": {
+  "fits": {
+   "bone-a": {
+    "model_dims_m": [
+     4.0,
+     3.773,
+     1.239
+    ],
+    "box_m": [
+     4.0,
+     1.2,
+     2.5
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.8626,
+    "worst_side_ratio": 2.71
+   },
+   "bone-c": {
+    "model_dims_m": [
+     4.0,
+     3.773,
+     1.239
+    ],
+    "box_m": [
+     2.88,
+     0.864,
+     1.8
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6211,
+    "worst_side_ratio": 2.71
+   },
+   "bone-b": {
+    "model_dims_m": [
+     4.0,
+     3.773,
+     1.239
+    ],
+    "box_m": [
+     2.4,
+     0.72,
+     1.5
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.5176,
+    "worst_side_ratio": 2.71
+   },
+   "bone-crest": {
+    "model_dims_m": [
+     4.0,
+     3.773,
+     1.239
+    ],
+    "box_m": [
+     1.92,
+     0.576,
+     1.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.414,
+    "worst_side_ratio": 2.71
+   }
+  },
+  "changed": [
+   "sand-floor -> part of the ground sheet (soil)",
+   "wave-south -> part of the ground sheet (soil)",
+   "wave-west -> part of the ground sheet (soil)",
+   "wave-east -> part of the ground sheet (soil)",
+   "crest -> part of the ground sheet (soil)",
+   "crest-shoulder -> part of the ground sheet (soil)",
+   "herd-track -> part of the ground sheet (soil)",
+   "sand-hollow -> bevelled solid, soil",
+   "prop bone-a -> model giant-bone",
+   "prop bone-c -> model giant-bone",
+   "prop bone-b -> model giant-bone",
+   "prop bone-crest -> model giant-bone",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 1 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 4 story cameras"
+  ],
+  "kept": [
+   "white-horizon: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -2.724,
+     -211.066,
+     3.2
+    ],
+    "look_at": [
+     -10.0,
+     -200.0,
+     1.0
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_herd_sighting",
+    "why": "the place from a little above head height",
+    "openness": 9.65
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -8.787,
+     -204.851,
+     2.875
+    ],
+    "look_at": [
+     -10.0,
+     -200.0,
+     1.375
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_herd_sighting",
+    "why": "close on 'bone-a' (1 interactions)",
+    "openness": 9.25
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     -240.0,
+     1.6
+    ],
+    "look_at": [
+     -6.0,
+     -190.0,
+     0.6
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s3_herd_sighting",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 9.09
+   },
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Story_02_high",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low"
+  ],
+  "lights": [
+   {
+    "scene": "s3_deep_desert",
+    "key": "noon-sun",
+    "type": "SUN",
+    "energy": 7.0,
+    "world_strength": 0.9,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s3_herd_sighting",
+    "key": "late-sun",
+    "type": "SUN",
+    "energy": 3.0,
+    "world_strength": 0.6,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s3_xandrix_back",
+    "key": "white-sun",
+    "type": "SUN",
+    "energy": 6.0,
+    "world_strength": 1.0,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "prop 'bone-crest' moved +0.048 m to stand on what is under it",
+   "exposure: every scene +0.8 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 1 (establishing, place) not placed: too few things in frame x32",
+   "storycam: shot 2 (entrance, arrival) not placed: subject blocked x24, too few things in frame x12",
+   "storycam: shot 4 (reveal, bones) not placed: subject blocked x8, no near shape at the frame's side x8, subject share 0.57 off x4",
+   "storycam: shot 5 (silhouette, crest) not placed: no candidates",
+   "storycam: shot 6 (leading, track) not placed: no candidates"
+  ]
+ },
+ "added_objects": 25,
+ "cameras": {
+  "kept": [
+   "s3_deep_desert",
+   "s3_herd_sighting",
+   "s3_xandrix_back"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Story_02_high",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 9,
+  "tris": 1494288,
+  "tris_with_instances": 1494288
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 24581881,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "endless-temple/giant-bone",
+   "section": "esc_comfy",
+   "file": "giant-bone.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 24 objects, 4996 triangles, 3 cameras",
+  "0s esc endless-temple/deep-desert: exterior, 9 pieces, 4 props, 3 scenes, tier 3",
+  "15s ground: 561 x 978 lines, 545584 quads, fine 0.12 m within 8 m of the cameras, coarse 1.50 m",
+  "16s prop RF_deep_desert_Prop_bone-a: 1 objects from giant-bone.glb",
+  "17s props: 4 swapped, 0 without a usable model",
+  "19s interface: found 0 devices: ",
+  "19s storycam: plan: 15 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "19s storycam: set 600.6 x 600.6 x 80.6 m, exterior, floor 0.00; 0 doors, 3 entries, 1 lights, 0 lamps, 0 mirrors",
+  "21s storycam: placed 4 of 15 shots (3483 rays)",
+  "22s saved refined.blend: 4996 -> 1494288 triangles, 25 objects added"
+ ]
+}

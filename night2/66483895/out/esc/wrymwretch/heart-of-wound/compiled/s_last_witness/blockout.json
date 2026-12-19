@@ -1,0 +1,296 @@
+{
+  "game": "wrymwretch",
+  "location": "heart-of-wound",
+  "scene": "s_last_witness",
+  "materials": {
+    "bone": {
+      "color": [
+        0.902,
+        0.863,
+        0.769
+      ],
+      "roughness": 0.75
+    },
+    "bone-dark": {
+      "color": [
+        0.496,
+        0.475,
+        0.423
+      ],
+      "roughness": 0.85
+    },
+    "silver": {
+      "color": [
+        0.541,
+        0.557,
+        0.549
+      ],
+      "roughness": 0.45,
+      "metallic": 0.8
+    },
+    "void": {
+      "color": [
+        0.051,
+        0.055,
+        0.078
+      ],
+      "roughness": 1.0
+    },
+    "fused-gold": {
+      "color": [
+        0.91,
+        0.753,
+        0.376
+      ],
+      "roughness": 0.4,
+      "metallic": 0.8
+    },
+    "fused-silver": {
+      "color": [
+        0.8,
+        0.847,
+        0.918
+      ],
+      "roughness": 0.4,
+      "metallic": 0.8
+    },
+    "crack": {
+      "color": [
+        0.051,
+        0.055,
+        0.078
+      ],
+      "roughness": 1.0
+    },
+    "veil": {
+      "color": [
+        0.8,
+        0.847,
+        0.918
+      ],
+      "roughness": 0.2,
+      "emission": 2.0
+    }
+  },
+  "pieces": [
+    {
+      "id": "arena-base",
+      "shape": "cylinder",
+      "role": "floor",
+      "size_m": [
+        50,
+        50,
+        0.6
+      ],
+      "location": [
+        0,
+        0,
+        -0.3
+      ],
+      "material": "fused-silver"
+    },
+    {
+      "id": "gold-half",
+      "shape": "cylinder",
+      "role": "floor",
+      "size_m": [
+        32,
+        44,
+        0.1
+      ],
+      "location": [
+        -8,
+        0,
+        0.05
+      ],
+      "material": "fused-gold"
+    },
+    {
+      "id": "the-crack",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        1.4,
+        46,
+        0.12
+      ],
+      "location": [
+        1,
+        0,
+        0.07
+      ],
+      "material": "crack",
+      "rotation_deg": [
+        0,
+        0,
+        8
+      ],
+      "collide": false
+    },
+    {
+      "id": "arena-lip",
+      "shape": "cylinder",
+      "role": "trim",
+      "size_m": [
+        51,
+        51,
+        0.3
+      ],
+      "location": [
+        0,
+        0,
+        -0.35
+      ],
+      "material": "silver"
+    },
+    {
+      "id": "plinth-king",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        8,
+        8,
+        1.4
+      ],
+      "location": [
+        -12,
+        0,
+        0.7
+      ],
+      "material": "bone"
+    },
+    {
+      "id": "plinth-king-top",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        7,
+        7,
+        0.6
+      ],
+      "location": [
+        -12,
+        0,
+        1.7
+      ],
+      "material": "silver"
+    },
+    {
+      "id": "plinth-queen",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        6,
+        6,
+        1.4
+      ],
+      "location": [
+        12,
+        0,
+        0.7
+      ],
+      "material": "bone"
+    },
+    {
+      "id": "plinth-queen-top",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        5,
+        5,
+        0.6
+      ],
+      "location": [
+        12,
+        0,
+        1.7
+      ],
+      "material": "silver"
+    },
+    {
+      "id": "veil",
+      "shape": "box",
+      "role": "sky",
+      "size_m": [
+        18,
+        0.2,
+        22
+      ],
+      "location": [
+        5,
+        8,
+        26
+      ],
+      "material": "veil",
+      "rotation_deg": [
+        0,
+        0,
+        10
+      ],
+      "collide": false
+    },
+    {
+      "id": "veil-torn",
+      "shape": "box",
+      "role": "sky",
+      "size_m": [
+        6,
+        0.2,
+        14
+      ],
+      "location": [
+        -6,
+        10,
+        28
+      ],
+      "material": "veil",
+      "rotation_deg": [
+        0,
+        10,
+        -15
+      ],
+      "collide": false
+    }
+  ],
+  "light_colors": {
+    "sun-gold": [
+      0.973,
+      0.784,
+      0.314
+    ],
+    "moon-silver": [
+      0.8,
+      0.847,
+      0.918
+    ],
+    "veil-glow": [
+      0.8,
+      0.847,
+      0.918
+    ],
+    "crystal-glow": [
+      0.973,
+      0.784,
+      0.314
+    ]
+  },
+  "player_start": {
+    "location": [
+      0,
+      -22,
+      0.0
+    ],
+    "facing_deg": 0
+  },
+  "interactions": [
+    {
+      "prop": "crystal-wound",
+      "verb": "Open the Record at the name"
+    },
+    {
+      "prop": "queen-statue",
+      "verb": "Retell his name to the voice",
+      "leads_to": "s_heart_of_wound"
+    }
+  ]
+}

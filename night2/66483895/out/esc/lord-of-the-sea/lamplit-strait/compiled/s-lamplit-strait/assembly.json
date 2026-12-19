@@ -1,0 +1,189 @@
+{
+  "assets": [
+    {
+      "name": "lighthouse-lamp",
+      "glb": "models/lighthouse-lamp.glb",
+      "target_height_m": 0.9,
+      "location": [
+        90,
+        -60,
+        47.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "tideline-stone",
+      "glb": "models/tideline-stone.glb",
+      "target_height_m": 1.4,
+      "location": [
+        -35,
+        -152,
+        1.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "landing-lantern",
+      "glb": "models/ship-lantern.glb",
+      "target_height_m": 0.4,
+      "location": [
+        40,
+        -145,
+        2.4
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": false
+    },
+    {
+      "name": "lamp-room-lantern",
+      "glb": "models/ship-lantern.glb",
+      "target_height_m": 0.4,
+      "location": [
+        90.9,
+        -60,
+        47.4
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": false
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "sun-set",
+      "type": "SUN",
+      "location": [
+        0,
+        400,
+        5
+      ],
+      "energy": 1.5,
+      "size": 0.05,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "lamp-room",
+      "type": "POINT",
+      "location": [
+        90,
+        -60,
+        48.2
+      ],
+      "energy": 300,
+      "size": 0.4
+    },
+    {
+      "name": "light-1",
+      "type": "POINT",
+      "location": [
+        -150,
+        40,
+        42.2
+      ],
+      "energy": 4000,
+      "size": 1.2
+    },
+    {
+      "name": "light-2",
+      "type": "POINT",
+      "location": [
+        -70,
+        110,
+        40.2
+      ],
+      "energy": 4000,
+      "size": 1.2
+    },
+    {
+      "name": "light-3",
+      "type": "POINT",
+      "location": [
+        70,
+        110,
+        40.2
+      ],
+      "energy": 4000,
+      "size": 1.2
+    },
+    {
+      "name": "light-4",
+      "type": "POINT",
+      "location": [
+        130,
+        40,
+        42.2
+      ],
+      "energy": 4000,
+      "size": 1.2
+    },
+    {
+      "name": "light-5",
+      "type": "POINT",
+      "location": [
+        90,
+        -60,
+        48.2
+      ],
+      "energy": 4000,
+      "size": 1.2
+    }
+  ],
+  "camera": {
+    "location": [
+      45,
+      -158.5,
+      2.6
+    ],
+    "look_at": [
+      40,
+      0,
+      10
+    ],
+    "lens_mm": 28
+  },
+  "world": {
+    "color": [
+      0.22,
+      0.17,
+      0.28
+    ],
+    "strength": 0.3
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s-lamplit-strait.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s-lamplit-strait.blend",
+    "glb": "s-lamplit-strait.glb",
+    "include_floor": false
+  }
+}
