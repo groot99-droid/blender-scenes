@@ -1,0 +1,422 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "caves",
+ "scene": "under_domes",
+ "tag": "under_domes",
+ "tier": 3,
+ "built": "/workspace/job/out/wdi/under_domes/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 01:34:56",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 26.4,
+  "measure_after": 0.1,
+  "pack": 0.0,
+  "save": 0.1,
+  "total": 26.7
+ },
+ "tris_before": {
+  "objects": 27,
+  "tris": 327329,
+  "tris_with_instances": 327329
+ },
+ "script": "/workspace/job/refine/wdi/caves/refine_caves.py",
+ "refine": {
+  "changed": [
+   {
+    "replaced": [
+     "HM_Collision_under_domes"
+    ],
+    "why": "the walk collision mesh (no material); kept, hidden"
+   },
+   {
+    "what": "shell smoothed (Laplacian, 8 iterations): the stripes were the marching-cubes grid; 66% of the sampled shell vertices sat on its 0.125 m levels"
+   },
+   {
+    "what": "builder materials relit (unlit export tree -> Principled, same image and factor)",
+    "materials": 9
+   },
+   {
+    "what": "cave materials: palette albedo (_tint) on the scans' relief, wet gloss from _wet; iron and water fixed",
+    "tinted": 9,
+    "iron": 0,
+    "water": 0,
+    "ph_rock": 6,
+    "wall": "rock_face_03",
+    "floor": "rocks_ground_02"
+   },
+   {
+    "replaced": [
+     "um_domes_form_rock_flowstone",
+     "um_domes_form_speleothem_flowstone"
+    ],
+    "why": "smooth builder cones and pillars -> rippled stalactites, rimmed stalagmites, columns (rebuilt in place); the rest of each object kept in an RF copy"
+   },
+   {
+    "what": "formations: 261 speleothems rebuilt (0 columns), 145 drops; the rest of 2 formation objects kept as built",
+    "objects": 5
+   },
+   {
+    "what": "Lamp_0: an oil lamp on an iron crook (Spawn_undermere_domes)",
+    "objects": 2
+   },
+   {
+    "what": "Lamp_1: an oil lamp on an iron crook (do_great)",
+    "objects": 2
+   },
+   {
+    "what": "Lamp_2: an oil lamp on an iron crook (do_great)",
+    "objects": 2
+   },
+   {
+    "what": "Lamp_3: an oil lamp on an iron crook (do_bellch)",
+    "objects": 2
+   },
+   {
+    "what": "Lamp_4: an oil lamp on an iron crook (do_bellch)",
+    "objects": 2
+   },
+   {
+    "what": "the builder's light points as film lights: the gate lamp and 14 fill points (at most 10 W, a twentieth of a lamp)"
+   },
+   {
+    "what": "true rock displacement: 12 shell chunks near the cameras subdivided (simple, render level 1)"
+   },
+   {
+    "what": "a thin damp haze through the section (depth)",
+    "objects": 1
+   }
+  ],
+  "kept": [
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     186.5,
+     33.2,
+     9.1
+    ],
+    "target": [
+     186.5,
+     41.2,
+     8.75
+    ],
+    "lens": 20.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     179.78,
+     37.0,
+     9.938
+    ],
+    "target": [
+     191.3,
+     37.0,
+     8.7
+    ],
+    "lens": 16.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     184.6,
+     40.302,
+     8.95
+    ],
+    "target": [
+     186.5,
+     43.593,
+     8.615
+    ],
+    "lens": 35.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     192.58,
+     37.0,
+     9.1
+    ],
+    "target": [
+     180.9,
+     37.0,
+     8.5
+    ],
+    "lens": 22.0
+   }
+  ],
+  "lights": [
+   {
+    "name": "RF_Underdomes_L_Lamp_Lamp_0",
+    "watts": 260.0,
+    "at": [
+     186.5,
+     43.353,
+     8.823
+    ]
+   },
+   {
+    "name": "RF_Underdomes_L_Lamp_Lamp_1",
+    "watts": 260.0,
+    "at": [
+     179.302,
+     38.384,
+     8.832
+    ]
+   },
+   {
+    "name": "RF_Underdomes_L_Lamp_Lamp_2",
+    "watts": 260.0,
+    "at": [
+     193.86,
+     37.0,
+     8.828
+    ]
+   },
+   {
+    "name": "RF_Underdomes_L_Lamp_Lamp_3",
+    "watts": 260.0,
+    "at": [
+     167.675,
+     41.0,
+     8.918
+    ]
+   },
+   {
+    "name": "RF_Underdomes_L_Lamp_Lamp_4",
+    "watts": 260.0,
+    "at": [
+     174.324,
+     41.0,
+     8.923
+    ]
+   },
+   {
+    "name": "RF_Underdomes_L_Fill_0",
+    "watts": 4.03,
+    "at": [
+     186.5,
+     37.0,
+     13.5
+    ]
+   },
+   {
+    "name": "RF_Underdomes_L_Fill_1",
+    "watts": 0.67,
+    "at": [
+     190.795,
+     39.17,
+     9.7
+    ]
+   },
+   {
+    "name": "RF_Underdomes_L_Fill_2",
+    "watts": 0.67,
+    "at": [
+     186.5,
+     41.34,
+     9.7
+    ]
+   },
+   {
+    "name": "RF_Underdomes_L_Fill_3",
+    "watts": 0.67,
+    "at": [
+     182.205,
+     39.17,
+     9.7
+    ]
+   },
+   {
+    "name": "RF_Underdomes_L_Fill_4",
+    "watts": 0.67,
+    "at": [
+     182.205,
+     34.83,
+     9.7
+    ]
+   },
+   {
+    "name": "RF_Underdomes_L_Fill_5",
+    "watts": 0.67,
+    "at": [
+     186.5,
+     32.66,
+     9.7
+    ]
+   },
+   {
+    "name": "RF_Underdomes_L_Fill_6",
+    "watts": 0.67,
+    "at": [
+     190.795,
+     34.83,
+     9.7
+    ]
+   },
+   {
+    "name": "RF_Underdomes_L_Fill_7",
+    "watts": 0.6,
+    "at": [
+     192.6,
+     43.9,
+     17.14
+    ]
+   },
+   {
+    "name": "RF_Underdomes_L_Fill_8",
+    "watts": 1.15,
+    "at": [
+     171.0,
+     41.0,
+     11.5
+    ]
+   },
+   {
+    "name": "RF_Underdomes_L_Fill_9",
+    "watts": 1.5,
+    "at": [
+     192.348,
+     38.351,
+     8.4
+    ]
+   },
+   {
+    "name": "RF_Underdomes_L_Fill_10",
+    "watts": 1.5,
+    "at": [
+     188.485,
+     42.366,
+     8.4
+    ]
+   },
+   {
+    "name": "RF_Underdomes_L_Fill_11",
+    "watts": 0.61,
+    "at": [
+     178.629,
+     31.079,
+     9.263
+    ]
+   },
+   {
+    "name": "RF_Underdomes_L_Fill_12",
+    "watts": 0.6,
+    "at": [
+     197.166,
+     31.815,
+     12.394
+    ]
+   },
+   {
+    "name": "RF_Underdomes_L_Fill_13",
+    "watts": 0.6,
+    "at": [
+     197.019,
+     23.741,
+     12.475
+    ]
+   }
+  ],
+  "notes": [
+   "step failed: rubble: TypeError: float() argument must be a string or a real number, not 'list'",
+   "step failed: straws: TypeError: float() argument must be a string or a real number, not 'list'",
+   "leftovers: a natural section away from the gates and the mine: none (the story puts nobody here)",
+   "triangles in the project's meshes before: 307686",
+   "the section's walk GLB is the builder's own (light baked for the viewer); this file is for stills and film, lit by real lamps on the builder's lit-copy materials",
+   "steps that failed and were left out: rubble, straws"
+  ]
+ },
+ "added_objects": 39,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 39,
+  "tris": 541202,
+  "tris_with_instances": 552802
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 56164371,
+ "polyhaven": [
+  {
+   "id": "rock_face_03",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_face_03",
+   "in_catalogue": false,
+   "files": [
+    "rock_face_03_ao_2k.jpg",
+    "rock_face_03_arm_2k.jpg",
+    "rock_face_03_diff_2k.jpg",
+    "rock_face_03_disp_2k.jpg",
+    "rock_face_03_nor_gl_2k.jpg",
+    "rock_face_03_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rocks_ground_02",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rocks_ground_02",
+   "in_catalogue": false,
+   "files": [
+    "rocks_ground_02_ao_2k.jpg",
+    "rocks_ground_02_arm_2k.jpg",
+    "rocks_ground_02_diff_2k.jpg",
+    "rocks_ground_02_disp_2k.jpg",
+    "rocks_ground_02_nor_gl_2k.jpg",
+    "rocks_ground_02_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 57 objects, 327329 triangles, 0 cameras",
+  "0s shell steps: 66% of the vertices of 6 chunks lie on a 0.125 m level in z (about 4 % would by chance)",
+  "3s step ok: smooth shell",
+  "4s section domes (flowstone): 22 shell chunks, 26 solid objects, 4 spawns, 3 portals, 5 traverse zones, 0 mouths",
+  "4s step ok: relight",
+  "4s ph_texture rock_face_03: ao, arm, diff, disp, nor_gl, rough",
+  "4s ph_texture rocks_ground_02: ao, arm, diff, disp, nor_gl, rough",
+  "9s step ok: cave materials",
+  "9s formation object um_domes_form_rock_flowstone: 73 pieces",
+  "9s um_domes_form_rock_flowstone: 168 vertices of flat pools turned to still water",
+  "10s formation object um_domes_form_speleothem_flowstone: 293 pieces",
+  "12s um_domes_form_speleothem_flowstone: 215 vertices of flat pools turned to still water",
+  "13s step ok: formations",
+  "13s note: step failed: rubble: TypeError: float() argument must be a string or a real number, not 'list'",
+  "13s Traceback (most recent call last):\n  File \"/workspace/job/refine/wdi/wdi_common.py\", line 111, in step\n    out = fn(*a, **kw)\n  File \"/workspace/job/refine/wdi/caves/refine_caves.py\", line 935, in rubble\n    for c, width, _geo in C.samples(1.3):\n                          ~~~~~~~~~^^^^^\n  File \"/workspace/job/refine/wdi/caves/refine_caves.py\", line 211, in samples\n    out.append((a + (b - a) * (i + 0.5) / n, float(p.get(\"width\", 2.0)), p.get(\"geology\") or self.geo))\n                                             ~~~~~^^^^^^^^^^^^^^^^^^^^^\nTypeError: float() argument must be a string or a real number, not 'list'\n",
+  "13s note: step failed: straws: TypeError: float() argument must be a string or a real number, not 'list'",
+  "13s Traceback (most recent call last):\n  File \"/workspace/job/refine/wdi/wdi_common.py\", line 111, in step\n    out = fn(*a, **kw)\n  File \"/workspace/job/refine/wdi/caves/refine_caves.py\", line 1011, in straws\n    for c, _w, geo in C.samples(1.6):\n                      ~~~~~~~~~^^^^^\n  File \"/workspace/job/refine/wdi/caves/refine_caves.py\", line 211, in samples\n    out.append((a + (b - a) * (i + 0.5) / n, float(p.get(\"width\", 2.0)), p.get(\"geology\") or self.geo))\n                                             ~~~~~^^^^^^^^^^^^^^^^^^^^^\nTypeError: float() argument must be a string or a real number, not 'list'\n",
+  "13s step ok: drift timber",
+  "13s note: leftovers: a natural section away from the gates and the mine: none (the story puts nobody here)",
+  "13s step ok: leftovers",
+  "13s step ok: lamps",
+  "13s step ok: project lights",
+  "16s step ok: cameras",
+  "26s step ok: displacement",
+  "26s step ok: haze",
+  "27s saved refined.blend: 327329 -> 541202 triangles, 39 objects added"
+ ]
+}

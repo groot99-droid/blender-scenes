@@ -1,0 +1,355 @@
+{
+  "core_version": 1,
+  "section": "rising",
+  "geometry_md5": "50095c0986e6ab17a354196e03636893",
+  "shell_md5": "9f25c1711b9809a77c31d6141939ff42",
+  "shell": {
+    "vertices": 45237,
+    "triangles": 90350,
+    "boundary_edges": 118,
+    "boundary_edges_outside_openings": 0,
+    "nonmanifold_edges": 0,
+    "blocks": {
+      "active": 70,
+      "total": 144
+    },
+    "core_clip_fraction": 0.01536,
+    "chunks": 11,
+    "max_chunk_triangles": 23771,
+    "closed": true
+  },
+  "collision": {
+    "raw": 21752,
+    "near_routes": 15654,
+    "decimated": 9470,
+    "proxies": 420,
+    "total": 9890,
+    "target": 60000,
+    "ceiling": 150000,
+    "field_deviation_m": {
+      "max": 0.1829,
+      "p99": 0.0236
+    }
+  },
+  "formations": {
+    "triangles": 11600,
+    "items": [],
+    "decor": {
+      "candidates": 271,
+      "made": {
+        "stalactite": 46,
+        "stalagmite": 4,
+        "column": 0,
+        "block": 0,
+        "straw": 29,
+        "curtain": 2,
+        "rimstone": 2,
+        "crystal": 0,
+        "icicle": 0,
+        "rock": 23,
+        "pool": 2,
+        "helictite": 18,
+        "flower": 0,
+        "sheet": 8,
+        "shelf": 0,
+        "boss": 6,
+        "crust": 4
+      },
+      "collide": 1,
+      "skipped": {
+        "column_room": 4,
+        "wall_room": 32,
+        "mite_room": 17,
+        "rim_room": 3,
+        "block_room": 1,
+        "off_shell": 1
+      },
+      "showpieces": {
+        "wanted": 0,
+        "made": 0,
+        "kinds": {}
+      },
+      "pieces": 144,
+      "triangles": 11600,
+      "proxy_triangles": 24,
+      "seconds": 8.58,
+      "shell_gap": {
+        "pieces": 142,
+        "floating": 0,
+        "floating_by_kind": {},
+        "by_kind_max": {
+          "helictite": 0.0,
+          "stalactite": 0.0,
+          "straw": 0.0,
+          "rock": 0.0,
+          "boss": 0.0,
+          "crust": 0.0,
+          "stalagmite": 0.0,
+          "sheet": 0.0,
+          "rimstone": 0.0,
+          "curtain": 0.0
+        },
+        "worst": {
+          "piece": 0,
+          "kind": "helictite",
+          "gap": 0.0,
+          "at": [
+            192.44,
+            -0.22,
+            12.48
+          ]
+        }
+      }
+    }
+  },
+  "budget": {
+    "triangles_loaded": 101950,
+    "target": 1500000,
+    "draw_calls_est": 13,
+    "collision_total": 9890
+  },
+  "zones": [
+    {
+      "node": "Trav_rs_gour",
+      "id": "rs_gour",
+      "wdi_traverse": "crawl",
+      "centre": [
+        201.6,
+        12.3625,
+        11.1
+      ],
+      "size": [
+        6.025,
+        1.5,
+        1.9
+      ],
+      "axis_x": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "axis_y": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis_z": [
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "yaw_deg": -90.0,
+      "source": "rs_gour"
+    }
+  ],
+  "separation": {
+    "min_rock_m": 0.6,
+    "pairs": []
+  },
+  "clearance": [
+    {
+      "id": "rs_arch",
+      "profile": "tube",
+      "samples": 16,
+      "min_width": 3.66,
+      "max_width": 4.08,
+      "min_height": 3.2,
+      "max_height": 3.26,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "rs_gour",
+      "profile": "crawl",
+      "samples": 11,
+      "min_width": 1.49,
+      "max_width": 1.53,
+      "min_height": 1.26,
+      "max_height": 1.3,
+      "need": [
+        0.8,
+        1.0
+      ],
+      "mode": "crawl",
+      "ok": true
+    },
+    {
+      "id": "rs_link",
+      "profile": "tube",
+      "samples": 8,
+      "min_width": 2.66,
+      "max_width": 3.42,
+      "min_height": 2.94,
+      "max_height": 3.0,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "rs_overflow_1",
+      "profile": "tube",
+      "samples": 3,
+      "min_width": 1.66,
+      "max_width": 2.04,
+      "min_height": 2.58,
+      "max_height": 2.58,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "rs_overflow_2",
+      "profile": "tube",
+      "samples": 6,
+      "min_width": 1.64,
+      "max_width": 2.06,
+      "min_height": 2.44,
+      "max_height": 2.56,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    }
+  ],
+  "seams": [
+    {
+      "id": "domes_rising",
+      "neighbour": "domes",
+      "overlap_faces": 104,
+      "arrival_mode": "crawl"
+    }
+  ],
+  "flood": {
+    "states": 6400,
+    "reached_by_mode": {
+      "walk": 5822,
+      "crawl": 578,
+      "sidle": 0,
+      "thin": 0
+    },
+    "levels": 4,
+    "seeds": [
+      {
+        "id": "undermere_rising",
+        "kind": "spawn",
+        "mode": "walk",
+        "found": true
+      },
+      {
+        "id": "undermere_mouth_rising",
+        "kind": "spawn",
+        "mode": "walk",
+        "found": true
+      },
+      {
+        "id": "domes_rising",
+        "kind": "seam_arrival",
+        "mode": "crawl",
+        "found": true
+      }
+    ],
+    "seeds_from_primary_spawn": [
+      true,
+      true,
+      true
+    ],
+    "targets": [
+      {
+        "id": "um.rising_out",
+        "kind": "portal",
+        "reached": true,
+        "from_primary_spawn": true
+      },
+      {
+        "id": "domes_rising",
+        "kind": "seam_portal",
+        "reached": true,
+        "from_primary_spawn": true
+      }
+    ],
+    "traps": 0,
+    "trap_samples": [],
+    "wedged": false,
+    "wedge_samples": [],
+    "undesigned": 0,
+    "undesigned_samples": [],
+    "unguarded_drops": [],
+    "declared_drops_used": 0,
+    "crawl_slips": 17,
+    "falls_caught_by_climbs": 0,
+    "voids": 0,
+    "crack_falls": 4,
+    "crack_samples": [
+      [
+        205.38,
+        6.96,
+        10.02
+      ],
+      [
+        205.5,
+        6.98,
+        10.02
+      ],
+      [
+        205.62,
+        7.0,
+        10.03
+      ],
+      [
+        205.75,
+        7.0,
+        10.04
+      ]
+    ],
+    "zones": [
+      {
+        "id": "rs_gour",
+        "kind": "crawl",
+        "passage": "rs_gour",
+        "segments": 1,
+        "ends_found": [
+          true,
+          true
+        ],
+        "traversable": true,
+        "bypassable": false,
+        "mandatory": true,
+        "segments_walked_round": [],
+        "walked_in": [
+          0.0,
+          0.0
+        ],
+        "alternatives": [],
+        "seam_ends": [
+          "domes_rising",
+          null
+        ],
+        "bypassed_end_to_end": false
+      }
+    ],
+    "seconds": 1.9,
+    "ok": true
+  },
+  "column_openings": {
+    "top": 0,
+    "bottom": 0
+  },
+  "warnings": [
+    "joins: 'do_gour' is not one of this section's passages or chambers (a neighbour's?)"
+  ],
+  "seconds": 22.23,
+  "ok": true,
+  "problems": []
+}

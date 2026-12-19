@@ -1,0 +1,1885 @@
+{
+ "version": 1,
+ "scene": "crumb_oven",
+ "name": "Crumb's oven room",
+ "built": "2026-12-17 21:30:04",
+ "script": "tools/blender/meshy_room_build.py",
+ "source": {
+  "script": "tools/blender/meshy_room_build.py",
+  "scriptMd5": "2bc27b19a54bc31f922f3251f041ccb7",
+  "room": "tools/blender/meshy_rooms/crumb_oven.json",
+  "roomMd5": "c84601a7f1ed7f0a114e813643bf265b",
+  "roomBakeMd5": "21d529f9ede9a20714cdbb9403d61407",
+  "look": "tools/blender/meshy_looks/interior_fp.json",
+  "lookMd5": "a7cf9838667302c7edcf6986b2528cf1",
+  "lookBakeMd5": "7f13557913584088905432d308314baa",
+  "lookRoomMd5": "5ea9bd1ba1e2a04e08c81d1b053a89c7",
+  "kit": "tools/blender/meshy_interior_build.py",
+  "kitMd5": "8a7a0c0668084b48e9e4ec3a0c79126b",
+  "loader": "tools/blender/meshy_room_file.py",
+  "loaderMd5": "011a4a874ae7a3c174a0b55a00939dfc",
+  "roomSchema": "v2",
+  "layout": "default",
+  "argv": [
+   "--scene",
+   "crumb_oven",
+   "--out",
+   "build",
+   "--no-bake"
+  ],
+  "blender": "5.2.1 LTS"
+ },
+ "layout": "default",
+ "layouts": {
+  "default": null,
+  "others": []
+ },
+ "light": {
+  "setting": "oven",
+  "weights": {
+   "candle": 1.0,
+   "fire": 4.0,
+   "fill": 0.03
+  },
+  "numbers": {
+   "candle_wall": 46.3,
+   "far_wall": 25.1,
+   "far_wall_is": "Wall_S",
+   "far_over_candle": 0.542,
+   "dim_floor": 42.8
+  },
+  "settings": {
+   "last": {
+    "label": "as the last build",
+    "mix": {
+     "candle": 1.0,
+     "moon": 1.0,
+     "fill": 1.0
+    },
+    "note": "the lamps at the look's own powers (the build of 2026-11-15 that the re-check judged: candle 38 W, moon 0.9, fill 16 W near-white): the dim half lighter and calmer. By light_numbers: the far wall 0.44 of the candle wall, the moon's patch 1.25 times the floor round it"
+   },
+   "midway": {
+    "label": "midway",
+    "mix": {
+     "candle": 1.0,
+     "moon": 2.3,
+     "fill": 0.6
+    },
+    "note": "half way between the other two in those two numbers (the far wall over the candle wall, the moon's patch over the floor round it; the manifest's light.numbers has them for every build)"
+   },
+   "first": {
+    "label": "as the first build",
+    "mix": {
+     "candle": 1.0,
+     "moon": 3.5,
+     "fill": 0.3
+    },
+    "note": "the first build's contrast (it had a 7 W warm fill and let the dim half fall under ink): the fill at 0.3 and the moon at 3.5 times, so the far wall is 0.34 of the candle wall and the patch 1.75 times the floor (the first build: 0.36 and 1.62 by the same measure). The ink floor keeps the dim half's floor and furniture above ink, so the options differ most in the far walls, the ceiling's dim part and the moon's patch"
+   },
+   "oven": {
+    "label": "the oven room",
+    "mix": {
+     "candle": 1.0,
+     "fire": 4.0,
+     "fill": 0.03
+    }
+   }
+  },
+  "note": "numbers: meshy_room_build.light_numbers (display luminance 0..255)",
+  "exposureFrom": [
+   "co.lt_bulb",
+   "co.lt_oven"
+  ],
+  "hosts": [
+   "co.wall_bulb",
+   "co.brick_oven"
+  ]
+ },
+ "spots": [
+  {
+   "id": "co.bread_rack",
+   "kind": "hide",
+   "variant": "breadRack",
+   "tile": [
+    1,
+    3
+   ],
+   "tileCentre": [
+    -4.5,
+    1.5
+   ],
+   "piece": "co.bread_rack",
+   "centre": [
+    -4.852,
+    1.5
+   ],
+   "box": [
+    -4.98,
+    0.998,
+    0.0,
+    -4.723,
+    2.002,
+    2.08
+   ],
+   "fromTileM": 0.352,
+   "face": "E",
+   "bodyNearestM": {
+    "r0.30": 0.297,
+    "r0.35": 0.353,
+    "r0.40": 0.399
+   }
+  },
+  {
+   "id": "co.wood_box",
+   "kind": "body",
+   "variant": "woodBox",
+   "tile": [
+    10,
+    7
+   ],
+   "tileCentre": [
+    4.5,
+    -2.5
+   ],
+   "piece": "co.wood_box",
+   "centre": [
+    4.397,
+    -2.5
+   ],
+   "box": [
+    3.814,
+    -2.765,
+    0.0,
+    4.98,
+    -2.235,
+    0.464
+   ],
+   "fromTileM": 0.103,
+   "face": "W",
+   "bodyNearestM": {
+    "r0.30": 0.176,
+    "r0.35": 0.203,
+    "r0.40": 0.221
+   }
+  }
+ ],
+ "pillows": [],
+ "area": {
+  "name": "Area_room_crumb_oven",
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "extras": {
+   "wdi_indoor": true,
+   "wdi_exposure": 1.365,
+   "wdi_baked": true,
+   "wdi_k": 0.7326007326007324,
+   "wdi_scene": "crumb_oven",
+   "wdi_name": "Crumb's oven room",
+   "wdi_light_mode": "COMPAT",
+   "wdi_color0": "baked diffuse light (direct + indirect) x wdi_k, linear, FLOAT VEC3; unlit materials"
+  }
+ },
+ "bounds": {
+  "room": [
+   -5.0,
+   -4.0,
+   0.0,
+   5.0,
+   4.0,
+   3.0
+  ],
+  "wallThickness": 0.3
+ },
+ "openings": [
+  {
+   "id": "co.door",
+   "kind": "door",
+   "side": "S",
+   "tile": [
+    5,
+    9
+   ],
+   "at": -0.5,
+   "a": -0.95,
+   "b": -0.05,
+   "z0": 0.0,
+   "z1": 2.15,
+   "style": "panel",
+   "portal": "co.door",
+   "prop": null,
+   "outside": null,
+   "foot": [
+    -0.5,
+    -4.0
+   ]
+  }
+ ],
+ "sceneFlags": {
+  "dark": false
+ },
+ "spawns": [
+  {
+   "name": "Spawn_crumb_oven_door",
+   "local": [
+    -0.5,
+    -3.15,
+    0.0
+   ],
+   "facing": "n",
+   "label": "By the door to the bakery",
+   "district": "Crumb's oven room",
+   "tile": [
+    5,
+    8
+   ],
+   "moved": {
+    "fromM": [
+     -0.5,
+     -3.5
+    ],
+    "sideRunBeforeM": 0.5,
+    "sideRunM": 0.85
+   }
+  }
+ ],
+ "portals": [
+  {
+   "name": "Portal_co.door",
+   "id": "co.door",
+   "local": [
+    -0.5,
+    -4.0,
+    0.0
+   ],
+   "to": "bakery",
+   "toSpawn": "oven_room",
+   "kind": "door",
+   "tile": [
+    5,
+    9
+   ],
+   "placed": "door_foot",
+   "opening": "co.door",
+   "noise": "door",
+   "oneWay": false,
+   "elevationDelta": 0
+  }
+ ],
+ "lights": [
+  {
+   "name": "crumb_oven_Light_co_lt_bulb",
+   "id": "co.lt_bulb",
+   "kind": "lamp",
+   "type": "POINT",
+   "location": [
+    -2.5,
+    3.797,
+    1.912
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 27.8388,
+   "gltfIntensity": 2.21534,
+   "role": "lamp",
+   "group": "candle",
+   "lightName": "co.lt_bulb",
+   "anchor": {
+    "piece": "co.wall_bulb",
+    "name": "flame"
+   },
+   "at": [
+    -2.5,
+    3.7972,
+    1.9
+   ]
+  },
+  {
+   "name": "crumb_oven_Light_co_lt_oven",
+   "id": "co.lt_oven",
+   "kind": "fire",
+   "type": "POINT",
+   "location": [
+    1.0,
+    2.26,
+    0.992
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 234.4322,
+   "gltfIntensity": 18.65552,
+   "role": "fire",
+   "group": "fire",
+   "lightName": "co.lt_oven",
+   "anchor": {
+    "piece": "co.brick_oven",
+    "name": "fire"
+   },
+   "at": [
+    1.0,
+    2.26,
+    0.98
+   ]
+  }
+ ],
+ "lightsDropped": [],
+ "bakeGroups": [
+  {
+   "group": "candle",
+   "lights": [
+    "co.lt_bulb"
+   ],
+   "vertices": 115385,
+   "seconds": null
+  },
+  {
+   "group": "fire",
+   "lights": [
+    "co.lt_oven"
+   ],
+   "vertices": 115385,
+   "seconds": null
+  },
+  {
+   "group": "fill",
+   "lights": [
+    "fill panel"
+   ],
+   "vertices": 115385,
+   "seconds": null
+  }
+ ],
+ "glows": [
+  {
+   "name": "crumb_oven_co_brick_oven_glow",
+   "light": null,
+   "piece": "co.brick_oven",
+   "shape": "box",
+   "material": "M_coal",
+   "points": [
+    [
+     1.0,
+     2.46,
+     0.812
+    ]
+   ]
+  }
+ ],
+ "exposure": {
+  "E": 1.0,
+  "E_pool": 0.7052805663809111,
+  "E_cap": 13.84367455475104,
+  "pool_p90": 0.11100628417922714,
+  "hot_p99": 0.554055649198721,
+  "hot_p99_display": 0.7008749276739413,
+  "far_p2": 0.0006857339275948502,
+  "far_p10": 0.000878824682691153,
+  "ink_D": 0.01101676564186678,
+  "far_p2_over_ink": 0.06224457793573008,
+  "far_p10_over_ink": 0.0797715691937182,
+  "far_p10_display": 0.0011210006688568035,
+  "ink_display": 0.07902901960784313,
+  "pool_p90_each": [
+   0.111006,
+   0.068157
+  ],
+  "k": 0.7326007326007324,
+  "wdi_exposure": 1.3650000000000002,
+  "ink_target_luma": 22.65,
+  "below_ink_vertices": 99895,
+  "total_vertices": 115385,
+  "below_ink_share": 0.8658,
+  "lilac_fixed_vertices": 0,
+  "purple_guard_vertices": 52,
+  "step_ratio": 2.5,
+  "step_raised_vertices": 1149,
+  "hot_eased_vertices": 1486,
+  "share_at_floor": {
+   "crumb_oven_Door_co_door": 1.0,
+   "crumb_oven_co_water_bucket": 1.0,
+   "crumb_oven_co_wood_box": 1.0,
+   "crumb_oven_Skirting": 0.933,
+   "crumb_oven_co_peel_rack": 0.925,
+   "crumb_oven_co_cooling_rack_0": 0.799,
+   "crumb_oven_co_cooling_rack_1": 0.79,
+   "crumb_oven_co_brick_oven": 0.741,
+   "crumb_oven_Floor": 0.715,
+   "crumb_oven_co_log_basket_0": 0.64,
+   "crumb_oven_DoorKnob_co_door": 0.548,
+   "crumb_oven_co_bread_rack": 0.536
+  },
+  "corners": {
+   "SW": {
+    "vertices": 1080,
+    "raw_median_ink": 0.28,
+    "raw_p5_ink": 0.05,
+    "lifted_median_ink": 1.2,
+    "lifted_p5_ink": 1.17,
+    "display_median": 0.097
+   },
+   "SE": {
+    "vertices": 1080,
+    "raw_median_ink": 0.31,
+    "raw_p5_ink": 0.05,
+    "lifted_median_ink": 1.21,
+    "lifted_p5_ink": 1.18,
+    "display_median": 0.098
+   },
+   "NW": {
+    "vertices": 981,
+    "raw_median_ink": 0.44,
+    "raw_p5_ink": 0.27,
+    "lifted_median_ink": 1.79,
+    "lifted_p5_ink": 1.18,
+    "display_median": 0.142
+   },
+   "NE": {
+    "vertices": 188,
+    "raw_median_ink": 0.61,
+    "raw_p5_ink": 0.19,
+    "lifted_median_ink": 1.36,
+    "lifted_p5_ink": 1.26,
+    "display_median": 0.11
+   }
+  },
+  "bakeSeconds": 0.0,
+  "samples": 0,
+  "light": "oven",
+  "weights": {
+   "candle": 1.0,
+   "fire": 4.0,
+   "fill": 0.03
+  },
+  "lightNumbers": {
+   "candle_wall": 46.3,
+   "far_wall": 25.1,
+   "far_wall_is": "Wall_S",
+   "far_over_candle": 0.542,
+   "dim_floor": 42.8
+  }
+ },
+ "counts": {
+  "triangles": 191545,
+  "vertices": 115393
+ },
+ "perObject": {
+  "crumb_oven_Floor": [
+   64000,
+   32361
+  ],
+  "crumb_oven_Ceiling": [
+   16000,
+   8181
+  ],
+  "crumb_oven_Wall_S": [
+   11972,
+   6633
+  ],
+  "crumb_oven_Wall_E": [
+   9920,
+   5152
+  ],
+  "crumb_oven_Wall_N": [
+   12400,
+   6432
+  ],
+  "crumb_oven_Wall_W": [
+   9920,
+   5152
+  ],
+  "crumb_oven_Skirting": [
+   5256,
+   3068
+  ],
+  "crumb_oven_Door_co_door": [
+   3804,
+   1950
+  ],
+  "crumb_oven_DoorKnob_co_door": [
+   472,
+   250
+  ],
+  "crumb_oven_co_brick_oven": [
+   4068,
+   2192
+  ],
+  "crumb_oven_co_peel_rack": [
+   608,
+   306
+  ],
+  "crumb_oven_co_wall_bulb": [
+   5114,
+   4220
+  ],
+  "crumb_oven_co_bread_shelf": [
+   2685,
+   1948
+  ],
+  "crumb_oven_co_bread_shelf_b": [
+   2685,
+   1948
+  ],
+  "crumb_oven_co_log_basket_0": [
+   4462,
+   3055
+  ],
+  "crumb_oven_co_log_basket_1": [
+   4462,
+   3055
+  ],
+  "crumb_oven_co_cooling_rack_0": [
+   8474,
+   8436
+  ],
+  "crumb_oven_co_cooling_rack_1": [
+   8474,
+   8436
+  ],
+  "crumb_oven_co_bread_rack": [
+   2769,
+   1992
+  ],
+  "crumb_oven_co_flour_sacks": [
+   5256,
+   3906
+  ],
+  "crumb_oven_co_water_bucket": [
+   3368,
+   2856
+  ],
+  "crumb_oven_co_wood_box": [
+   5364,
+   3856
+  ],
+  "crumb_oven_co_brick_oven_glow": [
+   12,
+   8
+  ]
+ },
+ "materials": [
+  {
+   "name": "crumb_oven_M_floor",
+   "kind": "surface",
+   "image": "crumb_oven_T_floor",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.95,
+    0.93,
+    0.88
+   ],
+   "albedo": [
+    0.0906,
+    0.0753,
+    0.0559
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_oven_M_wall",
+   "kind": "surface",
+   "image": "crumb_oven_T_plaster",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.2373,
+    0.2052,
+    0.1489
+   ],
+   "albedo": [
+    0.1946,
+    0.1683,
+    0.1221
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_oven_M_ceiling",
+   "kind": "surface",
+   "image": "crumb_oven_T_plaster",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.3719,
+    0.3248,
+    0.225
+   ],
+   "albedo": [
+    0.305,
+    0.2664,
+    0.1845
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_oven_M_wood",
+   "kind": "surface",
+   "image": "crumb_oven_T_wood",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.0532,
+    0.0284,
+    0.0145
+   ],
+   "albedo": [
+    0.0452,
+    0.0242,
+    0.0123
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_oven_M_brass",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.2623,
+    0.1441,
+    0.0319
+   ],
+   "albedo": [
+    0.2623,
+    0.1441,
+    0.0319
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_oven_M_iron",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.035,
+    0.034,
+    0.033
+   ],
+   "albedo": [
+    0.035,
+    0.034,
+    0.033
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_oven_M_stone_wall",
+   "kind": "surface",
+   "image": "crumb_oven_T_stone_wall",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.92,
+    0.9,
+    0.86
+   ],
+   "albedo": [
+    0.0876,
+    0.0727,
+    0.0545
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_oven_M_soot",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.0242,
+    0.0185,
+    0.016
+   ],
+   "albedo": [
+    0.0242,
+    0.0185,
+    0.016
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_oven_M_industrial_wall_bracket",
+   "kind": "surface",
+   "image": "crumb_oven_T_industrial_wall_bracket",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1426,
+    0.11,
+    0.0839
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_oven_M_industrial_wall_bracket_bulb",
+   "kind": "surface",
+   "image": "crumb_oven_T_industrial_wall_bracket_bulb",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.4558,
+    0.4554,
+    0.4549
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_oven_M_Shelf_01",
+   "kind": "surface",
+   "image": "crumb_oven_T_Shelf_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.3289,
+    0.3197,
+    0.3102
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_oven_M_wicker_basket_02",
+   "kind": "surface",
+   "image": "crumb_oven_T_wicker_basket_02",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.398,
+    0.1976,
+    0.0801
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_oven_M_worn_metal_rack",
+   "kind": "surface",
+   "image": "crumb_oven_T_worn_metal_rack",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1534,
+    0.1309,
+    0.1005
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_oven_M_flour_sacks_Material_0",
+   "kind": "surface",
+   "image": "crumb_oven_T_flour_sacks_Material_0",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.4296,
+    0.3633,
+    0.2844
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_oven_M_wooden_bucket_01",
+   "kind": "surface",
+   "image": "crumb_oven_T_wooden_bucket_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1202,
+    0.0524,
+    0.0232
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_oven_M_wooden_crate_02",
+   "kind": "surface",
+   "image": "crumb_oven_T_wooden_crate_02",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.09,
+    0.0482,
+    0.0231
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_oven_M_coal",
+   "kind": "emit",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.9523809523809522,
+    0.3076923076923076,
+    0.043956043956043946
+   ]
+  }
+ ],
+ "pieces": [
+  {
+   "id": "co.brick_oven",
+   "slug": "hearth",
+   "size": [
+    2.0,
+    2.0,
+    2.999
+   ],
+   "box": [
+    0.0,
+    1.98,
+    0.0,
+    2.0,
+    3.98,
+    2.999
+   ],
+   "centre": [
+    1.0,
+    2.98
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    1.0
+   ],
+   "spec": {
+    "model": "hearth",
+    "style": "oven",
+    "size": [
+     2.0,
+     2.0,
+     1.35
+    ],
+    "surface": "stone",
+    "opening": [
+     0.56,
+     0.4
+    ],
+    "sill": 0.8,
+    "ledge": {
+     "depth": 0.2,
+     "thickness": 0.08,
+     "width": 1.06
+    },
+    "dome": {
+     "height": 0.5
+    },
+    "breast": {
+     "width": 0.7,
+     "depth": 0.5,
+     "to": "ceiling"
+    },
+    "firebox": {
+     "glow": {
+      "shape": "box",
+      "material": "coal"
+     }
+    }
+   },
+   "tile": [
+    6,
+    2
+   ],
+   "tileCentre": [
+    0.5,
+    2.5
+   ],
+   "fromTileM": 0.693,
+   "fromTileXY": [
+    0.5,
+    0.48
+   ],
+   "refXY": [
+    1.0,
+    3.0
+   ],
+   "fromRefM": 0.02,
+   "made": {
+    "style": "oven",
+    "surface": "stone",
+    "opening": [
+     0.56,
+     0.4
+    ],
+    "sill": 0.8,
+    "ledge": [
+     0.72,
+     0.8
+    ],
+    "firebox": {
+     "y": [
+      -0.8,
+      0.75
+     ],
+     "depth": 1.55,
+     "z": [
+      0.8,
+      1.2
+     ]
+    },
+    "domeTop": 1.85,
+    "breastTop": 3.0,
+    "dress": [],
+    "mirrorGlassFaces": 0,
+    "fire": [
+     1.0,
+     2.26,
+     0.98
+    ]
+   }
+  },
+  {
+   "id": "co.peel_rack",
+   "slug": "box",
+   "size": [
+    0.8,
+    0.12,
+    1.6
+   ],
+   "box": [
+    -3.9,
+    3.86,
+    0.4,
+    -3.1,
+    3.98,
+    2.0
+   ],
+   "centre": [
+    -3.5,
+    3.92
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -3.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.8,
+     0.12,
+     1.6
+    ],
+    "label": "Peel rack: a wall rail hung with the long wooden bread peels"
+   },
+   "tile": [
+    2,
+    0
+   ],
+   "tileCentre": [
+    -3.5,
+    4.5
+   ],
+   "fromTileM": 0.58,
+   "fromTileXY": [
+    0.0,
+    -0.58
+   ],
+   "refXY": [
+    -3.5,
+    4.5
+   ],
+   "fromRefM": 0.58,
+   "rise": 0.4
+  },
+  {
+   "id": "co.wall_bulb",
+   "slug": "industrial_wall_sconce",
+   "size": [
+    0.15,
+    0.252,
+    0.342
+   ],
+   "box": [
+    -2.575,
+    3.728,
+    1.9,
+    -2.425,
+    3.98,
+    2.242
+   ],
+   "centre": [
+    -2.5,
+    3.854
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -2.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "industrial_wall_sconce",
+    "scale": 1.0,
+    "lod": 0.5,
+    "anchors": {
+     "flame": [
+      0.0,
+      -0.057,
+      0.0
+     ]
+    }
+   },
+   "tile": [
+    3,
+    0
+   ],
+   "tileCentre": [
+    -2.5,
+    4.5
+   ],
+   "fromTileM": 0.646,
+   "fromTileXY": [
+    0.0,
+    -0.646
+   ],
+   "refXY": [
+    -2.5,
+    4.5
+   ],
+   "fromRefM": 0.646,
+   "rise": 1.9
+  },
+  {
+   "id": "co.bread_shelf",
+   "slug": "Shelf_01",
+   "size": [
+    0.903,
+    0.231,
+    1.872
+   ],
+   "box": [
+    -1.952,
+    3.749,
+    0.0,
+    -1.048,
+    3.98,
+    1.872
+   ],
+   "centre": [
+    -1.5,
+    3.864
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -1.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "Shelf_01",
+    "scale": 0.9,
+    "lod": 0.5
+   },
+   "tile": [
+    4,
+    0
+   ],
+   "tileCentre": [
+    -1.5,
+    4.5
+   ],
+   "fromTileM": 0.636,
+   "fromTileXY": [
+    0.0,
+    -0.636
+   ],
+   "refXY": [
+    -1.5,
+    4.5
+   ],
+   "fromRefM": 0.636
+  },
+  {
+   "id": "co.bread_shelf_b",
+   "slug": "Shelf_01",
+   "size": [
+    0.903,
+    0.231,
+    1.872
+   ],
+   "box": [
+    3.048,
+    3.749,
+    0.0,
+    3.952,
+    3.98,
+    1.872
+   ],
+   "centre": [
+    3.5,
+    3.864
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    3.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "Shelf_01",
+    "scale": 0.9,
+    "lod": 0.5
+   },
+   "tile": [
+    9,
+    0
+   ],
+   "tileCentre": [
+    3.5,
+    4.5
+   ],
+   "fromTileM": 0.636,
+   "fromTileXY": [
+    0.0,
+    -0.636
+   ],
+   "refXY": [
+    3.5,
+    4.5
+   ],
+   "fromRefM": 0.636
+  },
+  {
+   "id": "co.log_basket_0",
+   "slug": "wicker_basket_02",
+   "size": [
+    0.485,
+    0.357,
+    0.281
+   ],
+   "box": [
+    -4.743,
+    3.322,
+    0.0,
+    -4.257,
+    3.678,
+    0.281
+   ],
+   "centre": [
+    -4.5,
+    3.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -4.5,
+    3.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wicker_basket_02",
+    "scale": 1.4,
+    "lod": 0.25
+   },
+   "tile": [
+    1,
+    1
+   ],
+   "tileCentre": [
+    -4.5,
+    3.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    -4.5,
+    3.5
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "co.log_basket_1",
+   "slug": "wicker_basket_02",
+   "size": [
+    0.357,
+    0.485,
+    0.281
+   ],
+   "box": [
+    2.322,
+    2.257,
+    0.0,
+    2.678,
+    2.743,
+    0.281
+   ],
+   "centre": [
+    2.5,
+    2.5
+   ],
+   "face": "W",
+   "place": [
+    "at",
+    2.5,
+    2.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wicker_basket_02",
+    "scale": 1.4,
+    "lod": 0.25
+   },
+   "tile": [
+    8,
+    2
+   ],
+   "tileCentre": [
+    2.5,
+    2.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    2.5,
+    2.5
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "co.cooling_rack_0",
+   "slug": "worn_metal_rack",
+   "size": [
+    0.6,
+    0.915,
+    1.9
+   ],
+   "box": [
+    4.38,
+    3.042,
+    0.0,
+    4.98,
+    3.958,
+    1.9
+   ],
+   "centre": [
+    4.68,
+    3.5
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    3.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "worn_metal_rack",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "tile": [
+    10,
+    1
+   ],
+   "tileCentre": [
+    4.5,
+    3.5
+   ],
+   "fromTileM": 0.18,
+   "fromTileXY": [
+    0.18,
+    0.0
+   ],
+   "refXY": [
+    4.5,
+    3.5
+   ],
+   "fromRefM": 0.18
+  },
+  {
+   "id": "co.cooling_rack_1",
+   "slug": "worn_metal_rack",
+   "size": [
+    0.6,
+    0.915,
+    1.9
+   ],
+   "box": [
+    4.38,
+    2.042,
+    0.0,
+    4.98,
+    2.958,
+    1.9
+   ],
+   "centre": [
+    4.68,
+    2.5
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    2.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "worn_metal_rack",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "tile": [
+    10,
+    2
+   ],
+   "tileCentre": [
+    4.5,
+    2.5
+   ],
+   "fromTileM": 0.18,
+   "fromTileXY": [
+    0.18,
+    0.0
+   ],
+   "refXY": [
+    4.5,
+    2.5
+   ],
+   "fromRefM": 0.18
+  },
+  {
+   "id": "co.bread_rack",
+   "slug": "Shelf_01",
+   "size": [
+    0.257,
+    1.003,
+    2.08
+   ],
+   "box": [
+    -4.98,
+    0.998,
+    0.0,
+    -4.723,
+    2.002,
+    2.08
+   ],
+   "centre": [
+    -4.852,
+    1.5
+   ],
+   "face": "E",
+   "place": [
+    "wall",
+    "W",
+    1.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "Shelf_01",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "tile": [
+    1,
+    3
+   ],
+   "tileCentre": [
+    -4.5,
+    1.5
+   ],
+   "fromTileM": 0.352,
+   "fromTileXY": [
+    -0.352,
+    0.0
+   ],
+   "refXY": [
+    -4.5,
+    1.5
+   ],
+   "fromRefM": 0.352
+  },
+  {
+   "id": "co.flour_sacks",
+   "slug": "flour_sacks",
+   "size": [
+    0.34,
+    0.9,
+    0.542
+   ],
+   "box": [
+    -4.98,
+    -1.95,
+    0.0,
+    -4.64,
+    -1.05,
+    0.542
+   ],
+   "centre": [
+    -4.81,
+    -1.5
+   ],
+   "face": "E",
+   "place": [
+    "wall",
+    "W",
+    -1.5
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "flour_sacks",
+    "size": 0.9
+   },
+   "tile": [
+    1,
+    6
+   ],
+   "tileCentre": [
+    -4.5,
+    -1.5
+   ],
+   "fromTileM": 0.31,
+   "fromTileXY": [
+    -0.31,
+    0.0
+   ],
+   "refXY": [
+    -4.5,
+    -1.5
+   ],
+   "fromRefM": 0.31
+  },
+  {
+   "id": "co.water_bucket",
+   "slug": "wooden_bucket_01",
+   "size": [
+    0.341,
+    0.367,
+    0.551
+   ],
+   "box": [
+    -4.98,
+    -2.684,
+    0.0,
+    -4.639,
+    -2.316,
+    0.551
+   ],
+   "centre": [
+    -4.809,
+    -2.5
+   ],
+   "face": "E",
+   "place": [
+    "wall",
+    "W",
+    -2.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_bucket_01",
+    "scale": 1.0,
+    "lod": 0.4
+   },
+   "tile": [
+    1,
+    7
+   ],
+   "tileCentre": [
+    -4.5,
+    -2.5
+   ],
+   "fromTileM": 0.309,
+   "fromTileXY": [
+    -0.309,
+    0.0
+   ],
+   "refXY": [
+    -4.5,
+    -2.5
+   ],
+   "fromRefM": 0.309
+  },
+  {
+   "id": "co.wood_box",
+   "slug": "wooden_crate_02",
+   "size": [
+    1.166,
+    0.529,
+    0.464
+   ],
+   "box": [
+    3.814,
+    -2.765,
+    0.0,
+    4.98,
+    -2.235,
+    0.464
+   ],
+   "centre": [
+    4.397,
+    -2.5
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    -2.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_crate_02",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "tile": [
+    10,
+    7
+   ],
+   "tileCentre": [
+    4.5,
+    -2.5
+   ],
+   "fromTileM": 0.103,
+   "fromTileXY": [
+    -0.103,
+    0.0
+   ],
+   "refXY": [
+    4.5,
+    -2.5
+   ],
+   "fromRefM": 0.103
+  }
+ ],
+ "greyBoxes": [
+  {
+   "id": "co.peel_rack",
+   "label": "Peel rack: a wall rail hung with the long wooden bread peels",
+   "size": [
+    0.8,
+    0.12,
+    1.6
+   ],
+   "box": [
+    -3.9,
+    3.86,
+    0.4,
+    -3.1,
+    3.98,
+    2.0
+   ]
+  }
+ ],
+ "coverage": {
+  "co.brick_oven": {
+   "by": "piece",
+   "id": "co.brick_oven"
+  },
+  "co.peel_rack": {
+   "by": "piece",
+   "id": "co.peel_rack"
+  },
+  "co.wall_bulb": {
+   "by": "piece",
+   "id": "co.wall_bulb"
+  },
+  "co.bread_shelf": {
+   "by": "piece",
+   "id": "co.bread_shelf"
+  },
+  "co.bread_shelf_b": {
+   "by": "piece",
+   "id": "co.bread_shelf_b"
+  },
+  "co.log_basket_0": {
+   "by": "piece",
+   "id": "co.log_basket_0"
+  },
+  "co.log_basket_1": {
+   "by": "piece",
+   "id": "co.log_basket_1"
+  },
+  "co.cooling_rack_0": {
+   "by": "piece",
+   "id": "co.cooling_rack_0"
+  },
+  "co.cooling_rack_1": {
+   "by": "piece",
+   "id": "co.cooling_rack_1"
+  },
+  "co.bread_rack": {
+   "by": "piece",
+   "id": "co.bread_rack"
+  },
+  "co.flour_sacks": {
+   "by": "piece",
+   "id": "co.flour_sacks"
+  },
+  "co.water_bucket": {
+   "by": "piece",
+   "id": "co.water_bucket"
+  },
+  "co.wood_box": {
+   "by": "piece",
+   "id": "co.wood_box"
+  }
+ },
+ "skip": {},
+ "noColor0": [
+  "co.brick_oven:glow"
+ ],
+ "collision": {
+  "name": "HM_Collision_room_crumb_oven",
+  "boxes": 92,
+  "triangles": 1104,
+  "boxesSha1": "43be18a85788e3c223366eb6c77c63f35dbabaa0"
+ },
+ "walk": {
+  "r0.30": {
+   "spawnFree": true,
+   "reachableShare": 0.759,
+   "tilesReached": 68,
+   "tilesNotReached": [],
+   "portalNearestReachM": 0.31,
+   "portalFires": true,
+   "pieceNearestM": {
+    "co.brick_oven": 0.11,
+    "co.peel_rack": 0.309,
+    "co.wall_bulb": 0.038,
+    "co.bread_shelf": 0.293,
+    "co.bread_shelf_b": 0.293,
+    "co.log_basket_0": 0.0,
+    "co.log_basket_1": 0.0,
+    "co.cooling_rack_0": 0.31,
+    "co.cooling_rack_1": 0.31,
+    "co.bread_rack": 0.297,
+    "co.flour_sacks": 0.064,
+    "co.water_bucket": 0.111,
+    "co.wood_box": 0.176
+   }
+  },
+  "r0.35": {
+   "spawnFree": true,
+   "reachableShare": 0.736,
+   "tilesReached": 68,
+   "tilesNotReached": [],
+   "portalNearestReachM": 0.35,
+   "portalFires": true,
+   "pieceNearestM": {
+    "co.brick_oven": 0.166,
+    "co.peel_rack": 0.357,
+    "co.wall_bulb": 0.098,
+    "co.bread_shelf": 0.347,
+    "co.bread_shelf_b": 0.347,
+    "co.log_basket_0": 0.0,
+    "co.log_basket_1": 0.0,
+    "co.cooling_rack_0": 0.37,
+    "co.cooling_rack_1": 0.356,
+    "co.bread_rack": 0.353,
+    "co.flour_sacks": 0.092,
+    "co.water_bucket": 0.145,
+    "co.wood_box": 0.203
+   }
+  },
+  "r0.40": {
+   "spawnFree": true,
+   "reachableShare": 0.713,
+   "tilesReached": 68,
+   "tilesNotReached": [],
+   "portalNearestReachM": 0.41,
+   "portalFires": true,
+   "pieceNearestM": {
+    "co.brick_oven": 0.21,
+    "co.peel_rack": 0.407,
+    "co.wall_bulb": 0.138,
+    "co.bread_shelf": 0.394,
+    "co.bread_shelf_b": 0.394,
+    "co.log_basket_0": 0.0,
+    "co.log_basket_1": 0.0,
+    "co.cooling_rack_0": 0.41,
+    "co.cooling_rack_1": 0.407,
+    "co.bread_rack": 0.399,
+    "co.flour_sacks": 0.106,
+    "co.water_bucket": 0.18,
+    "co.wood_box": 0.221
+   }
+  }
+ },
+ "checks": {
+  "intersections": [],
+  "floating": [
+   {
+    "id": "co.peel_rack",
+    "bottomZ": 0.4
+   },
+   {
+    "id": "co.wall_bulb",
+    "bottomZ": 1.9
+   }
+  ],
+  "backed": {
+   "co.brick_oven": {
+    "N": 0.02
+   },
+   "co.peel_rack": {
+    "N": 0.02
+   },
+   "co.wall_bulb": {
+    "N": 0.02
+   },
+   "co.bread_shelf": {
+    "N": 0.02
+   },
+   "co.bread_shelf_b": {
+    "N": 0.02
+   },
+   "co.log_basket_0": {},
+   "co.log_basket_1": {},
+   "co.cooling_rack_0": {
+    "N": 0.042,
+    "E": 0.02
+   },
+   "co.cooling_rack_1": {
+    "E": 0.02
+   },
+   "co.bread_rack": {
+    "W": 0.02
+   },
+   "co.flour_sacks": {
+    "W": 0.02
+   },
+   "co.water_bucket": {
+    "W": 0.02
+   },
+   "co.wood_box": {
+    "E": 0.02
+   }
+  }
+ },
+ "notes": [],
+ "polyHaven": {
+  "models": [
+   "Shelf_01",
+   "industrial_wall_sconce",
+   "wicker_basket_02",
+   "wooden_bucket_01",
+   "wooden_crate_02",
+   "worn_metal_rack"
+  ],
+  "textures": [
+   "beige_wall_001",
+   "dark_wood",
+   "rock_wall_08"
+  ]
+ },
+ "meshy": [
+  "flour_sacks"
+ ],
+ "needsOwner": [
+  {
+   "id": "co.bread_rack",
+   "what": "spot",
+   "piece": "co.bread_rack",
+   "fromM": 0.352,
+   "moved": null,
+   "show": false
+  },
+  {
+   "id": "co.brick_oven",
+   "what": "task",
+   "piece": "co.brick_oven",
+   "fromM": 0.02,
+   "moved": null,
+   "show": false
+  },
+  {
+   "id": "co.wood_box",
+   "what": "spot",
+   "piece": "co.wood_box",
+   "fromM": 0.103,
+   "moved": null,
+   "show": false
+  }
+ ],
+ "seconds": 26.3
+}

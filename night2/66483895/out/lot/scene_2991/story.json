@@ -1,0 +1,100 @@
+{
+ "scene": "scene_2991",
+ "family": "mall",
+ "title": "The soft play and the carousel",
+ "fixes": [],
+ "added": [],
+ "props": [
+  {
+   "id": "poster",
+   "type": "poster",
+   "status": "placed",
+   "objects": [
+    "RF_scene_2991_Story_poster"
+   ],
+   "mode": "wall",
+   "at": [
+    -0.056,
+    6.996,
+    1.45
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 2,
+   "what": "the lost child point sign",
+   "seconds": 0.7
+  },
+  {
+   "id": "ticket",
+   "type": "ticket",
+   "status": "placed",
+   "objects": [
+    "RF_scene_2991_Story_ticket"
+   ],
+   "mode": "floor",
+   "at": [
+    -5.53,
+    6.172,
+    -0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a ride token ticket",
+   "seconds": 1.0
+  }
+ ],
+ "devices": [],
+ "beats": [
+  {
+   "id": "sky",
+   "focus": [
+    "~[Ss]ky|Ceiling",
+    "col:Carousel_Ceiling"
+   ],
+   "resolved": "['Carousel_Ceiling', 'decor_Sky_Cove_Carousel']"
+  },
+  {
+   "id": "main",
+   "focus": [
+    "Carousel_Centre",
+    "~^Carousel_Centre($|[_.])",
+    "col:Carousel_Centre"
+   ],
+   "resolved": "['Carousel_Centre']"
+  },
+  {
+   "id": "prop",
+   "focus": [
+    "@prop:poster"
+   ],
+   "resolved": "['RF_scene_2991_Story_poster']"
+  },
+  {
+   "id": "mannequin",
+   "focus": [
+    "Spot_mannequin_1",
+    "~Spot_mannequin"
+   ],
+   "resolved": "['Spot_mannequin_1']"
+  },
+  {
+   "id": "horses",
+   "focus": [
+    "col:Horse_Pole_1",
+    "~Horse"
+   ],
+   "resolved": "{'min': [11.960000038146973, -0.03999999910593033, 0.3000001907348633], 'max': [12.039999961853027, 0.03999999910593033, 4.5], 'label': 'collider Horse_Pole_1'}"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_entrance",
+  "RF_Cam_Story_02_low",
+  "RF_Cam_Story_03_establishing",
+  "RF_Cam_Story_04_reveal",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_low",
+  "RF_Cam_Story_07_dutch"
+ ],
+ "seconds": 44.8
+}

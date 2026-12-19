@@ -1,0 +1,373 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "caves",
+ "scene": "under_levels",
+ "tag": "under_levels",
+ "tier": 3,
+ "built": "/workspace/job/out/wdi/under_levels/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 12:54:35",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.2,
+  "import_script": 0.0,
+  "refine": 33.9,
+  "measure_after": 0.1,
+  "pack": 0.0,
+  "save": 0.6,
+  "total": 34.9
+ },
+ "tris_before": {
+  "objects": 53,
+  "tris": 476201,
+  "tris_with_instances": 476201
+ },
+ "script": "/workspace/job/refine/wdi/caves/refine_caves.py",
+ "refine": {
+  "changed": [
+   {
+    "replaced": [
+     "HM_Collision_under_levels"
+    ],
+    "why": "the walk collision mesh (no material); kept, hidden"
+   },
+   {
+    "what": "shell smoothed (Laplacian, 8 iterations): the stripes were the marching-cubes grid; 62% of the sampled shell vertices sat on its 0.125 m levels"
+   },
+   {
+    "what": "builder materials relit (unlit export tree -> Principled, same image and factor)",
+    "materials": 15
+   },
+   {
+    "what": "cave materials: palette albedo (_tint) on the scans' relief, wet gloss from _wet; iron and water fixed",
+    "tinted": 14,
+    "iron": 0,
+    "water": 1,
+    "ph_rock": 10,
+    "wall": "rock_boulder_cracked",
+    "floor": "rocks_ground_04"
+   },
+   {
+    "replaced": [
+     "um_levels_form_rock_granite",
+     "um_levels_form_speleothem_flowstone"
+    ],
+    "why": "smooth builder cones and pillars -> rippled stalactites, rimmed stalagmites, columns (rebuilt in place); the rest of each object kept in an RF copy"
+   },
+   {
+    "what": "formations: 15 speleothems rebuilt (0 columns), 0 drops; the rest of 2 formation objects kept as built",
+    "objects": 3
+   },
+   {
+    "what": "rubble and scree at the wall foot: 801 stones, 18 fallen blocks (instanced)",
+    "objects": 14
+   },
+   {
+    "what": "hewn oak sets in the mine drifts: 61",
+    "objects": 1
+   },
+   {
+    "what": "leftovers (mine): ore_cart at the wall foot, on level floor"
+   },
+   {
+    "what": "Lamp_0: an oil lamp on an iron crook (Spawn_undermere_levels)",
+    "objects": 2
+   },
+   {
+    "what": "Lamp_1: an oil lamp on an iron crook (Spawn_undermere_seam_levels_adit_a_1)",
+    "objects": 2
+   },
+   {
+    "what": "Lamp_2: an oil lamp on an iron crook (Spawn_undermere_seam_spar_levels_b_1)",
+    "objects": 2
+   },
+   {
+    "what": "Lamp_3: an oil lamp on an iron crook (Spawn_undermere_seam_white_levels_b_1)",
+    "objects": 2
+   },
+   {
+    "what": "the builder's light points as film lights: the gate lamp and 2 fill points (at most 10 W, a twentieth of a lamp)"
+   },
+   {
+    "what": "true rock displacement: 13 shell chunks near the cameras subdivided (simple, render level 1)"
+   },
+   {
+    "what": "story round: 2 lore props placed and contact-checked (<= 5 mm), 0 period devices, 4 story cameras",
+    "objects": 2
+   },
+   {
+    "what": "a thin damp haze through the section (depth)",
+    "objects": 1
+   }
+  ],
+  "kept": [
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     99.85,
+     9.5,
+     -15.965
+    ],
+    "target": [
+     107.85,
+     9.5,
+     -16.315
+    ],
+    "lens": 20.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     142.01,
+     7.15,
+     -3.2
+    ],
+    "target": [
+     126.47,
+     1.57,
+     -16.001
+    ],
+    "lens": 16.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     125.265,
+     0.58,
+     -15.499
+    ],
+    "target": [
+     123.365,
+     3.871,
+     -15.962
+    ],
+    "lens": 35.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     110.8,
+     -18.48,
+     -36.6
+    ],
+    "target": [
+     110.8,
+     -10.48,
+     -36.6
+    ],
+    "lens": 22.0
+   }
+  ],
+  "lights": [
+   {
+    "name": "RF_Underlevels_L_Lamp_Lamp_0",
+    "watts": 260.0,
+    "at": [
+     123.245,
+     3.664,
+     -15.754
+    ]
+   },
+   {
+    "name": "RF_Underlevels_L_Lamp_Lamp_1",
+    "watts": 260.0,
+    "at": [
+     155.496,
+     8.213,
+     4.927
+    ]
+   },
+   {
+    "name": "RF_Underlevels_L_Lamp_Lamp_2",
+    "watts": 260.0,
+    "at": [
+     105.902,
+     14.103,
+     -28.454
+    ]
+   },
+   {
+    "name": "RF_Underlevels_L_Lamp_Lamp_3",
+    "watts": 260.0,
+    "at": [
+     105.482,
+     9.692,
+     -16.14
+    ]
+   },
+   {
+    "name": "RF_Underlevels_L_Fill_0",
+    "watts": 0.6,
+    "at": [
+     145.0,
+     21.2,
+     0.94
+    ]
+   },
+   {
+    "name": "RF_Underlevels_L_Fill_1",
+    "watts": 1.5,
+    "at": [
+     143.2,
+     19.0,
+     -4.1
+    ]
+   },
+   {
+    "name": "RF_Underlevels_L_Story_keyfill_StoryW_01_leading",
+    "watts": 220.9,
+    "at": [
+     132.336,
+     2.314,
+     -7.232
+    ]
+   },
+   {
+    "name": "RF_Underlevels_L_Story_kickfill_StoryW_02_insert",
+    "watts": 2.0,
+    "at": [
+     155.005,
+     12.55,
+     4.012
+    ]
+   },
+   {
+    "name": "RF_Underlevels_L_Story_kickfill_StoryW_03_insert",
+    "watts": 2.0,
+    "at": [
+     155.431,
+     11.908,
+     4.008
+    ]
+   },
+   {
+    "name": "RF_Underlevels_L_Story_keyfill_StoryW_04_low",
+    "watts": 143.5,
+    "at": [
+     146.473,
+     19.33,
+     -1.269
+    ]
+   }
+  ],
+  "notes": [
+   "straws: no calcite roof between 2.7 and 11 m over a walking floor",
+   "camera Entrance: no view open for 7 m; the most open is 5.9 m",
+   "camera Wide: no view open for 10 m; the most open is 6.1 m",
+   "storycam: shot 1 (establishing, place) not placed: outside the set x32",
+   "storycam: shot 2 (entrance, arrival) not placed: subject blocked x48, outside the set x24",
+   "storycam: shot 3 (dutch, wet) not placed: outside the set x96",
+   "triangles in the project's meshes before: 434450",
+   "the section's walk GLB is the builder's own (light baked for the viewer); this file is for stills and film, lit by real lamps on the builder's lit-copy materials"
+  ]
+ },
+ "added_objects": 51,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_leading",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 73,
+  "tris": 636872,
+  "tris_with_instances": 898952
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 67962889,
+ "polyhaven": [
+  {
+   "id": "rock_boulder_cracked",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_boulder_cracked",
+   "in_catalogue": false,
+   "files": [
+    "rock_boulder_cracked_ao_2k.jpg",
+    "rock_boulder_cracked_arm_2k.jpg",
+    "rock_boulder_cracked_diff_2k.jpg",
+    "rock_boulder_cracked_disp_2k.jpg",
+    "rock_boulder_cracked_nor_gl_2k.jpg",
+    "rock_boulder_cracked_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rocks_ground_04",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rocks_ground_04",
+   "in_catalogue": false,
+   "files": [
+    "rocks_ground_04_ao_2k.jpg",
+    "rocks_ground_04_arm_2k.jpg",
+    "rocks_ground_04_diff_2k.jpg",
+    "rocks_ground_04_disp_2k.jpg",
+    "rocks_ground_04_nor_gl_2k.jpg",
+    "rocks_ground_04_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "ore_cart",
+   "section": "wdi_meshy",
+   "file": "ore_cart.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 73 objects, 476201 triangles, 0 cameras",
+  "0s shell steps: 62% of the vertices of 6 chunks lie on a 0.125 m level in z (about 4 % would by chance)",
+  "3s step ok: smooth shell",
+  "6s section levels (granite): 48 shell chunks, 51 solid objects, 5 spawns, 4 portals, 3 traverse zones, 0 mouths",
+  "6s step ok: relight",
+  "7s ph_texture rock_boulder_cracked: ao, arm, diff, disp, nor_gl, rough",
+  "7s ph_texture rocks_ground_04: ao, arm, diff, disp, nor_gl, rough",
+  "13s step ok: cave materials",
+  "13s formation object um_levels_form_rock_granite: 102 pieces",
+  "13s um_levels_form_rock_granite: 288 vertices of flat pools turned to still water",
+  "13s formation object um_levels_form_speleothem_flowstone: 16 pieces",
+  "14s step ok: formations",
+  "14s step ok: rubble",
+  "14s note: straws: no calcite roof between 2.7 and 11 m over a walking floor",
+  "14s step ok: straws",
+  "17s step ok: drift timber",
+  "21s prop RF_under_levels_ore_cart: 1 objects from ore_cart.glb",
+  "21s leftover ore_cart: raw (1.27, 2.04, 1.2) m, flat pieces removed [], scale 0.735",
+  "21s step ok: leftovers",
+  "21s step ok: lamps",
+  "21s step ok: project lights",
+  "21s note: camera Entrance: no view open for 7 m; the most open is 5.9 m",
+  "21s note: camera Wide: no view open for 10 m; the most open is 6.1 m",
+  "21s step ok: cameras",
+  "25s step ok: displacement",
+  "25s interface: found 0 devices: ",
+  "30s storycam: plan: 3 shots (8 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_leading, RF_Cam_StoryW_02_insert, RF_Cam_StoryW_03_insert, RF_Cam_StoryW_04_low, RF_Cam_Wide)",
+  "30s storycam: set 157.3 x 69.5 x 52.7 m, exterior, floor -40.00; 1 doors, 5 entries, 0 lights, 4 lamps, 0 mirrors",
+  "34s storycam: placed 0 of 3 shots (4789 rays)",
+  "34s step ok: story",
+  "34s step ok: haze",
+  "35s saved refined.blend: 476201 -> 636872 triangles, 51 objects added"
+ ]
+}

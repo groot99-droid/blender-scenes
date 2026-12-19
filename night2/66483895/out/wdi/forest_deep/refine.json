@@ -1,0 +1,271 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "woods",
+ "scene": "forest_deep",
+ "tag": "forest_deep",
+ "tier": 3,
+ "built": "/workspace/job/out/wdi/forest_deep/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 01:30:46",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.2,
+  "import_script": 0.0,
+  "refine": 83.4,
+  "measure_after": 0.5,
+  "pack": 0.0,
+  "save": 2.7,
+  "total": 86.9
+ },
+ "tris_before": {
+  "objects": 1070,
+  "tris": 5314088,
+  "tris_with_instances": 5342088
+ },
+ "script": "/workspace/job/refine/wdi/woods/refine_woods.py",
+ "refine": {
+  "changed": [
+   {
+    "what": "windfalls: 6 fallen trunks with broken limbs in the groves beside the walk",
+    "objects": 2
+   },
+   {
+    "what": "boulders: 49 mossy stones in the groves, sunk in the ground (instanced)",
+    "objects": 10
+   },
+   {
+    "what": "bare young trees in the gaps between the pines: 4 (one mesh, instanced)",
+    "objects": 2
+   },
+   {
+    "what": "fallen branches on the litter: 140 (instanced)",
+    "objects": 2
+   },
+   {
+    "what": "dead bracken, rank grass and heather standing out of the snow (instanced; none on the paths)",
+    "objects": 20
+   },
+   {
+    "what": "catalogue models: 4 split-rail fence lengths along the walk's edge; 2 x hollow_log; 4 x tree_stump_01"
+   },
+   {
+    "what": "moss and lichen on the bark of 744 trees and stumps (5 materials layered)"
+   },
+   {
+    "what": "snow on what faces up of the new stone, timber and plants (wdi_common.snow_cap)",
+    "materials": 5
+   },
+   {
+    "what": "view WDI_Cam_overview: its eye was at (0.0, 0.0, 0.0) (under the ground: the flat-blue still); rebuilt from meshy_views/forest_deep.json at (-53.25, -54.75, 44.52)"
+   },
+   {
+    "what": "snow with depth over the trail near the cameras: 213 tiles, 2-9 cm drifts, trodden slush and 243 boot prints",
+    "objects": 1
+   },
+   {
+    "what": "needles and twigs fallen on the snow under the trees: 1236 (instanced)",
+    "objects": 4
+   },
+   {
+    "what": "film light: a cool snow bounce over the Entrance and Group views",
+    "lights": [
+     "RF_Forestdeep_L_Fill_snowbounce_Entrance",
+     "RF_Forestdeep_L_Fill_snowbounce_Group"
+    ]
+   },
+   {
+    "what": "a torn ground mist through the trees (the look's fog is kept)",
+    "objects": 1
+   }
+  ],
+  "kept": [
+   "cameras: HM_StillCam, WDI_Cam_den, WDI_Cam_fen, WDI_Cam_glade, WDI_Cam_grotto, WDI_Cam_moll, WDI_Cam_oak, WDI_Cam_overview",
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     -23.25,
+     25.75,
+     2.031
+    ],
+    "target": [
+     -23.25,
+     13.75,
+     1.127
+    ],
+    "lens": 22.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     -30.75,
+     20.25,
+     2.622
+    ],
+    "target": [
+     -3.048,
+     -2.747,
+     1.007
+    ],
+    "lens": 18.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     6.675,
+     2.248,
+     1.421
+    ],
+    "target": [
+     0.675,
+     2.248,
+     0.071
+    ],
+    "lens": 35.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     7.297,
+     -2.176,
+     1.628
+    ],
+    "target": [
+     -6.562,
+     3.564,
+     1.179
+    ],
+    "lens": 24.0
+   }
+  ],
+  "lights": [
+   {
+    "name": "RF_Forestdeep_L_Fill_snowbounce_Entrance",
+    "watts": 260.0,
+    "note": "the moonlit snow's bounce over the view"
+   },
+   {
+    "name": "RF_Forestdeep_L_Fill_snowbounce_Group",
+    "watts": 260.0,
+    "note": "the moonlit snow's bounce over the view"
+   }
+  ],
+  "notes": [
+   "view WDI_Cam_moll: shut in by WP_fen_mist at 0.69 m and no open eye within 4 m; left",
+   "light: the look's moon, fog and lamps are kept; the mist catches the moon between the trunks",
+   "triangles in the project's meshes before: 6635944",
+   "the walk GLBs of the wild scenes are written by the project's meshy_wild_walk.py from its own export: nothing here can move their portals, spawns or collision",
+   "project cameras moved or re-lensed: WDI_Cam_overview (moved or lens changed)"
+  ]
+ },
+ "cameras_moved": [
+  "WDI_Cam_overview (moved or lens changed)"
+ ],
+ "added_objects": 68,
+ "cameras": {
+  "kept": [
+   "HM_StillCam",
+   "WDI_Cam_den",
+   "WDI_Cam_fen",
+   "WDI_Cam_glade",
+   "WDI_Cam_grotto",
+   "WDI_Cam_moll",
+   "WDI_Cam_oak",
+   "WDI_Cam_overview"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 1103,
+  "tris": 6229134,
+  "tris_with_instances": 9171480
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 165406238,
+ "polyhaven": [
+  {
+   "id": "tree_stump_01",
+   "type": "model",
+   "title": "Tree Stump 01",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/tree_stump_01",
+   "in_catalogue": true,
+   "files": [
+    "tree_stump_01_1k.gltf"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "hollow_log",
+   "section": "wdi_meshy",
+   "file": "hollow_log.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "split_rail_fence",
+   "section": "wdi_meshy",
+   "file": "split_rail_fence.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "tree_stump_01",
+   "section": "polyhaven",
+   "file": "tree_stump_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 4
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 1203 objects, 5314088 triangles, 8 cameras",
+  "1s scene forest_deep (forest): map 48 x 36, 686 standing things, 8 still cameras",
+  "1s step ok: windfalls",
+  "1s step ok: boulders",
+  "2s step ok: saplings",
+  "2s step ok: branches",
+  "2s step ok: undergrowth",
+  "3s prop RF_forest_deep_split_rail_fence: 1 objects from split_rail_fence.glb",
+  "4s prop RF_forest_deep_hollow_log: 1 objects from hollow_log.glb",
+  "5s prop RF_forest_deep_tree_stump_01: 1 objects from tree_stump_01_1k.gltf",
+  "6s step ok: catalogue models",
+  "7s step ok: bark life",
+  "7s step ok: snow",
+  "7s step ok: frost",
+  "71s step ok: cameras",
+  "72s view HM_StillCam: eye (-12.0, 19.2, 3.21), first hit 8.53 m (WP_grotto_water), open 6.7 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "72s view WDI_Cam_den: eye (25.95, 5.85, 1.73), first hit 26.66 m (HM_Ground), open 12.0 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "72s view WDI_Cam_fen: eye (-4.5, -5.25, 1.78), first hit 19.12 m (pine_short@0.011), open 7.0 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "72s view WDI_Cam_glade: eye (-22.05, 9.15, 1.61), first hit 8.50 m (PH_rock_face_02_1@0.004), open 6.1 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "72s view WDI_Cam_grotto: eye (-7.95, 10.35, 2.25), first hit 19.34 m (PH_rock_moss_set_02_3@0.005), open 11.6 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "72s view WDI_Cam_moll: eye (-4.05, -8.55, 1.72), first hit 0.69 m (WP_fen_mist), open 0.2 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "76s note: view WDI_Cam_moll: shut in by WP_fen_mist at 0.69 m and no open eye within 4 m; left",
+  "76s view WDI_Cam_oak: eye (-53.25, -54.75, 45.0), first hit 99.00 m (-), open 12.0 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "76s view WDI_Cam_overview: eye (0.0, 0.0, 0.0), first hit 0.00 m (RF_Forestdeep_Undergrowth_Bracken0_piece), open 0.0 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "76s step ok: project views",
+  "82s step ok: snow skin",
+  "83s step ok: snow litter",
+  "83s step ok: film light",
+  "83s step ok: mist",
+  "83s note: light: the look's moon, fog and lamps are kept; the mist catches the moon between the trunks",
+  "84s project cameras moved or re-lensed by the refinement (allowed since section 4a): WDI_Cam_overview (moved or lens changed)",
+  "87s saved refined.blend: 5314088 -> 6229134 triangles, 68 objects added"
+ ]
+}

@@ -1,0 +1,289 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "rooms",
+ "scene": "apoth_loft",
+ "tag": "apoth_loft",
+ "tier": 2,
+ "built": "/workspace/job/out/wdi/apoth_loft/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-17 21:28:11",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 30.2,
+  "measure_after": 0.1,
+  "pack": 0.1,
+  "save": 1.5,
+  "total": 31.9
+ },
+ "tris_before": {
+  "objects": 34,
+  "tris": 233356,
+  "tris_with_instances": 233356
+ },
+ "script": "/workspace/job/refine/wdi/rooms/refine_rooms.py",
+ "refine": {
+  "changed": [
+   {
+    "replaced": [
+     "HM_Collision_room_apoth_loft"
+    ],
+    "why": "the walk collision mesh (no material: it rendered as white boxes round every piece); kept, hidden"
+   },
+   {
+    "replaced": [
+     "apoth_loft_Wall_S",
+     "apoth_loft_Wall_E",
+     "apoth_loft_Wall_N",
+     "apoth_loft_Wall_W"
+    ],
+    "why": "plaster with lath or brick at the fallen patches (setkit vic.plaster_wall)"
+   },
+   {
+    "what": "walls: hand-laid plaster, damp, soot, fallen patches",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "apoth_loft_Ceiling"
+    ],
+    "why": "sagging lath-and-plaster ceiling (setkit vic.ceiling)"
+   },
+   {
+    "what": "ceiling: lath and plaster, smoked over the flames",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "apoth_loft_al_beam_w"
+    ],
+    "why": "al.beam_w: hewn oak (setkit timber.beam)"
+   },
+   {
+    "replaced": [
+     "apoth_loft_al_beam_c"
+    ],
+    "why": "al.beam_c: hewn oak (setkit timber.beam)"
+   },
+   {
+    "replaced": [
+     "apoth_loft_al_beam_e"
+    ],
+    "why": "al.beam_e: hewn oak (setkit timber.beam)"
+   },
+   {
+    "replaced": [
+     "apoth_loft_al_herbs_c"
+    ],
+    "why": "al.herbs_c: hewn oak (setkit timber.beam)"
+   },
+   {
+    "replaced": [
+     "apoth_loft_al_herbs_e"
+    ],
+    "why": "al.herbs_e: hewn oak (setkit timber.beam)"
+   },
+   {
+    "what": "ware on the bar and the tables (setkit vic.ware)",
+    "objects": 1
+   },
+   {
+    "what": "21 bottles, jars, mugs, plates and bowls on the shelves and tables",
+    "objects": 2
+   },
+   {
+    "what": "a folded newspaper on a table",
+    "objects": 1
+   },
+   {
+    "what": "a printed bill (bill_ales.png) on the W wall",
+    "objects": 1
+   },
+   {
+    "what": "a printed bill (bill_reward.png) on the S wall",
+    "objects": 1
+   },
+   {
+    "what": "crates_sacks (catalogue model) against the N wall",
+    "objects": 2
+   },
+   {
+    "what": "a beaded matchboard dado 1.05 m high on every free stretch of wall (setkit vic.matchboard)",
+    "objects": 4
+   },
+   {
+    "what": "6 hewn oak posts on the walls under the beam ends (setkit timber.members)",
+    "objects": 1
+   },
+   {
+    "what": "spirit casks on a stillage against the S wall (wdi_spirit_casks)",
+    "objects": 2
+   },
+   {
+    "what": "pewter tankards on a hanging rack against the S wall (wdi_tankard_rack)",
+    "objects": 2
+   },
+   {
+    "what": "builder materials relit (unlit export tree -> Principled, same image and factor)",
+    "materials": 19
+   }
+  ],
+  "kept": [
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     -3.5,
+     3.0,
+     1.6
+    ],
+    "target": [
+     5.0,
+     1.6,
+     1.2
+    ],
+    "lens": 20.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     -3.797,
+     -2.473,
+     1.8
+    ],
+    "target": [
+     4.3,
+     2.8,
+     1.0
+    ],
+    "lens": 16.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     -0.639,
+     -0.135,
+     1.3
+    ],
+    "target": [
+     1.906,
+     0.401,
+     0.9
+    ],
+    "lens": 28.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     -2.498,
+     -0.526,
+     1.6
+    ],
+    "target": [
+     1.906,
+     0.401,
+     0.9
+    ],
+    "lens": 24.0
+   }
+  ],
+  "lights": [
+   {
+    "name": "RF_Apothloft_L_Lamp_al_lt_green_lamp",
+    "watts": 22.0,
+    "at": [
+     2.5,
+     -1.0,
+     0.883
+    ]
+   },
+   {
+    "name": "RF_Apothloft_L_Fill_room",
+    "watts": 1.1,
+    "at": [
+     0.0,
+     0.0,
+     2.05
+    ]
+   }
+  ],
+  "notes": [
+   "floor kept (a stair well is cut in it; the generators lay whole rectangles)",
+   "no model (grey boxes left as built): al.drying_frame_0 (Drying frame: slatted trays of petals and roots on four legs); al.drying_frame_1 (Drying frame: slatted trays of petals and roots on four legs); al.herb_loft (Herb loft: a corner screen of herb bundles hung thick from a beam, room to crouch behind)",
+   "table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+   "triangles in the project's meshes before: 229168",
+   "the walk GLB is not rebuilt from this file: the refined .blend is for stills and film; refine/wdi/check.sh proves the contract nodes did not move and runs the project's own checks"
+  ]
+ },
+ "added_objects": 30,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 44,
+  "tris": 1046240,
+  "tris_with_instances": 1046240
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 160626839,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "crates_sacks",
+   "section": "scp_sets",
+   "file": "crates_sacks.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 38 objects, 233356 triangles, 0 cameras",
+  "1s step ok: shell: walls",
+  "1s step ok: shell: ceiling",
+  "1s note: floor kept (a stair well is cut in it; the generators lay whole rectangles)",
+  "1s step ok: shell: floor",
+  "1s step ok: grey box al.drying_frame_0",
+  "1s step ok: grey box al.drying_frame_1",
+  "1s ctx.prop(herb_rack) failed: AssetNotFound: prop 'herb_rack' is not in props.json",
+  "1s step ok: grey box al.herb_loft",
+  "1s step ok: grey box al.beam_w",
+  "1s step ok: grey box al.beam_c",
+  "1s step ok: grey box al.beam_e",
+  "1s step ok: grey box al.herbs_c",
+  "1s step ok: grey box al.herbs_e",
+  "1s note: no model (grey boxes left as built): al.drying_frame_0 (Drying frame: slatted trays of petals and roots on four legs); al.drying_frame_1 (Drying frame: slatted trays of petals and roots on four legs); al.herb_loft (Herb loft: a corner screen of herb bundles hung thick from a beam, room to crouch behind)",
+  "1s step ok: bar cloth",
+  "1s note: table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+  "4s step ok: ware",
+  "5s step ok: shelf and table ware",
+  "8s step ok: newspaper",
+  "8s step ok: bill 0",
+  "8s step ok: bill 1",
+  "8s prop RF_apoth_loft_crates_sacks: 1 objects from crates_sacks.glb",
+  "8s step ok: clutter crates_sacks",
+  "9s step ok: dado",
+  "9s step ok: wall posts",
+  "9s ctx.prop(wdi_spirit_casks) failed: AssetNotFound: prop 'wdi_spirit_casks' is not in props.json",
+  "22s step ok: wdi_spirit_casks",
+  "22s ctx.prop(wdi_tankard_rack) failed: AssetNotFound: prop 'wdi_tankard_rack' is not in props.json",
+  "30s step ok: wdi_tankard_rack",
+  "30s step ok: dress",
+  "30s step ok: relight",
+  "32s saved refined.blend: 233356 -> 1046240 triangles, 30 objects added"
+ ]
+}

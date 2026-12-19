@@ -1,0 +1,349 @@
+{
+  "core_version": 1,
+  "section": "killas",
+  "geometry_md5": "03b6e0d7c0b6759269b997205feaead9",
+  "shell_md5": "2703cbf970b5e5bc5b0f57426939a5a6",
+  "shell": {
+    "vertices": 120722,
+    "triangles": 241412,
+    "boundary_edges": 0,
+    "boundary_edges_outside_openings": 0,
+    "nonmanifold_edges": 0,
+    "blocks": {
+      "active": 166,
+      "total": 450
+    },
+    "core_clip_fraction": 0.01711,
+    "chunks": 14,
+    "max_chunk_triangles": 34554,
+    "closed": true
+  },
+  "collision": {
+    "raw": 48036,
+    "near_routes": 21376,
+    "decimated": 9116,
+    "proxies": 12,
+    "total": 9128,
+    "target": 60000,
+    "ceiling": 150000,
+    "field_deviation_m": {
+      "max": 0.0415,
+      "p99": 0.0204
+    }
+  },
+  "formations": {
+    "triangles": 2106,
+    "items": [],
+    "decor": {
+      "candidates": 208,
+      "made": {
+        "stalactite": 8,
+        "stalagmite": 0,
+        "column": 0,
+        "block": 0,
+        "straw": 3,
+        "curtain": 0,
+        "rimstone": 0,
+        "crystal": 0,
+        "icicle": 0,
+        "rock": 2,
+        "pool": 0,
+        "helictite": 6,
+        "flower": 0,
+        "sheet": 2,
+        "shelf": 2,
+        "boss": 0,
+        "crust": 2
+      },
+      "collide": 0,
+      "skipped": {
+        "mite_room": 32,
+        "off_shell": 15,
+        "wall_room": 38,
+        "block_room": 3
+      },
+      "showpieces": {
+        "wanted": 0,
+        "made": 0,
+        "kinds": {}
+      },
+      "pieces": 25,
+      "triangles": 2106,
+      "proxy_triangles": 0,
+      "seconds": 1.27,
+      "shell_gap": {
+        "pieces": 25,
+        "floating": 0,
+        "floating_by_kind": {},
+        "by_kind_max": {
+          "sheet": 0.0,
+          "crust": 0.0,
+          "stalactite": 0.0,
+          "straw": 0.0,
+          "helictite": 0.0,
+          "shelf": 0.0,
+          "rock": 0.0
+        },
+        "worst": {
+          "piece": 0,
+          "kind": "sheet",
+          "gap": 0.0,
+          "at": [
+            -112.46,
+            4.51,
+            -11.66
+          ],
+          "rim": -0.021
+        }
+      }
+    }
+  },
+  "budget": {
+    "triangles_loaded": 243518,
+    "target": 1500000,
+    "draw_calls_est": 30,
+    "collision_total": 9128
+  },
+  "zones": [
+    {
+      "node": "Trav_ki_slot",
+      "id": "ki_slot",
+      "wdi_traverse": "sidle",
+      "centre": [
+        -108.225,
+        -11.5,
+        -11.825
+      ],
+      "size": [
+        7.45,
+        1.25,
+        0.73
+      ],
+      "axis_x": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "axis_y": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis_z": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "yaw_deg": 180.0,
+      "source": "ki_slot"
+    },
+    {
+      "node": "Trav_ki_spout_face",
+      "id": "ki_spout_face",
+      "wdi_traverse": "climb",
+      "centre": [
+        -104.0,
+        35.0,
+        -14.25
+      ],
+      "size": [
+        2.0,
+        9.5,
+        1.2
+      ],
+      "axis_x": [
+        0.948683,
+        -0.316228,
+        0.0
+      ],
+      "axis_y": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis_z": [
+        -0.316228,
+        -0.948683,
+        0.0
+      ],
+      "yaw_deg": -18.4349,
+      "source": "ki_spout_face"
+    }
+  ],
+  "separation": {
+    "min_rock_m": 0.6,
+    "pairs": []
+  },
+  "clearance": [
+    {
+      "id": "ki_rift",
+      "profile": "rift",
+      "samples": 80,
+      "min_width": 1.22,
+      "max_width": 1.44,
+      "min_height": 7.9,
+      "max_height": 8.16,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "ki_slot",
+      "profile": "fissure",
+      "samples": 22,
+      "min_width": 0.43,
+      "max_width": 0.43,
+      "min_height": 3.5,
+      "max_height": 3.5,
+      "need": [
+        0.42,
+        1.9
+      ],
+      "mode": "sidle",
+      "ok": true
+    },
+    {
+      "id": "ki_spout_1",
+      "profile": "tube",
+      "samples": 0
+    },
+    {
+      "id": "ki_spout_2",
+      "profile": "tube",
+      "samples": 7,
+      "min_width": 1.14,
+      "max_width": 1.54,
+      "min_height": 2.32,
+      "max_height": 2.44,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    }
+  ],
+  "seams": [
+    {
+      "id": "swallow_killas",
+      "neighbour": "swallow",
+      "overlap_faces": 1300,
+      "arrival_mode": "sidle"
+    }
+  ],
+  "flood": {
+    "states": 4253,
+    "reached_by_mode": {
+      "walk": 4145,
+      "crawl": 2,
+      "sidle": 106,
+      "thin": 0
+    },
+    "levels": 9,
+    "seeds": [
+      {
+        "id": "undermere_killas",
+        "kind": "spawn",
+        "mode": "walk",
+        "found": true
+      },
+      {
+        "id": "swallow_killas",
+        "kind": "seam_arrival",
+        "mode": "sidle",
+        "found": true
+      }
+    ],
+    "seeds_from_primary_spawn": [
+      true,
+      true
+    ],
+    "targets": [
+      {
+        "id": "swallow_killas",
+        "kind": "seam_portal",
+        "reached": true,
+        "from_primary_spawn": true
+      }
+    ],
+    "traps": 0,
+    "trap_samples": [],
+    "wedged": false,
+    "wedge_samples": [],
+    "undesigned": 0,
+    "undesigned_samples": [],
+    "unguarded_drops": [],
+    "declared_drops_used": 0,
+    "crawl_slips": 0,
+    "falls_caught_by_climbs": 45,
+    "voids": 0,
+    "crack_falls": 0,
+    "crack_samples": [],
+    "zones": [
+      {
+        "id": "ki_slot",
+        "kind": "sidle",
+        "passage": "ki_slot",
+        "segments": 1,
+        "ends_found": [
+          true,
+          true
+        ],
+        "traversable": true,
+        "bypassable": false,
+        "mandatory": true,
+        "segments_walked_round": [],
+        "walked_in": [
+          0.0,
+          0.0
+        ],
+        "alternatives": [],
+        "seam_ends": [
+          "swallow_killas",
+          null
+        ],
+        "bypassed_end_to_end": false
+      },
+      {
+        "id": "ki_spout_face",
+        "kind": "climb",
+        "passage": "ki_spout_face",
+        "segments": 1,
+        "ends_found": [
+          true,
+          true
+        ],
+        "traversable": true,
+        "bypassable": false,
+        "mandatory": true,
+        "segments_walked_round": [],
+        "walked_in": [
+          0.0,
+          0.0
+        ],
+        "alternatives": [],
+        "seam_ends": [
+          null,
+          null
+        ],
+        "bypassed_end_to_end": false
+      }
+    ],
+    "seconds": 0.87,
+    "ok": true
+  },
+  "column_openings": {
+    "top": 0,
+    "bottom": 0
+  },
+  "warnings": [
+    "joins: 'sw_killasslot' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'sw_killasslot' is not one of this section's passages or chambers (a neighbour's?)"
+  ],
+  "seconds": 9.01,
+  "ok": true,
+  "problems": []
+}

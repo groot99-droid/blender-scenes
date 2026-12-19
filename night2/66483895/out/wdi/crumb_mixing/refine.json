@@ -1,0 +1,283 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "rooms",
+ "scene": "crumb_mixing",
+ "tag": "crumb_mixing",
+ "tier": 2,
+ "built": "/workspace/job/out/wdi/crumb_mixing/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-17 21:30:02",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.1,
+  "import_script": 0.0,
+  "refine": 31.8,
+  "measure_after": 0.1,
+  "pack": 0.1,
+  "save": 1.0,
+  "total": 33.1
+ },
+ "tris_before": {
+  "objects": 24,
+  "tris": 213615,
+  "tris_with_instances": 213615
+ },
+ "script": "/workspace/job/refine/wdi/rooms/refine_rooms.py",
+ "refine": {
+  "changed": [
+   {
+    "replaced": [
+     "HM_Collision_room_crumb_mixing"
+    ],
+    "why": "the walk collision mesh (no material: it rendered as white boxes round every piece); kept, hidden"
+   },
+   {
+    "replaced": [
+     "crumb_mixing_Wall_S",
+     "crumb_mixing_Wall_E",
+     "crumb_mixing_Wall_N",
+     "crumb_mixing_Wall_W"
+    ],
+    "why": "plaster with lath or brick at the fallen patches (setkit vic.plaster_wall)"
+   },
+   {
+    "what": "walls: hand-laid plaster, damp, soot, fallen patches",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "crumb_mixing_Ceiling"
+    ],
+    "why": "sagging lath-and-plaster ceiling (setkit vic.ceiling)"
+   },
+   {
+    "what": "ceiling: lath and plaster, smoked over the flames",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "crumb_mixing_Floor"
+    ],
+    "why": "separate worn boards or flagstones (setkit)"
+   },
+   {
+    "what": "floor: flagstones with trodden paths",
+    "objects": 3
+   },
+   {
+    "replaced": [
+     "crumb_mixing_cm_chalkboard"
+    ],
+    "why": "cm.chalkboard: a framed slate, chalked (slate_work.png: Segoe Script, Ink Free)"
+   },
+   {
+    "what": "lamp cm_lt_lamp: tallow candle on the candlestick",
+    "objects": 1
+   },
+   {
+    "what": "ware on the bar and the tables (setkit vic.ware)",
+    "objects": 1
+   },
+   {
+    "what": "grit and dust along the walls (setkit scatter.lumps)",
+    "objects": 4
+   },
+   {
+    "what": "24 bottles, jars, mugs, plates and bowls on the shelves and tables",
+    "objects": 2
+   },
+   {
+    "what": "a folded newspaper on a table",
+    "objects": 1
+   },
+   {
+    "what": "a printed bill (bill_ales.png) on the E wall",
+    "objects": 1
+   },
+   {
+    "what": "a printed bill (bill_reward.png) on the S wall",
+    "objects": 1
+   },
+   {
+    "what": "crates_sacks (catalogue model) against the E wall",
+    "objects": 2
+   },
+   {
+    "what": "a beaded matchboard dado 1.05 m high on every free stretch of wall (setkit vic.matchboard)",
+    "objects": 5
+   },
+   {
+    "what": "spirit casks on a stillage against the S wall (wdi_spirit_casks)",
+    "objects": 2
+   },
+   {
+    "what": "pewter tankards on a hanging rack against the W wall (wdi_tankard_rack)",
+    "objects": 2
+   },
+   {
+    "what": "crumbs and litter under the tables",
+    "objects": 4
+   },
+   {
+    "what": "builder materials relit (unlit export tree -> Principled, same image and factor)",
+    "materials": 15
+   }
+  ],
+  "kept": [
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     0.5,
+     -3.0,
+     1.6
+    ],
+    "target": [
+     0.5,
+     3.5,
+     1.3
+    ],
+    "lens": 20.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     -4.3,
+     -2.8,
+     1.8
+    ],
+    "target": [
+     4.3,
+     2.8,
+     1.0
+    ],
+    "lens": 16.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     1.6,
+     0.0,
+     1.3
+    ],
+    "target": [
+     -1.0,
+     0.0,
+     1.56
+    ],
+    "lens": 28.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     -0.877,
+     -2.542,
+     1.6
+    ],
+    "target": [
+     0.591,
+     1.712,
+     0.9
+    ],
+    "lens": 24.0
+   }
+  ],
+  "lights": [
+   {
+    "name": "RF_Crumbmixing_L_Lamp_Candle_cm_lt_lamp",
+    "watts": 9.0,
+    "at": [
+     -1.0,
+     0.0,
+     1.709
+    ]
+   },
+   {
+    "name": "RF_Crumbmixing_L_Lamp_pool_cm_lt_lamp",
+    "watts": 60.0,
+    "at": [
+     -1.0,
+     0.0,
+     1.733
+    ]
+   },
+   {
+    "name": "RF_Crumbmixing_L_Fill_room",
+    "watts": 3.45,
+    "at": [
+     0.0,
+     0.0,
+     2.65
+    ]
+   }
+  ],
+  "notes": [
+   "table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+   "triangles in the project's meshes before: 206895",
+   "the walk GLB is not rebuilt from this file: the refined .blend is for stills and film; refine/wdi/check.sh proves the contract nodes did not move and runs the project's own checks"
+  ]
+ },
+ "added_objects": 42,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 44,
+  "tris": 1330255,
+  "tris_with_instances": 1446815
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 166890752,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "crates_sacks",
+   "section": "scp_sets",
+   "file": "crates_sacks.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 28 objects, 213615 triangles, 0 cameras",
+  "1s step ok: shell: walls",
+  "1s step ok: shell: ceiling",
+  "4s step ok: shell: floor",
+  "6s step ok: grey box cm.chalkboard",
+  "6s step ok: candle cm_lt_lamp",
+  "6s step ok: bar cloth",
+  "6s note: table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+  "8s step ok: ware",
+  "8s step ok: grit",
+  "8s step ok: shelf and table ware",
+  "9s step ok: newspaper",
+  "9s step ok: bill 0",
+  "9s step ok: bill 1",
+  "9s prop RF_crumb_mixing_crates_sacks: 1 objects from crates_sacks.glb",
+  "9s step ok: clutter crates_sacks",
+  "10s step ok: dado",
+  "10s step ok: wall posts",
+  "10s ctx.prop(wdi_spirit_casks) failed: AssetNotFound: prop 'wdi_spirit_casks' is not in props.json",
+  "24s step ok: wdi_spirit_casks",
+  "24s ctx.prop(wdi_tankard_rack) failed: AssetNotFound: prop 'wdi_tankard_rack' is not in props.json",
+  "31s step ok: wdi_tankard_rack",
+  "31s step ok: crumbs",
+  "31s step ok: dress",
+  "32s step ok: relight",
+  "33s saved refined.blend: 213615 -> 1330255 triangles, 42 objects added"
+ ]
+}

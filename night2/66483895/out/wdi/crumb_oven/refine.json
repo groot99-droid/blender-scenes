@@ -1,0 +1,305 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "rooms",
+ "scene": "crumb_oven",
+ "tag": "crumb_oven",
+ "tier": 2,
+ "built": "/workspace/job/out/wdi/crumb_oven/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-17 21:30:08",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 56.8,
+  "measure_after": 0.2,
+  "pack": 0.1,
+  "save": 1.5,
+  "total": 58.6
+ },
+ "tris_before": {
+  "objects": 24,
+  "tris": 192649,
+  "tris_with_instances": 192649
+ },
+ "script": "/workspace/job/refine/wdi/rooms/refine_rooms.py",
+ "refine": {
+  "changed": [
+   {
+    "replaced": [
+     "HM_Collision_room_crumb_oven"
+    ],
+    "why": "the walk collision mesh (no material: it rendered as white boxes round every piece); kept, hidden"
+   },
+   {
+    "replaced": [
+     "crumb_oven_Wall_S",
+     "crumb_oven_Wall_E",
+     "crumb_oven_Wall_N",
+     "crumb_oven_Wall_W"
+    ],
+    "why": "plaster with lath or brick at the fallen patches (setkit vic.plaster_wall)"
+   },
+   {
+    "what": "walls: hand-laid plaster, damp, soot, fallen patches",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "crumb_oven_Ceiling"
+    ],
+    "why": "sagging lath-and-plaster ceiling (setkit vic.ceiling)"
+   },
+   {
+    "what": "ceiling: lath and plaster, smoked over the flames",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "crumb_oven_Floor"
+    ],
+    "why": "separate worn boards or flagstones (setkit)"
+   },
+   {
+    "what": "floor: flagstones with trodden paths",
+    "objects": 3
+   },
+   {
+    "what": "lamp co_lt_bulb: tallow candle on the candlestick",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "crumb_oven_co_brick_oven_glow"
+    ],
+    "why": "the coals' glow box -> a real fire (setkit fire)"
+   },
+   {
+    "what": "hearth co.brick_oven: logs, embers and a flame volume",
+    "objects": 2
+   },
+   {
+    "what": "grit and dust along the walls (setkit scatter.lumps)",
+    "objects": 4
+   },
+   {
+    "what": "cinders and ash before the hearth",
+    "objects": 4
+   },
+   {
+    "what": "54 bottles, jars, mugs, plates and bowls on the shelves and tables",
+    "objects": 2
+   },
+   {
+    "what": "a printed bill (bill_ales.png) on the W wall",
+    "objects": 1
+   },
+   {
+    "what": "a printed bill (bill_reward.png) on the E wall",
+    "objects": 1
+   },
+   {
+    "what": "crates_sacks (catalogue model) against the S wall",
+    "objects": 2
+   },
+   {
+    "what": "a beaded matchboard dado 1.05 m high on every free stretch of wall (setkit vic.matchboard)",
+    "objects": 6
+   },
+   {
+    "what": "spirit casks on a stillage against the S wall (wdi_spirit_casks)",
+    "objects": 2
+   },
+   {
+    "what": "pewter tankards on a hanging rack against the E wall (wdi_tankard_rack)",
+    "objects": 2
+   },
+   {
+    "what": "an iron coal scuttle by the hearth (wdi_spittoon_scuttle)",
+    "objects": 2
+   },
+   {
+    "what": "builder materials relit (unlit export tree -> Principled, same image and factor)",
+    "materials": 13
+   }
+  ],
+  "kept": [
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     -0.5,
+     -3.5,
+     1.6
+    ],
+    "target": [
+     -0.5,
+     4.0,
+     1.3
+    ],
+    "lens": 20.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     -4.3,
+     -3.3,
+     1.8
+    ],
+    "target": [
+     4.3,
+     3.3,
+     1.0
+    ],
+    "lens": 16.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     -0.052,
+     -0.118,
+     1.3
+    ],
+    "target": [
+     1.0,
+     2.26,
+     0.8
+    ],
+    "lens": 28.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     -0.941,
+     -1.191,
+     1.6
+    ],
+    "target": [
+     1.848,
+     2.341,
+     0.9
+    ],
+    "lens": 24.0
+   }
+  ],
+  "lights": [
+   {
+    "name": "RF_Crumboven_L_Lamp_Candle_co_lt_bulb",
+    "watts": 9.0,
+    "at": [
+     -2.5,
+     3.797,
+     2.033
+    ]
+   },
+   {
+    "name": "RF_Crumboven_L_Lamp_pool_co_lt_bulb",
+    "watts": 60.0,
+    "at": [
+     -2.5,
+     3.797,
+     2.066
+    ]
+   },
+   {
+    "name": "RF_Crumboven_L_Fire_Fire_co_lt_oven_Flame",
+    "watts": 2.08,
+    "at": [
+     1.0,
+     2.46,
+     0.933
+    ]
+   },
+   {
+    "name": "RF_Crumboven_L_Fire_key_co_lt_oven",
+    "watts": 44.82,
+    "at": [
+     1.0,
+     1.16,
+     1.312
+    ]
+   },
+   {
+    "name": "RF_Crumboven_L_Fill_room",
+    "watts": 5.69,
+    "at": [
+     0.0,
+     0.0,
+     2.65
+    ]
+   }
+  ],
+  "notes": [
+   "no model (grey boxes left as built): co.peel_rack (Peel rack: a wall rail hung with the long wooden bread peels)",
+   "table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+   "triangles in the project's meshes before: 191545",
+   "the walk GLB is not rebuilt from this file: the refined .blend is for stills and film; refine/wdi/check.sh proves the contract nodes did not move and runs the project's own checks"
+  ]
+ },
+ "added_objects": 43,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 42,
+  "tris": 1565738,
+  "tris_with_instances": 1644938
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 209663802,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "crates_sacks",
+   "section": "scp_sets",
+   "file": "crates_sacks.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 29 objects, 192649 triangles, 0 cameras",
+  "1s step ok: shell: walls",
+  "1s step ok: shell: ceiling",
+  "5s step ok: shell: floor",
+  "5s step ok: grey box co.peel_rack",
+  "5s note: no model (grey boxes left as built): co.peel_rack (Peel rack: a wall rail hung with the long wooden bread peels)",
+  "5s step ok: candle co_lt_bulb",
+  "5s step ok: hearth dress co.brick_oven",
+  "5s step ok: fire co_lt_oven",
+  "5s step ok: bar cloth",
+  "5s note: table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+  "5s step ok: grit",
+  "5s step ok: cinders",
+  "8s step ok: shelf and table ware",
+  "9s step ok: bill 0",
+  "9s step ok: bill 1",
+  "11s prop RF_crumb_oven_crates_sacks: 1 objects from crates_sacks.glb",
+  "11s step ok: clutter crates_sacks",
+  "12s step ok: dado",
+  "12s step ok: wall posts",
+  "12s ctx.prop(wdi_spirit_casks) failed: AssetNotFound: prop 'wdi_spirit_casks' is not in props.json",
+  "23s step ok: wdi_spirit_casks",
+  "23s ctx.prop(wdi_tankard_rack) failed: AssetNotFound: prop 'wdi_tankard_rack' is not in props.json",
+  "31s step ok: wdi_tankard_rack",
+  "31s ctx.prop(wdi_spittoon_scuttle) failed: AssetNotFound: prop 'wdi_spittoon_scuttle' is not in props.json",
+  "55s step ok: coal scuttle",
+  "55s step ok: dress",
+  "57s step ok: relight",
+  "59s saved refined.blend: 192649 -> 1565738 triangles, 43 objects added"
+ ]
+}

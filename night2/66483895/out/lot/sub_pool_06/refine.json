@@ -1,0 +1,100 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "hotel",
+ "scene": "sub_pool_06",
+ "tag": "sub_pool_06",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/sub_pool_06/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-17 22:52:04",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 0.8,
+  "measure_after": 0.0,
+  "pack": 0.0,
+  "save": 0.1,
+  "total": 1.0
+ },
+ "tris_before": {
+  "objects": 120,
+  "tris": 10367,
+  "tris_with_instances": 10367
+ },
+ "script": "/workspace/job/refine/lot/hotel/refine_hotel.py",
+ "refine": {
+  "changed": [
+   "film light: evening. Daylight off, the street's sodium glow on; 0 ceiling cans at 22 %, the chandelier at 50 %, 17 wall and table lamps at 240 % and warmer",
+   "ceiling services: 7 sprinkler heads, 3 smoke detectors, 1 air diffusers",
+   "surface life spliced into 16 of the scene's 20 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "arrises rounded on 82 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 37 left: scaled, smooth or soft things)",
+   "dust laid on 0 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+   "2 low-poly plants regrown as frond plants with real leaflets (the originals are in RF_replaced, hidden from render)"
+  ],
+  "kept": [
+   "17 lights of the scene (its own light set, as saved)",
+   "29 colliders, every layout empty (Link_, Arrive_, Marker_, Spot_, DoorLeaf_), the Art, Doors, Layout and Export collections: unmoved"
+  ],
+  "cameras": [
+   "RF_Cam_Wide",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Detail"
+  ],
+  "lights": [
+   {
+    "role": "key: the wall lights and table lamps (the scene's own practicals)",
+    "kind": "POINT"
+   },
+   {
+    "name": "Lamp_16",
+    "kind": "AREA",
+    "role": "key (the scene's own)",
+    "watts": 1900.8
+   }
+  ],
+  "notes": [
+   "scene read: 119 Art meshes, 20 materials, 29 colliders from COL_ objects (6 wall, 2 floor, 1 ceiling, 8 step, 12 furniture boxes), 8 layout points, 17 lights that render, 0 cameras",
+   "no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)",
+   "left out, still to do for the film standard: a coat on a chair, fingerprints on the brass, the wall over the street doors (no collider run there)"
+  ]
+ },
+ "added_objects": 9,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 124,
+  "tris": 31156,
+  "tris_with_instances": 31156
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 1210513,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 195 objects, 10367 triangles, 0 cameras",
+  "0s note: scene read: 119 Art meshes, 20 materials, 29 colliders from COL_ objects (6 wall, 2 floor, 1 ceiling, 8 step, 12 furniture boxes), 8 layout points, 17 lights that render, 0 cameras",
+  "0s changed: film light: evening. Daylight off, the street's sodium glow on; 0 ceiling cans at 22 %, the chandelier at 50 %, 17 wall and table lamps at 240 % and warmer",
+  "0s changed: ceiling services: 7 sprinkler heads, 3 smoke detectors, 1 air diffusers",
+  "0s changed: surface life spliced into 16 of the scene's 20 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "1s changed: arrises rounded on 82 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 37 left: scaled, smooth or soft things)",
+  "1s changed: dust laid on 0 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+  "1s changed: 2 low-poly plants regrown as frond plants with real leaflets (the originals are in RF_replaced, hidden from render)",
+  "1s note: no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)",
+  "1s note: left out, still to do for the film standard: a coat on a chair, fingerprints on the brass, the wall over the street doors (no collider run there)",
+  "1s saved refined.blend: 10367 -> 31156 triangles, 9 objects added"
+ ]
+}

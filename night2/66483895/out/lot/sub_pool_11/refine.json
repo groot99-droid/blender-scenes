@@ -1,0 +1,121 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "hotel",
+ "scene": "sub_pool_11",
+ "tag": "sub_pool_11",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/sub_pool_11/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 01:58:59",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.1,
+  "refine": 32.4,
+  "measure_after": 0.0,
+  "pack": 0.0,
+  "save": 0.2,
+  "total": 32.8
+ },
+ "tris_before": {
+  "objects": 65,
+  "tris": 8920,
+  "tris_with_instances": 8920
+ },
+ "script": "/workspace/job/refine/lot/hotel/refine_hotel.py",
+ "refine": {
+  "changed": [
+   "film light: evening. Daylight off, the street's sodium glow on; 0 ceiling cans at 60 %, the chandelier at 90 %, 11 wall and table lamps at 320 % and warmer, a warm bounce under the ceiling",
+   "ceiling services: 10 sprinkler heads, 5 smoke detectors, 2 air diffusers",
+   "surface life spliced into 15 of the scene's 18 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "arrises rounded on 52 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 12 left: scaled, smooth or soft things)",
+   "dust laid on 0 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+   "8 leather cases placed by their real boxes: on the trolley's deck, stacked, standing and lying beside it; BVH test between every pair and against the trolley: deepest penetration 4.9 mm, 4 pairs touching"
+  ],
+  "kept": [
+   "11 lights of the scene (its own light set, as saved)",
+   "21 colliders, every layout empty (Link_, Arrive_, Marker_, Spot_, DoorLeaf_), the Art, Doors, Layout and Export collections: unmoved"
+  ],
+  "cameras": [
+   "RF_Cam_Wide",
+   "RF_Cam_Entrance",
+   "RF_Cam_Detail",
+   "RF_Cam_Close_Luggage",
+   "RF_Cam_Close_Cart"
+  ],
+  "lights": [
+   {
+    "role": "fill: a warm bounce under the ceiling, about a tenth of the key",
+    "kind": "AREA"
+   },
+   {
+    "role": "key: the wall lights and table lamps (the scene's own practicals)",
+    "kind": "POINT"
+   },
+   {
+    "name": "Lamp_00",
+    "kind": "AREA",
+    "role": "key (the scene's own)",
+    "watts": 832.0
+   }
+  ],
+  "notes": [
+   "scene read: 64 Art meshes, 18 materials, 21 colliders from COL_ objects (6 wall, 5 floor, 1 ceiling, 8 step, 1 furniture boxes), 8 layout points, 11 lights that render, 0 cameras",
+   "cameras not placed (no clear spot found): RF_Cam_Group",
+   "no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)",
+   "left out, still to do for the film standard: glazing in the shop fronts, the newsstand's papers, a fire exit sign that works"
+  ],
+  "checks": {
+   "luggage_penetration_mm": 4.9
+  }
+ },
+ "added_objects": 19,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Close_Cart",
+   "RF_Cam_Close_Luggage",
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 77,
+  "tris": 114231,
+  "tris_with_instances": 114231
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 6249398,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "behind-the-peephole/luggage-trolley",
+   "section": "esc_comfy",
+   "file": "luggage-trolley.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 125 objects, 8920 triangles, 0 cameras",
+  "0s note: scene read: 64 Art meshes, 18 materials, 21 colliders from COL_ objects (6 wall, 5 floor, 1 ceiling, 8 step, 1 furniture boxes), 8 layout points, 11 lights that render, 0 cameras",
+  "0s note: cameras not placed (no clear spot found): RF_Cam_Group",
+  "0s changed: film light: evening. Daylight off, the street's sodium glow on; 0 ceiling cans at 60 %, the chandelier at 90 %, 11 wall and table lamps at 320 % and warmer, a warm bounce under the ceiling",
+  "1s changed: ceiling services: 10 sprinkler heads, 5 smoke detectors, 2 air diffusers",
+  "1s changed: surface life spliced into 15 of the scene's 18 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "1s changed: arrises rounded on 52 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 12 left: scaled, smooth or soft things)",
+  "1s changed: dust laid on 0 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+  "3s prop RF_sub_pool_11_luggage-trolley: 1 objects from luggage-trolley.glb",
+  "32s changed: 8 leather cases placed by their real boxes: on the trolley's deck, stacked, standing and lying beside it; BVH test between every pair and against the trolley: deepest penetration 4.9 mm, 4 pairs touching",
+  "33s note: no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)",
+  "33s note: left out, still to do for the film standard: glazing in the shop fronts, the newsstand's papers, a fire exit sign that works",
+  "33s saved refined.blend: 8920 -> 114231 triangles, 19 objects added"
+ ]
+}

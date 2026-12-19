@@ -1,0 +1,393 @@
+{
+  "core_version": 1,
+  "section": "gallery",
+  "geometry_md5": "9c3e260f38e7fdcd69f125c4b7b0ea88",
+  "shell_md5": "2d7abc1be6a4dca7998059c40a8bc850",
+  "shell": {
+    "vertices": 280038,
+    "triangles": 559954,
+    "boundary_edges": 124,
+    "boundary_edges_outside_openings": 0,
+    "nonmanifold_edges": 0,
+    "blocks": {
+      "active": 386,
+      "total": 1320
+    },
+    "core_clip_fraction": 0.00622,
+    "chunks": 31,
+    "max_chunk_triangles": 33505,
+    "closed": true
+  },
+  "collision": {
+    "raw": 133682,
+    "near_routes": 53970,
+    "decimated": 20722,
+    "proxies": 2144,
+    "total": 22866,
+    "target": 60000,
+    "ceiling": 150000,
+    "field_deviation_m": {
+      "max": 0.1718,
+      "p99": 0.0264
+    }
+  },
+  "formations": {
+    "triangles": 125080,
+    "items": [],
+    "decor": {
+      "candidates": 1697,
+      "made": {
+        "stalactite": 527,
+        "stalagmite": 142,
+        "column": 2,
+        "block": 5,
+        "straw": 319,
+        "curtain": 9,
+        "rimstone": 18,
+        "crystal": 0,
+        "icicle": 0,
+        "rock": 661,
+        "pool": 18,
+        "helictite": 100,
+        "flower": 0,
+        "sheet": 14,
+        "shelf": 4,
+        "boss": 7,
+        "crust": 4
+      },
+      "collide": 58,
+      "skipped": {
+        "mite_room": 81,
+        "curtain_room": 9,
+        "block_room": 10,
+        "wall_room": 66,
+        "off_shell": 27,
+        "rim_room": 10,
+        "column_room": 11,
+        "roof_off": 6,
+        "tip_head": 1
+      },
+      "showpieces": {
+        "wanted": 5,
+        "made": 5,
+        "kinds": {
+          "chandelier": 1,
+          "drape": 1,
+          "column": 1,
+          "cascade": 1,
+          "forest": 1
+        }
+      },
+      "pieces": 1830,
+      "triangles": 125080,
+      "proxy_triangles": 1508,
+      "seconds": 30.22,
+      "shell_gap": {
+        "pieces": 1812,
+        "floating": 0,
+        "floating_by_kind": {},
+        "by_kind_max": {
+          "rock": 0.0,
+          "stalagmite": 0.0,
+          "straw": 0.0,
+          "stalactite": 0.0,
+          "shelf": 0.0,
+          "helictite": 0.013,
+          "rimstone": 0.0,
+          "boss": 0.0,
+          "block": 0.0,
+          "curtain": 0.0,
+          "sheet": 0.0,
+          "crust": 0.0,
+          "column": 0.0
+        },
+        "worst": {
+          "piece": 1691,
+          "kind": "helictite",
+          "gap": 0.013,
+          "at": [
+            -23.82,
+            4.67,
+            -10.09
+          ]
+        }
+      }
+    }
+  },
+  "budget": {
+    "triangles_loaded": 685034,
+    "target": 1500000,
+    "draw_calls_est": 95,
+    "collision_total": 22866
+  },
+  "zones": [
+    {
+      "node": "Trav_ga_lakearch",
+      "id": "ga_lakearch",
+      "wdi_traverse": "crawl",
+      "centre": [
+        -49.75,
+        -21.2,
+        -15.75
+      ],
+      "size": [
+        5.5,
+        1.4,
+        1.9
+      ],
+      "axis_x": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "axis_y": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis_z": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "source": "ga_lakearch"
+    }
+  ],
+  "separation": {
+    "min_rock_m": 0.6,
+    "pairs": [
+      {
+        "a": "ga_choke",
+        "b": "we_choke_2",
+        "rock_m": 1.206,
+        "at": [
+          -15.0,
+          2.0,
+          -18.62
+        ],
+        "joined": false
+      }
+    ]
+  },
+  "clearance": [
+    {
+      "id": "ga_choke",
+      "profile": "tube",
+      "samples": 0
+    },
+    {
+      "id": "ga_jump",
+      "profile": "tube",
+      "samples": 3,
+      "min_width": 2.18,
+      "max_width": 3.0,
+      "min_height": 2.54,
+      "max_height": 2.9,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "ga_lakearch",
+      "profile": "crawl",
+      "samples": 3,
+      "min_width": 1.49,
+      "max_width": 1.58,
+      "min_height": 1.18,
+      "max_height": 1.2,
+      "need": [
+        0.8,
+        1.0
+      ],
+      "mode": "crawl",
+      "ok": true
+    },
+    {
+      "id": "ga_star",
+      "profile": "tube",
+      "samples": 5,
+      "min_width": 4.82,
+      "max_width": 0.0,
+      "min_height": 4.46,
+      "max_height": 4.7,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "ga_trunk_1",
+      "profile": "tube",
+      "samples": 3,
+      "min_width": 13.68,
+      "max_width": 14.14,
+      "min_height": 9.08,
+      "max_height": 9.14,
+      "need": [
+        0.8,
+        2.1
+      ],
+      "mode": "walk",
+      "ok": true
+    },
+    {
+      "id": "ga_trunk_2",
+      "profile": "tube",
+      "samples": 0
+    },
+    {
+      "id": "ga_trunk_3",
+      "profile": "tube",
+      "samples": 0
+    },
+    {
+      "id": "ga_trunk_4",
+      "profile": "tube",
+      "samples": 0
+    },
+    {
+      "id": "ga_trunk_5",
+      "profile": "tube",
+      "samples": 0
+    }
+  ],
+  "seams": [
+    {
+      "id": "swallow_gallery",
+      "neighbour": "swallow",
+      "overlap_faces": 98,
+      "arrival_mode": "crawl"
+    },
+    {
+      "id": "gallery_well",
+      "neighbour": "well",
+      "overlap_faces": 158,
+      "arrival_mode": "walk"
+    }
+  ],
+  "flood": {
+    "states": 44733,
+    "reached_by_mode": {
+      "walk": 44214,
+      "crawl": 519,
+      "sidle": 0,
+      "thin": 0
+    },
+    "levels": 9,
+    "seeds": [
+      {
+        "id": "undermere_gallery",
+        "kind": "spawn",
+        "mode": "walk",
+        "found": true
+      },
+      {
+        "id": "swallow_gallery",
+        "kind": "seam_arrival",
+        "mode": "crawl",
+        "found": true
+      },
+      {
+        "id": "gallery_well",
+        "kind": "seam_arrival",
+        "mode": "walk",
+        "found": true
+      }
+    ],
+    "seeds_from_primary_spawn": [
+      true,
+      true,
+      true
+    ],
+    "targets": [
+      {
+        "id": "swallow_gallery",
+        "kind": "seam_portal",
+        "reached": true,
+        "from_primary_spawn": true
+      },
+      {
+        "id": "gallery_well",
+        "kind": "seam_portal",
+        "reached": true,
+        "from_primary_spawn": true
+      }
+    ],
+    "traps": 0,
+    "trap_samples": [],
+    "wedged": false,
+    "wedge_samples": [],
+    "undesigned": 0,
+    "undesigned_samples": [],
+    "unguarded_drops": [],
+    "declared_drops_used": 50,
+    "crawl_slips": 0,
+    "falls_caught_by_climbs": 0,
+    "voids": 0,
+    "crack_falls": 1,
+    "crack_samples": [
+      [
+        -38.88,
+        9.19,
+        -16.48
+      ]
+    ],
+    "zones": [
+      {
+        "id": "ga_lakearch",
+        "kind": "crawl",
+        "passage": "ga_lakearch",
+        "segments": 1,
+        "ends_found": [
+          true,
+          true
+        ],
+        "traversable": true,
+        "bypassable": false,
+        "mandatory": true,
+        "segments_walked_round": [],
+        "walked_in": [
+          0.0,
+          0.0
+        ],
+        "alternatives": [],
+        "seam_ends": [
+          "swallow_gallery",
+          null
+        ],
+        "bypassed_end_to_end": false
+      }
+    ],
+    "seconds": 4.76,
+    "ok": true
+  },
+  "column_openings": {
+    "top": 0,
+    "bottom": 778
+  },
+  "warnings": [
+    "joins: 'ri_canyon' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_choke' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'sw_lakearch' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'sw_lakearch' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'sw_lakearch' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'sw_lakearch' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'sw_lakearch' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'sw_lakearch' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_choke' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_choke' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_choke' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_choke' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'we_choke' is not one of this section's passages or chambers (a neighbour's?)",
+    "joins: 'sw_lakearch' is not one of this section's passages or chambers (a neighbour's?)"
+  ],
+  "seconds": 67.8,
+  "ok": true,
+  "problems": []
+}

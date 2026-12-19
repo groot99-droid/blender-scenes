@@ -1,0 +1,299 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "caves",
+ "scene": "under_killas",
+ "tag": "under_killas",
+ "tier": 3,
+ "built": "/workspace/job/out/wdi/under_killas/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 12:46:31",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.1,
+  "import_script": 0.0,
+  "refine": 33.7,
+  "measure_after": 0.1,
+  "pack": 0.1,
+  "save": 0.3,
+  "total": 34.6
+ },
+ "tris_before": {
+  "objects": 17,
+  "tris": 252646,
+  "tris_with_instances": 252646
+ },
+ "script": "/workspace/job/refine/wdi/caves/refine_caves.py",
+ "refine": {
+  "changed": [
+   {
+    "replaced": [
+     "HM_Collision_under_killas"
+    ],
+    "why": "the walk collision mesh (no material); kept, hidden"
+   },
+   {
+    "what": "shell smoothed (Laplacian, 8 iterations): the stripes were the marching-cubes grid; 73% of the sampled shell vertices sat on its 0.125 m levels"
+   },
+   {
+    "what": "builder materials relit (unlit export tree -> Principled, same image and factor)",
+    "materials": 6
+   },
+   {
+    "what": "cave materials: palette albedo (_tint) on the scans' relief, wet gloss from _wet; iron and water fixed",
+    "tinted": 6,
+    "iron": 0,
+    "water": 0,
+    "ph_rock": 3,
+    "wall": "rock_wall_13",
+    "floor": "rocks_ground_03"
+   },
+   {
+    "replaced": [
+     "um_killas_form_speleothem_flowstone"
+    ],
+    "why": "smooth builder cones and pillars -> rippled stalactites, rimmed stalagmites, columns (rebuilt in place); the rest of each object kept in an RF copy"
+   },
+   {
+    "what": "formations: 15 speleothems rebuilt (0 columns), 5 drops; the rest of 1 formation objects kept as built",
+    "objects": 4
+   },
+   {
+    "what": "rubble and scree at the wall foot: 192 stones, 6 fallen blocks (instanced)",
+    "objects": 14
+   },
+   {
+    "what": "Lamp_0: an oil lamp on an iron crook (Spawn_undermere_killas)",
+    "objects": 2
+   },
+   {
+    "what": "the builder's light points as film lights: the gate lamp and 2 fill points (at most 10 W, a twentieth of a lamp)"
+   },
+   {
+    "what": "true rock displacement: 6 shell chunks near the cameras subdivided (simple, render level 1)"
+   },
+   {
+    "what": "story round: 0 lore props placed and contact-checked (<= 5 mm), 0 period devices, 3 story cameras",
+    "objects": 0
+   },
+   {
+    "what": "a thin damp haze through the section (depth)",
+    "objects": 1
+   }
+  ],
+  "kept": [
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     -106.4,
+     30.807,
+     -17.399
+    ],
+    "target": [
+     -102.4,
+     37.735,
+     -17.749
+    ],
+    "lens": 20.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     -106.019,
+     28.941,
+     -16.574
+    ],
+    "target": [
+     -104.427,
+     33.722,
+     -17.8
+    ],
+    "lens": 16.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     -104.151,
+     30.903,
+     -17.55
+    ],
+    "target": [
+     -104.151,
+     34.703,
+     -17.893
+    ],
+    "lens": 35.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     -104.25,
+     34.254,
+     -17.4
+    ],
+    "target": [
+     -105.864,
+     29.405,
+     -18.0
+    ],
+    "lens": 22.0
+   }
+  ],
+  "lights": [
+   {
+    "name": "RF_Underkillas_L_Lamp_Lamp_0",
+    "watts": 260.0,
+    "at": [
+     -104.271,
+     34.495,
+     -17.685
+    ]
+   },
+   {
+    "name": "RF_Underkillas_L_Fill_0",
+    "watts": 0.63,
+    "at": [
+     -105.09,
+     31.73,
+     -9.4
+    ]
+   },
+   {
+    "name": "RF_Underkillas_L_Fill_1",
+    "watts": 1.5,
+    "at": [
+     -106.593,
+     34.178,
+     -18.1
+    ]
+   },
+   {
+    "name": "RF_Underkillas_L_Story_keyfill_StoryW_01_low",
+    "watts": 282.9,
+    "at": [
+     -104.274,
+     28.281,
+     -11.868
+    ]
+   },
+   {
+    "name": "RF_Underkillas_L_Story_keyfill_StoryW_02_high",
+    "watts": 225.1,
+    "at": [
+     -102.829,
+     32.282,
+     -5.906
+    ]
+   }
+  ],
+  "notes": [
+   "straws: no calcite roof between 2.7 and 11 m over a walking floor",
+   "leftovers: no level floor at a wall clear of the walk nodes",
+   "camera Entrance: no view open for 7 m; the most open is 4.2 m",
+   "camera Wide: no view open for 10 m; the most open is 5.2 m",
+   "storycam: shot 2 (entrance, arrival) not placed: subject blocked x12, outside the set x8, against or inside geometry x4",
+   "storycam: shot 3 (leading, rift) not placed: no candidates",
+   "storycam: shot 4 (silhouette, falls) not placed: outside the set x4, against or inside geometry x2",
+   "story: not placed: arrow (lost)",
+   "triangles in the project's meshes before: 243530",
+   "the section's walk GLB is the builder's own (light baked for the viewer); this file is for stills and film, lit by real lamps on the builder's lit-copy materials"
+  ]
+ },
+ "added_objects": 33,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_high",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 28,
+  "tris": 263572,
+  "tris_with_instances": 327332
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 41322006,
+ "polyhaven": [
+  {
+   "id": "rock_wall_13",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_wall_13",
+   "in_catalogue": false,
+   "files": [
+    "rock_wall_13_ao_2k.jpg",
+    "rock_wall_13_arm_2k.jpg",
+    "rock_wall_13_diff_2k.jpg",
+    "rock_wall_13_disp_2k.jpg",
+    "rock_wall_13_nor_gl_2k.jpg",
+    "rock_wall_13_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rocks_ground_03",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rocks_ground_03",
+   "in_catalogue": false,
+   "files": [
+    "rocks_ground_03_ao_2k.jpg",
+    "rocks_ground_03_arm_2k.jpg",
+    "rocks_ground_03_diff_2k.jpg",
+    "rocks_ground_03_disp_2k.jpg",
+    "rocks_ground_03_nor_gl_2k.jpg",
+    "rocks_ground_03_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 26 objects, 252646 triangles, 0 cameras",
+  "1s shell steps: 73% of the vertices of 6 chunks lie on a 0.125 m level in z (about 4 % would by chance)",
+  "8s step ok: smooth shell",
+  "10s section killas (slate): 14 shell chunks, 16 solid objects, 2 spawns, 1 portals, 2 traverse zones, 0 mouths",
+  "10s step ok: relight",
+  "10s ph_texture rock_wall_13: ao, arm, diff, disp, nor_gl, rough",
+  "10s ph_texture rocks_ground_03: ao, arm, diff, disp, nor_gl, rough",
+  "19s step ok: cave materials",
+  "19s formation object um_killas_form_rock_slate: 4 pieces",
+  "19s formation object um_killas_form_speleothem_flowstone: 21 pieces",
+  "19s step ok: formations",
+  "19s step ok: rubble",
+  "19s note: straws: no calcite roof between 2.7 and 11 m over a walking floor",
+  "19s step ok: straws",
+  "19s step ok: drift timber",
+  "19s note: leftovers: no level floor at a wall clear of the walk nodes",
+  "19s step ok: leftovers",
+  "20s step ok: lamps",
+  "20s step ok: project lights",
+  "24s note: camera Entrance: no view open for 7 m; the most open is 4.2 m",
+  "24s note: camera Wide: no view open for 10 m; the most open is 5.2 m",
+  "24s step ok: cameras",
+  "29s step ok: displacement",
+  "31s interface: found 0 devices: ",
+  "33s storycam: plan: 4 shots (7 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_low, RF_Cam_StoryW_02_high, RF_Cam_StoryW_03_establishing, RF_Cam_Wide)",
+  "33s storycam: set 113.4 x 54.0 x 19.6 m, exterior, floor -19.11; 0 doors, 2 entries, 0 lights, 1 lamps, 0 mirrors",
+  "34s storycam: placed 0 of 3 shots (2539 rays)",
+  "34s note: story: not placed: arrow (lost)",
+  "34s step ok: story",
+  "34s step ok: haze",
+  "35s saved refined.blend: 252646 -> 263572 triangles, 33 objects added"
+ ]
+}

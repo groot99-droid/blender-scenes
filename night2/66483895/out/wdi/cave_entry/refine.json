@@ -1,0 +1,178 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "woods",
+ "scene": "cave_entry",
+ "tag": "cave_entry",
+ "tier": 3,
+ "built": "/workspace/job/out/wdi/cave_entry/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 12:57:45",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.1,
+  "import_script": 0.0,
+  "refine": 7.0,
+  "measure_after": 0.2,
+  "pack": 0.0,
+  "save": 0.7,
+  "total": 8.1
+ },
+ "tris_before": {
+  "objects": 198,
+  "tris": 1085323,
+  "tris_with_instances": 1085323
+ },
+ "script": "/workspace/job/refine/wdi/woods/refine_woods.py",
+ "refine": {
+  "changed": [
+   {
+    "what": "view WDI_Cam_ce_overview: its eye was at (0.0, 0.0, 0.0) (under the ground: the flat-blue still); rebuilt from meshy_views/cave_entry.json at (22.35, -23.85, 27.91)"
+   },
+   {
+    "what": "story round: 3 lore props placed and contact-checked (<= 5 mm), 0 period devices, 9 story cameras",
+    "objects": 6
+   },
+   {
+    "what": "a torn ground mist through the trees (the look's fog is kept)",
+    "objects": 1
+   }
+  ],
+  "kept": [
+   "cameras: HM_StillCam, WDI_Cam_ce_arrival, WDI_Cam_ce_looking_out, WDI_Cam_ce_overview, WDI_Cam_ce_pool_niche, WDI_Cam_ce_sea_door",
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     0.75,
+     -9.25,
+     1.766
+    ],
+    "target": [
+     0.75,
+     2.75,
+     1.299
+    ],
+    "lens": 22.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     -11.25,
+     3.75,
+     1.801
+    ],
+    "target": [
+     11.25,
+     -8.25,
+     1.208
+    ],
+    "lens": 18.0
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_silhouette"
+  ],
+  "lights": [
+   {
+    "name": "RF_Caveentry_L_Story_keyfill_StoryW_02_leading",
+    "watts": 49.2,
+    "at": [
+     3.726,
+     1.042,
+     1.501
+    ]
+   },
+   {
+    "name": "RF_Caveentry_L_Story_kickfill_StoryW_03_insert",
+    "watts": 1.5,
+    "at": [
+     -3.09,
+     -8.841,
+     1.021
+    ]
+   },
+   {
+    "name": "RF_Caveentry_L_Story_kickfill_StoryW_04_insert",
+    "watts": 1.5,
+    "at": [
+     -7.906,
+     8.762,
+     12.015
+    ]
+   }
+  ],
+  "notes": [
+   "cave-biome woods scene: no trees or undergrowth added under the rock",
+   "light: the look's moon, fog and lamps are kept; the mist catches the moon between the trunks",
+   "triangles in the project's meshes before: 1795404",
+   "the walk GLBs of the wild scenes are written by the project's meshy_wild_walk.py from its own export: nothing here can move their portals, spawns or collision",
+   "project cameras moved or re-lensed: WDI_Cam_ce_overview (moved or lens changed)"
+  ]
+ },
+ "cameras_moved": [
+  "WDI_Cam_ce_overview (moved or lens changed)"
+ ],
+ "added_objects": 24,
+ "cameras": {
+  "kept": [
+   "HM_StillCam",
+   "WDI_Cam_ce_arrival",
+   "WDI_Cam_ce_looking_out",
+   "WDI_Cam_ce_overview",
+   "WDI_Cam_ce_pool_niche",
+   "WDI_Cam_ce_sea_door"
+  ],
+  "added": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_silhouette",
+   "RF_Cam_Story_04_ots",
+   "RF_Cam_Story_05_leading",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_insert",
+   "RF_Cam_Story_08_silhouette",
+   "RF_Cam_Story_09_dutch",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 205,
+  "tris": 1086997,
+  "tris_with_instances": 1086997
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 80045023,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 307 objects, 1085323 triangles, 6 cameras",
+  "1s scene cave_entry (cave): map 20 x 14, 219 standing things, 6 still cameras",
+  "1s step ok: rubble",
+  "1s note: cave-biome woods scene: no trees or undergrowth added under the rock",
+  "1s step ok: cameras",
+  "2s view HM_StillCam: eye (7.65, 0.9, 1.74), first hit 6.58 m (WP_sea_door), open 6.3 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "2s view WDI_Cam_ce_arrival: eye (22.35, -23.85, 28.0), first hit 28.50 m (HM_CaveHull), open 12.0 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "2s view WDI_Cam_ce_looking_out: eye (-3.0, -6.3, 1.7), first hit 16.00 m (HM_Rock), open 9.8 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "2s view WDI_Cam_ce_overview: eye (0.0, 0.0, 0.0), first hit 0.00 m (HM_Ground), open 0.0 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "2s view WDI_Cam_ce_pool_niche: eye (0.75, 7.35, 1.7), first hit 18.56 m (HM_StripMist), open 12.0 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "2s view WDI_Cam_ce_sea_door: eye (-4.8, -2.4, 2.47), first hit 4.69 m (HM_PoolMist), open 3.8 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "2s step ok: project views",
+  "4s interface: found 0 devices: ",
+  "6s storycam: plan: 3 shots (8 cameras kept: RF_Cam_Entrance, RF_Cam_StoryW_01_ots, RF_Cam_StoryW_02_leading, RF_Cam_StoryW_03_insert, RF_Cam_StoryW_04_insert, RF_Cam_StoryW_05_silhouette, RF_Cam_StoryW_06_dutch, RF_Cam_Wide)",
+  "6s storycam: set 48.0 x 80.8 x 19.2 m, exterior, floor -0.96; 1 doors, 9 entries, 12 lights, 4 lamps, 0 mirrors",
+  "7s storycam: placed 3 of 3 shots (9184 rays)",
+  "7s step ok: story",
+  "7s step ok: mist",
+  "7s note: light: the look's moon, fog and lamps are kept; the mist catches the moon between the trunks",
+  "7s project cameras moved or re-lensed by the refinement (allowed since section 4a): WDI_Cam_ce_overview (moved or lens changed)",
+  "8s saved refined.blend: 1085323 -> 1086997 triangles, 24 objects added"
+ ]
+}
