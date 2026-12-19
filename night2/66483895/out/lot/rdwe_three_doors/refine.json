@@ -1,0 +1,173 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "rdwe",
+ "scene": "rdwe_three_doors",
+ "tag": "rdwe_three_doors",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/rdwe_three_doors/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-18 12:15:20",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 11.7,
+  "measure_after": 0.0,
+  "pack": 0.0,
+  "save": 0.2,
+  "total": 12.3
+ },
+ "tris_before": {
+  "objects": 22,
+  "tris": 6152,
+  "tris_with_instances": 6152
+ },
+ "script": "/workspace/job/refine/lot/rdwe/refine_rdwe.py",
+ "refine": {
+  "changed": [
+   "90 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets), drifted against the walls",
+   "walls rebuilt as joinery and paper: 0 m of frame-and-fielded-panel wainscot (stiles, rails, raised fields, stuck ovolos), 0 m of moulded skirting, the dado cap, 0 m2 of printed damask paper in 0.53 m drops (seams, lifting edges, fading, damp), 0 m2 of plaster, picture rails and 0 m of plaster cornice; 0 of the game's wall-dressing meshes to RF_replaced",
+   "ceiling rebuilt: 30 lath-and-plaster coffers (sagging, cracked, smoked over the lamps, a damp stain or two), 5 + 4 moulded beams (sunk soffit panel, ovolo arrises, bed-mould cove into the plaster), 0 plaster roses with a wreath; 1 of the game's ceiling meshes to RF_replaced",
+   "4 door-trim pieces at about 2 openings (casings with back-bands, jamb linings, metal thresholds)",
+   "1 switch and socket plates on the walls",
+   "surface life spliced into 16 of the scene's 17 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "995 grains of grit and fluff along the foot of the walls, bunched in the corners",
+   "arrises rounded on 3 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 11 left: scaled, smooth or soft things)",
+   "dust laid on 0 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+   "5 cardboard cartons against the walls (open or taped, some stacked)",
+   "walked paths worn into 4 floor materials (a mask image of the shortest ways from the arrival point to every door and spot)",
+   "2 faceted round objects of the scene (lamp bases, vases, bowls) shaded smooth",
+   "film light: 2 of the scene's 9 lamps dead and the rest 1.20 x, so the room falls into pools of light and shadow; the world's fill cut to 35%",
+   "story prop tick (chalk) on Floor_Marble: A chalk tick and the word LEFT? (invented) [1.6 mm into anything, 8 tries]",
+   "story round: 1 lore props, 0 devices, 6 story cameras (10 RF_Cam_* in all) from 5 beats of rdwe/story/rdwe_three_doors.json"
+  ],
+  "kept": [
+   "camera 1_arrival",
+   "camera 2_wide",
+   "camera 3_detail",
+   "camera plan",
+   "door casings: the scene has its own",
+   "9 lights of the scene (its own light set, as saved)",
+   "every door, DoorLeaf_, Link_ and Arrive_ (no true exit: the exits stay fixed), the rooms' angles and distortions, the Art, Doors and Layout collections"
+  ],
+  "cameras": [
+   "RF_Cam_Wide",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Detail"
+  ],
+  "lights": [
+   {
+    "name": "Coffer_0_0",
+    "kind": "AREA",
+    "role": "key (the scene's own)",
+    "watts": 45.0
+   }
+  ],
+  "notes": [
+   "scene read: 14 Art meshes, 17 materials, 23 colliders from COL_ objects (16 wall, 1 floor, 1 ceiling, 5 furniture boxes), 9 layout points, 9 lights that render, 4 cameras",
+   "wall survey: 16 runs on 6 faces; -/- band None holes 0 blocks 22 (10.0 m, z 0.00-3.40); -/- band None holes 0 blocks 17 (10.0 m, z 0.00-3.40); -/- band None holes 0 blocks 2 (1.4 m, z 0.00-2.25); -/- band None holes 0 blocks 1 (5.7 m, z 0.00-3.40); -/- band None holes 0 blocks 1 (5.7 m, z 0.00-3.40); -/- band None holes 0 blocks 1 (0.9 m, z 2.14-3.40); -/- band None holes 0 blocks 1 (1.6 m, z 0.00-3.40); -/- band None holes 0 blocks 1 (2.8 m, z 0.00-3.40); -/- band None holes 0 blocks 1 (2.9 m, z 0.00-3.40); -/- band None holes 0 blocks 1 (1.7 m, z 0.00-3.40); -/- band None holes 0 blocks 1 (1.1 m, z 2.44-3.40); -/- band None holes 0 blocks 1 (1.2 m, z 2.08-3.40); -/- band None holes 0 blocks 1 (1.0 m, z 2.14-3.40); -/- band None holes 0 blocks 1 (1.5 m, z 0.00-2.55)",
+   "story devices found: ",
+   "story beat signs (insert) has no shot: insert: outside the set x140; reveal: outside the set x104, against or inside geometry x7, subject share 1.00 off x7; high: outside the set x44, not high x9, subject share 0.90 off x6",
+   "no Poly Haven asset was added by this script",
+   "left out: replacing the rooms' furniture with catalogue models, soft furnishings, lettering (none of the rooms checked uses a pixel font)"
+  ],
+  "checks": {
+   "story_props": {
+    "tick": {
+     "label": "tick",
+     "surface": "Floor_Marble",
+     "z": 0.007,
+     "depth_mm": 1.6,
+     "tries": 8,
+     "against": "DoorLeaf_left"
+    }
+   },
+   "story": {
+    "beats": 5,
+    "props": 1,
+    "cameras": [
+     "RF_Cam_Story_01_establishing",
+     "RF_Cam_Story_02_insert",
+     "RF_Cam_Story_03_establishing",
+     "RF_Cam_Story_04_low",
+     "RF_Cam_Story_05_high",
+     "RF_Cam_Story_06_reveal"
+    ],
+    "rf_cameras": 10,
+    "hazards": []
+   }
+  }
+ },
+ "added_objects": 144,
+ "cameras": {
+  "kept": [
+   "1_arrival",
+   "2_wide",
+   "3_detail",
+   "plan"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_establishing",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Story_06_reveal",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 154,
+  "tris": 55492,
+  "tris_with_instances": 75392
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 28424678,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 106 objects, 6152 triangles, 4 cameras",
+  "0s note: scene read: 14 Art meshes, 17 materials, 23 colliders from COL_ objects (16 wall, 1 floor, 1 ceiling, 5 furniture boxes), 9 layout points, 9 lights that render, 4 cameras",
+  "1s changed: 90 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets), drifted against the walls",
+  "6s note: wall survey: 16 runs on 6 faces; -/- band None holes 0 blocks 22 (10.0 m, z 0.00-3.40); -/- band None holes 0 blocks 17 (10.0 m, z 0.00-3.40); -/- band None holes 0 blocks 2 (1.4 m, z 0.00-2.25); -/- band None holes 0 blocks 1 (5.7 m, z 0.00-3.40); -/- band None holes 0 blocks 1 (5.7 m, z 0.00-3.40); -/- band None holes 0 blocks 1 (0.9 m, z 2.14-3.40); -/- band None holes 0 blocks 1 (1.6 m, z 0.00-3.40); -/- band None holes 0 blocks 1 (2.8 m, z 0.00-3.40); -/- band None holes 0 blocks 1 (2.9 m, z 0.00-3.40); -/- band None holes 0 blocks 1 (1.7 m, z 0.00-3.40); -/- band None holes 0 blocks 1 (1.1 m, z 2.44-3.40); -/- band None holes 0 blocks 1 (1.2 m, z 2.08-3.40); -/- band None holes 0 blocks 1 (1.0 m, z 2.14-3.40); -/- band None holes 0 blocks 1 (1.5 m, z 0.00-2.55)",
+  "8s changed: walls rebuilt as joinery and paper: 0 m of frame-and-fielded-panel wainscot (stiles, rails, raised fields, stuck ovolos), 0 m of moulded skirting, the dado cap, 0 m2 of printed damask paper in 0.53 m drops (seams, lifting edges, fading, damp), 0 m2 of plaster, picture rails and 0 m of plaster cornice; 0 of the game's wall-dressing meshes to RF_replaced",
+  "8s changed: ceiling rebuilt: 30 lath-and-plaster coffers (sagging, cracked, smoked over the lamps, a damp stain or two), 5 + 4 moulded beams (sunk soffit panel, ovolo arrises, bed-mould cove into the plaster), 0 plaster roses with a wreath; 1 of the game's ceiling meshes to RF_replaced",
+  "8s changed: 4 door-trim pieces at about 2 openings (casings with back-bands, jamb linings, metal thresholds)",
+  "8s changed: 1 switch and socket plates on the walls",
+  "8s changed: surface life spliced into 16 of the scene's 17 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "8s changed: 995 grains of grit and fluff along the foot of the walls, bunched in the corners",
+  "8s changed: arrises rounded on 3 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 11 left: scaled, smooth or soft things)",
+  "8s changed: dust laid on 0 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+  "8s changed: 5 cardboard cartons against the walls (open or taped, some stacked)",
+  "8s changed: walked paths worn into 4 floor materials (a mask image of the shortest ways from the arrival point to every door and spot)",
+  "8s changed: 2 faceted round objects of the scene (lamp bases, vases, bowls) shaded smooth",
+  "8s changed: film light: 2 of the scene's 9 lamps dead and the rest 1.20 x, so the room falls into pools of light and shadow; the world's fill cut to 35%",
+  "9s interface: found 0 devices: ",
+  "9s note: story devices found: ",
+  "9s changed: story prop tick (chalk) on Floor_Marble: A chalk tick and the word LEFT? (invented) [1.6 mm into anything, 8 tries]",
+  "9s story: camera try place/establishing: 96 candidates, placed, 0.3s",
+  "10s story: camera try note/insert: 140 candidates, placed, 0.6s",
+  "11s story: camera try doors/establishing: 96 candidates, placed, 0.4s",
+  "11s story: camera try plinth/low: 192 candidates, placed, 0.9s",
+  "11s story: camera try signs/insert: 140 candidates, none, 0.0s",
+  "11s story: camera try signs/reveal: 120 candidates, none, 0.0s",
+  "11s story: camera try signs/high: 64 candidates, none, 0.0s",
+  "11s note: story beat signs (insert) has no shot: insert: outside the set x140; reveal: outside the set x104, against or inside geometry x7, subject share 1.00 off x7; high: outside the set x44, not high x9, subject share 0.90 off x6",
+  "12s story: camera try mark/high: 64 candidates, placed, 0.2s",
+  "12s story: camera try doors/reveal: 120 candidates, placed, 0.3s",
+  "12s story: cameras: 6 story shots placed (budget 10, 4 kept)",
+  "12s changed: story round: 1 lore props, 0 devices, 6 story cameras (10 RF_Cam_* in all) from 5 beats of rdwe/story/rdwe_three_doors.json",
+  "12s note: no Poly Haven asset was added by this script",
+  "12s note: left out: replacing the rooms' furniture with catalogue models, soft furnishings, lettering (none of the rooms checked uses a pixel font)",
+  "12s saved refined.blend: 6152 -> 55492 triangles, 144 objects added"
+ ]
+}

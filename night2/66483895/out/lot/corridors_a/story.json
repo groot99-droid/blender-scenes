@@ -1,0 +1,179 @@
+{
+ "scene": "corridors_a",
+ "family": "secret_ops",
+ "title": "Corridors A",
+ "fixes": [],
+ "added": [],
+ "props": [
+  {
+   "id": "memo",
+   "type": "letter",
+   "status": "placed",
+   "objects": [
+    "RF_corridors_a_Story_memo"
+   ],
+   "mode": "wall",
+   "at": [
+    -1.245,
+    4.493,
+    1.5
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 1,
+   "what": "an all-staff memo",
+   "seconds": 0.7
+  },
+  {
+   "id": "keycard",
+   "type": "keycard",
+   "status": "placed",
+   "objects": [
+    "RF_corridors_a_Story_keycard"
+   ],
+   "mode": "floor",
+   "at": [
+    -16.717,
+    9.614,
+    0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "a keycard on the floor",
+   "seconds": 2.9
+  },
+  {
+   "id": "stain",
+   "type": "stain",
+   "status": "placed",
+   "objects": [
+    "RF_corridors_a_Story_stain"
+   ],
+   "mode": "floor",
+   "at": [
+    -13.765,
+    -6.956,
+    0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a scuffed dark patch",
+   "seconds": 1.7
+  }
+ ],
+ "devices": [
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Desk_01",
+   "made": 0,
+   "center": [
+    -12.6,
+    -7.22,
+    1.18
+   ]
+  },
+  {
+   "kind": "sign",
+   "sub": "sign",
+   "obj": "decor_signs",
+   "made": 0,
+   "center": [
+    -10.75,
+    14.38,
+    2.76
+   ]
+  },
+  {
+   "kind": "sign",
+   "sub": "sign",
+   "obj": "decor_signs",
+   "made": 0,
+   "center": [
+    11.25,
+    14.38,
+    2.76
+   ]
+  },
+  {
+   "kind": "sign",
+   "sub": "sign",
+   "obj": "decor_signs",
+   "made": 0,
+   "center": [
+    -20.37,
+    3.25,
+    2.76
+   ]
+  },
+  {
+   "kind": "sign",
+   "sub": "sign",
+   "obj": "decor_signs",
+   "made": 0,
+   "center": [
+    20.37,
+    6.75,
+    2.76
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "ring",
+   "focus": [
+    "col:Floor_1",
+    "~^Floor"
+   ],
+   "resolved": "{'min': [-5.199999809265137, 14.600000381469727, -0.30000001192092896], 'max': [-2.8000001907348633, 15.80000114440918, 0.0], 'label': 'collider Floor_1'}"
+  },
+  {
+   "id": "clock",
+   "focus": [
+    "~[Cc]lock"
+   ],
+   "resolved": null
+  },
+  {
+   "id": "memo",
+   "focus": [
+    "@prop:memo"
+   ],
+   "resolved": "['RF_corridors_a_Story_memo']"
+  },
+  {
+   "id": "pillars",
+   "focus": [
+    "col:Pillar_1",
+    "~Pillar"
+   ],
+   "resolved": "{'min': [-3.4000000953674316, 1.5999999046325684, 0.0], 'max': [-2.5999999046325684, 2.4000000953674316, 3.0], 'label': 'collider Pillar_1'}"
+  },
+  {
+   "id": "keycard",
+   "focus": [
+    "@prop:keycard"
+   ],
+   "resolved": "['RF_corridors_a_Story_keycard']"
+  },
+  {
+   "id": "crates",
+   "focus": [
+    "col:Crate_1",
+    "~Crate"
+   ],
+   "resolved": "{'min': [-17.39999771118164, 10.19999885559082, 0.0], 'max': [-16.200000762939453, 11.399999618530273, 1.2000000476837158], 'label': 'collider Crate_1'}"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_entrance",
+  "RF_Cam_Story_02_insert",
+  "RF_Cam_Story_03_low",
+  "RF_Cam_Story_04_reveal",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_ots"
+ ],
+ "seconds": 24.7
+}

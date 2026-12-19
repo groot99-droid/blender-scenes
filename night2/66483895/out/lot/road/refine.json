@@ -1,0 +1,107 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "overworld",
+ "scene": "road",
+ "tag": "road",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/road/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-17 22:41:33",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 23.3,
+  "measure_after": 1.3,
+  "pack": 0.0,
+  "save": 0.4,
+  "total": 25.1
+ },
+ "tris_before": {
+  "objects": 115,
+  "tris": 30881,
+  "tris_with_instances": 30881
+ },
+ "script": "/workspace/job/refine/lot/overworld/refine_overworld.py",
+ "refine": {
+  "changed": [
+   "129928 privet sprigs (a twig and 8 leaves each) over 28 hedges, 5 mm out of the art: the hedges are leaves, not green boxes",
+   "4 blob crowns regrown as real crowns in their own colours: boughs from the trunk and leaf sprigs (twig and 14 folded leaves, instanced) filling each blob's envelope; the blobs are in RF_replaced",
+   "260 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts",
+   "film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%",
+   "surface life spliced into 22 of the scene's 25 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "arrises rounded on 34 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 81 left: scaled, smooth or soft things)"
+  ],
+  "kept": [
+   "56 colliders, every layout empty (Link_, Arrive_, Marker_, Spot_, DoorLeaf_), the Play_ parts, the Art, Layout and Export collections: unmoved; the blob crowns are hidden from render only (RF_replaced), never deleted"
+  ],
+  "cameras": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Wide",
+   "RF_Cam_Group",
+   "RF_Cam_Detail"
+  ],
+  "lights": [
+   {
+    "name": "Sun",
+    "kind": "SUN",
+    "role": "key (film: low, warm, against the view)",
+    "watts": 4.5
+   }
+  ],
+  "notes": [
+   "scene read: 115 Art meshes, 25 materials, 56 colliders from COL_ objects (1 ground, 39 standing, 0 wall, 4 edge boxes), 10 layout points, 1 lights that render, 0 cameras",
+   "no Poly Haven asset was added by this script",
+   "left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops"
+  ],
+  "timings": {
+   "cameras": 0.1,
+   "ground cover": 4.3,
+   "hedge leaves": 17.6,
+   "turf ring": 0.0,
+   "crowns": 0.3,
+   "signs": 0.0,
+   "litter": 0.5,
+   "film light": 0.0,
+   "surface life": 0.1,
+   "bevels": 0.0
+  }
+ },
+ "added_objects": 282,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 382,
+  "tris": 80650,
+  "tris_with_instances": 4929178
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 12648349,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 207 objects, 30881 triangles, 0 cameras",
+  "0s note: scene read: 115 Art meshes, 25 materials, 56 colliders from COL_ objects (1 ground, 39 standing, 0 wall, 4 edge boxes), 10 layout points, 1 lights that render, 0 cameras",
+  "22s changed: 129928 privet sprigs (a twig and 8 leaves each) over 28 hedges, 5 mm out of the art: the hedges are leaves, not green boxes",
+  "23s changed: 4 blob crowns regrown as real crowns in their own colours: boughs from the trunk and leaf sprigs (twig and 14 folded leaves, instanced) filling each blob's envelope; the blobs are in RF_replaced",
+  "23s changed: 260 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts",
+  "23s changed: film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%",
+  "23s changed: surface life spliced into 22 of the scene's 25 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "23s changed: arrises rounded on 34 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 81 left: scaled, smooth or soft things)",
+  "23s note: no Poly Haven asset was added by this script",
+  "23s note: left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops",
+  "25s saved refined.blend: 30881 -> 80650 triangles, 282 objects added"
+ ]
+}
