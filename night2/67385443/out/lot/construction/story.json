@@ -1,0 +1,134 @@
+{
+ "scene": "construction",
+ "family": "mall",
+ "title": "The construction zone",
+ "fixes": [],
+ "added": [],
+ "props": [
+  {
+   "id": "lunch",
+   "type": "meal",
+   "status": "placed",
+   "objects": [
+    "RF_construction_Story_lunch"
+   ],
+   "mode": "on",
+   "at": [
+    2.397,
+    -7.826,
+    0.96
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "a half-eaten lunch on the plasterboard pallet",
+   "seconds": 1.6
+  },
+  {
+   "id": "mug",
+   "type": "mug",
+   "status": "placed",
+   "objects": [
+    "RF_construction_Story_mug"
+   ],
+   "mode": "on",
+   "at": [
+    2.567,
+    -6.616,
+    0.962
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 2.2,
+   "tried": 1,
+   "what": "a flask cup",
+   "seconds": 1.5
+  },
+  {
+   "id": "permit",
+   "type": "poster",
+   "status": "placed",
+   "objects": [
+    "RF_construction_Story_permit"
+   ],
+   "mode": "wall",
+   "at": [
+    -8.442,
+    9.0,
+    1.45
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 1,
+   "what": "the site notice",
+   "seconds": 0.7
+  },
+  {
+   "id": "cone",
+   "type": "cone",
+   "status": "placed",
+   "objects": [
+    "RF_construction_Story_cone"
+   ],
+   "mode": "floor",
+   "at": [
+    6.369,
+    -1.907,
+    -0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 2,
+   "what": "a cone by the pit",
+   "seconds": 2.6
+  }
+ ],
+ "devices": [],
+ "beats": [
+  {
+   "id": "lift",
+   "focus": [
+    "Scissor_Lift",
+    "~^Scissor_Lift($|[_.])",
+    "col:Scissor_Lift"
+   ],
+   "resolved": "['Scissor_Lift']"
+  },
+  {
+   "id": "pit",
+   "focus": [
+    "col:Pit_Floor",
+    "~Pit"
+   ],
+   "resolved": "{'min': [7.5, -5.0, -1.5], 'max': [10.5, -2.0, -1.2000000476837158], 'label': 'collider Pit_Floor'}"
+  },
+  {
+   "id": "lunch",
+   "focus": [
+    "@prop:lunch"
+   ],
+   "resolved": "['RF_construction_Story_lunch']"
+  },
+  {
+   "id": "permit",
+   "focus": [
+    "@prop:permit"
+   ],
+   "resolved": "['RF_construction_Story_permit']"
+  },
+  {
+   "id": "mixer",
+   "focus": [
+    "Cement_Mixer",
+    "~^Cement_Mixer($|[_.])",
+    "col:Cement_Mixer"
+   ],
+   "resolved": "{'min': [4.0, -7.800000190734863, 0.0], 'max': [5.0, -6.59999942779541, 1.399999976158142], 'label': 'collider Cement_Mixer'}"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_entrance",
+  "RF_Cam_Story_02_insert",
+  "RF_Cam_Story_03_insert"
+ ],
+ "seconds": 62.7
+}
