@@ -1,0 +1,462 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "lord-of-the-sea",
+ "scene": "lord-of-the-sea/lamplit-strait",
+ "tag": "lamplit_strait",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/lord-of-the-sea/lamplit-strait/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-22 21:42:24",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.1,
+  "refine": 39.8,
+  "measure_after": 0.1,
+  "checks": 0.1,
+  "pack": 0.0,
+  "save": 0.6,
+  "total": 40.8
+ },
+ "tris_before": {
+  "objects": 27,
+  "tris": 2504,
+  "tris_with_instances": 2504
+ },
+ "script": "/workspace/job/refine/esc/lord_of_the_sea/refine_lord_of_the_sea.py",
+ "refine": {
+  "fits": {
+   "tideline-stone": {
+    "model_dims_m": [
+     0.869,
+     0.827,
+     1.4
+    ],
+    "box_m": [
+     0.6,
+     0.4,
+     1.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.07
+   },
+   "landing-lantern": {
+    "model_dims_m": [
+     0.213,
+     0.225,
+     0.4
+    ],
+    "box_m": [
+     0.2,
+     0.2,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.12
+   },
+   "lighthouse-lamp": {
+    "model_dims_m": [
+     0.555,
+     0.482,
+     0.9
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     0.9
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.25
+   },
+   "lamp-room-lantern": {
+    "model_dims_m": [
+     0.213,
+     0.225,
+     0.4
+    ],
+    "box_m": [
+     0.2,
+     0.2,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.12
+   }
+  },
+  "changed": [
+   "light-5-lantern -> not needed (the wide sea sheet, or the lamp's own model)",
+   "sea -> open water, 526 x 536 lines, swell 0.40 m",
+   "sea -> family construction",
+   "headland-west -> bevelled solid, rock",
+   "headland-east -> family construction",
+   "headland-west-point -> bevelled solid, rock",
+   "ledge-west -> bevelled solid, stone",
+   "landing -> bevelled solid, stone",
+   "cliff-stair-1 -> bevelled solid, stone",
+   "cliff-stair-2 -> bevelled solid, stone",
+   "cliff-stair-3 -> bevelled solid, stone",
+   "cliff-stair-4 -> bevelled solid, stone",
+   "cliff-stair-5 -> bevelled solid, stone",
+   "cliff-stair-6 -> bevelled solid, stone",
+   "light-1-tower -> bevelled solid, stone",
+   "light-2-tower -> bevelled solid, stone",
+   "light-3-tower -> bevelled solid, stone",
+   "light-4-tower -> bevelled solid, stone",
+   "light-5-tower -> bevelled solid, stone",
+   "signal-mast -> family construction",
+   "2 shell solids roughened as rock/snow/thatch (100816 points)",
+   "prop tideline-stone -> model tideline-stone",
+   "prop landing-lantern -> model ship-lantern",
+   "prop lighthouse-lamp -> model lighthouse-lamp",
+   "prop lamp-room-lantern -> model ship-lantern",
+   "film light: 3 practical(s) in lantern/lamp props",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: 2 of 2 things the story leaves behind built and seated",
+   "story: black flecks lifted in 3 baked textures: Material_0.001 (normal map 1.0% steep: strength 1.0 -> 0.3), Material_0.002 (normal map 0.5% steep: strength 1.0 -> 0.3), Material_0 (normal map 2.0% steep: strength 1.0 -> 0.3)",
+   "story cameras: 4 placed from 6 beats",
+   "contact fix: RF_lamplit_strait_PropFit_lighthouse-lamp lifted 1 mm out of RF_lamplit_strait_Solid_light-5-tower",
+   "contact fix: RF_lamplit_strait_PropFit_tideline-stone lifted 1 mm out of RF_lamplit_strait_Solid_ledge-west"
+  ],
+  "kept": [
+   "light-1-lantern: kept as built (emissive glass)",
+   "light-2-lantern: kept as built (emissive glass)",
+   "light-3-lantern: kept as built (emissive glass)",
+   "light-4-lantern: kept as built (emissive glass)",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     44.871,
+     -151.007,
+     2.791
+    ],
+    "look_at": [
+     40,
+     0,
+     10
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s-lamplit-strait",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 4.5
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     0.0,
+     -196.0,
+     38.0
+    ],
+    "look_at": [
+     0.0,
+     60.0,
+     22.0
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s-lamplit-strait",
+    "why": "down the strait from above: the five lights"
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     24.0,
+     -166.0,
+     6.0
+    ],
+    "look_at": [
+     50.0,
+     -136.0,
+     8.0
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s-lamplit-strait",
+    "why": "the landing and the cliff stair from the water"
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     37.6,
+     -147.6,
+     2.5
+    ],
+    "look_at": [
+     40.1,
+     -145.0,
+     2.5
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s-lamplit-strait",
+    "why": "the landing lantern on its post"
+   },
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low"
+  ],
+  "lights": [
+   {
+    "scene": "s-lamplit-strait",
+    "key": "light-1",
+    "type": "POINT",
+    "energy": 4000,
+    "world_strength": 0.3,
+    "lights": 7,
+    "fills_above_a_tenth_of_the_key": [
+     "light-2",
+     "light-3",
+     "light-4",
+     "light-5"
+    ]
+   }
+  ],
+  "notes": [
+   "rock masses (cliffs and crags, not ground): headland-west, headland-east, headland-west-point",
+   "1 water piece(s) as open water with swell and chop",
+   "exposure: every scene +0.4 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "still blockout primitives: light-1-lantern, light-2-lantern, light-3-lantern, light-4-lantern",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 1 (establishing, place) not placed: too few things in frame x33, against or inside geometry x20, foreground covers 27% of the frame x4",
+   "storycam: shot 2 (entrance, arrival) not placed: foreground covers 29% of the frame x2, foreground covers 27% of the frame x1",
+   "storycam: shot 3 (silhouette, lights) not placed: no candidates",
+   "storycam: shot 4 (leading, lights) not placed: no candidates",
+   "storycam: shot 8 (leading, stair) not placed: no candidates",
+   "storycam: shot 9 (reveal, stone) not placed: subject share 0.77 off x10, subject share 0.49 off x8, no near shape at the frame's side x8"
+  ]
+ },
+ "added_objects": 46,
+ "cameras": {
+  "kept": [
+   "s-lamplit-strait"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 31,
+  "tris": 1329062,
+  "tris_with_instances": 1329062
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 9,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_lamplit_strait_Solid_cliff-stair-1",
+     "top_share": 0.347,
+     "plane_share": 0.792,
+     "thing_share": 0.347,
+     "one_plane": false,
+     "median_m": 15.21
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.139,
+     "objects": 7,
+     "top_object": "RF_lamplit_strait_Sea_sea",
+     "top_share": 0.201,
+     "plane_share": 0.271,
+     "thing_share": 0.201,
+     "one_plane": false,
+     "median_m": 17.4
+    },
+    "RF_Cam_Group": {
+     "miss": 0.014,
+     "objects": 10,
+     "top_object": "RF_lamplit_strait_Solid_headland-east_0",
+     "top_share": 0.361,
+     "plane_share": 0.382,
+     "thing_share": 0.361,
+     "one_plane": false,
+     "median_m": 38.93
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.444,
+     "objects": 6,
+     "top_object": "RF_lamplit_strait_Sea_sea",
+     "top_share": 0.201,
+     "plane_share": 0.229,
+     "thing_share": 0.201,
+     "one_plane": false,
+     "median_m": 115.96
+    },
+    "RF_Cam_Story_01_low": {
+     "miss": 0.514,
+     "objects": 7,
+     "top_object": "RF_lamplit_strait_Solid_light-5-tower",
+     "top_share": 0.188,
+     "plane_share": 0.188,
+     "thing_share": 0.188,
+     "one_plane": false,
+     "median_m": 1.71
+    },
+    "RF_Cam_Story_02_insert": {
+     "miss": 0.111,
+     "objects": 6,
+     "top_object": "RF_lamplit_strait_Solid_light-5-tower",
+     "top_share": 0.361,
+     "plane_share": 0.361,
+     "thing_share": 0.361,
+     "one_plane": false,
+     "median_m": 2.62
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_lamplit_strait_Solid_landing",
+     "top_share": 0.799,
+     "plane_share": 1.0,
+     "thing_share": 0.188,
+     "one_plane": true,
+     "median_m": 1.02
+    },
+    "RF_Cam_Story_04_low": {
+     "miss": 0.34,
+     "objects": 9,
+     "top_object": "RF_lamplit_strait_Solid_ledge-west",
+     "top_share": 0.167,
+     "plane_share": 0.25,
+     "thing_share": 0.167,
+     "one_plane": false,
+     "median_m": 53.62
+    },
+    "s-lamplit-strait": {
+     "miss": 0.16,
+     "objects": 8,
+     "top_object": "RF_lamplit_strait_Solid_landing",
+     "top_share": 0.333,
+     "plane_share": 0.403,
+     "thing_share": 0.167,
+     "one_plane": false,
+     "median_m": 18.85
+    }
+   }
+  },
+  "materials": {
+   "objects": 31,
+   "materials": 12,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.1
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 32536155,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "lord-of-the-sea/lighthouse-lamp",
+   "section": "esc_comfy",
+   "file": "lighthouse-lamp.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/ship-lantern",
+   "section": "esc_comfy",
+   "file": "ship-lantern.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "lord-of-the-sea/tideline-stone",
+   "section": "esc_comfy",
+   "file": "tideline-stone.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 40 objects, 2504 triangles, 1 cameras",
+  "0s esc lord-of-the-sea/lamplit-strait: exterior, 23 pieces, 4 props, 1 scenes, tier 3",
+  "28s prop RF_lamplit_strait_Prop_tideline-stone: 1 objects from tideline-stone.glb",
+  "29s prop RF_lamplit_strait_Prop_landing-lantern: 1 objects from ship-lantern.glb",
+  "29s prop RF_lamplit_strait_Prop_lighthouse-lamp: 1 objects from lighthouse-lamp.glb",
+  "30s props: 4 swapped, 0 without a usable model",
+  "37s interface: found 0 devices: ",
+  "37s storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "37s storycam: set 500.6 x 400.6 x 80.6 m, interior, floor -0.09; 0 doors, 1 entries, 10 lights, 4 lamps, 0 mirrors",
+  "39s storycam: placed 4 of 16 shots (46447 rays)",
+  "40s checks: 9 cameras looked through, 0 re-aimed, 0 left out",
+  "40s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "41s saved refined.blend: 2504 -> 1329062 triangles, 46 objects added"
+ ]
+}
