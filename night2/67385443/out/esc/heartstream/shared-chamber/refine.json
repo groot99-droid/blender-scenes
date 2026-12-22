@@ -1,0 +1,581 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "heartstream",
+ "scene": "heartstream/shared-chamber",
+ "tag": "shared_chamber",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/heartstream/shared-chamber/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-22 21:42:24",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 116.5,
+  "measure_after": 0.1,
+  "checks": 6.0,
+  "pack": 0.0,
+  "save": 0.7,
+  "total": 123.4
+ },
+ "tris_before": {
+  "objects": 19,
+  "tris": 676,
+  "tris_with_instances": 676
+ },
+ "script": "/workspace/job/refine/esc/heartstream/refine_heartstream.py",
+ "refine": {
+  "fits": {
+   "gift-scraper": {
+    "model_dims_m": [
+     0.913,
+     0.61,
+     0.16
+    ],
+    "box_m": [
+     0.1,
+     0.02,
+     0.16
+    ],
+    "fit_rotation_deg": [
+     0,
+     90,
+     90
+    ],
+    "scale": 0.1752,
+    "worst_side_ratio": 1.18
+   },
+   "gift-hook": {
+    "model_dims_m": [
+     0.221,
+     0.058,
+     0.22
+    ],
+    "box_m": [
+     0.06,
+     0.03,
+     0.22
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.5215,
+    "worst_side_ratio": 1.92
+   },
+   "gift-comb": {
+    "model_dims_m": [
+     0.12,
+     0.011,
+     0.062
+    ],
+    "box_m": [
+     0.12,
+     0.01,
+     0.08
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.1317,
+    "worst_side_ratio": 1.13
+   },
+   "gift-awl": {
+    "model_dims_m": [
+     0.187,
+     0.677,
+     0.18
+    ],
+    "box_m": [
+     0.03,
+     0.03,
+     0.18
+    ],
+    "fit_rotation_deg": [
+     90,
+     0,
+     0
+    ],
+    "scale": 0.2658,
+    "worst_side_ratio": 1.66
+   },
+   "gift-flute": {
+    "model_dims_m": [
+     1.245,
+     0.21,
+     0.25
+    ],
+    "box_m": [
+     0.03,
+     0.03,
+     0.25
+    ],
+    "fit_rotation_deg": [
+     0,
+     90,
+     0
+    ],
+    "scale": 0.2008,
+    "worst_side_ratio": 1.29
+   }
+  },
+  "changed": [
+   "wall-west-left -> bevelled solid, membrane",
+   "wall-west-lintel -> bevelled solid, membrane",
+   "wall-west-right -> bevelled solid, membrane",
+   "wall-east-left -> bevelled solid, membrane",
+   "wall-east-lintel -> bevelled solid, membrane",
+   "wall-east-right -> bevelled solid, membrane",
+   "wall-south -> bevelled solid, membrane",
+   "wall-north -> bevelled solid, membrane",
+   "floor -> floor as a dressed solid, flesh",
+   "ceiling -> ceiling body, membrane",
+   "pool -> bevelled solid, liquid",
+   "column -> bevelled solid, membrane",
+   "mouth-west -> family construction",
+   "mouth-east -> family construction",
+   "14 shell solids roughened as bone/flesh/glow/liquid/membrane (315152 points)",
+   "prop gift-scraper -> model gift-scraper",
+   "prop gift-hook -> model gift-hook",
+   "prop gift-comb -> model gift-comb",
+   "prop gift-awl -> model gift-awl",
+   "prop gift-flute -> model gift-flute",
+   "prop gift-hook: laid on the floor (it was drawn in a hand, and nobody holds it here)",
+   "prop gift-awl: laid on the floor (it was drawn in a hand, and nobody holds it here)",
+   "prop gift-comb: laid on the floor (it was drawn in a hand, and nobody holds it here)",
+   "prop gift-scraper: laid on the floor (it was drawn in a hand, and nobody holds it here)",
+   "prop gift-flute: laid on the floor (it was drawn in a hand, and nobody holds it here)",
+   "film dressing: flakes on 2 floor patch(es), lying on the folded surface",
+   "film dressing: bonechips on 2 floor patch(es), lying on the folded surface",
+   "story: 0 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 6 story cameras"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -3.147,
+     3.126,
+     1.765
+    ],
+    "look_at": [
+     0.02,
+     -0.205,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "s3_vessel_two",
+    "why": "the whole room from its far corner",
+    "openness": 6.65
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     1.076,
+     -0.557,
+     1.04
+    ],
+    "look_at": [
+     2.35,
+     -0.3,
+     0.047
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_vessel_two",
+    "why": "close on 'gift-comb' (1 interactions)",
+    "openness": 2.23
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -3.446,
+     0.0,
+     1.6
+    ],
+    "look_at": [
+     0.04,
+     -0.41,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_vessel_two",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 6.22
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     0.905,
+     1.182,
+     1.491
+    ],
+    "look_at": [
+     2.375,
+     -0.025,
+     0.541
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "s3_vessel_two",
+    "why": "the largest group of props (2: gift-comb, gift-scraper)",
+    "openness": 3.91
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_high",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_ots",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_reveal"
+  ],
+  "lights": [
+   {
+    "scene": "s3_vessel_two",
+    "key": "glow-west",
+    "type": "POINT",
+    "energy": 120,
+    "world_strength": 0.4,
+    "lights": 3,
+    "fills_above_a_tenth_of_the_key": [
+     "glow-east"
+    ]
+   }
+  ],
+  "notes": [
+   "glow of 11 liquid, membrane and tissue pieces cut to {'liquid': 0.15, 'membrane': 0.25, 'flesh': 0.25} of the build's",
+   "exposure: every scene +0.5 stops on the project's rig value, and s3_vessel_two +1.4 (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "story: lore prop mouth_wave left out: conform: surface under it steps 372 mm (an edge); conform: surface under it steps 425 mm (an edge); conform: the surface under it is too steep; ok; wall not flat under a corner",
+   "story: lore prop mouth_star left out: conform: the surface under it is too steep; ok; wall not flat under a corner",
+   "story: beat marks: none of ['lore:mouth_wave', 'lore:mouth_star'] is in the set",
+   "storycam: shot 2 (entrance, arrival) not placed: subject blocked x5, against or inside geometry x1",
+   "storycam: shot 3 (insert, gifts) not placed: subject not met by the centre ray x106, outside the set x19, too high x11",
+   "storycam: shot 6 (silhouette, column) not placed: outside the set x18",
+   "storycam: shot 7 (reflection, pool) not placed: no candidates"
+  ]
+ },
+ "added_objects": 55,
+ "cameras": {
+  "kept": [
+   "s3_vessel_two"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_high",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_ots",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_reveal",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 27,
+  "tris": 1030887,
+  "tris_with_instances": 1252247
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 11,
+   "reaimed": [
+    {
+     "camera": "RF_Cam_Detail",
+     "why": "one object (RF_shared_chamber_Solid_floor) fills 89% of the frame",
+     "old_rot": [
+      0.9185,
+      -0.0,
+      -1.37174
+     ],
+     "new_rot": [
+      0.95689,
+      -0.0,
+      -1.18209
+     ],
+     "target": [
+      2.375,
+      -0.025,
+      0.051
+     ],
+     "view": {
+      "miss": 0.0,
+      "objects": 9,
+      "top_object": "RF_shared_chamber_Solid_floor",
+      "top_share": 0.806,
+      "plane_share": 1.0,
+      "thing_share": 0.132,
+      "one_plane": true,
+      "median_m": 1.72
+     }
+    }
+   ],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_shared_chamber_Solid_floor",
+     "top_share": 0.889,
+     "plane_share": 0.979,
+     "thing_share": 0.097,
+     "one_plane": false,
+     "median_m": 1.63,
+     "blank": "one object (RF_shared_chamber_Solid_floor) fills 89% of the frame"
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 14,
+     "top_object": "RF_shared_chamber_Solid_floor",
+     "top_share": 0.208,
+     "plane_share": 0.361,
+     "thing_share": 0.118,
+     "one_plane": false,
+     "median_m": 6.31
+    },
+    "RF_Cam_Group": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_shared_chamber_Solid_floor",
+     "top_share": 0.625,
+     "plane_share": 0.764,
+     "thing_share": 0.188,
+     "one_plane": false,
+     "median_m": 3.29
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_shared_chamber_Solid_floor",
+     "top_share": 0.319,
+     "plane_share": 0.444,
+     "thing_share": 0.069,
+     "one_plane": false,
+     "median_m": 7.04
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.0,
+     "objects": 11,
+     "top_object": "RF_shared_chamber_Solid_floor",
+     "top_share": 0.292,
+     "plane_share": 0.472,
+     "thing_share": 0.111,
+     "one_plane": false,
+     "median_m": 6.86
+    },
+    "RF_Cam_Story_02_high": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "RF_shared_chamber_Solid_floor",
+     "top_share": 0.528,
+     "plane_share": 0.896,
+     "thing_share": 0.312,
+     "one_plane": false,
+     "median_m": 3.64
+    },
+    "RF_Cam_Story_03_low": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "RF_shared_chamber_Solid_ceiling",
+     "top_share": 0.368,
+     "plane_share": 0.41,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 6.56
+    },
+    "RF_Cam_Story_04_ots": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_shared_chamber_WallCore_wall-north",
+     "top_share": 0.389,
+     "plane_share": 0.389,
+     "thing_share": 0.062,
+     "one_plane": false,
+     "median_m": 5.08
+    },
+    "RF_Cam_Story_05_low": {
+     "miss": 0.0,
+     "objects": 12,
+     "top_object": "RF_shared_chamber_Solid_floor",
+     "top_share": 0.361,
+     "plane_share": 0.479,
+     "thing_share": 0.069,
+     "one_plane": false,
+     "median_m": 6.35
+    },
+    "RF_Cam_Story_06_reveal": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_shared_chamber_WallCore_wall-east-right",
+     "top_share": 0.444,
+     "plane_share": 0.451,
+     "thing_share": 0.111,
+     "one_plane": false,
+     "median_m": 3.91
+    },
+    "s3_vessel_two": {
+     "miss": 0.0,
+     "objects": 11,
+     "top_object": "RF_shared_chamber_Solid_floor",
+     "top_share": 0.278,
+     "plane_share": 0.465,
+     "thing_share": 0.118,
+     "one_plane": false,
+     "median_m": 7.15
+    }
+   }
+  },
+  "materials": {
+   "objects": 35,
+   "materials": 14,
+   "fallback_given": {
+    "count": 8,
+    "list": [
+     {
+      "object": "RF_shared_chamber_BoneChips_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_shared_chamber_BoneChips_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_shared_chamber_BoneChips_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_shared_chamber_BoneChips_floor_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_shared_chamber_Flakes_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_shared_chamber_Flakes_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_shared_chamber_Flakes_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_shared_chamber_Flakes_floor_1_1",
+      "kind": "ground"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 6.0
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 33348650,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "heartstream/gift-awl",
+   "section": "esc_comfy",
+   "file": "gift-awl.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "heartstream/gift-comb",
+   "section": "esc_comfy",
+   "file": "gift-comb.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "heartstream/gift-flute",
+   "section": "esc_comfy",
+   "file": "gift-flute.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "heartstream/gift-hook",
+   "section": "esc_comfy",
+   "file": "gift-hook.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "heartstream/gift-scraper",
+   "section": "esc_comfy",
+   "file": "gift-scraper.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 26 objects, 676 triangles, 1 cameras",
+  "0s esc heartstream/shared-chamber: interior, 14 pieces, 5 props, 1 scenes, tier 3",
+  "36s prop RF_shared_chamber_Prop_gift-scraper: 1 objects from gift-scraper.glb",
+  "36s prop RF_shared_chamber_Prop_gift-hook: 1 objects from gift-hook.glb",
+  "37s prop RF_shared_chamber_Prop_gift-comb: 1 objects from gift-comb.glb",
+  "37s prop RF_shared_chamber_Prop_gift-awl: 1 objects from gift-awl.glb",
+  "38s prop RF_shared_chamber_Prop_gift-flute: 1 objects from gift-flute.glb",
+  "38s props: 5 swapped, 0 without a usable model",
+  "45s story: PROBLEM lore prop mouth_wave left out: conform: surface under it steps 372 mm (an edge); conform: surface under it steps 425 mm (an edge); conform: the surface under it is too steep; ok; wall not flat under a corner",
+  "47s story: PROBLEM lore prop mouth_star left out: conform: the surface under it is too steep; ok; wall not flat under a corner",
+  "47s interface: found 0 devices: ",
+  "47s story: PROBLEM beat marks: none of ['lore:mouth_wave', 'lore:mouth_star'] is in the set",
+  "47s storycam: plan: 15 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "47s storycam: set 8.6 x 8.6 x 6.6 m, interior, floor 0.03; 0 doors, 1 entries, 3 lights, 0 lamps, 0 mirrors",
+  "116s storycam: placed 6 of 15 shots (20412 rays)",
+  "123s checks: 11 cameras looked through, 1 re-aimed, 0 left out",
+  "123s checks: 0 images relinked, 0 missing, 8 objects given a fallback material, 0 black materials",
+  "123s saved refined.blend: 676 -> 1030887 triangles, 55 objects added"
+ ]
+}
