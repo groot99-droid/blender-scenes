@@ -1,0 +1,84 @@
+00:00.567  blend            | Read blend: "/workspace/job/out/lot/parking_lot/built.blend"
+[rf    0s] built scene: 669 objects, 115834 triangles, 0 cameras
+[rf    0s] note: scene read: 409 Art meshes, 43 materials, 200 colliders from COL_ objects (29 ground, 133 standing, 24 wall, 4 edge boxes), 16 layout points, 1 lights that render, 0 cameras
+RF_TIMING cameras 0.1
+RF_TIMING ground cover 11.1
+[rf   11s] changed: ground cover within 55 m of the arrival point: 1171 grass tufts, 526 of them at the feet of hedges, trunks and posts, 526 fallen leaves under the crowns, 117 pebbles on the paths
+[rf   11s] changed: 260 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts
+RF_TIMING litter 0.1
+/workspace/job/refine/run_refine.py:657: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf   11s] ph_texture concrete_floor_02: ao, arm, diff, disp, nor_gl, rough
+[rf  443s] changed: the paths relaid in 4926 concrete flags 600 x 600 x 40 mm (broken bond, 6 mm joints, rocked and settled, chipped arrises, 5 % cracked) with a Poly Haven concrete face
+RF_TIMING paving 431.7
+[rf  443s] ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough
+[rf  443s] changed: the lawn's flat colour replaced by a real ground (MAT_rf_ow_ground_aerial_grass_rock: grass, earth and stones, Poly Haven) on 12 material slots
+RF_TIMING real ground 0.0
+[rf  443s] ph_texture asphalt_02: ao, arm, diff, disp, nor_gl, rough
+[rf  443s] changed: the tarmac's flat colour replaced by MAT_rf_ow_asphalt_asphalt_02 (Poly Haven) on 3 material slots
+RF_TIMING real tarmac 0.0
+[rf  443s] ph_texture green_metal_rust: ao, arm, diff, disp, nor_gl, rough
+[rf  443s] changed: 1 painted-steel materials of the equipment given a chipped, climbed-on paint surface (Poly Haven normal)
+RF_TIMING equipment finish 0.0
+[rf  443s] ph_texture wood_planks_grey: ao, arm, diff, disp, nor_gl, rough
+RF_TIMING equipment boxes 0.3
+[rf  738s] changed: 230714 privet sprigs (a twig and 14 leaves each, 200 per m2) over 8 hedges, 5 mm out of the art: the hedges are leaves, not green boxes
+RF_TIMING hedge leaves 294.7
+[rf  740s] changed: 20 blob crowns regrown as real crowns in their own colours: boughs from the trunk and leaf sprigs (twig and 14 folded leaves, instanced) filling each blob's envelope; the blobs are in RF_replaced
+RF_TIMING crowns 2.3
+[rf  744s] changed: 11 signs in the game's 5 x 7 pixel font rebuilt as painted boards with raised lettering in a real typeface: BASKETBALL, COSMETICS, MARKET, MORE TO COME, PITS, WEAPONS
+RF_TIMING signs 4.0
+[rf  744s] changed: film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%
+RF_TIMING film light 0.0
+[rf  744s] changed: a sky for the camera (hazy gradient, broken cloud); the scene is lit by its own world as before
+RF_TIMING camera sky 0.0
+[rf  745s] changed: surface life spliced into 41 of the scene's 43 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)
+RF_TIMING surface life 0.8
+[rf  745s] changed: arrises rounded on 105 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 304 left: scaled, smooth or soft things)
+RF_TIMING bevels 0.1
+[rf  745s] note: story round failed and was left out: AttributeError: 'NoneType' object has no attribute 'type'
+Traceback (most recent call last):
+  File "/workspace/job/refine/lot/lotkit.py", line 77, in guarded
+    return fn(*a, **kw)
+  File "/workspace/job/refine/lot/lot_story.py", line 2088, in run
+    with Hidden(spec), storycam.Rays() as R:
+         ~~~~~~^^^^^^
+  File "/workspace/job/refine/lot/lot_story.py", line 1460, in __enter__
+    if o.type != "MESH" or o.hide_viewport:
+       ^^^^^^
+AttributeError: 'NoneType' object has no attribute 'type'
+21:53:17 | INFO: Data are loaded, start creating Blender stuff
+21:53:17 | INFO: Blender create Mesh node 0
+21:53:30 | INFO: glTF import finished in 12.45s
+21:54:01 | INFO: Data are loaded, start creating Blender stuff
+21:54:01 | INFO: Blender create Mesh node 0
+21:54:07 | INFO: glTF import finished in 5.93s
+21:54:21 | INFO: Data are loaded, start creating Blender stuff
+21:54:21 | INFO: Blender create Mesh node 0
+21:54:34 | INFO: glTF import finished in 13.69s
+21:55:25 | INFO: Data are loaded, start creating Blender stuff
+21:55:25 | INFO: Blender create Mesh node 0
+21:55:39 | INFO: glTF import finished in 13.98s
+21:56:08 | INFO: Data are loaded, start creating Blender stuff
+21:56:08 | INFO: Blender create Mesh node 0
+21:56:23 | INFO: glTF import finished in 14.83s
+21:56:55 | INFO: Data are loaded, start creating Blender stuff
+21:56:55 | INFO: Blender create Mesh node 0
+21:57:02 | INFO: glTF import finished in 6.94s
+21:57:14 | INFO: Data are loaded, start creating Blender stuff
+21:57:14 | INFO: Blender create Mesh node 0
+21:57:23 | INFO: glTF import finished in 8.54s
+[rf 1016s] changed: 62 parked cars are real models now (hatchbacks, saloons, estates, pickups, vans) at the game's own footprints; the toy cars with their tyres, glass and lamps are in RF_replaced
+RF_TIMING cars 270.4
+[rf 1016s] note: no Poly Haven asset was added by this script
+[rf 1016s] note: left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops
+[rf 1200s] checks: 1 cameras looked through, 0 re-aimed, 0 left out
+[rf 1200s] checks: 0 images relinked, 0 missing, 40 objects given a fallback material, 0 black materials
+[rf 1200s] WARNING checks: camera check stopped at its time limit: 1 of 4 cameras checked, the rest left as they are
+Info: Packed 22 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf 1201s] saved refined.blend: 115834 -> 3492755 triangles, 513 objects added
+[rf 1201s] REFINE OK parking_lot in 1201s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
