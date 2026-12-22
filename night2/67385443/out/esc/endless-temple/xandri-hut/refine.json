@@ -1,0 +1,463 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "endless-temple",
+ "scene": "endless-temple/xandri-hut",
+ "tag": "xandri_hut",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/endless-temple/xandri-hut/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-22 21:40:56",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 5.7,
+  "measure_after": 0.1,
+  "checks": 0.1,
+  "pack": 0.0,
+  "save": 0.3,
+  "total": 6.3
+ },
+ "tris_before": {
+  "objects": 22,
+  "tris": 1996,
+  "tris_with_instances": 1996
+ },
+ "script": "/workspace/job/refine/esc/endless_temple/refine_endless_temple.py",
+ "refine": {
+  "fits": {
+   "pack": {
+    "model_dims_m": [
+     1.891,
+     1.409,
+     1.899
+    ],
+    "box_m": [
+     0.4,
+     0.25,
+     0.55
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.2896,
+    "worst_side_ratio": 1.63
+   },
+   "waterskin": {
+    "model_dims_m": [
+     0.34,
+     0.161,
+     0.4
+    ],
+    "box_m": [
+     0.25,
+     0.12,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.36
+   },
+   "mirror": {
+    "model_dims_m": [
+     0.333,
+     0.074,
+     0.4
+    ],
+    "box_m": [
+     0.3,
+     0.03,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.57
+   }
+  },
+  "changed": [
+   "wall-5 -> bevelled solid, soil",
+   "wall-1 -> bevelled solid, soil",
+   "door-jamb-west -> bevelled solid, soil",
+   "door-jamb-east -> bevelled solid, soil",
+   "wall-3 -> bevelled solid, soil",
+   "floor -> floor as a dressed solid, soil",
+   "dome -> ceiling body, fabric",
+   "wall-2 -> bevelled solid, soil",
+   "wall-4 -> bevelled solid, soil",
+   "wall-6 -> bevelled solid, soil",
+   "wall-8 -> bevelled solid, soil",
+   "pole-1 -> family construction",
+   "pole-2 -> family construction",
+   "pole-3 -> family construction",
+   "pole-4 -> family construction",
+   "bedroll -> bevelled solid, fabric",
+   "stool -> bevelled solid, wood",
+   "pitcher -> bevelled solid, plaster",
+   "wash-bowl -> bevelled solid, plaster",
+   "dome: lower half cut away (538 points), its shadow off so the lamps above it light the hut",
+   "lamp RF_xandri_hut_Hut_MoonFill: 8 W (Hut_MoonFill)",
+   "prop pack -> model travel-pack",
+   "prop waterskin -> model waterskin",
+   "prop mirror -> model hut-mirror",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 3 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 9 story cameras"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -0.643,
+     0.84,
+     1.493
+    ],
+    "look_at": [
+     0.618,
+     -0.09,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "s3_hut_night",
+    "why": "the whole room from its far corner",
+    "openness": 2.67
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     0.349,
+     -0.455,
+     2.032
+    ],
+    "look_at": [
+     1.41,
+     0.81,
+     1.72
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_hut_night",
+    "why": "close on 'mirror' (1 interactions)",
+    "openness": 2.41
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -0.0,
+     -1.057,
+     1.6
+    ],
+    "look_at": [
+     1.237,
+     -0.18,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_hut_night",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": -0.19
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Story_06_silhouette",
+   "RF_Cam_Story_07_high",
+   "RF_Cam_Story_08_low",
+   "RF_Cam_Story_09_dutch"
+  ],
+  "lights": [
+   {
+    "scene": "s3_hut_night",
+    "key": "moon-shaft-a",
+    "type": "SPOT",
+    "energy": 160,
+    "world_strength": 0.25,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": [
+     "moon-shaft-b"
+    ]
+   }
+  ],
+  "notes": [
+   "dome: a gap in the thatch round a scene camera that stands in it",
+   "prop 'pack' moved -0.100 m to stand on what is under it",
+   "exposure: every scene +0.8 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "camera RF_Cam_Group: no clear place found for it",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 3 (reflection, mirror) not placed: no candidates",
+   "storycam: shot 4 (insert, mirror) not placed: subject not met by the centre ray x84, against or inside geometry x16, outside the set x4",
+   "storycam: shot 7 (silhouette, roof) not placed: outside the set x24"
+  ]
+ },
+ "added_objects": 48,
+ "cameras": {
+  "kept": [
+   "s3_hut_night"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Story_06_silhouette",
+   "RF_Cam_Story_07_high",
+   "RF_Cam_Story_08_low",
+   "RF_Cam_Story_09_dutch",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 26,
+  "tris": 985204,
+  "tris_with_instances": 985204
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 13,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_xandri_hut_Solid_dome",
+     "top_share": 0.819,
+     "plane_share": 0.451,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 1.87
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_xandri_hut_Solid_dome",
+     "top_share": 0.257,
+     "plane_share": 0.354,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 2.29
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.111,
+     "objects": 11,
+     "top_object": "RF_xandri_hut_Solid_dome",
+     "top_share": 0.285,
+     "plane_share": 0.194,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 2.64
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.042,
+     "objects": 17,
+     "top_object": "RF_xandri_hut_Solid_floor",
+     "top_share": 0.243,
+     "plane_share": 0.243,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 2.59
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_xandri_hut_Solid_dome",
+     "top_share": 0.528,
+     "plane_share": 0.271,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 3.1
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_xandri_hut_Solid_floor",
+     "top_share": 0.764,
+     "plane_share": 0.771,
+     "thing_share": 0.146,
+     "one_plane": false,
+     "median_m": 2.84
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "RF_xandri_hut_Solid_floor",
+     "top_share": 0.271,
+     "plane_share": 0.389,
+     "thing_share": 0.188,
+     "one_plane": false,
+     "median_m": 1.68
+    },
+    "RF_Cam_Story_05_high": {
+     "miss": 0.0,
+     "objects": 11,
+     "top_object": "RF_xandri_hut_Solid_floor",
+     "top_share": 0.444,
+     "plane_share": 0.493,
+     "thing_share": 0.132,
+     "one_plane": false,
+     "median_m": 2.73
+    },
+    "RF_Cam_Story_06_silhouette": {
+     "miss": 0.007,
+     "objects": 15,
+     "top_object": "RF_xandri_hut_Solid_dome",
+     "top_share": 0.236,
+     "plane_share": 0.285,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 3.72
+    },
+    "RF_Cam_Story_07_high": {
+     "miss": 0.0,
+     "objects": 12,
+     "top_object": "RF_xandri_hut_Solid_floor",
+     "top_share": 0.493,
+     "plane_share": 0.569,
+     "thing_share": 0.125,
+     "one_plane": false,
+     "median_m": 2.67
+    },
+    "RF_Cam_Story_08_low": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_xandri_hut_Solid_dome",
+     "top_share": 0.458,
+     "plane_share": 0.354,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 1.6
+    },
+    "RF_Cam_Story_09_dutch": {
+     "miss": 0.0,
+     "objects": 13,
+     "top_object": "RF_xandri_hut_Solid_floor",
+     "top_share": 0.451,
+     "plane_share": 0.493,
+     "thing_share": 0.139,
+     "one_plane": false,
+     "median_m": 2.54
+    },
+    "s3_hut_night": {
+     "miss": 0.0,
+     "objects": 14,
+     "top_object": "RF_xandri_hut_Solid_dome",
+     "top_share": 0.208,
+     "plane_share": 0.243,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 3.32
+    }
+   }
+  },
+  "materials": {
+   "objects": 26,
+   "materials": 14,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.1
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 60120479,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "endless-temple/hut-mirror",
+   "section": "esc_comfy",
+   "file": "hut-mirror.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/waterskin",
+   "section": "esc_comfy",
+   "file": "waterskin.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "esc_canvas_pack",
+   "section": "scp_sets",
+   "file": "esc_canvas_pack.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 29 objects, 1996 triangles, 1 cameras",
+  "0s esc endless-temple/xandri-hut: interior, 19 pieces, 3 props, 1 scenes, tier 3",
+  "3s prop RF_xandri_hut_Prop_pack: 1 objects from esc_canvas_pack.glb",
+  "4s prop RF_xandri_hut_Prop_waterskin: 1 objects from waterskin.glb",
+  "4s prop RF_xandri_hut_Prop_mirror: 1 objects from hut-mirror.glb",
+  "4s props: 3 swapped, 0 without a usable model",
+  "4s interface: found 0 devices: ",
+  "4s storycam: plan: 15 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "4s storycam: set 4.6 x 4.6 x 3.6 m, interior, floor 0.00; 2 doors, 1 entries, 3 lights, 1 lamps, 0 mirrors",
+  "6s storycam: placed 9 of 15 shots (26601 rays)",
+  "6s checks: 13 cameras looked through, 0 re-aimed, 0 left out",
+  "6s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "6s saved refined.blend: 1996 -> 985204 triangles, 48 objects added"
+ ]
+}
