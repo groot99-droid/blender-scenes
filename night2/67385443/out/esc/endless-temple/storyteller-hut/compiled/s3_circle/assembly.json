@@ -1,0 +1,86 @@
+{
+  "assets": [
+    {
+      "name": "firepit",
+      "glb": "models/campfire-ring.glb",
+      "target_height_m": 0.45,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "fire",
+      "type": "POINT",
+      "location": [
+        0.0,
+        0.0,
+        0.6
+      ],
+      "energy": 450,
+      "size": 0.5
+    },
+    {
+      "name": "smoke-hole",
+      "type": "SPOT",
+      "location": [
+        0.0,
+        0.0,
+        7.5
+      ],
+      "energy": 250,
+      "size": 0.3,
+      "look_at": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      1.0,
+      2.7,
+      0.9
+    ],
+    "look_at": [
+      0.0,
+      -3.4,
+      1.2
+    ],
+    "lens_mm": 28
+  },
+  "world": {
+    "color": [
+      0.25,
+      0.12,
+      0.05
+    ],
+    "strength": 0.3
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_circle.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_circle.blend",
+    "glb": "s3_circle.glb",
+    "include_floor": false
+  }
+}

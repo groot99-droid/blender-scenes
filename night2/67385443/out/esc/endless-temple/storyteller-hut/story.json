@@ -1,0 +1,95 @@
+{
+ "scene": "endless-temple/storyteller-hut",
+ "props": [
+  {
+   "id": "sand_drawing",
+   "type": "decal",
+   "what": "A lizard drawn in the dirt with a stick.",
+   "root": "RF_storyteller_hut_Lore_sand_drawing",
+   "at": [
+    1.2,
+    -1.6,
+    1.2
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_storyteller_hut_Solid_floor",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 0.0,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  },
+  {
+   "id": "bowl_hut",
+   "type": "cup",
+   "what": "The storyteller's bowl.",
+   "root": "RF_storyteller_hut_Lore_bowl_hut",
+   "at": [
+    0.601,
+    -3.4,
+    0.0
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_storyteller_hut_Solid_floor",
+   "gap_mm": 0.4,
+   "spread_mm": 0.0,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "fire",
+   "kind": [
+    "low",
+    "silhouette"
+   ],
+   "esc_scene": "s3_circle",
+   "focus": "['prop:firepit', 'piece:smoke-hole']"
+  },
+  {
+   "id": "seat",
+   "kind": "reveal",
+   "esc_scene": "s3_circle",
+   "focus": "['piece:storyteller-seat', 'lore:bowl_hut']"
+  },
+  {
+   "id": "mats",
+   "kind": "high",
+   "esc_scene": "s3_circle",
+   "focus": "['piece:mat-1', 'piece:mat-4']"
+  },
+  {
+   "id": "drawing",
+   "kind": "insert",
+   "esc_scene": "s3_circle",
+   "focus": "lore:sand_drawing"
+  },
+  {
+   "id": "door",
+   "kind": "ots",
+   "esc_scene": "s3_village_return",
+   "focus": "['piece:stool-west']"
+  }
+ ],
+ "problems": [],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_low",
+  "RF_Cam_Story_04_high",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_leading",
+  "RF_Cam_Story_07_high",
+  "RF_Cam_Story_08_low",
+  "RF_Cam_Story_09_dutch"
+ ]
+}

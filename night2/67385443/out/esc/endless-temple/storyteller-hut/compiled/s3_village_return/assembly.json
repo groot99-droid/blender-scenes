@@ -1,0 +1,86 @@
+{
+  "assets": [
+    {
+      "name": "firepit",
+      "glb": "models/campfire-ring.glb",
+      "target_height_m": 0.45,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "dusk-sun",
+      "type": "SUN",
+      "location": [
+        0.0,
+        30.0,
+        8.0
+      ],
+      "energy": 1.5,
+      "size": 1,
+      "look_at": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "fire",
+      "type": "POINT",
+      "location": [
+        0.0,
+        0.0,
+        0.6
+      ],
+      "energy": 300,
+      "size": 0.5
+    }
+  ],
+  "camera": {
+    "location": [
+      0.0,
+      8.0,
+      2.4
+    ],
+    "look_at": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "lens_mm": 28
+  },
+  "world": {
+    "color": [
+      0.45,
+      0.3,
+      0.45
+    ],
+    "strength": 0.4
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_village_return.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_village_return.blend",
+    "glb": "s3_village_return.glb",
+    "include_floor": false
+  }
+}

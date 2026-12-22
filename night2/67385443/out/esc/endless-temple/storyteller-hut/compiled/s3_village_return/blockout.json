@@ -1,0 +1,525 @@
+{
+  "game": "endless-temple",
+  "location": "storyteller-hut",
+  "scene": "s3_village_return",
+  "materials": {
+    "packed-earth": {
+      "color": [
+        0.72,
+        0.52,
+        0.3
+      ],
+      "roughness": 0.95
+    },
+    "mud-wall": {
+      "color": [
+        0.66,
+        0.42,
+        0.22
+      ],
+      "roughness": 0.95
+    },
+    "thatch": {
+      "color": [
+        0.6,
+        0.45,
+        0.22
+      ],
+      "roughness": 0.95
+    },
+    "reed-mat": {
+      "color": [
+        0.55,
+        0.38,
+        0.18
+      ],
+      "roughness": 0.95
+    },
+    "dark-wood": {
+      "color": [
+        0.3,
+        0.2,
+        0.12
+      ],
+      "roughness": 0.8
+    },
+    "soot": {
+      "color": [
+        0.02,
+        0.02,
+        0.02
+      ],
+      "roughness": 1.0
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "cylinder",
+      "role": "floor",
+      "size_m": [
+        9.8,
+        9.8,
+        0.1
+      ],
+      "location": [
+        0.0,
+        0.0,
+        -0.05
+      ],
+      "material": "packed-earth"
+    },
+    {
+      "id": "wall-1",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        4.018,
+        0.3,
+        2.6
+      ],
+      "location": [
+        4.85,
+        0.0,
+        1.3
+      ],
+      "material": "mud-wall",
+      "rotation_deg": [
+        0.0,
+        0.0,
+        90.0
+      ]
+    },
+    {
+      "id": "wall-2",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        4.018,
+        0.3,
+        2.6
+      ],
+      "location": [
+        3.429,
+        3.429,
+        1.3
+      ],
+      "material": "mud-wall",
+      "rotation_deg": [
+        0.0,
+        0.0,
+        135.0
+      ]
+    },
+    {
+      "id": "wall-4",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        4.018,
+        0.3,
+        2.6
+      ],
+      "location": [
+        -3.429,
+        3.429,
+        1.3
+      ],
+      "material": "mud-wall",
+      "rotation_deg": [
+        0.0,
+        0.0,
+        225.0
+      ]
+    },
+    {
+      "id": "wall-5",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        4.018,
+        0.3,
+        2.6
+      ],
+      "location": [
+        -4.85,
+        0.0,
+        1.3
+      ],
+      "material": "mud-wall",
+      "rotation_deg": [
+        0.0,
+        0.0,
+        270.0
+      ]
+    },
+    {
+      "id": "wall-6",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        4.018,
+        0.3,
+        2.6
+      ],
+      "location": [
+        -3.429,
+        -3.429,
+        1.3
+      ],
+      "material": "mud-wall",
+      "rotation_deg": [
+        0.0,
+        0.0,
+        315.0
+      ]
+    },
+    {
+      "id": "wall-7",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        4.018,
+        0.3,
+        2.6
+      ],
+      "location": [
+        -0.0,
+        -4.85,
+        1.3
+      ],
+      "material": "mud-wall",
+      "rotation_deg": [
+        0.0,
+        0.0,
+        360.0
+      ]
+    },
+    {
+      "id": "wall-8",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        4.018,
+        0.3,
+        2.6
+      ],
+      "location": [
+        3.429,
+        -3.429,
+        1.3
+      ],
+      "material": "mud-wall",
+      "rotation_deg": [
+        0.0,
+        0.0,
+        405.0
+      ]
+    },
+    {
+      "id": "door-jamb-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1.409,
+        0.3,
+        2.6
+      ],
+      "location": [
+        -1.304,
+        4.85,
+        1.3
+      ],
+      "material": "mud-wall"
+    },
+    {
+      "id": "door-jamb-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1.409,
+        0.3,
+        2.6
+      ],
+      "location": [
+        1.304,
+        4.85,
+        1.3
+      ],
+      "material": "mud-wall"
+    },
+    {
+      "id": "door-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1.2,
+        0.3,
+        0.7
+      ],
+      "location": [
+        0.0,
+        4.85,
+        2.25
+      ],
+      "material": "mud-wall"
+    },
+    {
+      "id": "dome",
+      "shape": "sphere",
+      "role": "ceiling",
+      "size_m": [
+        10.2,
+        10.2,
+        6.8
+      ],
+      "location": [
+        0.0,
+        0.0,
+        2.6
+      ],
+      "material": "thatch",
+      "collide": false
+    },
+    {
+      "id": "smoke-hole",
+      "shape": "cylinder",
+      "role": "trim",
+      "size_m": [
+        0.6,
+        0.6,
+        0.1
+      ],
+      "location": [
+        0.0,
+        0.0,
+        5.9
+      ],
+      "material": "soot",
+      "collide": false
+    },
+    {
+      "id": "storyteller-seat",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.8,
+        0.7,
+        1.2
+      ],
+      "location": [
+        0.0,
+        -3.4,
+        0.6
+      ],
+      "material": "dark-wood"
+    },
+    {
+      "id": "stool-west",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "location": [
+        -1.6,
+        -1.2,
+        0.2
+      ],
+      "material": "dark-wood"
+    },
+    {
+      "id": "stool-east",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "location": [
+        1.6,
+        -1.2,
+        0.2
+      ],
+      "material": "dark-wood"
+    },
+    {
+      "id": "path-out",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        2.0,
+        1.2,
+        0.1
+      ],
+      "location": [
+        0.0,
+        5.5,
+        -0.05
+      ],
+      "material": "packed-earth"
+    },
+    {
+      "id": "mat-1",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        1.2,
+        0.8,
+        0.02
+      ],
+      "location": [
+        3.2,
+        0.0,
+        0.01
+      ],
+      "material": "reed-mat",
+      "rotation_deg": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "collide": false
+    },
+    {
+      "id": "mat-2",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        1.2,
+        0.8,
+        0.02
+      ],
+      "location": [
+        2.263,
+        2.263,
+        0.01
+      ],
+      "material": "reed-mat",
+      "rotation_deg": [
+        0.0,
+        0.0,
+        135.0
+      ],
+      "collide": false
+    },
+    {
+      "id": "mat-4",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        1.2,
+        0.8,
+        0.02
+      ],
+      "location": [
+        -2.263,
+        2.263,
+        0.01
+      ],
+      "material": "reed-mat",
+      "rotation_deg": [
+        0.0,
+        0.0,
+        225.0
+      ],
+      "collide": false
+    },
+    {
+      "id": "mat-5",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        1.2,
+        0.8,
+        0.02
+      ],
+      "location": [
+        -3.2,
+        0.0,
+        0.01
+      ],
+      "material": "reed-mat",
+      "rotation_deg": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "collide": false
+    },
+    {
+      "id": "mat-6",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        1.2,
+        0.8,
+        0.02
+      ],
+      "location": [
+        -2.263,
+        -2.263,
+        0.01
+      ],
+      "material": "reed-mat",
+      "rotation_deg": [
+        0.0,
+        0.0,
+        315.0
+      ],
+      "collide": false
+    },
+    {
+      "id": "mat-8",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        1.2,
+        0.8,
+        0.02
+      ],
+      "location": [
+        2.263,
+        -2.263,
+        0.01
+      ],
+      "material": "reed-mat",
+      "rotation_deg": [
+        0.0,
+        0.0,
+        405.0
+      ],
+      "collide": false
+    }
+  ],
+  "light_colors": {
+    "dusk-sun": [
+      0.95,
+      0.55,
+      0.4
+    ],
+    "fire": [
+      1.0,
+      0.55,
+      0.2
+    ]
+  },
+  "player_start": {
+    "location": [
+      0.0,
+      5.4,
+      0.0
+    ],
+    "facing_deg": 180.0
+  },
+  "interactions": [
+    {
+      "prop": "firepit",
+      "verb": "Sit down in the circle",
+      "leads_to": "s3_last_cup"
+    }
+  ]
+}
