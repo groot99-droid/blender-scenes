@@ -13,7 +13,7 @@ other three parts at the same time. The previous version of this set was boxes w
 ceiling that was only a picture of pressed tin, pictures on flat sheets, downloaded chairs) and the owner rejected
 it. This one is modelled.
 
-All paths are under `C:\Users\utopi\Pipelines-Plugin-main\room-3d\blender\sets\`.
+All paths are under `room-3d/blender/sets/`.
 
 ### Read first
 1. `pub2\spec.py`, all of it: the axis convention, every measurement, `LOOK`, `ART`, `OWNS`, `WALL_ITEMS`, the cameras.
@@ -73,7 +73,7 @@ All paths are under `C:\Users\utopi\Pipelines-Plugin-main\room-3d\blender\sets\`
 
 ### Test command (Bash; never `--factory-startup`; never stop Blender by a process-name pattern, only your own PID)
 ```
-cd "C:/Users/utopi/Pipelines-Plugin-main/room-3d/blender/sets" && BLENDER_USER_RESOURCES="C:/Users/utopi/AppData/Local/Temp/claude/s/841660041393/scratchpad/blender_iso" "/c/Program Files/Blender Foundation/Blender 5.2/blender.exe" -b --python pub2/test_part.py -- <part>
+cd room-3d/blender/sets && BLENDER_USER_RESOURCES="<an empty folder>" blender -b --python pub2/test_part.py -- <part>
 ```
 Optional arguments after the part: `width height samples` (default 640 360 24; keep it there or lower, the render is
 capped at 4 threads because four builders share this PC) and `views=0,3` to render only some of your `TEST_VIEWS`.
