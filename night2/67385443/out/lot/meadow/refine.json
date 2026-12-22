@@ -1,0 +1,467 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "overworld",
+ "scene": "meadow",
+ "tag": "meadow",
+ "tier": 1,
+ "built": "/workspace/job/out/lot/meadow/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-22 21:41:03",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.1,
+  "import_script": 0.0,
+  "refine": 3160.6,
+  "measure_after": 0.1,
+  "checks": 74.0,
+  "pack": 0.0,
+  "save": 0.1,
+  "total": 3235.1
+ },
+ "tris_before": {
+  "objects": 9626,
+  "tris": 11186308,
+  "tris_with_instances": 11186308
+ },
+ "script": "/workspace/job/refine/lot/overworld/refine_overworld.py",
+ "refine": {
+  "changed": [
+   "542 Export twins of the ground, the path and the trees hidden: they stood exactly in their Art copies",
+   "ground cover within 50 m of the arrival point: 10505 short grass clumps (a sward) round the arrival and the group, 7564 grass tufts, 889 of them at the feet of hedges, trunks and posts",
+   "260 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts",
+   "the paths relaid in 1196 concrete flags 600 x 600 x 40 mm (broken bond, 6 mm joints, rocked and settled, chipped arrises, 5 % cracked) with a Poly Haven concrete face",
+   "the lawn's flat colour replaced by a real ground (MAT_rf_ow_ground_aerial_grass_rock: grass, earth and stones, Poly Haven) on 1 material slots",
+   "film light: the sun (RF_Meadow_Light_Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%",
+   "a sky for the camera (hazy gradient, broken cloud); the scene is lit by its own world as before",
+   "surface life spliced into 7 of the scene's 8 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "arrises rounded on 1 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 661 left: scaled, smooth or soft things)",
+   "story prop note (note) on Ground_art: A note: the shed is locked; the house is bigger inside. (invented) [0.0 mm into anything, 31 tries]",
+   "story round: 1 lore props, 0 devices, 6 story cameras (10 RF_Cam_* in all) from 5 beats of overworld/story/meadow.json",
+   "2 plain footprint boxes replaced by the owner's own models (shed, cottage) at the game's place, turn and height"
+  ],
+  "kept": [
+   "127 colliders, every layout empty (Link_, Arrive_, Marker_, Spot_, DoorLeaf_), the Play_ parts, the Art, Layout and Export collections: unmoved; the blob crowns are hidden from render only (RF_replaced), never deleted"
+  ],
+  "cameras": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Wide",
+   "RF_Cam_Group",
+   "RF_Cam_Detail"
+  ],
+  "lights": [
+   {
+    "name": "RF_Meadow_Light_Sun",
+    "kind": "SUN",
+    "role": "key (film: low, warm, against the view)",
+    "watts": 4.5
+   }
+  ],
+  "notes": [
+   "scene read: 662 Art meshes, 8 materials, 127 colliders from meadow.json (code-first scene) (1 ground, 122 standing, 0 wall, 4 edge boxes), 1 layout points, 0 lights that render, 0 cameras",
+   "story devices found: ",
+   "story beat arrive (reveal) has no shot: reveal: focus not in the file; high: focus not in the file; low: focus not in the file",
+   "no Poly Haven asset was added by this script",
+   "left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops"
+  ],
+  "timings": {
+   "cameras": 0.1,
+   "ground cover": 421.1,
+   "litter": 19.6,
+   "paving": 56.5,
+   "real ground": 0.0,
+   "real tarmac": 0.0,
+   "equipment finish": 0.0,
+   "equipment boxes": 0.1,
+   "hedge leaves": 0.0,
+   "signs": 0.0,
+   "film light": 0.0,
+   "camera sky": 0.0,
+   "surface life": 0.2,
+   "bevels": 0.0,
+   "shed and cottage": 3.1
+  },
+  "checks": {
+   "story_props": {
+    "note": {
+     "label": "note",
+     "surface": "Ground_art",
+     "z": 0.0,
+     "depth_mm": 0.0,
+     "tries": 31,
+     "against": "-"
+    }
+   },
+   "story": {
+    "beats": 5,
+    "props": 1,
+    "cameras": [
+     "RF_Cam_Story_01_establishing",
+     "RF_Cam_Story_02_leading",
+     "RF_Cam_Story_03_low",
+     "RF_Cam_Story_04_insert",
+     "RF_Cam_Story_05_low",
+     "RF_Cam_Story_06_low"
+    ],
+    "rf_cameras": 10,
+    "hazards": []
+   }
+  }
+ },
+ "added_objects": 293,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_leading",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 9355,
+  "tris": 6348478,
+  "tris_with_instances": 10321966
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 10,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.014,
+     "objects": 42,
+     "top_object": "RF_Meadow_Grass_Sward_0",
+     "top_share": 0.208,
+     "plane_share": 0.639,
+     "thing_share": 0.09,
+     "one_plane": false,
+     "median_m": 3.78
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.333,
+     "objects": 44,
+     "top_object": "RF_Meadow_PavingFlags_2",
+     "top_share": 0.111,
+     "plane_share": 0.556,
+     "thing_share": 0.111,
+     "one_plane": false,
+     "median_m": 10.81
+    },
+    "RF_Cam_Group": {
+     "miss": 0.014,
+     "objects": 35,
+     "top_object": "Ground_art",
+     "top_share": 0.208,
+     "plane_share": 0.34,
+     "thing_share": 0.188,
+     "one_plane": false,
+     "median_m": 5.21
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.354,
+     "objects": 41,
+     "top_object": "Ground_art",
+     "top_share": 0.139,
+     "plane_share": 0.549,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 22.89
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.139,
+     "objects": 40,
+     "top_object": "Ground_art",
+     "top_share": 0.361,
+     "plane_share": 0.465,
+     "thing_share": 0.167,
+     "one_plane": false,
+     "median_m": 12.03
+    },
+    "RF_Cam_Story_02_leading": {
+     "miss": 0.472,
+     "objects": 30,
+     "top_object": "Ground_art",
+     "top_share": 0.174,
+     "plane_share": 0.264,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 33.92
+    },
+    "RF_Cam_Story_03_low": {
+     "miss": 0.472,
+     "objects": 36,
+     "top_object": "RF_Meadow_Shed_Mesh_0",
+     "top_share": 0.174,
+     "plane_share": 0.167,
+     "thing_share": 0.174,
+     "one_plane": false,
+     "median_m": 9.66
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "Ground_art",
+     "top_share": 0.667,
+     "plane_share": 0.979,
+     "thing_share": 0.285,
+     "one_plane": false,
+     "median_m": 0.3
+    },
+    "RF_Cam_Story_05_low": {
+     "miss": 0.201,
+     "objects": 14,
+     "top_object": "Tree_A_023_crown",
+     "top_share": 0.222,
+     "plane_share": 0.208,
+     "thing_share": 0.222,
+     "one_plane": false,
+     "median_m": 5.35
+    },
+    "RF_Cam_Story_06_low": {
+     "miss": 0.424,
+     "objects": 36,
+     "top_object": "RF_Meadow_Cottage_geometry_0",
+     "top_share": 0.181,
+     "plane_share": 0.167,
+     "thing_share": 0.181,
+     "one_plane": false,
+     "median_m": 13.6
+    }
+   }
+  },
+  "materials": {
+   "objects": 9362,
+   "materials": 30,
+   "fallback_given": {
+    "count": 7,
+    "list": [
+     {
+      "object": "RF_Meadow_Grass_Sward_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Meadow_Grass_Sward_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Meadow_Grass_Sward_2",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Meadow_Grass_Tufts_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Meadow_Grass_Tufts_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Meadow_Grass_Tufts_2",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Meadow_Grass_Tufts_3",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 8.8,
+   "cameras": 65.2
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 46289624,
+ "polyhaven": [
+  {
+   "id": "aerial_grass_rock",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/aerial_grass_rock",
+   "in_catalogue": false,
+   "files": [
+    "aerial_grass_rock_ao_2k.jpg",
+    "aerial_grass_rock_arm_2k.jpg",
+    "aerial_grass_rock_diff_2k.jpg",
+    "aerial_grass_rock_disp_2k.jpg",
+    "aerial_grass_rock_nor_gl_2k.jpg",
+    "aerial_grass_rock_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "asphalt_02",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/asphalt_02",
+   "in_catalogue": true,
+   "files": [
+    "asphalt_02_ao_2k.jpg",
+    "asphalt_02_arm_2k.jpg",
+    "asphalt_02_diff_2k.jpg",
+    "asphalt_02_disp_2k.jpg",
+    "asphalt_02_nor_gl_2k.jpg",
+    "asphalt_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "concrete_floor_02",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/concrete_floor_02",
+   "in_catalogue": true,
+   "files": [
+    "concrete_floor_02_ao_2k.jpg",
+    "concrete_floor_02_arm_2k.jpg",
+    "concrete_floor_02_diff_2k.jpg",
+    "concrete_floor_02_disp_2k.jpg",
+    "concrete_floor_02_nor_gl_2k.jpg",
+    "concrete_floor_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "green_metal_rust",
+   "type": "texture",
+   "title": "Green Metal Rust",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/green_metal_rust",
+   "in_catalogue": true,
+   "files": [
+    "green_metal_rust_ao_2k.jpg",
+    "green_metal_rust_arm_2k.jpg",
+    "green_metal_rust_diff_2k.jpg",
+    "green_metal_rust_disp_2k.jpg",
+    "green_metal_rust_nor_gl_2k.jpg",
+    "green_metal_rust_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "wood_planks_grey",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wood_planks_grey",
+   "in_catalogue": false,
+   "files": [
+    "wood_planks_grey_ao_2k.jpg",
+    "wood_planks_grey_arm_2k.jpg",
+    "wood_planks_grey_diff_2k.jpg",
+    "wood_planks_grey_disp_2k.jpg",
+    "wood_planks_grey_nor_gl_2k.jpg",
+    "wood_planks_grey_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "lot_item/cottage",
+   "section": "library",
+   "file": "cottage.glb",
+   "source": "https://github.com/mikedh/trimesh",
+   "licence": "owner's own (Look Over There game item)",
+   "count": 1
+  },
+  {
+   "id": "lot_item/shed",
+   "section": "library",
+   "file": "shed.glb",
+   "source": "Khronos glTF Blender I/O v4.4.55",
+   "licence": "owner's own (Look Over There game item)",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 9638 objects, 11186308 triangles, 0 cameras",
+  "2s changed: 542 Export twins of the ground, the path and the trees hidden: they stood exactly in their Art copies",
+  "3s note: scene read: 662 Art meshes, 8 materials, 127 colliders from meadow.json (code-first scene) (1 ground, 122 standing, 0 wall, 4 edge boxes), 1 layout points, 0 lights that render, 0 cameras",
+  "425s changed: ground cover within 50 m of the arrival point: 10505 short grass clumps (a sward) round the arrival and the group, 7564 grass tufts, 889 of them at the feet of hedges, trunks and posts",
+  "445s changed: 260 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts",
+  "445s ph_texture concrete_floor_02: ao, arm, diff, disp, nor_gl, rough",
+  "501s changed: the paths relaid in 1196 concrete flags 600 x 600 x 40 mm (broken bond, 6 mm joints, rocked and settled, chipped arrises, 5 % cracked) with a Poly Haven concrete face",
+  "501s ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough",
+  "501s changed: the lawn's flat colour replaced by a real ground (MAT_rf_ow_ground_aerial_grass_rock: grass, earth and stones, Poly Haven) on 1 material slots",
+  "501s ph_texture asphalt_02: ao, arm, diff, disp, nor_gl, rough",
+  "501s ph_texture green_metal_rust: ao, arm, diff, disp, nor_gl, rough",
+  "501s ph_texture wood_planks_grey: ao, arm, diff, disp, nor_gl, rough",
+  "501s changed: film light: the sun (RF_Meadow_Light_Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%",
+  "501s changed: a sky for the camera (hazy gradient, broken cloud); the scene is lit by its own world as before",
+  "501s changed: surface life spliced into 7 of the scene's 8 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "501s changed: arrises rounded on 1 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 661 left: scaled, smooth or soft things)",
+  "553s interface: found 0 devices: ",
+  "553s note: story devices found: ",
+  "1354s changed: story prop note (note) on Ground_art: A note: the shed is locked; the house is bigger inside. (invented) [0.0 mm into anything, 31 tries]",
+  "1899s story: camera try place/establishing: 240 candidates, placed, 526.6s",
+  "2009s story: camera try house/leading: 60 candidates, placed, 27.0s",
+  "2200s story: camera try shed/reveal: 120 candidates, none, 191.2s",
+  "2202s story: camera try shed/high: 64 candidates, none, 1.9s",
+  "2390s story: camera try shed/low: 192 candidates, placed, 188.1s",
+  "2390s note: story beat arrive (reveal) has no shot: reveal: focus not in the file; high: focus not in the file; low: focus not in the file",
+  "2422s story: camera try note/insert: 105 candidates, placed, 32.1s",
+  "2425s story: camera try trees/high: 64 candidates, none, 2.9s",
+  "2625s story: camera try trees/reveal: 120 candidates, none, 199.8s",
+  "2936s story: camera try trees/low: 192 candidates, placed, 311.1s",
+  "3157s story: camera try house/low: 192 candidates, placed, 220.2s",
+  "3157s story: cameras: 6 story shots placed (budget 10, 4 kept)",
+  "3157s changed: story round: 1 lore props, 0 devices, 6 story cameras (10 RF_Cam_* in all) from 5 beats of overworld/story/meadow.json",
+  "3158s prop RF_Meadow_Shed: 1 objects from shed.glb",
+  "3160s prop RF_Meadow_Cottage: 1 objects from cottage.glb",
+  "3160s changed: 2 plain footprint boxes replaced by the owner's own models (shed, cottage) at the game's place, turn and height",
+  "3161s note: no Poly Haven asset was added by this script",
+  "3161s note: left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops",
+  "3235s checks: 10 cameras looked through, 0 re-aimed, 0 left out",
+  "3235s checks: 0 images relinked, 0 missing, 7 objects given a fallback material, 0 black materials",
+  "3235s saved refined.blend: 11186308 -> 6348478 triangles, 293 objects added"
+ ]
+}

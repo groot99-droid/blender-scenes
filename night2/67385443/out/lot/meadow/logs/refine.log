@@ -1,0 +1,70 @@
+00:00.581  blend            | Read blend: "/workspace/job/out/lot/meadow/built.blend"
+[rf    0s] built scene: 9638 objects, 11186308 triangles, 0 cameras
+[rf    2s] changed: 542 Export twins of the ground, the path and the trees hidden: they stood exactly in their Art copies
+[rf    3s] note: scene read: 662 Art meshes, 8 materials, 127 colliders from meadow.json (code-first scene) (1 ground, 122 standing, 0 wall, 4 edge boxes), 1 layout points, 0 lights that render, 0 cameras
+RF_TIMING cameras 0.1
+RF_TIMING ground cover 421.1
+[rf  425s] changed: ground cover within 50 m of the arrival point: 10505 short grass clumps (a sward) round the arrival and the group, 7564 grass tufts, 889 of them at the feet of hedges, trunks and posts
+[rf  445s] changed: 260 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts
+RF_TIMING litter 19.6
+/workspace/job/refine/run_refine.py:657: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf  445s] ph_texture concrete_floor_02: ao, arm, diff, disp, nor_gl, rough
+[rf  501s] changed: the paths relaid in 1196 concrete flags 600 x 600 x 40 mm (broken bond, 6 mm joints, rocked and settled, chipped arrises, 5 % cracked) with a Poly Haven concrete face
+RF_TIMING paving 56.5
+[rf  501s] ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough
+[rf  501s] changed: the lawn's flat colour replaced by a real ground (MAT_rf_ow_ground_aerial_grass_rock: grass, earth and stones, Poly Haven) on 1 material slots
+RF_TIMING real ground 0.0
+[rf  501s] ph_texture asphalt_02: ao, arm, diff, disp, nor_gl, rough
+RF_TIMING real tarmac 0.0
+[rf  501s] ph_texture green_metal_rust: ao, arm, diff, disp, nor_gl, rough
+RF_TIMING equipment finish 0.0
+[rf  501s] ph_texture wood_planks_grey: ao, arm, diff, disp, nor_gl, rough
+RF_TIMING equipment boxes 0.1
+RF_TIMING hedge leaves 0.0
+RF_TIMING signs 0.0
+[rf  501s] changed: film light: the sun (RF_Meadow_Light_Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%
+RF_TIMING film light 0.0
+[rf  501s] changed: a sky for the camera (hazy gradient, broken cloud); the scene is lit by its own world as before
+RF_TIMING camera sky 0.0
+[rf  501s] changed: surface life spliced into 7 of the scene's 8 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)
+RF_TIMING surface life 0.2
+[rf  501s] changed: arrises rounded on 1 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 661 left: scaled, smooth or soft things)
+RF_TIMING bevels 0.0
+[rf  553s] interface: found 0 devices: 
+[rf  553s] note: story devices found: 
+[rf 1354s] changed: story prop note (note) on Ground_art: A note: the shed is locked; the house is bigger inside. (invented) [0.0 mm into anything, 31 tries]
+[rf 1899s] story: camera try place/establishing: 240 candidates, placed, 526.6s
+[rf 2009s] story: camera try house/leading: 60 candidates, placed, 27.0s
+[rf 2200s] story: camera try shed/reveal: 120 candidates, none, 191.2s
+[rf 2202s] story: camera try shed/high: 64 candidates, none, 1.9s
+[rf 2390s] story: camera try shed/low: 192 candidates, placed, 188.1s
+[rf 2390s] note: story beat arrive (reveal) has no shot: reveal: focus not in the file; high: focus not in the file; low: focus not in the file
+[rf 2422s] story: camera try note/insert: 105 candidates, placed, 32.1s
+[rf 2425s] story: camera try trees/high: 64 candidates, none, 2.9s
+[rf 2625s] story: camera try trees/reveal: 120 candidates, none, 199.8s
+[rf 2936s] story: camera try trees/low: 192 candidates, placed, 311.1s
+[rf 3157s] story: camera try house/low: 192 candidates, placed, 220.2s
+[rf 3157s] story: cameras: 6 story shots placed (budget 10, 4 kept)
+[rf 3157s] changed: story round: 1 lore props, 0 devices, 6 story cameras (10 RF_Cam_* in all) from 5 beats of overworld/story/meadow.json
+22:33:40 | INFO: Data are loaded, start creating Blender stuff
+22:33:40 | INFO: Blender create Mesh node Mesh_0
+22:33:41 | INFO: glTF import finished in 0.09s
+[rf 3158s] prop RF_Meadow_Shed: 1 objects from shed.glb
+22:33:42 | INFO: Data are loaded, start creating Blender stuff
+22:33:42 | INFO: Blender create Mesh node geometry_0
+22:33:42 | INFO: glTF import finished in 0.08s
+[rf 3160s] prop RF_Meadow_Cottage: 1 objects from cottage.glb
+[rf 3160s] changed: 2 plain footprint boxes replaced by the owner's own models (shed, cottage) at the game's place, turn and height
+RF_TIMING shed and cottage 3.1
+[rf 3161s] note: no Poly Haven asset was added by this script
+[rf 3161s] note: left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops
+[rf 3235s] checks: 10 cameras looked through, 0 re-aimed, 0 left out
+[rf 3235s] checks: 0 images relinked, 0 missing, 7 objects given a fallback material, 0 black materials
+Info: Packed 20 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf 3235s] saved refined.blend: 11186308 -> 6348478 triangles, 293 objects added
+[rf 3235s] REFINE OK meadow in 3235s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
