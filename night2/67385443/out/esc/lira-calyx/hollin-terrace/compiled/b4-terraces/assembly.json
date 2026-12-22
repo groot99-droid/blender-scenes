@@ -1,0 +1,283 @@
+{
+  "assets": [
+    {
+      "name": "table",
+      "glb": "models/folding-field-table.glb",
+      "target_height_m": 0.75,
+      "location": [
+        -10,
+        -17,
+        8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "journal",
+      "glb": "models/field-journal.glb",
+      "target_height_m": 0.24,
+      "location": [
+        -10.2,
+        -17,
+        8.75
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "glow-meter",
+      "glb": "models/river-glow-meter.glb",
+      "target_height_m": 1.2,
+      "location": [
+        -42,
+        -20,
+        8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "siren",
+      "glb": "models/flood-siren.glb",
+      "target_height_m": 2.2,
+      "location": [
+        -38,
+        -26,
+        8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        270
+      ],
+      "ground": true
+    },
+    {
+      "name": "relay",
+      "glb": "models/relay-beacon.glb",
+      "target_height_m": 1.6,
+      "location": [
+        -36,
+        1,
+        14
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "shelf",
+      "glb": "models/specimen-shelf.glb",
+      "target_height_m": 1.6,
+      "location": [
+        -13.5,
+        -21.3,
+        8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        180
+      ],
+      "ground": true
+    },
+    {
+      "name": "emitter-1",
+      "glb": "models/aetheric-emitter.glb",
+      "target_height_m": 1.6,
+      "location": [
+        8,
+        -5,
+        14
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "emitter-2",
+      "glb": "models/aetheric-emitter.glb",
+      "target_height_m": 1.6,
+      "location": [
+        12,
+        -5,
+        14
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "crystals-1",
+      "glb": "models/crystal-cluster.glb",
+      "target_height_m": 0.7,
+      "location": [
+        25,
+        -27,
+        8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "crystals-2",
+      "glb": "models/crystal-cluster.glb",
+      "target_height_m": 0.7,
+      "location": [
+        30,
+        6,
+        14
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "crystals-3",
+      "glb": "models/crystal-cluster.glb",
+      "target_height_m": 0.7,
+      "location": [
+        12,
+        25,
+        20
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "pell-book",
+      "glb": "models/field-journal.glb",
+      "target_height_m": 0.24,
+      "location": [
+        -9.6,
+        -17.2,
+        8.75
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        25
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "storm-sky",
+      "type": "SUN",
+      "location": [
+        0,
+        -30,
+        40
+      ],
+      "energy": 0.8,
+      "size": 4,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "lightning",
+      "type": "AREA",
+      "location": [
+        -20,
+        10,
+        34
+      ],
+      "energy": 20000,
+      "size": 10,
+      "look_at": [
+        0,
+        -10,
+        10
+      ]
+    },
+    {
+      "name": "river-glow",
+      "type": "AREA",
+      "location": [
+        -52,
+        0,
+        1.5
+      ],
+      "energy": 3000,
+      "size": 6,
+      "look_at": [
+        -52,
+        0,
+        0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      1.5,
+      -6.0,
+      16.65
+    ],
+    "look_at": [
+      -6.0,
+      -6.0,
+      15.4
+    ],
+    "lens_mm": 31
+  },
+  "world": {
+    "color": [
+      0.125,
+      0.188,
+      0.165
+    ],
+    "strength": 0.25
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "b4-terraces.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "b4-terraces.blend",
+    "glb": "b4-terraces.glb",
+    "include_floor": false
+  }
+}

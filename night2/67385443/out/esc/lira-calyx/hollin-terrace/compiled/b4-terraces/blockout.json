@@ -1,0 +1,558 @@
+{
+  "game": "lira-calyx",
+  "location": "hollin-terrace",
+  "scene": "b4-terraces",
+  "materials": {
+    "moss": {
+      "color": [
+        0.184,
+        0.29,
+        0.149
+      ],
+      "roughness": 0.95
+    },
+    "moss-dark": {
+      "color": [
+        0.122,
+        0.2,
+        0.098
+      ],
+      "roughness": 0.95
+    },
+    "drystone": {
+      "color": [
+        0.42,
+        0.416,
+        0.384
+      ],
+      "roughness": 0.95
+    },
+    "slate": {
+      "color": [
+        0.329,
+        0.361,
+        0.376
+      ],
+      "roughness": 0.9
+    },
+    "timber": {
+      "color": [
+        0.353,
+        0.251,
+        0.157
+      ],
+      "roughness": 0.85
+    },
+    "roof-slate": {
+      "color": [
+        0.235,
+        0.259,
+        0.275
+      ],
+      "roughness": 0.8
+    },
+    "river-glow": {
+      "color": [
+        0.22,
+        0.878,
+        0.847
+      ],
+      "roughness": 0.2,
+      "emission": 2.5
+    },
+    "rope": {
+      "color": [
+        0.541,
+        0.459,
+        0.314
+      ],
+      "roughness": 0.9
+    },
+    "beacon-glow": {
+      "color": [
+        0.941,
+        0.847,
+        0.565
+      ],
+      "roughness": 0.4,
+      "emission": 3.0
+    },
+    "plaster": {
+      "color": [
+        0.604,
+        0.584,
+        0.541
+      ],
+      "roughness": 0.9
+    }
+  },
+  "pieces": [
+    {
+      "id": "gorge-floor",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        16,
+        60,
+        1
+      ],
+      "location": [
+        -52,
+        0,
+        -0.5
+      ],
+      "material": "slate"
+    },
+    {
+      "id": "river",
+      "shape": "box",
+      "role": "water",
+      "size_m": [
+        6,
+        60,
+        0.2
+      ],
+      "location": [
+        -52,
+        0,
+        0.1
+      ],
+      "material": "river-glow"
+    },
+    {
+      "id": "far-bank",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        6,
+        60,
+        14
+      ],
+      "location": [
+        -63,
+        0,
+        7
+      ],
+      "material": "moss-dark"
+    },
+    {
+      "id": "tier-1",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        104,
+        20,
+        8
+      ],
+      "location": [
+        8,
+        -20,
+        4.0
+      ],
+      "material": "moss"
+    },
+    {
+      "id": "tier-2",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        104,
+        20,
+        14
+      ],
+      "location": [
+        8,
+        0,
+        7.0
+      ],
+      "material": "moss"
+    },
+    {
+      "id": "tier-3",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        104,
+        20,
+        20
+      ],
+      "location": [
+        8,
+        20,
+        10.0
+      ],
+      "material": "moss"
+    },
+    {
+      "id": "retaining-wall-1",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        104,
+        0.6,
+        6.6
+      ],
+      "location": [
+        8,
+        -10.3,
+        11.3
+      ],
+      "material": "drystone"
+    },
+    {
+      "id": "retaining-wall-2",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        104,
+        0.6,
+        6.6
+      ],
+      "location": [
+        8,
+        9.7,
+        17.3
+      ],
+      "material": "drystone"
+    },
+    {
+      "id": "parapet-1",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        104,
+        0.5,
+        0.9
+      ],
+      "location": [
+        8,
+        -29.75,
+        8.45
+      ],
+      "material": "drystone"
+    },
+    {
+      "id": "rope-bridge",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        16,
+        1.2,
+        0.15
+      ],
+      "location": [
+        -52,
+        0,
+        13.8
+      ],
+      "material": "rope"
+    },
+    {
+      "id": "bridge-post",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.3,
+        0.3,
+        1.2
+      ],
+      "location": [
+        -43,
+        -1.5,
+        14.6
+      ],
+      "material": "timber"
+    },
+    {
+      "id": "relay-mast",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        0.35,
+        0.35,
+        10
+      ],
+      "location": [
+        -36,
+        0,
+        19
+      ],
+      "material": "timber"
+    },
+    {
+      "id": "mast-lamp",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "location": [
+        -36,
+        0,
+        24.4
+      ],
+      "material": "beacon-glow",
+      "collide": false
+    },
+    {
+      "id": "water-lift-frame",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        3,
+        0.4,
+        4.5
+      ],
+      "location": [
+        18,
+        -14,
+        10.25
+      ],
+      "material": "timber"
+    },
+    {
+      "id": "water-lift-wheel",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        3,
+        3,
+        0.5
+      ],
+      "location": [
+        18,
+        -14.6,
+        9.8
+      ],
+      "material": "timber",
+      "rotation_deg": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "bench-hut-body",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        6,
+        5,
+        3.2
+      ],
+      "location": [
+        -10,
+        -24,
+        9.6
+      ],
+      "material": "plaster"
+    },
+    {
+      "id": "bench-hut-door",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        1.1,
+        0.1,
+        2.1
+      ],
+      "location": [
+        -10,
+        -21.45,
+        9.05
+      ],
+      "material": "timber",
+      "collide": false
+    },
+    {
+      "id": "bench-hut-roof",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        6.6,
+        5.6,
+        0.3
+      ],
+      "location": [
+        -10,
+        -24,
+        11.35
+      ],
+      "material": "roof-slate"
+    },
+    {
+      "id": "hut-east-1",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        7,
+        5,
+        3.2
+      ],
+      "location": [
+        35,
+        -24,
+        9.6
+      ],
+      "material": "plaster"
+    },
+    {
+      "id": "hut-east-1-roof",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        7.6,
+        5.6,
+        0.3
+      ],
+      "location": [
+        35,
+        -24,
+        11.35
+      ],
+      "material": "roof-slate"
+    },
+    {
+      "id": "hut-mid",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        6,
+        5,
+        3.2
+      ],
+      "location": [
+        5,
+        4,
+        15.6
+      ],
+      "material": "plaster"
+    },
+    {
+      "id": "hut-mid-roof",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        6.6,
+        5.6,
+        0.3
+      ],
+      "location": [
+        5,
+        4,
+        17.35
+      ],
+      "material": "roof-slate"
+    },
+    {
+      "id": "hut-top-1",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        7,
+        5,
+        3.4
+      ],
+      "location": [
+        5,
+        22,
+        21.7
+      ],
+      "material": "plaster"
+    },
+    {
+      "id": "hut-top-1-roof",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        7.6,
+        5.6,
+        0.3
+      ],
+      "location": [
+        5,
+        22,
+        23.55
+      ],
+      "material": "roof-slate"
+    },
+    {
+      "id": "hut-top-2",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        8,
+        5,
+        3.4
+      ],
+      "location": [
+        22,
+        22,
+        21.7
+      ],
+      "material": "plaster"
+    },
+    {
+      "id": "hut-top-2-roof",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        8.6,
+        5.6,
+        0.3
+      ],
+      "location": [
+        22,
+        22,
+        23.55
+      ],
+      "material": "roof-slate"
+    }
+  ],
+  "light_colors": {
+    "storm-sky": [
+      0.424,
+      0.549,
+      0.439
+    ],
+    "lightning": [
+      0.878,
+      0.91,
+      1.0
+    ],
+    "river-glow": [
+      0.22,
+      0.878,
+      0.847
+    ]
+  },
+  "player_start": {
+    "location": [
+      -2,
+      -6,
+      14
+    ],
+    "facing_deg": 90
+  },
+  "interactions": [
+    {
+      "prop": "pell-book",
+      "verb": "Take Pell's book"
+    },
+    {
+      "prop": "emitter-1",
+      "verb": "Check the emitter crates"
+    },
+    {
+      "prop": "siren",
+      "verb": "Listen to the siren"
+    },
+    {
+      "prop": "journal",
+      "verb": "Lay out the terrace network",
+      "leads_to": "b4-board-terrace"
+    }
+  ]
+}
