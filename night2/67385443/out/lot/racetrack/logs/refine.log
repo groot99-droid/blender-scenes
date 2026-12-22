@@ -1,0 +1,61 @@
+00:00.818  blend            | Read blend: "/workspace/job/out/lot/racetrack/built.blend"
+[rf    0s] built scene: 319 objects, 95732 triangles, 0 cameras
+[rf    0s] changed: 1 sign atlas(es) re-lettered in real typefaces, same layout and boards (signs): 1 texture slots swapped
+[rf    0s] note: scene read: 171 Art meshes, 19 materials, 122 colliders from COL_ objects (1 ground, 100 standing, 5 wall, 4 edge boxes), 6 layout points, 1 lights that render, 0 cameras
+RF_TIMING cameras 0.1
+RF_TIMING ground cover 11.5
+[rf   12s] changed: ground cover within 55 m of the arrival point: 12326 short grass clumps (a sward) round the arrival and the group, 8759 grass tufts, 5771 of them at the feet of hedges, trunks and posts
+[rf   12s] changed: 260 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts
+RF_TIMING litter 0.1
+RF_TIMING paving 0.0
+/workspace/job/refine/run_refine.py:657: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf   12s] ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough
+[rf   12s] changed: the lawn's flat colour replaced by a real ground (MAT_rf_ow_ground_aerial_grass_rock: grass, earth and stones, Poly Haven) on 1 material slots
+RF_TIMING real ground 0.1
+[rf   12s] ph_texture asphalt_02: ao, arm, diff, disp, nor_gl, rough
+[rf   12s] changed: the tarmac's flat colour replaced by MAT_rf_ow_asphalt_asphalt_02 (Poly Haven) on 5 material slots
+RF_TIMING real tarmac 0.0
+[rf   12s] ph_texture green_metal_rust: ao, arm, diff, disp, nor_gl, rough
+[rf   12s] changed: 1 painted-steel materials of the equipment given a chipped, climbed-on paint surface (Poly Haven normal)
+RF_TIMING equipment finish 0.0
+[rf   12s] ph_texture wood_planks_grey: ao, arm, diff, disp, nor_gl, rough
+RF_TIMING equipment boxes 0.2
+[rf   95s] changed: 399918 privet sprigs (a twig and 14 leaves each, 181 per m2) over 5 hedges, 5 mm out of the art: the hedges are leaves, not green boxes
+RF_TIMING hedge leaves 83.0
+[rf   96s] changed: beyond the edge walls: a ring of turf 30 m wide rising into low hills, and 64 pastel trees in two rows (4 variants: tapered trunk, boughs, leaf sprigs; collection instances); never reachable, named decor_
+RF_TIMING turf ring 0.5
+RF_TIMING crowns 0.0
+[rf   96s] changed: 6 signs in the game's 5 x 7 pixel font rebuilt as painted boards with raised lettering in a real typeface: FINISH, PITS, RACETRACK, SPORTS
+RF_TIMING signs 0.5
+[rf   96s] changed: film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%
+RF_TIMING film light 0.0
+[rf   96s] changed: a sky for the camera (hazy gradient, broken cloud); the scene is lit by its own world as before
+RF_TIMING camera sky 0.0
+[rf   97s] changed: surface life spliced into 18 of the scene's 19 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)
+RF_TIMING surface life 0.1
+[rf   97s] changed: arrises rounded on 29 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 142 left: scaled, smooth or soft things)
+RF_TIMING bevels 0.0
+[rf   97s] note: story round failed and was left out: AttributeError: 'NoneType' object has no attribute 'type'
+Traceback (most recent call last):
+  File "/workspace/job/refine/lot/lotkit.py", line 77, in guarded
+    return fn(*a, **kw)
+  File "/workspace/job/refine/lot/lot_story.py", line 2088, in run
+    with Hidden(spec), storycam.Rays() as R:
+         ~~~~~~^^^^^^
+  File "/workspace/job/refine/lot/lot_story.py", line 1460, in __enter__
+    if o.type != "MESH" or o.hide_viewport:
+       ^^^^^^
+AttributeError: 'NoneType' object has no attribute 'type'
+[rf   97s] note: no Poly Haven asset was added by this script
+[rf   97s] note: left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops
+[rf  282s] checks: 1 cameras looked through, 0 re-aimed, 0 left out
+[rf  282s] checks: 0 images relinked, 0 missing, 11 objects given a fallback material, 0 black materials
+[rf  282s] WARNING checks: camera check stopped at its time limit: 1 of 4 cameras checked, the rest left as they are
+Info: Packed 18 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  282s] saved refined.blend: 95732 -> 167700 triangles, 379 objects added
+[rf  282s] REFINE OK racetrack in 282s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
