@@ -1,0 +1,779 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "lord-of-the-sea",
+ "scene": "lord-of-the-sea/home-reach-beach",
+ "tag": "home_reach_beach",
+ "tier": 2,
+ "built": "/workspace/job/out/esc/lord-of-the-sea/home-reach-beach/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-22 21:44:06",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 954.0,
+  "measure_after": 0.4,
+  "checks": 30.6,
+  "pack": 0.0,
+  "save": 0.6,
+  "total": 985.8
+ },
+ "tris_before": {
+  "objects": 18,
+  "tris": 4956,
+  "tris_with_instances": 4956
+ },
+ "script": "/workspace/job/refine/esc/lord_of_the_sea/refine_lord_of_the_sea.py",
+ "refine": {
+  "fits": {
+   "anchored-boat": {
+    "model_dims_m": [
+     6.726,
+     24.0,
+     20.756
+    ],
+    "box_m": [
+     4.0,
+     16.0,
+     18.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.7005,
+    "worst_side_ratio": 1.24,
+    "fit_mode": "mean"
+   },
+   "dinghy": {
+    "model_dims_m": [
+     1.678,
+     3.2,
+     1.381
+    ],
+    "box_m": [
+     1.4,
+     3.2,
+     0.6
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.7129,
+    "worst_side_ratio": 1.64
+   },
+   "lobster-pot": {
+    "model_dims_m": [
+     0.6,
+     0.479,
+     0.38
+    ],
+    "box_m": [
+     0.6,
+     0.4,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9584,
+    "worst_side_ratio": 1.15
+   },
+   "lobster-pot-2": {
+    "model_dims_m": [
+     0.6,
+     0.479,
+     0.38
+    ],
+    "box_m": [
+     0.6,
+     0.4,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9584,
+    "worst_side_ratio": 1.15
+   },
+   "tideline-stone": {
+    "model_dims_m": [
+     0.869,
+     0.827,
+     1.4
+    ],
+    "box_m": [
+     0.6,
+     0.4,
+     1.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.07
+   },
+   "rum-bottle": {
+    "model_dims_m": [
+     0.158,
+     0.123,
+     0.32
+    ],
+    "box_m": [
+     0.09,
+     0.09,
+     0.32
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.75
+   }
+  },
+  "changed": [
+   "open-sea -> not needed (the wide sea sheet, or the lamp's own model)",
+   "glass-lane -> not needed (the wide sea sheet, or the lamp's own model)",
+   "anchored-boat -> catalogue model revenue-cutter (x0.70)",
+   "sand -> part of the ground sheet (sand)",
+   "dune-bank -> part of the ground sheet (sand)",
+   "tideline-band -> part of the ground sheet (sand)",
+   "seaweed-line -> part of the ground sheet (soil)",
+   "surf -> bevelled solid, snow",
+   "sea -> open water, 710 x 345 lines, swell 0.05 m",
+   "sea -> family construction",
+   "headland-west -> bevelled solid, rock",
+   "headland-west-rocks -> bevelled solid, rock",
+   "headland-east -> bevelled solid, rock",
+   "island-west -> bevelled solid, rock",
+   "island-east -> bevelled solid, rock",
+   "6 shell solids roughened as rock/snow/thatch (133548 points)",
+   "land apron: none where the sea is",
+   "prop dinghy -> model dinghy",
+   "prop lobster-pot -> model lobster-pot",
+   "prop lobster-pot-2 -> model lobster-pot",
+   "prop tideline-stone -> model tideline-stone",
+   "prop rum-bottle -> model rum-bottle",
+   "prop oar -> bevelled stand-in",
+   "film dressing: shells on 6 floor patch(es)",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: 3 of 3 things the story leaves behind built and seated",
+   "story: black flecks lifted in 8 baked textures: Material_0 (metal flecks 1.5%), Material_0 (normal map 1.6% steep: strength 1.0 -> 0.3), Material_0 (0.7% black), Material_0.001 (metal flecks 2.1%), Material_0.001 (normal map 0.7% steep: strength 1.0 -> 0.3), Material_0.002 (normal map 6.0% steep: strength 1.0 -> 0.3)",
+   "story cameras: 7 placed from 7 beats",
+   "contact fix: RF_home_reach_beach_PropFit_dinghy lifted 86 mm",
+   "contact fix: RF_home_reach_beach_PropFit_lobster-pot lifted 1 mm out of RF_home_reach_beach_Ground"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     6.958,
+     -1.152,
+     3.217
+    ],
+    "look_at": [
+     -8.167,
+     6.833,
+     1.017
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s-beach-tideline",
+    "why": "the place from a little above head height",
+    "openness": 9.8,
+    "lifted": true
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -4.26,
+     6.82,
+     1.0
+    ],
+    "look_at": [
+     -3.0,
+     8.5,
+     0.22
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s-beach-tideline",
+    "why": "close on 'lobster-pot' (1 interactions)",
+    "openness": 3.88,
+    "lifted": true
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -9.0,
+     5.5,
+     1.6
+    ],
+    "look_at": [
+     -6,
+     26.5,
+     0.6
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s-beach-tideline",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 8.94,
+    "lifted": true
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     -5.438,
+     -4.991,
+     2.117
+    ],
+    "look_at": [
+     -8.167,
+     6.833,
+     0.517
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "s-beach-tideline",
+    "why": "the largest group of props (3: dinghy, oar, lobster-pot)",
+    "openness": 9.28,
+    "lifted": true
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_leading"
+  ],
+  "lights": [
+   {
+    "scene": "s-beach-tideline",
+    "key": "haze",
+    "type": "AREA",
+    "energy": 4000,
+    "world_strength": 0.5,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s-beach-princess",
+    "key": "yellow-haze",
+    "type": "AREA",
+    "energy": 2500,
+    "world_strength": 0.7,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s-home-tideline",
+    "key": "storm-horizon",
+    "type": "AREA",
+    "energy": 3000,
+    "world_strength": 0.45,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s-tideline-final",
+    "key": "haze",
+    "type": "AREA",
+    "energy": 4000,
+    "world_strength": 0.5,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s-end-charter",
+    "key": "haze",
+    "type": "AREA",
+    "energy": 4000,
+    "world_strength": 0.55,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s-end-no-lord",
+    "key": "sun-dawn",
+    "type": "SUN",
+    "energy": 3.0,
+    "world_strength": 0.5,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s-end-wild-sea",
+    "key": "lightning",
+    "type": "POINT",
+    "energy": 40000,
+    "world_strength": 0.35,
+    "lights": 3,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s-end-lords-peace",
+    "key": "sun-noon",
+    "type": "SUN",
+    "energy": 6.0,
+    "world_strength": 0.8,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s-end-paid-in-kind",
+    "key": "haze",
+    "type": "AREA",
+    "energy": 4000,
+    "world_strength": 0.5,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "rock masses (cliffs and crags, not ground): headland-west, headland-west-rocks, headland-east",
+   "2 water piece(s) as open water with swell and chop",
+   "prop 'dinghy' moved -0.086 m to stand on what is under it",
+   "prop 'rum-bottle' moved -0.045 m to stand on what is under it",
+   "scene s-tideline-final: its camera stands inside the model of 'tideline-stone', which is hidden in that scene (the project's render override does the same)",
+   "exposure: every scene +0.4 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "no model: oar (oar): model rejected by the fit: proportions: a side is off by x3.7 after the best fit",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 2 (entrance, arrival) not placed: too few things in frame x21",
+   "storycam: shot 6 (reveal, dinghy) not placed: subject share 0.58 off x10, subject share 0.75 off x8, no near shape at the frame's side x8",
+   "story contact: spiral seated at (slid attempt 30); STILL CROSSES RF_home_reach_beach_Ground; uneven support (70 mm); draped 120 vertices, 1 over nothing (sunk None mm, gap None mm)"
+  ]
+ },
+ "added_objects": 81,
+ "cameras": {
+  "kept": [
+   "s-beach-princess",
+   "s-beach-tideline",
+   "s-end-charter",
+   "s-end-lords-peace",
+   "s-end-no-lord",
+   "s-end-paid-in-kind",
+   "s-end-wild-sea",
+   "s-home-tideline",
+   "s-tideline-final"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_leading",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 43,
+  "tris": 1903083,
+  "tris_with_instances": 2564843
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 20,
+   "reaimed": [],
+   "skipped": [
+    {
+     "camera": "RF_Cam_Story_04_high",
+     "why": "one object (RF_home_reach_beach_Ground) fills 97% of the frame",
+     "aims_tried": 0
+    }
+   ],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_home_reach_beach_Ground",
+     "top_share": 0.833,
+     "plane_share": 0.938,
+     "thing_share": 0.111,
+     "one_plane": false,
+     "median_m": 2.83
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.444,
+     "objects": 3,
+     "top_object": "RF_home_reach_beach_Ground",
+     "top_share": 0.222,
+     "plane_share": 0.556,
+     "thing_share": 0.222,
+     "one_plane": true,
+     "median_m": 7.66
+    },
+    "RF_Cam_Group": {
+     "miss": 0.222,
+     "objects": 6,
+     "top_object": "RF_home_reach_beach_Ground",
+     "top_share": 0.521,
+     "plane_share": 0.778,
+     "thing_share": 0.201,
+     "one_plane": true,
+     "median_m": 11.33
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.306,
+     "objects": 7,
+     "top_object": "RF_home_reach_beach_Ground",
+     "top_share": 0.472,
+     "plane_share": 0.66,
+     "thing_share": 0.125,
+     "one_plane": false,
+     "median_m": 14.63
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.444,
+     "objects": 4,
+     "top_object": "RF_home_reach_beach_Ground",
+     "top_share": 0.403,
+     "plane_share": 0.493,
+     "thing_share": 0.069,
+     "one_plane": false,
+     "median_m": 19.44
+    },
+    "RF_Cam_Story_04_high": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_home_reach_beach_Ground",
+     "top_share": 0.972,
+     "plane_share": 1.0,
+     "thing_share": 0.021,
+     "one_plane": true,
+     "median_m": 7.29,
+     "blank": "one object (RF_home_reach_beach_Ground) fills 97% of the frame"
+    },
+    "RF_Cam_Story_07_leading": {
+     "miss": 0.389,
+     "objects": 5,
+     "top_object": "RF_home_reach_beach_Ground",
+     "top_share": 0.424,
+     "plane_share": 0.556,
+     "thing_share": 0.097,
+     "one_plane": false,
+     "median_m": 8.32
+    },
+    "s-beach-tideline": {
+     "miss": 0.444,
+     "objects": 4,
+     "top_object": "RF_home_reach_beach_Ground",
+     "top_share": 0.326,
+     "plane_share": 0.556,
+     "thing_share": 0.111,
+     "one_plane": true,
+     "median_m": 4.89
+    },
+    "s-beach-princess": {
+     "miss": 0.438,
+     "objects": 7,
+     "top_object": "RF_home_reach_beach_Ground",
+     "top_share": 0.417,
+     "plane_share": 0.549,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 8.18
+    },
+    "RF_Cam_Story_02_low": {
+     "miss": 0.611,
+     "objects": 4,
+     "top_object": "RF_home_reach_beach_Ground",
+     "top_share": 0.243,
+     "plane_share": 0.264,
+     "thing_share": 0.125,
+     "one_plane": false,
+     "median_m": 3.37
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_home_reach_beach_Ground",
+     "top_share": 0.882,
+     "plane_share": 0.896,
+     "thing_share": 0.118,
+     "one_plane": false,
+     "median_m": 4.47,
+     "nearly_blank": "one object (RF_home_reach_beach_Ground) fills 88% of the frame"
+    },
+    "s-home-tideline": {
+     "miss": 0.278,
+     "objects": 4,
+     "top_object": "RF_home_reach_beach_Prop_tideline-stone_tideline-stone.001",
+     "top_share": 0.444,
+     "plane_share": 0.403,
+     "thing_share": 0.444,
+     "one_plane": false,
+     "median_m": 0.79
+    },
+    "s-tideline-final": {
+     "miss": 0.444,
+     "objects": 3,
+     "top_object": "RF_home_reach_beach_Ground",
+     "top_share": 0.333,
+     "plane_share": 0.556,
+     "thing_share": 0.111,
+     "one_plane": true,
+     "median_m": 4.82
+    },
+    "s-end-charter": {
+     "miss": 0.438,
+     "objects": 6,
+     "top_object": "RF_home_reach_beach_Ground",
+     "top_share": 0.319,
+     "plane_share": 0.562,
+     "thing_share": 0.201,
+     "one_plane": true,
+     "median_m": 31.71
+    },
+    "s-end-no-lord": {
+     "miss": 0.333,
+     "objects": 5,
+     "top_object": "RF_home_reach_beach_Ground",
+     "top_share": 0.326,
+     "plane_share": 0.625,
+     "thing_share": 0.25,
+     "one_plane": false,
+     "median_m": 7.56
+    },
+    "s-end-wild-sea": {
+     "miss": 0.556,
+     "objects": 1,
+     "top_object": "RF_home_reach_beach_Sea_sea",
+     "top_share": 0.444,
+     "plane_share": 0.444,
+     "thing_share": 0.444,
+     "one_plane": true,
+     "median_m": 20.81
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_home_reach_beach_Ground",
+     "top_share": 0.861,
+     "plane_share": 0.889,
+     "thing_share": 0.132,
+     "one_plane": false,
+     "median_m": 1.08,
+     "nearly_blank": "one object (RF_home_reach_beach_Ground) fills 86% of the frame"
+    },
+    "s-end-lords-peace": {
+     "miss": 0.444,
+     "objects": 3,
+     "top_object": "RF_home_reach_beach_Ground",
+     "top_share": 0.319,
+     "plane_share": 0.542,
+     "thing_share": 0.222,
+     "one_plane": false,
+     "median_m": 8.33
+    },
+    "RF_Cam_Story_05_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_home_reach_beach_Ground",
+     "top_share": 0.875,
+     "plane_share": 1.0,
+     "thing_share": 0.125,
+     "one_plane": true,
+     "median_m": 0.3,
+     "nearly_blank": "one object (RF_home_reach_beach_Ground) fills 88% of the frame"
+    },
+    "s-end-paid-in-kind": {
+     "miss": 0.25,
+     "objects": 4,
+     "top_object": "RF_home_reach_beach_Ground",
+     "top_share": 0.368,
+     "plane_share": 0.521,
+     "thing_share": 0.25,
+     "one_plane": false,
+     "median_m": 2.59
+    }
+   }
+  },
+  "materials": {
+   "objects": 58,
+   "materials": 26,
+   "fallback_given": {
+    "count": 12,
+    "list": [
+     {
+      "object": "RF_home_reach_beach_Shells_land_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_home_reach_beach_Shells_land_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_home_reach_beach_Shells_land_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_home_reach_beach_Shells_land_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_home_reach_beach_Shells_land_2_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_home_reach_beach_Shells_land_2_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_home_reach_beach_Shells_land_3_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_home_reach_beach_Shells_land_3_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_home_reach_beach_Shells_land_4_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_home_reach_beach_Shells_land_4_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_home_reach_beach_Shells_land_5_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_home_reach_beach_Shells_land_5_1",
+      "kind": "ground"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 30.6
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 57266952,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "lord-of-the-sea/dinghy",
+   "section": "esc_comfy",
+   "file": "dinghy.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/lobster-pot",
+   "section": "esc_comfy",
+   "file": "lobster-pot.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "lord-of-the-sea/oar",
+   "section": "esc_comfy",
+   "file": "oar.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/revenue-cutter",
+   "section": "esc_comfy",
+   "file": "revenue-cutter.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/rum-bottle",
+   "section": "esc_comfy",
+   "file": "rum-bottle.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/tideline-stone",
+   "section": "esc_comfy",
+   "file": "tideline-stone.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 65 objects, 4956 triangles, 9 cameras",
+  "0s esc lord-of-the-sea/home-reach-beach: exterior, 14 pieces, 6 props, 9 scenes, tier 2",
+  "2s prop RF_home_reach_beach_Model_anchored-boat: 1 objects from revenue-cutter.glb",
+  "14s ground: 971 x 421 lines, 406011 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m",
+  "31s prop RF_home_reach_beach_Prop_dinghy: 1 objects from dinghy.glb",
+  "33s prop RF_home_reach_beach_Prop_lobster-pot: 1 objects from lobster-pot.glb",
+  "34s prop RF_home_reach_beach_Prop_tideline-stone: 1 objects from tideline-stone.glb",
+  "35s prop RF_home_reach_beach_Prop_rum-bottle: 1 objects from rum-bottle.glb",
+  "35s prop RF_home_reach_beach_Prop_oar: 1 objects from oar.glb",
+  "35s props: 5 swapped, 1 without a usable model",
+  "155s interface: found 0 devices: ",
+  "155s storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "156s storycam: set 220.6 x 60.6 x 30.6 m, exterior, floor -0.02; 0 doors, 7 entries, 2 lights, 2 lamps, 0 mirrors",
+  "949s storycam: placed 7 of 16 shots (771 rays)",
+  "985s checks: 20 cameras looked through, 0 re-aimed, 1 left out",
+  "985s checks: 0 images relinked, 0 missing, 12 objects given a fallback material, 0 black materials",
+  "986s saved refined.blend: 4956 -> 1903083 triangles, 81 objects added"
+ ]
+}
