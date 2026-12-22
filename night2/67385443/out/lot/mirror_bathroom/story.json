@@ -1,0 +1,187 @@
+{
+ "scene": "mirror_bathroom",
+ "family": "mall",
+ "title": "The mirror bathroom",
+ "fixes": [],
+ "added": [],
+ "props": [
+  {
+   "id": "crack",
+   "type": "crack",
+   "status": "placed",
+   "objects": [
+    "RF_mirror_bathroom_Story_crack"
+   ],
+   "mode": "wall",
+   "at": [
+    -1.611,
+    3.97,
+    1.58
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 1,
+   "what": "a crack across one mirror",
+   "seconds": 0.2
+  },
+  {
+   "id": "note",
+   "type": "note",
+   "status": "placed",
+   "objects": [
+    "RF_mirror_bathroom_Story_note"
+   ],
+   "mode": "on",
+   "at": [
+    0.274,
+    3.593,
+    0.85
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a note on the vanity",
+   "seconds": 0.5
+  },
+  {
+   "id": "stain",
+   "type": "stain",
+   "status": "placed",
+   "objects": [
+    "RF_mirror_bathroom_Story_stain"
+   ],
+   "mode": "floor",
+   "at": [
+    -0.984,
+    3.25,
+    0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 1,
+   "what": "water on the tiles",
+   "seconds": 0.4
+  }
+ ],
+ "devices": [
+  {
+   "kind": "control",
+   "sub": "panel",
+   "obj": "Panel_1",
+   "made": 6,
+   "center": [
+    0.3,
+    2.1,
+    3.0
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "panel",
+   "obj": "Panel_3",
+   "made": 6,
+   "center": [
+    -2.7,
+    -0.9,
+    3.0
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "panel",
+   "obj": "Panel_4",
+   "made": 6,
+   "center": [
+    0.9,
+    -3.3,
+    3.0
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "panel",
+   "obj": "Panel_0",
+   "made": 6,
+   "center": [
+    -2.7,
+    2.1,
+    3.0
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "panel",
+   "obj": "Panel_2",
+   "made": 6,
+   "center": [
+    3.3,
+    2.1,
+    3.0
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "panel",
+   "obj": "Panel_5",
+   "made": 6,
+   "center": [
+    2.7,
+    -3.3,
+    3.0
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "mirrors",
+   "focus": [
+    "Vanity",
+    "~^Vanity($|[_.])",
+    "col:Vanity"
+   ],
+   "resolved": "['Vanity']"
+  },
+  {
+   "id": "crack",
+   "focus": [
+    "@prop:crack"
+   ],
+   "resolved": "['RF_mirror_bathroom_Story_crack']"
+  },
+  {
+   "id": "note",
+   "focus": [
+    "@prop:note"
+   ],
+   "resolved": "['RF_mirror_bathroom_Story_note']"
+  },
+  {
+   "id": "stalls",
+   "focus": [
+    "col:Stall_Front_1",
+    "~Stall_Front"
+   ],
+   "resolved": "{'min': [-2.200000047683716, -2.450000286102295, 0.0], 'max': [-1.6499998569488525, -2.4000000953674316, 2.0999999046325684], 'label': 'collider Stall_Front_1'}"
+  },
+  {
+   "id": "puzzle",
+   "focus": [
+    "Spot_puzzle_1",
+    "~Spot_puzzle"
+   ],
+   "resolved": "['Spot_puzzle_1']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_reflection",
+  "RF_Cam_Story_04_reveal",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_insert",
+  "RF_Cam_Story_07_leading",
+  "RF_Cam_Story_08_dutch",
+  "RF_Cam_Story_09_high"
+ ],
+ "seconds": 50.3
+}
