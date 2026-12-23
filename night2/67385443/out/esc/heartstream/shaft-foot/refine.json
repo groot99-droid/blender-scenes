@@ -1,0 +1,508 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "heartstream",
+ "scene": "heartstream/shaft-foot",
+ "tag": "shaft_foot",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/heartstream/shaft-foot/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 13:16:17",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 204.2,
+  "measure_after": 0.1,
+  "checks": 8.2,
+  "patch": 0.0,
+  "pack": 0.0,
+  "save": 0.3,
+  "total": 213.3
+ },
+ "tris_before": {
+  "objects": 19,
+  "tris": 228,
+  "tris_with_instances": 228
+ },
+ "script": "/workspace/job/refine/esc/heartstream/refine_heartstream.py",
+ "refine": {
+  "fits": {
+   "pillar-east": {
+    "model_dims_m": [
+     2.071,
+     1.976,
+     3.0
+    ],
+    "box_m": [
+     0.8,
+     0.8,
+     3.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.59
+   },
+   "pillar-west": {
+    "model_dims_m": [
+     2.071,
+     1.976,
+     3.0
+    ],
+    "box_m": [
+     0.8,
+     0.8,
+     3.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.59
+   }
+  },
+  "changed": [
+   "wall-west -> bevelled solid, flesh",
+   "wall-east -> bevelled solid, flesh",
+   "wall-south-left -> bevelled solid, flesh",
+   "wall-south-lintel -> bevelled solid, flesh",
+   "wall-south-right -> bevelled solid, flesh",
+   "wall-north -> bevelled solid, flesh",
+   "floor -> floor as a dressed solid, bone",
+   "floor-marrow -> floor as a dressed solid, flesh",
+   "blue-band -> bevelled solid, flesh",
+   "hold-1 -> bevelled solid, flesh",
+   "hold-2 -> bevelled solid, flesh",
+   "hold-3 -> bevelled solid, flesh",
+   "hold-4 -> bevelled solid, flesh",
+   "hold-5 -> bevelled solid, flesh",
+   "hold-6 -> bevelled solid, flesh",
+   "hold-7 -> bevelled solid, flesh",
+   "hold-8 -> bevelled solid, flesh",
+   "17 shell solids roughened as bone/flesh/glow/liquid/membrane (230930 points)",
+   "prop pillar-east -> model membrane-pillar",
+   "prop pillar-west -> model membrane-pillar",
+   "film dressing: flakes on 4 floor patch(es), lying on the folded surface",
+   "film dressing: bonechips on 4 floor patch(es), lying on the folded surface",
+   "film dressing: bonepieces_chips on 2 floor patch(es), lying on the folded surface",
+   "story: 1 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 7 story cameras"
+  ],
+  "kept": [
+   "light-above: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -0.271,
+     -2.124,
+     3.15
+    ],
+    "look_at": [
+     -2.4,
+     2.4,
+     1.65
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_shaft",
+    "why": "close on 'pillar-west' (1 interactions)",
+    "openness": 5.15
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     -1.5,
+     1.6
+    ],
+    "look_at": [
+     0,
+     2,
+     6
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s3_shaft",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 7.26
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     0.0,
+     -2.4,
+     1.6
+    ],
+    "look_at": [
+     0.0,
+     2.5,
+     4.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "s3_shaft",
+    "why": "the foot of the shaft and the holds going up"
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     1.6,
+     -1.8,
+     1.7
+    ],
+    "look_at": [
+     -2.2,
+     2.2,
+     1.4
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s3_shaft",
+    "why": "across the floor to the west pillar"
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_leading",
+   "RF_Cam_Story_05_leading",
+   "RF_Cam_Story_06_low",
+   "RF_Cam_Story_07_dutch"
+  ],
+  "lights": [
+   {
+    "scene": "s3_shaft",
+    "key": "from-above",
+    "type": "SPOT",
+    "energy": 2500,
+    "world_strength": 0.4,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "glow of 2 liquid, membrane and tissue pieces cut to {'liquid': 0.15, 'membrane': 0.25, 'flesh': 0.25} of the build's",
+   "exposure: every scene +0.5 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "story: lore prop hold_mark left out: conform: the surface under it is too steep; not a wall (normal z -0.46); not a wall (normal z -0.57); not a wall (normal z -0.58); ok",
+   "story: beat mark: none of lore:hold_mark is in the set",
+   "storycam: shot 5 (silhouette, up) not placed: subject blocked x8, outside the set x4",
+   "storycam: shot 6 (high, band) not placed: outside the set x28, subject blocked x20, against or inside geometry x15",
+   "storycam: shot 7 (insert, pillar) not placed: against or inside geometry x80, subject not met by the centre ray x67, outside the set x30"
+  ]
+ },
+ "added_objects": 76,
+ "cameras": {
+  "kept": [
+   "s3_shaft"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_leading",
+   "RF_Cam_Story_05_leading",
+   "RF_Cam_Story_06_low",
+   "RF_Cam_Story_07_dutch",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 40,
+  "tris": 623970,
+  "tris_with_instances": 801890
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 12,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_shaft_foot_WallCore_wall-north",
+     "top_share": 0.347,
+     "plane_share": 0.41,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 4.92
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.111,
+     "objects": 6,
+     "top_object": "RF_shaft_foot_WallCore_wall-north",
+     "top_share": 0.514,
+     "plane_share": 0.549,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 6.01
+    },
+    "RF_Cam_Group": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_shaft_foot_WallCore_wall-north",
+     "top_share": 0.306,
+     "plane_share": 0.312,
+     "thing_share": 0.271,
+     "one_plane": false,
+     "median_m": 4.85
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "RF_shaft_foot_WallCore_wall-north",
+     "top_share": 0.41,
+     "plane_share": 0.34,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 5.25
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.021,
+     "objects": 11,
+     "top_object": "RF_shaft_foot_Solid_blue-band",
+     "top_share": 0.396,
+     "plane_share": 0.444,
+     "thing_share": 0.396,
+     "one_plane": false,
+     "median_m": 5.24
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_shaft_foot_WallCore_wall-north",
+     "top_share": 0.479,
+     "plane_share": 0.444,
+     "thing_share": 0.25,
+     "one_plane": false,
+     "median_m": 3.88
+    },
+    "RF_Cam_Story_03_low": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "RF_shaft_foot_WallCore_wall-east",
+     "top_share": 0.431,
+     "plane_share": 0.382,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 5.27
+    },
+    "RF_Cam_Story_04_leading": {
+     "miss": 0.125,
+     "objects": 6,
+     "top_object": "RF_shaft_foot_WallCore_wall-south-left",
+     "top_share": 0.215,
+     "plane_share": 0.486,
+     "thing_share": 0.167,
+     "one_plane": false,
+     "median_m": 5.18
+    },
+    "RF_Cam_Story_05_leading": {
+     "miss": 0.201,
+     "objects": 5,
+     "top_object": "RF_shaft_foot_WallCore_wall-east",
+     "top_share": 0.424,
+     "plane_share": 0.347,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 3.93
+    },
+    "RF_Cam_Story_06_low": {
+     "miss": 0.299,
+     "objects": 2,
+     "top_object": "RF_shaft_foot_WallCore_wall-north",
+     "top_share": 0.354,
+     "plane_share": 0.188,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 2.88
+    },
+    "RF_Cam_Story_07_dutch": {
+     "miss": 0.014,
+     "objects": 4,
+     "top_object": "RF_shaft_foot_WallCore_wall-north",
+     "top_share": 0.66,
+     "plane_share": 0.639,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 4.33
+    },
+    "s3_shaft": {
+     "miss": 0.083,
+     "objects": 6,
+     "top_object": "RF_shaft_foot_WallCore_wall-north",
+     "top_share": 0.368,
+     "plane_share": 0.375,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 5.83
+    }
+   }
+  },
+  "materials": {
+   "objects": 60,
+   "materials": 16,
+   "fallback_given": {
+    "count": 20,
+    "list": [
+     {
+      "object": "RF_shaft_foot_BoneChips_floor-marrow_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_shaft_foot_BoneChips_floor-marrow_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_shaft_foot_BoneChips_floor-marrow_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_shaft_foot_BoneChips_floor-marrow_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_shaft_foot_BoneChips_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_shaft_foot_BoneChips_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_shaft_foot_BoneChips_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_shaft_foot_BoneChips_floor_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_shaft_foot_BonePieces_Chips_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_shaft_foot_BonePieces_Chips_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_shaft_foot_BonePieces_Chips_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_shaft_foot_BonePieces_Chips_floor_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_shaft_foot_Flakes_floor-marrow_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_shaft_foot_Flakes_floor-marrow_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_shaft_foot_Flakes_floor-marrow_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_shaft_foot_Flakes_floor-marrow_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_shaft_foot_Flakes_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_shaft_foot_Flakes_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_shaft_foot_Flakes_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_shaft_foot_Flakes_floor_1_1",
+      "kind": "ground"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 8.2
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 11875167,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "heartstream/membrane-pillar",
+   "section": "esc_comfy",
+   "file": "membrane-pillar.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 25 objects, 228 triangles, 1 cameras",
+  "0s esc heartstream/shaft-foot: exterior, 18 pieces, 2 props, 1 scenes, tier 3",
+  "93s prop RF_shaft_foot_Prop_pillar-east: 1 objects from membrane-pillar.glb",
+  "94s props: 2 swapped, 0 without a usable model",
+  "106s story: PROBLEM lore prop hold_mark left out: conform: the surface under it is too steep; not a wall (normal z -0.46); not a wall (normal z -0.57); not a wall (normal z -0.58); ok",
+  "108s interface: found 0 devices: ",
+  "108s story: PROBLEM beat mark: none of lore:hold_mark is in the set",
+  "108s storycam: plan: 14 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "108s storycam: set 6.6 x 6.6 x 10.6 m, exterior, floor 0.00; 0 doors, 1 entries, 2 lights, 0 lamps, 0 mirrors",
+  "204s storycam: placed 7 of 14 shots (19770 rays)",
+  "213s checks: 12 cameras looked through, 0 re-aimed, 0 left out",
+  "213s checks: 0 images relinked, 0 missing, 20 objects given a fallback material, 0 black materials",
+  "213s saved refined.blend: 228 -> 623970 triangles, 76 objects added"
+ ]
+}
