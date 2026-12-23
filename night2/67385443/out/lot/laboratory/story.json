@@ -1,0 +1,311 @@
+{
+ "scene": "laboratory",
+ "family": "secret_ops",
+ "title": "The lab at 214 Hallam Row",
+ "fixes": [
+  {
+   "do": "clear_door",
+   "cut": [
+    "RF_Laboratory_Ceiling_00 (9 faces)"
+   ]
+  }
+ ],
+ "added": [
+  {
+   "id": "log",
+   "status": "added",
+   "objects": [
+    "RF_laboratory_UI_Screen_14",
+    "RF_laboratory_UI_Screen_14_Bezel",
+    "RF_laboratory_UI_Screen_14_Display",
+    "RF_laboratory_UI_Screen_14_Glass",
+    "RF_laboratory_UI_Screen_14_LED"
+   ]
+  }
+ ],
+ "props": [
+  {
+   "id": "clock",
+   "type": "clock",
+   "status": "placed",
+   "mode": "wall_replace",
+   "objects": [
+    "RF_laboratory_Story_clock",
+    "RF_laboratory_Story_clock_Dial",
+    "RF_laboratory_Story_clock_Hands",
+    "RF_laboratory_Story_clock_Glass"
+   ],
+   "at": [
+    -3.5,
+    -6.0,
+    2.55
+   ],
+   "penetration_mm": 0.5,
+   "gap_mm": 0.0,
+   "what": "the clock over the stations, rebuilt: a dial, hands at 09:47, glass"
+  },
+  {
+   "id": "b2sign",
+   "type": "plate",
+   "status": "placed",
+   "objects": [
+    "RF_laboratory_Story_b2sign"
+   ],
+   "mode": "wall",
+   "at": [
+    -0.851,
+    6.0,
+    2.7
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 1,
+   "what": "the B2 door's plate: AUTHORISED STAFF ONLY",
+   "seconds": 0.2
+  },
+  {
+   "id": "card",
+   "type": "card",
+   "status": "placed",
+   "objects": [
+    "RF_laboratory_Story_card"
+   ],
+   "mode": "on",
+   "at": [
+    -7.429,
+    -2.119,
+    0.95
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 3,
+   "what": "a procedure card on the scale bench",
+   "seconds": 1.2
+  },
+  {
+   "id": "slip",
+   "type": "receipt",
+   "status": "placed",
+   "objects": [
+    "RF_laboratory_Story_slip"
+   ],
+   "mode": "on",
+   "at": [
+    7.495,
+    0.173,
+    0.966
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a pay slip on the log desk",
+   "seconds": 0.8
+  },
+  {
+   "id": "note",
+   "type": "note",
+   "status": "placed",
+   "objects": [
+    "RF_laboratory_Story_note"
+   ],
+   "mode": "on",
+   "at": [
+    -7.201,
+    2.772,
+    0.95
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 3,
+   "what": "a note on the sink bench",
+   "seconds": 0.7
+  }
+ ],
+ "devices": [
+  {
+   "kind": "control",
+   "sub": "panel",
+   "obj": "St_freezer_Panel",
+   "made": 6,
+   "center": [
+    4.0,
+    4.05,
+    1.72
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "St_freezer_Display",
+   "made": 5,
+   "center": [
+    4.1,
+    4.03,
+    1.72
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "readout",
+   "obj": "St_centrifuge_Display",
+   "made": 4,
+   "center": [
+    -3.98,
+    4.37,
+    1.21
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "panel",
+   "obj": "St_centrifuge_Panel",
+   "made": 6,
+   "center": [
+    -4.0,
+    4.43,
+    1.25
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "reader",
+   "obj": "B2_Reader",
+   "made": 8,
+   "center": [
+    1.25,
+    5.97,
+    1.19
+   ]
+  },
+  {
+   "kind": "sign",
+   "sub": "exit",
+   "obj": "Exit_SignFace",
+   "made": 0,
+   "center": [
+    0.0,
+    -5.94,
+    2.72
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "keyboard",
+   "obj": "St_log_Keyboard",
+   "made": 4,
+   "center": [
+    7.48,
+    0.43,
+    0.97
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "readout",
+   "obj": "St_scale_BalanceDisplay",
+   "made": 4,
+   "center": [
+    -7.57,
+    -2.0,
+    0.99
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "St_log_Monitor",
+   "made": 0,
+   "center": [
+    7.97,
+    0.3,
+    1.28
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "arrival",
+   "focus": [
+    "B2_Leaves",
+    "St_log_Top"
+   ],
+   "resolved": "['B2_Leaves']"
+  },
+  {
+   "id": "b2",
+   "focus": [
+    "B2_Leaves",
+    "B2_Frame",
+    "@prop:b2sign"
+   ],
+   "resolved": "['B2_Leaves']"
+  },
+  {
+   "id": "reader",
+   "focus": [
+    "@control:B2_Reader",
+    "B2_Reader"
+   ],
+   "resolved": "<Item control/reader B2_Reader 0.100x0.180>"
+  },
+  {
+   "id": "log",
+   "focus": [
+    "@added:log",
+    "@screen:St_log",
+    "St_log_Monitor"
+   ],
+   "resolved": "<Item screen/lcd added 0.440x0.330>"
+  },
+  {
+   "id": "keys",
+   "focus": [
+    "@control:St_log_Keyboard",
+    "St_log_Keyboard"
+   ],
+   "resolved": "<Item control/keyboard St_log_Keyboard 0.260x0.150>"
+  },
+  {
+   "id": "freezer",
+   "focus": [
+    "@screen:St_freezer",
+    "St_freezer_Display"
+   ],
+   "resolved": "<Item screen/lcd St_freezer_Display#7 0.300x0.100>"
+  },
+  {
+   "id": "card",
+   "focus": [
+    "@prop:card"
+   ],
+   "resolved": "['RF_laboratory_Story_card']"
+  },
+  {
+   "id": "clock",
+   "focus": [
+    "@prop:clock"
+   ],
+   "resolved": "['RF_laboratory_Story_clock', 'RF_laboratory_Story_clock_Dial', 'RF_laboratory_Story_clock_Hands', 'RF_laboratory_Story_clock_Glass']"
+  },
+  {
+   "id": "note",
+   "focus": [
+    "@prop:note"
+   ],
+   "resolved": "['RF_laboratory_Story_note']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_low",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_insert",
+  "RF_Cam_Story_07_insert",
+  "RF_Cam_Story_08_insert",
+  "RF_Cam_Story_09_insert",
+  "RF_Cam_Story_10_insert"
+ ],
+ "seconds": 32.9
+}

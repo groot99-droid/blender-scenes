@@ -1,0 +1,130 @@
+00:01.992  blend            | Read blend: "/workspace/job/out/lot/laboratory/built.blend"
+[rf    0s] built scene: 172 objects, 11106 triangles, 0 cameras
+[rf    0s] note: scene read: 128 Art meshes, 31 materials, 11 colliders from laboratory.json (code-first scene; any COL_ objects in the file are its own extras and are in the json too) (4 wall, 1 floor, 1 ceiling, 0 step, 5 furniture boxes), 1 layout points, 6 lights that render, 0 cameras
+[rf    0s] note: floor finishes seen by rays: Floor_Vinyl 99%; ceiling: Ceiling_Tile 100%
+[rf    1s] note: Poly Haven on the box matching ('plaster', 'paint', 'tile', 'terrazzo', 'block', 'ceiling')...: beam_wall_01, beige_wall_001, beige_wall_002, blue_floor_tiles_01, blue_metal_plate, blue_painted_planks, box_profile_metal_sheet, brick_wall_001, brick_wall_003, brick_wall_005, brick_wall_006, brick_wall_02, brick_wall_04, brick_wall_09, cast_iron_painted, ceiling_pressed_tin, ceiling_tile, clay_roof_tiles_02, concrete_brick_wall_001, concrete_floor_painted, concrete_wall_001, concrete_wall_003, concrete_wall_004, concrete_wall_006, concrete_wall_007, concrete_wall_008, coral_fort_wall_01, coral_fort_wall_02, damaged_plaster, floor_encaustic_tile, floor_tiles, floor_tiles_02, floor_tiles_04, floor_tiles_06, floor_tiles_08, floor_tiles_09, floor_vinyl, glazed_brick_white, granite_tile, green_metal_rust, grey_plaster, grey_plaster_02, grey_plaster_03, grey_roof_01, grey_roof_tiles, grey_roof_tiles_02, ground_grey, interior_tiles, large_floor_tiles_02, large_grey_tiles, large_sandstone_blocks_01, leather_white, long_white_tiles, marble012, marble_01, marble_bust_01, marble_rock_03, medieval_blocks_03, medieval_blocks_05, medieval_blocks_06, medieval_wall_01, metal_grate_rusty, metal_jug, metal_plate, metal_plate_02, paint_green, paint_grime, painted_concrete, painted_concrete_02, painted_metal_shutter, painted_plaster_wall, painted_wooden_bench, painted_wooden_cabinet, painted_wooden_cabinet_02, painted_wooden_nightstand, painted_wooden_table, paintedplaster017, patio_tiles, plaster_aged, plaster_brick_01, plaster_brick_pattern, plaster_grey_04, plaster_smoke_stained, plastered_stone_wall, plastered_wall, plastered_wall_02, plastered_wall_03, plastered_wall_04, plastered_wall_05, quarry_wall_02, red_brick_plaster_patch_02, red_plaster_weathered, red_slate_roof_tiles_01, rock_tile_floor, rock_wall_02, rock_wall_04, rock_wall_08, roof_tiles_14, rough_block_wall, rough_plaster_03, rough_plaster_brick, rough_plaster_brick_04, rough_plaster_broken, rough_plasterbrick_05, rubber_tiles, rustic_stone_wall_02, rusty_metal, rusty_metal_02, rusty_metal_03, rusty_metal_04, rusty_metal_grid, rusty_metal_sheet, sandstone_blocks_04, sandstone_blocks_05, sandstone_blocks_08, seaworn_stone_tiles, slab_tiles, stone_brick_wall_001, stone_tile_wall, stone_tiles, stone_tiles_02, stone_wall_04, terrazzo_tiles, tiled_floor_001, victorian_wall_tile_cream, victorian_wall_tile_green, wall_bricks_plaster, wall_paint, white_plaster_02, white_plaster_rough_01, white_plaster_rough_02, white_rough_plaster, white_sandstone_blocks_02, white_sandstone_bricks, white_sandstone_bricks_03, white_stucco, whitewash_flaking, wood_peeling_paint_weathered, wood_planks_grey, worn_metal_rack, yellow_plaster
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf    1s] ph_texture white_plaster_02: ao, arm, diff, disp, nor_gl, rough
+[rf    2s] changed: walls rebuilt in geometry: 4 finish objects (about 99 coursed units: blocks, tiles or panels with real joints), stopping at every door, window, sign and fitting
+[rf    2s] ph_texture ceiling_tile: diff
+[rf    4s] changed: suspended ceiling rebuilt: 296 lay-in tiles on real main and cross tees, 6 missing (the plenum, a duct and hangers show above), the scene's own lamps and vents left in their cells; the flat ceiling plane in RF_replaced
+[rf    4s] changed: Poly Haven CC0 textures used for the rebuilt surfaces: ceiling_tile, white_plaster_02
+[rf    4s] changed: 4 runs of surface conduit on the walls above head height (tube, saddles, couplings, junction boxes)
+[rf    4s] changed: 461 grains of grit along the foot of the walls, bunched in the corners, none on a panel the page moves
+[rf    4s] changed: 4 clusters of cartons, bin bags, crates and pallets against the walls
+[rf    4s] changed: 6 cans, cups, wrappers and newspaper pages dropped on the open floor
+[rf    5s] changed: 7 printed notices pinned to the walls (real typefaces)
+[rf    5s] changed: film light: the scene's 6 lights x0.45 (every other one x0.15: half the bank off), 2 glows, the world x0.3: motivated contrast, not the game's flat fill
+[rf    5s] changed: ceiling services: 8 sprinkler heads, 4 smoke detectors, 0 air diffusers (the scene's own kinds kept)
+[rf    5s] changed: surface life spliced into 22 of the scene's 31 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)
+[rf    5s] changed: arrises rounded on 104 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 24 left: scaled, smooth or soft things)
+[rf    5s] note: walked-path wear left out: the scene has too few layout points to tell where people walk
+[rf    5s] changed: heel and trolley scuffs on 1 floor material(s): Floor_Vinyl
+[rf    5s] changed: a film of dust on the upward faces of 21 materials
+[rf    5s] note: FILM SET (REFINE.md 4a): no collider contract; the layout check and contract sweep were not run
+[rf    5s] note: no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)
+[rf    5s] interface: found 9 devices: control/panel, screen/lcd, screen/readout, control/panel, control/reader, sign/exit, control/keyboard, screen/readout, screen/lcd
+[rf    6s] interface: 3 screens rebuilt (0 live feeds)
+[rf    7s] interface: 4 controls rebuilt
+[rf   10s] storycam: plan: 10 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf   10s] storycam: set 18.9 x 12.9 x 5.6 m, interior, floor 0.00; 8 doors, 1 entries, 6 lights, 11 lamps, 0 mirrors
+[rf   11s] storycam: placed 1 of 1 shots (3003 rays)
+[rf   11s] storycam: set 18.9 x 12.9 x 5.6 m, interior, floor 0.00; 8 doors, 1 entries, 6 lights, 11 lamps, 0 mirrors
+[rf   12s] storycam: placed 1 of 1 shots (3992 rays)
+00:23.688  render           | Saved: '/tmp/lotstory_dark_196201.png'
+00:25.925  render           | Saved: '/tmp/lotstory_dark_196201.png'
+00:27.579  render           | Saved: '/tmp/lotstory_dark_196201.png'
+00:29.270  render           | Saved: '/tmp/lotstory_dark_196201.png'
+00:31.263  render           | Saved: '/tmp/lotstory_dark_196201.png'
+00:33.393  render           | Saved: '/tmp/lotstory_dark_196201.png'
+00:35.341  render           | Saved: '/tmp/lotstory_dark_196201.png'
+00:37.540  render           | Saved: '/tmp/lotstory_dark_196201.png'
+00:39.006  render           | Saved: '/tmp/lotstory_dark_196201.png'
+00:40.356  render           | Saved: '/tmp/lotstory_dark_196201.png'
+[rf   38s] lotstory: story round 33s: 5 props, 9 devices, 10 cameras
+[rf   41s] checks: 14 cameras looked through, 0 re-aimed, 0 left out
+[rf   41s] checks: 0 images relinked, 0 missing, 1 objects given a fallback material, 0 black materials
+[rf   42s] patch 0 duplicate 24 copies of St_centrifuge_Frame: RF_Fix_BenchFrame_1, RF_Fix_BenchFrame_2, RF_Fix_BenchFrame_3, RF_Fix_BenchFrame_4 and 20 more
+[rf   42s] patch 1 duplicate 24 copies of St_centrifuge_Top: RF_Fix_BenchTop_1, RF_Fix_BenchTop_2, RF_Fix_BenchTop_3, RF_Fix_BenchTop_4 and 20 more
+[rf   42s] patch 2 duplicate 5 copies of St_centrifuge_Body: RF_Fix_CfBody_1, RF_Fix_CfBody_2, RF_Fix_CfBody_3, RF_Fix_CfBody_4 and 1 more
+[rf   42s] patch 3 duplicate 5 copies of St_centrifuge_Lid: RF_Fix_CfLid_1, RF_Fix_CfLid_2, RF_Fix_CfLid_3, RF_Fix_CfLid_4 and 1 more
+[rf   42s] patch 4 duplicate 5 copies of St_centrifuge_Panel: RF_Fix_CfPanel_1, RF_Fix_CfPanel_2, RF_Fix_CfPanel_3, RF_Fix_CfPanel_4 and 1 more
+[rf   42s] patch 5 duplicate 5 copies of St_centrifuge_Rack: RF_Fix_CfRack_1, RF_Fix_CfRack_2, RF_Fix_CfRack_3, RF_Fix_CfRack_4 and 1 more
+[rf   42s] patch 6 duplicate 5 copies of St_centrifuge_Tubes: RF_Fix_CfTubes_1, RF_Fix_CfTubes_2, RF_Fix_CfTubes_3, RF_Fix_CfTubes_4 and 1 more
+[rf   42s] patch 7 duplicate 5 copies of St_centrifuge_Gloves: RF_Fix_CfGloves_1, RF_Fix_CfGloves_2, RF_Fix_CfGloves_3, RF_Fix_CfGloves_4 and 1 more
+[rf   42s] patch 8 duplicate 5 copies of RF_laboratory_UI_Screen_02: RF_Fix_CfScreen_1, RF_Fix_CfScreen_2, RF_Fix_CfScreen_3, RF_Fix_CfScreen_4 and 1 more
+[rf   42s] patch 9 duplicate 5 copies of RF_laboratory_UI_Panel_02: RF_Fix_CfKeys_1, RF_Fix_CfKeys_2, RF_Fix_CfKeys_3, RF_Fix_CfKeys_4 and 1 more
+[rf   42s] patch 10 duplicate 6 copies of St_centrifuge_Bin: RF_Fix_Bin_1, RF_Fix_Bin_2, RF_Fix_Bin_3, RF_Fix_Bin_4 and 2 more
+[rf   42s] patch 11 duplicate 6 copies of St_centrifuge_BinLid: RF_Fix_BinLid_1, RF_Fix_BinLid_2, RF_Fix_BinLid_3, RF_Fix_BinLid_4 and 2 more
+[rf   42s] patch 12 duplicate 5 copies of St_scale_Balance: RF_Fix_Bal_1, RF_Fix_Bal_2, RF_Fix_Bal_3, RF_Fix_Bal_4 and 1 more
+[rf   42s] patch 13 duplicate 5 copies of St_scale_BalancePan: RF_Fix_BalPan_1, RF_Fix_BalPan_2, RF_Fix_BalPan_3, RF_Fix_BalPan_4 and 1 more
+[rf   42s] patch 14 duplicate 5 copies of St_scale_BalanceShield: RF_Fix_BalShield_1, RF_Fix_BalShield_2, RF_Fix_BalShield_3, RF_Fix_BalShield_4 and 1 more
+[rf   42s] patch 15 duplicate 5 copies of St_scale_Notebook: RF_Fix_BalNote_1, RF_Fix_BalNote_2, RF_Fix_BalNote_3, RF_Fix_BalNote_4 and 1 more
+[rf   42s] patch 16 duplicate 5 copies of RF_laboratory_UI_Screen_03: RF_Fix_BalScreen_1, RF_Fix_BalScreen_2, RF_Fix_BalScreen_3, RF_Fix_BalScreen_4 and 1 more
+[rf   42s] patch 17 duplicate 5 copies of St_scale_Boxes: RF_Fix_UnderBoxes_1, RF_Fix_UnderBoxes_2, RF_Fix_UnderBoxes_3, RF_Fix_UnderBoxes_4 and 1 more
+[rf   43s] patch 18 duplicate 11 copies of St_scale_TubeRack: RF_Fix_TubeRack_1, RF_Fix_TubeRack_2, RF_Fix_TubeRack_3, RF_Fix_TubeRack_4 and 7 more
+[rf   43s] patch 19 duplicate 11 copies of St_scale_Tubes: RF_Fix_TubeRackTubes_1, RF_Fix_TubeRackTubes_2, RF_Fix_TubeRackTubes_3, RF_Fix_TubeRackTubes_4 and 7 more
+[rf   43s] patch 20 duplicate 8 copies of St_log_Monitor: RF_Fix_LogMonitor_1, RF_Fix_LogMonitor_2, RF_Fix_LogMonitor_3, RF_Fix_LogMonitor_4 and 4 more
+[rf   43s] patch 21 duplicate 8 copies of St_log_Binders: RF_Fix_LogBinders_1, RF_Fix_LogBinders_2, RF_Fix_LogBinders_3, RF_Fix_LogBinders_4 and 4 more
+[rf   43s] patch 22 duplicate 8 copies of St_log_Pedestal: RF_Fix_LogDrawers_1, RF_Fix_LogDrawers_2, RF_Fix_LogDrawers_3, RF_Fix_LogDrawers_4 and 4 more
+[rf   43s] patch 23 duplicate 8 copies of St_log_DrawerPulls: RF_Fix_LogPulls_1, RF_Fix_LogPulls_2, RF_Fix_LogPulls_3, RF_Fix_LogPulls_4 and 4 more
+[rf   43s] patch 24 duplicate 8 copies of RF_laboratory_UI_Screen_14: RF_Fix_LogScreen_1, RF_Fix_LogScreen_2, RF_Fix_LogScreen_3, RF_Fix_LogScreen_4 and 4 more
+[rf   43s] patch 25 duplicate 8 copies of RF_laboratory_UI_Panel_04: RF_Fix_LogKeys_1, RF_Fix_LogKeys_2, RF_Fix_LogKeys_3, RF_Fix_LogKeys_4 and 4 more
+[rf   43s] patch 26 duplicate 6 copies of St_sink_Glassware: RF_Fix_Flasks_1, RF_Fix_Flasks_2, RF_Fix_Flasks_3, RF_Fix_Flasks_4 and 2 more
+[rf   43s] patch 27 duplicate 14 copies of St_sink_WashBottle: RF_Fix_WashBottle_1, RF_Fix_WashBottle_2, RF_Fix_WashBottle_3, RF_Fix_WashBottle_4 and 10 more
+[rf   43s] patch 28 duplicate 10 copies of decor_stool_log: RF_Fix_Stool_1, RF_Fix_Stool_2, RF_Fix_Stool_3, RF_Fix_Stool_4 and 6 more
+[rf   43s] patch 29 duplicate 10 copies of decor_stool_log_seat: RF_Fix_StoolSeat_1, RF_Fix_StoolSeat_2, RF_Fix_StoolSeat_3, RF_Fix_StoolSeat_4 and 6 more
+08:35:24 | INFO: Data are loaded, start creating Blender stuff
+08:35:24 | INFO: Blender create Mesh node 0
+08:35:27 | INFO: glTF import finished in 3.08s
+[rf   46s] prop RF_Fix_GlassRack_1: 1 objects from lot_glassware_rack.glb
+[rf   48s] patch 30 add_model 6 copies of prop lot_glassware_rack, 0.50 x 0.18 x 0.31 m: RF_Fix_GlassRack_1, RF_Fix_GlassRack_2, RF_Fix_GlassRack_3, RF_Fix_GlassRack_4 and 2 more
+08:35:28 | INFO: Data are loaded, start creating Blender stuff
+08:35:28 | INFO: Blender create Mesh node Cylinder.008
+08:35:28 | INFO: glTF import finished in 0.04s
+[rf   48s] prop RF_Fix_Shelving_1: 1 objects from steel_frame_shelves_01.glb
+[rf   49s] patch 31 add_model 6 copies of library ph/steel_frame_shelves_01, 0.92 x 0.42 x 1.80 m: RF_Fix_Shelving_1, RF_Fix_Shelving_2, RF_Fix_Shelving_3, RF_Fix_Shelving_4 and 2 more
+08:35:30 | INFO: Data are loaded, start creating Blender stuff
+08:35:30 | INFO: Blender create Mesh node cardboard_box_01
+08:35:30 | INFO: glTF import finished in 0.09s
+[rf   49s] prop RF_Fix_ShelfBox_1: 1 objects from cardboard_box_01.glb
+[rf   52s] patch 32 add_model 13 copies of library ph/cardboard_box_01, 0.36 x 0.27 x 0.24 m: RF_Fix_ShelfBox_1, RF_Fix_ShelfBox_2, RF_Fix_ShelfBox_3, RF_Fix_ShelfBox_4 and 9 more
+08:35:32 | INFO: Data are loaded, start creating Blender stuff
+08:35:32 | INFO: Blender create Mesh node Cube.002
+08:35:32 | INFO: glTF import finished in 0.05s
+[rf   52s] prop RF_Fix_ShelfCrate_1: 1 objects from plastic_crate_02.glb
+[rf   53s] patch 33 add_model 6 copies of library ph/plastic_crate_02, 0.40 x 0.32 x 0.20 m: RF_Fix_ShelfCrate_1, RF_Fix_ShelfCrate_2, RF_Fix_ShelfCrate_3, RF_Fix_ShelfCrate_4 and 2 more
+[rf   54s] patch 34 add_model 5 copies of prop lot_glassware_rack, 0.50 x 0.18 x 0.31 m: RF_Fix_ShelfGlass_1, RF_Fix_ShelfGlass_2, RF_Fix_ShelfGlass_3, RF_Fix_ShelfGlass_4 and 1 more
+[rf   54s] patch 35 duplicate 5 copies of St_log_Binders: RF_Fix_ShelfBinders_1, RF_Fix_ShelfBinders_2, RF_Fix_ShelfBinders_3, RF_Fix_ShelfBinders_4 and 1 more
+08:35:35 | INFO: Data are loaded, start creating Blender stuff
+08:35:35 | INFO: Blender create Mesh node Cube.001
+08:35:35 | INFO: glTF import finished in 0.16s
+[rf   55s] prop RF_Fix_Cart_1: 1 objects from industrial_storage_cart.glb
+[rf   55s] patch 36 add_model 1 copies of library ph/industrial_storage_cart, 1.31 x 1.03 x 1.00 m: RF_Fix_Cart_1
+[rf   55s] patch 37 add_model 1 copies of library ph/plastic_crate_02, 0.49 x 0.43 x 0.21 m: RF_Fix_CartCrate_1
+08:35:36 | INFO: Data are loaded, start creating Blender stuff
+08:35:36 | INFO: Blender create Mesh node 0
+08:35:42 | INFO: glTF import finished in 6.16s
+[rf   62s] prop RF_Fix_Janitor_1: 1 objects from lot_janitor_cart.glb
+[rf   65s] patch 38 add_model 1 copies of prop lot_janitor_cart, 0.83 x 0.42 x 1.12 m: RF_Fix_Janitor_1
+[rf   65s] patch 39 light_set Strip0_Down, Strip1_Down, Strip2_Down
+[rf   67s] patch 40 camera_pose RF_Cam_Wide: position 2 of 3 accepted
+[rf   67s] patch 41 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf   68s] patch 42 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf   68s] patch 43 camera_pose FAILED: no clear view: position 1: St_centrifuge_Body in the way at 1.68 of 2.06 m; position 2: St_centrifuge_Body in the way at 1.50 of 1.89 m; position 3: St_centrifuge_Body in the way at 1.82 of 2.18 m; RF_Cam_Detail is left where it was and its still is skipped
+[rf   68s] patch 44 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted
+[rf   69s] patch 45 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted
+[rf   69s] patch 46 camera_add RF_Cam_Fix_CrossAisle: position 1 of 3 accepted
+[rf   70s] patch 47 camera_add RF_Cam_Fix_Benches: position 1 of 3 accepted
+[rf   70s] patch 48 camera_add RF_Cam_Fix_Stores: position 1 of 3 accepted
+[rf   70s] patch 49 camera_skip RF_Cam_Story_07_insert: only a readout on a black strip; the freezer shows in the wide views
+[rf   70s] patch laboratory.json: 49 of 50 ops done, 1 failed
+[rf   70s] WARNING patch: op 43 (camera_pose): no clear view: position 1: St_centrifuge_Body in the way at 1.68 of 2.06 m; position 2: St_centrifuge_Body in the way at 1.50 of 1.89 m; position 3: St_centrifuge_Body in the way at 1.82 of 2.18 m; RF_Cam_Detail is left where it was and its still is skipped
+Info: Packed 16 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   71s] saved refined.blend: 11106 -> 123342 triangles, 89 objects added
+[rf   71s] REFINE OK laboratory in 71s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
