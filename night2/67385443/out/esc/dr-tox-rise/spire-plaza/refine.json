@@ -1,0 +1,903 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "dr-tox-rise",
+ "scene": "dr-tox-rise/spire-plaza",
+ "tag": "spire_plaza",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/dr-tox-rise/spire-plaza/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 07:19:56",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 32.2,
+  "measure_after": 0.1,
+  "checks": 0.5,
+  "patch": 46.2,
+  "pack": 0.1,
+  "save": 1.5,
+  "total": 81.0
+ },
+ "tris_before": {
+  "objects": 16,
+  "tris": 192,
+  "tris_with_instances": 192
+ },
+ "script": "/workspace/job/refine/esc/dr_tox_rise/refine_dr_tox_rise.py",
+ "refine": {
+  "fits": {
+   "lectern": {
+    "model_dims_m": [
+     0.679,
+     0.619,
+     1.2
+    ],
+    "box_m": [
+     1.0,
+     0.6,
+     1.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.47
+   },
+   "mirror": {
+    "model_dims_m": [
+     0.956,
+     0.866,
+     2.2
+    ],
+    "box_m": [
+     1.2,
+     0.4,
+     2.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.16
+   },
+   "insignia": {
+    "model_dims_m": [
+     0.4,
+     0.427,
+     0.433
+    ],
+    "box_m": [
+     0.4,
+     0.3,
+     0.15
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6244,
+    "worst_side_ratio": 1.8
+   }
+  },
+  "changed": [
+   "ready-room-west -> bevelled solid, stone",
+   "ready-room-east -> bevelled solid, stone",
+   "ready-room-back -> bevelled solid, stone",
+   "ready-room-floor -> poured slabs with saw cuts",
+   "plaza-floor -> floor as a dressed solid, stone",
+   "platform -> bevelled solid, stone",
+   "tower-west -> family construction",
+   "tower-east -> family construction",
+   "skybridge -> family construction",
+   "barriers -> bevelled solid, metal",
+   "cast plinths along 6 concrete wall stretches",
+   "prop screen-east -> bevelled stand-in",
+   "prop screen-south -> bevelled stand-in",
+   "prop screen-west -> bevelled stand-in",
+   "prop lectern -> model ceremony-lectern",
+   "prop mirror -> model dressing-mirror",
+   "prop insignia -> model insignia-case",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "added screen RF_spire_plaza_UI_Screen_01 (spire-plaza__big_face.png)",
+   "story: 1 lore props laid with contact (worst 0.0 mm into anything), 1 screens, 0 panels, 7 story cameras"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     1.962,
+     61.076,
+     6.85
+    ],
+    "look_at": [
+     1.25,
+     74.3,
+     4.65
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_spire_mirror",
+    "why": "the place from a little above head height",
+    "openness": 10.39
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     4.001,
+     74.798,
+     6.991
+    ],
+    "look_at": [
+     2.5,
+     74.0,
+     4.182
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_spire_mirror",
+    "why": "close on 'insignia' (1 interactions)",
+    "openness": 4.42
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     70.5,
+     4.8
+    ],
+    "look_at": [
+     0,
+     74.6,
+     4.4
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s3_spire_mirror",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 5.32
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     -3.2,
+     69.897,
+     5.75
+    ],
+    "look_at": [
+     1.25,
+     74.3,
+     4.15
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "s3_spire_mirror",
+    "why": "the largest group of props (2: mirror, insignia)",
+    "openness": 7.13
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_dutch"
+  ],
+  "lights": [
+   {
+    "scene": "s3_spire_mirror",
+    "key": "amber-warm",
+    "type": "AREA",
+    "energy": 600,
+    "world_strength": 0.5,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s3_spire_ceremony",
+    "key": "screen-wash",
+    "type": "AREA",
+    "energy": 40000,
+    "world_strength": 0.8,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "no model: screen-east (broadcast-screen): model rejected by the fit: proportions: a side is off by x4.0 after the best fit; screen-south (broadcast-screen): model rejected by the fit: proportions: a side is off by x4.0 after the best fit; screen-west (broadcast-screen): model rejected by the fit: proportions: a side is off by x4.0 after the best fit",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "story: lore prop order left out: surface under it steps 128 mm (an edge); surface under it steps 139 mm (an edge); surface under it steps 151 mm (an edge); surface under it steps 153 mm (an edge); surface under it steps 154 mm (an edge); surface under it steps 155 mm (an edge); surface under it steps 156 mm (an edge); surface under",
+   "storycam: shot 3 (reflection, mirror) not placed: no candidates",
+   "storycam: shot 4 (ots, mirror) not placed: subject blocked x93, against or inside geometry x40, subject share 1.00 off x11",
+   "storycam: shot 7 (low, face) not placed: not low x160, outside the set x20, against or inside geometry x12",
+   "storycam: shot 8 (reveal, face) not placed: outside the set x33, subject blocked x21, mostly sky x17",
+   "storycam: shot 9 (high, plaza) not placed: not high x56, outside the set x8"
+  ]
+ },
+ "added_objects": 45,
+ "cameras": {
+  "kept": [
+   "s3_spire_ceremony",
+   "s3_spire_mirror"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_dutch",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 26,
+  "tris": 276468,
+  "tris_with_instances": 276468
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 13,
+   "reaimed": [
+    {
+     "camera": "RF_Cam_Detail",
+     "why": "one object (RF_spire_plaza_FloorSlabs_ready-room-floor) fills 91% of the frame",
+     "old_rot": [
+      0.54438,
+      0.0,
+      2.05952
+     ],
+     "new_rot": [
+      0.97917,
+      0.0,
+      1.62032
+     ],
+     "target": [
+      0.0,
+      74.6,
+      4.299
+     ],
+     "view": {
+      "miss": 0.0,
+      "objects": 5,
+      "top_object": "RF_spire_plaza_FloorSlabs_ready-room-floor",
+      "top_share": 0.479,
+      "plane_share": 0.528,
+      "thing_share": 0.083,
+      "one_plane": false,
+      "median_m": 5.67
+     }
+    }
+   ],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_spire_plaza_FloorSlabs_ready-room-floor",
+     "top_share": 0.91,
+     "plane_share": 0.924,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 4.51,
+     "blank": "one object (RF_spire_plaza_FloorSlabs_ready-room-floor) fills 91% of the frame"
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_spire_plaza_WallCore_ready-room-back",
+     "top_share": 0.694,
+     "plane_share": 0.806,
+     "thing_share": 0.111,
+     "one_plane": false,
+     "median_m": 4.78
+    },
+    "RF_Cam_Group": {
+     "miss": 0.014,
+     "objects": 6,
+     "top_object": "RF_spire_plaza_WallCore_ready-room-back",
+     "top_share": 0.417,
+     "plane_share": 0.444,
+     "thing_share": 0.076,
+     "one_plane": false,
+     "median_m": 6.4
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.479,
+     "objects": 7,
+     "top_object": "RF_spire_plaza_Solid_plaza-floor",
+     "top_share": 0.16,
+     "plane_share": 0.174,
+     "thing_share": 0.007,
+     "one_plane": false,
+     "median_m": 13.77
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.34,
+     "objects": 10,
+     "top_object": "RF_spire_plaza_Solid_plaza-floor",
+     "top_share": 0.507,
+     "plane_share": 0.542,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 24.07
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.104,
+     "objects": 5,
+     "top_object": "RF_spire_plaza_WallCore_ready-room-back",
+     "top_share": 0.389,
+     "plane_share": 0.438,
+     "thing_share": 0.069,
+     "one_plane": false,
+     "median_m": 6.11
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_spire_plaza_FloorSlabs_ready-room-floor",
+     "top_share": 0.458,
+     "plane_share": 0.535,
+     "thing_share": 0.16,
+     "one_plane": false,
+     "median_m": 2.01
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.25,
+     "objects": 1,
+     "top_object": "RF_spire_plaza_PropSolid_screen-south",
+     "top_share": 0.75,
+     "plane_share": 0.75,
+     "thing_share": 0.75,
+     "one_plane": true,
+     "median_m": 43.63
+    },
+    "RF_Cam_Story_07_dutch": {
+     "miss": 0.007,
+     "objects": 5,
+     "top_object": "RF_spire_plaza_WallCore_ready-room-back",
+     "top_share": 0.438,
+     "plane_share": 0.479,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 2.98
+    },
+    "s3_spire_mirror": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_spire_plaza_WallCore_ready-room-back",
+     "top_share": 0.75,
+     "plane_share": 0.75,
+     "thing_share": 0.25,
+     "one_plane": false,
+     "median_m": 5.13
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_spire_plaza_Solid_platform",
+     "top_share": 0.778,
+     "plane_share": 0.806,
+     "thing_share": 0.778,
+     "one_plane": false,
+     "median_m": 3.49
+    },
+    "RF_Cam_Story_05_high": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_spire_plaza_Solid_platform",
+     "top_share": 0.792,
+     "plane_share": 0.806,
+     "thing_share": 0.792,
+     "one_plane": false,
+     "median_m": 6.3
+    },
+    "s3_spire_ceremony": {
+     "miss": 0.5,
+     "objects": 3,
+     "top_object": "RF_spire_plaza_Solid_plaza-floor",
+     "top_share": 0.333,
+     "plane_share": 0.333,
+     "thing_share": 0.111,
+     "one_plane": false,
+     "median_m": 35.35
+    }
+   }
+  },
+  "materials": {
+   "objects": 26,
+   "materials": 18,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.4
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/dr-tox-rise/spire-plaza.json",
+  "ops": 62,
+  "done": 62,
+  "failed": [],
+  "notes": [
+   "op 7: 1 objects that were not named share these meshes and change too: RF_Fix_Backstage_1",
+   "op 8: 2 objects that were not named share these meshes and change too: RF_Fix_Backdrop_1, RF_Fix_Backdrop_2",
+   "op 45: RF_Cam_Fix_Plaza films story frame 2, like RF_Cam_Story_04_insert, the nearest camera",
+   "op 46: RF_Cam_Fix_Aisle films story frame 2, like RF_Cam_Fix_Plaza, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_Aisle",
+   "RF_Cam_Fix_Plaza",
+   "RF_Cam_Group",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_dutch",
+   "RF_Cam_Wide",
+   "s3_spire_ceremony",
+   "s3_spire_mirror"
+  ],
+  "seconds": 46.2
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 155808374,
+ "polyhaven": [
+  {
+   "id": "box_profile_metal_sheet",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/box_profile_metal_sheet",
+   "in_catalogue": false,
+   "files": [
+    "box_profile_metal_sheet_ao_2k.jpg",
+    "box_profile_metal_sheet_arm_2k.jpg",
+    "box_profile_metal_sheet_diff_2k.jpg",
+    "box_profile_metal_sheet_disp_2k.jpg",
+    "box_profile_metal_sheet_nor_gl_2k.jpg",
+    "box_profile_metal_sheet_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "concrete_pavement",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/concrete_pavement",
+   "in_catalogue": false,
+   "files": [
+    "concrete_pavement_ao_2k.jpg",
+    "concrete_pavement_arm_2k.jpg",
+    "concrete_pavement_diff_2k.jpg",
+    "concrete_pavement_disp_2k.jpg",
+    "concrete_pavement_nor_gl_2k.jpg",
+    "concrete_pavement_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "concrete_wall_006",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/concrete_wall_006",
+   "in_catalogue": false,
+   "files": [
+    "concrete_wall_006_ao_2k.jpg",
+    "concrete_wall_006_arm_2k.jpg",
+    "concrete_wall_006_diff_2k.jpg",
+    "concrete_wall_006_disp_2k.jpg",
+    "concrete_wall_006_nor_gl_2k.jpg",
+    "concrete_wall_006_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "hangar_concrete_floor",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/hangar_concrete_floor",
+   "in_catalogue": true,
+   "files": [
+    "hangar_concrete_floor_ao_2k.jpg",
+    "hangar_concrete_floor_arm_2k.jpg",
+    "hangar_concrete_floor_diff_2k.jpg",
+    "hangar_concrete_floor_disp_2k.jpg",
+    "hangar_concrete_floor_nor_gl_2k.jpg",
+    "hangar_concrete_floor_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "behind-the-peephole/coat-stand",
+   "section": "esc_comfy",
+   "file": "coat-stand.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-fall/banquet-chair",
+   "section": "esc_comfy",
+   "file": "banquet-chair.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 10
+  },
+  {
+   "id": "dr-tox-fall/queue-rail",
+   "section": "esc_comfy",
+   "file": "queue-rail.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 33
+  },
+  {
+   "id": "dr-tox-fall/service-truck",
+   "section": "esc_comfy",
+   "file": "service-truck.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-finale/crt-monitor-cart",
+   "section": "esc_comfy",
+   "file": "crt-monitor-cart.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-finale/floodlight-mast",
+   "section": "esc_comfy",
+   "file": "floodlight-mast.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "dr-tox-finale/shielded-locker",
+   "section": "esc_comfy",
+   "file": "shielded-locker.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "dr-tox-rise/armoured-transport",
+   "section": "esc_comfy",
+   "file": "armoured-transport.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-rise/broadcast-screen",
+   "section": "esc_comfy",
+   "file": "broadcast-screen.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "dr-tox-rise/ceremony-lectern",
+   "section": "esc_comfy",
+   "file": "ceremony-lectern.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/dressing-mirror",
+   "section": "esc_comfy",
+   "file": "dressing-mirror.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/insignia-case",
+   "section": "esc_comfy",
+   "file": "insignia-case.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/folding-chair-black",
+   "section": "esc_comfy",
+   "file": "folding-chair-black.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 180
+  },
+  {
+   "id": "ph/classic_laptop",
+   "section": "library",
+   "file": "classic_laptop.glb",
+   "source": "Khronos glTF Blender I/O v5.1.20",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/desk_lamp_arm_01",
+   "section": "library",
+   "file": "desk_lamp_arm_01.glb",
+   "source": "Khronos glTF Blender I/O v3.2.40",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/dining_chair_02",
+   "section": "library",
+   "file": "dining_chair_02.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/dining_table",
+   "section": "library",
+   "file": "dining_table.glb",
+   "source": "Khronos glTF Blender I/O v5.1.20",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/drawer_cabinet",
+   "section": "library",
+   "file": "drawer_cabinet.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/korean_fire_extinguisher_01",
+   "section": "library",
+   "file": "korean_fire_extinguisher_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/metal_stool_01",
+   "section": "library",
+   "file": "metal_stool_01.glb",
+   "source": "Khronos glTF Blender I/O v5.1.18",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/modern_ceiling_lamp_01",
+   "section": "library",
+   "file": "modern_ceiling_lamp_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 2
+  },
+  {
+   "id": "ph/modern_coffee_table_01",
+   "section": "library",
+   "file": "modern_coffee_table_01.glb",
+   "source": "Khronos glTF Blender I/O v1.7.33",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/potted_plant_01",
+   "section": "library",
+   "file": "potted_plant_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/potted_plant_02",
+   "section": "library",
+   "file": "potted_plant_02.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 6
+  },
+  {
+   "id": "ph/sofa_03",
+   "section": "library",
+   "file": "sofa_03.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/street_lamp_01",
+   "section": "library",
+   "file": "street_lamp_01.glb",
+   "source": "Khronos glTF Blender I/O v4.0.44",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 8
+  },
+  {
+   "id": "ph/wall_clock",
+   "section": "library",
+   "file": "wall_clock.glb",
+   "source": "Khronos glTF Blender I/O v5.1.20",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "rdwe/TH-11_Thanatos_Rug",
+   "section": "library",
+   "file": "TH-11_Thanatos_Rug.glb",
+   "source": "Khronos glTF Blender I/O v5.2.40",
+   "licence": "owner's own (Higgsfield 3D, owner's account)",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 27 objects, 192 triangles, 2 cameras",
+  "0s esc dr-tox-rise/spire-plaza: exterior, 10 pieces, 6 props, 2 scenes, tier 3",
+  "4s prop RF_spire_plaza_Prop_screen-east: 1 objects from broadcast-screen.glb",
+  "10s prop RF_spire_plaza_Prop_screen-south: 1 objects from broadcast-screen.glb",
+  "13s prop RF_spire_plaza_Prop_screen-west: 1 objects from broadcast-screen.glb",
+  "17s prop RF_spire_plaza_Prop_lectern: 1 objects from ceremony-lectern.glb",
+  "21s prop RF_spire_plaza_Prop_mirror: 1 objects from dressing-mirror.glb",
+  "24s prop RF_spire_plaza_Prop_insignia: 1 objects from insignia-case.glb",
+  "24s props: 3 swapped, 3 without a usable model",
+  "27s story: PROBLEM lore prop order left out: surface under it steps 128 mm (an edge); surface under it steps 139 mm (an edge); surface under it steps 151 mm (an edge); surface under it steps 153 mm (an edge); surface under it steps 154 mm (an edge); surface under it steps 155 mm (an edge); surface under it steps 156 mm (an edge); surface under",
+  "27s interface: found 0 devices: ",
+  "27s storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "27s storycam: set 200.6 x 160.6 x 60.6 m, exterior, floor 0.00; 0 doors, 2 entries, 1 lights, 1 lamps, 0 mirrors",
+  "33s storycam: placed 7 of 16 shots (6796 rays)",
+  "33s checks: 13 cameras looked through, 1 re-aimed, 0 left out",
+  "33s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "33s patch 0 duplicate 1 copies of RF_spire_plaza_Solid_platform: RF_Fix_Backstage_1",
+  "33s patch 1 duplicate 1 copies of RF_spire_plaza_FloorSlabs_ready-room-floor: RF_Fix_Ceiling_1",
+  "33s patch 2 duplicate 2 copies of RF_spire_plaza_WallCore_ready-room-back: RF_Fix_Backdrop_1, RF_Fix_Backdrop_2",
+  "33s patch 3 duplicate 1 copies of RF_spire_plaza_UI_Screen_01: RF_Fix_StageScreen_1",
+  "33s patch 4 duplicate 2 copies of RF_spire_plaza_UI_Screen_01: RF_Fix_SideScreen_1, RF_Fix_SideScreen_2",
+  "34s ph_texture concrete_pavement: ao, arm, diff, disp, nor_gl, rough",
+  "34s patch 5 texture concrete_pavement, 4 m, on RF_spire_plaza_Solid_plaza-floor",
+  "34s ph_texture box_profile_metal_sheet: ao, arm, diff, disp, nor_gl, rough",
+  "34s patch 6 texture box_profile_metal_sheet, 3 m, on RF_spire_plaza_PropSolid_screen-east, RF_spire_plaza_PropSolid_screen-south, RF_spire_plaza_PropSolid_screen-west",
+  "34s ph_texture hangar_concrete_floor: ao, arm, diff, disp, nor_gl, rough",
+  "34s patch 7 texture hangar_concrete_floor, 4 m, on RF_spire_plaza_Solid_platform",
+  "34s ph_texture concrete_wall_006: ao, arm, diff, disp, nor_gl, rough",
+  "34s patch 8 texture concrete_wall_006, 2.5 m, on RF_spire_plaza_WallCore_ready-room-back, RF_spire_plaza_WallCore_ready-room-east, RF_spire_plaza_WallCore_ready-room-west",
+  "34s patch 9 material_set MAT_rf_dr_tox_rise_rf_curtain_glass: base_color, roughness",
+  "34s patch 10 duplicate 7 copies of RF_spire_plaza_Tower_tower-west: RF_Fix_SkyTower_1, RF_Fix_SkyTower_2, RF_Fix_SkyTower_3, RF_Fix_SkyTower_4 and 3 more",
+  "34s patch 11 duplicate 4 copies of RF_spire_plaza_TowerGrid_tower-west: RF_Fix_SkyGridWest_1, RF_Fix_SkyGridWest_2, RF_Fix_SkyGridWest_3, RF_Fix_SkyGridWest_4",
+  "34s patch 12 duplicate 3 copies of RF_spire_plaza_TowerGrid_tower-east: RF_Fix_SkyGridEast_1, RF_Fix_SkyGridEast_2, RF_Fix_SkyGridEast_3",
+  "34s patch 13 hide 1 objects with what hangs on them (1): RF_spire_plaza_Solid_barriers",
+  "36s prop RF_Fix_CrowdRail_1: 1 objects from queue-rail.glb",
+  "37s patch 14 add_model 33 copies of prop dr-tox-fall/queue-rail, 2.05 x 0.58 x 1.27 m: RF_Fix_CrowdRail_1, RF_Fix_CrowdRail_2, RF_Fix_CrowdRail_3, RF_Fix_CrowdRail_4 and 29 more",
+  "39s prop RF_Fix_SeatsA_1: 1 objects from folding-chair-black.glb",
+  "43s patch 15 add_model 60 copies of prop missing-campsites/folding-chair-black, 1.54 x 0.93 x 0.88 m: RF_Fix_SeatsA_1, RF_Fix_SeatsA_2, RF_Fix_SeatsA_3, RF_Fix_SeatsA_4 and 56 more",
+  "51s patch 16 add_model 60 copies of prop missing-campsites/folding-chair-black, 1.58 x 1.01 x 0.88 m: RF_Fix_SeatsB_1, RF_Fix_SeatsB_2, RF_Fix_SeatsB_3, RF_Fix_SeatsB_4 and 56 more",
+  "60s patch 17 add_model 60 copies of prop missing-campsites/folding-chair-black, 1.57 x 0.98 x 0.88 m: RF_Fix_SeatsC_1, RF_Fix_SeatsC_2, RF_Fix_SeatsC_3, RF_Fix_SeatsC_4 and 56 more",
+  "61s prop RF_Fix_Mast_1: 1 objects from floodlight-mast.glb",
+  "61s patch 18 add_model 4 copies of prop dr-tox-finale/floodlight-mast, 3.71 x 2.67 x 9.00 m: RF_Fix_Mast_1, RF_Fix_Mast_2, RF_Fix_Mast_3, RF_Fix_Mast_4",
+  "62s prop RF_Fix_Lamp_1: 1 objects from street_lamp_01.glb",
+  "62s patch 19 add_model 8 copies of library ph/street_lamp_01, 0.45 x 0.82 x 4.50 m: RF_Fix_Lamp_1, RF_Fix_Lamp_2, RF_Fix_Lamp_3, RF_Fix_Lamp_4 and 4 more",
+  "63s prop RF_Fix_BroadcastTruck_1: 1 objects from service-truck.glb",
+  "63s patch 20 add_model 1 copies of prop dr-tox-fall/service-truck, 3.80 x 6.40 x 3.15 m: RF_Fix_BroadcastTruck_1",
+  "64s prop RF_Fix_Transport_1: 1 objects from armoured-transport.glb",
+  "64s patch 21 add_model 2 copies of prop dr-tox-rise/armoured-transport, 6.40 x 3.85 x 2.79 m: RF_Fix_Transport_1, RF_Fix_Transport_2",
+  "65s prop RF_Fix_StageChair_1: 1 objects from banquet-chair.glb",
+  "66s patch 22 add_model 10 copies of prop dr-tox-fall/banquet-chair, 0.60 x 0.61 x 1.00 m: RF_Fix_StageChair_1, RF_Fix_StageChair_2, RF_Fix_StageChair_3, RF_Fix_StageChair_4 and 6 more",
+  "67s prop RF_Fix_StagePlant_1: 3 objects from potted_plant_02.glb",
+  "67s patch 23 add_model 6 copies of library ph/potted_plant_02, 1.25 x 1.20 x 1.20 m: RF_Fix_StagePlant_1, RF_Fix_StagePlant_2, RF_Fix_StagePlant_3, RF_Fix_StagePlant_4 and 2 more",
+  "67s prop RF_Fix_CaseTable_1: 2 objects from dining_table.glb",
+  "67s patch 24 add_model 1 copies of library ph/dining_table, 1.97 x 1.21 x 0.77 m: RF_Fix_CaseTable_1",
+  "67s prop RF_Fix_TableChair_1: 1 objects from dining_chair_02.glb",
+  "67s patch 25 add_model 1 copies of library ph/dining_chair_02, 0.55 x 0.65 x 0.95 m: RF_Fix_TableChair_1",
+  "68s prop RF_Fix_Laptop_1: 3 objects from classic_laptop.glb",
+  "68s patch 26 add_model 1 copies of library ph/classic_laptop, 0.39 x 0.32 x 0.29 m: RF_Fix_Laptop_1",
+  "68s prop RF_Fix_DeskLamp_1: 1 objects from desk_lamp_arm_01.glb",
+  "68s patch 27 add_model 1 copies of library ph/desk_lamp_arm_01, 0.27 x 0.43 x 0.60 m: RF_Fix_DeskLamp_1",
+  "69s prop RF_Fix_Locker_1: 1 objects from shielded-locker.glb",
+  "70s patch 28 add_model 3 copies of prop dr-tox-finale/shielded-locker, 0.77 x 0.89 x 2.00 m: RF_Fix_Locker_1, RF_Fix_Locker_2, RF_Fix_Locker_3",
+  "70s prop RF_Fix_Drawers_1: 5 objects from drawer_cabinet.glb",
+  "70s patch 29 add_model 1 copies of library ph/drawer_cabinet, 0.73 x 0.31 x 1.20 m: RF_Fix_Drawers_1",
+  "71s prop RF_Fix_MonitorCart_1: 1 objects from crt-monitor-cart.glb",
+  "71s patch 30 add_model 1 copies of prop dr-tox-finale/crt-monitor-cart, 0.99 x 0.99 x 1.00 m: RF_Fix_MonitorCart_1",
+  "71s prop RF_Fix_Sofa_1: 1 objects from sofa_03.glb",
+  "71s patch 31 add_model 1 copies of library ph/sofa_03, 0.68 x 2.00 x 0.82 m: RF_Fix_Sofa_1",
+  "71s prop RF_Fix_CoffeeTable_1: 1 objects from modern_coffee_table_01.glb",
+  "71s patch 32 add_model 1 copies of library ph/modern_coffee_table_01, 0.55 x 1.10 x 0.36 m: RF_Fix_CoffeeTable_1",
+  "71s prop RF_Fix_Rug_1: 1 objects from TH-11_Thanatos_Rug.glb",
+  "71s patch 33 add_model 1 copies of library rdwe/TH-11_Thanatos_Rug, 2.50 x 1.91 x 0.02 m: RF_Fix_Rug_1",
+  "71s prop RF_Fix_Stool_1: 1 objects from metal_stool_01.glb",
+  "71s patch 34 add_model 1 copies of library ph/metal_stool_01, 0.24 x 0.24 x 0.60 m: RF_Fix_Stool_1",
+  "72s prop RF_Fix_CoatStand_1: 1 objects from coat-stand.glb",
+  "72s patch 35 add_model 1 copies of prop behind-the-peephole/coat-stand, 0.67 x 0.67 x 1.80 m: RF_Fix_CoatStand_1",
+  "73s prop RF_Fix_RoomPlant_1: 4 objects from potted_plant_01.glb",
+  "73s patch 36 add_model 1 copies of library ph/potted_plant_01, 0.44 x 0.47 x 1.00 m: RF_Fix_RoomPlant_1",
+  "73s prop RF_Fix_Extinguisher_1: 1 objects from korean_fire_extinguisher_01.glb",
+  "73s patch 37 add_model 1 copies of library ph/korean_fire_extinguisher_01, 0.25 x 0.33 x 0.60 m: RF_Fix_Extinguisher_1",
+  "74s prop RF_Fix_Clock_1: 4 objects from wall_clock.glb",
+  "74s patch 38 add_model 1 copies of library ph/wall_clock, 0.35 x 0.05 x 0.35 m: RF_Fix_Clock_1",
+  "74s prop RF_Fix_CeilingLamp_1: 1 objects from modern_ceiling_lamp_01.glb",
+  "74s patch 39 add_model 2 copies of library ph/modern_ceiling_lamp_01, 0.27 x 0.27 x 0.60 m: RF_Fix_CeilingLamp_1, RF_Fix_CeilingLamp_2",
+  "74s patch 40 light_add RF_Fix_Light_RoomWest POINT 110",
+  "74s patch 41 light_add RF_Fix_Light_RoomEast POINT 110",
+  "74s patch 42 exposure -2.70 -> -2.10",
+  "74s patch 43 camera_skip RF_Cam_Story_01_establishing: unlit plaza at the edge of the set; replaced by Fix_Plaza in daylight",
+  "74s patch 44 camera_skip RF_Cam_Detail: edge-on back of the mirror",
+  "75s patch 45 camera_add RF_Cam_Fix_Plaza: position 1 of 3 accepted",
+  "75s patch 46 camera_add RF_Cam_Fix_Aisle: position 1 of 3 accepted",
+  "75s patch 47 camera_pose s3_spire_ceremony: position 1 of 3 accepted",
+  "76s patch 48 camera_pose RF_Cam_Story_05_high: position 1 of 3 accepted",
+  "76s patch 49 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "76s patch 50 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "77s patch 51 camera_pose RF_Cam_Group: position 1 of 3 accepted",
+  "77s patch 52 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted",
+  "78s patch 53 camera_pose s3_spire_mirror: position 1 of 3 accepted",
+  "78s patch 54 facade RF_Fix_Facade_RF_spire_plaza_Tower_tower-east",
+  "78s patch 55 facade RF_Fix_Facade_RF_Fix_SkyTower_1",
+  "78s patch 56 facade RF_Fix_Facade_RF_Fix_SkyTower_2",
+  "79s patch 57 facade RF_Fix_Facade_RF_Fix_SkyTower_3",
+  "79s patch 58 facade RF_Fix_Facade_RF_Fix_SkyTower_4",
+  "79s patch 59 facade RF_Fix_Facade_RF_Fix_SkyTower_5",
+  "79s patch 60 facade RF_Fix_Facade_RF_Fix_SkyTower_6",
+  "79s patch 61 facade RF_Fix_Facade_RF_Fix_SkyTower_7",
+  "79s patch spire-plaza.json: 62 of 62 ops done, 0 failed",
+  "81s saved refined.blend: 192 -> 276468 triangles, 45 objects added"
+ ]
+}
