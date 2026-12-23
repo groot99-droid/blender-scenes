@@ -1,0 +1,173 @@
+{
+ "scene": "service_entry",
+ "family": "secret_ops",
+ "title": "The service entry",
+ "fixes": [],
+ "added": [
+  {
+   "id": "guard",
+   "status": "added",
+   "objects": [
+    "RF_service_entry_UI_Screen_11",
+    "RF_service_entry_UI_Screen_11_Bezel",
+    "RF_service_entry_UI_Screen_11_Stand",
+    "RF_service_entry_UI_Screen_11_Display",
+    "RF_service_entry_UI_Screen_11_Glass",
+    "RF_service_entry_UI_Screen_11_LED"
+   ]
+  }
+ ],
+ "props": [
+  {
+   "id": "wet",
+   "type": "stain",
+   "status": "placed",
+   "objects": [
+    "RF_service_entry_Story_wet"
+   ],
+   "mode": "floor",
+   "at": [
+    -19.458,
+    4.348,
+    0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "wet footprints' puddle",
+   "seconds": 2.7
+  },
+  {
+   "id": "manifest",
+   "type": "clipboard",
+   "status": "placed",
+   "objects": [
+    "RF_service_entry_Story_manifest"
+   ],
+   "mode": "on",
+   "at": [
+    -2.406,
+    -2.511,
+    1.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 2,
+   "what": "a delivery manifest",
+   "seconds": 2.6
+  },
+  {
+   "id": "mug",
+   "type": "mug",
+   "status": "placed",
+   "objects": [
+    "RF_service_entry_Story_mug"
+   ],
+   "mode": "on",
+   "at": [
+    14.634,
+    5.924,
+    0.9
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "a mug on the guard desk",
+   "seconds": 1.1
+  }
+ ],
+ "devices": [
+  {
+   "kind": "sign",
+   "sub": "sign",
+   "obj": "decor_signs",
+   "made": 0,
+   "center": [
+    4.75,
+    -6.0,
+    2.76
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Desk_01",
+   "made": 5,
+   "center": [
+    13.05,
+    6.22,
+    1.18
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Desk_01",
+   "made": 5,
+   "center": [
+    13.95,
+    6.22,
+    1.18
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "pool",
+   "focus": [
+    "col:Pool_floor",
+    "~[Pp]ool|[Ww]ater"
+   ],
+   "resolved": "{'min': [-20.0, -3.0, -1.899999976158142], 'max': [-13.0, 4.0, -1.600000023841858], 'label': 'collider Pool_floor'}"
+  },
+  {
+   "id": "wet",
+   "focus": [
+    "@prop:wet"
+   ],
+   "resolved": "['RF_service_entry_Story_wet']"
+  },
+  {
+   "id": "forklift",
+   "focus": [
+    "Forklift",
+    "~^Forklift($|[_.])",
+    "col:Forklift"
+   ],
+   "resolved": "['Forklift_01']"
+  },
+  {
+   "id": "manifest",
+   "focus": [
+    "@prop:manifest"
+   ],
+   "resolved": "['RF_service_entry_Story_manifest']"
+  },
+  {
+   "id": "office",
+   "focus": [
+    "@screen:",
+    "@added:guard",
+    "col:Desk"
+   ],
+   "resolved": "<Item screen/lcd Desk_01#0 0.520x0.290>"
+  },
+  {
+   "id": "lift",
+   "focus": [
+    "~[Ll]ift|[Cc]ar",
+    "col:Wall_1"
+   ],
+   "resolved": "['Forklift_01']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_entrance",
+  "RF_Cam_Story_02_insert",
+  "RF_Cam_Story_03_low",
+  "RF_Cam_Story_04_reveal",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_insert"
+ ],
+ "seconds": 34.4
+}
