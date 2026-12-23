@@ -1,0 +1,1056 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "rooms",
+ "scene": "widow_parlour",
+ "tag": "widow_parlour",
+ "tier": 2,
+ "built": "/workspace/job/out/wdi/widow_parlour/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 15:56:36",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.1,
+  "import_script": 0.0,
+  "refine": 99.9,
+  "measure_after": 0.8,
+  "checks": 7.9,
+  "patch": 11.7,
+  "pack": 0.1,
+  "save": 2.6,
+  "total": 123.4
+ },
+ "tris_before": {
+  "objects": 59,
+  "tris": 441927,
+  "tris_with_instances": 441927
+ },
+ "script": "/workspace/job/refine/wdi/rooms/refine_rooms.py",
+ "refine": {
+  "changed": [
+   {
+    "replaced": [
+     "HM_Collision_room_widow_parlour"
+    ],
+    "why": "the walk collision mesh (no material: it rendered as white boxes round every piece); kept, hidden"
+   },
+   {
+    "replaced": [
+     "widow_parlour_Wall_S",
+     "widow_parlour_Wall_E",
+     "widow_parlour_Wall_N",
+     "widow_parlour_Wall_W"
+    ],
+    "why": "plaster with lath or brick at the fallen patches (setkit vic.plaster_wall)"
+   },
+   {
+    "what": "walls: hand-laid plaster, damp, soot, fallen patches",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "widow_parlour_Ceiling"
+    ],
+    "why": "sagging lath-and-plaster ceiling (setkit vic.ceiling)"
+   },
+   {
+    "what": "ceiling: lath and plaster, smoked over the flames",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "widow_parlour_Floor"
+    ],
+    "why": "separate worn boards or flagstones (setkit)"
+   },
+   {
+    "what": "floor: nailed deal boards with trodden paths",
+    "objects": 3
+   },
+   {
+    "replaced": [
+     "widow_parlour_wp_tea_table_flame"
+    ],
+    "why": "the flame cone -> a tallow candle with its flame (setkit metal.candle)"
+   },
+   {
+    "what": "lamp wp_lt_lamp: tallow candle on the candlestick",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "widow_parlour_wp_lamp_table_flame"
+    ],
+    "why": "the flame cone -> a tallow candle with its flame (setkit metal.candle)"
+   },
+   {
+    "what": "lamp wp_lt_lamp_chair: tallow candle on the candlestick",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "widow_parlour_wp_fireplace_e_glow"
+    ],
+    "why": "the coals' glow box -> a real fire (setkit fire)"
+   },
+   {
+    "what": "hearth wp.fireplace_e: logs, embers and a flame volume",
+    "objects": 3
+   },
+   {
+    "what": "ware on the bar and the tables (setkit vic.ware)",
+    "objects": 1
+   },
+   {
+    "what": "grit and dust along the walls (setkit scatter.lumps)",
+    "objects": 4
+   },
+   {
+    "what": "cinders and ash before the hearth",
+    "objects": 4
+   },
+   {
+    "what": "2 bottles, jars, mugs, plates and bowls on the shelves and tables",
+    "objects": 1
+   },
+   {
+    "what": "a folded newspaper on a table",
+    "objects": 1
+   },
+   {
+    "what": "a framed print (print_prize_fighter.png) on the S wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (photo_man_cap.png) on the S wall",
+    "objects": 5
+   },
+   {
+    "what": "a drop-dial clock on the S wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (photo_woman_bonnet.png) on the W wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (print_bridge_river.png) on the S wall",
+    "objects": 5
+   },
+   {
+    "what": "1 more glasses, mugs and plates along the bar, a dog's bowl by the hearth",
+    "objects": 1
+   },
+   {
+    "what": "a printed bill (bill_reward.png) on the S wall",
+    "objects": 1
+   },
+   {
+    "what": "a printed bill (bill_train.png) on the W wall",
+    "objects": 1
+   },
+   {
+    "what": "crates_sacks (catalogue model) against the S wall",
+    "objects": 2
+   },
+   {
+    "what": "a beaded matchboard dado 1.05 m high on every free stretch of wall (setkit vic.matchboard)",
+    "objects": 7
+   },
+   {
+    "what": "spirit casks on a stillage against the S wall (wdi_spirit_casks)",
+    "objects": 2
+   },
+   {
+    "what": "pewter tankards on a hanging rack against the E wall (wdi_tankard_rack)",
+    "objects": 2
+   },
+   {
+    "what": "an iron coal scuttle by the hearth (wdi_spittoon_scuttle)",
+    "objects": 2
+   },
+   {
+    "what": "6 cobwebs in the ceiling corners, at the beam ends and in the inglenook (curves, in code)",
+    "objects": 6
+   },
+   {
+    "what": "a fowling piece on two forged hooks over the fire (wdi_fowling_piece, hooks setkit metal.bar)",
+    "objects": 4
+   },
+   {
+    "what": "two long clay pipes and a lathe-turned glazed tobacco jar on a table (in code)",
+    "objects": 5
+   },
+   {
+    "what": "crumbs and litter under the tables",
+    "objects": 4
+   },
+   {
+    "what": "story round: 3 lore props placed and contact-checked (<= 5 mm), 0 period devices, 9 story cameras",
+    "objects": 3
+   },
+   {
+    "what": "builder materials relit (unlit export tree -> Principled, same image and factor)",
+    "materials": 46
+   }
+  ],
+  "kept": [
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     6.5,
+     0.0,
+     1.6
+    ],
+    "target": [
+     -7.0,
+     0.0,
+     1.35
+    ],
+    "lens": 20.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     5.786,
+     -3.49,
+     1.8
+    ],
+    "target": [
+     -6.3,
+     3.8,
+     1.0
+    ],
+    "lens": 16.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     -4.17,
+     0.0,
+     1.3
+    ],
+    "target": [
+     -6.77,
+     0.0,
+     0.8
+    ],
+    "lens": 28.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     0.876,
+     -1.54,
+     1.6
+    ],
+    "target": [
+     -1.349,
+     2.371,
+     0.9
+    ],
+    "lens": 24.0
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_low"
+  ],
+  "lights": [
+   {
+    "name": "RF_Widowparlour_L_Moon",
+    "watts": 520.0,
+    "note": "the moon through its window; a weak sun for the night outside"
+   },
+   {
+    "name": "RF_Widowparlour_L_Lamp_Candle_wp_lt_lamp",
+    "watts": 9.0,
+    "at": [
+     -0.75,
+     0.0,
+     1.064
+    ]
+   },
+   {
+    "name": "RF_Widowparlour_L_Lamp_pool_wp_lt_lamp",
+    "watts": 60.0,
+    "at": [
+     -0.75,
+     0.0,
+     1.093
+    ]
+   },
+   {
+    "name": "RF_Widowparlour_L_Lamp_Candle_wp_lt_lamp_chair",
+    "watts": 9.0,
+    "at": [
+     -6.788,
+     1.1,
+     1.124
+    ]
+   },
+   {
+    "name": "RF_Widowparlour_L_Lamp_pool_wp_lt_lamp_chair",
+    "watts": 60.0,
+    "at": [
+     -6.788,
+     1.1,
+     1.15
+    ]
+   },
+   {
+    "name": "RF_Widowparlour_L_Fire_Fire_wp_lt_fire_Flame",
+    "watts": 14.29,
+    "at": [
+     -6.77,
+     0.0,
+     0.328
+    ]
+   },
+   {
+    "name": "RF_Widowparlour_L_Fire_key_wp_lt_fire",
+    "watts": 68.4,
+    "at": [
+     -5.67,
+     0.0,
+     0.52
+    ]
+   },
+   {
+    "name": "RF_Widowparlour_L_Fill_room",
+    "watts": 10.32,
+    "at": [
+     0.0,
+     0.0,
+     2.65
+    ]
+   },
+   {
+    "name": "RF_Widowparlour_L_Story_keyfill_StoryW_01_reveal",
+    "watts": 39.3,
+    "at": [
+     1.238,
+     3.214,
+     2.88
+    ]
+   },
+   {
+    "name": "RF_Widowparlour_L_Story_kickfill_StoryW_02_insert",
+    "watts": 3.0,
+    "at": [
+     0.825,
+     4.087,
+     2.157
+    ]
+   },
+   {
+    "name": "RF_Widowparlour_L_Story_kickfill_StoryW_03_insert",
+    "watts": 3.0,
+    "at": [
+     0.813,
+     1.432,
+     2.285
+    ]
+   },
+   {
+    "name": "RF_Widowparlour_L_Story_kickfill_StoryW_04_insert",
+    "watts": 3.0,
+    "at": [
+     -0.164,
+     3.988,
+     1.168
+    ]
+   },
+   {
+    "name": "RF_Widowparlour_L_Story_kickfill_StoryW_07_insert",
+    "watts": 3.0,
+    "at": [
+     1.238,
+     3.588,
+     2.871
+    ]
+   }
+  ],
+  "notes": [
+   "no model (grey boxes left as built): wp.letter_box (Letter box (a task source: keep it legible)); wp.crawl_stairs (Crawl-space skirt (slatted, with a dark opening: a child-only hide)); wp.boot_rack.boots (Three pairs of boots (one caked in red mud: a clue)); wp.birdcage (Birdcage (brass, domed, on a ring stand))",
+   "curtains kept as built (pleated geometry); a cloth-solver pair per window is the next step for tier 0 and 1",
+   "table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+   "triangles in the project's meshes before: 436719",
+   "the walk GLB is not rebuilt from this file: the refined .blend is for stills and film; refine/wdi/check.sh proves the contract nodes did not move and runs the project's own checks"
+  ]
+ },
+ "added_objects": 116,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_reveal",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_low",
+   "RF_Cam_Story_08_silhouette",
+   "RF_Cam_Story_09_ots",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 124,
+  "tris": 3281451,
+  "tris_with_instances": 3440211
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 13,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "widow_parlour_wp_fireplace_e",
+     "top_share": 0.375,
+     "plane_share": 0.5,
+     "thing_share": 0.375,
+     "one_plane": false,
+     "median_m": 2.88
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 17,
+     "top_object": "RF_Widowparlour_Floor_Floor_boards",
+     "top_share": 0.312,
+     "plane_share": 0.382,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 6.82
+    },
+    "RF_Cam_Group": {
+     "miss": 0.0,
+     "objects": 23,
+     "top_object": "RF_Widowparlour_Floor_Floor_boards",
+     "top_share": 0.271,
+     "plane_share": 0.403,
+     "thing_share": 0.069,
+     "one_plane": false,
+     "median_m": 6.09
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 18,
+     "top_object": "RF_Widowparlour_Floor_Floor_boards",
+     "top_share": 0.34,
+     "plane_share": 0.368,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 5.28
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.0,
+     "objects": 22,
+     "top_object": "RF_Widowparlour_Floor_Floor_boards",
+     "top_share": 0.41,
+     "plane_share": 0.521,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 7.27
+    },
+    "RF_Cam_Story_02_insert": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_Widowparlour_Wall_Plaster",
+     "top_share": 0.611,
+     "plane_share": 0.625,
+     "thing_share": 0.375,
+     "one_plane": false,
+     "median_m": 1.64
+    },
+    "RF_Cam_Story_03_reveal": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_Widowparlour_Wall_Plaster",
+     "top_share": 0.819,
+     "plane_share": 0.868,
+     "thing_share": 0.139,
+     "one_plane": false,
+     "median_m": 2.89
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "widow_parlour_wp_portrait",
+     "top_share": 0.701,
+     "plane_share": 1.0,
+     "thing_share": 0.701,
+     "one_plane": true,
+     "median_m": 0.32
+    },
+    "RF_Cam_Story_05_insert": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "RF_Widowparlour_Floor_Floor_boards",
+     "top_share": 0.458,
+     "plane_share": 0.639,
+     "thing_share": 0.167,
+     "one_plane": false,
+     "median_m": 4.29
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "widow_parlour_wp_writing_desk",
+     "top_share": 0.785,
+     "plane_share": 1.0,
+     "thing_share": 0.785,
+     "one_plane": true,
+     "median_m": 0.77
+    },
+    "RF_Cam_Story_07_low": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_Widowparlour_Wall_Plaster",
+     "top_share": 0.611,
+     "plane_share": 0.646,
+     "thing_share": 0.201,
+     "one_plane": false,
+     "median_m": 1.55
+    },
+    "RF_Cam_Story_08_silhouette": {
+     "miss": 0.0,
+     "objects": 15,
+     "top_object": "RF_Widowparlour_Wall_Plaster",
+     "top_share": 0.25,
+     "plane_share": 0.451,
+     "thing_share": 0.09,
+     "one_plane": false,
+     "median_m": 6.89
+    },
+    "RF_Cam_Story_09_ots": {
+     "miss": 0.007,
+     "objects": 23,
+     "top_object": "RF_Widowparlour_Wall_Plaster",
+     "top_share": 0.236,
+     "plane_share": 0.368,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 8.71
+    }
+   }
+  },
+  "materials": {
+   "objects": 124,
+   "materials": 112,
+   "fallback_given": {
+    "count": 6,
+    "list": [
+     {
+      "object": "RF_Widowparlour_Cinders_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Widowparlour_Cinders_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Widowparlour_Crumbs_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Widowparlour_Crumbs_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Widowparlour_Grit_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Widowparlour_Grit_1",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 7.8
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/wdi/widow_parlour.json",
+  "ops": 43,
+  "done": 43,
+  "failed": [],
+  "notes": [],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_Piano",
+   "RF_Cam_Fix_SecondTable",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_03_reveal",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_08_silhouette",
+   "RF_Cam_Story_09_ots",
+   "RF_Cam_Wide"
+  ],
+  "seconds": 11.7
+ },
+ "unpacked_images": [],
+ "linked_libraries": [
+  "/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/vintage_oil_lamp/vintage_oil_lamp_1k.blend"
+ ],
+ "refined_bytes": 323145604,
+ "polyhaven": [
+  {
+   "id": "antique_ceramic_vase_01",
+   "type": "model",
+   "title": "Antique Ceramic Vase 01",
+   "authors": "James Ray Cock",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/antique_ceramic_vase_01",
+   "in_catalogue": true,
+   "files": [
+    "antique_ceramic_vase_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "book_encyclopedia_set_01",
+   "type": "model",
+   "title": "Book Encyclopedia Set 01",
+   "authors": "John Malcolm",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/book_encyclopedia_set_01",
+   "in_catalogue": true,
+   "files": [
+    "book_encyclopedia_set_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "brass_candleholders",
+   "type": "model",
+   "title": "Brass Candleholders",
+   "authors": "Tina",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/brass_candleholders",
+   "in_catalogue": true,
+   "files": [
+    "brass_candleholders_1k.gltf"
+   ]
+  },
+  {
+   "id": "GreenChair_01",
+   "type": "model",
+   "title": "Green Chair 01",
+   "authors": "Kirill Sannikov",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/GreenChair_01",
+   "in_catalogue": true,
+   "files": [
+    "GreenChair_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "hanging_picture_frame_03",
+   "type": "model",
+   "title": "Hanging Picture Frame 03",
+   "authors": "James Ray Cock",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/hanging_picture_frame_03",
+   "in_catalogue": true,
+   "files": [
+    "hanging_picture_frame_03_1k.gltf"
+   ]
+  },
+  {
+   "id": "red_brick_03",
+   "type": "texture",
+   "title": "Red Brick 03",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/red_brick_03",
+   "in_catalogue": true,
+   "files": [
+    "red_brick_03_ao_2k.jpg",
+    "red_brick_03_arm_2k.jpg",
+    "red_brick_03_diff_2k.jpg",
+    "red_brick_03_disp_2k.jpg",
+    "red_brick_03_nor_gl_2k.jpg",
+    "red_brick_03_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "round_wooden_table_01",
+   "type": "model",
+   "title": "Round Wooden Table 01",
+   "authors": "Ulan Cabanilla",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/round_wooden_table_01",
+   "in_catalogue": true,
+   "files": [
+    "round_wooden_table_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "side_table_tall_01",
+   "type": "model",
+   "title": "Side Table Tall 01",
+   "authors": "James Ray Cock",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/side_table_tall_01",
+   "in_catalogue": true,
+   "files": [
+    "side_table_tall_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "vintage_cabinet_01",
+   "type": "model",
+   "title": "Vintage Cabinet 01",
+   "authors": "Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/vintage_cabinet_01",
+   "in_catalogue": true,
+   "files": [
+    "vintage_cabinet_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "vintage_oil_lamp",
+   "type": "model",
+   "title": "Vintage Oil Lamp",
+   "authors": "Monsta3D",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/vintage_oil_lamp",
+   "in_catalogue": true,
+   "files": [
+    "vintage_oil_lamp_1k.blend"
+   ]
+  },
+  {
+   "id": "wooden_stool_01",
+   "type": "model",
+   "title": "Wooden Stool 01",
+   "authors": "Kuutti Siitonen",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wooden_stool_01",
+   "in_catalogue": true,
+   "files": [
+    "wooden_stool_01_1k.gltf"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "GreenChair_01",
+   "section": "polyhaven",
+   "file": "GreenChair_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 5
+  },
+  {
+   "id": "antique_ceramic_vase_01",
+   "section": "polyhaven",
+   "file": "antique_ceramic_vase_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 2
+  },
+  {
+   "id": "book_encyclopedia_set_01",
+   "section": "polyhaven",
+   "file": "book_encyclopedia_set_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "brass_candleholders",
+   "section": "polyhaven",
+   "file": "brass_candleholders_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 2
+  },
+  {
+   "id": "crates_sacks",
+   "section": "scp_sets",
+   "file": "crates_sacks.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "hanging_picture_frame_03",
+   "section": "polyhaven",
+   "file": "hanging_picture_frame_03_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 6
+  },
+  {
+   "id": "ph/potted_plant_01",
+   "section": "library",
+   "file": "potted_plant_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/potted_plant_02",
+   "section": "library",
+   "file": "potted_plant_02.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/sofa_03",
+   "section": "library",
+   "file": "sofa_03.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "round_wooden_table_01",
+   "section": "polyhaven",
+   "file": "round_wooden_table_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "side_table_tall_01",
+   "section": "polyhaven",
+   "file": "side_table_tall_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "upright_piano",
+   "section": "scp_sets",
+   "file": "upright_piano.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "vintage_cabinet_01",
+   "section": "polyhaven",
+   "file": "vintage_cabinet_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "vintage_oil_lamp",
+   "section": "polyhaven",
+   "file": "vintage_oil_lamp_1k.blend",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 2
+  },
+  {
+   "id": "wdi_fowling_piece",
+   "section": "scp_sets",
+   "file": "wdi_fowling_piece.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wdi_spirit_casks",
+   "section": "scp_sets",
+   "file": "wdi_spirit_casks.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wdi_spittoon_scuttle",
+   "section": "scp_sets",
+   "file": "wdi_spittoon_scuttle.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wdi_tankard_rack",
+   "section": "scp_sets",
+   "file": "wdi_tankard_rack.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wooden_stool_01",
+   "section": "polyhaven",
+   "file": "wooden_stool_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  }
+ ],
+ "warnings": [
+  "the file links 1 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/vintage_oil_lamp/vintage_oil_lamp_1k.blend"
+ ],
+ "log": [
+  "0s built scene: 68 objects, 441927 triangles, 0 cameras",
+  "3s step ok: shell: walls",
+  "4s step ok: shell: ceiling",
+  "9s step ok: shell: floor",
+  "9s step ok: grey box wp.letter_box",
+  "9s step ok: grey box wp.crawl_stairs",
+  "9s step ok: grey box wp.boot_rack.boots",
+  "9s step ok: grey box wp.birdcage",
+  "9s note: no model (grey boxes left as built): wp.letter_box (Letter box (a task source: keep it legible)); wp.crawl_stairs (Crawl-space skirt (slatted, with a dark opening: a child-only hide)); wp.boot_rack.boots (Three pairs of boots (one caked in red mud: a clue)); wp.birdcage (Birdcage (brass, domed, on a ring stand))",
+  "9s step ok: candle wp_lt_lamp",
+  "9s step ok: candle wp_lt_lamp_chair",
+  "9s step ok: hearth dress wp.fireplace_e",
+  "9s step ok: fire wp_lt_fire",
+  "9s step ok: bar cloth",
+  "9s note: curtains kept as built (pleated geometry); a cloth-solver pair per window is the next step for tier 0 and 1",
+  "9s note: table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+  "13s step ok: ware",
+  "13s step ok: grit",
+  "14s step ok: cinders",
+  "14s step ok: shelf and table ware",
+  "15s step ok: newspaper",
+  "15s step ok: print 0",
+  "15s step ok: print 1",
+  "15s step ok: wall clock",
+  "15s step ok: print 3",
+  "15s step ok: print 4",
+  "15s step ok: bar ware",
+  "15s step ok: bill 0",
+  "15s step ok: bill 1",
+  "15s prop RF_widow_parlour_crates_sacks: 1 objects from crates_sacks.glb",
+  "15s step ok: clutter crates_sacks",
+  "17s step ok: dado",
+  "17s step ok: wall posts",
+  "26s prop RF_widow_parlour_wdi_spirit_casks: 1 objects from wdi_spirit_casks.glb",
+  "26s step ok: wdi_spirit_casks",
+  "30s prop RF_widow_parlour_wdi_tankard_rack: 1 objects from wdi_tankard_rack.glb",
+  "30s step ok: wdi_tankard_rack",
+  "39s prop RF_widow_parlour_wdi_spittoon_scuttle: 1 objects from wdi_spittoon_scuttle.glb",
+  "39s step ok: coal scuttle",
+  "39s step ok: cobwebs",
+  "40s prop RF_widow_parlour_wdi_fowling_piece: 1 objects from wdi_fowling_piece.glb",
+  "40s step ok: fowling piece",
+  "41s step ok: clay pipes",
+  "41s step ok: crumbs",
+  "41s step ok: dress",
+  "44s interface: found 0 devices: ",
+  "89s storycam: plan: 3 shots (11 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_reveal, RF_Cam_StoryW_02_insert, RF_Cam_StoryW_03_insert, RF_Cam_StoryW_04_insert, RF_Cam_StoryW_05_silhouette, RF_Cam_StoryW_06_ots, RF_Cam_StoryW_07_insert, RF_Cam_Wide)",
+  "89s storycam: set 14.8 x 9.9 x 3.0 m, interior, floor -0.01; 4 doors, 2 entries, 6 lights, 42 lamps, 0 mirrors",
+  "100s storycam: placed 2 of 2 shots (5843 rays)",
+  "100s step ok: story",
+  "100s step ok: relight",
+  "109s checks: 13 cameras looked through, 0 re-aimed, 0 left out",
+  "109s checks: 0 images relinked, 0 missing, 6 objects given a fallback material, 0 black materials",
+  "109s ph_texture red_brick_03: ao, arm, diff, disp, nor_gl, rough",
+  "109s patch 0 texture red_brick_03, 1.3 m, on widow_parlour_wp_fireplace_e",
+  "109s patch 1 rotate widow_parlour_wp_portrait yaw 180",
+  "109s patch 2 hide 1 objects with what hangs on them (2): RF_Widowparlour_Story_MakerLabel",
+  "109s patch 3 hide 4 objects with what hangs on them (4): widow_parlour_wp_birdcage, widow_parlour_wp_boot_rack_boots, widow_parlour_wp_letter_box, widow_parlour_wp_crawl_stairs",
+  "109s patch 4 hide 3 objects with what hangs on them (4): RF_Widowparlour_FowlingPiece, RF_Widowparlour_GunHook0, RF_Widowparlour_GunHook1",
+  "109s patch 5 hide 2 objects with what hangs on them (2): RF_Widowparlour_Web4, RF_Widowparlour_Web5",
+  "109s patch 6 hide 6 objects with what hangs on them (9): RF_Widowparlour_Clutter0_crates_sacks, RF_Widowparlour_SpiritCasks, RF_Widowparlour_TankardRack, RF_Widowparlour_BarWare_Ware and 2 more",
+  "109s patch 7 move widow_parlour_wp_rug to [-0.5, 0, 0]",
+  "109s patch 8 duplicate 2 copies of widow_parlour_wp_rug: RF_Fix_Rug_1, RF_Fix_Rug_2",
+  "109s patch 9 duplicate 1 copies of widow_parlour_wp_armchair_1: RF_Fix_TeaChair_1",
+  "109s prop RF_Fix_Sofa_1: 1 objects from sofa_03.glb",
+  "109s patch 10 add_model 1 copies of library ph/sofa_03, 2.00 x 0.68 x 0.82 m: RF_Fix_Sofa_1",
+  "109s prop RF_Fix_Chair_1: 1 objects from GreenChair_01_1k.gltf",
+  "110s patch 11 add_model 5 copies of prop GreenChair_01, 0.65 x 0.64 x 1.02 m: RF_Fix_Chair_1, RF_Fix_Chair_2, RF_Fix_Chair_3, RF_Fix_Chair_4 and 1 more",
+  "110s prop RF_Fix_Table_1: 2 objects from round_wooden_table_01_1k.gltf",
+  "110s patch 12 add_model 1 copies of prop round_wooden_table_01, 1.03 x 1.03 x 0.74 m: RF_Fix_Table_1",
+  "110s prop RF_Fix_OilLamp_1: 3 objects from vintage_oil_lamp_1k.blend",
+  "110s patch 13 add_model 2 copies of prop vintage_oil_lamp, 0.10 x 0.10 x 0.36 m: RF_Fix_OilLamp_1, RF_Fix_OilLamp_2",
+  "110s patch 14 duplicate 1 copies of widow_parlour_wp_sideboard: RF_Fix_Commode_1",
+  "110s prop RF_Fix_Vase_1: 1 objects from antique_ceramic_vase_01_1k.gltf",
+  "110s patch 15 add_model 2 copies of prop antique_ceramic_vase_01, 0.16 x 0.16 x 0.28 m: RF_Fix_Vase_1, RF_Fix_Vase_2",
+  "111s prop RF_Fix_Piano_1: 1 objects from upright_piano.glb",
+  "111s patch 16 add_model 1 copies of prop upright_piano, 1.44 x 0.65 x 1.30 m: RF_Fix_Piano_1",
+  "111s prop RF_Fix_Candles_1: 3 objects from brass_candleholders_1k.gltf",
+  "111s patch 17 add_model 2 copies of prop brass_candleholders, 0.12 x 0.35 x 0.28 m: RF_Fix_Candles_1, RF_Fix_Candles_2",
+  "111s prop RF_Fix_Stool_1: 1 objects from wooden_stool_01_1k.gltf",
+  "111s patch 18 add_model 1 copies of prop wooden_stool_01, 0.47 x 0.49 x 0.48 m: RF_Fix_Stool_1",
+  "112s prop RF_Fix_Cabinet_1: 8 objects from vintage_cabinet_01_1k.gltf",
+  "112s patch 19 add_model 1 copies of prop vintage_cabinet_01, 1.81 x 0.60 x 2.00 m: RF_Fix_Cabinet_1",
+  "112s patch 20 hide 5 objects with what hangs on them (5): RF_Widowparlour_Print3_P_brass, RF_Widowparlour_Print3_P_deal, RF_Widowparlour_Print3_P_gen, RF_Widowparlour_Print3_P_img_photo_woman_bonnet and 1 more",
+  "114s prop RF_Fix_Books_1: 20 objects from book_encyclopedia_set_01_1k.gltf",
+  "114s patch 21 add_model 1 copies of prop book_encyclopedia_set_01, 0.51 x 0.15 x 0.22 m: RF_Fix_Books_1",
+  "115s prop RF_Fix_Picture_1: 2 objects from hanging_picture_frame_03_1k.gltf",
+  "115s patch 22 add_model 6 copies of prop hanging_picture_frame_03, 0.42 x 0.03 x 0.55 m: RF_Fix_Picture_1, RF_Fix_Picture_2, RF_Fix_Picture_3, RF_Fix_Picture_4 and 2 more",
+  "116s prop RF_Fix_Plant_1: 3 objects from potted_plant_02.glb",
+  "116s patch 23 add_model 1 copies of library ph/potted_plant_02, 0.88 x 0.82 x 1.05 m: RF_Fix_Plant_1",
+  "116s prop RF_Fix_Plant2_1: 4 objects from potted_plant_01.glb",
+  "116s patch 24 add_model 1 copies of library ph/potted_plant_01, 0.73 x 0.73 x 1.15 m: RF_Fix_Plant2_1",
+  "116s patch 25 duplicate 1 copies of widow_parlour_wp_rug: RF_Fix_ReadingRug_1",
+  "117s patch 26 duplicate 2 copies of widow_parlour_wp_armchair_1: RF_Fix_ReadingChair_1, RF_Fix_ReadingChair_2",
+  "117s prop RF_Fix_ReadingTable_1: 1 objects from side_table_tall_01_1k.gltf",
+  "117s patch 27 add_model 1 copies of prop side_table_tall_01, 0.38 x 0.38 x 0.76 m: RF_Fix_ReadingTable_1",
+  "117s patch 28 light_add RF_Fix_Light_TableLamp POINT 45",
+  "117s patch 29 light_add RF_Fix_Light_CommodeLamp POINT 22",
+  "117s patch 30 light_add RF_Fix_Light_PianoCandles POINT 22",
+  "117s patch 31 light_add RF_Fix_Light_FillEast AREA 70",
+  "117s patch 32 light_add RF_Fix_Light_FillWest AREA 50",
+  "117s patch 33 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "118s patch 34 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "118s patch 35 camera_pose RF_Cam_Group: position 1 of 3 accepted",
+  "119s patch 36 camera_pose RF_Cam_Detail: position 1 of 3 accepted",
+  "119s patch 37 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted",
+  "119s patch 38 camera_pose RF_Cam_Story_03_reveal: position 1 of 3 accepted",
+  "120s patch 39 camera_pose RF_Cam_Story_08_silhouette: position 1 of 3 accepted",
+  "120s patch 40 camera_skip RF_Cam_Story_02_insert, RF_Cam_Story_04_insert, RF_Cam_Story_07_low: close-ups of a blank backing board, its label, and a plain box",
+  "120s patch 41 camera_add RF_Cam_Fix_SecondTable: position 1 of 3 accepted",
+  "121s patch 42 camera_add RF_Cam_Fix_Piano: position 1 of 3 accepted",
+  "121s patch widow_parlour.json: 43 of 43 ops done, 0 failed",
+  "121s WARNING the file links 1 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/vintage_oil_lamp/vintage_oil_lamp_1k.blend",
+  "123s saved refined.blend: 441927 -> 3281451 triangles, 116 objects added"
+ ]
+}
