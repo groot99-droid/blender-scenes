@@ -1,0 +1,175 @@
+00:02.473  blend            | Read blend: "/workspace/job/out/esc/dr-tox-finale/central-hub/built.blend"
+[rf    1s] built scene: 45 objects, 764 triangles, 7 cameras
+[rf    1s] esc dr-tox-finale/central-hub: interior, 8 pieces, 9 props, 7 scenes, tier 2
+07:16:23 | INFO: Data are loaded, start creating Blender stuff
+07:16:23 | INFO: Blender create Mesh node air-handler
+07:16:27 | INFO: glTF import finished in 3.83s
+[rf    5s] prop RF_central_hub_Prop_handler-1: 1 objects from air-handler.glb
+07:16:28 | INFO: Data are loaded, start creating Blender stuff
+07:16:28 | INFO: Blender create Mesh node switchboard-console
+07:16:35 | INFO: glTF import finished in 6.95s
+[rf   13s] prop RF_central_hub_Prop_switchboard: 1 objects from switchboard-console.glb
+07:16:36 | INFO: Data are loaded, start creating Blender stuff
+07:16:36 | INFO: Blender create Mesh node gallery-rail
+07:16:39 | INFO: glTF import finished in 3.32s
+[rf   17s] prop RF_central_hub_Prop_rail-1: 1 objects from gallery-rail.glb
+07:16:40 | INFO: Data are loaded, start creating Blender stuff
+07:16:40 | INFO: Blender create Mesh node hub-door
+07:16:41 | INFO: glTF import finished in 1.78s
+[rf   19s] prop RF_central_hub_Prop_door: 1 objects from hub-door.glb
+07:16:42 | INFO: Data are loaded, start creating Blender stuff
+07:16:42 | INFO: Blender create Mesh node balance-scale
+07:16:42 | INFO: glTF import finished in 0.76s
+[rf   20s] prop RF_central_hub_Prop_balance: 1 objects from balance-scale.glb
+07:16:42 | INFO: Data are loaded, start creating Blender stuff
+07:16:42 | INFO: Blender create Mesh node core-lamp
+07:16:43 | INFO: glTF import finished in 0.88s
+[rf   21s] prop RF_central_hub_Prop_lamp: 1 objects from core-lamp.glb
+07:16:43 | INFO: Data are loaded, start creating Blender stuff
+07:16:43 | INFO: Blender create Mesh node duct-hatch
+07:16:45 | INFO: glTF import finished in 1.63s
+[rf   23s] prop RF_central_hub_Prop_hatch: 1 objects from duct-hatch.glb
+[rf   23s] props: 9 swapped, 0 without a usable model
+07:16:45 | INFO: Data are loaded, start creating Blender stuff
+07:16:45 | INFO: Blender create Mesh node sandbag-pile
+07:16:46 | INFO: glTF import finished in 0.69s
+[rf   24s] prop RF_central_hub_Floor_sandbag-pile_0: 1 objects from sandbag-pile.glb
+07:16:46 | INFO: Data are loaded, start creating Blender stuff
+07:16:46 | INFO: Blender create Mesh node supply-crate
+07:16:47 | INFO: glTF import finished in 0.93s
+[rf   26s] prop RF_central_hub_Floor_supply-crate_0: 1 objects from supply-crate.glb
+07:16:48 | INFO: Data are loaded, start creating Blender stuff
+07:16:48 | INFO: Blender create Mesh node water-drum
+07:16:48 | INFO: glTF import finished in 0.74s
+[rf   27s] prop RF_central_hub_Floor_water-drum_0: 1 objects from water-drum.glb
+07:16:49 | INFO: Data are loaded, start creating Blender stuff
+07:16:49 | INFO: Blender create Mesh node dented-bucket
+07:16:49 | INFO: glTF import finished in 0.66s
+[rf   27s] prop RF_central_hub_Floor_dented-bucket_0: 1 objects from dented-bucket.glb
+07:16:50 | INFO: Data are loaded, start creating Blender stuff
+07:16:50 | INFO: Blender create Mesh node road-flare
+07:16:50 | INFO: glTF import finished in 0.50s
+[rf   28s] prop RF_central_hub_Floor_road-flare_0: 1 objects from road-flare.glb
+[rf  611s] story: PROBLEM lore prop hatch_stencil left out: conform: the surface under it is too steep; not a wall (normal z 0.37); ok; wall not flat under a corner
+[rf  620s] interface: found 0 devices: 
+[rf  621s] storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf  621s] storycam: set 50.6 x 50.6 x 24.6 m, interior, floor -0.20; 3 doors, 3 entries, 15 lights, 3 lamps, 0 mirrors
+[rf  640s] storycam: placed 8 of 16 shots (3345 rays)
+[rf  823s] checks: 2 cameras looked through, 0 re-aimed, 0 left out
+[rf  823s] checks: 0 images relinked, 0 missing, 8 objects given a fallback material, 0 black materials
+[rf  823s] WARNING checks: camera check stopped at its time limit: 2 of 19 cameras checked, the rest left as they are
+[rf  823s] patch 0 move RF_central_hub_Solid_outer-wall by [0, 0, -0.25]
+[rf  823s] patch 1 move RF_central_hub_Solid_drum by [0, 0, -0.01]
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf  824s] ph_texture concrete_floor_worn_001: ao, arm, diff, disp, nor_gl, rough
+[rf  824s] patch 2 texture concrete_floor_worn_001, 3 m, on RF_central_hub_Solid_core-floor
+[rf  824s] ph_texture rusty_metal_grid: ao, arm, diff, disp, nor_gl, rough
+[rf  824s] patch 3 texture rusty_metal_grid, 1.5 m, on RF_central_hub_Solid_gallery-floor
+[rf  824s] ph_texture concrete_wall_008: ao, arm, diff, disp, nor_gl, rough
+[rf  824s] patch 4 texture concrete_wall_008, 4 m, on RF_central_hub_Solid_outer-wall
+[rf  824s] patch 5 duplicate 49 copies of RF_central_hub_Mullions_breach: RF_Fix_GlazingA_1, RF_Fix_GlazingA_2, RF_Fix_GlazingA_3, RF_Fix_GlazingA_4 and 45 more
+[rf  825s] patch 6 duplicate 49 copies of RF_central_hub_Mullions_breach: RF_Fix_GlazingB_1, RF_Fix_GlazingB_2, RF_Fix_GlazingB_3, RF_Fix_GlazingB_4 and 45 more
+[rf  825s] patch 7 duplicate 49 copies of RF_central_hub_Mullions_breach: RF_Fix_GlazingC_1, RF_Fix_GlazingC_2, RF_Fix_GlazingC_3, RF_Fix_GlazingC_4 and 45 more
+[rf  826s] patch 8 duplicate 48 copies of RF_central_hub_Mullions_breach: RF_Fix_GlazingD_1, RF_Fix_GlazingD_2, RF_Fix_GlazingD_3, RF_Fix_GlazingD_4 and 44 more
+[rf  826s] patch 9 duplicate 4 copies of RF_central_hub_Mullions_breach: RF_Fix_ScreenFrame_1, RF_Fix_ScreenFrame_2, RF_Fix_ScreenFrame_3, RF_Fix_ScreenFrame_4
+[rf  827s] patch 10 duplicate 4 copies of RF_central_hub_Pane_breach: RF_Fix_ScreenPane_1, RF_Fix_ScreenPane_2, RF_Fix_ScreenPane_3, RF_Fix_ScreenPane_4
+[rf  848s] patch 11 drop 4 of 4 objects stand: RF_central_hub_PropFit_rail-1, RF_central_hub_PropFit_rail-2, RF_central_hub_FloorFit_sandbag-pile_0, RF_central_hub_FloorFit_water-drum_1
+[rf  851s] patch 12 drop 3 of 3 objects stand: RF_central_hub_FloorFit_dented-bucket_0, RF_central_hub_FloorFit_dented-bucket_1, RF_central_hub_FloorFit_dented-bucket_2
+07:30:33 | INFO: Data are loaded, start creating Blender stuff
+07:30:33 | INFO: Blender create Mesh node core-table
+07:30:37 | INFO: glTF import finished in 3.67s
+[rf  855s] prop RF_Fix_CoreTable_1: 1 objects from core-table.glb
+[rf  855s] patch 13 add_model 1 copies of prop dr-tox-finale/core-table, 2.59 x 2.59 x 1.41 m: RF_Fix_CoreTable_1
+[rf  855s] patch 14 scale RF_Fix_CoreTable_1 by [1, 1, 0.44]
+[rf  856s] patch 15 drop 1 of 1 objects stand: RF_Fix_CoreTable_1
+[rf  856s] patch 16 move RF_central_hub_PropFit_balance, RF_central_hub_PropFit_lamp by [0, 0, 0.6]
+[rf  865s] patch 17 drop 2 of 2 objects stand: RF_central_hub_PropFit_balance, RF_central_hub_PropFit_lamp
+07:30:47 | INFO: Data are loaded, start creating Blender stuff
+07:30:47 | INFO: Blender create Mesh node boiler
+07:30:49 | INFO: glTF import finished in 1.89s
+[rf  867s] prop RF_Fix_Boiler_1: 1 objects from boiler.glb
+[rf  867s] patch 18 add_model 1 copies of prop man-eater/boiler, 3.50 x 2.13 x 2.93 m: RF_Fix_Boiler_1
+07:30:49 | INFO: Data are loaded, start creating Blender stuff
+07:30:49 | INFO: Blender create Mesh node axial-fan-housing
+07:30:51 | INFO: glTF import finished in 1.92s
+[rf  869s] prop RF_Fix_SpareFan_1: 1 objects from axial-fan-housing.glb
+[rf  870s] patch 19 add_model 2 copies of prop dr-tox-finale/axial-fan-housing, 1.55 x 1.98 x 2.00 m: RF_Fix_SpareFan_1, RF_Fix_SpareFan_2
+07:30:51 | INFO: Data are loaded, start creating Blender stuff
+07:30:51 | INFO: Blender create Mesh node lab-console
+07:30:54 | INFO: glTF import finished in 2.37s
+[rf  872s] prop RF_Fix_Console_1: 1 objects from lab-console.glb
+[rf  872s] patch 20 add_model 1 copies of prop lira-calyx/lab-console, 1.72 x 1.13 x 1.40 m: RF_Fix_Console_1
+07:30:54 | INFO: Data are loaded, start creating Blender stuff
+07:30:54 | INFO: Blender create Mesh node crt-monitor-cart
+07:30:57 | INFO: glTF import finished in 2.39s
+[rf  875s] prop RF_Fix_Monitor_1: 1 objects from crt-monitor-cart.glb
+[rf  875s] patch 21 add_model 1 copies of prop dr-tox-finale/crt-monitor-cart, 1.15 x 1.19 x 1.30 m: RF_Fix_Monitor_1
+07:30:57 | INFO: Data are loaded, start creating Blender stuff
+07:30:57 | INFO: Blender create Mesh node generator-cart
+07:30:59 | INFO: glTF import finished in 2.04s
+[rf  877s] prop RF_Fix_Generator_1: 1 objects from generator-cart.glb
+[rf  878s] patch 22 add_model 2 copies of prop dr-tox-fall/generator-cart, 1.44 x 1.44 x 1.50 m: RF_Fix_Generator_1, RF_Fix_Generator_2
+07:30:59 | INFO: Data are loaded, start creating Blender stuff
+07:30:59 | INFO: Blender create Mesh node steel-shelving-rack
+07:31:01 | INFO: glTF import finished in 1.33s
+[rf  879s] prop RF_Fix_Rack_1: 1 objects from steel-shelving-rack.glb
+[rf  880s] patch 23 add_model 6 copies of prop dr-tox-fall/steel-shelving-rack, 1.02 x 1.26 x 2.00 m: RF_Fix_Rack_1, RF_Fix_Rack_2, RF_Fix_Rack_3, RF_Fix_Rack_4 and 2 more
+07:31:02 | INFO: Data are loaded, start creating Blender stuff
+07:31:02 | INFO: Blender create Mesh node shielded-locker
+07:31:06 | INFO: glTF import finished in 4.51s
+[rf  885s] prop RF_Fix_Locker_1: 1 objects from shielded-locker.glb
+[rf  887s] patch 24 add_model 7 copies of prop dr-tox-finale/shielded-locker, 1.11 x 1.15 x 2.00 m: RF_Fix_Locker_1, RF_Fix_Locker_2, RF_Fix_Locker_3, RF_Fix_Locker_4 and 3 more
+07:31:09 | INFO: Data are loaded, start creating Blender stuff
+07:31:09 | INFO: Blender create Mesh node floodlight-mast
+07:31:12 | INFO: glTF import finished in 2.99s
+[rf  890s] prop RF_Fix_Mast_1: 1 objects from floodlight-mast.glb
+[rf  891s] patch 25 add_model 2 copies of prop dr-tox-finale/floodlight-mast, 2.52 x 2.49 x 5.00 m: RF_Fix_Mast_1, RF_Fix_Mast_2
+[rf  892s] patch 26 duplicate 6 copies of RF_central_hub_FloorFit_water-drum_0: RF_Fix_Barrel_1, RF_Fix_Barrel_2, RF_Fix_Barrel_3, RF_Fix_Barrel_4 and 2 more
+[rf  892s] patch 27 duplicate 5 copies of RF_central_hub_FloorFit_supply-crate_0: RF_Fix_Crate_1, RF_Fix_Crate_2, RF_Fix_Crate_3, RF_Fix_Crate_4 and 1 more
+[rf  892s] patch 28 duplicate 16 copies of RF_central_hub_PropFit_rail-1: RF_Fix_Rail_1, RF_Fix_Rail_2, RF_Fix_Rail_3, RF_Fix_Rail_4 and 12 more
+[rf  893s] patch 29 duplicate 18 copies of RF_central_hub_PropFit_rail-1: RF_Fix_EdgeRail_1, RF_Fix_EdgeRail_2, RF_Fix_EdgeRail_3, RF_Fix_EdgeRail_4 and 14 more
+[rf  893s] patch 30 add_model 1 copies of prop dr-tox-finale/switchboard-console, 1.97 x 1.85 x 2.80 m: RF_Fix_Board_1
+07:31:15 | INFO: Data are loaded, start creating Blender stuff
+07:31:15 | INFO: Blender create Mesh node clean-water-tank
+07:31:19 | INFO: glTF import finished in 3.84s
+[rf  897s] prop RF_Fix_Tank_1: 1 objects from clean-water-tank.glb
+[rf  897s] patch 31 add_model 1 copies of prop dr-tox-fall/clean-water-tank, 1.62 x 1.75 x 2.00 m: RF_Fix_Tank_1
+07:31:19 | INFO: Data are loaded, start creating Blender stuff
+07:31:19 | INFO: Blender create Mesh node exhaust-vent
+07:31:24 | INFO: glTF import finished in 4.53s
+[rf  903s] prop RF_Fix_Vent_1: 1 objects from exhaust-vent.glb
+[rf  904s] patch 32 add_model 4 copies of prop dr-tox-finale/exhaust-vent, 3.21 x 4.35 x 4.50 m: RF_Fix_Vent_1, RF_Fix_Vent_2, RF_Fix_Vent_3, RF_Fix_Vent_4
+[rf  905s] patch 33 add_model 1 copies of prop dr-tox-finale/axial-fan-housing, 2.50 x 2.37 x 2.00 m: RF_Fix_GalleryFan_1
+07:31:27 | INFO: Data are loaded, start creating Blender stuff
+07:31:27 | INFO: Blender create Mesh node hardlight-emitter
+07:31:30 | INFO: glTF import finished in 3.73s
+[rf  909s] prop RF_Fix_Emitter_1: 1 objects from hardlight-emitter.glb
+[rf  909s] patch 34 add_model 2 copies of prop dr-tox-finale/hardlight-emitter, 0.50 x 0.48 x 1.80 m: RF_Fix_Emitter_1, RF_Fix_Emitter_2
+[rf  909s] patch 35 light_set lt-s3_hub_gallery-emitters, lt-s3_wall_outside-wall-light
+[rf  909s] patch 36 light_set lt-s3_hub_door-lamp
+[rf  909s] patch 37 light_add RF_Fix_Light_EmitL POINT 50
+[rf  910s] patch 38 light_add RF_Fix_Light_EmitR POINT 50
+[rf  910s] patch 39 light_add RF_Fix_Light_GalleryW AREA 200
+[rf  910s] patch 40 light_add RF_Fix_Light_GalleryE AREA 200
+[rf  910s] patch 41 light_add RF_Fix_Light_MastW AREA 200
+[rf  910s] patch 42 light_add RF_Fix_Light_MastE AREA 200
+[rf  910s] patch 43 light_add RF_Fix_Light_Door AREA 130
+[rf  938s] patch 44 camera_pose RF_Cam_Wide: position 1 of 4 accepted
+[rf  971s] patch 45 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf 1020s] patch 46 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf 1066s] patch 47 camera_pose RF_Cam_Detail: position 1 of 3 accepted
+[rf 1156s] patch 48 camera_pose s3_hub_door: position 1 of 3 accepted
+[rf 1200s] patch 49 camera_pose s3_green_core: position 1 of 3 accepted
+[rf 1235s] patch 50 camera_pose s3_hub_gallery: position 1 of 3 accepted
+[rf 1267s] patch 51 camera_pose s3_wall_outside: position 1 of 3 accepted
+[rf 1305s] patch 52 camera_add RF_Cam_Fix_CoreEast: position 1 of 3 accepted
+[rf 1305s] patch 53 camera_skip RF_Cam_Story_02_insert: macro on the broken back of the door
+[rf 1305s] patch central-hub.json: 54 of 54 ops done, 0 failed
+Info: Packed 17 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf 1307s] saved refined.blend: 764 -> 1622331 triangles, 147 objects added
+[rf 1307s] REFINE OK dr-tox-finale/central-hub in 1307s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
