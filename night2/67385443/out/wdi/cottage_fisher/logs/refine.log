@@ -1,0 +1,146 @@
+00:03.041  blend            | Read blend: "/workspace/job/out/wdi/cottage_fisher/built.blend"
+[rf    1s] built scene: 31 objects, 209063 triangles, 0 cameras
+[rf    3s] step ok: shell: walls
+[rf    4s] step ok: shell: ceiling
+[rf    9s] step ok: shell: floor
+[rf   10s] step ok: grey box fc.tool_rack
+[rf   10s] step ok: grey box fc.nets
+[rf   10s] note: no model (grey boxes left as built): fc.nets (Fishing nets with cork floats and a coiled line, hung on wall pegs)
+[rf   11s] step ok: candle fc_lt_lamp
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf   12s] ph_texture castle_brick_07: ao, arm, diff, disp, nor_gl, rough
+[rf   15s] step ok: hearth dress fc.fireplace_e
+[rf   15s] step ok: fire fc_lt_hearth
+[rf   15s] step ok: bar cloth
+[rf   15s] note: table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top
+[rf   15s] step ok: ware
+[rf   15s] step ok: grit
+[rf   15s] step ok: cinders
+[rf   15s] step ok: shelf and table ware
+[rf   17s] step ok: newspaper
+[rf   17s] step ok: print 0
+[rf   17s] step ok: print 1
+[rf   17s] step ok: wall clock
+[rf   17s] step ok: print 3
+[rf   17s] step ok: print 4
+[rf   17s] step ok: bar ware
+[rf   17s] step ok: bill 0
+[rf   17s] step ok: bill 1
+08:38:05 | INFO: Data are loaded, start creating Blender stuff
+08:38:05 | INFO: Blender create Mesh node 0
+08:38:05 | INFO: glTF import finished in 0.31s
+[rf   18s] prop RF_cottage_fisher_crates_sacks: 1 objects from crates_sacks.glb
+[rf   18s] step ok: clutter crates_sacks
+[rf   19s] step ok: dado
+[rf   19s] step ok: wall posts
+08:38:07 | INFO: Data are loaded, start creating Blender stuff
+08:38:07 | INFO: Blender create Mesh node 0
+08:38:09 | INFO: glTF import finished in 2.01s
+[rf   22s] prop RF_cottage_fisher_wdi_tankard_rack: 1 objects from wdi_tankard_rack.glb
+[rf   22s] step ok: wdi_tankard_rack
+08:38:09 | INFO: Data are loaded, start creating Blender stuff
+08:38:09 | INFO: Blender create Mesh node 0
+08:38:15 | INFO: glTF import finished in 6.42s
+[rf   28s] prop RF_cottage_fisher_wdi_spittoon_scuttle: 1 objects from wdi_spittoon_scuttle.glb
+[rf   28s] step ok: coal scuttle
+[rf   28s] step ok: cobwebs
+08:38:16 | INFO: Data are loaded, start creating Blender stuff
+08:38:16 | INFO: Blender create Mesh node 0
+08:38:18 | INFO: glTF import finished in 2.25s
+[rf   31s] prop RF_cottage_fisher_wdi_fowling_piece: 1 objects from wdi_fowling_piece.glb
+[rf   31s] step ok: fowling piece
+08:38:19 | INFO: Data are loaded, start creating Blender stuff
+08:38:19 | INFO: Blender create Mesh node 0
+08:38:36 | INFO: glTF import finished in 17.15s
+[rf   49s] prop RF_cottage_fisher_wdi_cards_coins: 1 objects from wdi_cards_coins.glb
+[rf   49s] step ok: cards
+[rf   49s] step ok: crumbs
+[rf   49s] step ok: dress
+[rf   73s] interface: found 0 devices: 
+[rf  113s] storycam: plan: 3 shots (8 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_reveal, RF_Cam_StoryW_02_dutch, RF_Cam_StoryW_03_silhouette, RF_Cam_StoryW_04_insert, RF_Cam_Wide)
+[rf  113s] storycam: set 10.5 x 7.5 x 2.7 m, interior, floor -0.01; 2 doors, 1 entries, 2 lights, 21 lamps, 0 mirrors
+[rf  126s] storycam: placed 1 of 2 shots (3252 rays)
+[rf  126s] note: story: not placed: tide_book (rejected: pen 44.27 mm into cottage_fisher_fc_dining_table, gap 0.5 mm)
+[rf  126s] step ok: story
+[rf  126s] step ok: relight
+[rf  138s] checks: 9 cameras looked through, 0 re-aimed, 0 left out
+[rf  138s] checks: 0 images relinked, 0 missing, 6 objects given a fallback material, 0 black materials
+[rf  138s] patch 0 hide 1 objects with what hangs on them (1): cottage_fisher_fc_nets
+08:40:05 | INFO: Data are loaded, start creating Blender stuff
+08:40:05 | INFO: Blender create Mesh node Cube.009
+08:40:06 | INFO: glTF import finished in 0.26s
+[rf  139s] prop RF_Fix_NetShelf_1: 1 objects from wooden_bookshelf_worn_1k.gltf
+[rf  139s] patch 1 add_model 1 copies of prop wooden_bookshelf_worn, 1.37 x 0.58 x 2.06 m: RF_Fix_NetShelf_1
+08:40:06 | INFO: Data are loaded, start creating Blender stuff
+08:40:06 | INFO: Blender create Mesh node lobster-pot
+08:40:09 | INFO: glTF import finished in 2.87s
+[rf  142s] prop RF_Fix_PotTop_1: 1 objects from lobster-pot.glb
+[rf  142s] patch 2 add_model 1 copies of prop lord-of-the-sea/lobster-pot, 0.65 x 0.57 x 0.35 m: RF_Fix_PotTop_1
+[rf  142s] patch 3 add_model 1 copies of prop lord-of-the-sea/lobster-pot, 0.54 x 0.46 x 0.30 m: RF_Fix_PotShelf_1
+[rf  143s] patch 4 add_model 1 copies of prop lord-of-the-sea/lobster-pot, 0.47 x 0.40 x 0.27 m: RF_Fix_PotSmall_1
+08:40:10 | INFO: Data are loaded, start creating Blender stuff
+08:40:10 | INFO: Blender create Mesh node rope-coil
+08:40:12 | INFO: glTF import finished in 2.15s
+[rf  145s] prop RF_Fix_CoilShelf_1: 1 objects from rope-coil.glb
+[rf  146s] patch 5 add_model 4 copies of prop lord-of-the-sea/rope-coil, 0.45 x 0.43 x 0.05 m: RF_Fix_CoilShelf_1, RF_Fix_CoilShelf_2, RF_Fix_CoilShelf_3, RF_Fix_CoilShelf_4
+[rf  146s] patch 6 add_model 2 copies of prop lord-of-the-sea/lobster-pot, 0.44 x 0.39 x 0.23 m: RF_Fix_PotLow_1, RF_Fix_PotLow_2
+08:40:14 | INFO: Data are loaded, start creating Blender stuff
+08:40:14 | INFO: Blender create Mesh node rum-bottle
+08:40:15 | INFO: glTF import finished in 1.59s
+[rf  148s] prop RF_Fix_BottleLow_1: 1 objects from rum-bottle.glb
+[rf  149s] patch 7 add_model 3 copies of prop lord-of-the-sea/rum-bottle, 0.12 x 0.11 x 0.20 m: RF_Fix_BottleLow_1, RF_Fix_BottleLow_2, RF_Fix_BottleLow_3
+08:40:16 | INFO: Data are loaded, start creating Blender stuff
+08:40:16 | INFO: Blender create Mesh node ship-lantern
+08:40:18 | INFO: glTF import finished in 1.99s
+[rf  151s] prop RF_Fix_LanternShelf_1: 1 objects from ship-lantern.glb
+[rf  151s] patch 8 add_model 1 copies of prop lord-of-the-sea/ship-lantern, 0.21 x 0.21 x 0.30 m: RF_Fix_LanternShelf_1
+08:40:18 | INFO: Data are loaded, start creating Blender stuff
+08:40:18 | INFO: Blender create Mesh node tea-caddy
+08:40:20 | INFO: glTF import finished in 1.73s
+[rf  153s] prop RF_Fix_CaddyShelf_1: 1 objects from tea-caddy.glb
+[rf  154s] patch 9 add_model 2 copies of prop lord-of-the-sea/tea-caddy, 0.19 x 0.18 x 0.18 m: RF_Fix_CaddyShelf_1, RF_Fix_CaddyShelf_2
+[rf  155s] patch 10 add_model 3 copies of prop lord-of-the-sea/rum-bottle, 0.10 x 0.08 x 0.20 m: RF_Fix_BottleShelf_1, RF_Fix_BottleShelf_2, RF_Fix_BottleShelf_3
+[rf  155s] patch 11 add_model 3 copies of prop lord-of-the-sea/rum-bottle, 0.13 x 0.10 x 0.26 m: RF_Fix_BottleRack_1, RF_Fix_BottleRack_2, RF_Fix_BottleRack_3
+[rf  156s] patch 12 add_model 2 copies of prop lord-of-the-sea/tea-caddy, 0.16 x 0.15 x 0.17 m: RF_Fix_CaddyRack_1, RF_Fix_CaddyRack_2
+[rf  156s] patch 13 move RF_Cottagefisher_GunHook0 by [-0.25, 0, 0.19]
+[rf  156s] patch 14 move RF_Cottagefisher_GunHook1 by [-0.25, 0, 0.09]
+[rf  156s] patch 15 move RF_Cottagefisher_FowlingPiece by [-0.21, 0, 0]
+[rf  156s] ph_texture fine_grained_wood: ao, arm, diff, nor_gl, rough
+[rf  156s] patch 16 texture fine_grained_wood, 1.2 m, on cottage_fisher_Door_fc_door
+08:40:23 | INFO: Data are loaded, start creating Blender stuff
+08:40:23 | INFO: Blender create Mesh node rag-rug
+08:40:25 | INFO: glTF import finished in 2.39s
+[rf  158s] prop RF_Fix_HearthRug_1: 1 objects from rag-rug.glb
+[rf  159s] patch 17 add_model 1 copies of prop stuffed-ones/rag-rug, 1.40 x 1.34 x 0.14 m: RF_Fix_HearthRug_1
+[rf  159s] patch 18 scale RF_Fix_HearthRug_1 by [1, 1, 0.2]
+[rf  159s] patch 19 drop 1 of 1 objects stand: RF_Fix_HearthRug_1
+08:40:26 | INFO: Data are loaded, start creating Blender stuff
+08:40:26 | INFO: Blender create Mesh node ladder-back-chair
+08:40:28 | INFO: glTF import finished in 1.97s
+[rf  161s] prop RF_Fix_FireChair_1: 1 objects from ladder-back-chair.glb
+[rf  162s] patch 20 add_model 1 copies of prop stuffed-ones/ladder-back-chair, 0.64 x 0.65 x 0.95 m: RF_Fix_FireChair_1
+08:40:29 | INFO: Data are loaded, start creating Blender stuff
+08:40:29 | INFO: Blender create Mesh node tea-chest
+08:40:32 | INFO: glTF import finished in 3.18s
+[rf  165s] prop RF_Fix_ChestSouth_1: 1 objects from tea-chest.glb
+[rf  165s] patch 21 add_model 1 copies of prop lord-of-the-sea/tea-chest, 0.80 x 0.53 x 0.60 m: RF_Fix_ChestSouth_1
+[rf  166s] patch 22 add_model 1 copies of prop lord-of-the-sea/ship-lantern, 0.28 x 0.29 x 0.38 m: RF_Fix_LanternSouth_1
+[rf  166s] patch 23 add_model 1 copies of prop lord-of-the-sea/lobster-pot, 0.67 x 0.58 x 0.38 m: RF_Fix_PotSouth_1
+[rf  166s] patch 24 add_model 1 copies of prop lord-of-the-sea/rope-coil, 0.83 x 0.82 x 0.07 m: RF_Fix_CoilFloor_1
+[rf  167s] patch 25 add_model 1 copies of prop lord-of-the-sea/tea-chest, 0.53 x 0.80 x 0.60 m: RF_Fix_ChestEast_1
+[rf  167s] patch 26 add_model 2 copies of prop lord-of-the-sea/lobster-pot, 0.56 x 0.65 x 0.37 m: RF_Fix_PotEast_1, RF_Fix_PotEast_2
+[rf  167s] patch 27 add_model 1 copies of prop lord-of-the-sea/ship-lantern, 0.25 x 0.26 x 0.36 m: RF_Fix_LanternCrates_1
+[rf  167s] patch 28 light_add RF_Fix_Light_LanternCrates POINT 30
+[rf  168s] patch 29 light_add RF_Fix_Light_LanternSouth POINT 25
+[rf  168s] patch 30 camera_skip RF_Cam_Story_03_dutch: bare floor and one stool top; replaced by Gear and Stores
+[rf  169s] patch 31 camera_add RF_Cam_Fix_Gear: position 1 of 3 accepted
+[rf  170s] patch 32 camera_add RF_Cam_Fix_Stores: position 1 of 3 accepted
+[rf  170s] patch cottage_fisher.json: 33 of 33 ops done, 0 failed
+Info: Packed 67 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  174s] saved refined.blend: 209063 -> 3349989 triangles, 111 objects added
+[rf  174s] REFINE OK cottage_fisher in 174s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
