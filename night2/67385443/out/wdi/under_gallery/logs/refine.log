@@ -1,0 +1,69 @@
+00:01.827  blend            | Read blend: "/workspace/job/out/wdi/under_gallery/built.blend"
+[rf    0s] built scene: 60 objects, 708656 triangles, 0 cameras
+[rf    1s] shell steps: 59% of the vertices of 6 chunks lie on a 0.125 m level in z (about 4 % would by chance)
+[rf    6s] step ok: smooth shell
+[rf   13s] section gallery (limestone): 31 shell chunks, 36 solid objects, 3 spawns, 2 portals, 1 traverse zones, 0 mouths
+[rf   13s] step ok: relight
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf   13s] ph_texture seaside_rock: ao, arm, diff, disp, nor_gl, rough
+[rf   13s] ph_texture rocks_ground_02: ao, arm, diff, disp, nor_gl, rough
+[rf   22s] step ok: cave materials
+[rf   23s] formation object um_gallery_form_rock_limestone: 677 pieces
+[rf   23s] um_gallery_form_rock_limestone: 2256 vertices of flat pools turned to still water
+[rf   25s] formation object um_gallery_form_speleothem_flowstone: 1135 pieces
+[rf   37s] um_gallery_form_speleothem_flowstone: 504 vertices of flat pools turned to still water
+[rf   39s] step ok: formations
+[rf   39s] step ok: rubble
+[rf   39s] step ok: straws
+[rf   39s] step ok: drift timber
+[rf   39s] note: leftovers: a natural section away from the gates and the mine: none (the story puts nobody here)
+[rf   39s] step ok: leftovers
+[rf   40s] step ok: lamps
+[rf   40s] step ok: project lights
+[rf   49s] step ok: cameras
+[rf   61s] step ok: displacement
+[rf   61s] interface: found 0 devices: 
+[rf   70s] storycam: plan: 4 shots (8 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_high, RF_Cam_StoryW_02_leading, RF_Cam_StoryW_03_ots, RF_Cam_StoryW_04_establishing, RF_Cam_Wide)
+[rf   70s] storycam: set 83.2 x 54.5 x 19.7 m, exterior, floor -18.66; 0 doors, 3 entries, 0 lights, 5 lamps, 0 mirrors
+[rf   75s] storycam: placed 0 of 3 shots (4588 rays)
+[rf   75s] note: story: not placed: bridge_bill (lost)
+[rf   75s] step ok: story
+[rf   75s] step ok: haze
+[rf   77s] checks: 8 cameras looked through, 1 re-aimed, 0 left out
+[rf   77s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+[rf   77s] patch 0 light_set RF_Undergallery_L_Story_keyfill_StoryW_01_high, RF_Undergallery_L_Story_keyfill_StoryW_02_leading, RF_Undergallery_L_Story_keyfill_StoryW_03_ots
+[rf   77s] patch 1 light_add RF_Fix_Light_PitKey POINT 500
+[rf   77s] patch 2 light_add RF_Fix_Light_PitFill POINT 380
+[rf   77s] patch 3 light_add RF_Fix_Light_TrunkWest POINT 700
+[rf   77s] patch 4 light_add RF_Fix_Light_TrunkMid POINT 400
+[rf   77s] patch 5 light_add RF_Fix_Light_TrunkEast POINT 300
+[rf   77s] patch 6 light_add RF_Fix_Light_Mouth POINT 70
+[rf   77s] patch 7 light_add RF_Fix_Light_Star POINT 320
+12:14:19 | INFO: Data are loaded, start creating Blender stuff
+12:14:19 | INFO: Blender create Mesh node Mesh_0.001
+12:14:19 | INFO: glTF import finished in 0.03s
+[rf   77s] prop RF_Fix_PassageLantern_1: 1 objects from storm_lantern.glb
+[rf   77s] patch 8 add_model 1 copies of library wdi_ext/storm_lantern, 0.26 x 0.24 x 0.42 m: RF_Fix_PassageLantern_1
+[rf   77s] patch 9 light_add RF_Fix_Light_PassageLantern POINT 65
+[rf   77s] patch 10 light_add RF_Fix_Light_PassageNear POINT 40
+[rf   77s] patch 11 duplicate 20 copies of RF_Undergallery_Blocks_0_piece: RF_Fix_KerbCoping_1, RF_Fix_KerbCoping_2, RF_Fix_KerbCoping_3, RF_Fix_KerbCoping_4 and 16 more
+[rf   77s] patch 12 add_model 2 copies of library wdi_ext/storm_lantern, 0.27 x 0.26 x 0.42 m: RF_Fix_KerbLantern_1, RF_Fix_KerbLantern_2
+[rf   77s] patch 13 light_add RF_Fix_Light_KerbA POINT 45
+[rf   77s] patch 14 light_add RF_Fix_Light_KerbB POINT 45
+[rf   77s] ph_texture rustic_stone_wall: ao, arm, diff, disp, nor_gl, rough
+[rf   77s] patch 15 texture rustic_stone_wall, 1.5 m, on um_gallery_kerbs
+[rf   77s] ph_texture weathered_planks: ao, arm, diff, disp, nor_gl, rough
+[rf   77s] patch 16 texture weathered_planks, 1.2 m, on um_gallery_timber
+[rf   77s] patch 17 camera_pose RF_Cam_Wide: position 1 of 4 accepted
+[rf   77s] patch 18 camera_pose RF_Cam_Group: position 1 of 4 accepted
+[rf   77s] patch 19 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf   78s] patch 20 camera_pose RF_Cam_Story_04_ots: position 1 of 4 accepted
+[rf   78s] patch under_gallery.json: 21 of 21 ops done, 0 failed
+Info: Packed 19 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   78s] saved refined.blend: 708656 -> 1583297 triangles, 61 objects added
+[rf   78s] REFINE OK under_gallery in 78s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
