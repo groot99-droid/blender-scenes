@@ -1,0 +1,73 @@
+{
+ "scene": "endless-temple/deep-desert",
+ "props": [
+  {
+   "id": "cord",
+   "type": "cloth",
+   "what": "A frayed leaf-cord in the sand.",
+   "root": "RF_deep_desert_Lore_cord",
+   "at": [
+    -3.912,
+    -196.082,
+    1.2
+   ],
+   "scenes": null,
+   "tries": 19,
+   "support": "RF_deep_desert_Ground",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 24.5,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "bones",
+   "kind": [
+    "low",
+    "reveal"
+   ],
+   "esc_scene": "s3_deep_desert",
+   "focus": "['prop:bone-a', 'prop:bone-b']"
+  },
+  {
+   "id": "crest",
+   "kind": "silhouette",
+   "esc_scene": "s3_herd_sighting",
+   "focus": "['prop:bone-crest']"
+  },
+  {
+   "id": "track",
+   "kind": "leading",
+   "esc_scene": "s3_deep_desert",
+   "focus": "['piece:herd-track']"
+  },
+  {
+   "id": "hollow",
+   "kind": "high",
+   "esc_scene": "s3_deep_desert",
+   "focus": "['piece:sand-hollow']"
+  },
+  {
+   "id": "cord",
+   "kind": "insert",
+   "esc_scene": "s3_deep_desert",
+   "focus": "lore:cord"
+  }
+ ],
+ "problems": [],
+ "cameras": [
+  "RF_Cam_Story_01_entrance",
+  "RF_Cam_Story_02_low",
+  "RF_Cam_Story_03_leading",
+  "RF_Cam_Story_04_high",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_low"
+ ]
+}
