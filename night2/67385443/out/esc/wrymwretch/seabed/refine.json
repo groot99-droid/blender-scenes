@@ -1,0 +1,631 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "wrymwretch",
+ "scene": "wrymwretch/seabed",
+ "tag": "seabed",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/wrymwretch/seabed/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 15:35:06",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 955.1,
+  "measure_after": 0.4,
+  "checks": 52.2,
+  "patch": 110.9,
+  "pack": 0.0,
+  "save": 1.5,
+  "total": 1120.6
+ },
+ "tris_before": {
+  "objects": 19,
+  "tris": 2424,
+  "tris_with_instances": 2424
+ },
+ "script": "/workspace/job/refine/esc/wrymwretch/refine_wrymwretch.py",
+ "refine": {
+  "fits": {
+   "monolith": {
+    "model_dims_m": [
+     0.529,
+     0.529,
+     1.9
+    ],
+    "box_m": [
+     2.0,
+     2.0,
+     12.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 6.3173,
+    "worst_side_ratio": 1.67
+   },
+   "lantern-10": {
+    "model_dims_m": [
+     0.215,
+     0.214,
+     0.349
+    ],
+    "box_m": [
+     0.15,
+     0.15,
+     0.35
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0019,
+    "worst_side_ratio": 1.44
+   },
+   "lantern-35": {
+    "model_dims_m": [
+     0.215,
+     0.214,
+     0.349
+    ],
+    "box_m": [
+     0.15,
+     0.15,
+     0.35
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0019,
+    "worst_side_ratio": 1.44
+   },
+   "lantern-60": {
+    "model_dims_m": [
+     0.215,
+     0.214,
+     0.349
+    ],
+    "box_m": [
+     0.15,
+     0.15,
+     0.35
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0019,
+    "worst_side_ratio": 1.44
+   }
+  },
+  "changed": [
+   "seabed-floor -> part of the ground sheet (sand)",
+   "dune-east -> part of the ground sheet (sand)",
+   "sea-surface -> water surface over a lowered bed",
+   "slope-south -> bevelled solid, rock",
+   "dune-west -> bevelled solid, rock",
+   "rubble-mound -> bevelled solid, rock",
+   "cliff-west -> bevelled solid, rock",
+   "ledge-60 -> bevelled solid, rock",
+   "ledge-35 -> bevelled solid, rock",
+   "ledge-10 -> bevelled solid, rock",
+   "coral-1 -> bevelled solid, bone",
+   "coral-2 -> bevelled solid, bone",
+   "coral-3 -> bevelled solid, bone",
+   "coral-4 -> bevelled solid, bone",
+   "coral-5 -> bevelled solid, bone",
+   "12 shell solids roughened as bone/crystal/glow/rock/void (217676 points)",
+   "prop monolith -> model monolith",
+   "prop lantern-10 -> model lantern-crystal",
+   "prop lantern-35 -> model lantern-crystal",
+   "prop lantern-60 -> model lantern-crystal",
+   "film dressing: boneshards on 2 floor patch(es)",
+   "film dressing: ash on 2 floor patch(es)",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: 1 of 1 things the story leaves behind built and seated",
+   "story: black flecks lifted in 2 baked textures: Material_0.001 (normal map 2.2% steep: strength 1.0 -> 0.3), Material_0.001 (unwelded bake: inside shown in its own colour)",
+   "story cameras: 4 placed from 5 beats",
+   "contact fix: RF_seabed_PropFit_lantern-10 lifted 5 mm out of RF_seabed_Solid_ledge-10"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     12.0,
+     -10.0,
+     5.0
+    ],
+    "look_at": [
+     0.0,
+     8.0,
+     4.0
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s_seabed",
+    "why": "the monolith on its mound, from the slope"
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     3.0,
+     -7.4,
+     2.1
+    ],
+    "look_at": [
+     0.0,
+     8.0,
+     5.0
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s_seabed",
+    "why": "the monolith from the sea floor, at a diver's eye"
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     8.0,
+     4.0,
+     4.2
+    ],
+    "look_at": [
+     0.0,
+     8.0,
+     7.0
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "s_seabed",
+    "why": "close on the monolith, raking"
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     -8.5,
+     0.0,
+     2.6
+    ],
+    "look_at": [
+     2.0,
+     9.0,
+     3.8
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s_seabed",
+    "why": "the mound and the dead coral round it"
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_high"
+  ],
+  "lights": [
+   {
+    "scene": "s_seabed",
+    "key": "rim",
+    "type": "SPOT",
+    "energy": 1500,
+    "world_strength": 0.12,
+    "lights": 4,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "rock masses (cliffs and crags, not ground): slope-south, dune-west, rubble-mound, cliff-west",
+   "bone, rock, crystal and void pieces roughened; glows keep the build file's emission",
+   "prop 'monolith' moved +0.117 m to stand on what is under it",
+   "prop 'lantern-10' moved +0.110 m to stand on what is under it",
+   "prop 'lantern-35' moved +0.096 m to stand on what is under it",
+   "exposure: every scene +0.0 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 2 (entrance, arrival) not placed: mostly sky x3",
+   "storycam: shot 3 (low, monolith) not placed: in the floor x138, outside the set x28, not low x21",
+   "storycam: shot 4 (reveal, monolith) not placed: in the floor x97, outside the set x11, mostly sky x7",
+   "contact audit: RF_seabed_PropFit_lantern-10 sunk 0.0 mm, gap 5.0 mm"
+  ]
+ },
+ "added_objects": 52,
+ "cameras": {
+  "kept": [
+   "s_seabed"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 28,
+  "tris": 901205,
+  "tris_with_instances": 2709925
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 9,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.188,
+     "objects": 4,
+     "top_object": "RF_seabed_Solid_cliff-west",
+     "top_share": 0.424,
+     "plane_share": 0.354,
+     "thing_share": 0.424,
+     "one_plane": false,
+     "median_m": 22.47
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.604,
+     "objects": 5,
+     "top_object": "RF_seabed_Solid_cliff-west",
+     "top_share": 0.181,
+     "plane_share": 0.132,
+     "thing_share": 0.181,
+     "one_plane": false,
+     "median_m": 17.93
+    },
+    "RF_Cam_Group": {
+     "miss": 0.667,
+     "objects": 4,
+     "top_object": "RF_seabed_Solid_rubble-mound",
+     "top_share": 0.194,
+     "plane_share": 0.132,
+     "thing_share": 0.194,
+     "one_plane": false,
+     "median_m": 10.81
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.569,
+     "objects": 5,
+     "top_object": "RF_seabed_Solid_cliff-west",
+     "top_share": 0.285,
+     "plane_share": 0.271,
+     "thing_share": 0.285,
+     "one_plane": false,
+     "median_m": 29.08
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.521,
+     "objects": 7,
+     "top_object": "RF_seabed_Solid_cliff-west",
+     "top_share": 0.319,
+     "plane_share": 0.319,
+     "thing_share": 0.319,
+     "one_plane": false,
+     "median_m": 37.95
+    },
+    "RF_Cam_Story_02_insert": {
+     "miss": 0.243,
+     "objects": 3,
+     "top_object": "RF_seabed_Prop_monolith_Mesh_0",
+     "top_share": 0.569,
+     "plane_share": 0.514,
+     "thing_share": 0.569,
+     "one_plane": false,
+     "median_m": 2.98
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_seabed_Solid_ledge-10",
+     "top_share": 0.576,
+     "plane_share": 0.5,
+     "thing_share": 0.576,
+     "one_plane": false,
+     "median_m": 1.73
+    },
+    "RF_Cam_Story_04_high": {
+     "miss": 0.431,
+     "objects": 6,
+     "top_object": "RF_seabed_Solid_slope-south",
+     "top_share": 0.375,
+     "plane_share": 0.354,
+     "thing_share": 0.375,
+     "one_plane": false,
+     "median_m": 14.35
+    },
+    "s_seabed": {
+     "miss": 0.688,
+     "objects": 2,
+     "top_object": "RF_seabed_Solid_cliff-west",
+     "top_share": 0.201,
+     "plane_share": 0.16,
+     "thing_share": 0.201,
+     "one_plane": false,
+     "median_m": 32.92
+    }
+   }
+  },
+  "materials": {
+   "objects": 36,
+   "materials": 13,
+   "fallback_given": {
+    "count": 8,
+    "list": [
+     {
+      "object": "RF_seabed_Ash_land_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_seabed_Ash_land_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_seabed_Ash_land_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_seabed_Ash_land_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_seabed_BoneShards_land_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_seabed_BoneShards_land_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_seabed_BoneShards_land_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_seabed_BoneShards_land_1_1",
+      "kind": "ground"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 52.2
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/wrymwretch/seabed.json",
+  "ops": 46,
+  "done": 46,
+  "failed": [],
+  "notes": [
+   "op 19: no surface to give a material (empties?), left alone: RF_Fix_ButtressLow_1, RF_Fix_ButtressUp_1, RF_Fix_ButtressUp_2, RF_Fix_ButtressUp_3 and 47 more",
+   "op 24: no surface to give a material (empties?), left alone: RF_Fix_CoralLow_1, RF_Fix_CoralLow_10, RF_Fix_CoralLow_2, RF_Fix_CoralLow_3 and 21 more",
+   "op 44: RF_Cam_Fix_WyrmBones films story frame 1, like RF_Cam_Detail, the nearest camera",
+   "op 45: RF_Cam_Fix_DeadCoral films story frame 1, like RF_Cam_Entrance, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_DeadCoral",
+   "RF_Cam_Fix_WyrmBones",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Wide"
+  ],
+  "seconds": 110.9
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 134017438,
+ "polyhaven": [
+  {
+   "id": "coral_ground_02",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/coral_ground_02",
+   "in_catalogue": false,
+   "files": [
+    "coral_ground_02_ao_2k.jpg",
+    "coral_ground_02_arm_2k.jpg",
+    "coral_ground_02_diff_2k.jpg",
+    "coral_ground_02_disp_2k.jpg",
+    "coral_ground_02_nor_gl_2k.jpg",
+    "coral_ground_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rock_face_03",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_face_03",
+   "in_catalogue": false,
+   "files": [
+    "rock_face_03_ao_2k.jpg",
+    "rock_face_03_arm_2k.jpg",
+    "rock_face_03_diff_2k.jpg",
+    "rock_face_03_disp_2k.jpg",
+    "rock_face_03_nor_gl_2k.jpg",
+    "rock_face_03_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "boulder_set",
+   "section": "wdi_meshy",
+   "file": "boulder_set.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 51
+  },
+  {
+   "id": "dead_tree",
+   "section": "scp_sets",
+   "file": "dead_tree.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 16
+  },
+  {
+   "id": "esc_monolith",
+   "section": "scp_sets",
+   "file": "esc_monolith.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "esc_wrymwretch_lantern_crystal",
+   "section": "trellis",
+   "file": "esc_wrymwretch_lantern_crystal.glb",
+   "source": "ComfyUI TRELLIS.2",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "esc_wyrm_skull",
+   "section": "scp_sets",
+   "file": "esc_wyrm_skull.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lira-calyx/crystal-cluster",
+   "section": "esc_comfy",
+   "file": "crystal-cluster.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 9
+  },
+  {
+   "id": "wrymwretch/wyrm-rib",
+   "section": "esc_comfy",
+   "file": "wyrm-rib.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 8
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 29 objects, 2424 triangles, 1 cameras",
+  "0s esc wrymwretch/seabed: exterior, 15 pieces, 4 props, 1 scenes, tier 3",
+  "2s ground: 287 x 274 lines, 77520 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m",
+  "62s prop RF_seabed_Prop_monolith: 1 objects from esc_monolith.glb",
+  "63s prop RF_seabed_Prop_lantern-10: 1 objects from esc_wrymwretch_lantern_crystal.glb",
+  "63s prop RF_seabed_Prop_lantern-10: TRELLIS model esc_wrymwretch_lantern_crystal",
+  "63s prop RF_seabed_Prop_lantern-35: TRELLIS model esc_wrymwretch_lantern_crystal",
+  "63s prop RF_seabed_Prop_lantern-60: TRELLIS model esc_wrymwretch_lantern_crystal",
+  "63s props: 4 swapped, 0 without a usable model",
+  "150s interface: found 0 devices: ",
+  "150s storycam: plan: 14 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "153s storycam: set 40.6 x 40.6 x 80.6 m, exterior, floor 4.62; 0 doors, 1 entries, 4 lights, 3 lamps, 0 mirrors",
+  "941s storycam: placed 4 of 14 shots (17743 rays)",
+  "1008s checks: 9 cameras looked through, 0 re-aimed, 0 left out",
+  "1008s checks: 0 images relinked, 0 missing, 8 objects given a fallback material, 0 black materials",
+  "1008s patch 0 move RF_seabed_Ground, RF_seabed_Ash_land_0_0, RF_seabed_Ash_land_0_1, RF_seabed_Ash_land_1_0 and 5 more by [0, 0, -79.72]",
+  "1008s patch 1 move RF_seabed_Ground_Apron by [0, 0, -79.64]",
+  "1008s patch 2 hide 1 objects with what hangs on them (1): RF_seabed_Water_sea-surface",
+  "1008s patch 3 hide 1 objects with what hangs on them (1): RF_seabed_Solid_slope-south",
+  "1008s patch 4 hide 5 objects with what hangs on them (5): RF_seabed_Solid_coral-1, RF_seabed_Solid_coral-2, RF_seabed_Solid_coral-3, RF_seabed_Solid_coral-4 and 1 more",
+  "1008s ph_texture coral_ground_02: ao, arm, diff, disp, nor_gl, rough",
+  "1008s patch 5 texture coral_ground_02, 4 m, on RF_seabed_Ground, RF_seabed_Ground_Apron, RF_seabed_Solid_dune-west",
+  "1008s patch 6 scale RF_seabed_Solid_rubble-mound by [1.4, 1.4, 1.0]",
+  "1008s patch 7 move RF_seabed_PropFit_monolith by [-0.785, -0.774, -1.12]",
+  "1008s patch 8 move RF_seabed_Story_glyph-rows by [0, -0.774, -1.12]",
+  "1009s prop RF_Fix_MoundBig_1: 1 objects from boulder_set.glb",
+  "1009s patch 9 add_model 5 copies of prop boulder_set, 2.89 x 2.78 x 1.11 m: RF_Fix_MoundBig_1, RF_Fix_MoundBig_2, RF_Fix_MoundBig_3, RF_Fix_MoundBig_4 and 1 more",
+  "1009s patch 10 add_model 11 copies of prop boulder_set, 2.04 x 2.02 x 0.72 m: RF_Fix_MoundMid_1, RF_Fix_MoundMid_2, RF_Fix_MoundMid_3, RF_Fix_MoundMid_4 and 7 more",
+  "1009s patch 11 add_model 7 copies of prop boulder_set, 8.78 x 8.45 x 3.38 m: RF_Fix_CliffFoot_1, RF_Fix_CliffFoot_2, RF_Fix_CliffFoot_3, RF_Fix_CliffFoot_4 and 3 more",
+  "1009s patch 12 add_model 6 copies of prop boulder_set, 3.45 x 3.37 x 1.25 m: RF_Fix_LedgeRock_1, RF_Fix_LedgeRock_2, RF_Fix_LedgeRock_3, RF_Fix_LedgeRock_4 and 2 more",
+  "1009s patch 13 duplicate 2 copies of RF_seabed_Solid_cliff-west: RF_Fix_CliffOn_1, RF_Fix_CliffOn_2",
+  "1009s patch 14 add_model 10 copies of prop boulder_set, 28.60 x 27.53 x 11.00 m: RF_Fix_CragFar_1, RF_Fix_CragFar_2, RF_Fix_CragFar_3, RF_Fix_CragFar_4 and 6 more",
+  "1009s patch 15 add_model 6 copies of prop boulder_set, 3.80 x 3.77 x 1.35 m: RF_Fix_FloorRock_1, RF_Fix_FloorRock_2, RF_Fix_FloorRock_3, RF_Fix_FloorRock_4 and 2 more",
+  "1009s patch 16 add_model 2 copies of prop boulder_set, 30.00 x 27.62 x 14.47 m: RF_Fix_Buttress_1, RF_Fix_Buttress_2",
+  "1009s patch 17 add_model 3 copies of prop boulder_set, 47.88 x 52.00 x 25.09 m: RF_Fix_ButtressUp_1, RF_Fix_ButtressUp_2, RF_Fix_ButtressUp_3",
+  "1009s patch 18 add_model 1 copies of prop boulder_set, 32.60 x 32.60 x 11.58 m: RF_Fix_ButtressLow_1",
+  "1009s ph_texture rock_face_03: ao, arm, diff, disp, nor_gl, rough",
+  "1010s patch 19 texture rock_face_03, 3.5 m, on RF_Fix_ButtressLow_1_Mesh_0, RF_Fix_ButtressUp_1_Mesh_0, RF_Fix_ButtressUp_2_Mesh_0, RF_Fix_ButtressUp_3_Mesh_0 and 51 more",
+  "1010s ph_texture rock_face_03: ao, arm, diff, disp, nor_gl, rough",
+  "1010s patch 20 texture rock_face_03, 7 m, on RF_seabed_Solid_cliff-west, RF_Fix_CliffOn_1, RF_Fix_CliffOn_2",
+  "1010s prop RF_Fix_CoralTall_1: 1 objects from dead_tree.glb",
+  "1010s patch 21 add_model 6 copies of prop dead_tree, 3.65 x 3.09 x 3.10 m: RF_Fix_CoralTall_1, RF_Fix_CoralTall_2, RF_Fix_CoralTall_3, RF_Fix_CoralTall_4 and 2 more",
+  "1011s patch 22 add_model 10 copies of prop dead_tree, 1.88 x 1.94 x 1.60 m: RF_Fix_CoralLow_1, RF_Fix_CoralLow_2, RF_Fix_CoralLow_3, RF_Fix_CoralLow_4 and 6 more",
+  "1012s prop RF_Fix_CoralTuft_1: 1 objects from crystal-cluster.glb",
+  "1012s patch 23 add_model 9 copies of prop lira-calyx/crystal-cluster, 0.76 x 0.62 x 0.75 m: RF_Fix_CoralTuft_1, RF_Fix_CoralTuft_2, RF_Fix_CoralTuft_3, RF_Fix_CoralTuft_4 and 5 more",
+  "1012s patch 24 material_new RF_Fix_DeadCoral on RF_seabed_Solid_coral-1, RF_seabed_Solid_coral-2, RF_seabed_Solid_coral-3, RF_seabed_Solid_coral-4 and 26 more",
+  "1021s prop RF_Fix_WyrmSkull_1: 1 objects from esc_wyrm_skull.glb",
+  "1021s patch 25 add_model 1 copies of prop esc_wyrm_skull, 4.66 x 3.34 x 3.19 m: RF_Fix_WyrmSkull_1",
+  "1022s prop RF_Fix_WyrmRib_1: 1 objects from wyrm-rib.glb",
+  "1023s patch 26 add_model 8 copies of prop wrymwretch/wyrm-rib, 2.60 x 4.11 x 5.20 m: RF_Fix_WyrmRib_1, RF_Fix_WyrmRib_2, RF_Fix_WyrmRib_3, RF_Fix_WyrmRib_4 and 4 more",
+  "1025s patch 27 duplicate 4 copies of RF_seabed_PropFit_lantern-10: RF_Fix_DiverLantern_1, RF_Fix_DiverLantern_2, RF_Fix_DiverLantern_3, RF_Fix_DiverLantern_4",
+  "1025s patch 28 light_add RF_Fix_Light_LanternA POINT 22",
+  "1026s patch 29 light_add RF_Fix_Light_LanternB POINT 22",
+  "1026s patch 30 light_add RF_Fix_Light_LanternC POINT 22",
+  "1026s patch 31 light_add RF_Fix_Light_LanternD POINT 22",
+  "1026s patch 32 duplicate 1 copies of RF_seabed_PropFit_lantern-10: RF_Fix_RibLantern_1",
+  "1026s patch 33 light_add RF_Fix_Light_LanternE POINT 60",
+  "1026s patch 34 light_add RF_Fix_Light_SurfaceGlow AREA 600",
+  "1026s patch 35 light_add RF_Fix_Light_BackFill AREA 700",
+  "1048s patch 36 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "1071s patch 37 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "1082s patch 38 camera_pose RF_Cam_Group: position 1 of 3 accepted",
+  "1085s patch 39 camera_pose RF_Cam_Detail: position 1 of 3 accepted",
+  "1090s patch 40 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted",
+  "1096s patch 41 camera_pose RF_Cam_Story_02_insert: position 1 of 3 accepted",
+  "1103s patch 42 camera_pose RF_Cam_Story_04_high: position 1 of 3 accepted",
+  "1103s patch 43 camera_skip s_seabed: hangs at 75 m beside the cliff top and shows only empty water",
+  "1109s patch 44 camera_add RF_Cam_Fix_WyrmBones: position 1 of 3 accepted",
+  "1119s patch 45 camera_add RF_Cam_Fix_DeadCoral: position 1 of 3 accepted",
+  "1119s patch seabed.json: 46 of 46 ops done, 0 failed",
+  "1121s saved refined.blend: 2424 -> 901205 triangles, 52 objects added"
+ ]
+}
