@@ -1,0 +1,125 @@
+00:02.002  blend            | Read blend: "/workspace/job/out/wdi/under_spar/built.blend"
+[rf    0s] built scene: 27 objects, 178676 triangles, 0 cameras
+[rf    0s] shell steps: 66% of the vertices of 6 chunks lie on a 0.125 m level in z (about 4 % would by chance)
+[rf    5s] step ok: smooth shell
+[rf    7s] section spar (skarn): 11 shell chunks, 14 solid objects, 3 spawns, 2 portals, 3 traverse zones, 0 mouths
+[rf    7s] step ok: relight
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf    7s] ph_texture rock_face_03: ao, arm, diff, disp, nor_gl, rough
+[rf    7s] ph_texture rocks_ground_03: ao, arm, diff, disp, nor_gl, rough
+[rf   16s] step ok: cave materials
+[rf   16s] formation object um_spar_form_crystal_gypsum: 113 pieces
+[rf   16s] um_spar_form_crystal_gypsum: 14 vertices of flat pools turned to still water
+[rf   16s] formation object um_spar_form_rock_skarn: 16 pieces
+[rf   16s] formation object um_spar_form_speleothem_flowstone: 19 pieces
+[rf   16s] um_spar_form_speleothem_flowstone: 47 vertices of flat pools turned to still water
+[rf   16s] step ok: formations
+[rf   17s] step ok: rubble
+[rf   17s] note: straws: no calcite roof between 2.7 and 11 m over a walking floor
+[rf   17s] step ok: straws
+[rf   17s] step ok: drift timber
+17:05:55 | INFO: Data are loaded, start creating Blender stuff
+17:05:55 | INFO: Blender create Mesh node 0
+17:05:56 | INFO: glTF import finished in 1.12s
+[rf   23s] prop RF_under_spar_ore_cart: 1 objects from ore_cart.glb
+[rf   23s] leftover ore_cart: raw (1.7, 2.09, 1.2) m, flat pieces removed [], scale 0.717
+[rf   23s] step ok: leftovers
+[rf   24s] step ok: lamps
+[rf   24s] step ok: project lights
+[rf   24s] note: camera Entrance: no view open for 7 m; the most open is 4.0 m
+[rf   24s] note: camera Wide: no view open for 10 m; the most open is 5.7 m
+[rf   25s] note: camera Group: no view open for 5 m; the most open is 3.0 m
+[rf   25s] step ok: cameras
+[rf   31s] step ok: displacement
+[rf   31s] interface: found 0 devices: 
+[rf   41s] storycam: plan: 4 shots (6 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_leading, RF_Cam_StoryW_02_establishing, RF_Cam_Wide)
+[rf   41s] storycam: set 106.9 x 44.0 x 33.2 m, exterior, floor -32.65; 0 doors, 3 entries, 0 lights, 3 lamps, 0 mirrors
+[rf   47s] storycam: placed 0 of 3 shots (3693 rays)
+[rf   47s] note: story: not placed: arrow (lost)
+[rf   47s] step ok: story
+[rf   47s] step ok: haze
+[rf   49s] checks: 6 cameras looked through, 0 re-aimed, 0 left out
+[rf   49s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+[rf   49s] patch 0 hide 3 objects with what hangs on them (4): RF_Underspar_Speleothems, RF_Underspar_Drops, RF_Underspar_Kept_1
+[rf   49s] ph_texture rock_face_03: ao, arm, diff, disp, nor_gl, rough
+[rf   49s] patch 1 texture rock_face_03, 2.2 m, on um_spar_chunk_16_3_1, um_spar_chunk_16_4_1, um_spar_chunk_16_5_1, um_spar_chunk_16_6_1 and 7 more
+[rf   55s] ph_texture rock_face_03: ao, arm, diff, disp, nor_gl, rough
+[rf   55s] patch 2 texture rock_face_03, 1.6 m, on um_spar_form_rock_skarn
+[rf   55s] ph_texture rock_face_03: ao, arm, diff, disp, nor_gl, rough
+[rf   55s] patch 3 texture rock_face_03, 0.8 m, on RF_Underspar_Blocks_1_piece, RF_Underspar_Rubble_0_piece, RF_Underspar_Rubble_1_piece, RF_Underspar_Rubble_2_piece and 1 more
+[rf   55s] patch 4 material_new RF_Fix_Quartz on RF_Underspar_Kept_0
+[rf   55s] patch 5 light_set RF_Underspar_L_Story_keyfill_StoryW_01_leading
+[rf   55s] patch 6 light_set RF_Underspar_L_Lamp_Lamp_0
+[rf   55s] patch 7 duplicate 3 copies of RF_Underspar_Lamp_0_Crook: RF_Fix_SideCrook_1, RF_Fix_SideCrook_2, RF_Fix_SideCrook_3
+[rf   55s] patch 8 duplicate 3 copies of RF_Underspar_Lamp_0: RF_Fix_SideLamp_1, RF_Fix_SideLamp_2, RF_Fix_SideLamp_3
+[rf   55s] patch 9 light_add RF_Fix_Light_LampNorth POINT 150
+[rf   55s] patch 10 light_add RF_Fix_Light_LampWest POINT 150
+[rf   55s] patch 11 light_add RF_Fix_Light_LampEast POINT 110
+[rf   55s] patch 12 add_model 1 copies of prop ore_cart, 1.32 x 1.08 x 0.76 m: RF_Fix_Tub_1
+17:06:28 | INFO: Data are loaded, start creating Blender stuff
+17:06:28 | INFO: Blender create Mesh node DiameterSmall.012
+17:06:28 | INFO: Blender create Mesh node Cylinder.014
+17:06:28 | INFO: Blender create Mesh node Plane.006
+17:06:28 | INFO: Blender create Mesh node DiameterSmall.004
+17:06:28 | INFO: glTF import finished in 0.19s
+[rf   55s] prop RF_Fix_Kegs_1: 4 objects from wine_barrel_01_1k.gltf
+[rf   55s] patch 13 add_model 1 copies of prop wine_barrel_01, 0.64 x 0.64 x 0.60 m: RF_Fix_Kegs_1
+17:06:28 | INFO: Data are loaded, start creating Blender stuff
+17:06:28 | INFO: Blender create Mesh node Cylinder
+17:06:28 | INFO: Blender create Mesh node Plane
+17:06:28 | INFO: glTF import finished in 0.08s
+[rf   55s] prop RF_Fix_Bucket_1: 2 objects from wooden_bucket_01_1k.gltf
+[rf   55s] patch 14 add_model 2 copies of prop wooden_bucket_01, 0.34 x 0.34 x 0.42 m: RF_Fix_Bucket_1, RF_Fix_Bucket_2
+17:06:28 | INFO: Data are loaded, start creating Blender stuff
+17:06:28 | INFO: Blender create Mesh node Cube.006
+17:06:28 | INFO: Blender create Mesh node Cube.008
+17:06:28 | INFO: glTF import finished in 0.08s
+[rf   55s] prop RF_Fix_TrenchCrate_1: 2 objects from wooden_crate_02_1k.gltf
+[rf   55s] patch 15 add_model 1 copies of prop wooden_crate_02, 0.52 x 1.03 x 0.40 m: RF_Fix_TrenchCrate_1
+17:06:28 | INFO: Data are loaded, start creating Blender stuff
+17:06:28 | INFO: Blender create Mesh node realCap_Model_3
+17:06:28 | INFO: glTF import finished in 0.17s
+[rf   56s] prop RF_Fix_BlockA_1: 1 objects from rock_07_1k.gltf
+[rf   56s] patch 16 add_model 2 copies of prop rock_07, 0.97 x 0.62 x 0.40 m: RF_Fix_BlockA_1, RF_Fix_BlockA_2
+[rf   56s] patch 17 add_model 5 copies of prop rock_07, 0.79 x 0.67 x 0.31 m: RF_Fix_BlockB_1, RF_Fix_BlockB_2, RF_Fix_BlockB_3, RF_Fix_BlockB_4 and 1 more
+[rf   56s] patch 18 add_model 8 copies of prop rock_07, 0.46 x 0.62 x 0.25 m: RF_Fix_BlockC_1, RF_Fix_BlockC_2, RF_Fix_BlockC_3, RF_Fix_BlockC_4 and 4 more
+[rf   56s] patch 19 add_model 1 copies of prop wooden_crate_02, 1.17 x 0.53 x 0.47 m: RF_Fix_VughCrate_1
+17:06:29 | INFO: Data are loaded, start creating Blender stuff
+17:06:29 | INFO: Blender create Mesh node Cube.005
+17:06:29 | INFO: Blender create Mesh node Cube.020
+17:06:29 | INFO: Blender create Mesh node Cube.001
+17:06:29 | INFO: glTF import finished in 0.11s
+[rf   56s] prop RF_Fix_VughBox_1: 3 objects from wooden_crate_01_1k.gltf
+[rf   56s] patch 20 add_model 1 copies of prop wooden_crate_01, 0.83 x 0.45 x 0.34 m: RF_Fix_VughBox_1
+17:06:29 | INFO: Data are loaded, start creating Blender stuff
+17:06:29 | INFO: Blender create Mesh node Mesh_0.001
+17:06:29 | INFO: glTF import finished in 0.07s
+[rf   56s] prop RF_Fix_VughLantern_1: 1 objects from storm_lantern.glb
+[rf   57s] patch 21 add_model 1 copies of library wdi_ext/storm_lantern, 0.18 x 0.16 x 0.36 m: RF_Fix_VughLantern_1
+[rf   57s] patch 22 add_model 1 copies of prop wine_barrel_01, 0.96 x 0.96 x 0.80 m: RF_Fix_VughBarrel_1
+17:06:29 | INFO: Data are loaded, start creating Blender stuff
+17:06:29 | INFO: Blender create Mesh node 0
+17:06:30 | INFO: glTF import finished in 0.24s
+[rf   57s] prop RF_Fix_VughChest_1: 1 objects from kit_chest.glb
+[rf   57s] patch 23 add_model 1 copies of prop kit_chest, 0.49 x 0.80 x 0.53 m: RF_Fix_VughChest_1
+[rf   57s] patch 24 light_add RF_Fix_Light_VughLantern POINT 40
+[rf   57s] patch 25 light_add RF_Fix_Light_VughFill POINT 45
+[rf   57s] patch 26 add_model 2 copies of prop wine_barrel_01, 0.52 x 0.51 x 0.60 m: RF_Fix_ElbowKegs_1, RF_Fix_ElbowKegs_2
+[rf   57s] patch 27 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf   58s] patch 28 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf   58s] patch 29 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf   58s] patch 30 camera_pose RF_Cam_Detail: position 1 of 3 accepted
+[rf   58s] patch 31 camera_pose RF_Cam_Story_02_leading: position 1 of 3 accepted
+[rf   58s] patch 32 camera_add RF_Cam_Fix_WestJoint: position 1 of 3 accepted
+[rf   59s] patch 33 camera_add RF_Cam_Fix_NorthJoint: position 1 of 3 accepted
+[rf   59s] patch 34 camera_add RF_Cam_Fix_Vugh: position 1 of 3 accepted
+[rf   59s] patch 35 camera_add RF_Cam_Fix_VughWest: position 1 of 3 accepted
+[rf   59s] patch under_spar.json: 36 of 36 ops done, 0 failed
+Info: Packed 11 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   59s] saved refined.blend: 178676 -> 214244 triangles, 35 objects added
+[rf   59s] REFINE OK under_spar in 59s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
