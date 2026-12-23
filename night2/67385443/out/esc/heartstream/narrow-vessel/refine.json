@@ -1,0 +1,621 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "heartstream",
+ "scene": "heartstream/narrow-vessel",
+ "tag": "narrow_vessel",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/heartstream/narrow-vessel/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 12:28:53",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 253.0,
+  "measure_after": 0.1,
+  "checks": 5.5,
+  "patch": 0.0,
+  "pack": 0.0,
+  "save": 0.6,
+  "total": 259.5
+ },
+ "tris_before": {
+  "objects": 17,
+  "tris": 204,
+  "tris_with_instances": 204
+ },
+ "script": "/workspace/job/refine/esc/heartstream/refine_heartstream.py",
+ "refine": {
+  "fits": {
+   "gift-scraper": {
+    "model_dims_m": [
+     0.913,
+     0.61,
+     0.16
+    ],
+    "box_m": [
+     0.1,
+     0.02,
+     0.16
+    ],
+    "fit_rotation_deg": [
+     0,
+     90,
+     90
+    ],
+    "scale": 0.1752,
+    "worst_side_ratio": 1.18
+   },
+   "gift-hook": {
+    "model_dims_m": [
+     0.221,
+     0.058,
+     0.22
+    ],
+    "box_m": [
+     0.06,
+     0.03,
+     0.22
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.5215,
+    "worst_side_ratio": 1.92
+   },
+   "gift-comb": {
+    "model_dims_m": [
+     0.12,
+     0.011,
+     0.062
+    ],
+    "box_m": [
+     0.12,
+     0.01,
+     0.08
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.1317,
+    "worst_side_ratio": 1.13
+   },
+   "gift-awl": {
+    "model_dims_m": [
+     0.187,
+     0.677,
+     0.18
+    ],
+    "box_m": [
+     0.03,
+     0.03,
+     0.18
+    ],
+    "fit_rotation_deg": [
+     90,
+     0,
+     0
+    ],
+    "scale": 0.2658,
+    "worst_side_ratio": 1.66
+   },
+   "gift-flute": {
+    "model_dims_m": [
+     1.245,
+     0.21,
+     0.25
+    ],
+    "box_m": [
+     0.03,
+     0.03,
+     0.25
+    ],
+    "fit_rotation_deg": [
+     0,
+     90,
+     0
+    ],
+    "scale": 0.2008,
+    "worst_side_ratio": 1.29
+   }
+  },
+  "changed": [
+   "wall-west -> bevelled solid, membrane",
+   "wall-east -> bevelled solid, membrane",
+   "behind -> bevelled solid, membrane",
+   "ledge -> floor as a dressed solid, flesh",
+   "stream-bed -> floor as a dressed solid, flesh",
+   "ceiling -> ceiling body, membrane",
+   "stream -> bevelled solid, liquid",
+   "vault-west -> bevelled solid, membrane",
+   "vault-east -> bevelled solid, membrane",
+   "vein-1 -> bevelled solid, glow",
+   "vein-2 -> bevelled solid, glow",
+   "glow-ahead -> bevelled solid, glow",
+   "12 shell solids roughened as bone/flesh/glow/liquid/membrane (347850 points)",
+   "prop gift-scraper -> model gift-scraper",
+   "prop gift-hook -> model gift-hook",
+   "prop gift-comb -> model gift-comb",
+   "prop gift-awl -> model gift-awl",
+   "prop gift-flute -> model gift-flute",
+   "prop gift-hook: laid on the floor (it was drawn in a hand, and nobody holds it here)",
+   "prop gift-awl: laid on the floor (it was drawn in a hand, and nobody holds it here)",
+   "prop gift-comb: laid on the floor (it was drawn in a hand, and nobody holds it here)",
+   "prop gift-scraper: laid on the floor (it was drawn in a hand, and nobody holds it here)",
+   "prop gift-flute: laid on the floor (it was drawn in a hand, and nobody holds it here)",
+   "film dressing: flakes on 8 floor patch(es), lying on the folded surface",
+   "film dressing: bonechips on 8 floor patch(es), lying on the folded surface",
+   "story: 1 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 2 story cameras"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     0.0,
+     -18.9,
+     1.5
+    ],
+    "look_at": [
+     -0.217,
+     -7.753,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "s3_vessel_open",
+    "why": "the whole room from its far corner",
+    "openness": 3.14
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -0.307,
+     -16.705,
+     1.424
+    ],
+    "look_at": [
+     -0.92,
+     -15.5,
+     0.451
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_vessel_open",
+    "why": "close on 'gift-awl' (2 interactions)",
+    "openness": 2.27
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.434,
+     -16.0,
+     1.691
+    ],
+    "look_at": [
+     -0.934,
+     -15.506,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_vessel_open",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": -0.42
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     0.177,
+     -13.756,
+     1.827
+    ],
+    "look_at": [
+     -0.934,
+     -15.506,
+     0.917
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "s3_vessel_open",
+    "why": "the largest group of props (5: gift-hook, gift-awl, gift-comb, gift-scraper, gift-flute)",
+    "openness": 3.46
+   },
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_02_high"
+  ],
+  "lights": [
+   {
+    "scene": "s3_vessel",
+    "key": "glow-ahead",
+    "type": "AREA",
+    "energy": 800,
+    "world_strength": 0.4,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": [
+     "stream"
+    ]
+   },
+   {
+    "scene": "s3_vessel_open",
+    "key": "glow-ahead",
+    "type": "AREA",
+    "energy": 800,
+    "world_strength": 0.4,
+    "lights": 3,
+    "fills_above_a_tenth_of_the_key": [
+     "stream",
+     "blue-wall"
+    ]
+   }
+  ],
+  "notes": [
+   "2 'terrain' pieces are the floor of a body cavity: dressed and folded as tissue, no ground sheet",
+   "glow of 7 liquid, membrane and tissue pieces cut to {'liquid': 0.15, 'membrane': 0.25, 'flesh': 0.25} of the build's",
+   "exposure: every scene +0.5 stops on the project's rig value, and s3_vessel +2.0, s3_vessel_open +2.0 (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "story: lore prop old_mark left out: conform: the surface under it is too steep; not a wall (normal z 0.36); not a wall (normal z 0.56); ok; wall not flat under a corner",
+   "story: beat mark: none of lore:old_mark is in the set",
+   "storycam: shot 1 (establishing, place) not placed: against or inside geometry x50, closed frame x41, straight up or down x4",
+   "storycam: shot 2 (entrance, arrival) not placed: closed frame x18, the subject is not in the arrival frame x6",
+   "storycam: shot 5 (leading, glow) not placed: no candidates",
+   "storycam: shot 6 (silhouette, glow) not placed: outside the set x12",
+   "storycam: shot 7 (low, vault) not placed: not low x109, outside the set x60, subject share 0.00 off x11",
+   "storycam: shot 8 (ots, ledge) not placed: outside the set x105, subject share 0.00 off x61, against or inside geometry x32"
+  ]
+ },
+ "added_objects": 99,
+ "cameras": {
+  "kept": [
+   "s3_vessel",
+   "s3_vessel_open"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_02_high",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 50,
+  "tris": 1098243,
+  "tris_with_instances": 1447203
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 8,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_narrow_vessel_Solid_ledge",
+     "top_share": 0.701,
+     "plane_share": 0.75,
+     "thing_share": 0.701,
+     "one_plane": false,
+     "median_m": 1.6
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_narrow_vessel_WallCore_wall-west",
+     "top_share": 0.771,
+     "plane_share": 0.597,
+     "thing_share": 0.208,
+     "one_plane": false,
+     "median_m": 1.95
+    },
+    "RF_Cam_Group": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_narrow_vessel_WallCore_wall-west",
+     "top_share": 0.569,
+     "plane_share": 0.5,
+     "thing_share": 0.271,
+     "one_plane": false,
+     "median_m": 2.61
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "RF_narrow_vessel_WallCore_wall-west",
+     "top_share": 0.299,
+     "plane_share": 0.278,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 2.75
+    },
+    "s3_vessel_open": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "RF_narrow_vessel_WallCore_wall-east",
+     "top_share": 0.264,
+     "plane_share": 0.243,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 3.14
+    },
+    "RF_Cam_Story_01_insert": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_narrow_vessel_Solid_ledge",
+     "top_share": 0.833,
+     "plane_share": 0.896,
+     "thing_share": 0.833,
+     "one_plane": false,
+     "median_m": 1.03
+    },
+    "RF_Cam_Story_02_high": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_narrow_vessel_Solid_ledge",
+     "top_share": 0.556,
+     "plane_share": 0.618,
+     "thing_share": 0.556,
+     "one_plane": false,
+     "median_m": 1.82
+    },
+    "s3_vessel": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "RF_narrow_vessel_WallCore_wall-east",
+     "top_share": 0.264,
+     "plane_share": 0.243,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 3.14
+    }
+   }
+  },
+  "materials": {
+   "objects": 82,
+   "materials": 29,
+   "fallback_given": {
+    "count": 32,
+    "list": [
+     {
+      "object": "RF_narrow_vessel_BoneChips_ledge_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_narrow_vessel_BoneChips_ledge_0_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_narrow_vessel_BoneChips_ledge_1_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_narrow_vessel_BoneChips_ledge_1_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_narrow_vessel_BoneChips_ledge_2_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_narrow_vessel_BoneChips_ledge_2_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_narrow_vessel_BoneChips_ledge_3_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_narrow_vessel_BoneChips_ledge_3_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_narrow_vessel_BoneChips_stream-bed_0_0",
+      "kind": "cloth"
+     },
+     {
+      "object": "RF_narrow_vessel_BoneChips_stream-bed_0_1",
+      "kind": "cloth"
+     },
+     {
+      "object": "RF_narrow_vessel_BoneChips_stream-bed_1_0",
+      "kind": "cloth"
+     },
+     {
+      "object": "RF_narrow_vessel_BoneChips_stream-bed_1_1",
+      "kind": "cloth"
+     },
+     {
+      "object": "RF_narrow_vessel_BoneChips_stream-bed_2_0",
+      "kind": "cloth"
+     },
+     {
+      "object": "RF_narrow_vessel_BoneChips_stream-bed_2_1",
+      "kind": "cloth"
+     },
+     {
+      "object": "RF_narrow_vessel_BoneChips_stream-bed_3_0",
+      "kind": "cloth"
+     },
+     {
+      "object": "RF_narrow_vessel_BoneChips_stream-bed_3_1",
+      "kind": "cloth"
+     },
+     {
+      "object": "RF_narrow_vessel_Flakes_ledge_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_narrow_vessel_Flakes_ledge_0_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_narrow_vessel_Flakes_ledge_1_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_narrow_vessel_Flakes_ledge_1_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_narrow_vessel_Flakes_ledge_2_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_narrow_vessel_Flakes_ledge_2_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_narrow_vessel_Flakes_ledge_3_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_narrow_vessel_Flakes_ledge_3_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_narrow_vessel_Flakes_stream-bed_0_0",
+      "kind": "cloth"
+     },
+     {
+      "object": "RF_narrow_vessel_Flakes_stream-bed_0_1",
+      "kind": "cloth"
+     },
+     {
+      "object": "RF_narrow_vessel_Flakes_stream-bed_1_0",
+      "kind": "cloth"
+     },
+     {
+      "object": "RF_narrow_vessel_Flakes_stream-bed_1_1",
+      "kind": "cloth"
+     },
+     {
+      "object": "RF_narrow_vessel_Flakes_stream-bed_2_0",
+      "kind": "cloth"
+     },
+     {
+      "object": "RF_narrow_vessel_Flakes_stream-bed_2_1",
+      "kind": "cloth"
+     },
+     {
+      "object": "RF_narrow_vessel_Flakes_stream-bed_3_0",
+      "kind": "cloth"
+     },
+     {
+      "object": "RF_narrow_vessel_Flakes_stream-bed_3_1",
+      "kind": "cloth"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 5.4
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 34841357,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "heartstream/gift-awl",
+   "section": "esc_comfy",
+   "file": "gift-awl.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "heartstream/gift-comb",
+   "section": "esc_comfy",
+   "file": "gift-comb.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "heartstream/gift-flute",
+   "section": "esc_comfy",
+   "file": "gift-flute.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "heartstream/gift-hook",
+   "section": "esc_comfy",
+   "file": "gift-hook.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "heartstream/gift-scraper",
+   "section": "esc_comfy",
+   "file": "gift-scraper.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 36 objects, 204 triangles, 2 cameras",
+  "0s esc heartstream/narrow-vessel: interior, 12 pieces, 5 props, 2 scenes, tier 3",
+  "119s prop RF_narrow_vessel_Prop_gift-scraper: 1 objects from gift-scraper.glb",
+  "120s prop RF_narrow_vessel_Prop_gift-hook: 1 objects from gift-hook.glb",
+  "121s prop RF_narrow_vessel_Prop_gift-comb: 1 objects from gift-comb.glb",
+  "122s prop RF_narrow_vessel_Prop_gift-awl: 1 objects from gift-awl.glb",
+  "123s prop RF_narrow_vessel_Prop_gift-flute: 1 objects from gift-flute.glb",
+  "123s props: 5 swapped, 0 without a usable model",
+  "153s story: PROBLEM lore prop old_mark left out: conform: the surface under it is too steep; not a wall (normal z 0.36); not a wall (normal z 0.56); ok; wall not flat under a corner",
+  "157s interface: found 0 devices: ",
+  "158s story: PROBLEM beat mark: none of lore:old_mark is in the set",
+  "158s storycam: plan: 15 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "159s storycam: set 3.6 x 40.6 x 3.8 m, interior, floor 0.02; 0 doors, 2 entries, 3 lights, 0 lamps, 0 mirrors",
+  "253s storycam: placed 2 of 15 shots (1156 rays)",
+  "259s checks: 8 cameras looked through, 0 re-aimed, 0 left out",
+  "259s checks: 0 images relinked, 0 missing, 32 objects given a fallback material, 0 black materials",
+  "259s saved refined.blend: 204 -> 1098243 triangles, 99 objects added"
+ ]
+}
