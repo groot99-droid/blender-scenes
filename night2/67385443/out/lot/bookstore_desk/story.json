@@ -1,0 +1,149 @@
+{
+ "scene": "bookstore_desk",
+ "family": "mall",
+ "title": "The bookstore's front desk and office",
+ "fixes": [],
+ "added": [
+  {
+   "id": "till",
+   "status": "not added: the set has one (till|register|pos|screen|monitor)"
+  }
+ ],
+ "props": [
+  {
+   "id": "note",
+   "type": "note",
+   "status": "placed",
+   "objects": [
+    "RF_bookstore_desk_Story_note"
+   ],
+   "mode": "on",
+   "at": [
+    4.985,
+    3.167,
+    0.75
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a staff note on the office desk",
+   "seconds": 1.2
+  },
+  {
+   "id": "receipt",
+   "type": "receipt",
+   "status": "placed",
+   "objects": [
+    "RF_bookstore_desk_Story_receipt"
+   ],
+   "mode": "on",
+   "at": [
+    -2.288,
+    0.886,
+    1.05
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "the till roll's last receipt",
+   "seconds": 1.6
+  },
+  {
+   "id": "clip",
+   "type": "clipboard",
+   "status": "placed",
+   "objects": [
+    "RF_bookstore_desk_Story_clip"
+   ],
+   "mode": "on",
+   "at": [
+    -3.53,
+    3.646,
+    0.9
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 3,
+   "what": "the stock list",
+   "seconds": 2.2
+  }
+ ],
+ "devices": [
+  {
+   "kind": "screen",
+   "sub": "pos",
+   "obj": "decor_Till",
+   "made": 5,
+   "center": [
+    -0.0,
+    0.9,
+    1.15
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "crt",
+   "obj": "Desk_terminal_screen",
+   "made": 5,
+   "center": [
+    -1.6,
+    1.07,
+    1.25
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "till",
+   "focus": [
+    "@screen:",
+    "@prop:receipt",
+    "col:Cash_Desk"
+   ],
+   "resolved": "<Item screen/pos decor_Till#2 0.893x0.746>"
+  },
+  {
+   "id": "note",
+   "focus": [
+    "@prop:note"
+   ],
+   "resolved": "['RF_bookstore_desk_Story_note']"
+  },
+  {
+   "id": "office",
+   "focus": [
+    "Office_Desk",
+    "~^Office_Desk($|[_.])",
+    "col:Office_Desk"
+   ],
+   "resolved": "['Office_Desk']"
+  },
+  {
+   "id": "trolley",
+   "focus": [
+    "Sheeted_Returns_Trolley",
+    "~^Sheeted_Returns_Trolley($|[_.])",
+    "col:Sheeted_Returns_Trolley"
+   ],
+   "resolved": "{'min': [4.40000057220459, -1.2000000476837158, 0.0], 'max': [5.199999809265137, -0.20000004768371582, 1.100000023841858], 'label': 'collider Sheeted_Returns_Tr"
+  },
+  {
+   "id": "cabinet",
+   "focus": [
+    "Filing_Cabinet",
+    "~^Filing_Cabinet($|[_.])",
+    "col:Filing_Cabinet"
+   ],
+   "resolved": "['Filing_Cabinet']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_low",
+  "RF_Cam_Story_06_insert"
+ ],
+ "seconds": 53.8
+}
