@@ -1,0 +1,107 @@
+{
+  "assets": [
+    {
+      "name": "notebook",
+      "glb": "models/notebook.glb",
+      "target_height_m": 0.02,
+      "location": [
+        -0.95,
+        -2.3,
+        0.45
+      ],
+      "rotation_deg": [
+        90,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "smartphone",
+      "glb": "models/smartphone.glb",
+      "target_height_m": 0.01,
+      "location": [
+        -0.6,
+        -2.0,
+        0.45
+      ],
+      "rotation_deg": [
+        90,
+        0,
+        20
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "window-south",
+      "type": "AREA",
+      "location": [
+        -0.9,
+        -4.3,
+        1.5
+      ],
+      "energy": 250,
+      "size": 2.0,
+      "look_at": [
+        -0.9,
+        0,
+        0.8
+      ]
+    },
+    {
+      "name": "window-east",
+      "type": "AREA",
+      "location": [
+        5.8,
+        0.8,
+        1.5
+      ],
+      "energy": 150,
+      "size": 1.5,
+      "look_at": [
+        0,
+        0.8,
+        0.8
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      0.8,
+      -3.8,
+      1.65
+    ],
+    "look_at": [
+      -0.7,
+      3.5,
+      1.2
+    ],
+    "lens_mm": 24
+  },
+  "world": {
+    "color": [
+      0.75,
+      0.78,
+      0.82
+    ],
+    "strength": 0.5
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "home_apartment.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "home_apartment.blend",
+    "glb": "home_apartment.glb",
+    "include_floor": false
+  }
+}
