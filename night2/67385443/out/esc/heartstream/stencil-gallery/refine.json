@@ -1,0 +1,436 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "heartstream",
+ "scene": "heartstream/stencil-gallery",
+ "tag": "stencil_gallery",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/heartstream/stencil-gallery/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 14:07:43",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 312.2,
+  "measure_after": 0.1,
+  "checks": 8.8,
+  "patch": 0.0,
+  "pack": 0.0,
+  "save": 0.3,
+  "total": 321.8
+ },
+ "tris_before": {
+  "objects": 15,
+  "tris": 292,
+  "tris_with_instances": 292
+ },
+ "script": "/workspace/job/refine/esc/heartstream/refine_heartstream.py",
+ "refine": {
+  "fits": {
+   "pillar-north": {
+    "model_dims_m": [
+     2.071,
+     1.976,
+     3.0
+    ],
+    "box_m": [
+     0.8,
+     0.8,
+     3.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.59
+   },
+   "pillar-south": {
+    "model_dims_m": [
+     2.071,
+     1.976,
+     3.0
+    ],
+    "box_m": [
+     0.8,
+     0.8,
+     3.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.59
+   }
+  },
+  "changed": [
+   "wall-west -> bevelled solid, flesh",
+   "wall-east-right -> bevelled solid, flesh",
+   "wall-east-lintel -> bevelled solid, flesh",
+   "wall-east-left -> bevelled solid, flesh",
+   "wall-south -> bevelled solid, flesh",
+   "wall-stencils -> bevelled solid, flesh",
+   "floor -> floor as a dressed solid, bone",
+   "ceiling -> ceiling body, flesh",
+   "shaft-mouth -> bevelled solid, flesh",
+   "row-of-four -> bevelled solid, flesh",
+   "row-of-three -> bevelled solid, flesh",
+   "row-gap -> bevelled solid, flesh",
+   "row-bare -> bevelled solid, bone",
+   "13 shell solids roughened as bone/flesh/glow/liquid/membrane (216590 points)",
+   "prop pillar-north -> model membrane-pillar",
+   "prop pillar-south -> model membrane-pillar",
+   "film dressing: flakes on 2 floor patch(es), lying on the folded surface",
+   "film dressing: bonechips on 2 floor patch(es), lying on the folded surface",
+   "film dressing: bonepieces_chips on 2 floor patch(es), lying on the folded surface",
+   "story: 0 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 5 story cameras"
+  ],
+  "kept": [
+   "light-east: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -10.9,
+     0.0,
+     1.5
+    ],
+    "look_at": [
+     5.6,
+     0.0,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "s3_stencil_gallery",
+    "why": "the whole room from its far corner",
+    "openness": 7.21
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     6.479,
+     0.553,
+     3.15
+    ],
+    "look_at": [
+     11.2,
+     2.2,
+     1.65
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_stencil_gallery",
+    "why": "close on 'pillar-north' (1 interactions)",
+    "openness": 6.86
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -8.0,
+     -1.5,
+     1.6
+    ],
+    "look_at": [
+     11.2,
+     0.0,
+     0.8
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_stencil_gallery",
+    "why": "from where the player first stands, at eye height"
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_high",
+   "RF_Cam_Story_04_silhouette",
+   "RF_Cam_Story_05_low"
+  ],
+  "lights": [
+   {
+    "scene": "s3_stencil_gallery",
+    "key": "from-the-bank",
+    "type": "AREA",
+    "energy": 1800,
+    "world_strength": 0.4,
+    "lights": 3,
+    "fills_above_a_tenth_of_the_key": [
+     "wall-wash"
+    ]
+   }
+  ],
+  "notes": [
+   "prop 'pillar-north': its model is deeper than its box and was moved out of the wall behind it",
+   "prop 'pillar-south': its model is deeper than its box and was moved out of the wall behind it",
+   "exposure: every scene +0.5 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "camera RF_Cam_Entrance: no clear place found for it",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "story: lore prop hand_1 left out: conform: surface under it steps 717 mm (an edge); conform: surface under it steps 824 mm (an edge); not a wall (normal z -0.51); not a wall (normal z 0.45); not a wall (normal z 0.46); ok; wall not flat under a corner",
+   "story: lore prop hand_2 left out: not a wall (normal z 0.36); not a wall (normal z 0.37); not a wall (normal z 0.42); not a wall (normal z 0.45); not a wall (normal z 0.46)",
+   "story: lore prop gap_spiral left out: conform: surface under it steps 352 mm (an edge); conform: surface under it steps 376 mm (an edge); conform: surface under it steps 377 mm (an edge); conform: surface under it steps 498 mm (an edge); conform: surface under it steps 501 mm (an edge); conform: the surface under it is too steep; ok",
+   "storycam: shot 3 (leading, wall) not placed: subject blocked x14, against or inside geometry x6, outside the set x2",
+   "storycam: shot 4 (reveal, wall) not placed: outside the set x54, subject blocked x51, against or inside geometry x15",
+   "storycam: shot 5 (insert, three) not placed: subject blocked x86, outside the set x85, against or inside geometry x59",
+   "storycam: shot 6 (low, bare) not placed: outside the set x80, subject blocked x76, against or inside geometry x33",
+   "storycam: shot 7 (ots, bare) not placed: outside the set x108, subject blocked x84, against or inside geometry x45"
+  ]
+ },
+ "added_objects": 51,
+ "cameras": {
+  "kept": [
+   "s3_stencil_gallery"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_high",
+   "RF_Cam_Story_04_silhouette",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 27,
+  "tris": 594088,
+  "tris_with_instances": 1068408
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 9,
+   "reaimed": [],
+   "skipped": [
+    {
+     "camera": "RF_Cam_Story_05_low",
+     "why": "one object (RF_stencil_gallery_WallCore_wall-stencils) fills 100% of the frame",
+     "aims_tried": 0
+    }
+   ],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.299,
+     "objects": 4,
+     "top_object": "RF_stencil_gallery_WallCore_wall-east-left",
+     "top_share": 0.347,
+     "plane_share": 0.375,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 5.98
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.028,
+     "objects": 10,
+     "top_object": "RF_stencil_gallery_Solid_floor",
+     "top_share": 0.368,
+     "plane_share": 0.424,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 9.14
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.028,
+     "objects": 11,
+     "top_object": "RF_stencil_gallery_Solid_floor",
+     "top_share": 0.326,
+     "plane_share": 0.417,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 7.57
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_stencil_gallery_Solid_floor",
+     "top_share": 0.403,
+     "plane_share": 0.472,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 8.98
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_stencil_gallery_WallCore_wall-stencils",
+     "top_share": 0.694,
+     "plane_share": 0.562,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 6.97
+    },
+    "RF_Cam_Story_03_high": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_stencil_gallery_Solid_floor",
+     "top_share": 0.535,
+     "plane_share": 0.674,
+     "thing_share": 0.069,
+     "one_plane": false,
+     "median_m": 6.06
+    },
+    "RF_Cam_Story_04_silhouette": {
+     "miss": 0.111,
+     "objects": 9,
+     "top_object": "RF_stencil_gallery_Solid_floor",
+     "top_share": 0.257,
+     "plane_share": 0.326,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 11.46
+    },
+    "RF_Cam_Story_05_low": {
+     "miss": 0.0,
+     "objects": 1,
+     "top_object": "RF_stencil_gallery_WallCore_wall-stencils",
+     "top_share": 1.0,
+     "plane_share": 0.757,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 5.88,
+     "blank": "one object (RF_stencil_gallery_WallCore_wall-stencils) fills 100% of the frame"
+    },
+    "s3_stencil_gallery": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_stencil_gallery_WallCore_wall-stencils",
+     "top_share": 0.66,
+     "plane_share": 0.576,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 9.37
+    }
+   }
+  },
+  "materials": {
+   "objects": 39,
+   "materials": 13,
+   "fallback_given": {
+    "count": 12,
+    "list": [
+     {
+      "object": "RF_stencil_gallery_BoneChips_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_stencil_gallery_BoneChips_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_stencil_gallery_BoneChips_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_stencil_gallery_BoneChips_floor_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_stencil_gallery_BonePieces_Chips_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_stencil_gallery_BonePieces_Chips_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_stencil_gallery_BonePieces_Chips_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_stencil_gallery_BonePieces_Chips_floor_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_stencil_gallery_Flakes_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_stencil_gallery_Flakes_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_stencil_gallery_Flakes_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_stencil_gallery_Flakes_floor_1_1",
+      "kind": "ground"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 8.8
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 12090745,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "heartstream/membrane-pillar",
+   "section": "esc_comfy",
+   "file": "membrane-pillar.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 22 objects, 292 triangles, 1 cameras",
+  "0s esc heartstream/stencil-gallery: interior, 14 pieces, 2 props, 1 scenes, tier 3",
+  "60s prop RF_stencil_gallery_Prop_pillar-north: 1 objects from membrane-pillar.glb",
+  "60s props: 2 swapped, 0 without a usable model",
+  "70s story: PROBLEM lore prop hand_1 left out: conform: surface under it steps 717 mm (an edge); conform: surface under it steps 824 mm (an edge); not a wall (normal z -0.51); not a wall (normal z 0.45); not a wall (normal z 0.46); ok; wall not flat under a corner",
+  "71s story: PROBLEM lore prop hand_2 left out: not a wall (normal z 0.36); not a wall (normal z 0.37); not a wall (normal z 0.42); not a wall (normal z 0.45); not a wall (normal z 0.46)",
+  "76s story: PROBLEM lore prop gap_spiral left out: conform: surface under it steps 352 mm (an edge); conform: surface under it steps 376 mm (an edge); conform: surface under it steps 377 mm (an edge); conform: surface under it steps 498 mm (an edge); conform: surface under it steps 501 mm (an edge); conform: the surface under it is too steep; ok",
+  "76s interface: found 0 devices: ",
+  "76s storycam: plan: 16 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "76s storycam: set 24.6 x 10.6 x 7.6 m, interior, floor 0.01; 0 doors, 1 entries, 3 lights, 0 lamps, 0 mirrors",
+  "312s storycam: placed 5 of 16 shots (21432 rays)",
+  "321s checks: 9 cameras looked through, 0 re-aimed, 1 left out",
+  "321s checks: 0 images relinked, 0 missing, 12 objects given a fallback material, 0 black materials",
+  "322s saved refined.blend: 292 -> 594088 triangles, 51 objects added"
+ ]
+}
