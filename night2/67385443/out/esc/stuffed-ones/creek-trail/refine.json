@@ -1,0 +1,356 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "stuffed-ones",
+ "scene": "stuffed-ones/creek-trail",
+ "tag": "creek_trail",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/stuffed-ones/creek-trail/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 02:58:24",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 111.1,
+  "measure_after": 0.1,
+  "checks": 1.1,
+  "pack": 0.0,
+  "save": 0.9,
+  "total": 113.5
+ },
+ "tris_before": {
+  "objects": 18,
+  "tris": 3232,
+  "tris_with_instances": 3232
+ },
+ "script": "/workspace/job/refine/esc/stuffed_ones/refine_stuffed_ones.py",
+ "refine": {
+  "fits": {
+   "camera": {
+    "model_dims_m": [
+     0.14,
+     0.075,
+     0.099
+    ],
+    "box_m": [
+     0.14,
+     0.08,
+     0.09
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9892,
+    "worst_side_ratio": 1.09
+   }
+  },
+  "changed": [
+   "path-ground -> part of the ground sheet (soil)",
+   "creek -> water surface over a lowered bed",
+   "swimming-hole -> water surface over a lowered bed",
+   "bank-west -> part of the ground sheet (grass)",
+   "bank-east -> part of the ground sheet (grass)",
+   "gravel-bar -> part of the ground sheet (gravel)",
+   "tree-1 -> instanced pine",
+   "tree-2 -> instanced pine",
+   "tree-3 -> instanced pine",
+   "tree-4 -> instanced pine",
+   "tree-5 -> instanced pine",
+   "tree-6 -> instanced pine",
+   "tree-7 -> instanced pine",
+   "tree-8 -> instanced pine",
+   "boulder -> broken boulder",
+   "fallen-log -> a real log with bark and end grain",
+   "boulder-moss -> bevelled solid, grass",
+   "prop camera -> model film-camera",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 2 of 2 things the story leaves behind built and seated",
+   "story: black flecks lifted in 2 baked textures: Material_0 (normal map 0.7% steep: strength 1.0 -> 0.3), Material_0 (0.6% black)",
+   "story cameras: 5 placed from 6 beats"
+  ],
+  "kept": [
+   "canopy: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     6.725,
+     99.448,
+     4.1
+    ],
+    "look_at": [
+     2.5,
+     112.0,
+     1.9
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "a3_trail_creek",
+    "why": "the place from a little above head height",
+    "openness": 10.17
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     2.484,
+     110.7,
+     1.9
+    ],
+    "look_at": [
+     2.5,
+     112.0,
+     0.95
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "a3_trail_creek",
+    "why": "close on 'camera' (2 interactions)",
+    "openness": 3.54
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -1.0,
+     -180.0,
+     1.6
+    ],
+    "look_at": [
+     -1.0,
+     -130,
+     1.2
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "a3_trail_creek",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 8.39
+   },
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_02_high",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_dutch"
+  ],
+  "lights": [
+   {
+    "scene": "a3_trail_creek",
+    "key": "midday-sun",
+    "type": "SUN",
+    "energy": 4.5,
+    "world_strength": 0.6,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "prop 'camera' moved -0.224 m to stand on what is under it",
+   "exposure: every scene +1.5 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 1 (establishing, place) not placed: too few things in frame x3, foreground covers 38% of the frame x2, foreground covers 44% of the frame x2",
+   "storycam: shot 2 (entrance, arrival) not placed: foreground covers 44% of the frame x1, foreground covers 53% of the frame x1, foreground covers 42% of the frame x1",
+   "storycam: shot 4 (reveal, hole) not placed: below eye height x53, outside the set x46, subject blocked x12",
+   "storycam: shot 7 (leading, path) not placed: no candidates",
+   "story contact: wet-rock seated at (slid attempt 25); STILL CROSSES RF_creek_trail_Ground; draped 121 vertices (sunk None mm, gap None mm)"
+  ]
+ },
+ "added_objects": 30,
+ "cameras": {
+  "kept": [
+   "a3_trail_creek"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_02_high",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_dutch",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 15,
+  "tris": 1141774,
+  "tris_with_instances": 95209054
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 9,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_creek_trail_Boulder_Rock_0_piece",
+     "top_share": 0.431,
+     "plane_share": 0.542,
+     "thing_share": 0.431,
+     "one_plane": false,
+     "median_m": 3.35
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.194,
+     "objects": 7,
+     "top_object": "RF_creek_trail_Ground",
+     "top_share": 0.361,
+     "plane_share": 0.403,
+     "thing_share": 0.243,
+     "one_plane": false,
+     "median_m": 7.52
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.326,
+     "objects": 5,
+     "top_object": "RF_creek_trail_Ground",
+     "top_share": 0.361,
+     "plane_share": 0.444,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 13.96
+    },
+    "RF_Cam_Story_01_insert": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_creek_trail_Boulder_Rock_0_piece",
+     "top_share": 0.486,
+     "plane_share": 0.556,
+     "thing_share": 0.486,
+     "one_plane": false,
+     "median_m": 0.68
+    },
+    "RF_Cam_Story_02_high": {
+     "miss": 0.16,
+     "objects": 7,
+     "top_object": "RF_creek_trail_Ground",
+     "top_share": 0.417,
+     "plane_share": 0.66,
+     "thing_share": 0.111,
+     "one_plane": false,
+     "median_m": 11.04
+    },
+    "RF_Cam_Story_03_low": {
+     "miss": 0.292,
+     "objects": 5,
+     "top_object": "RF_creek_trail_FallenLog_Log",
+     "top_share": 0.319,
+     "plane_share": 0.312,
+     "thing_share": 0.319,
+     "one_plane": false,
+     "median_m": 1.71
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_creek_trail_Boulder_Rock_0_piece",
+     "top_share": 0.792,
+     "plane_share": 0.799,
+     "thing_share": 0.792,
+     "one_plane": false,
+     "median_m": 0.43
+    },
+    "RF_Cam_Story_05_dutch": {
+     "miss": 0.09,
+     "objects": 7,
+     "top_object": "RF_creek_trail_Ground",
+     "top_share": 0.299,
+     "plane_share": 0.493,
+     "thing_share": 0.125,
+     "one_plane": false,
+     "median_m": 4.33
+    },
+    "a3_trail_creek": {
+     "miss": 0.188,
+     "objects": 7,
+     "top_object": "RF_creek_trail_Ground",
+     "top_share": 0.361,
+     "plane_share": 0.403,
+     "thing_share": 0.299,
+     "one_plane": false,
+     "median_m": 6.87
+    }
+   }
+  },
+  "materials": {
+   "objects": 20,
+   "materials": 16,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 1.1
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 37973011,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "stuffed-ones/film-camera",
+   "section": "esc_comfy",
+   "file": "film-camera.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 25 objects, 3232 triangles, 1 cameras",
+  "0s esc stuffed-ones/creek-trail: exterior, 18 pieces, 1 props, 1 scenes, tier 3",
+  "7s ground: 166 x 1317 lines, 202615 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m",
+  "14s trees: 700 instances in 1 groups",
+  "17s prop RF_creek_trail_Prop_camera: 1 objects from film-camera.glb",
+  "19s props: 1 swapped, 0 without a usable model",
+  "59s interface: found 0 devices: ",
+  "59s storycam: plan: 15 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "59s storycam: set 15.6 x 400.6 x 15.6 m, exterior, floor -0.01; 0 doors, 1 entries, 2 lights, 0 lamps, 0 mirrors",
+  "111s storycam: placed 5 of 15 shots (32231 rays)",
+  "113s checks: 9 cameras looked through, 0 re-aimed, 0 left out",
+  "113s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "114s saved refined.blend: 3232 -> 1141774 triangles, 30 objects added"
+ ]
+}
