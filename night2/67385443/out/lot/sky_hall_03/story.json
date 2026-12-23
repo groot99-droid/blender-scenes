@@ -1,0 +1,95 @@
+{
+ "scene": "sky_hall_03",
+ "family": "mall",
+ "title": "Painted-sky hall 3",
+ "fixes": [],
+ "added": [],
+ "props": [
+  {
+   "id": "note",
+   "type": "note",
+   "status": "placed",
+   "objects": [
+    "RF_sky_hall_03_Story_note"
+   ],
+   "mode": "floor",
+   "at": [
+    0.986,
+    0.538,
+    0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a note on the floor",
+   "seconds": 0.1
+  }
+ ],
+ "devices": [
+  {
+   "kind": "control",
+   "sub": "lever",
+   "obj": "decor_Leaf_entry_Lever",
+   "made": 5,
+   "center": [
+    0.39,
+    0.1,
+    1.01
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "lever",
+   "obj": "decor_Leaf_exit_Lever",
+   "made": 5,
+   "center": [
+    -0.39,
+    10.3,
+    1.01
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "hall",
+   "focus": [
+    "col:Sky_Floor",
+    "~Sky_Floor"
+   ],
+   "resolved": "{'min': [-1.2000000476837158, 0.20000000298023224, -0.30000001192092896], 'max': [1.2000000476837158, 10.199999809265137, 0.0], 'label': 'collider Sky_Floor'}"
+  },
+  {
+   "id": "exit",
+   "focus": [
+    "~[Ee]xit|DoorLeaf",
+    "col:Sky_End_1"
+   ],
+   "resolved": "['decor_Leaf_exit_Panels', 'Leaf_exit_Slab', 'Sky_ExitBox', 'decor_Sky_ExitFace']"
+  },
+  {
+   "id": "sky",
+   "focus": [
+    "col:Sky_Ceiling",
+    "~Sky_Ceiling"
+   ],
+   "resolved": "{'min': [-1.399999976158142, 0.0, 3.0], 'max': [1.399999976158142, 10.399999618530273, 3.25], 'label': 'collider Sky_Ceiling'}"
+  },
+  {
+   "id": "note",
+   "focus": [
+    "@prop:note"
+   ],
+   "resolved": "['RF_sky_hall_03_Story_note']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_leading",
+  "RF_Cam_Story_04_ots",
+  "RF_Cam_Story_05_low",
+  "RF_Cam_Story_06_low",
+  "RF_Cam_Story_07_insert"
+ ],
+ "seconds": 19.8
+}
