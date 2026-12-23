@@ -1,0 +1,136 @@
+{
+ "scene": "dr-tox-finale/clinical-suite",
+ "props": [
+  {
+   "id": "chart",
+   "type": "paper",
+   "what": "A patient chart on the chair.",
+   "root": "RF_clinical_suite_Lore_chart",
+   "at": [
+    -4.982,
+    4.886,
+    1.76
+   ],
+   "scenes": null,
+   "tries": 9,
+   "support": "RF_clinical_suite_Prop_chair-1_treatment-chair.001",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 34.9,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 0
+  },
+  {
+   "id": "price",
+   "type": "card",
+   "what": "The price card over the rack.",
+   "root": "RF_clinical_suite_Lore_price",
+   "at": [
+    -3.0,
+    -8.988,
+    1.7
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_clinical_suite_Wall_y-915_-1500_p_Plaster",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  },
+  {
+   "id": "vial_lbl",
+   "type": "label",
+   "what": "A rack label.",
+   "root": "RF_clinical_suite_Lore_vial_lbl",
+   "at": [
+    -3.52,
+    -8.989,
+    1.25
+   ],
+   "scenes": null,
+   "tries": 3,
+   "support": "RF_clinical_suite_Wall_y-915_-1500_p_Plaster",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  }
+ ],
+ "screens": [
+  {
+   "id": "booth",
+   "on": "prop:booth",
+   "made": [
+    "RF_clinical_suite_UI_Screen_01"
+   ],
+   "centre": [
+    10.202,
+    4.703,
+    1.6
+   ],
+   "png": "clinical-suite__booth.png",
+   "layout": null,
+   "what": "The calibration booth's readout."
+  }
+ ],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "chairs",
+   "kind": [
+    "high",
+    "leading"
+   ],
+   "esc_scene": "s3_clinical_suite",
+   "focus": "['prop:chair-2', 'prop:chair-3']"
+  },
+  {
+   "id": "rack",
+   "kind": "insert",
+   "esc_scene": "s3_clinical_suite",
+   "focus": "['prop:rack', 'lore:price']"
+  },
+  {
+   "id": "booth",
+   "kind": [
+    "reveal",
+    "reflection"
+   ],
+   "esc_scene": "s3_clinical_suite",
+   "focus": "['prop:booth']"
+  },
+  {
+   "id": "column",
+   "kind": "low",
+   "esc_scene": "s3_suite_printer",
+   "focus": "['prop:column']"
+  },
+  {
+   "id": "chart",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "lore:chart"
+  }
+ ],
+ "problems": [
+  "lore prop plaque42 left out: conform: the surface under it is too steep; ok; wall not flat under a corner",
+  "beat plaque: none of lore:plaque42 is in the set"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_high",
+  "RF_Cam_Story_04_leading",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_low",
+  "RF_Cam_Story_07_insert",
+  "RF_Cam_Story_08_dutch",
+  "RF_Cam_Story_09_leading"
+ ]
+}

@@ -1,0 +1,200 @@
+{
+  "game": "dr-tox-finale",
+  "location": "clinical-suite",
+  "scene": "s3_suite_printer",
+  "materials": {
+    "polished-concrete": {
+      "color": [
+        0.6,
+        0.6,
+        0.58
+      ],
+      "roughness": 0.3
+    },
+    "wall": {
+      "color": [
+        0.9,
+        0.9,
+        0.88
+      ],
+      "roughness": 0.6
+    },
+    "glass": {
+      "color": [
+        0.7,
+        0.78,
+        0.8
+      ],
+      "roughness": 0.05
+    },
+    "ceiling": {
+      "color": [
+        0.85,
+        0.85,
+        0.83
+      ],
+      "roughness": 0.7
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        30,
+        18,
+        0.2
+      ],
+      "location": [
+        0,
+        0,
+        -0.1
+      ],
+      "material": "polished-concrete"
+    },
+    {
+      "id": "window",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        30,
+        0.2,
+        5
+      ],
+      "location": [
+        0,
+        9.1,
+        2.5
+      ],
+      "material": "glass"
+    },
+    {
+      "id": "wall-s",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        30,
+        0.3,
+        5
+      ],
+      "location": [
+        0,
+        -9.15,
+        2.5
+      ],
+      "material": "wall"
+    },
+    {
+      "id": "wall-w",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        18,
+        5
+      ],
+      "location": [
+        -15.15,
+        0,
+        2.5
+      ],
+      "material": "wall"
+    },
+    {
+      "id": "wall-e",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        18,
+        5
+      ],
+      "location": [
+        15.15,
+        0,
+        2.5
+      ],
+      "material": "wall"
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        30,
+        18,
+        0.2
+      ],
+      "location": [
+        0,
+        0,
+        5.1
+      ],
+      "material": "ceiling"
+    },
+    {
+      "id": "service-door",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        0.2,
+        1.4,
+        2.4
+      ],
+      "location": [
+        -15,
+        -6,
+        1.2
+      ],
+      "material": "wall"
+    },
+    {
+      "id": "duct-opening",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        1.2,
+        1.2,
+        0.2
+      ],
+      "location": [
+        13,
+        -6,
+        5.0
+      ],
+      "material": "ceiling"
+    }
+  ],
+  "light_colors": {
+    "column-blue": [
+      0.55,
+      0.7,
+      0.95
+    ],
+    "amber-room": [
+      1.0,
+      0.62,
+      0.22
+    ]
+  },
+  "player_start": {
+    "location": [
+      8,
+      -2.5,
+      0
+    ],
+    "facing_deg": 120
+  },
+  "interactions": [
+    {
+      "prop": "column",
+      "verb": "Show her the plaque"
+    },
+    {
+      "prop": "booth",
+      "verb": "Go up into the duct",
+      "leads_to": "s2_airway_2"
+    }
+  ]
+}
