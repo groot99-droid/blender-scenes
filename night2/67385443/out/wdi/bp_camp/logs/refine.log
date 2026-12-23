@@ -1,0 +1,79 @@
+00:03.504  blend            | Read blend: "/workspace/job/out/wdi/bp_camp/built.blend"
+[rf    1s] built scene: 98 objects, 31548 triangles, 1 cameras
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf   35s] ph_texture bark_brown_02: ao, arm, diff, disp, nor_gl, rough
+[rf   35s] ph_texture grey_plaster_02: ao, arm, diff, disp, nor_gl, rough
+[rf   35s] ph_texture weathered_planks: ao, arm, diff, disp, nor_gl, rough
+[rf   37s] ph_texture wood_planks_grey: ao, arm, diff, disp, nor_gl, rough
+[rf   37s] ph_texture old_planks_02: ao, arm, diff, disp, nor_gl, rough
+[rf   37s] ph_texture old_planks_02: ao, arm, diff, disp, nor_gl, rough
+[rf   37s] ph_texture wood_planks_grey: ao, arm, diff, disp, nor_gl, rough
+12:53:10 | INFO: Data are loaded, start creating Blender stuff
+12:53:10 | INFO: Blender create Mesh node 0
+12:53:11 | INFO: glTF import finished in 0.47s
+[rf   44s] prop RF_bp_camp_village_pump: 1 objects from village_pump.glb
+12:53:11 | INFO: Data are loaded, start creating Blender stuff
+12:53:11 | INFO: Blender create Mesh node 0
+12:53:11 | INFO: glTF import finished in 0.25s
+[rf   45s] prop RF_bp_camp_kit_chest: 1 objects from kit_chest.glb
+12:53:14 | INFO: Data are loaded, start creating Blender stuff
+12:53:14 | INFO: Blender create Mesh node 0
+12:53:15 | INFO: glTF import finished in 0.81s
+[rf   48s] prop RF_bp_camp_ore_cart: 1 objects from ore_cart.glb
+[rf   51s] ph_texture old_planks_02: ao, arm, diff, disp, nor_gl, rough
+[rf   89s] note: lamp lights kept off the lamp bodies: 9
+[rf   89s] note: linear falloff on 0 fire and table-lamp lights
+[rf   92s] step ok: camera Wide
+[rf   92s] step ok: camera Yard
+[rf   93s] step ok: camera Bell
+[rf   93s] step ok: camera Telegram
+[rf   93s] step ok: camera Bunkhouse
+[rf   93s] step ok: camera Forge
+[rf   94s] step ok: camera Office
+[rf   94s] step ok: camera Sawmill
+[rf   94s] step ok: camera Adit
+[rf   94s] step ok: camera Trestle
+[rf   94s] step ok: camera Flume
+[rf   94s] step ok: camera Wheel
+[rf   95s] step ok: camera Gate
+[rf   95s] note: exposure per shot (stops, keyed on each camera's esc_frame): Wide +1.2, Yard +0.4, Bell +0.0, Telegram +0.0, Bunkhouse +1.7, Forge +0.3, Office +1.0, Sawmill +0.8, Adit +0.4, Trestle +1.4, Flume +0.1, Wheel +0.6, Gate +3.0
+[rf   95s] step ok: exposure per shot
+[rf   95s] step ok: rain, mist and sky
+[rf   95s] note: BlackPine had no 3D build: base = build_bp.py's layout of the scene file; the set is built in code on it
+[rf  120s] checks: 14 cameras looked through, 0 re-aimed, 0 left out
+[rf  120s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+[rf  120s] patch 0 move RF_Bpcamp_PorchBench by [-0.42, 0, 0]
+12:54:27 | INFO: Data are loaded, start creating Blender stuff
+12:54:27 | INFO: Blender create Mesh node DiameterSmall.012
+12:54:27 | INFO: Blender create Mesh node Cylinder.014
+12:54:27 | INFO: Blender create Mesh node Plane.006
+12:54:27 | INFO: Blender create Mesh node DiameterSmall.004
+12:54:27 | INFO: glTF import finished in 0.24s
+[rf  121s] prop RF_Fix_WashBarrel_1: 4 objects from wine_barrel_01_1k.gltf
+[rf  121s] patch 1 add_model 1 copies of prop wine_barrel_01, 0.91 x 0.91 x 0.83 m: RF_Fix_WashBarrel_1
+[rf  121s] patch 2 material_assign MAT_st_iron on RF_Bpcamp_Props
+[rf  121s] patch 3 material_set MAT_st_water: base_color, roughness
+[rf  121s] patch 4 move RF_Bpcamp_LodgeShakes, RF_Bpcamp_LodgeDeck, RF_Bpcamp_LodgeRidge by [0, 0, 0.08]
+[rf  121s] patch 5 duplicate 1 copies of RF_Bpcamp_Plateau: RF_Fix_PlateauBackW_1
+[rf  121s] patch 6 scale RF_Fix_PlateauBackW_1 by [0.55, 1, 1]
+[rf  121s] patch 7 move RF_Fix_PlateauBackW_1 to [-18.0, -1.3, -1.0]
+[rf  121s] patch 8 duplicate 1 copies of RF_Bpcamp_Plateau: RF_Fix_PlateauBackE_1
+[rf  121s] patch 9 scale RF_Fix_PlateauBackE_1 by [0.36, 1, 1]
+[rf  121s] patch 10 move RF_Fix_PlateauBackE_1 to [61.1, -1.3, -1.0]
+[rf  121s] patch 11 move RF_Bpcamp_Hills by [0, 0, -7.0]
+[rf  121s] patch 12 duplicate 4 copies of RF_Bpcamp_PorchBench: RF_Fix_SawStool_1, RF_Fix_SawStool_2, RF_Fix_SawStool_3, RF_Fix_SawStool_4
+[rf  124s] patch 13 camera_pose BP_Cam_Bpcamp_Overview: position 1 of 4 accepted
+[rf  126s] patch 14 camera_pose RF_Cam_Wide: position 1 of 4 accepted
+[rf  128s] patch 15 camera_pose RF_Cam_Bunkhouse: position 1 of 3 accepted
+[rf  129s] patch 16 camera_pose RF_Cam_Forge: position 1 of 3 accepted
+[rf  131s] patch 17 camera_pose RF_Cam_Sawmill: position 1 of 3 accepted
+[rf  133s] patch 18 camera_pose RF_Cam_Flume: position 1 of 3 accepted
+[rf  133s] patch bp_camp.json: 19 of 19 ops done, 0 failed
+Info: Packed 31 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  135s] saved refined.blend: 31548 -> 2336993 triangles, 206 objects added
+[rf  135s] REFINE OK bp_camp in 135s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
