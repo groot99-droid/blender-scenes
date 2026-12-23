@@ -1,0 +1,46 @@
+00:02.588  blend            | Read blend: "/workspace/job/out/wdi/bp_deep/built.blend"
+[rf    0s] built scene: 33 objects, 21372 triangles, 1 cameras
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf    2s] ph_texture rock_ground_02: ao, arm, diff, disp, nor_gl, rough
+[rf    3s] ph_texture old_planks_02: ao, arm, diff, disp, nor_gl, rough
+[rf    5s] note: lamp lights kept off the lamp bodies: 10
+[rf    5s] note: linear falloff on 1 fire and table-lamp lights
+[rf    6s] step ok: camera Wide
+[rf    6s] step ok: camera Stope
+[rf    6s] step ok: camera Walkway
+[rf    6s] step ok: camera Refuge
+[rf    6s] step ok: camera DeadMansLamp
+[rf    6s] step ok: camera OldWorkings
+[rf    6s] step ok: camera VaneCrate
+[rf    6s] step ok: camera WinzeLanding
+[rf    6s] step ok: camera DrownedAdit
+[rf    6s] step ok: camera Sump
+[rf    6s] note: exposure per shot (stops, keyed on each camera's esc_frame): Wide +2.8, Stope +4.7, Walkway +4.8, Refuge +4.3, DeadMansLamp +3.7, OldWorkings +3.0, VaneCrate +3.3, WinzeLanding +2.9, DrownedAdit +4.5, Sump +2.9
+[rf    6s] step ok: exposure per shot
+[rf    6s] note: BlackPine had no 3D build: base = build_bp.py's layout of the scene file; the set is built in code on it
+[rf    7s] checks: 11 cameras looked through, 0 re-aimed, 0 left out
+[rf    7s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+[rf    7s] patch 0 duplicate 1 copies of RF_Bpdeep_OrePillar: RF_Fix_StopePillarWest_1
+[rf    7s] patch 1 scale RF_Fix_StopePillarWest_1 by [0.72, 0.72, 1.305]
+[rf    7s] patch 2 duplicate 1 copies of RF_Bpdeep_OrePillar: RF_Fix_StopePillarEast_1
+[rf    7s] patch 3 scale RF_Fix_StopePillarEast_1 by [0.72, 0.72, 1.305]
+[rf    7s] patch 4 light_set RF_Bpdeep_L_Fill0, RF_Bpdeep_L_Fill1
+[rf    7s] patch 5 camera_pose RF_Cam_Stope: position 1 of 3 accepted
+[rf    7s] patch 6 camera_pose RF_Cam_Sump: position 1 of 3 accepted
+[rf    7s] patch 7 camera_pose RF_Cam_WinzeLanding: position 1 of 2 accepted
+15:26:28 | INFO: Data are loaded, start creating Blender stuff
+15:26:28 | INFO: Blender create Mesh node Cube.006
+15:26:28 | INFO: Blender create Mesh node Cube.008
+15:26:28 | INFO: glTF import finished in 0.08s
+[rf    7s] prop RF_Fix_LandingCrate_1: 2 objects from wooden_crate_02_1k.gltf
+[rf    8s] patch 8 add_model 1 copies of prop wooden_crate_02, 0.48 x 0.71 x 0.26 m: RF_Fix_LandingCrate_1
+[rf    8s] patch 9 camera_skip BP_Cam_Bpdeep_Overview: plan view from outside the cave: roofless shell in a void
+[rf    8s] patch bp_deep.json: 10 of 10 ops done, 0 failed
+Info: Packed 9 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf    8s] saved refined.blend: 21372 -> 232294 triangles, 55 objects added
+[rf    8s] REFINE OK bp_deep in 8s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
