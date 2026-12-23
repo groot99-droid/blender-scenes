@@ -1,0 +1,381 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "missing-campsites",
+ "scene": "missing-campsites/school-hall",
+ "tag": "school_hall",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/missing-campsites/school-hall/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 04:21:08",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 47.4,
+  "measure_after": 0.1,
+  "checks": 0.6,
+  "pack": 0.0,
+  "save": 0.4,
+  "total": 48.9
+ },
+ "tris_before": {
+  "objects": 23,
+  "tris": 276,
+  "tris_with_instances": 276
+ },
+ "script": "/workspace/job/refine/esc/missing_campsites/refine_missing_campsites.py",
+ "refine": {
+  "fits": {
+   "upright-piano": {
+    "model_dims_m": [
+     1.5,
+     0.712,
+     1.325
+    ],
+    "box_m": [
+     1.5,
+     0.6,
+     1.25
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9434,
+    "worst_side_ratio": 1.12
+   }
+  },
+  "changed": [
+   "wall-west -> bevelled solid, plaster",
+   "wall-east -> wall core under plaster",
+   "wall-back -> wall core under plaster",
+   "wall-stage -> wall core under plaster",
+   "floor -> floor as a dressed solid, wood",
+   "ceiling -> ceiling body, plaster",
+   "ceiling: sagging lath-and-plaster skin under it",
+   "stage -> bevelled solid, wood",
+   "proscenium-left -> bevelled solid, paint",
+   "proscenium-right -> bevelled solid, paint",
+   "proscenium-top -> bevelled solid, paint",
+   "curtain-left -> bevelled solid, fabric",
+   "curtain-right -> bevelled solid, fabric",
+   "screen -> bevelled solid, paint",
+   "door-west -> bevelled solid, paint",
+   "door-east -> bevelled solid, paint",
+   "seats-left -> family construction",
+   "seats-right -> family construction",
+   "seats-far-left -> family construction",
+   "seats-far-right -> family construction",
+   "prop programme -> bevelled stand-in",
+   "prop upright-piano -> model upright-piano",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 2 of 2 things the story leaves behind built and seated",
+   "story: black flecks lifted in 3 baked textures: Material_0.002 (metal flecks 1.1%), Material_0.002 (normal map 0.2% steep: strength 1.0 -> 0.3), Material_0.002 (unwelded bake: inside shown in its own colour)",
+   "story cameras: 5 placed from 5 beats",
+   "contact fix: RF_school_hall_PropFit_upright-piano lifted 1 mm out of RF_school_hall_Solid_stage"
+  ],
+  "kept": [
+   "wall run Run_x1500_-1000: 1 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y-1000_-1500: 1 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y1000_-1500: 1 boxes kept as dressed cores behind the new faces",
+   "window-wl: kept as built (emissive glass)",
+   "window-wr: kept as built (emissive glass)",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -14.101,
+     -9.092,
+     1.75
+    ],
+    "look_at": [
+     0.5,
+     2.475,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "recital",
+    "why": "the whole room from its far corner",
+    "openness": 8.59
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     3.708,
+     6.993,
+     2.857
+    ],
+    "look_at": [
+     0.0,
+     8.2,
+     1.688
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "recital",
+    "why": "close on 'upright-piano' (0 interactions)",
+    "openness": 5.66
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     1.4,
+     1.6,
+     1.6
+    ],
+    "look_at": [
+     1.0,
+     4.95,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "recital",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 6.1
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_ots",
+   "RF_Cam_Story_05_high"
+  ],
+  "lights": [
+   {
+    "scene": "recital",
+    "key": "stage-key",
+    "type": "SPOT",
+    "energy": 900,
+    "world_strength": 0.1,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "exposure: every scene +2.0 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "still blockout primitives: window-wl, window-wr",
+   "no model: programme (programme): model rejected by the fit: proportions: a side is off by x7.8 after the best fit",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 5 (silhouette, piano) not placed: outside the set x8, against or inside geometry x4",
+   "story: camera RF_Cam_Story_06_low dropped (staring at one surface (RF_school_hall_Solid_stage))",
+   "story contact: notebook seated on piece:seats-right (slid attempt 25) (sunk 0.0 mm, gap 5.3 mm)",
+   "contact audit: notebook sunk 0.0 mm, gap 5.3 mm"
+  ]
+ },
+ "added_objects": 955,
+ "cameras": {
+  "kept": [
+   "recital"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_ots",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 335,
+  "tris": 24964955,
+  "tris_with_instances": 24964955
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 9,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_school_hall_Solid_stage",
+     "top_share": 0.396,
+     "plane_share": 0.444,
+     "thing_share": 0.396,
+     "one_plane": false,
+     "median_m": 4.5
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_school_hall_Solid_stage",
+     "top_share": 0.431,
+     "plane_share": 0.333,
+     "thing_share": 0.431,
+     "one_plane": false,
+     "median_m": 4.55
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 34,
+     "top_object": "RF_school_hall_Solid_floor",
+     "top_share": 0.229,
+     "plane_share": 0.319,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 13.18
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.0,
+     "objects": 37,
+     "top_object": "RF_school_hall_Solid_floor",
+     "top_share": 0.271,
+     "plane_share": 0.403,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 15.29
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.0,
+     "objects": 28,
+     "top_object": "RF_school_hall_Solid_floor",
+     "top_share": 0.194,
+     "plane_share": 0.257,
+     "thing_share": 0.118,
+     "one_plane": false,
+     "median_m": 15.76
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_school_hall_Solid_floor",
+     "top_share": 0.806,
+     "plane_share": 1.0,
+     "thing_share": 0.194,
+     "one_plane": true,
+     "median_m": 1.25
+    },
+    "RF_Cam_Story_04_ots": {
+     "miss": 0.0,
+     "objects": 19,
+     "top_object": "RF_school_hall_Solid_stage",
+     "top_share": 0.375,
+     "plane_share": 0.458,
+     "thing_share": 0.375,
+     "one_plane": false,
+     "median_m": 7.62
+    },
+    "RF_Cam_Story_05_high": {
+     "miss": 0.0,
+     "objects": 44,
+     "top_object": "RF_school_hall_Solid_floor",
+     "top_share": 0.424,
+     "plane_share": 0.583,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 8.88
+    },
+    "recital": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_school_hall_Solid_screen",
+     "top_share": 0.382,
+     "plane_share": 0.382,
+     "thing_share": 0.382,
+     "one_plane": false,
+     "median_m": 7.72
+    }
+   }
+  },
+  "materials": {
+   "objects": 335,
+   "materials": 22,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 0.5
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 43436774,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "missing-campsites/folding-chair-black",
+   "section": "esc_comfy",
+   "file": "folding-chair-black.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 306
+  },
+  {
+   "id": "missing-campsites/programme",
+   "section": "esc_comfy",
+   "file": "programme.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/upright-piano",
+   "section": "esc_comfy",
+   "file": "upright-piano.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 28 objects, 276 triangles, 1 cameras",
+  "0s esc missing-campsites/school-hall: interior, 21 pieces, 2 props, 1 scenes, tier 3",
+  "7s prop RF_school_hall_Row_seats-left_0_0: 1 objects from folding-chair-black.glb",
+  "11s prop RF_school_hall_Prop_programme: 1 objects from programme.glb",
+  "14s prop RF_school_hall_Prop_upright-piano: 1 objects from upright-piano.glb",
+  "14s props: 1 swapped, 1 without a usable model",
+  "41s interface: found 0 devices: ",
+  "41s storycam: plan: 14 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "41s storycam: set 30.6 x 20.6 x 7.6 m, interior, floor 0.00; 2 doors, 1 entries, 2 lights, 1 lamps, 0 mirrors",
+  "47s storycam: placed 6 of 14 shots (19524 rays)",
+  "48s checks: 9 cameras looked through, 0 re-aimed, 0 left out",
+  "48s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "49s saved refined.blend: 276 -> 24964955 triangles, 955 objects added"
+ ]
+}

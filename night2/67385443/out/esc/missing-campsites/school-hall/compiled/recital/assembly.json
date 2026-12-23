@@ -1,0 +1,107 @@
+{
+  "assets": [
+    {
+      "name": "upright-piano",
+      "glb": "models/upright-piano.glb",
+      "target_height_m": 1.25,
+      "location": [
+        0,
+        8.2,
+        1.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        180
+      ],
+      "ground": true
+    },
+    {
+      "name": "programme",
+      "glb": "models/programme.glb",
+      "target_height_m": 0.002,
+      "location": [
+        2.0,
+        1.7,
+        0.86
+      ],
+      "rotation_deg": [
+        90,
+        0,
+        5
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "stage-key",
+      "type": "SPOT",
+      "location": [
+        0,
+        3.0,
+        6.5
+      ],
+      "energy": 900,
+      "size": 0.6,
+      "look_at": [
+        0,
+        8.2,
+        1.6
+      ]
+    },
+    {
+      "name": "stage-wash",
+      "type": "AREA",
+      "location": [
+        0,
+        6.5,
+        6.8
+      ],
+      "energy": 400,
+      "size": 6,
+      "look_at": [
+        0,
+        8,
+        1
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      1.4,
+      1.6,
+      1.15
+    ],
+    "look_at": [
+      0,
+      8.2,
+      1.8
+    ],
+    "lens_mm": 32
+  },
+  "world": {
+    "color": [
+      0.03,
+      0.025,
+      0.02
+    ],
+    "strength": 0.1
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "recital.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "recital.blend",
+    "glb": "recital.glb",
+    "include_floor": false
+  }
+}
