@@ -1,0 +1,807 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "lira-calyx",
+ "scene": "lira-calyx/harvest-terrace",
+ "tag": "harvest_terrace",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/lira-calyx/harvest-terrace/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 16:54:08",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 985.3,
+  "measure_after": 0.4,
+  "checks": 85.3,
+  "patch": 104.5,
+  "pack": 0.1,
+  "save": 1.5,
+  "total": 1177.3
+ },
+ "tris_before": {
+  "objects": 21,
+  "tris": 364,
+  "tris_with_instances": 364
+ },
+ "script": "/workspace/job/refine/esc/lira_calyx/refine_lira_calyx.py",
+ "refine": {
+  "fits": {
+   "table": {
+    "model_dims_m": [
+     1.0,
+     0.698,
+     0.886
+    ],
+    "box_m": [
+     1.0,
+     0.6,
+     0.75
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.8995,
+    "worst_side_ratio": 1.11
+   },
+   "recorder": {
+    "model_dims_m": [
+     0.25,
+     0.235,
+     0.101
+    ],
+    "box_m": [
+     0.25,
+     0.12,
+     0.18
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9682,
+    "worst_side_ratio": 1.89
+   }
+  },
+  "changed": [
+   "gorge-floor -> part of the ground sheet (rock)",
+   "river -> water surface over a lowered bed",
+   "terrace -> part of the ground sheet (grass)",
+   "hillside -> part of the ground sheet (grass)",
+   "drowned-twin -> water surface over a lowered bed",
+   "far-bank -> bevelled solid, rock",
+   "wall-front -> family construction",
+   "wall-west -> family construction",
+   "wall-east -> family construction",
+   "wall-back -> family construction",
+   "threshing-floor -> bevelled solid, wood",
+   "grain-1 -> bevelled solid, thatch",
+   "grain-2 -> bevelled solid, thatch",
+   "drowned-twin-wall -> family construction",
+   "drowned-hut -> bevelled solid, wood",
+   "sluice-house -> bevelled solid, stone",
+   "sluice-desk -> family construction",
+   "1 shell solids roughened as bark/bench/crust/crystal/rock/snow (14210 points)",
+   "prop table -> model folding-field-table",
+   "prop recorder -> model field-recorder",
+   "prop journal -> bevelled stand-in",
+   "prop sluice-log -> bevelled stand-in",
+   "film dressing: scree on 2 floor patch(es)",
+   "film dressing: pebbles on 2 floor patch(es)",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: 2 of 2 things the story leaves behind built and seated",
+   "story: black flecks lifted in 4 baked textures: Material_0.001 (metal flecks 29.2%), Material_0.001 (normal map 1.3% steep: strength 1.0 -> 0.3), Material_0.001 (1.5% black), Material_0 (normal map 0.7% steep: strength 1.0 -> 0.3)",
+   "story cameras: 6 placed from 5 beats"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     7.149,
+     -12.814,
+     18.7
+    ],
+    "look_at": [
+     17.033,
+     -4.0,
+     16.5
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "b3-midlander",
+    "why": "the place from a little above head height",
+    "openness": 10.03,
+    "lifted": true
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     19.68,
+     -2.891,
+     16.282
+    ],
+    "look_at": [
+     17.0,
+     -4.0,
+     15.412
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "b3-midlander",
+    "why": "close on 'table' (1 interactions)",
+    "openness": 5.83,
+    "lifted": true
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     6.0,
+     -10.0,
+     16.6
+    ],
+    "look_at": [
+     10.0,
+     -10.0,
+     16.4
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "b3-midlander",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 8.92,
+    "lifted": true
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     12.755,
+     -3.44,
+     17.6
+    ],
+    "look_at": [
+     17.033,
+     -4.0,
+     16.0
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "b3-midlander",
+    "why": "the largest group of props (3: table, journal, recorder)",
+    "openness": 7.94,
+    "lifted": true
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_reveal",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_high"
+  ],
+  "lights": [
+   {
+    "scene": "b3-midlander",
+    "key": "river-glow",
+    "type": "AREA",
+    "energy": 1500,
+    "world_strength": 0.5,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "rock masses (cliffs and crags, not ground): far-bank",
+   "prop 'recorder' moved +0.029 m to stand on what is under it",
+   "exposure: every scene +0.5 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "no model: journal (field-journal): no model: prop 'lira-calyx/field-journal' is not in props.json; sluice-log (field-journal): no model: prop 'lira-calyx/field-journal' is not in props.json",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 4 (ots, twin) not placed: below eye height x172, subject blocked x51, subject share 0.00 off x4"
+  ]
+ },
+ "added_objects": 111,
+ "cameras": {
+  "kept": [
+   "b3-midlander"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_reveal",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_high",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 57,
+  "tris": 520086,
+  "tris_with_instances": 10047672
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 11,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 16,
+     "top_object": "RF_harvest_terrace_Ground",
+     "top_share": 0.458,
+     "plane_share": 0.84,
+     "thing_share": 0.118,
+     "one_plane": false,
+     "median_m": 3.84
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.347,
+     "objects": 16,
+     "top_object": "RF_harvest_terrace_Ground",
+     "top_share": 0.194,
+     "plane_share": 0.542,
+     "thing_share": 0.174,
+     "one_plane": false,
+     "median_m": 9.02
+    },
+    "RF_Cam_Group": {
+     "miss": 0.0,
+     "objects": 18,
+     "top_object": "RF_harvest_terrace_Solid_far-bank",
+     "top_share": 0.333,
+     "plane_share": 0.639,
+     "thing_share": 0.333,
+     "one_plane": false,
+     "median_m": 7.03
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.132,
+     "objects": 20,
+     "top_object": "RF_harvest_terrace_Ground",
+     "top_share": 0.472,
+     "plane_share": 0.521,
+     "thing_share": 0.132,
+     "one_plane": false,
+     "median_m": 21.38
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.229,
+     "objects": 25,
+     "top_object": "RF_harvest_terrace_Ground",
+     "top_share": 0.472,
+     "plane_share": 0.444,
+     "thing_share": 0.021,
+     "one_plane": false,
+     "median_m": 22.35
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.035,
+     "objects": 19,
+     "top_object": "RF_harvest_terrace_Ground",
+     "top_share": 0.562,
+     "plane_share": 0.472,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 20.04
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.208,
+     "objects": 17,
+     "top_object": "RF_harvest_terrace_PropSolid_journal",
+     "top_share": 0.333,
+     "plane_share": 0.403,
+     "thing_share": 0.333,
+     "one_plane": false,
+     "median_m": 0.53
+    },
+    "RF_Cam_Story_04_reveal": {
+     "miss": 0.396,
+     "objects": 6,
+     "top_object": "RF_harvest_terrace_Solid_far-bank",
+     "top_share": 0.535,
+     "plane_share": 0.299,
+     "thing_share": 0.535,
+     "one_plane": false,
+     "median_m": 3.5
+    },
+    "RF_Cam_Story_05_insert": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_harvest_terrace_Stone_sluice-desk",
+     "top_share": 0.632,
+     "plane_share": 0.771,
+     "thing_share": 0.632,
+     "one_plane": false,
+     "median_m": 0.73
+    },
+    "RF_Cam_Story_06_high": {
+     "miss": 0.035,
+     "objects": 21,
+     "top_object": "RF_harvest_terrace_Ground",
+     "top_share": 0.528,
+     "plane_share": 0.729,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 19.75
+    },
+    "b3-midlander": {
+     "miss": 0.208,
+     "objects": 15,
+     "top_object": "RF_harvest_terrace_Ground",
+     "top_share": 0.299,
+     "plane_share": 0.688,
+     "thing_share": 0.181,
+     "one_plane": false,
+     "median_m": 11.64
+    }
+   }
+  },
+  "materials": {
+   "objects": 97,
+   "materials": 23,
+   "fallback_given": {
+    "count": 8,
+    "list": [
+     {
+      "object": "RF_harvest_terrace_Pebbles_land_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_harvest_terrace_Pebbles_land_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_harvest_terrace_Pebbles_land_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_harvest_terrace_Pebbles_land_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_harvest_terrace_Scree_land_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_harvest_terrace_Scree_land_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_harvest_terrace_Scree_land_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_harvest_terrace_Scree_land_1_1",
+      "kind": "ground"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 85.2
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/lira-calyx/harvest-terrace.json",
+  "ops": 47,
+  "done": 47,
+  "failed": [],
+  "notes": [
+   "op 45: RF_Cam_Fix_SluiceHouse films story frame 1, like RF_Cam_Group, the nearest camera",
+   "op 46: RF_Cam_Fix_HayCart films story frame 1, like RF_Cam_Wide, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_HayCart",
+   "RF_Cam_Fix_SluiceHouse",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_high",
+   "RF_Cam_Wide",
+   "b3-midlander"
+  ],
+  "seconds": 104.5
+ },
+ "unpacked_images": [],
+ "linked_libraries": [
+  "/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/shrub_02/shrub_02_1k.blend"
+ ],
+ "refined_bytes": 129308541,
+ "polyhaven": [
+  {
+   "id": "aerial_grass_rock",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/aerial_grass_rock",
+   "in_catalogue": false,
+   "files": [
+    "aerial_grass_rock_ao_2k.jpg",
+    "aerial_grass_rock_arm_2k.jpg",
+    "aerial_grass_rock_diff_2k.jpg",
+    "aerial_grass_rock_disp_2k.jpg",
+    "aerial_grass_rock_nor_gl_2k.jpg",
+    "aerial_grass_rock_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "aerial_rocks_02",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/aerial_rocks_02",
+   "in_catalogue": false,
+   "files": [
+    "aerial_rocks_02_ao_2k.jpg",
+    "aerial_rocks_02_arm_2k.jpg",
+    "aerial_rocks_02_diff_2k.jpg",
+    "aerial_rocks_02_disp_2k.jpg",
+    "aerial_rocks_02_nor_gl_2k.jpg",
+    "aerial_rocks_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "gravel",
+   "type": "texture",
+   "title": "Gravel",
+   "authors": "Dimitrios Savva",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/gravel",
+   "in_catalogue": true,
+   "files": [
+    "gravel_diff_2k.jpg",
+    "gravel_disp_2k.jpg",
+    "gravel_nor_gl_2k.jpg",
+    "gravel_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "monastery_stone_floor",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/monastery_stone_floor",
+   "in_catalogue": false,
+   "files": [
+    "monastery_stone_floor_ao_2k.jpg",
+    "monastery_stone_floor_arm_2k.jpg",
+    "monastery_stone_floor_diff_2k.jpg",
+    "monastery_stone_floor_disp_2k.jpg",
+    "monastery_stone_floor_nor_gl_2k.jpg",
+    "monastery_stone_floor_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rock_face_01",
+   "type": "model",
+   "title": "Rock Face 01",
+   "authors": "Dario Barresi",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_face_01",
+   "in_catalogue": true,
+   "files": [
+    "rock_face_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "rock_face_02",
+   "type": "model",
+   "title": "Rock Face 02",
+   "authors": "Dario Barresi, Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_face_02",
+   "in_catalogue": true,
+   "files": [
+    "rock_face_02_1k.gltf"
+   ]
+  },
+  {
+   "id": "shrub_02",
+   "type": "model",
+   "title": "Shrub 02",
+   "authors": "Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/shrub_02",
+   "in_catalogue": true,
+   "files": [
+    "shrub_02_1k.blend"
+   ]
+  },
+  {
+   "id": "wicker_basket_01",
+   "type": "model",
+   "title": "Wicker Basket 01",
+   "authors": "Kuutti Siitonen",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wicker_basket_01",
+   "in_catalogue": true,
+   "files": [
+    "wicker_basket_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "wine_barrel_01",
+   "type": "model",
+   "title": "Wine Barrel 01",
+   "authors": "James Ray Cock",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wine_barrel_01",
+   "in_catalogue": true,
+   "files": [
+    "wine_barrel_01_1k.gltf"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "dr-tox-altrulan/pilgrim-handcart",
+   "section": "esc_comfy",
+   "file": "pilgrim-handcart.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "fisher_cottage",
+   "section": "wdi_meshy",
+   "file": "fisher_cottage.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "hay_cart",
+   "section": "scp_sets",
+   "file": "hay_cart.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "lira-calyx/field-recorder",
+   "section": "esc_comfy",
+   "file": "field-recorder.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lira-calyx/folding-field-table",
+   "section": "esc_comfy",
+   "file": "folding-field-table.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lira-calyx/hand-lamp",
+   "section": "esc_comfy",
+   "file": "hand-lamp.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/notebook",
+   "section": "esc_comfy",
+   "file": "notebook.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "rock_face_01",
+   "section": "polyhaven",
+   "file": "rock_face_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 8
+  },
+  {
+   "id": "rock_face_02",
+   "section": "polyhaven",
+   "file": "rock_face_02_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 5
+  },
+  {
+   "id": "shrub_02",
+   "section": "polyhaven",
+   "file": "shrub_02_1k.blend",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 25
+  },
+  {
+   "id": "stuffed-ones/guestbook",
+   "section": "esc_comfy",
+   "file": "guestbook.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/ladder-back-chair",
+   "section": "esc_comfy",
+   "file": "ladder-back-chair.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wdi_ext/flour_sack_pile",
+   "section": "library",
+   "file": "flour_sack_pile.glb",
+   "source": "Khronos glTF Blender I/O v5.2.40",
+   "licence": "owner's own (Meshy, owner's account); CREDITS row needed",
+   "count": 3
+  },
+  {
+   "id": "wdi_ext/hay_heap",
+   "section": "library",
+   "file": "hay_heap.glb",
+   "source": "Khronos glTF Blender I/O v5.2.40",
+   "licence": "owner's own (Meshy, owner's account); CREDITS row needed",
+   "count": 29
+  },
+  {
+   "id": "wdi_ext/hay_loose",
+   "section": "library",
+   "file": "hay_loose.glb",
+   "source": "Khronos glTF Blender I/O v5.2.40",
+   "licence": "owner's own (Meshy, owner's account); CREDITS row needed",
+   "count": 6
+  },
+  {
+   "id": "wicker_basket_01",
+   "section": "polyhaven",
+   "file": "wicker_basket_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 4
+  },
+  {
+   "id": "wine_barrel_01",
+   "section": "polyhaven",
+   "file": "wine_barrel_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 2
+  }
+ ],
+ "warnings": [
+  "the file links 1 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/shrub_02/shrub_02_1k.blend"
+ ],
+ "log": [
+  "0s built scene: 29 objects, 364 triangles, 1 cameras",
+  "0s esc lira-calyx/harvest-terrace: exterior, 17 pieces, 4 props, 1 scenes, tier 2",
+  "3s ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough",
+  "3s ph_texture gravel: diff, disp, nor_gl, rough",
+  "4s ground: 485 x 299 lines, 132664 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m",
+  "10s prop RF_harvest_terrace_Prop_table: 1 objects from folding-field-table.glb",
+  "12s prop RF_harvest_terrace_Prop_recorder: 1 objects from field-recorder.glb",
+  "12s props: 2 swapped, 2 without a usable model",
+  "154s interface: found 0 devices: ",
+  "154s storycam: plan: 14 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "155s storycam: set 100.6 x 40.6 x 25.6 m, exterior, floor 14.95; 0 doors, 1 entries, 2 lights, 0 lamps, 0 mirrors",
+  "962s storycam: placed 6 of 14 shots (18194 rays)",
+  "1071s checks: 11 cameras looked through, 0 re-aimed, 0 left out",
+  "1071s checks: 0 images relinked, 0 missing, 8 objects given a fallback material, 0 black materials",
+  "1071s ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough",
+  "1071s patch 0 texture aerial_grass_rock, 6 m, on RF_harvest_terrace_Ground, RF_harvest_terrace_Ground_Apron",
+  "1071s ph_texture monastery_stone_floor: ao, arm, diff, disp, nor_gl, rough",
+  "1071s patch 1 texture monastery_stone_floor, 3 m, on RF_harvest_terrace_Solid_threshing-floor",
+  "1071s ph_texture aerial_rocks_02: ao, arm, diff, disp, nor_gl, rough",
+  "1071s patch 2 texture aerial_rocks_02, 9 m, on RF_harvest_terrace_Solid_far-bank",
+  "1071s patch 3 hide 6 objects with what hangs on them (6): RF_harvest_terrace_Solid_grain-1, RF_harvest_terrace_Solid_grain-2, RF_harvest_terrace_Solid_sluice-house, RF_harvest_terrace_Solid_drowned-hut and 2 more",
+  "1071s prop RF_Fix_CragA_1: 1 objects from rock_face_01_1k.gltf",
+  "1072s patch 4 add_model 3 copies of prop rock_face_01, 17.66 x 14.01 x 12.23 m: RF_Fix_CragA_1, RF_Fix_CragA_2, RF_Fix_CragA_3",
+  "1072s prop RF_Fix_CragB_1: 1 objects from rock_face_02_1k.gltf",
+  "1072s patch 5 add_model 2 copies of prop rock_face_02, 14.56 x 11.70 x 12.76 m: RF_Fix_CragB_1, RF_Fix_CragB_2",
+  "1072s patch 6 add_model 1 copies of prop rock_face_01, 18.28 x 14.84 x 12.23 m: RF_Fix_CragEast_1",
+  "1072s patch 7 add_model 1 copies of prop rock_face_02, 13.52 x 10.86 x 11.85 m: RF_Fix_CragFar_1",
+  "1072s patch 8 duplicate 4 copies of RF_harvest_terrace_Dyke_wall-east_0: RF_Fix_Retain0_1, RF_Fix_Retain0_2, RF_Fix_Retain0_3, RF_Fix_Retain0_4",
+  "1072s patch 9 duplicate 4 copies of RF_harvest_terrace_Dyke_wall-east_1: RF_Fix_Retain1_1, RF_Fix_Retain1_2, RF_Fix_Retain1_3, RF_Fix_Retain1_4",
+  "1072s patch 10 duplicate 4 copies of RF_harvest_terrace_Dyke_wall-east_2: RF_Fix_Retain2_1, RF_Fix_Retain2_2, RF_Fix_Retain2_3, RF_Fix_Retain2_4",
+  "1072s patch 11 duplicate 4 copies of RF_harvest_terrace_Dyke_wall-east_3: RF_Fix_Retain3_1, RF_Fix_Retain3_2, RF_Fix_Retain3_3, RF_Fix_Retain3_4",
+  "1072s patch 12 duplicate 4 copies of RF_harvest_terrace_Dyke_wall-east_4: RF_Fix_Retain4_1, RF_Fix_Retain4_2, RF_Fix_Retain4_3, RF_Fix_Retain4_4",
+  "1072s patch 13 add_model 2 copies of prop rock_face_01, 8.50 x 11.00 x 7.91 m: RF_Fix_GorgeA_1, RF_Fix_GorgeA_2",
+  "1072s patch 14 add_model 2 copies of prop rock_face_02, 9.37 x 11.58 x 10.03 m: RF_Fix_GorgeB_1, RF_Fix_GorgeB_2",
+  "1072s patch 15 add_model 2 copies of prop rock_face_01, 15.45 x 20.00 x 14.39 m: RF_Fix_GorgeEnd_1, RF_Fix_GorgeEnd_2",
+  "1073s prop RF_Fix_SluiceHouse_1: 1 objects from fisher_cottage.glb",
+  "1073s patch 16 add_model 1 copies of prop fisher_cottage, 5.18 x 7.00 x 4.37 m: RF_Fix_SluiceHouse_1",
+  "1073s patch 17 add_model 1 copies of prop fisher_cottage, 5.00 x 3.70 x 3.12 m: RF_Fix_DrownedHut_1",
+  "1073s prop RF_Fix_Stook_1: 1 objects from hay_heap.glb",
+  "1074s patch 18 add_model 25 copies of library wdi_ext/hay_heap, 1.76 x 1.71 x 1.45 m: RF_Fix_Stook_1, RF_Fix_Stook_2, RF_Fix_Stook_3, RF_Fix_Stook_4 and 21 more",
+  "1075s patch 19 add_model 4 copies of library wdi_ext/hay_heap, 3.64 x 3.53 x 3.00 m: RF_Fix_Rick_1, RF_Fix_Rick_2, RF_Fix_Rick_3, RF_Fix_Rick_4",
+  "1075s prop RF_Fix_Straw_1: 1 objects from hay_loose.glb",
+  "1075s patch 20 add_model 6 copies of library wdi_ext/hay_loose, 3.68 x 2.93 x 0.68 m: RF_Fix_Straw_1, RF_Fix_Straw_2, RF_Fix_Straw_3, RF_Fix_Straw_4 and 2 more",
+  "1075s prop RF_Fix_HayCart_1: 1 objects from hay_cart.glb",
+  "1075s patch 21 add_model 2 copies of prop hay_cart, 4.90 x 3.17 x 1.90 m: RF_Fix_HayCart_1, RF_Fix_HayCart_2",
+  "1076s prop RF_Fix_GrainSacks_1: 1 objects from flour_sack_pile.glb",
+  "1076s patch 22 add_model 3 copies of library wdi_ext/flour_sack_pile, 1.42 x 1.31 x 1.15 m: RF_Fix_GrainSacks_1, RF_Fix_GrainSacks_2, RF_Fix_GrainSacks_3",
+  "1076s prop RF_Fix_Basket_1: 1 objects from wicker_basket_01_1k.gltf",
+  "1076s patch 23 add_model 4 copies of prop wicker_basket_01, 0.60 x 0.46 x 0.18 m: RF_Fix_Basket_1, RF_Fix_Basket_2, RF_Fix_Basket_3, RF_Fix_Basket_4",
+  "1077s prop RF_Fix_Handcart_1: 1 objects from pilgrim-handcart.glb",
+  "1077s patch 24 add_model 1 copies of prop dr-tox-altrulan/pilgrim-handcart, 2.44 x 2.37 x 1.49 m: RF_Fix_Handcart_1",
+  "1077s prop RF_Fix_Barrel_1: 4 objects from wine_barrel_01_1k.gltf",
+  "1077s patch 25 add_model 2 copies of prop wine_barrel_01, 0.77 x 0.78 x 0.90 m: RF_Fix_Barrel_1, RF_Fix_Barrel_2",
+  "1078s prop RF_Fix_Chair_1: 1 objects from ladder-back-chair.glb",
+  "1078s patch 26 add_model 1 copies of prop stuffed-ones/ladder-back-chair, 0.49 x 0.42 x 0.95 m: RF_Fix_Chair_1",
+  "1078s prop RF_Fix_Journal_1: 1 objects from notebook.glb",
+  "1078s patch 27 add_model 1 copies of prop missing-campsites/notebook, 0.17 x 0.24 x 0.05 m: RF_Fix_Journal_1",
+  "1080s prop RF_Fix_SluiceBook_1: 1 objects from guestbook.glb",
+  "1080s patch 28 add_model 1 copies of prop stuffed-ones/guestbook, 0.33 x 0.26 x 0.06 m: RF_Fix_SluiceBook_1",
+  "1080s prop RF_Fix_HandLamp_1: 1 objects from hand-lamp.glb",
+  "1080s patch 29 add_model 1 copies of prop lira-calyx/hand-lamp, 0.20 x 0.19 x 0.32 m: RF_Fix_HandLamp_1",
+  "1080s prop RF_Fix_Shrub_1: 12 objects from shrub_02_1k.blend",
+  "1081s patch 30 add_model 8 copies of prop shrub_02, 3.10 x 1.19 x 1.20 m: RF_Fix_Shrub_1, RF_Fix_Shrub_2, RF_Fix_Shrub_3, RF_Fix_Shrub_4 and 4 more",
+  "1082s patch 31 add_model 11 copies of prop shrub_02, 5.67 x 2.19 x 2.20 m: RF_Fix_SkyShrub_1, RF_Fix_SkyShrub_2, RF_Fix_SkyShrub_3, RF_Fix_SkyShrub_4 and 7 more",
+  "1083s patch 32 add_model 6 copies of prop shrub_02, 3.99 x 2.38 x 1.60 m: RF_Fix_SlopeShrub_1, RF_Fix_SlopeShrub_2, RF_Fix_SlopeShrub_3, RF_Fix_SlopeShrub_4 and 2 more",
+  "1083s patch 33 light_add RF_Fix_Light_LowSun SUN 5",
+  "1083s patch 34 light_set lt-b3-midlander-harvest-sun",
+  "1083s patch 35 light_set lt-b3-midlander-river-glow",
+  "1083s patch 36 light_add RF_Fix_Light_SluiceDoor POINT 60",
+  "1083s patch 37 exposure -1.60 -> -0.40",
+  "1093s patch 38 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "1103s patch 39 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "1116s patch 40 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted",
+  "1129s patch 41 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted",
+  "1142s patch 42 camera_pose RF_Cam_Story_06_high: position 1 of 3 accepted",
+  "1156s patch 43 camera_pose RF_Cam_Story_03_insert: position 1 of 3 accepted",
+  "1156s patch 44 camera_skip RF_Cam_Story_04_reveal: camera on the bare top of the far bank, nothing to see",
+  "1167s patch 45 camera_add RF_Cam_Fix_SluiceHouse: position 1 of 3 accepted",
+  "1176s patch 46 camera_add RF_Cam_Fix_HayCart: position 1 of 3 accepted",
+  "1176s patch harvest-terrace.json: 47 of 47 ops done, 0 failed",
+  "1176s WARNING the file links 1 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/shrub_02/shrub_02_1k.blend",
+  "1177s saved refined.blend: 364 -> 520086 triangles, 111 objects added"
+ ]
+}
