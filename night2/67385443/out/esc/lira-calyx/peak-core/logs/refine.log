@@ -1,0 +1,140 @@
+00:01.935  blend            | Read blend: "/workspace/job/out/esc/lira-calyx/peak-core/built.blend"
+[rf    1s] built scene: 40 objects, 646 triangles, 1 cameras
+[rf    1s] esc lira-calyx/peak-core: interior, 22 pieces, 11 props, 1 scenes, tier 3
+10:54:50 | INFO: Data are loaded, start creating Blender stuff
+10:54:50 | INFO: Blender create Mesh node board-table
+10:54:51 | INFO: glTF import finished in 0.70s
+[rf   58s] prop RF_peak_core_Prop_board-table: 1 objects from board-table.glb
+10:54:51 | INFO: Data are loaded, start creating Blender stuff
+10:54:51 | INFO: Blender create Mesh node aetheric-emitter
+10:54:51 | INFO: glTF import finished in 0.62s
+[rf   58s] prop RF_peak_core_Prop_emitter-5: 1 objects from aetheric-emitter.glb
+10:54:52 | INFO: Data are loaded, start creating Blender stuff
+10:54:52 | INFO: Blender create Mesh node crystal-cluster
+10:54:52 | INFO: glTF import finished in 0.67s
+[rf   59s] prop RF_peak_core_Prop_crystals-1: 1 objects from crystal-cluster.glb
+[rf   59s] props: 11 swapped, 0 without a usable model
+[rf  172s] interface: found 0 devices: 
+[rf  172s] storycam: plan: 14 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)
+[rf  172s] storycam: set 90.6 x 40.6 x 40.6 m, interior, floor 0.10; 0 doors, 1 entries, 3 lights, 0 lamps, 0 mirrors
+[rf  173s] storycam: placed 5 of 14 shots (13270 rays)
+[rf  199s] checks: 9 cameras looked through, 0 re-aimed, 0 left out
+[rf  199s] checks: 0 images relinked, 0 missing, 4 objects given a fallback material, 0 black materials
+[rf  199s] patch 0 duplicate 1 copies of RF_peak_core_Solid_dais: RF_Fix_Step_1
+[rf  199s] patch 1 scale RF_Fix_Step_1 by [1.05, 1.12, 0.5]
+[rf  199s] patch 2 duplicate 1 copies of RF_peak_core_Solid_dais: RF_Fix_Causeway_1
+[rf  199s] patch 3 scale RF_Fix_Causeway_1 by [1.27, 0.3, 0.42]
+[rf  199s] patch 4 duplicate 1 copies of RF_peak_core_WallCore_end-west-s: RF_Fix_TunnelBack_1
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf  199s] ph_texture rock_face_03: ao, arm, diff, disp, nor_gl, rough
+[rf  199s] patch 5 texture rock_face_03, 8 m, on RF_peak_core_WallCore_end-east, RF_peak_core_WallCore_end-west-lintel, RF_peak_core_WallCore_end-west-n, RF_peak_core_WallCore_end-west-s and 3 more
+[rf  199s] ph_texture rock_boulder_cracked: ao, arm, diff, disp, nor_gl, rough
+[rf  199s] patch 6 texture rock_boulder_cracked, 5 m, on RF_peak_core_Solid_rib-n1, RF_peak_core_Solid_rib-n2, RF_peak_core_Solid_rib-n3, RF_peak_core_Solid_rib-s1 and 2 more
+[rf  199s] ph_texture rocks_ground_02: ao, arm, diff, disp, nor_gl, rough
+[rf  199s] patch 7 texture rocks_ground_02, 4 m, on RF_peak_core_Solid_floor, RF_peak_core_Dust_floor_0_0, RF_peak_core_Dust_floor_0_1, RF_peak_core_Dust_floor_1_0 and 1 more
+[rf  199s] ph_texture monastery_stone_floor: ao, arm, diff, disp, nor_gl, rough
+[rf  199s] patch 8 texture monastery_stone_floor, 3 m, on RF_peak_core_Solid_dais
+[rf  199s] patch 9 material_set MAT_rf_lira_calyx_core_crystal_crystal: base_color, emission, emission_strength
+[rf  199s] patch 10 material_set MAT_rf_lira_calyx_amber_crystal: emission, emission_strength
+[rf  199s] patch 11 light_set lt-b4-core-crystal-mass, lt-b4-core-core-violet
+10:57:12 | INFO: Data are loaded, start creating Blender stuff
+10:57:12 | INFO: Blender create Mesh node 0
+10:57:14 | INFO: glTF import finished in 1.44s
+[rf  201s] prop RF_Fix_ShardL_1: 1 objects from esc_crystal_shard.glb
+[rf  201s] patch 12 add_model 1 copies of prop esc_crystal_shard, 5.70 x 3.34 x 5.69 m: RF_Fix_ShardL_1
+[rf  201s] patch 13 rotate RF_Fix_ShardL_1 euler [0, -30, 0]
+[rf  201s] patch 14 duplicate 9 copies of RF_Fix_ShardL_1: RF_Fix_CoreShard_1, RF_Fix_CoreShard_2, RF_Fix_CoreShard_3, RF_Fix_CoreShard_4 and 5 more
+[rf  201s] patch 15 material_assign MAT_rf_lira_calyx_core_crystal_crystal on RF_Fix_CoreShard_1_RF_Fix_ShardL_1_Mesh_0, RF_Fix_CoreShard_2_RF_Fix_ShardL_1_Mesh_0, RF_Fix_CoreShard_3_RF_Fix_ShardL_1_Mesh_0, RF_Fix_CoreShard_4_RF_Fix_ShardL_1_Mesh_0 and 8 more
+[rf  201s] patch 16 add_model 1 copies of prop lira-calyx/crystal-cluster, 2.83 x 2.33 x 2.80 m: RF_Fix_Geode_1
+[rf  201s] patch 17 rotate RF_Fix_Geode_1 euler [90, 0, 0]
+[rf  201s] patch 18 duplicate 4 copies of RF_Fix_Geode_1: RF_Fix_WallGeode_1, RF_Fix_WallGeode_2, RF_Fix_WallGeode_3, RF_Fix_WallGeode_4
+[rf  201s] patch 19 add_model 8 copies of prop lira-calyx/crystal-cluster, 1.73 x 1.58 x 1.40 m: RF_Fix_AmberFloor_1, RF_Fix_AmberFloor_2, RF_Fix_AmberFloor_3, RF_Fix_AmberFloor_4 and 4 more
+[rf  201s] patch 20 material_assign MAT_rf_lira_calyx_amber_crystal on RF_Fix_AmberFloor_1_RF_peak_core_Prop_crystals-1_crystal-cluster, RF_Fix_AmberFloor_2_RF_peak_core_Prop_crystals-1_crystal-cluster, RF_Fix_AmberFloor_3_RF_peak_core_Prop_crystals-1_crystal-cluster, RF_Fix_AmberFloor_4_RF_peak_core_Prop_crystals-1_crystal-cluster and 13 more
+10:57:15 | INFO: Data are loaded, start creating Blender stuff
+10:57:15 | INFO: Blender create Mesh node 0
+10:57:15 | INFO: glTF import finished in 0.23s
+[rf  202s] prop RF_Fix_BoulderL_1: 1 objects from boulder_set.glb
+[rf  203s] patch 21 add_model 11 copies of prop boulder_set, 6.50 x 5.99 x 3.14 m: RF_Fix_BoulderL_1, RF_Fix_BoulderL_2, RF_Fix_BoulderL_3, RF_Fix_BoulderL_4 and 7 more
+[rf  203s] patch 22 add_model 7 copies of prop boulder_set, 3.43 x 3.24 x 1.45 m: RF_Fix_BoulderM_1, RF_Fix_BoulderM_2, RF_Fix_BoulderM_3, RF_Fix_BoulderM_4 and 3 more
+[rf  204s] patch 23 add_model 8 copies of prop boulder_set, 1.30 x 1.20 x 0.63 m: RF_Fix_Rubble_1, RF_Fix_Rubble_2, RF_Fix_Rubble_3, RF_Fix_Rubble_4 and 4 more
+10:57:17 | INFO: Data are loaded, start creating Blender stuff
+10:57:17 | INFO: Blender create Mesh node split-boulder
+10:57:17 | INFO: glTF import finished in 0.54s
+[rf  204s] prop RF_Fix_Stalag_1: 1 objects from split-boulder.glb
+[rf  205s] patch 24 add_model 7 copies of prop missing-campsites/split-boulder, 5.00 x 3.86 x 1.79 m: RF_Fix_Stalag_1, RF_Fix_Stalag_2, RF_Fix_Stalag_3, RF_Fix_Stalag_4 and 3 more
+[rf  205s] ph_texture rock_face_03: ao, arm, diff, disp, nor_gl, rough
+[rf  205s] patch 25 texture rock_face_03, 3 m, on RF_Fix_BoulderL_10_Mesh_0, RF_Fix_BoulderL_11_Mesh_0, RF_Fix_BoulderL_1_Mesh_0.001, RF_Fix_BoulderL_2_Mesh_0 and 30 more
+10:57:18 | INFO: Data are loaded, start creating Blender stuff
+10:57:18 | INFO: Blender create Mesh node work-lamp
+10:57:19 | INFO: glTF import finished in 0.61s
+[rf  206s] prop RF_Fix_WorkLamp_1: 1 objects from work-lamp.glb
+[rf  206s] patch 26 add_model 4 copies of prop man-eater/work-lamp, 1.21 x 1.17 x 2.00 m: RF_Fix_WorkLamp_1, RF_Fix_WorkLamp_2, RF_Fix_WorkLamp_3, RF_Fix_WorkLamp_4
+10:57:19 | INFO: Data are loaded, start creating Blender stuff
+10:57:19 | INFO: Blender create Mesh node relay-beacon
+10:57:20 | INFO: glTF import finished in 0.74s
+[rf  207s] prop RF_Fix_Beacon_1: 1 objects from relay-beacon.glb
+[rf  209s] patch 27 add_model 6 copies of prop lira-calyx/relay-beacon, 0.70 x 0.76 x 1.60 m: RF_Fix_Beacon_1, RF_Fix_Beacon_2, RF_Fix_Beacon_3, RF_Fix_Beacon_4 and 2 more
+10:57:22 | INFO: Data are loaded, start creating Blender stuff
+10:57:22 | INFO: Blender create Mesh node switchboard-console
+10:57:23 | INFO: glTF import finished in 1.47s
+[rf  210s] prop RF_Fix_Switchboard_1: 1 objects from switchboard-console.glb
+[rf  210s] patch 28 add_model 1 copies of prop dr-tox-finale/switchboard-console, 1.63 x 1.90 x 2.80 m: RF_Fix_Switchboard_1
+10:57:23 | INFO: Data are loaded, start creating Blender stuff
+10:57:23 | INFO: Blender create Mesh node lab-console
+10:57:25 | INFO: glTF import finished in 1.17s
+[rf  212s] prop RF_Fix_Console_1: 1 objects from lab-console.glb
+[rf  212s] patch 29 add_model 2 copies of prop lira-calyx/lab-console, 0.90 x 1.51 x 1.30 m: RF_Fix_Console_1, RF_Fix_Console_2
+10:57:25 | INFO: Data are loaded, start creating Blender stuff
+10:57:25 | INFO: Blender create Mesh node log-cabinet
+10:57:26 | INFO: glTF import finished in 1.04s
+[rf  213s] prop RF_Fix_LogCabinet_1: 1 objects from log-cabinet.glb
+[rf  213s] patch 30 add_model 2 copies of prop lira-calyx/log-cabinet, 0.74 x 0.68 x 1.30 m: RF_Fix_LogCabinet_1, RF_Fix_LogCabinet_2
+10:57:26 | INFO: Data are loaded, start creating Blender stuff
+10:57:26 | INFO: Blender create Mesh node generator-cart
+10:57:27 | INFO: glTF import finished in 0.73s
+[rf  214s] prop RF_Fix_Generator_1: 1 objects from generator-cart.glb
+[rf  214s] patch 31 add_model 1 copies of prop dr-tox-fall/generator-cart, 1.23 x 1.23 x 1.20 m: RF_Fix_Generator_1
+10:57:27 | INFO: Data are loaded, start creating Blender stuff
+10:57:27 | INFO: Blender create Mesh node emitter-crate
+10:57:28 | INFO: glTF import finished in 1.13s
+[rf  215s] prop RF_Fix_EmitterCrate_1: 1 objects from emitter-crate.glb
+[rf  216s] patch 32 add_model 3 copies of prop lira-calyx/emitter-crate, 1.78 x 1.33 x 0.70 m: RF_Fix_EmitterCrate_1, RF_Fix_EmitterCrate_2, RF_Fix_EmitterCrate_3
+10:57:29 | INFO: Data are loaded, start creating Blender stuff
+10:57:29 | INFO: Blender create Mesh node folding-field-table
+10:57:29 | INFO: glTF import finished in 0.59s
+[rf  216s] prop RF_Fix_ChartTable_1: 1 objects from folding-field-table.glb
+[rf  216s] patch 33 add_model 1 copies of prop lira-calyx/folding-field-table, 0.99 x 0.69 x 0.88 m: RF_Fix_ChartTable_1
+[rf  216s] patch 34 move RF_peak_core_Story_node-chart to [-11.0, 2.3, 1.35]
+[rf  217s] patch 35 drop 1 of 1 objects stand: RF_peak_core_Story_node-chart
+[rf  217s] patch 36 light_add RF_Fix_Light_Fill AREA 18000
+[rf  217s] patch 37 light_add RF_Fix_Light_CoreN AREA 2500
+[rf  217s] patch 38 light_add RF_Fix_Light_CoreS AREA 2500
+[rf  217s] patch 39 light_add RF_Fix_Light_CoreW AREA 2500
+[rf  217s] patch 40 light_add RF_Fix_Light_Amber1 POINT 1000
+[rf  217s] patch 41 light_add RF_Fix_Light_Amber2 POINT 1000
+[rf  217s] patch 42 light_add RF_Fix_Light_Amber3 POINT 1000
+[rf  217s] patch 43 light_add RF_Fix_Light_Amber4 POINT 1000
+[rf  217s] patch 44 light_add RF_Fix_Light_Amber5 POINT 1000
+[rf  217s] patch 45 light_add RF_Fix_Light_LampN POINT 250
+[rf  217s] patch 46 light_add RF_Fix_Light_LampS POINT 250
+[rf  217s] patch 47 light_add RF_Fix_Light_Station POINT 350
+[rf  217s] patch 48 light_add RF_Fix_Light_Tunnel POINT 500
+[rf  220s] patch 49 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf  223s] patch 50 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf  225s] patch 51 camera_pose b4-core: position 1 of 3 accepted
+[rf  226s] patch 52 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted
+[rf  229s] patch 53 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted
+[rf  230s] patch 54 camera_pose RF_Cam_Story_03_low: position 1 of 3 accepted
+[rf  233s] patch 55 camera_pose RF_Cam_Story_04_silhouette: position 1 of 3 accepted
+[rf  235s] patch 56 camera_pose RF_Cam_Story_05_insert: position 1 of 3 accepted
+[rf  240s] patch 57 camera_add RF_Cam_Fix_Station: position 1 of 3 accepted
+[rf  243s] patch 58 camera_add RF_Cam_Fix_Array: position 1 of 3 accepted
+[rf  243s] patch peak-core.json: 59 of 59 ops done, 0 failed
+Info: Packed 17 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  244s] saved refined.blend: 646 -> 1525424 triangles, 72 objects added
+[rf  244s] REFINE OK lira-calyx/peak-core in 244s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
