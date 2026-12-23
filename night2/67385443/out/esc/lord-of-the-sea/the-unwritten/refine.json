@@ -1,0 +1,461 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "lord-of-the-sea",
+ "scene": "lord-of-the-sea/the-unwritten",
+ "tag": "the_unwritten",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/lord-of-the-sea/the-unwritten/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 15:32:07",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 11.1,
+  "measure_after": 0.2,
+  "checks": 0.2,
+  "patch": 7.2,
+  "pack": 0.0,
+  "save": 1.1,
+  "total": 20.5
+ },
+ "tris_before": {
+  "objects": 18,
+  "tris": 10368,
+  "tris_with_instances": 10368
+ },
+ "script": "/workspace/job/refine/esc/lord_of_the_sea/refine_lord_of_the_sea.py",
+ "refine": {
+  "fits": {
+   "gullwife-boat": {
+    "model_dims_m": [
+     5.57,
+     12.0,
+     9.967
+    ],
+    "box_m": [
+     4.0,
+     12.0,
+     10.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0033,
+    "worst_side_ratio": 1.4
+   }
+  },
+  "changed": [
+   "sea -> open water, 485 x 514 lines, swell 0.50 m",
+   "sea -> family construction",
+   "rock-1 -> bevelled solid, rock",
+   "rock-1-surf -> bevelled solid, snow",
+   "rock-2 -> bevelled solid, rock",
+   "rock-2-surf -> bevelled solid, snow",
+   "rock-3 -> bevelled solid, rock",
+   "rock-3-surf -> bevelled solid, snow",
+   "rock-4 -> bevelled solid, rock",
+   "rock-4-surf -> bevelled solid, snow",
+   "rock-5 -> bevelled solid, rock",
+   "rock-5-surf -> bevelled solid, snow",
+   "rock-6 -> bevelled solid, rock",
+   "rock-6-surf -> bevelled solid, snow",
+   "fog-bank-1 -> family construction",
+   "fog-bank-2 -> family construction",
+   "fog-bank-3 -> family construction",
+   "fog-bank-4 -> family construction",
+   "12 shell solids roughened as rock/snow/thatch (84072 points)",
+   "prop gullwife-boat -> model gullwife-boat",
+   "gullwife-boat: let down 1.0 m into the water",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: black flecks lifted in 1 baked textures: Material_0 (normal map 3.4% steep: strength 1.0 -> 0.3)",
+   "story cameras: 2 placed from 5 beats"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     121.888,
+     286.892,
+     3.2
+    ],
+    "look_at": [
+     120.0,
+     300.0,
+     1.0
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s-unwritten",
+    "why": "the place from a little above head height",
+    "openness": 9.73
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     -300.0,
+     1.688
+    ],
+    "look_at": [
+     80,
+     250,
+     4
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s-unwritten",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 2.43
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     108.0,
+     291.0,
+     3.5
+    ],
+    "look_at": [
+     120.0,
+     300.0,
+     2.5
+    ],
+    "lens_mm": 40,
+    "lit_as_scene": "s-unwritten",
+    "why": "the Gullwife boat close to, from the water"
+   },
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Story_02_dutch"
+  ],
+  "lights": [
+   {
+    "scene": "s-unwritten",
+    "key": "cloud-break",
+    "type": "SPOT",
+    "energy": 60000,
+    "world_strength": 0.45,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "rock masses (cliffs and crags, not ground): rock-1, rock-2, rock-3, rock-4, rock-5, rock-6",
+   "1 water piece(s) as open water with swell and chop",
+   "prop 'gullwife-boat' moved -0.469 m to stand on what is under it",
+   "exposure: every scene +0.4 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 1 (establishing, place) not placed: too few things in frame x29, mostly sky x3",
+   "storycam: shot 2 (entrance, arrival) not placed: below eye height x3",
+   "storycam: shot 3 (reveal, boat) not placed: subject share 1.00 off x34, below eye height x17, mostly sky x15",
+   "storycam: shot 4 (silhouette, boat) not placed: no candidates",
+   "storycam: shot 5 (low, rocks) not placed: against or inside geometry x96, in the floor x96",
+   "storycam: shot 6 (leading, fog) not placed: no candidates",
+   "storycam: shot 7 (high, wide) not placed: not high x64"
+  ]
+ },
+ "added_objects": 25,
+ "cameras": {
+  "kept": [
+   "s-unwritten"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Story_02_dutch",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 18,
+  "tris": 753512,
+  "tris_with_instances": 753512
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 6,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.174,
+     "objects": 2,
+     "top_object": "RF_the_unwritten_Prop_gullwife-boat_gullwife-boat.001",
+     "top_share": 0.507,
+     "plane_share": 0.326,
+     "thing_share": 0.507,
+     "one_plane": false,
+     "median_m": 14.76
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.542,
+     "objects": 2,
+     "top_object": "RF_the_unwritten_Sea_sea",
+     "top_share": 0.444,
+     "plane_share": 0.431,
+     "thing_share": 0.444,
+     "one_plane": false,
+     "median_m": 11.54
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.285,
+     "objects": 2,
+     "top_object": "RF_the_unwritten_Sea_sea",
+     "top_share": 0.549,
+     "plane_share": 0.549,
+     "thing_share": 0.549,
+     "one_plane": false,
+     "median_m": 10.5
+    },
+    "RF_Cam_Story_01_low": {
+     "miss": 0.771,
+     "objects": 2,
+     "top_object": "RF_the_unwritten_Sea_sea",
+     "top_share": 0.222,
+     "plane_share": 0.222,
+     "thing_share": 0.222,
+     "one_plane": false,
+     "median_m": 6.87
+    },
+    "RF_Cam_Story_02_dutch": {
+     "miss": 0.444,
+     "objects": 3,
+     "top_object": "RF_the_unwritten_Sea_sea",
+     "top_share": 0.521,
+     "plane_share": 0.514,
+     "thing_share": 0.521,
+     "one_plane": false,
+     "median_m": 8.4
+    },
+    "s-unwritten": {
+     "miss": 0.556,
+     "objects": 2,
+     "top_object": "RF_the_unwritten_Sea_sea",
+     "top_share": 0.431,
+     "plane_share": 0.444,
+     "thing_share": 0.431,
+     "one_plane": true,
+     "median_m": 38.72
+    }
+   }
+  },
+  "materials": {
+   "objects": 18,
+   "materials": 5,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.2
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/lord-of-the-sea/the-unwritten.json",
+  "ops": 37,
+  "done": 37,
+  "failed": [],
+  "notes": [
+   "op 19: no surface to give a material (empties?), left alone: RF_Fix_StackEastLow_1, RF_Fix_StackEast_1, RF_Fix_StackFar_1, RF_Fix_StackWestLow_1 and 1 more",
+   "op 34: RF_Cam_Fix_Masthead films story frame 1, like s-unwritten, the nearest camera",
+   "op 35: RF_Cam_Fix_Deck films story frame 1, like RF_Cam_Detail, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_Deck",
+   "RF_Cam_Fix_Masthead",
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Story_02_dutch",
+   "RF_Cam_Wide",
+   "s-unwritten"
+  ],
+  "seconds": 7.2
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 47110998,
+ "polyhaven": [
+  {
+   "id": "rock_07",
+   "type": "model",
+   "title": "Rock 07",
+   "authors": "Jenelle van Heerden",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_07",
+   "in_catalogue": true,
+   "files": [
+    "rock_07_1k.gltf"
+   ]
+  },
+  {
+   "id": "rock_moss_set_01",
+   "type": "model",
+   "title": "Rock Moss Set 01",
+   "authors": "Kless Gyzen",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_moss_set_01",
+   "in_catalogue": true,
+   "files": [
+    "rock_moss_set_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "seaside_rock",
+   "type": "texture",
+   "title": "Seaside Rock",
+   "authors": "Dimitrios Savva",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/seaside_rock",
+   "in_catalogue": true,
+   "files": [
+    "seaside_rock_ao_2k.jpg",
+    "seaside_rock_arm_2k.jpg",
+    "seaside_rock_diff_2k.jpg",
+    "seaside_rock_disp_2k.jpg",
+    "seaside_rock_nor_gl_2k.jpg",
+    "seaside_rock_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "lord-of-the-sea/dinghy",
+   "section": "esc_comfy",
+   "file": "dinghy.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/gullwife-boat",
+   "section": "esc_comfy",
+   "file": "gullwife-boat.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/ship-lantern",
+   "section": "esc_comfy",
+   "file": "ship-lantern.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "rock_07",
+   "section": "polyhaven",
+   "file": "rock_07_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 5
+  },
+  {
+   "id": "rock_moss_set_01",
+   "section": "polyhaven",
+   "file": "rock_moss_set_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 5
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "1s built scene: 23 objects, 10368 triangles, 1 cameras",
+  "1s esc lord-of-the-sea/the-unwritten: exterior, 17 pieces, 1 props, 1 scenes, tier 3",
+  "8s prop RF_the_unwritten_Prop_gullwife-boat: 1 objects from gullwife-boat.glb",
+  "9s props: 1 swapped, 0 without a usable model",
+  "10s interface: found 0 devices: ",
+  "10s storycam: plan: 14 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "10s storycam: set 2000.6 x 2000.6 x 80.6 m, exterior, floor -0.19; 0 doors, 1 entries, 2 lights, 0 lamps, 0 mirrors",
+  "12s storycam: placed 2 of 14 shots (18467 rays)",
+  "12s checks: 6 cameras looked through, 0 re-aimed, 0 left out",
+  "12s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "12s patch 0 hide 7 objects with what hangs on them (7): RF_the_unwritten_Solid_rock-1-surf, RF_the_unwritten_Solid_rock-2-surf, RF_the_unwritten_Solid_rock-3-surf, RF_the_unwritten_Solid_rock-4-surf and 3 more",
+  "12s patch 1 move RF_the_unwritten_PropFit_gullwife-boat to [2.0, -268.0, -1.57]",
+  "12s patch 2 rotate RF_the_unwritten_PropFit_gullwife-boat euler [-2, 9, 292]",
+  "12s patch 3 move interact-s-unwritten-0-gullwife-boat to [2.48, -268.7, 3.68]",
+  "13s prop RF_Fix_ReefNear_1: 6 objects from rock_moss_set_01_1k.gltf",
+  "13s patch 4 add_model 1 copies of prop rock_moss_set_01, 17.05 x 14.92 x 3.09 m: RF_Fix_ReefNear_1",
+  "13s patch 5 add_model 1 copies of prop rock_moss_set_01, 28.37 x 24.28 x 5.30 m: RF_Fix_ReefWest_1",
+  "13s patch 6 add_model 1 copies of prop rock_moss_set_01, 58.12 x 67.73 x 14.58 m: RF_Fix_FootWest_1",
+  "13s patch 7 add_model 1 copies of prop rock_moss_set_01, 78.10 x 64.75 x 15.91 m: RF_Fix_FootEast_1",
+  "13s patch 8 add_model 1 copies of prop rock_moss_set_01, 107.99 x 107.97 x 19.88 m: RF_Fix_FootFar_1",
+  "14s prop RF_Fix_StackWest_1: 1 objects from rock_07_1k.gltf",
+  "14s patch 9 add_model 1 copies of prop rock_07, 17.93 x 34.00 x 15.26 m: RF_Fix_StackWest_1",
+  "14s patch 10 rotate RF_Fix_StackWest_1 euler [62, 14, 20]",
+  "14s patch 11 add_model 1 copies of prop rock_07, 12.66 x 24.00 x 10.77 m: RF_Fix_StackWestLow_1",
+  "14s patch 12 rotate RF_Fix_StackWestLow_1 euler [50, -14, 150]",
+  "14s patch 13 add_model 1 copies of prop rock_07, 20.04 x 38.00 x 17.05 m: RF_Fix_StackEast_1",
+  "14s patch 14 rotate RF_Fix_StackEast_1 euler [64, -16, 205]",
+  "14s patch 15 add_model 1 copies of prop rock_07, 13.71 x 26.00 x 11.67 m: RF_Fix_StackEastLow_1",
+  "14s patch 16 rotate RF_Fix_StackEastLow_1 euler [48, 12, 330]",
+  "14s patch 17 add_model 1 copies of prop rock_07, 25.31 x 48.00 x 21.54 m: RF_Fix_StackFar_1",
+  "14s patch 18 rotate RF_Fix_StackFar_1 euler [60, 10, 40]",
+  "14s ph_texture seaside_rock: ao, arm, diff, disp, nor_gl, rough",
+  "14s patch 19 texture seaside_rock, 5 m, on RF_the_unwritten_Solid_rock-2, RF_the_unwritten_Solid_rock-3, RF_the_unwritten_Solid_rock-4, RF_the_unwritten_Solid_rock-5 and 6 more",
+  "16s prop RF_Fix_Dinghy_1: 1 objects from dinghy.glb",
+  "16s patch 20 add_model 1 copies of prop lord-of-the-sea/dinghy, 3.87 x 2.48 x 1.55 m: RF_Fix_Dinghy_1",
+  "18s prop RF_Fix_Lantern_1: 1 objects from ship-lantern.glb",
+  "18s patch 21 add_model 1 copies of prop lord-of-the-sea/ship-lantern, 0.27 x 0.28 x 0.50 m: RF_Fix_Lantern_1",
+  "18s patch 22 light_add RF_Fix_Light_Lantern POINT 40",
+  "18s patch 23 light_add RF_Fix_Light_CloudBreak SUN 3",
+  "18s patch 24 move RF_the_unwritten_Fog_fog-bank-1 to [-30, -136, 4]",
+  "18s patch 25 scale RF_the_unwritten_Fog_fog-bank-1 by [2.4, 1.0, 0.6]",
+  "18s patch 26 move RF_the_unwritten_Fog_fog-bank-2 to [90, -20, 4]",
+  "18s patch 27 scale RF_the_unwritten_Fog_fog-bank-2 by [2.0, 1.0, 0.6]",
+  "19s patch 28 camera_pose s-unwritten: position 1 of 3 accepted",
+  "19s patch 29 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "19s patch 30 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "19s patch 31 camera_pose RF_Cam_Detail: position 1 of 3 accepted",
+  "19s patch 32 camera_pose RF_Cam_Story_01_low: position 1 of 3 accepted",
+  "19s patch 33 camera_pose RF_Cam_Story_02_dutch: position 1 of 3 accepted",
+  "19s patch 34 camera_add RF_Cam_Fix_Masthead: position 1 of 3 accepted",
+  "19s patch 35 camera_add RF_Cam_Fix_Deck: position 1 of 3 accepted",
+  "19s patch 36 exposure -1.60 -> -1.10",
+  "19s patch the-unwritten.json: 37 of 37 ops done, 0 failed",
+  "20s saved refined.blend: 10368 -> 753512 triangles, 25 objects added"
+ ]
+}
