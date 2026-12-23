@@ -1,0 +1,212 @@
+{
+  "game": "dr-tox-finale",
+  "location": "central-hub",
+  "scene": "s3_hub_gallery",
+  "materials": {
+    "steel": {
+      "color": [
+        0.36,
+        0.39,
+        0.4
+      ],
+      "roughness": 0.6,
+      "metallic": 0.6
+    },
+    "grate": {
+      "color": [
+        0.25,
+        0.26,
+        0.27
+      ],
+      "roughness": 0.7,
+      "metallic": 0.5
+    },
+    "glass": {
+      "color": [
+        0.68,
+        0.77,
+        0.8
+      ],
+      "roughness": 0.05,
+      "metallic": 0.1
+    },
+    "plant-light": {
+      "color": [
+        0.93,
+        0.95,
+        0.94
+      ],
+      "roughness": 0.4,
+      "emission": 2.0
+    },
+    "concrete": {
+      "color": [
+        0.4,
+        0.45,
+        0.45
+      ],
+      "roughness": 0.9
+    }
+  },
+  "pieces": [
+    {
+      "id": "core-floor",
+      "shape": "cylinder",
+      "role": "floor",
+      "size_m": [
+        28,
+        28,
+        0.3
+      ],
+      "location": [
+        0,
+        0,
+        -0.15
+      ],
+      "material": "steel"
+    },
+    {
+      "id": "gallery-floor",
+      "shape": "cylinder",
+      "role": "floor",
+      "size_m": [
+        44,
+        44,
+        0.2
+      ],
+      "location": [
+        0,
+        0,
+        -0.3
+      ],
+      "material": "grate"
+    },
+    {
+      "id": "drum",
+      "shape": "cylinder",
+      "role": "wall",
+      "size_m": [
+        28.4,
+        28.4,
+        22
+      ],
+      "location": [
+        0,
+        0,
+        11
+      ],
+      "material": "glass"
+    },
+    {
+      "id": "drum-cap",
+      "shape": "cylinder",
+      "role": "ceiling",
+      "size_m": [
+        30,
+        30,
+        0.6
+      ],
+      "location": [
+        0,
+        0,
+        22.3
+      ],
+      "material": "steel"
+    },
+    {
+      "id": "outer-wall",
+      "shape": "cylinder",
+      "role": "wall",
+      "size_m": [
+        48,
+        48,
+        24
+      ],
+      "location": [
+        0,
+        0,
+        12
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "breach",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        3,
+        0.5,
+        3.2
+      ],
+      "location": [
+        0,
+        -14,
+        1.6
+      ],
+      "material": "glass"
+    },
+    {
+      "id": "plant-strip",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        20,
+        0.3,
+        0.3
+      ],
+      "location": [
+        0,
+        6,
+        18
+      ],
+      "material": "plant-light"
+    },
+    {
+      "id": "duct-mouth",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        1.6,
+        1.0,
+        1.6
+      ],
+      "location": [
+        0,
+        -23.5,
+        2.0
+      ],
+      "material": "steel"
+    }
+  ],
+  "light_colors": {
+    "plant-through": [
+      0.93,
+      0.95,
+      0.94
+    ],
+    "emitters": [
+      0.97,
+      0.9,
+      0.7
+    ]
+  },
+  "player_start": {
+    "location": [
+      5,
+      -18.5,
+      0
+    ],
+    "facing_deg": 300
+  },
+  "interactions": [
+    {
+      "prop": "rail-1",
+      "verb": "Say the word"
+    },
+    {
+      "prop": "door",
+      "verb": "Seal the breach",
+      "leads_to": "s1_panes_2"
+    }
+  ]
+}

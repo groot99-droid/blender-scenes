@@ -1,0 +1,187 @@
+{
+ "scene": "dr-tox-finale/central-hub",
+ "props": [
+  {
+   "id": "door_plate",
+   "type": "plaque",
+   "what": "The inner door's plate: RCC (in Altrulan it is the shrine's plate).",
+   "root": "RF_central_hub_Lore_door_plate",
+   "at": [
+    0.0,
+    -11.446,
+    1.75
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_central_hub_Prop_door_hub-door",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 3
+  },
+  {
+   "id": "order",
+   "type": "paper",
+   "what": "The order slip on the console.",
+   "root": "RF_central_hub_Lore_order",
+   "at": [
+    -6.324,
+    -3.0,
+    3.073
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_central_hub_Prop_switchboard_switchboard-console",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 1.3,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 2
+  },
+  {
+   "id": "cup_core",
+   "type": "mug",
+   "what": "A tin cup left on the console.",
+   "root": "RF_central_hub_Lore_cup_core",
+   "at": [
+    -5.595,
+    -3.0,
+    2.82
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_central_hub_Prop_switchboard_switchboard-console",
+   "gap_mm": 0.4,
+   "spread_mm": 0.45,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 3
+  }
+ ],
+ "screens": [
+  {
+   "id": "plant",
+   "on": "prop:switchboard",
+   "made": [
+    "RF_central_hub_UI_Screen_01"
+   ],
+   "centre": [
+    -5.251,
+    -3.146,
+    2.202
+   ],
+   "png": "central-hub__plant.png",
+   "layout": null,
+   "what": "The plant board on the switchboard."
+  }
+ ],
+ "panels": [
+  {
+   "id": "patch",
+   "on": "prop:switchboard",
+   "made": [
+    "RF_central_hub_UI_Panel_01"
+   ],
+   "centre": [
+    -5.199,
+    -3.152,
+    1.412
+   ],
+   "png": null,
+   "layout": "switches3",
+   "what": "The circuit switches."
+  },
+  {
+   "id": "key_reader",
+   "on": "prop:door",
+   "made": [
+    "RF_central_hub_UI_Panel_02"
+   ],
+   "centre": [
+    -0.0,
+    -11.449,
+    1.3
+   ],
+   "png": null,
+   "layout": "reader",
+   "what": "Cally's key slot at the inner door."
+  }
+ ],
+ "found": [],
+ "beats": [
+  {
+   "id": "breach",
+   "kind": [
+    "ots",
+    "silhouette"
+   ],
+   "esc_scene": "s3_hub_gallery",
+   "focus": "['piece:breach', 'prop:rail-1']"
+  },
+  {
+   "id": "door",
+   "kind": [
+    "low",
+    "insert"
+   ],
+   "esc_scene": "s3_hub_door",
+   "focus": "['prop:door', 'panel:key_reader']"
+  },
+  {
+   "id": "lamp",
+   "kind": [
+    "insert",
+    "silhouette"
+   ],
+   "esc_scene": "s3_hub_core",
+   "focus": "['prop:balance', 'prop:lamp']"
+  },
+  {
+   "id": "board",
+   "kind": "insert",
+   "esc_scene": "s3_hub_core",
+   "focus": "screen:plant"
+  },
+  {
+   "id": "switches",
+   "kind": "insert",
+   "esc_scene": "s3_hub_core",
+   "focus": "panel:patch"
+  },
+  {
+   "id": "handlers",
+   "kind": "low",
+   "esc_scene": "s3_reset_heart",
+   "focus": "['prop:handler-1', 'prop:handler-2']"
+  },
+  {
+   "id": "green",
+   "kind": "high",
+   "esc_scene": "s3_green_core",
+   "focus": "['prop:door']"
+  }
+ ],
+ "problems": [
+  "lore prop hatch_stencil left out: conform: the surface under it is too steep; not a wall (normal z 0.37); ok; wall not flat under a corner"
+ ],
+ "hidden": [
+  {
+   "token": "re:_(FloorFit|DressingFit)_(road-flare)_\\d+$",
+   "objects": 6,
+   "why": "road flares stood on end"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_entrance",
+  "RF_Cam_Story_02_insert",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_silhouette",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_insert",
+  "RF_Cam_Story_07_low",
+  "RF_Cam_Story_08_dutch"
+ ]
+}
