@@ -1,0 +1,156 @@
+{
+ "scene": "behind-the-peephole/back-office",
+ "props": [
+  {
+   "id": "standing_booking",
+   "type": "paper",
+   "what": "A carbon of the standing booking: fourth floor, rooms 401 to 406, one payer.",
+   "root": "RF_back_office_Lore_standing_booking",
+   "at": [
+    1.83,
+    0.36,
+    1.01
+   ],
+   "scenes": null,
+   "tries": 20,
+   "support": "RF_back_office_Model_manager-desk_desk",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 0.0,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 0
+  },
+  {
+   "id": "manager_cup",
+   "type": "cup",
+   "what": "The night manager's tea, gone cold.",
+   "root": "RF_back_office_Lore_manager_cup",
+   "at": [
+    2.046,
+    0.952,
+    0.834
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_back_office_Model_manager-desk_desk",
+   "gap_mm": 0.4,
+   "spread_mm": 0.01,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 2
+  },
+  {
+   "id": "clock_face",
+   "type": "clock",
+   "what": "The lobby clock's twin over the safe: 02:08.",
+   "root": "RF_back_office_Lore_clock_face",
+   "at": [
+    -2.488,
+    0.8,
+    2.0
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_back_office_Wall_x-258_-200_p_Plaster",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  },
+  {
+   "id": "safe_plate",
+   "type": "plaque",
+   "what": "The safe maker's plate.",
+   "root": "RF_back_office_Lore_safe_plate",
+   "at": [
+    -0.4,
+    1.412,
+    0.78
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_back_office_Prop_safe_safe.001",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "safe",
+   "kind": [
+    "low"
+   ],
+   "esc_scene": null,
+   "focus": "['prop:safe']"
+  },
+  {
+   "id": "dial",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "{'min': [-0.55, 1.28, 0.45], 'max': [-0.15, 1.38, 0.8]}"
+  },
+  {
+   "id": "booking",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "lore:standing_booking"
+  },
+  {
+   "id": "clock",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "lore:clock_face"
+  },
+  {
+   "id": "hide",
+   "kind": [
+    "reveal",
+    "high"
+   ],
+   "esc_scene": null,
+   "focus": "['prop:door', 'prop:coat-stand']"
+  },
+  {
+   "id": "glass",
+   "kind": [
+    "silhouette",
+    "reveal"
+   ],
+   "esc_scene": null,
+   "focus": "['piece:frosted-window']"
+  },
+  {
+   "id": "tea",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "lore:manager_cup"
+  }
+ ],
+ "problems": [],
+ "hidden": [
+  {
+   "token": "re:_Solid_wall-clock",
+   "objects": 1,
+   "why": "replaced by lore prop clock_face"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_low",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_insert",
+  "RF_Cam_Story_07_high",
+  "RF_Cam_Story_08_insert"
+ ]
+}
