@@ -1,0 +1,310 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "store_levels",
+ "scene": "store_itn_street",
+ "tag": "store_itn_street",
+ "tier": 2,
+ "built": "/workspace/job/out/lot/store_itn_street/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 07:10:33",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.1,
+  "import_script": 0.1,
+  "refine": 391.2,
+  "measure_after": 0.1,
+  "checks": 5.0,
+  "patch": 0.0,
+  "pack": 0.0,
+  "save": 0.6,
+  "total": 398.4
+ },
+ "tris_before": {
+  "objects": 52,
+  "tris": 424528,
+  "tris_with_instances": 424528
+ },
+ "script": "/workspace/job/refine/lot/store_levels/refine_store_levels.py",
+ "refine": {
+  "changed": [
+   "beyond the set: open ground to the horizon, 60 town blocks in the distance, a few windows lit (the set no longer floats in the void)",
+   "6 story cameras (storycam: establishing, entrance, the beats street, lights, gate, news, extras)",
+   "4 more cameras of our own: the story subjects storycam could not frame, then eye-level views down the longest sightlines (RF_Cam_Beat_street, RF_Cam_Beat_lights, RF_Cam_Beat_gate, RF_Cam_Set_00)",
+   "6 unlit LowPolyProp materials (flat emission) now lit surfaces: painted metal and plastic with shading and a fine bump",
+   "7 parked cars are Meshy models now (hatchbacks, saloons, estates, a pickup, vans) at the game's own footprints; 9 low-poly car objects to RF_replaced",
+   "the flat near-black SR_Road sheet (coplanar with the textured City_asphalt, the two flickering into a black void) to RF_replaced: the road is the textured tarmac now",
+   "2 tarmac/paving materials wet after rain: darker (x0.5), with mirror-wet streaks and damp patches instead of one sheen",
+   "4 tarmac/paving materials wet after rain: darker (x0.55), with mirror-wet streaks and damp patches instead of one sheen",
+   "28 puddles standing on the asphalt and paving (mirror-still water, ragged edges)",
+   "260 pieces of litter (cans, cups, wrappers, cigarette ends, receipts) on the ground",
+   "120 wet leaves stuck to the ground",
+   "9 bin bags heaped by the bins",
+   "surface life spliced into 28 of the scene's 37 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "world: a dusk sky gradient at strength 0.75 (the game's world kept as World)",
+   "film light: the sun (RF_StoreItnStreet_Light_Sun) lowered to 6 degrees, warm, three-quarters against the main view for rim light and long shadows, 1.4 strength; the sky's fill cut to 100%",
+   "5 lamps lit inside the glowing fittings (street lamps, porch lights): they light the ground round them",
+   "1 dark window glass material(s) made glossy: the panes mirror the sky and the street",
+   "neon, lit windows and glowing signs brighter (4 shader nodes x2.2): the evening shows them",
+   "the street's lit windows dimmed to a third (2 shader nodes): they were all the same blown-out white",
+   "1 more cameras of our own: the story subjects storycam could not frame, then eye-level views down the longest sightlines (RF_Cam_Beat_gate)"
+  ],
+  "kept": [
+   "every project object (the levels' art, doors, colliders, zones, the CCTV housings): none deleted or renamed; the replaced cars are in RF_replaced"
+  ],
+  "cameras": [
+   "RF_Cam_Story_01_entrance",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_silhouette",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_dutch",
+   "RF_Cam_Story_06_reveal",
+   "RF_Cam_Beat_street",
+   "RF_Cam_Beat_lights",
+   "RF_Cam_Set_00"
+  ],
+  "lights": [
+   {
+    "name": "RF_StoreItnStreet_Light_Sun",
+    "kind": "SUN",
+    "role": "key (film: low, warm, against the view)",
+    "watts": 1.4
+   }
+  ],
+  "notes": [
+   "scene read: 52 meshes, 37 materials, 3 colliders from COL_ objects (0 wall, 0 floor, 0 ceiling, 0 step, 3 furniture boxes), 0 layout points",
+   "set cameras: 196 grid points (step 3.0 m, z 9.00), 196 on a floor, 43 pass the floor/ceiling test, 42 clear, 42 with a view over 6 m; 6 RF cameras already",
+   "cameras looked through and removed: RF_Cam_Beat_gate (inside a mesh)",
+   "set cameras: 196 grid points (step 3.0 m, z 9.00), 192 on a floor, 40 pass the floor/ceiling test, 39 clear, 39 with a view over 6 m; 9 RF cameras already",
+   "cameras looked through and removed: RF_Cam_Beat_gate (inside a mesh)",
+   "cameras after the look-through: RF_Cam_Beat_lights, RF_Cam_Beat_street, RF_Cam_Set_00, RF_Cam_Story_01_entrance, RF_Cam_Story_02_insert, RF_Cam_Story_03_silhouette, RF_Cam_Story_04_low, RF_Cam_Story_05_dutch, RF_Cam_Story_06_reveal",
+   "time of day: dusk after rain, the sky's last light, neon and lit windows carrying the street",
+   "no Meshy call made; models used are the Meshy catalogue already on the box (lot_*.glb)"
+  ]
+ },
+ "added_objects": 309,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Beat_lights",
+   "RF_Cam_Beat_street",
+   "RF_Cam_Set_00",
+   "RF_Cam_Story_01_entrance",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_silhouette",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_dutch",
+   "RF_Cam_Story_06_reveal"
+  ]
+ },
+ "tris_after": {
+  "objects": 325,
+  "tris": 795676,
+  "tris_with_instances": 796396
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 9,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Beat_lights": {
+     "miss": 0.0,
+     "objects": 13,
+     "top_object": "City_brick",
+     "top_share": 0.479,
+     "plane_share": 0.66,
+     "thing_share": 0.076,
+     "one_plane": false,
+     "median_m": 16.46
+    },
+    "RF_Cam_Beat_street": {
+     "miss": 0.0,
+     "objects": 16,
+     "top_object": "City_walk",
+     "top_share": 0.243,
+     "plane_share": 0.368,
+     "thing_share": 0.243,
+     "one_plane": false,
+     "median_m": 7.77
+    },
+    "RF_Cam_Set_00": {
+     "miss": 0.0,
+     "objects": 20,
+     "top_object": "City_asphalt",
+     "top_share": 0.181,
+     "plane_share": 0.354,
+     "thing_share": 0.181,
+     "one_plane": false,
+     "median_m": 13.99
+    },
+    "RF_Cam_Story_01_entrance": {
+     "miss": 0.0,
+     "objects": 15,
+     "top_object": "RF_StoreItnStreet_Car_02_part00",
+     "top_share": 0.312,
+     "plane_share": 0.368,
+     "thing_share": 0.312,
+     "one_plane": false,
+     "median_m": 4.44
+    },
+    "RF_Cam_Story_02_insert": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "City_walk",
+     "top_share": 0.375,
+     "plane_share": 0.382,
+     "thing_share": 0.375,
+     "one_plane": false,
+     "median_m": 2.22
+    },
+    "RF_Cam_Story_03_silhouette": {
+     "miss": 0.0,
+     "objects": 14,
+     "top_object": "City_brick",
+     "top_share": 0.208,
+     "plane_share": 0.333,
+     "thing_share": 0.181,
+     "one_plane": false,
+     "median_m": 17.77
+    },
+    "RF_Cam_Story_04_low": {
+     "miss": 0.0,
+     "objects": 16,
+     "top_object": "SR_NewsBox",
+     "top_share": 0.271,
+     "plane_share": 0.278,
+     "thing_share": 0.271,
+     "one_plane": false,
+     "median_m": 2.65
+    },
+    "RF_Cam_Story_05_dutch": {
+     "miss": 0.0,
+     "objects": 21,
+     "top_object": "City_brick",
+     "top_share": 0.188,
+     "plane_share": 0.271,
+     "thing_share": 0.16,
+     "one_plane": false,
+     "median_m": 13.17
+    },
+    "RF_Cam_Story_06_reveal": {
+     "miss": 0.0,
+     "objects": 14,
+     "top_object": "SR_BuildingL",
+     "top_share": 0.208,
+     "plane_share": 0.444,
+     "thing_share": 0.208,
+     "one_plane": false,
+     "median_m": 8.46
+    }
+   }
+  },
+  "materials": {
+   "objects": 329,
+   "materials": 58,
+   "fallback_given": {
+    "count": 4,
+    "list": [
+     {
+      "object": "RF_StoreItnStreet_Flakes_Leaf_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_StoreItnStreet_Flakes_Leaf_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_StoreItnStreet_Flakes_Leaf_2",
+      "kind": "default"
+     },
+     {
+      "object": "RF_StoreItnStreet_Flakes_Leaf_3",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.2,
+   "cameras": 4.8
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 65886014,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "1s built scene: 56 objects, 424528 triangles, 0 cameras",
+  "1s note: scene read: 52 meshes, 37 materials, 3 colliders from COL_ objects (0 wall, 0 floor, 0 ceiling, 0 step, 3 furniture boxes), 0 layout points",
+  "2s changed: beyond the set: open ground to the horizon, 60 town blocks in the distance, a few windows lit (the set no longer floats in the void)",
+  "2s storycam: plan: 14 shots (0 cameras kept: none)",
+  "2s storycam: set 32.0 x 78.0 x 45.0 m, interior, floor 9.58; 3 doors, 0 entries, 0 lights, 3 lamps, 0 mirrors",
+  "12s storycam: placed 6 of 14 shots (40150 rays)",
+  "12s changed: 6 story cameras (storycam: establishing, entrance, the beats street, lights, gate, news, extras)",
+  "13s note: set cameras: 196 grid points (step 3.0 m, z 9.00), 196 on a floor, 43 pass the floor/ceiling test, 42 clear, 42 with a view over 6 m; 6 RF cameras already",
+  "13s changed: 4 more cameras of our own: the story subjects storycam could not frame, then eye-level views down the longest sightlines (RF_Cam_Beat_street, RF_Cam_Beat_lights, RF_Cam_Beat_gate, RF_Cam_Set_00)",
+  "13s changed: 6 unlit LowPolyProp materials (flat emission) now lit surfaces: painted metal and plastic with shading and a fine bump",
+  "379s changed: 7 parked cars are Meshy models now (hatchbacks, saloons, estates, a pickup, vans) at the game's own footprints; 9 low-poly car objects to RF_replaced",
+  "379s changed: the flat near-black SR_Road sheet (coplanar with the textured City_asphalt, the two flickering into a black void) to RF_replaced: the road is the textured tarmac now",
+  "379s changed: 2 tarmac/paving materials wet after rain: darker (x0.5), with mirror-wet streaks and damp patches instead of one sheen",
+  "379s changed: 4 tarmac/paving materials wet after rain: darker (x0.55), with mirror-wet streaks and damp patches instead of one sheen",
+  "379s changed: 28 puddles standing on the asphalt and paving (mirror-still water, ragged edges)",
+  "379s changed: 260 pieces of litter (cans, cups, wrappers, cigarette ends, receipts) on the ground",
+  "380s changed: 120 wet leaves stuck to the ground",
+  "382s changed: 9 bin bags heaped by the bins",
+  "383s changed: surface life spliced into 28 of the scene's 37 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "384s changed: world: a dusk sky gradient at strength 0.75 (the game's world kept as World)",
+  "384s changed: film light: the sun (RF_StoreItnStreet_Light_Sun) lowered to 6 degrees, warm, three-quarters against the main view for rim light and long shadows, 1.4 strength; the sky's fill cut to 100%",
+  "384s changed: 5 lamps lit inside the glowing fittings (street lamps, porch lights): they light the ground round them",
+  "384s changed: 1 dark window glass material(s) made glossy: the panes mirror the sky and the street",
+  "384s changed: neon, lit windows and glowing signs brighter (4 shader nodes x2.2): the evening shows them",
+  "384s changed: the street's lit windows dimmed to a third (2 shader nodes): they were all the same blown-out white",
+  "387s note: cameras looked through and removed: RF_Cam_Beat_gate (inside a mesh)",
+  "390s note: set cameras: 196 grid points (step 3.0 m, z 9.00), 192 on a floor, 40 pass the floor/ceiling test, 39 clear, 39 with a view over 6 m; 9 RF cameras already",
+  "390s changed: 1 more cameras of our own: the story subjects storycam could not frame, then eye-level views down the longest sightlines (RF_Cam_Beat_gate)",
+  "392s note: cameras looked through and removed: RF_Cam_Beat_gate (inside a mesh)",
+  "392s note: cameras after the look-through: RF_Cam_Beat_lights, RF_Cam_Beat_street, RF_Cam_Set_00, RF_Cam_Story_01_entrance, RF_Cam_Story_02_insert, RF_Cam_Story_03_silhouette, RF_Cam_Story_04_low, RF_Cam_Story_05_dutch, RF_Cam_Story_06_reveal",
+  "392s note: time of day: dusk after rain, the sky's last light, neon and lit windows carrying the street",
+  "393s note: no Meshy call made; models used are the Meshy catalogue already on the box (lot_*.glb)",
+  "398s checks: 9 cameras looked through, 0 re-aimed, 0 left out",
+  "398s checks: 0 images relinked, 0 missing, 4 objects given a fallback material, 0 black materials",
+  "398s saved refined.blend: 424528 -> 795676 triangles, 309 objects added"
+ ]
+}
