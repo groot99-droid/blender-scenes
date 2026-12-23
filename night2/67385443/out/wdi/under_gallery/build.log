@@ -1,0 +1,283 @@
+wdi.sh: under_gallery (caves) from /workspace/job/src/wdi/Who-Did-It-reland rev 0dd8afb6e7c6d5d26147f6f7e9888abdce22efc0, 16 threads, CUDA
++ /opt/blender/blender -b --factory-startup -t 16 --python-exit-code 1 --python tools/blender/meshy_cave_build.py -- --section /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_caves/undermere/gallery.json --out /workspace/job/out/wdi/under_gallery/build --no-bake --no-lightmap --glb --blend --built adit,bottom,domes,highlevel,ice,killas,levels,north,reach,rising,river,spar,swallow,well,white
+[cave] cave core: section gallery, 210 primitives (11 own)
+[cave]   rock between passages: 1 unjoined pairs within reach, 0 too close, 1.8 s
+[cave]   field + marching cubes: 386 active blocks of 1320, 559954 triangles, 44.5 s
+[cave]   decor: 1830 pieces (125080 triangles), 58 with collision (1508 triangles), 132.33 s
+[cave]   decor on the shell: 0 of 1812 pieces off it by over 0.03 m, worst {'piece': 1691, 'kind': 'helictite', 'gap': 0.013, 'at': [-23.82, 4.67, -10.09]}
+[cave]   flood: 44733 states reached, traps 0, undesigned 0, unguarded drops 0, 20.44 s
+[cave]   collision: 133682 raw, 53970 near the routes, 20722 decimated (8.3 s)
+[cave]   done: 559954 shell triangles, collision 22866, md5 9c3e260f38e7fdcd69f125c4b7b0ea88, 246.94 s, ok True
+/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_cave_build.py:1140: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_cave_build.py:1938: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_cave_build.py:1041: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_cave_build.py:2736: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w.use_nodes = True
+[cave] light: --no-bake stand-in (unshadowed)
+[cave] exposure: E 79.953 (lamp pool None), wdi_exposure 2.378414230005442
+[cave] seam light: 186409 vertices near the built seams written for the neighbour's stitch
+[cave] wall cards dressed as rock relief: {'um_gallery_form_rock_limestone': {'faces': 1408, 'scans': ['rock_01']}, 'um_gallery_form_speleothem_flowstone': {'faces': 2304, 'scans': ['rock_01']}}
+[cave] wall cards lit and drawn as the wall: {'um_gallery_form_rock_limestone': {'vertices': 891, 'faces_in_wall_material': 1408, 'pieces_kept_own': 0, 'pieces': 11, 'light_ratio_min': 1.0, 'light_ratio_median': 1.027}, 'um_gallery_form_speleothem_flowstone': {'vertices': 1458, 'faces_in_wall_material': 2304, 'pieces_kept_own': 0, 'pieces': 18, 'light_ratio_min': 1.0, 'light_ratio_median': 1.02}}
+[cave] stub ends faded into the ink: {'vertices': 31376, 'objects': 6, 'stubs': {'swallow_gallery': {'straight': False, 'hole_edges': 0, 'free_m': [7.09, 7.1, 6.98, 5.72, 8.8], 'stub_m': 10.375, 'fade_max': 0.45}, 'gallery_well': {'straight': False, 'hole_edges': 0, 'free_m': [35.86, 35.87, 2.48, 35.83, 3.03], 'stub_m': 36.375, 'fade_max': 0.45}}}
+[cave] vista pieces taken to the village's blue ink: 0
+[cave] look: {'vertices': 357331, 'dark_texel_under_ink': 0, 'dark_gain': 1.4, 'darkest_texel_under_ink_before_the_gain': 296407, 'lilac_share': 0.0, 'rock_colour': {'vertices': 290120, 'chromatic_share': 0.6407, 'hue_mean_deg': 37.6, 'hue_circ_std_deg': 11.7, 'hue_p10_p90_deg': 25.01, 'luma_p10_p90_ratio': 2.367, 'saturation_mean': 0.1449, 'wet_share_shell': 0.0624}}
+INFO Draco is available, use library at /opt/blender/lib/libbf_intern_draco_bridge.so
+INFO MeshOptimizer is available, use library at /opt/blender/lib/libbf_intern_meshopt_bridge.so
+01:06:33 | INFO: Starting glTF 2.0 export
+01:06:33 | INFO: Extracting primitive: um_gallery_chunk_4_3_2
+01:06:36 | INFO: Primitives created: 2
+01:06:36 | INFO: Extracting primitive: um_gallery_chunk_5_3_2
+01:06:38 | INFO: Primitives created: 4
+01:06:38 | INFO: Extracting primitive: um_gallery_chunk_5_3_3
+01:06:38 | INFO: Primitives created: 1
+01:06:38 | INFO: Extracting primitive: um_gallery_chunk_5_4_2
+01:06:38 | INFO: Primitives created: 2
+01:06:38 | INFO: Extracting primitive: um_gallery_chunk_5_4_3
+01:06:38 | INFO: Primitives created: 1
+01:06:38 | INFO: Extracting primitive: um_gallery_chunk_5_5_2
+01:06:38 | INFO: Primitives created: 1
+01:06:38 | INFO: Extracting primitive: um_gallery_chunk_6_3_2
+01:06:38 | INFO: Primitives created: 2
+01:06:38 | INFO: Extracting primitive: um_gallery_chunk_6_3_3
+01:06:38 | INFO: Primitives created: 1
+01:06:38 | INFO: Extracting primitive: um_gallery_chunk_6_4_2
+01:06:38 | INFO: Primitives created: 3
+01:06:38 | INFO: Extracting primitive: um_gallery_chunk_6_4_3
+01:06:38 | INFO: Primitives created: 1
+01:06:38 | INFO: Extracting primitive: um_gallery_chunk_6_5_2
+01:06:38 | INFO: Primitives created: 2
+01:06:38 | INFO: Extracting primitive: um_gallery_chunk_6_5_3
+01:06:39 | INFO: Primitives created: 1
+01:06:39 | INFO: Extracting primitive: um_gallery_chunk_6_6_2
+01:06:39 | INFO: Primitives created: 2
+01:06:39 | INFO: Extracting primitive: um_gallery_chunk_6_6_3
+01:06:39 | INFO: Primitives created: 2
+01:06:39 | INFO: Extracting primitive: um_gallery_chunk_6_7_2
+01:06:39 | INFO: Primitives created: 2
+01:06:39 | INFO: Extracting primitive: um_gallery_chunk_6_7_3
+01:06:39 | INFO: Primitives created: 2
+01:06:39 | INFO: Extracting primitive: um_gallery_chunk_7_4_2
+01:06:39 | INFO: Primitives created: 2
+01:06:39 | INFO: Extracting primitive: um_gallery_chunk_7_4_3
+01:06:39 | INFO: Primitives created: 1
+01:06:39 | INFO: Extracting primitive: um_gallery_chunk_7_5_2
+01:06:39 | INFO: Primitives created: 2
+01:06:39 | INFO: Extracting primitive: um_gallery_chunk_7_5_3
+01:06:39 | INFO: Primitives created: 2
+01:06:39 | INFO: Extracting primitive: um_gallery_chunk_7_6_2
+01:06:39 | INFO: Primitives created: 2
+01:06:39 | INFO: Extracting primitive: um_gallery_chunk_7_6_3
+01:06:40 | INFO: Primitives created: 2
+01:06:40 | INFO: Extracting primitive: um_gallery_chunk_7_7_2
+01:06:40 | INFO: Primitives created: 2
+01:06:40 | INFO: Extracting primitive: um_gallery_chunk_7_7_3
+01:06:40 | INFO: Primitives created: 2
+01:06:40 | INFO: Extracting primitive: um_gallery_chunk_8_5_2
+01:06:40 | INFO: Primitives created: 3
+01:06:40 | INFO: Extracting primitive: um_gallery_chunk_8_5_3
+01:06:40 | INFO: Primitives created: 1
+01:06:40 | INFO: Extracting primitive: um_gallery_chunk_8_6_2
+01:06:40 | INFO: Primitives created: 2
+01:06:40 | INFO: Extracting primitive: um_gallery_chunk_8_6_3
+01:06:40 | INFO: Primitives created: 1
+01:06:40 | INFO: Extracting primitive: um_gallery_chunk_9_5_2
+01:06:40 | INFO: Primitives created: 1
+01:06:40 | INFO: Extracting primitive: um_gallery_chunk_10_5_2
+01:06:40 | INFO: Primitives created: 1
+01:06:40 | INFO: Extracting primitive: um_gallery_chunk_11_5_2
+01:06:40 | INFO: Primitives created: 1
+01:06:40 | INFO: Extracting primitive: um_gallery_form_pool_flowstone
+01:06:41 | INFO: Primitives created: 1
+01:06:41 | INFO: Extracting primitive: um_gallery_form_rock_limestone
+01:06:42 | INFO: Primitives created: 2
+01:06:42 | INFO: Extracting primitive: um_gallery_form_speleothem_flowstone
+01:06:42 | INFO: Primitives created: 2
+01:06:42 | INFO: Extracting primitive: um_gallery_kerbs
+01:06:42 | INFO: Primitives created: 1
+01:06:42 | INFO: Extracting primitive: um_gallery_timber
+01:06:43 | INFO: Primitives created: 1
+01:06:43 | INFO: Extracting primitive: HM_Collision_under_gallery
+01:06:43 | INFO: Primitives created: 1
+01:06:43 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_4_3_2.
+01:06:43 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_5_3_2.
+01:06:43 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_5_3_3.
+01:06:43 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_5_4_2.
+01:06:43 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_5_4_3.
+01:06:43 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_5_5_2.
+01:06:43 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_6_3_2.
+01:06:44 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_6_3_3.
+01:06:44 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_6_4_2.
+01:06:44 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_6_4_3.
+01:06:45 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_6_5_2.
+01:06:45 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_6_5_3.
+01:06:45 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_6_6_2.
+01:06:46 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_6_6_3.
+01:06:47 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_6_7_2.
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 478 vertices, 2109 indices, raw size: 34234, encoded size: 6751, compression ratio: 5.07
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 743 vertices, 3597 indices, raw size: 54618, encoded size: 7874, compression ratio: 6.94
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1103 vertices, 5679 indices, raw size: 81758, encoded size: 12119, compression ratio: 6.75
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2657 vertices, 13455 indices, raw size: 196702, encoded size: 26445, compression ratio: 7.44
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1620 vertices, 8940 indices, raw size: 121496, encoded size: 12593, compression ratio: 9.65
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 4942 vertices, 25785 indices, raw size: 367602, encoded size: 60990, compression ratio: 6.03
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2735 vertices, 14889 indices, raw size: 193818, encoded size: 36729, compression ratio: 5.28
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1692 vertices, 9000 indices, raw size: 119280, encoded size: 14645, compression ratio: 8.14
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 6337 vertices, 35361 indices, raw size: 450342, encoded size: 75779, compression ratio: 5.94
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3408 vertices, 18909 indices, raw size: 242298, encoded size: 42548, compression ratio: 5.69
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 30 vertices, 84 indices, raw size: 1968, encoded size: 875, compression ratio: 2.25
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 4668 vertices, 26352 indices, raw size: 332124, encoded size: 34514, compression ratio: 9.62
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 7617 vertices, 43125 indices, raw size: 542490, encoded size: 90894, compression ratio: 5.97
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 9289 vertices, 52269 indices, raw size: 661518, encoded size: 109654, compression ratio: 6.03
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 359 vertices, 1182 indices, raw size: 23844, encoded size: 5243, compression ratio: 4.55
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 9168 vertices, 52590 indices, raw size: 654960, encoded size: 58321, compression ratio: 11.23
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 4680 vertices, 24576 indices, raw size: 329712, encoded size: 56293, compression ratio: 5.86
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 16440 vertices, 95106 indices, raw size: 1176552, encoded size: 176675, compression ratio: 6.66
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 7463 vertices, 43011 indices, raw size: 533442, encoded size: 54915, compression ratio: 9.71
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 7976 vertices, 44301 indices, raw size: 565722, encoded size: 96091, compression ratio: 5.89
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 12689 vertices, 71790 indices, raw size: 904500, encoded size: 140826, compression ratio: 6.42
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 7205 vertices, 38493 indices, raw size: 508446, encoded size: 57781, compression ratio: 8.80
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 10392 vertices, 51255 indices, raw size: 723690, encoded size: 120954, compression ratio: 5.98
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 26 vertices, 57 indices, raw size: 1554, encoded size: 749, compression ratio: 2.07
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 15192 vertices, 86991 indices, raw size: 1085202, encoded size: 161103, compression ratio: 6.74
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 6051 vertices01:06:48 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_6_7_3.
+01:06:49 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_7_4_2.
+01:06:50 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_7_4_3.
+01:06:50 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_7_5_2.
+01:06:50 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_7_5_3.
+01:06:51 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_7_6_2.
+01:06:51 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_7_6_3.
+01:06:52 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_7_7_2.
+01:06:52 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_7_7_3.
+01:06:52 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_8_5_2.
+01:06:53 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_8_5_3.
+01:06:53 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_8_6_2.
+01:06:53 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_8_6_3.
+01:06:53 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_9_5_2.
+, 34893 indices, raw size: 432726, encoded size: 39639, compression ratio: 10.92
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 5554 vertices, 29940 indices, raw size: 392640, encoded size: 64524, compression ratio: 6.09
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 17 vertices, 27 indices, raw size: 1074, encoded size: 610, compression ratio: 1.76
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 16559 vertices, 96180 indices, raw size: 1185840, encoded size: 177405, compression ratio: 6.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1153 vertices, 5964 indices, raw size: 80628, encoded size: 12075, compression ratio: 6.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 4740 vertices, 26559 indices, raw size: 336978, encoded size: 60708, compression ratio: 5.55
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2062 vertices, 10695 indices, raw size: 145050, encoded size: 28646, compression ratio: 5.06
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 8996 vertices, 52158 indices, raw size: 643476, encoded size: 67116, compression ratio: 9.59
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 6160 vertices, 33693 indices, raw size: 436026, encoded size: 78482, compression ratio: 5.56
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3 vertices, 3 indices, raw size: 186, encoded size: 359, compression ratio: 0.52
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 13960 vertices, 78894 indices, raw size: 994608, encoded size: 151753, compression ratio: 6.55
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 6080 vertices, 34152 indices, raw size: 432504, encoded size: 48251, compression ratio: 8.96
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 11824 vertices, 64419 indices, raw size: 837198, encoded size: 140820, compression ratio: 5.95
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 17 vertices, 21 indices, raw size: 1002, encoded size: 646, compression ratio: 1.55
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 13524 vertices, 74418 indices, raw size: 959196, encoded size: 152848, compression ratio: 6.28
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1911 vertices, 10593 indices, raw size: 135726, encoded size: 16532, compression ratio: 8.21
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3447 vertices, 19170 indices, raw size: 244980, encoded size: 41422, compression ratio: 5.91
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 31 vertices, 45 indices, raw size: 1770, encoded size: 845, compression ratio: 2.09
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 8130 vertices, 46578 indices, raw size: 580776, encoded size: 91497, compression ratio: 6.35
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3737 vertices, 18510 indices, raw size: 275100, encoded size: 47897, compression ratio: 5.74
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3950 vertices, 22152 indices, raw size: 296144, encoded size: 32995, compression ratio: 8.98
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 11126 vertices, 57531 indices, raw size: 823222, encoded size: 135222, compression ratio: 6.09
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3423 vertices, 18501 indices, raw size: 242142, encoded size: 45149, compression ratio: 5.36
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 675 vertices, 3531 indices, raw size: 47502, encoded size: 8124, compression ratio: 5.85
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3973 vertices, 21312 indices, raw size: 280524, encoded size: 53930, compression ratio: 5.20
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 753 vertices, 3543 indices, raw size: 52146, encoded size: 11707, compression ratio: 4.45
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 9312 vertic01:06:54 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_10_5_2.
+01:06:54 | INFO: Draco encoder: Encoding mesh um_gallery_chunk_11_5_2.
+01:06:55 | INFO: Draco encoder: Encoding mesh um_gallery_form_pool_flowstone.
+01:06:55 | INFO: Draco encoder: Encoding mesh um_gallery_form_rock_limestone.
+01:06:56 | INFO: Draco encoder: Encoding mesh um_gallery_form_speleothem_flowstone.
+01:06:57 | INFO: Draco encoder: Encoding mesh um_gallery_kerbs.
+01:06:58 | INFO: Draco encoder: Encoding mesh um_gallery_timber.
+01:06:58 | INFO: Draco encoder: Encoding mesh HM_Collision_under_gallery.
+01:06:58 | INFO: Finished glTF 2.0 export in 25.57918667793274 s
+
+[cave] glb: /workspace/job/out/wdi/under_gallery/build/walk-under_gallery.glb (5.60 MiB)
+Info: Saved as "under_gallery.blend"
+[cave] done in 1054.0 s
+es, 52992 indices, raw size: 701952, encoded size: 49365, compression ratio: 14.22
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 9312 vertices, 52992 indices, raw size: 701952, encoded size: 47660, compression ratio: 14.73
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 7328 vertices, 41490 indices, raw size: 551972, encoded size: 48358, compression ratio: 11.41
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 270 vertices, 756 indices, raw size: 17712, encoded size: 3121, compression ratio: 5.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 38637 vertices, 87912 indices, raw size: 2548240, encoded size: 516683, compression ratio: 4.93
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 891 vertices, 4224 indices, raw size: 65472, encoded size: 10288, compression ratio: 6.36
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 93792 vertices, 275436 indices, raw size: 6943024, encoded size: 1024786, compression ratio: 6.78
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1458 vertices, 6912 indices, raw size: 107136, encoded size: 17319, compression ratio: 6.19
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1152 vertices, 1728 indices, raw size: 67968, encoded size: 15355, compression ratio: 4.43
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 360 vertices, 540 indices, raw size: 21240, encoded size: 4166, compression ratio: 5.10
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 12296 vertices, 68598 indices, raw size: 432300, encoded size: 51209, compression ratio: 8.44
++ /opt/blender/blender -b /workspace/job/out/wdi/under_gallery/build/under_gallery.blend --python-exit-code 1 --python /workspace/job/refine/wdi/resave.py -- /workspace/job/out/wdi/under_gallery/built.blend
+00:03.371  blend            | Read blend: "/workspace/job/out/wdi/under_gallery/build/under_gallery.blend"
+Info: Saved as "built.blend"
+RESAVED /workspace/job/out/wdi/under_gallery/built.blend packed 0 unpacked or missing 0 []
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
++ /opt/blender/blender -b /workspace/job/out/wdi/under_gallery/built.blend --python-exit-code 1 --python /workspace/job/refine/wdi/contract.py -- dump /workspace/job/out/wdi/under_gallery/contract_built.json
+00:04.361  blend            | Read blend: "/workspace/job/out/wdi/under_gallery/built.blend"
+CONTRACT /workspace/job/out/wdi/under_gallery/contract_built.json {'nodes': 8, 'openings': 0, 'models': 0, 'meshy_tris': 0}
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
