@@ -1,0 +1,166 @@
+{
+  "assets": [
+    {
+      "name": "lamp-left",
+      "glb": "models/marrow-lamp.glb",
+      "target_height_m": 1.6,
+      "location": [
+        -4.8,
+        -2.5,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "lamp-right",
+      "glb": "models/marrow-lamp.glb",
+      "target_height_m": 0.9,
+      "location": [
+        4.6,
+        1.5,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "lamp-back",
+      "glb": "models/marrow-lamp.glb",
+      "target_height_m": 0.9,
+      "location": [
+        -5.6,
+        3.5,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "bowl-wall",
+      "glb": "models/bone-bowl.glb",
+      "target_height_m": 0.1,
+      "location": [
+        0,
+        4.4,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "bowl-side",
+      "glb": "models/bone-bowl.glb",
+      "target_height_m": 0.1,
+      "location": [
+        4.2,
+        1.2,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "behind-wall",
+      "type": "AREA",
+      "location": [
+        0,
+        5.8,
+        3.3
+      ],
+      "energy": 400,
+      "size": 5,
+      "look_at": [
+        0,
+        0,
+        1.5
+      ]
+    },
+    {
+      "name": "lamps",
+      "type": "POINT",
+      "location": [
+        -4.8,
+        -2.5,
+        1.5
+      ],
+      "energy": 25,
+      "size": 0.3
+    },
+    {
+      "name": "blue",
+      "type": "AREA",
+      "location": [
+        0,
+        0,
+        7.8
+      ],
+      "energy": 150,
+      "size": 6,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      0,
+      -4.6,
+      2.6
+    ],
+    "look_at": [
+      0,
+      4,
+      2.5
+    ],
+    "lens_mm": 28
+  },
+  "world": {
+    "color": [
+      0.02,
+      0.04,
+      0.09
+    ],
+    "strength": 0.3
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_marrow_pulse.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_marrow_pulse.blend",
+    "glb": "s3_marrow_pulse.glb",
+    "include_floor": false
+  }
+}

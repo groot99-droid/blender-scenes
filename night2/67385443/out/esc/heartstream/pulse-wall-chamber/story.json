@@ -1,0 +1,70 @@
+{
+ "scene": "heartstream/pulse-wall-chamber",
+ "props": [
+  {
+   "id": "tool",
+   "type": "pencil",
+   "what": "The Lamp-Keeper's worn tool.",
+   "root": "RF_pulse_wall_chamber_Lore_tool",
+   "at": [
+    0.373,
+    4.435,
+    0.027
+   ],
+   "scenes": null,
+   "tries": 14,
+   "support": "RF_pulse_wall_chamber_Solid_floor",
+   "gap_mm": 0.4,
+   "spread_mm": 7.12,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 25
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "wall",
+   "kind": [
+    "low",
+    "silhouette"
+   ],
+   "esc_scene": "s3_marrow_pulse",
+   "focus": "['piece:pulse-wall']"
+  },
+  {
+   "id": "bowl",
+   "kind": "insert",
+   "esc_scene": "s3_wall_at_night",
+   "focus": "['prop:bowl-wall', 'lore:tool']"
+  },
+  {
+   "id": "lamps",
+   "kind": "reveal",
+   "esc_scene": "s3_wall_at_night",
+   "focus": "['prop:lamp-left', 'prop:lamp-back']"
+  },
+  {
+   "id": "vault",
+   "kind": "high",
+   "esc_scene": "s3_marrow_pulse",
+   "focus": "['piece:vault-east']"
+  }
+ ],
+ "problems": [
+  "lore prop four_signs left out: conform: the surface under it is too steep; ok",
+  "lore prop knee_worn left out: the surface under it is too steep",
+  "beat signs: none of lore:four_signs is in the set"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_low",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_dutch",
+  "RF_Cam_Story_06_leading",
+  "RF_Cam_Story_07_high"
+ ]
+}
