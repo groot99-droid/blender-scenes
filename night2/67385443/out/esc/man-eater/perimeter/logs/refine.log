@@ -1,0 +1,91 @@
+00:02.069  blend            | Read blend: "/workspace/job/out/esc/man-eater/perimeter/built.blend"
+[rf    0s] built scene: 43 objects, 3516 triangles, 3 cameras
+[rf    0s] esc man-eater/perimeter: exterior, 25 pieces, 5 props, 3 scenes, tier 3
+[rf   11s] ground: 278 x 1746 lines, 481344 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m
+[rf   21s] trees: 636 instances in 2 groups
+11:02:50 | INFO: Data are loaded, start creating Blender stuff
+11:02:50 | INFO: Blender create Mesh node split-rail-fence-section
+11:02:51 | INFO: glTF import finished in 1.18s
+[rf   22s] prop RF_perimeter_Row_split-rail_0: 1 objects from split-rail-fence-section.glb
+11:02:51 | INFO: Data are loaded, start creating Blender stuff
+11:02:51 | INFO: Blender create Mesh node fence-post
+11:02:53 | INFO: glTF import finished in 1.29s
+[rf   23s] prop RF_perimeter_Prop_post-1: 1 objects from fence-post.glb
+[rf   25s] props: 5 swapped, 0 without a usable model
+[rf 1208s] interface: found 0 devices: 
+[rf 1208s] storycam: plan: 15 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf 1213s] storycam: set 30.6 x 460.6 x 20.6 m, exterior, floor 0.02; 0 doors, 3 entries, 2 lights, 0 lamps, 0 mirrors
+[rf 2766s] storycam: placed 4 of 15 shots (1548 rays)
+[rf 2892s] checks: 11 cameras looked through, 0 re-aimed, 0 left out
+[rf 2892s] checks: 0 images relinked, 0 missing, 24 objects given a fallback material, 0 black materials
+[rf 2892s] patch 0 scale RF_perimeter_Solid_wire by [1.02, 1, 0.0171]
+[rf 2892s] patch 1 move RF_perimeter_Solid_wire to [0, -199.86, 0.3]
+[rf 2892s] patch 2 duplicate 4 copies of RF_perimeter_Solid_wire: RF_Fix_Strand_1, RF_Fix_Strand_2, RF_Fix_Strand_3, RF_Fix_Strand_4
+[rf 2892s] patch 3 hide 4 objects with what hangs on them (12): RF_perimeter_PropFit_post-2, RF_perimeter_PropFit_post-3, RF_perimeter_PropFit_post-4, RF_perimeter_PropFit_post-5
+[rf 2892s] patch 4 scale RF_perimeter_PropFit_post-1 by [1, 1, 1.3]
+[rf 2892s] patch 5 rotate RF_perimeter_PropFit_post-1 yaw 90
+[rf 2904s] patch 6 duplicate 10 copies of RF_perimeter_PropFit_post-1: RF_Fix_Post_1, RF_Fix_Post_2, RF_Fix_Post_3, RF_Fix_Post_4 and 6 more
+[rf 2904s] patch 7 duplicate 10 copies of RF_perimeter_Solid_wire: RF_Fix_StrandFar_1, RF_Fix_StrandFar_2, RF_Fix_StrandFar_3, RF_Fix_StrandFar_4 and 6 more
+[rf 2933s] patch 8 duplicate 20 copies of RF_perimeter_PropFit_post-1: RF_Fix_PostFar_1, RF_Fix_PostFar_2, RF_Fix_PostFar_3, RF_Fix_PostFar_4 and 16 more
+[rf 2933s] patch 9 duplicate 1 copies of RF_perimeter_Solid_split-rail: RF_Fix_Base_1
+[rf 2933s] patch 10 scale RF_Fix_Base_1 by [0.9167, 66.7, 6.5]
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf 2933s] ph_texture dirty_concrete: ao, arm, diff, disp, nor_gl, rough
+[rf 2933s] patch 11 facade RF_Fix_Facade_RF_Fix_Base_1, wall dirty_concrete
+[rf 2933s] patch 12 hide 1 objects with what hangs on them (1): RF_perimeter_Solid_split-rail
+11:51:22 | INFO: Data are loaded, start creating Blender stuff
+11:51:22 | INFO: Blender create Mesh node 0
+11:51:22 | INFO: glTF import finished in 0.17s
+[rf 2933s] prop RF_Fix_Rail_1: 1 objects from split_rail_fence.glb
+[rf 2934s] patch 13 add_model 4 copies of prop split_rail_fence, 7.88 x 2.55 x 1.21 m: RF_Fix_Rail_1, RF_Fix_Rail_2, RF_Fix_Rail_3, RF_Fix_Rail_4
+[rf 2935s] patch 14 drop 4 of 4 objects stand: RF_Fix_Rail_1, RF_Fix_Rail_2, RF_Fix_Rail_3, RF_Fix_Rail_4
+11:51:24 | INFO: Data are loaded, start creating Blender stuff
+11:51:24 | INFO: Blender create Mesh node floodlight-mast
+11:51:24 | INFO: glTF import finished in 0.77s
+[rf 2935s] prop RF_Fix_Mast_1: 1 objects from floodlight-mast.glb
+[rf 2936s] patch 15 add_model 1 copies of prop dr-tox-finale/floodlight-mast, 4.95 x 3.56 x 12.00 m: RF_Fix_Mast_1
+[rf 2937s] patch 16 drop 1 of 1 objects stand: RF_Fix_Mast_1
+11:51:27 | INFO: Data are loaded, start creating Blender stuff
+11:51:27 | INFO: Blender create Mesh node army-truck
+11:51:27 | INFO: glTF import finished in 0.74s
+[rf 2938s] prop RF_Fix_Truck_1: 1 objects from army-truck.glb
+[rf 2938s] patch 17 add_model 1 copies of prop man-eater/army-truck, 6.13 x 7.58 x 3.83 m: RF_Fix_Truck_1
+11:51:28 | INFO: Data are loaded, start creating Blender stuff
+11:51:28 | INFO: Blender create Mesh node yard-lamp
+11:51:28 | INFO: glTF import finished in 0.56s
+[rf 2939s] prop RF_Fix_Yardlamp_1: 1 objects from yard-lamp.glb
+[rf 2940s] patch 18 add_model 2 copies of prop man-eater/yard-lamp, 2.02 x 1.00 x 4.60 m: RF_Fix_Yardlamp_1, RF_Fix_Yardlamp_2
+[rf 2940s] patch 19 light_add RF_Fix_Light_Yard1 POINT 200
+[rf 2940s] patch 20 light_add RF_Fix_Light_Yard2 POINT 200
+11:51:29 | INFO: Data are loaded, start creating Blender stuff
+11:51:29 | INFO: Blender create Mesh node supply-crate
+11:51:30 | INFO: glTF import finished in 0.89s
+[rf 2941s] prop RF_Fix_Crate_1: 1 objects from supply-crate.glb
+[rf 2942s] patch 21 add_model 3 copies of prop man-eater/supply-crate, 1.07 x 0.66 x 0.43 m: RF_Fix_Crate_1, RF_Fix_Crate_2, RF_Fix_Crate_3
+11:51:31 | INFO: Data are loaded, start creating Blender stuff
+11:51:31 | INFO: Blender create Mesh node small-generator
+11:51:32 | INFO: glTF import finished in 0.73s
+[rf 2943s] prop RF_Fix_Generator_1: 1 objects from small-generator.glb
+[rf 2943s] patch 22 add_model 1 copies of prop man-eater/small-generator, 1.54 x 1.31 x 1.04 m: RF_Fix_Generator_1
+[rf 2943s] patch 23 material_set RF_perimeter_Story_Print_snow-prints_0: base_color
+[rf 2943s] patch 24 material_set RF_perimeter_Story_Print_snow-prints_1: base_color
+[rf 2943s] patch 25 material_set RF_perimeter_Story_Print_snow-prints_2: base_color
+[rf 2943s] patch 26 material_set RF_perimeter_Story_Print_snow-prints_3: base_color
+[rf 2943s] patch 27 hide 4 objects with what hangs on them (4): RF_perimeter_Story_snow-prints_00, RF_perimeter_Story_snow-prints_93, RF_perimeter_Story_snow-prints_94, RF_perimeter_Story_snow-prints_95
+[rf 2972s] patch 28 duplicate 48 copies of RF_perimeter_Story_snow-prints_61: RF_Fix_Print_1, RF_Fix_Print_2, RF_Fix_Print_3, RF_Fix_Print_4 and 44 more
+[rf 2978s] patch 29 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf 2983s] patch 30 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf 2989s] patch 31 camera_pose RF_Cam_Detail: position 1 of 3 accepted
+[rf 2995s] patch 32 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted
+[rf 3006s] patch 33 camera_pose n7_set_down: position 1 of 3 accepted
+[rf 3012s] patch 34 camera_pose RF_Cam_Story_03_low: position 1 of 3 accepted
+[rf 3021s] patch 35 camera_add RF_Cam_Fix_Truck: position 1 of 3 accepted
+[rf 3021s] patch perimeter.json: 36 of 36 ops done, 0 failed
+Info: Packed 4 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf 3022s] saved refined.blend: 3516 -> 3482005 triangles, 194 objects added
+[rf 3022s] REFINE OK man-eater/perimeter in 3022s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
