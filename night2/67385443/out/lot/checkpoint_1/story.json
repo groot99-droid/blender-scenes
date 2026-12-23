@@ -1,0 +1,191 @@
+{
+ "scene": "checkpoint_1",
+ "family": "secret_ops",
+ "title": "Checkpoint 1",
+ "fixes": [],
+ "added": [
+  {
+   "id": "booth",
+   "status": "not added: the set has one (screen|monitor|desk)"
+  },
+  {
+   "id": "reader",
+   "status": "added",
+   "objects": [
+    "RF_checkpoint_1_UI_Panel_01",
+    "RF_checkpoint_1_UI_Panel_01_Plate",
+    "RF_checkpoint_1_UI_Panel_01_Screws",
+    "RF_checkpoint_1_UI_Panel_01_Keys0",
+    "RF_checkpoint_1_UI_Panel_01_Keys1",
+    "RF_checkpoint_1_UI_Panel_01_Keys2"
+   ]
+  }
+ ],
+ "props": [
+  {
+   "id": "log",
+   "type": "clipboard",
+   "status": "placed",
+   "objects": [
+    "RF_checkpoint_1_Story_log"
+   ],
+   "mode": "on",
+   "at": [
+    -0.859,
+    0.87,
+    0.9
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "the visitor log",
+   "seconds": 0.8
+  },
+  {
+   "id": "mug",
+   "type": "mug",
+   "status": "placed",
+   "objects": [
+    "RF_checkpoint_1_Story_mug"
+   ],
+   "mode": "on",
+   "at": [
+    -1.761,
+    0.863,
+    0.9
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "a mug left in the booth",
+   "seconds": 0.7
+  },
+  {
+   "id": "poster",
+   "type": "poster",
+   "status": "placed",
+   "objects": [
+    "RF_checkpoint_1_Story_poster"
+   ],
+   "mode": "wall",
+   "at": [
+    1.585,
+    4.593,
+    1.45
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 2,
+   "what": "a clearance poster",
+   "seconds": 1.5
+  }
+ ],
+ "devices": [
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Desk_01",
+   "made": 5,
+   "center": [
+    -0.45,
+    0.78,
+    1.18
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Desk_01",
+   "made": 5,
+   "center": [
+    0.45,
+    0.78,
+    1.18
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "readout",
+   "obj": "decor_signs",
+   "made": 0,
+   "center": [
+    1.2,
+    11.97,
+    1.13
+   ]
+  },
+  {
+   "kind": "sign",
+   "sub": "sign",
+   "obj": "decor_signs",
+   "made": 0,
+   "center": [
+    -0.75,
+    11.98,
+    2.76
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "booth",
+   "focus": [
+    "col:Glass_1",
+    "Glass_01",
+    "~Glass",
+    "col:Desk"
+   ],
+   "resolved": "{'min': [-2.4000000953674316, 0.0, 1.0999999046325684], 'max': [2.4000000953674316, 0.20000000298023224, 2.4000000953674316], 'label': 'collider Glass_1'}"
+  },
+  {
+   "id": "screens",
+   "focus": [
+    "@screen:Desk",
+    "@screen:",
+    "@added:booth"
+   ],
+   "resolved": "<Item screen/lcd Desk_01#0 0.520x0.290>"
+  },
+  {
+   "id": "reader",
+   "focus": [
+    "@added:reader",
+    "@control:reader|card"
+   ],
+   "resolved": "<Item control/reader RF_checkpoint_1_UI_Panel_01 0.075x0.150>"
+  },
+  {
+   "id": "barriers",
+   "focus": [
+    "col:Barrier_1",
+    "Barrier_01",
+    "~Barrier"
+   ],
+   "resolved": "{'min': [-6.0, -3.5999999046325684, 0.0], 'max': [-3.0, -3.0, 1.100000023841858], 'label': 'collider Barrier_1'}"
+  },
+  {
+   "id": "log",
+   "focus": [
+    "@prop:log"
+   ],
+   "resolved": "['RF_checkpoint_1_Story_log']"
+  },
+  {
+   "id": "door",
+   "focus": [
+    "~DoorLeaf",
+    "col:Lintel_1"
+   ],
+   "resolved": "['DoorLeaf_b2_entry']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_reveal",
+  "RF_Cam_Story_02_insert",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_leading",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_reveal"
+ ],
+ "seconds": 30.9
+}
