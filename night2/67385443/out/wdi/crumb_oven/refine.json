@@ -1,0 +1,561 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "rooms",
+ "scene": "crumb_oven",
+ "tag": "crumb_oven",
+ "tier": 2,
+ "built": "/workspace/job/out/wdi/crumb_oven/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 06:56:06",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.1,
+  "import_script": 0.0,
+  "refine": 87.2,
+  "measure_after": 0.4,
+  "checks": 1.4,
+  "patch": 0.0,
+  "pack": 0.1,
+  "save": 1.0,
+  "total": 90.5
+ },
+ "tris_before": {
+  "objects": 24,
+  "tris": 192649,
+  "tris_with_instances": 192649
+ },
+ "script": "/workspace/job/refine/wdi/rooms/refine_rooms.py",
+ "refine": {
+  "changed": [
+   {
+    "replaced": [
+     "HM_Collision_room_crumb_oven"
+    ],
+    "why": "the walk collision mesh (no material: it rendered as white boxes round every piece); kept, hidden"
+   },
+   {
+    "replaced": [
+     "crumb_oven_Wall_S",
+     "crumb_oven_Wall_E",
+     "crumb_oven_Wall_N",
+     "crumb_oven_Wall_W"
+    ],
+    "why": "plaster with lath or brick at the fallen patches (setkit vic.plaster_wall)"
+   },
+   {
+    "what": "walls: hand-laid plaster, damp, soot, fallen patches",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "crumb_oven_Ceiling"
+    ],
+    "why": "sagging lath-and-plaster ceiling (setkit vic.ceiling)"
+   },
+   {
+    "what": "ceiling: lath and plaster, smoked over the flames",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "crumb_oven_Floor"
+    ],
+    "why": "separate worn boards or flagstones (setkit)"
+   },
+   {
+    "what": "floor: flagstones with trodden paths",
+    "objects": 3
+   },
+   {
+    "what": "lamp co_lt_bulb: tallow candle on the candlestick",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "crumb_oven_co_brick_oven_glow"
+    ],
+    "why": "the coals' glow box -> a real fire (setkit fire)"
+   },
+   {
+    "what": "hearth co.brick_oven: logs, embers and a flame volume",
+    "objects": 2
+   },
+   {
+    "what": "grit and dust along the walls (setkit scatter.lumps)",
+    "objects": 4
+   },
+   {
+    "what": "cinders and ash before the hearth",
+    "objects": 4
+   },
+   {
+    "replaced": [
+     "crumb_oven_co_bread_shelf"
+    ],
+    "why": "co.bread_shelf: the pale shelf unit -> dark oak back-bar shelving (setkit timber.shelving)"
+   },
+   {
+    "replaced": [
+     "crumb_oven_co_bread_shelf_b"
+    ],
+    "why": "co.bread_shelf_b: the pale shelf unit -> dark oak back-bar shelving (setkit timber.shelving)"
+   },
+   {
+    "replaced": [
+     "crumb_oven_co_bread_rack"
+    ],
+    "why": "co.bread_rack: the pale shelf unit -> dark oak back-bar shelving (setkit timber.shelving)"
+   },
+   {
+    "what": "137 bottles, jars, mugs, plates and bowls on the shelves and tables",
+    "objects": 2
+   },
+   {
+    "what": "a framed print (print_memorial_card.png) on the E wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (photo_woman_bonnet.png) on the E wall",
+    "objects": 5
+   },
+   {
+    "what": "a drop-dial clock on the S wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (print_landscape_church.png) on the W wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (print_prize_fighter.png) on the W wall",
+    "objects": 5
+   },
+   {
+    "what": "1 more glasses, mugs and plates along the bar, a dog's bowl by the hearth",
+    "objects": 1
+   },
+   {
+    "what": "a printed bill (bill_ales.png) on the S wall",
+    "objects": 1
+   },
+   {
+    "what": "a printed bill (bill_reward.png) on the S wall",
+    "objects": 1
+   },
+   {
+    "what": "a beaded matchboard dado 1.05 m high on every free stretch of wall (setkit vic.matchboard)",
+    "objects": 6
+   },
+   {
+    "what": "pewter tankards on a hanging rack against the S wall (wdi_tankard_rack)",
+    "objects": 2
+   },
+   {
+    "what": "an iron coal scuttle by the hearth (wdi_spittoon_scuttle)",
+    "objects": 2
+   },
+   {
+    "what": "6 cobwebs in the ceiling corners, at the beam ends and in the inglenook (curves, in code)",
+    "objects": 6
+   },
+   {
+    "what": "a fowling piece on two forged hooks over the fire (wdi_fowling_piece, hooks setkit metal.bar)",
+    "objects": 4
+   },
+   {
+    "what": "story round: 0 lore props placed and contact-checked (<= 5 mm), 0 period devices, 5 story cameras",
+    "objects": 0
+   },
+   {
+    "what": "builder materials relit (unlit export tree -> Principled, same image and factor)",
+    "materials": 12
+   }
+  ],
+  "kept": [
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     -0.5,
+     -3.5,
+     1.6
+    ],
+    "target": [
+     -0.5,
+     4.0,
+     1.3
+    ],
+    "lens": 20.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     -4.3,
+     -3.3,
+     1.8
+    ],
+    "target": [
+     4.3,
+     3.3,
+     1.0
+    ],
+    "lens": 16.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     -0.052,
+     -0.118,
+     1.3
+    ],
+    "target": [
+     1.0,
+     2.26,
+     0.8
+    ],
+    "lens": 28.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     -0.941,
+     -1.191,
+     1.6
+    ],
+    "target": [
+     1.848,
+     2.341,
+     0.9
+    ],
+    "lens": 24.0
+   },
+   "RF_Cam_Story_01_establishing"
+  ],
+  "lights": [
+   {
+    "name": "RF_Crumboven_L_Lamp_Candle_co_lt_bulb",
+    "watts": 9.0,
+    "at": [
+     -2.5,
+     3.797,
+     2.033
+    ]
+   },
+   {
+    "name": "RF_Crumboven_L_Lamp_pool_co_lt_bulb",
+    "watts": 60.0,
+    "at": [
+     -2.5,
+     3.797,
+     2.066
+    ]
+   },
+   {
+    "name": "RF_Crumboven_L_Fire_Fire_co_lt_oven_Flame",
+    "watts": 2.08,
+    "at": [
+     1.0,
+     2.46,
+     0.933
+    ]
+   },
+   {
+    "name": "RF_Crumboven_L_Fire_key_co_lt_oven",
+    "watts": 44.82,
+    "at": [
+     1.0,
+     1.16,
+     1.312
+    ]
+   },
+   {
+    "name": "RF_Crumboven_L_Fill_room",
+    "watts": 5.69,
+    "at": [
+     0.0,
+     0.0,
+     2.65
+    ]
+   },
+   {
+    "name": "RF_Crumboven_L_Story_keyfill_StoryW_03_dutch",
+    "watts": 49.4,
+    "at": [
+     2.812,
+     -2.721,
+     1.403
+    ]
+   }
+  ],
+  "notes": [
+   "no model (grey boxes left as built): co.peel_rack (Peel rack: a wall rail hung with the long wooden bread peels)",
+   "table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+   "story: not placed: tokens (lost); ash (rejected: pen 0.0 mm into , gap 1000.0 mm); bake_list (lost)",
+   "triangles in the project's meshes before: 191545",
+   "the walk GLB is not rebuilt from this file: the refined .blend is for stills and film; refine/wdi/check.sh proves the contract nodes did not move and runs the project's own checks"
+  ]
+ },
+ "added_objects": 84,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_silhouette",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_dutch",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 75,
+  "tris": 3195676,
+  "tris_with_instances": 3281044
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 9,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 13,
+     "top_object": "crumb_oven_co_brick_oven",
+     "top_share": 0.479,
+     "plane_share": 0.41,
+     "thing_share": 0.069,
+     "one_plane": false,
+     "median_m": 2.98
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 19,
+     "top_object": "RF_Crumboven_Wall_Plaster",
+     "top_share": 0.25,
+     "plane_share": 0.326,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 6.24
+    },
+    "RF_Cam_Group": {
+     "miss": 0.0,
+     "objects": 14,
+     "top_object": "RF_Crumboven_Wall_Plaster",
+     "top_share": 0.271,
+     "plane_share": 0.347,
+     "thing_share": 0.069,
+     "one_plane": false,
+     "median_m": 5.16
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 13,
+     "top_object": "RF_Crumboven_Ceiling_Ceiling",
+     "top_share": 0.306,
+     "plane_share": 0.382,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 5.46
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.0,
+     "objects": 14,
+     "top_object": "RF_Crumboven_Floor_1",
+     "top_share": 0.257,
+     "plane_share": 0.41,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 5.61
+    },
+    "RF_Cam_Story_02_low": {
+     "miss": 0.0,
+     "objects": 11,
+     "top_object": "RF_Crumboven_Ceiling_Ceiling",
+     "top_share": 0.312,
+     "plane_share": 0.361,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 5.02
+    },
+    "RF_Cam_Story_03_silhouette": {
+     "miss": 0.0,
+     "objects": 13,
+     "top_object": "RF_Crumboven_Wall_Plaster",
+     "top_share": 0.299,
+     "plane_share": 0.347,
+     "thing_share": 0.069,
+     "one_plane": false,
+     "median_m": 5.59
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_Crumboven_Wall_Plaster",
+     "top_share": 0.424,
+     "plane_share": 0.819,
+     "thing_share": 0.236,
+     "one_plane": false,
+     "median_m": 4.02
+    },
+    "RF_Cam_Story_05_dutch": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_Crumboven_Floor_1",
+     "top_share": 0.417,
+     "plane_share": 0.465,
+     "thing_share": 0.319,
+     "one_plane": false,
+     "median_m": 2.99
+    }
+   }
+  },
+  "materials": {
+   "objects": 73,
+   "materials": 92,
+   "fallback_given": {
+    "count": 4,
+    "list": [
+     {
+      "object": "RF_Crumboven_Cinders_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Crumboven_Cinders_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Crumboven_Grit_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Crumboven_Grit_1",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 1.3
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 195460801,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "wdi_fowling_piece",
+   "section": "scp_sets",
+   "file": "wdi_fowling_piece.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wdi_spittoon_scuttle",
+   "section": "scp_sets",
+   "file": "wdi_spittoon_scuttle.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wdi_tankard_rack",
+   "section": "scp_sets",
+   "file": "wdi_tankard_rack.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 29 objects, 192649 triangles, 0 cameras",
+  "3s step ok: shell: walls",
+  "5s step ok: shell: ceiling",
+  "10s step ok: shell: floor",
+  "10s step ok: grey box co.peel_rack",
+  "10s note: no model (grey boxes left as built): co.peel_rack (Peel rack: a wall rail hung with the long wooden bread peels)",
+  "11s step ok: candle co_lt_bulb",
+  "11s step ok: hearth dress co.brick_oven",
+  "11s step ok: fire co_lt_oven",
+  "11s step ok: bar cloth",
+  "11s note: table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+  "11s step ok: grit",
+  "11s step ok: cinders",
+  "12s step ok: back bar co.bread_shelf",
+  "12s step ok: back bar co.bread_shelf_b",
+  "12s step ok: back bar co.bread_rack",
+  "20s step ok: shelf and table ware",
+  "22s step ok: print 0",
+  "22s step ok: print 1",
+  "22s step ok: wall clock",
+  "22s step ok: print 3",
+  "22s step ok: print 4",
+  "22s step ok: bar ware",
+  "22s step ok: bill 0",
+  "22s step ok: bill 1",
+  "23s step ok: dado",
+  "23s step ok: wall posts",
+  "34s prop RF_crumb_oven_wdi_tankard_rack: 1 objects from wdi_tankard_rack.glb",
+  "34s step ok: wdi_tankard_rack",
+  "43s prop RF_crumb_oven_wdi_spittoon_scuttle: 1 objects from wdi_spittoon_scuttle.glb",
+  "43s step ok: coal scuttle",
+  "43s step ok: cobwebs",
+  "44s prop RF_crumb_oven_wdi_fowling_piece: 1 objects from wdi_fowling_piece.glb",
+  "44s step ok: fowling piece",
+  "44s step ok: dress",
+  "79s interface: found 0 devices: ",
+  "86s storycam: plan: 2 shots (8 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_silhouette, RF_Cam_StoryW_02_insert, RF_Cam_StoryW_03_dutch, RF_Cam_StoryW_04_low, RF_Cam_Wide)",
+  "86s storycam: set 10.2 x 8.4 x 3.1 m, interior, floor -0.01; 2 doors, 1 entries, 2 lights, 17 lamps, 0 mirrors",
+  "88s storycam: placed 1 of 1 shots (4367 rays)",
+  "88s note: story: not placed: tokens (lost); ash (rejected: pen 0.0 mm into , gap 1000.0 mm); bake_list (lost)",
+  "88s step ok: story",
+  "88s step ok: relight",
+  "89s checks: 9 cameras looked through, 0 re-aimed, 0 left out",
+  "89s checks: 0 images relinked, 0 missing, 4 objects given a fallback material, 0 black materials",
+  "91s saved refined.blend: 192649 -> 3195676 triangles, 84 objects added"
+ ]
+}

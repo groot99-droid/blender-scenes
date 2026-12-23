@@ -1,0 +1,90 @@
+wdi.sh: crumb_oven (rooms) from /workspace/job/src/wdi/Who-Did-It-reland rev 0dd8afb6e7c6d5d26147f6f7e9888abdce22efc0, 16 threads, CUDA
++ /opt/blender/blender -b --factory-startup -t 16 --python-exit-code 1 -P tools/blender/meshy_room_build.py -- --scene crumb_oven --out /workspace/job/out/wdi/crumb_oven/build --no-bake
+ROOM source {"script": "tools/blender/meshy_room_build.py", "scriptMd5": "2bc27b19a54bc31f922f3251f041ccb7", "room": "tools/blender/meshy_rooms/crumb_oven.json", "roomMd5": "c84601a7f1ed7f0a114e813643bf265b", "roomBakeMd5": "21d529f9ede9a20714cdbb9403d61407", "look": "tools/blender/meshy_looks/interior_fp.json", "lookMd5": "a7cf9838667302c7edcf6986b2528cf1", "lookBakeMd5": "7f13557913584088905432d308314baa", "lookRoomMd5": "5ea9bd1ba1e2a04e08c81d1b053a89c7", "kit": "tools/blender/meshy_interior_build.py", "kitMd5": "8a7a0c0668084b48e9e4ec3a0c79126b", "loader": "tools/blender/meshy_room_file.py", "loaderMd5": "011a4a874ae7a3c174a0b55a00939dfc", "roomSchema": "v2", "layout": "default", "argv": ["--scene", "crumb_oven", "--out", "build", "--no-bake"], "blender": "5.2.1 LTS"}
+ROOM crumb_oven: room 10 x 8 x 3 m, openings door co.door S -0.95..-0.05
+/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_room_build.py:563: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+ROOM oven co.brick_oven: in stone, mouth 0.56 x 0.4 m on a 0.8 m sill, chamber 1.55 m, dome to 1.85, flue to 3.0, fire at [1.0, 2.26, 0.98]
+ROOM piece co.brick_oven: hearth box [0.00, 1.98, 0.00, 2.00, 3.98, 3.00] size 2.00 x 2.00 x 3.00
+ROOM piece co.peel_rack: box box [-3.90, 3.86, 0.40, -3.10, 3.98, 2.00] size 0.80 x 0.12 x 1.60
+PLASTER: role plaster (worn_mossy_plasterwall) is locked but not cached; a warm flat plaster stands in (python tools/blender/materials/fetch.py --roles plaster --res 1k)
+06:55:22 | INFO: Data are loaded, start creating Blender stuff
+06:55:22 | INFO: Blender create Mesh node Cube.009
+06:55:22 | INFO: glTF import finished in 0.16s
+PH industrial_wall_sconce: 1 pieces, longest 0.34
+ROOM piece co.wall_bulb: industrial_wall_sconce box [-2.58, 3.73, 1.90, -2.42, 3.98, 2.24] size 0.15 x 0.25 x 0.34
+06:55:25 | INFO: Data are loaded, start creating Blender stuff
+06:55:25 | INFO: Blender create Mesh node Cube.001
+06:55:25 | INFO: glTF import finished in 0.03s
+PH Shelf_01: 1 pieces, longest 2.08
+ROOM piece co.bread_shelf: Shelf_01 box [-1.95, 3.75, 0.00, -1.05, 3.98, 1.87] size 0.90 x 0.23 x 1.87
+ROOM piece co.bread_shelf_b: Shelf_01 box [3.05, 3.75, 0.00, 3.95, 3.98, 1.87] size 0.90 x 0.23 x 1.87
+06:55:26 | INFO: Data are loaded, start creating Blender stuff
+06:55:26 | INFO: Blender create Mesh node mesh
+06:55:27 | INFO: Blender create Mesh node mesh.001
+06:55:27 | INFO: glTF import finished in 0.27s
+PH wicker_basket_02: 4462 faces, 0.346, 0.255, 0.200 m
+ROOM piece co.log_basket_0: wicker_basket_02 box [-4.74, 3.32, 0.00, -4.26, 3.68, 0.28] size 0.49 x 0.36 x 0.28
+ROOM piece co.log_basket_1: wicker_basket_02 box [2.32, 2.26, 0.00, 2.68, 2.74, 0.28] size 0.36 x 0.49 x 0.28
+06:55:29 | INFO: Data are loaded, start creating Blender stuff
+06:55:29 | INFO: Blender create Mesh node Plane.016
+06:55:29 | INFO: glTF import finished in 0.17s
+PH worn_metal_rack: 1 pieces, longest 1.90
+ROOM piece co.cooling_rack_0: worn_metal_rack box [4.38, 3.04, 0.00, 4.98, 3.96, 1.90] size 0.60 x 0.92 x 1.90
+ROOM piece co.cooling_rack_1: worn_metal_rack box [4.38, 2.04, 0.00, 4.98, 2.96, 1.90] size 0.60 x 0.92 x 1.90
+ROOM piece co.bread_rack: Shelf_01 box [-4.98, 1.00, 0.00, -4.72, 2.00, 2.08] size 0.26 x 1.00 x 2.08
+06:55:31 | INFO: Data are loaded, start creating Blender stuff
+06:55:31 | INFO: Blender create Mesh node 0
+06:55:31 | INFO: glTF import finished in 0.14s
+ROOM piece co.flour_sacks: flour_sacks box [-4.98, -1.95, 0.00, -4.64, -1.05, 0.54] size 0.34 x 0.90 x 0.54
+06:55:33 | INFO: Data are loaded, start creating Blender stuff
+06:55:33 | INFO: Blender create Mesh node Cylinder
+06:55:33 | INFO: Blender create Mesh node Plane
+06:55:33 | INFO: glTF import finished in 0.09s
+PH wooden_bucket_01: 2046 faces, 0.367, 0.341, 0.551 m
+ROOM scan T_wooden_bucket_01: contrast gamma 0.64
+ROOM piece co.water_bucket: wooden_bucket_01 box [-4.98, -2.68, 0.00, -4.64, -2.32, 0.55] size 0.34 x 0.37 x 0.55
+06:55:35 | INFO: Data are loaded, start creating Blender stuff
+06:55:35 | INFO: Blender create Mesh node Cube.006
+06:55:35 | INFO: Blender create Mesh node Cube.008
+06:55:35 | INFO: glTF import finished in 0.08s
+PH wooden_crate_02: 2588 faces, 0.529, 1.166, 0.464 m
+ROOM scan T_wooden_crate_02: contrast gamma 0.61
+ROOM piece co.wood_box: wooden_crate_02 box [3.81, -2.76, 0.00, 4.98, -2.24, 0.46] size 1.17 x 0.53 x 0.46
+ROOM lights [('co.lt_bulb', 'candle', (-2.5, 3.7971503734588623, 1.899999976158142)), ('co.lt_oven', 'fire', (1.0, 2.259999990463257, 0.9800000190734863))], pools at [(-2.5, 3.7971503734588623, 1.899999976158142), (1.0, 2.259999990463257, 0.9800000190734863)], groups ['candle', 'fire', 'fill'], moon toward (0.0, 0.0, 1.0)
+PH masters removed: 9
+ROOM material seams split: +4 vertices
+ROOM split crumb_oven_co_cooling_rack_0: +3488 vertices (now 8436)
+ROOM split crumb_oven_co_cooling_rack_1: +3488 vertices (now 8436)
+ROOM bake targets 22, edges split adding 18664 vertices
+/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_room_build.py:5304: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w.use_nodes = True
+ROOM exposure {"E": 1.0, "E_pool": 0.70528, "E_cap": 13.84367, "pool_p90": 0.11101, "hot_p99": 0.55406, "hot_p99_display": 0.70087, "far_p2": 0.00069, "far_p10": 0.00088, "ink_D": 0.01102, "far_p2_over_ink": 0.06224, "far_p10_over_ink": 0.07977, "far_p10_display": 0.00112, "ink_display": 0.07903, "pool_p90_each": [0.111006, 0.068157], "k": 0.7326, "wdi_exposure": 1.365, "ink_target_luma": 22.65, "below_ink_vertices": 99895, "total_vertices": 115385, "below_ink_share": 0.8658, "lilac_fixed_vertices": 0, "purple_guard_vertices": 52, "step_ratio": 2.5, "step_raised_vertices": 1149, "hot_eased_vertices": 1486, "share_at_floor": {"crumb_oven_Door_co_door": 1.0, "crumb_oven_co_water_bucket": 1.0, "crumb_oven_co_wood_box": 1.0, "crumb_oven_Skirting": 0.933, "crumb_oven_co_peel_rack": 0.925, "crumb_oven_co_cooling_rack_0": 0.799, "crumb_oven_co_cooling_rack_1": 0.79, "crumb_oven_co_brick_oven": 0.741, "crumb_oven_Floor": 0.715, "crumb_oven_co_log_basket_0": 0.64, "crumb_oven_DoorKnob_co_door": 0.548, "crumb_oven_co_bread_rack": 0.536}, "corners": {"SW": {"vertices": 1080, "raw_median_ink": 0.28, "raw_p5_ink": 0.05, "lifted_median_ink": 1.2, "lifted_p5_ink": 1.17, "display_median": 0.097}, "SE": {"vertices": 1080, "raw_median_ink": 0.31, "raw_p5_ink": 0.05, "lifted_median_ink": 1.21, "lifted_p5_ink": 1.18, "display_median": 0.098}, "NW": {"vertices": 981, "raw_median_ink": 0.44, "raw_p5_ink": 0.27, "lifted_median_ink": 1.79, "lifted_p5_ink": 1.18, "display_median": 0.142}, "NE": {"vertices": 188, "raw_median_ink": 0.61, "raw_p5_ink": 0.19, "lifted_median_ink": 1.36, "lifted_p5_ink": 1.26, "display_median": 0.11}}, "bakeSeconds": 0.0, "samples": 0, "light": "oven", "weights": {"candle": 1.0, "fire": 4.0, "fill": 0.03}, "lightNumbers": {"candle_wall": 46.3, "far_wall": 25.1, "far_wall_is": "Wall_S", "far_over_candle": 0.542, "dim_floor": 42.8}}
+ROOM collision co.brick_oven: 2 boxes
+ROOM collision co.peel_rack: 5 boxes
+ROOM collision co.wall_bulb: 0 boxes
+ROOM collision co.bread_shelf: 4 boxes
+ROOM collision co.bread_shelf_b: 4 boxes
+ROOM collision co.log_basket_0: 0 boxes
+ROOM collision co.log_basket_1: 0 boxes
+ROOM collision co.cooling_rack_0: 1 boxes
+ROOM collision co.cooling_rack_1: 1 boxes
+ROOM collision co.bread_rack: 5 boxes
+ROOM collision co.flour_sacks: 56 boxes
+ROOM collision co.water_bucket: 3 boxes
+ROOM collision co.wood_box: 2 boxes
+ROOM spawn door: moved 0.350 m out of a slot (shortest eye-height run 0.50 -> 0.85 m)
+ROOM walk {"r0.30": {"spawnFree": true, "reachableShare": 0.759, "tilesReached": 68, "tilesNotReached": [], "portalNearestReachM": 0.31, "portalFires": true, "pieceNearestM": {"co.brick_oven": 0.11, "co.peel_rack": 0.309, "co.wall_bulb": 0.038, "co.bread_shelf": 0.293, "co.bread_shelf_b": 0.293, "co.log_basket_0": 0.0, "co.log_basket_1": 0.0, "co.cooling_rack_0": 0.31, "co.cooling_rack_1": 0.31, "co.bread_rack": 0.297, "co.flour_sacks": 0.064, "co.water_bucket": 0.111, "co.wood_box": 0.176}}, "r0.35": {"spawnFree": true, "reachableShare": 0.736, "tilesReached": 68, "tilesNotReached": [], "portalNearestReachM": 0.35, "portalFires": true, "pieceNearestM": {"co.brick_oven": 0.166, "co.peel_rack": 0.357, "co.wall_bulb": 0.098, "co.bread_shelf": 0.347, "co.bread_shelf_b": 0.347, "co.log_basket_0": 0.0, "co.log_basket_1": 0.0, "co.cooling_rack_0": 0.37, "co.cooling_rack_1": 0.356, "co.bread_rack": 0.353, "co.flour_sacks": 0.092, "co.water_bucket": 0.145, "co.wood_box": 0.203}}, "r0.40": {"spawnFree": true, "reachableShare": 0.713, "tilesReached": 68, "tilesNotReached": [], "portalNearestReachM": 0.41, "portalFires": true, "pieceNearestM": {"co.brick_oven": 0.21, "co.peel_rack": 0.407, "co.wall_bulb": 0.138, "co.bread_shelf": 0.394, "co.bread_shelf_b": 0.394, "co.log_basket_0": 0.0, "co.log_basket_1": 0.0, "co.cooling_rack_0": 0.41, "co.cooling_rack_1": 0.407, "co.bread_rack": 0.399, "co.flour_sacks": 0.106, "co.water_bucket": 0.18, "co.wood_box": 0.221}}}
+ROOM spots [{"id": "co.bread_rack", "kind": "hide", "variant": "breadRack", "tile": [1, 3], "tileCentre": [-4.5, 1.5], "piece": "co.bread_rack", "centre": [-4.852, 1.5], "box": [-4.98, 0.998, 0.0, -4.723, 2.002, 2.08], "fromTileM": 0.352, "face": "E", "bodyNearestM": {"r0.30": 0.297, "r0.35": 0.353, "r0.40": 0.399}}, {"id": "co.wood_box", "kind": "body", "variant": "woodBox", "tile": [10, 7], "tileCentre": [4.5, -2.5], "piece": "co.wood_box", "centre": [4.397, -2.5], "box": [3.814, -2.765, 0.0, 4.98, -2.235, 0.464], "fromTileM": 0.103, "face": "W", "bodyNearestM": {"r0.30": 0.176, "r0.35": 0.203, "r0.40": 0.221}}]
+Info: Saved as "crumb_oven.blend"
+ROOM saved /workspace/job/out/wdi/crumb_oven/build/crumb_oven.blend 19818143
+ROOM manifest /workspace/job/out/wdi/crumb_oven/build/crumb_oven.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
++ /opt/blender/blender -b /workspace/job/out/wdi/crumb_oven/built.blend --python-exit-code 1 --python /workspace/job/refine/wdi/contract.py -- dump /workspace/job/out/wdi/crumb_oven/contract_built.json
+00:01.733  blend            | Read blend: "/workspace/job/out/wdi/crumb_oven/built.blend"
+CONTRACT /workspace/job/out/wdi/crumb_oven/contract_built.json {'nodes': 4, 'openings': 2, 'models': 1, 'meshy_tris': 1}
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
