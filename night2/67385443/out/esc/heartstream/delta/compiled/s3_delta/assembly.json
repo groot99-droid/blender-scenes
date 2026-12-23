@@ -1,0 +1,299 @@
+{
+  "assets": [
+    {
+      "name": "raft",
+      "glb": "models/raft.glb",
+      "target_height_m": 1.8,
+      "location": [
+        -200,
+        0,
+        0.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        90
+      ],
+      "ground": true
+    },
+    {
+      "name": "oar-bow-left",
+      "glb": "models/oar.glb",
+      "target_height_m": 2.4,
+      "location": [
+        -198.5,
+        1.2,
+        0.9
+      ],
+      "rotation_deg": [
+        0,
+        90,
+        0
+      ],
+      "ground": false
+    },
+    {
+      "name": "oar-bow-right",
+      "glb": "models/oar.glb",
+      "target_height_m": 2.4,
+      "location": [
+        -198.5,
+        -1.2,
+        0.9
+      ],
+      "rotation_deg": [
+        0,
+        90,
+        0
+      ],
+      "ground": false
+    },
+    {
+      "name": "oar-stern-left",
+      "glb": "models/oar.glb",
+      "target_height_m": 2.4,
+      "location": [
+        -201.8,
+        1.2,
+        0.9
+      ],
+      "rotation_deg": [
+        0,
+        90,
+        0
+      ],
+      "ground": false
+    },
+    {
+      "name": "oar-stern-right",
+      "glb": "models/oar.glb",
+      "target_height_m": 2.4,
+      "location": [
+        -201.8,
+        -1.2,
+        0.9
+      ],
+      "rotation_deg": [
+        0,
+        90,
+        0
+      ],
+      "ground": false
+    },
+    {
+      "name": "fold-1",
+      "glb": "models/river-boulder.glb",
+      "target_height_m": 1.6,
+      "location": [
+        -260,
+        12,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "fold-2",
+      "glb": "models/river-boulder.glb",
+      "target_height_m": 1.6,
+      "location": [
+        -150,
+        -14,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        53
+      ],
+      "ground": true
+    },
+    {
+      "name": "fold-3",
+      "glb": "models/river-boulder.glb",
+      "target_height_m": 1.6,
+      "location": [
+        -90,
+        10,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        106
+      ],
+      "ground": true
+    },
+    {
+      "name": "fold-4",
+      "glb": "models/river-boulder.glb",
+      "target_height_m": 1.6,
+      "location": [
+        -30,
+        -6,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        159
+      ],
+      "ground": true
+    },
+    {
+      "name": "fold-5",
+      "glb": "models/river-boulder.glb",
+      "target_height_m": 1.6,
+      "location": [
+        60,
+        4,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        212
+      ],
+      "ground": true
+    },
+    {
+      "name": "fold-6",
+      "glb": "models/river-boulder.glb",
+      "target_height_m": 1.6,
+      "location": [
+        120,
+        -5,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        265
+      ],
+      "ground": true
+    },
+    {
+      "name": "fold-7",
+      "glb": "models/river-boulder.glb",
+      "target_height_m": 1.6,
+      "location": [
+        180,
+        -30,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        318
+      ],
+      "ground": true
+    },
+    {
+      "name": "fold-8",
+      "glb": "models/river-boulder.glb",
+      "target_height_m": 1.6,
+      "location": [
+        240,
+        34,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        11
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "water-glow",
+      "type": "AREA",
+      "location": [
+        -200,
+        0,
+        -0.4
+      ],
+      "energy": 30000,
+      "size": 60,
+      "look_at": [
+        -200,
+        0,
+        20
+      ]
+    },
+    {
+      "name": "rim",
+      "type": "AREA",
+      "location": [
+        -150,
+        0,
+        24
+      ],
+      "energy": 8000,
+      "size": 40,
+      "look_at": [
+        -200,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "junction-glow",
+      "type": "AREA",
+      "location": [
+        120,
+        0,
+        -0.4
+      ],
+      "energy": 20000,
+      "size": 60,
+      "look_at": [
+        120,
+        0,
+        20
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      -209,
+      0,
+      9
+    ],
+    "look_at": [
+      -190,
+      0,
+      1
+    ],
+    "lens_mm": 28
+  },
+  "world": {
+    "color": [
+      0.12,
+      0.02,
+      0.02
+    ],
+    "strength": 0.4
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_delta.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_delta.blend",
+    "glb": "s3_delta.glb",
+    "include_floor": false
+  }
+}
