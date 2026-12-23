@@ -1,0 +1,221 @@
+{
+ "scene": "main_floor",
+ "family": "grocery",
+ "title": "The grocery, by day",
+ "fixes": [
+  {
+   "do": "two_sided",
+   "objs": [
+    "RF_MainFloor_Sign_exit_04",
+    "RF_MainFloor_Sign_lane_1_05",
+    "RF_MainFloor_Sign_lane_1_06",
+    "RF_MainFloor_Sign_price_apple_07",
+    "RF_MainFloor_Sign_price_bread_08",
+    "RF_MainFloor_Sign_price_meal_10",
+    "RF_MainFloor_Sign_price_soup_09"
+   ],
+   "made": 7
+  }
+ ],
+ "added": [],
+ "props": [
+  {
+   "id": "cctv",
+   "type": "cctv",
+   "status": "placed",
+   "mode": "replace",
+   "objects": [
+    "RF_main_floor_Story_cctv",
+    "RF_main_floor_Story_cctv_security_camera_02_mount",
+    "RF_main_floor_Story_cctv_security_camera_02"
+   ],
+   "at": [
+    0.7,
+    8.54,
+    3.4
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "what": "the sweeping camera on its wall bracket (library model) over the game's stand-in box"
+  },
+  {
+   "id": "list",
+   "type": "note",
+   "status": "placed",
+   "objects": [
+    "RF_main_floor_Story_list"
+   ],
+   "mode": "floor",
+   "at": [
+    1.091,
+    -0.96,
+    0.004
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a shopping list on the floor",
+   "seconds": 1.3
+  },
+  {
+   "id": "receipt",
+   "type": "receipt",
+   "status": "placed",
+   "objects": [
+    "RF_main_floor_Story_receipt"
+   ],
+   "mode": "on",
+   "at": [
+    9.162,
+    -6.582,
+    0.95
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "the last receipt at the checkout",
+   "seconds": 0.9
+  },
+  {
+   "id": "fine",
+   "type": "poster",
+   "status": "placed",
+   "objects": [
+    "RF_main_floor_Story_fine"
+   ],
+   "mode": "wall",
+   "at": [
+    -3.928,
+    -9.1,
+    1.458
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 1,
+   "what": "the fines notice",
+   "seconds": 0.2
+  },
+  {
+   "id": "trolley",
+   "type": "trolley",
+   "status": "placed",
+   "objects": [
+    "RF_main_floor_Story_trolley",
+    "RF_main_floor_Story_trolley_Mesh_0"
+   ],
+   "mode": "floor",
+   "at": [
+    -2.932,
+    -3.041,
+    0.004
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "a trolley left in the aisle",
+   "seconds": 22.0
+  }
+ ],
+ "devices": [
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Checkout_Display",
+   "made": 5,
+   "center": [
+    8.77,
+    -6.44,
+    1.14
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "pos",
+   "obj": "Checkout_Register",
+   "made": 0,
+   "center": [
+    8.93,
+    -6.8,
+    1.07
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Checkout_Screen",
+   "made": 5,
+   "center": [
+    8.9,
+    -6.95,
+    1.36
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "arrival",
+   "focus": [
+    "Checkout_Register",
+    "Shelf_soup_Boards"
+   ],
+   "resolved": "['Shelf_soup_Boards']"
+  },
+  {
+   "id": "camera",
+   "focus": [
+    "@prop:cctv"
+   ],
+   "resolved": "['RF_main_floor_Story_cctv', 'RF_main_floor_Story_cctv_security_camera_02_mount', 'RF_main_floor_Story_cctv_security_camera_02']"
+  },
+  {
+   "id": "checkout",
+   "focus": [
+    "@screen:Checkout_Screen",
+    "Checkout_Screen",
+    "Checkout_Register"
+   ],
+   "resolved": "<Item screen/lcd Checkout_Screen#1 0.360x0.210>"
+  },
+  {
+   "id": "shelves",
+   "focus": [
+    "Shelf_soup_Boards",
+    "~Shelf_soup"
+   ],
+   "resolved": "['Shelf_soup_Boards']"
+  },
+  {
+   "id": "list",
+   "focus": [
+    "@prop:list"
+   ],
+   "resolved": "['RF_main_floor_Story_list']"
+  },
+  {
+   "id": "staff",
+   "focus": [
+    "Staff_Leaves",
+    "Staff_Frame"
+   ],
+   "resolved": "['Staff_Leaves']"
+  },
+  {
+   "id": "fine",
+   "focus": [
+    "@prop:fine"
+   ],
+   "resolved": "['RF_main_floor_Story_fine']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_leading",
+  "RF_Cam_Story_06_insert",
+  "RF_Cam_Story_07_reveal",
+  "RF_Cam_Story_08_insert"
+ ],
+ "seconds": 169.8
+}

@@ -1,0 +1,111 @@
+00:01.979  blend            | Read blend: "/workspace/job/out/lot/main_floor/built.blend"
+[rf    0s] built scene: 125 objects, 9340 triangles, 0 cameras
+[rf    0s] note: scene read: 78 Art meshes, 28 materials, 12 colliders from main_floor.json (code-first scene; any COL_ objects in the file are its own extras and are in the json too) (4 wall, 1 floor, 1 ceiling, 0 step, 6 furniture boxes), 2 layout points, 6 lights that render, 0 cameras
+[rf    0s] note: floor finishes seen by rays: Floor_Tile 97%; ceiling: Ceiling_Tile 99%
+[rf    1s] note: Poly Haven on the box matching ('plaster', 'paint', 'tile', 'terrazzo', 'block', 'ceiling')...: beam_wall_01, beige_wall_001, beige_wall_002, blue_floor_tiles_01, blue_metal_plate, blue_painted_planks, box_profile_metal_sheet, brick_wall_001, brick_wall_003, brick_wall_005, brick_wall_006, brick_wall_02, brick_wall_04, brick_wall_09, cast_iron_painted, ceiling_pressed_tin, ceiling_tile, clay_roof_tiles_02, concrete_brick_wall_001, concrete_floor_painted, concrete_wall_001, concrete_wall_003, concrete_wall_004, concrete_wall_006, concrete_wall_007, concrete_wall_008, coral_fort_wall_01, coral_fort_wall_02, damaged_plaster, floor_encaustic_tile, floor_tiles, floor_tiles_02, floor_tiles_04, floor_tiles_06, floor_tiles_08, floor_tiles_09, floor_vinyl, glazed_brick_white, granite_tile, green_metal_rust, grey_plaster, grey_plaster_02, grey_plaster_03, grey_roof_01, grey_roof_tiles, grey_roof_tiles_02, ground_grey, interior_tiles, large_floor_tiles_02, large_grey_tiles, large_sandstone_blocks_01, leather_white, long_white_tiles, marble012, marble_01, marble_bust_01, marble_rock_03, medieval_blocks_03, medieval_blocks_05, medieval_blocks_06, medieval_wall_01, metal_grate_rusty, metal_jug, metal_plate, metal_plate_02, paint_green, paint_grime, painted_concrete, painted_concrete_02, painted_metal_shutter, painted_plaster_wall, painted_wooden_bench, painted_wooden_cabinet, painted_wooden_cabinet_02, painted_wooden_nightstand, painted_wooden_table, paintedplaster017, patio_tiles, plaster_aged, plaster_brick_01, plaster_brick_pattern, plaster_grey_04, plaster_smoke_stained, plastered_stone_wall, plastered_wall, plastered_wall_02, plastered_wall_03, plastered_wall_04, plastered_wall_05, quarry_wall_02, red_brick_plaster_patch_02, red_plaster_weathered, red_slate_roof_tiles_01, rock_tile_floor, rock_wall_02, rock_wall_04, rock_wall_08, roof_tiles_14, rough_block_wall, rough_plaster_03, rough_plaster_brick, rough_plaster_brick_04, rough_plaster_broken, rough_plasterbrick_05, rubber_tiles, rustic_stone_wall_02, rusty_metal, rusty_metal_02, rusty_metal_03, rusty_metal_04, rusty_metal_grid, rusty_metal_sheet, sandstone_blocks_04, sandstone_blocks_05, sandstone_blocks_08, seaworn_stone_tiles, slab_tiles, stone_brick_wall_001, stone_tile_wall, stone_tiles, stone_tiles_02, stone_wall_04, terrazzo_tiles, tiled_floor_001, victorian_wall_tile_cream, victorian_wall_tile_green, wall_bricks_plaster, wall_paint, white_plaster_02, white_plaster_rough_01, white_plaster_rough_02, white_rough_plaster, white_sandstone_blocks_02, white_sandstone_bricks, white_sandstone_bricks_03, white_stucco, whitewash_flaking, wood_peeling_paint_weathered, wood_planks_grey, worn_metal_rack, yellow_plaster
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf    1s] ph_texture wall_paint: diff
+[rf    8s] changed: walls rebuilt in geometry: 8 finish objects (about 3023 coursed units: blocks, tiles or panels with real joints, a vinyl bumper rail), stopping at every door, window, sign and fitting
+[rf    8s] ph_texture ceiling_tile: diff
+[rf   14s] changed: suspended ceiling rebuilt: 564 lay-in tiles on real main and cross tees, 19 missing (the plenum, a duct and hangers show above), the scene's own lamps and vents left in their cells; the flat ceiling plane in RF_replaced
+[rf   14s] changed: Poly Haven CC0 textures used for the rebuilt surfaces: ceiling_tile, wall_paint
+[rf   15s] changed: 45 crumpled scraps of paper and card along the foot of the walls (real folded sheets, under 2 cm tall)
+[rf   15s] changed: rubber cove base on 4 wall faces (84 m), 13 mm at the toe
+[rf   15s] changed: 4 blocky stand-in(s) matching ^standin_food_ moved to RF_replaced (real dressing in their place)
+[rf   15s] changed: 3 sign atlas(es) re-lettered in real typefaces, same layout and boards (Dept_Signs, Glow_Signs, Price_Signs_Standin): 3 texture slots swapped
+[rf   15s] note: tile floor: laid over the floor colliders (the scene's floor mesh is merged with other things and stays under the tiles)
+[rf   32s] changed: 1 floor(s) relaid as real 45 cm vinyl tiles in a checker (bevelled, grout lines, a hair off level, mottled), the flat textured plane in RF_replaced
+[rf   33s] changed: 11 sign faces re-lettered in real typefaces (boards of the same size; the pixel-font panels are in RF_replaced)
+[rf  579s] changed: 5225 printed packs, labelled tins, bottles, jars, loaves and apples on 4 shelf units (rays found the boards, base decks included), sold-out bays and pulled-forward rows
+[rf  579s] changed: 6 clusters of cartons, bin bags, crates and pallets against the walls
+[rf  580s] changed: 22 cans, cups, wrappers and newspaper pages dropped on the open floor
+[rf  581s] changed: 6 printed notices pinned to the walls (real typefaces)
+11:43:59 | INFO: Data are loaded, start creating Blender stuff
+11:43:59 | INFO: Blender create Mesh node 0
+11:44:14 | INFO: glTF import finished in 14.77s
+11:44:47 | INFO: Data are loaded, start creating Blender stuff
+11:44:47 | INFO: Blender create Mesh node 0
+11:44:59 | INFO: glTF import finished in 12.33s
+[rf  666s] changed: 7 models placed: 1 x code:wet_floor, 1 x lot_hand_baskets.glb, 5 x lot_shopping_trolley.glb
+[rf  666s] changed: 2 practical glows: an area light before each lit fitting face ((cooler_lit|fridge|freezer|vending)), the motivated key of its corner
+[rf  666s] changed: 1 exit signs throw their green spill (a 6 W lamp before each)
+[rf  666s] changed: film light: the scene's 6 lights x0.6 (every other one x0.12: half the bank off), the sun x1.8, 3 glows, the world x0.3: motivated contrast, not the game's flat fill
+[rf  666s] changed: ceiling services: 24 sprinkler heads, 8 smoke detectors, 0 air diffusers (the scene's own kinds kept)
+[rf  666s] changed: 9 switch and socket plates on the walls
+[rf  666s] changed: surface life spliced into 22 of the scene's 28 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)
+[rf  666s] changed: 1847 grains of grit and fluff along the foot of the walls, bunched in the corners
+[rf  666s] changed: arrises rounded on 70 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 8 left: scaled, smooth or soft things)
+[rf  667s] changed: walked paths worn into 1 floor materials (a mask image of the shortest ways from the arrival point to every door and spot)
+[rf  667s] changed: water stains with tide-lines on 2 ceiling material(s): Ceiling_Tile, MAT_rf_grocery_ceiling_tile
+[rf  667s] changed: heel and trolley scuffs on 3 floor material(s): Floor_Tile, MAT_rf_grocery_tile_0, MAT_rf_grocery_tile_1
+[rf  667s] changed: a film of dust on the upward faces of 21 materials
+[rf  667s] note: FILM SET (REFINE.md 4a): no collider contract; the layout check and contract sweep were not run
+[rf  667s] note: no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)
+[rf  668s] interface: found 3 devices: screen/lcd, screen/pos, screen/lcd
+[rf  669s] interface: 2 screens rebuilt (0 live feeds)
+[rf  669s] interface: 0 controls rebuilt
+11:45:27 | INFO: Data are loaded, start creating Blender stuff
+11:45:27 | INFO: Blender create Mesh node Cylinder.001
+11:45:27 | INFO: Blender create Mesh node Cylinder.007
+11:45:27 | INFO: glTF import finished in 0.28s
+[rf  669s] prop RF_main_floor_Story_cctv: 2 objects from security_camera_02.glb
+11:45:32 | INFO: Data are loaded, start creating Blender stuff
+11:45:32 | INFO: Blender create Mesh node 0
+11:45:40 | INFO: glTF import finished in 8.68s
+[rf  682s] prop RF_main_floor_Story_trolley: 1 objects from lot_shopping_trolley.glb
+[rf  695s] storycam: plan: 9 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf  695s] storycam: set 24.8 x 18.9 x 5.6 m, interior, floor 0.00; 4 doors, 0 entries, 9 lights, 17 lamps, 0 mirrors
+[rf  697s] storycam: placed 1 of 1 shots (3715 rays)
+[rf  698s] storycam: set 24.8 x 18.9 x 5.6 m, interior, floor 0.00; 4 doors, 0 entries, 9 lights, 17 lamps, 0 mirrors
+[rf  700s] storycam: placed 0 of 1 shots (2337 rays)
+[rf  725s] storycam: set 24.8 x 18.9 x 5.6 m, interior, floor 0.00; 4 doors, 0 entries, 9 lights, 17 lamps, 0 mirrors
+[rf  729s] storycam: placed 1 of 1 shots (3539 rays)
+[rf  742s] storycam: set 24.8 x 18.9 x 5.6 m, interior, floor 0.00; 4 doors, 0 entries, 9 lights, 17 lamps, 0 mirrors
+[rf  744s] storycam: placed 1 of 1 shots (2085 rays)
+12:43.634  render           | Saved: '/tmp/lotstory_dark_250768.png'
+12:59.097  render           | Saved: '/tmp/lotstory_dark_250768.png'
+13:08.471  render           | Saved: '/tmp/lotstory_dark_250768.png'
+13:18.368  render           | Saved: '/tmp/lotstory_dark_250768.png'
+13:28.449  render           | Saved: '/tmp/lotstory_dark_250768.png'
+13:39.667  render           | Saved: '/tmp/lotstory_dark_250768.png'
+13:49.509  render           | Saved: '/tmp/lotstory_dark_250768.png'
+13:59.304  render           | Saved: '/tmp/lotstory_dark_250768.png'
+[rf  837s] lotstory: story round 170s: 5 props, 3 devices, 8 cameras
+[rf  846s] checks: 12 cameras looked through, 0 re-aimed, 0 left out
+[rf  846s] checks: 0 images relinked, 0 missing, 5 objects given a fallback material, 0 black materials
+[rf  846s] patch 0 scale RF_MainFloor_Stock_00 by [1, 0.991, 1]
+[rf  846s] patch 1 scale RF_MainFloor_Stock_01 by [1, 0.98, 1]
+[rf  846s] patch 2 scale RF_MainFloor_Stock_02 by [1, 0.995, 1]
+[rf  846s] patch 3 scale RF_MainFloor_Stock_03 by [1, 0.9875, 1]
+[rf  846s] patch 4 duplicate 1 copies of RF_MainFloor_Poster_poster_offer_00: RF_Fix_OfferFront_1
+[rf  846s] patch 5 duplicate 1 copies of RF_MainFloor_Poster_poster_offer_00: RF_Fix_OfferBack_1
+[rf  846s] patch 6 duplicate 1 copies of RF_MainFloor_Poster_poster_trolley_02: RF_Fix_TrolleyFront_1
+[rf  846s] patch 7 duplicate 1 copies of RF_MainFloor_Poster_poster_hours_01: RF_Fix_HoursFront_1
+[rf  846s] patch 8 duplicate 1 copies of RF_MainFloor_Poster_poster_wanted_04: RF_Fix_HiringBack_1
+[rf  846s] patch 9 duplicate 1 copies of RF_MainFloor_Poster_cctv_05: RF_Fix_CctvFront_1
+[rf  846s] patch 10 duplicate 1 copies of RF_MainFloor_Clutter_pallet_03: RF_Fix_PromoPallet_1
+[rf  846s] patch 11 duplicate 1 copies of RF_MainFloor_Clutter_cartons_00: RF_Fix_EndCartons_1
+[rf  846s] patch 12 duplicate 1 copies of RF_MainFloor_Model_lot_hand_baskets_00: RF_Fix_EndBaskets_1
+[rf  846s] patch 13 move RF_MainFloor_Poster_poster_wanted_04 by [0, 0, 0.27]
+[rf  846s] patch 14 move RF_MainFloor_Poster_poster_offer_00 by [0, 0, 0.34]
+[rf  846s] patch 15 move RF_MainFloor_Model_lot_shopping_trolley_00, RF_MainFloor_Model_lot_shopping_trolley_01, RF_MainFloor_Model_lot_shopping_trolley_02 by [0, 0, -0.342]
+[rf  846s] patch 16 hide 1 objects with what hangs on them (1): standin_cart_handles
+[rf  847s] patch 17 material_assign MAT_rf_grocery_plenum on Ceiling_Grocery
+[rf  847s] patch 18 duplicate 1 copies of Ceiling_Grocery: RF_Fix_RoofDeck_1
+[rf  847s] patch 19 duplicate 2 copies of Wall_N: RF_Fix_UpstandNS_1, RF_Fix_UpstandNS_2
+[rf  847s] patch 20 duplicate 2 copies of Wall_E: RF_Fix_UpstandEW_1, RF_Fix_UpstandEW_2
+[rf  847s] patch 21 light_set Strip_1, Strip_3
+[rf  847s] patch 22 light_set RF_MainFloor_Glow_00, RF_MainFloor_Glow_01
+[rf  847s] patch 23 light_add RF_Fix_Light_CoolerDairy AREA 40
+[rf  847s] patch 24 light_add RF_Fix_Light_CoolerFrozen AREA 40
+[rf  847s] patch 25 move RF_MainFloor_Clutter_cartons_02 by [0, -0.37, 0]
+[rf  847s] patch 26 move RF_MainFloor_Model_lot_hand_baskets_00 by [0, -0.45, 0]
+[rf  847s] patch main_floor.json: 27 of 27 ops done, 0 failed
+Info: Packed 22 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  847s] saved refined.blend: 9340 -> 2351399 triangles, 117 objects added
+[rf  847s] REFINE OK main_floor in 847s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
