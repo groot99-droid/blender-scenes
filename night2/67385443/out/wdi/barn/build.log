@@ -1,0 +1,189 @@
+wdi.sh: barn (rooms) from /workspace/job/src/wdi/Who-Did-It-reland rev 0dd8afb6e7c6d5d26147f6f7e9888abdce22efc0, 16 threads, CUDA
++ /opt/blender/blender -b --factory-startup -t 16 --python-exit-code 1 -P tools/blender/meshy_room_build.py -- --scene barn --out /workspace/job/out/wdi/barn/build --no-bake
+ROOM source {"script": "tools/blender/meshy_room_build.py", "scriptMd5": "2bc27b19a54bc31f922f3251f041ccb7", "room": "tools/blender/meshy_rooms/barn.json", "roomMd5": "725f23613f1cffca76ed90e635d9bd69", "roomBakeMd5": "22050acbe9cc9369c90d79e01632f84a", "look": "tools/blender/meshy_looks/interior_fp.json", "lookMd5": "a7cf9838667302c7edcf6986b2528cf1", "lookBakeMd5": "995378160912bc4ae46fcbbbc38610f5", "lookRoomMd5": "1f390f7ec123a69037042b0f16a8ba79", "kit": "tools/blender/meshy_interior_build.py", "kitMd5": "8a7a0c0668084b48e9e4ec3a0c79126b", "loader": "tools/blender/meshy_room_file.py", "loaderMd5": "011a4a874ae7a3c174a0b55a00939dfc", "roomSchema": "v2", "layout": "default", "argv": ["--scene", "barn", "--out", "build", "--no-bake"], "blender": "5.2.1 LTS"}
+ROOM barn: room 18 x 10 x 4.5 m, openings door ba.door S -0.05..1.05
+/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_room_build.py:563: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+ROOM piece ba.partition_w: box box [-3.55, -2.89, 0.00, -3.45, 1.89, 1.40] size 0.10 x 4.79 x 1.40
+ROOM piece ba.partition_e: box box [3.45, -2.89, 0.00, 3.55, 1.89, 1.40] size 0.10 x 4.79 x 1.40
+ROOM piece ba.post_wn: box box [-3.60, 1.90, 0.00, -3.40, 2.10, 3.49] size 0.20 x 0.20 x 3.49
+ROOM piece ba.post_ws: box box [-3.60, -3.10, 0.00, -3.40, -2.90, 3.49] size 0.20 x 0.20 x 3.49
+ROOM piece ba.post_en: box box [3.40, 1.90, 0.00, 3.60, 2.10, 3.49] size 0.20 x 0.20 x 3.49
+ROOM piece ba.post_es: box box [3.40, -3.10, 0.00, 3.60, -2.90, 3.49] size 0.20 x 0.20 x 3.49
+ROOM piece ba.beam_w: box box [-3.60, -4.99, 3.50, -3.40, 4.99, 3.75] size 0.20 x 9.98 x 0.25
+ROOM piece ba.beam_e: box box [3.40, -4.99, 3.50, 3.60, 4.99, 3.75] size 0.20 x 9.98 x 0.25
+ROOM piece ba.loft_deck: box box [5.00, 2.00, 2.60, 9.00, 4.40, 2.75] size 3.99 x 2.40 x 0.15
+ROOM piece ba.loft_deck_w: box box [5.00, 4.41, 2.60, 7.10, 5.00, 2.75] size 2.10 x 0.59 x 0.15
+ROOM piece ba.loft_deck_e: box box [7.90, 4.41, 2.60, 9.00, 5.00, 2.75] size 1.10 x 0.59 x 0.15
+ROOM piece ba.loft_beam: box box [5.00, 2.00, 2.40, 9.00, 2.18, 2.59] size 3.99 x 0.18 x 0.19
+ROOM piece ba.loft_post: box box [4.79, 2.00, 0.00, 4.97, 2.18, 2.75] size 0.18 x 0.18 x 2.75
+06:58:28 | INFO: Data are loaded, start creating Blender stuff
+06:58:28 | INFO: Blender create Mesh node hay_loose
+06:58:28 | INFO: glTF import finished in 0.06s
+ROOM piece ba.loft_hay: hay_loose box [5.30, 2.61, 2.75, 7.90, 4.19, 3.31] size 2.60 x 1.59 x 0.55
+ROOM piece ba.hay_door: box box [5.40, 4.92, 2.76, 6.60, 4.98, 4.16] size 1.20 x 0.06 x 1.40
+ROOM piece ba.ladder_w: box box [7.24, 4.85, 0.00, 7.30, 4.91, 3.70] size 0.06 x 0.06 x 3.70
+ROOM piece ba.ladder_e: box box [7.70, 4.85, 0.00, 7.76, 4.91, 3.70] size 0.06 x 0.06 x 3.70
+ROOM piece ba.rung_0: box box [7.30, 4.86, 0.45, 7.70, 4.90, 0.49] size 0.39 x 0.04 x 0.04
+ROOM piece ba.rung_1: box box [7.30, 4.86, 0.75, 7.70, 4.90, 0.79] size 0.39 x 0.04 x 0.04
+ROOM piece ba.rung_2: box box [7.30, 4.86, 1.05, 7.70, 4.90, 1.09] size 0.39 x 0.04 x 0.04
+ROOM piece ba.rung_3: box box [7.30, 4.86, 1.35, 7.70, 4.90, 1.39] size 0.39 x 0.04 x 0.04
+ROOM piece ba.rung_4: box box [7.30, 4.86, 1.65, 7.70, 4.90, 1.69] size 0.39 x 0.04 x 0.04
+ROOM piece ba.rung_5: box box [7.30, 4.86, 1.95, 7.70, 4.90, 1.99] size 0.39 x 0.04 x 0.04
+ROOM piece ba.rung_6: box box [7.30, 4.86, 2.25, 7.70, 4.90, 2.29] size 0.39 x 0.04 x 0.04
+ROOM piece ba.rung_7: box box [7.30, 4.86, 2.55, 7.70, 4.90, 2.59] size 0.39 x 0.04 x 0.04
+ROOM piece ba.rung_8: box box [7.30, 4.86, 2.85, 7.70, 4.90, 2.89] size 0.39 x 0.04 x 0.04
+ROOM piece ba.rung_9: box box [7.30, 4.86, 3.15, 7.70, 4.90, 3.19] size 0.39 x 0.04 x 0.04
+ROOM piece ba.rung_10: box box [7.30, 4.86, 3.45, 7.70, 4.90, 3.49] size 0.39 x 0.04 x 0.04
+ROOM piece ba.study_key: box box [-8.65, 4.86, 1.35, -8.35, 4.98, 1.65] size 0.30 x 0.12 x 0.30
+06:58:28 | INFO: Data are loaded, start creating Blender stuff
+06:58:28 | INFO: Blender create Mesh node 0
+06:58:29 | INFO: glTF import finished in 0.07s
+ROOM piece ba.harness_rack: harness_rack box [-7.05, 4.80, 0.90, -5.95, 4.98, 1.82] size 1.10 x 0.18 x 0.92
+06:58:29 | INFO: Data are loaded, start creating Blender stuff
+06:58:29 | INFO: Blender create Mesh node Mesh_0.001
+06:58:29 | INFO: glTF import finished in 0.03s
+ROOM piece ba.lantern_hook_0: storm_lantern box [-4.59, 4.72, 1.80, -4.41, 4.88, 2.18] size 0.19 x 0.17 x 0.38
+ROOM piece ba.tool_rack: box box [-3.00, 4.73, 0.00, -2.00, 4.98, 1.90] size 1.00 x 0.25 x 1.90
+ROOM piece ba.lantern_hook_1: storm_lantern box [0.41, 4.72, 1.80, 0.59, 4.88, 2.18] size 0.19 x 0.17 x 0.38
+ROOM piece ba.harness_rack_1: harness_rack box [1.95, 4.80, 0.90, 3.05, 4.98, 1.82] size 1.10 x 0.18 x 0.92
+ROOM piece ba.lantern_hook_2: storm_lantern box [5.41, 4.72, 1.80, 5.59, 4.88, 2.18] size 0.19 x 0.17 x 0.38
+06:58:30 | INFO: Data are loaded, start creating Blender stuff
+06:58:30 | INFO: Blender create Mesh node Mesh_0.001
+06:58:30 | INFO: glTF import finished in 0.06s
+ROOM piece ba.hay_bale_2: hay_bales_3 box [-8.98, 1.01, 0.00, -8.44, 1.99, 1.22] size 0.54 x 0.98 x 1.22
+06:58:31 | INFO: Data are loaded, start creating Blender stuff
+06:58:31 | INFO: Blender create Mesh node Mesh_0.001
+06:58:31 | INFO: glTF import finished in 0.05s
+ROOM piece ba.hay_bale_3: hay_bales_2 box [-8.98, 0.02, 0.00, -8.48, 0.98, 0.82] size 0.50 x 0.96 x 0.82
+06:58:32 | INFO: Data are loaded, start creating Blender stuff
+06:58:32 | INFO: Blender create Mesh node hay_heap
+06:58:32 | INFO: glTF import finished in 0.06s
+ROOM piece ba.hay_w: hay_heap box [-7.15, 1.87, 0.00, -5.85, 3.13, 1.07] size 1.30 x 1.26 x 1.07
+ROOM piece ba.hay_body: hay_heap box [-7.07, -3.06, 0.00, -5.93, -1.94, 0.95] size 1.15 x 1.12 x 0.95
+ROOM piece ba.feed_trough: box box [-4.00, 0.03, 0.00, -3.60, 0.97, 0.50] size 0.40 x 0.95 x 0.50
+PLASTER: role plaster (worn_mossy_plasterwall) is locked but not cached; a warm flat plaster stands in (python tools/blender/materials/fetch.py --roles plaster --res 1k)
+06:58:33 | INFO: Data are loaded, start creating Blender stuff
+06:58:33 | INFO: Blender create Mesh node Cylinder
+06:58:33 | INFO: Blender create Mesh node Plane
+06:58:33 | INFO: glTF import finished in 0.05s
+PH wooden_bucket_01: 2046 faces, 0.367, 0.341, 0.551 m
+ROOM scan T_wooden_bucket_01: contrast gamma 0.64
+ROOM piece ba.water_bucket: wooden_bucket_01 box [-4.02, -1.68, 0.00, -3.68, -1.32, 0.55] size 0.34 x 0.37 x 0.55
+06:58:33 | INFO: Data are loaded, start creating Blender stuff
+06:58:33 | INFO: Blender create Mesh node 0
+06:58:34 | INFO: glTF import finished in 0.05s
+ROOM piece ba.flour_sacks: flour_sacks box [-3.27, 1.03, 0.00, -2.91, 1.97, 0.57] size 0.36 x 0.95 x 0.57
+ROOM piece ba.planks: box box [-3.39, -2.98, 0.00, -2.89, -2.02, 0.45] size 0.50 x 0.95 x 0.45
+06:58:34 | INFO: Data are loaded, start creating Blender stuff
+06:58:34 | INFO: Blender create Mesh node DiameterSmall.012
+06:58:34 | INFO: Blender create Mesh node Cylinder.014
+06:58:34 | INFO: Blender create Mesh node Plane.006
+06:58:34 | INFO: Blender create Mesh node DiameterSmall.004
+06:58:34 | INFO: glTF import finished in 0.09s
+PH wine_barrel_01: 4328 faces, 0.742, 0.756, 0.870 m
+ROOM scan T_wine_barrel_01: contrast gamma 0.51
+ROOM piece ba.barrel: wine_barrel_01 box [2.62, 1.13, 0.00, 3.38, 1.87, 0.87] size 0.76 x 0.74 x 0.87
+ROOM piece ba.milk_churn: box box [2.98, -2.90, 0.00, 3.38, -2.10, 0.95] size 0.40 x 0.80 x 0.95
+06:58:36 | INFO: Data are loaded, start creating Blender stuff
+06:58:36 | INFO: Blender create Mesh node Mesh_0.001
+06:58:36 | INFO: glTF import finished in 0.03s
+ROOM piece ba.hay_bale_1: hay_bale box [3.03, 3.24, 0.00, 3.97, 3.76, 0.43] size 0.95 x 0.51 x 0.43
+ROOM piece ba.hay_bale_4: hay_bale box [4.24, 1.02, 0.00, 4.76, 1.98, 0.43] size 0.51 x 0.95 x 0.43
+ROOM piece ba.hay_bale_0: hay_bales_2 box [8.48, 2.02, 0.00, 8.98, 2.98, 0.82] size 0.50 x 0.96 x 0.82
+ROOM piece ba.bed: box box [7.12, 1.10, 0.00, 8.98, 1.90, 0.40] size 1.85 x 0.80 x 0.40
+ROOM piece ba.water_bucket_1: wooden_bucket_01 box [8.64, 0.32, 0.00, 8.98, 0.68, 0.55] size 0.34 x 0.37 x 0.55
+ROOM piece ba.feed_trough_1: box box [8.58, -1.97, 0.00, 8.98, -1.03, 0.50] size 0.40 x 0.95 x 0.50
+ROOM piece ba.hay_e: hay_heap box [4.85, -3.13, 0.00, 6.15, -1.87, 1.07] size 1.30 x 1.26 x 1.07
+06:58:37 | INFO: Data are loaded, start creating Blender stuff
+06:58:37 | INFO: Blender create Mesh node 0
+06:58:37 | INFO: glTF import finished in 0.08s
+ROOM piece ba.goat: goat box [6.98, -3.65, 0.00, 8.02, -3.35, 0.78] size 1.05 x 0.30 x 0.78
+06:58:39 | INFO: Data are loaded, start creating Blender stuff
+06:58:39 | INFO: Blender create Mesh node mesh
+06:58:39 | INFO: Blender create Mesh node mesh.001
+06:58:39 | INFO: glTF import finished in 0.10s
+PH wicker_basket_02: 4462 faces, 0.346, 0.255, 0.200 m
+ROOM piece ba.log_basket: wicker_basket_02 box [8.32, -4.74, 0.00, 8.68, -4.26, 0.28] size 0.36 x 0.49 x 0.28
+06:58:39 | INFO: Data are loaded, start creating Blender stuff
+06:58:39 | INFO: Blender create Mesh node 0
+06:58:40 | INFO: glTF import finished in 0.27s
+ROOM piece ba.scarecrow: scarecrow box [-8.71, -4.99, 0.00, -8.29, -3.81, 1.42] size 0.42 x 1.19 x 1.42
+ROOM lights [('ba.lt_lantern', 'candle', (0.5, 4.8, 1.995)), ('ba.lt_lantern_w', 'candle', (-4.5, 4.8, 1.995)), ('ba.lt_lantern_e', 'candle', (5.5, 4.8, 1.995))], pools at [(0.5, 4.8, 1.995), (-4.5, 4.8, 1.995), (5.5, 4.8, 1.995)], groups ['candle', 'fill'], moon toward (0.0, 0.0, 1.0)
+PH masters removed: 3
+ROOM material seams split: +0 vertices
+ROOM split barn_ba_hay_bale_2: +3222 vertices (now 9654)
+ROOM bake targets 64, edges split adding 36271 vertices
+/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_room_build.py:5304: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w.use_nodes = True
+ROOM exposure {"E": 1.08056, "E_pool": 1.08056, "E_cap": 12.35482, "pool_p90": 0.07245, "hot_p99": 0.62082, "hot_p99_display": 0.73189, "far_p2": 0.00039, "far_p10": 0.00047, "ink_D": 0.01102, "far_p2_over_ink": 0.03865, "far_p10_over_ink": 0.04628, "far_p10_display": 0.00042, "ink_display": 0.07903, "pool_p90_each": [0.072454, 0.072326, 0.072326], "k": 0.09982, "wdi_exposure": 10.82548, "ink_target_luma": 22.65, "below_ink_vertices": 307861, "total_vertices": 317544, "below_ink_share": 0.9695, "lilac_fixed_vertices": 0, "purple_guard_vertices": 73, "step_ratio": 2.5, "step_raised_vertices": 4676, "hot_eased_vertices": 4155, "share_at_floor": {"barn_Wall_S": 1.0, "barn_Door_ba_door": 1.0, "barn_ba_partition_w": 1.0, "barn_ba_partition_e": 1.0, "barn_ba_post_wn": 1.0, "barn_ba_post_ws": 1.0, "barn_ba_post_en": 1.0, "barn_ba_post_es": 1.0, "barn_ba_study_key": 1.0, "barn_ba_hay_body": 1.0, "barn_ba_feed_trough": 1.0, "barn_ba_water_bucket": 1.0}, "corners": {"SW": {"vertices": 745, "raw_median_ink": 0.12, "raw_p5_ink": 0.03, "lifted_median_ink": 1.16, "lifted_p5_ink": 1.16, "display_median": 0.093}, "SE": {"vertices": 1020, "raw_median_ink": 0.12, "raw_p5_ink": 0.03, "lifted_median_ink": 1.16, "lifted_p5_ink": 1.16, "display_median": 0.094}, "NW": {"vertices": 965, "raw_median_ink": 0.12, "raw_p5_ink": 0.06, "lifted_median_ink": 1.25, "lifted_p5_ink": 1.15, "display_median": 0.101}}, "bakeSeconds": 0.0, "samples": 0, "light": "barn", "weights": {"candle": 1.0, "fill": 0.2}, "lightNumbers": {"candle_wall": 31.5, "far_wall": 23.2, "far_wall_is": "Wall_S", "far_over_candle": 0.737, "dim_floor": 49.3}}
+ROOM collision ba.partition_w: 1 boxes
+ROOM collision ba.partition_e: 1 boxes
+ROOM collision ba.post_wn: 4 boxes
+ROOM collision ba.post_ws: 4 boxes
+ROOM collision ba.post_en: 4 boxes
+ROOM collision ba.post_es: 4 boxes
+ROOM collision ba.beam_w: 0 boxes
+ROOM collision ba.beam_e: 0 boxes
+ROOM collision ba.loft_deck: 0 boxes
+ROOM collision ba.loft_deck_w: 0 boxes
+ROOM collision ba.loft_deck_e: 0 boxes
+ROOM collision ba.loft_beam: 0 boxes
+ROOM collision ba.loft_post: 4 boxes
+ROOM collision ba.loft_hay: 0 boxes
+ROOM collision ba.hay_door: 0 boxes
+ROOM collision ba.ladder_w: 4 boxes
+ROOM collision ba.ladder_e: 4 boxes
+ROOM collision ba.rung_0: 1 boxes
+ROOM collision ba.rung_1: 1 boxes
+ROOM collision ba.rung_2: 1 boxes
+ROOM collision ba.rung_3: 1 boxes
+ROOM collision ba.rung_4: 1 boxes
+ROOM collision ba.rung_5: 0 boxes
+ROOM collision ba.rung_6: 0 boxes
+ROOM collision ba.rung_7: 0 boxes
+ROOM collision ba.rung_8: 0 boxes
+ROOM collision ba.rung_9: 0 boxes
+ROOM collision ba.rung_10: 0 boxes
+ROOM collision ba.study_key: 1 boxes
+ROOM collision ba.harness_rack: 17 boxes
+ROOM collision ba.lantern_hook_0: 0 boxes
+ROOM collision ba.tool_rack: 4 boxes
+ROOM collision ba.lantern_hook_1: 0 boxes
+ROOM collision ba.harness_rack_1: 17 boxes
+ROOM collision ba.lantern_hook_2: 0 boxes
+ROOM collision ba.hay_bale_2: 38 boxes
+ROOM collision ba.hay_bale_3: 62 boxes
+ROOM collision ba.hay_w: 211 boxes
+ROOM collision ba.hay_body: 186 boxes
+ROOM collision ba.feed_trough: 1 boxes
+ROOM collision ba.water_bucket: 3 boxes
+ROOM collision ba.flour_sacks: 48 boxes
+ROOM collision ba.planks: 1 boxes
+ROOM collision ba.barrel: 68 boxes
+ROOM collision ba.milk_churn: 1 boxes
+ROOM collision ba.hay_bale_1: 12 boxes
+ROOM collision ba.hay_bale_4: 16 boxes
+ROOM collision ba.hay_bale_0: 59 boxes
+ROOM collision ba.bed: 1 boxes
+ROOM collision ba.water_bucket_1: 3 boxes
+ROOM collision ba.feed_trough_1: 1 boxes
+ROOM collision ba.hay_e: 211 boxes
+ROOM collision ba.goat: 47 boxes
+ROOM collision ba.log_basket: 0 boxes
+ROOM collision ba.scarecrow: 43 boxes
+ROOM spawn door: moved 0.400 m out of a slot (shortest eye-height run 0.50 -> 0.90 m)
+ROOM walk {"r0.30": {"spawnFree": true, "reachableShare": 0.754, "tilesReached": 148, "tilesNotReached": [[17, 4], [18, 4]], "portalNearestReachM": 0.31, "portalFires": true, "pieceNearestM": {"ba.partition_w": 0.32, "ba.partition_e": 0.32, "ba.post_wn": 0.309, "ba.post_ws": 0.309, "ba.post_en": 0.31, "ba.post_es": 0.309, "ba.beam_w": 0.0, "ba.beam_e": 0.0, "ba.loft_deck": 0.0, "ba.loft_deck_w": 0.0, "ba.loft_deck_e": 0.0, "ba.loft_beam": 0.0, "ba.loft_post": 0.31, "ba.loft_hay": 0.0, "ba.hay_door": 0.23, "ba.ladder_w": 0.308, "ba.ladder_e": 0.308, "ba.rung_0": 0.31, "ba.rung_1": 0.31, "ba.rung_2": 0.31, "ba.rung_3": 0.31, "ba.rung_4": 0.31, "ba.rung_5": 0.31, "ba.rung_6": 0.31, "ba.rung_7": 0.31, "ba.rung_8": 0.31, "ba.rung_9": 0.31, "ba.rung_10": 0.31, "ba.study_key": 0.31, "ba.harness_rack": 0.195, "ba.lantern_hook_0": 0.027, "ba.tool_rack": 0.307, "ba.lantern_hook_1": 0.027, "ba.harness_rack_1": 0.195, "ba.lantern_hook_2": 0.027, "ba.hay_bale_2": 0.221, "ba.hay_bale_3": 0.201, "ba.hay_w": 0.0, "ba.hay_body": 0.0, "ba.feed_trough": 0.267, "ba.water_bucket": 0.096, "ba.flour_sacks": 0.054, "ba.planks": 0.235, "ba.barrel": 0.145, "ba.milk_churn": 0.309, "ba.hay_bale_1": 0.021, "ba.hay_bale_4": 0.057, "ba.hay_bale_0": 0.201, "ba.bed": 0.174, "ba.water_bucket_1": 0.096, "ba.feed_trough_1": 0.267, "ba.hay_e": 0.0, "ba.goat": 0.161, "ba.log_basket": 0.0, "ba.scarecrow": 0.168}, "byPortal": [0.31, 0.014]}, "r0.35": {"spawnFree": true, "reachableShare": 0.726, "tilesReached": 148, "tilesNotReached": [[17, 4], [18, 4]], "portalNearestReachM": 0.37, "portalFires": true, "pieceNearestM": {"ba.partition_w": 0.36, "ba.partition_e": 0.36, "ba.post_wn": 0.357, "ba.post_ws": 0.357, "ba.post_en": 0.361, "ba.post_es": 0.357, "ba.beam_w": 0.0, "ba.beam_e": 0.0, "ba.loft_deck": 0.0, "ba.loft_deck_w": 0.0, "ba.loft_deck_e": 0.0, "ba.loft_beam": 0.0, "ba.loft_post": 0.36, "ba.loft_hay": 0.0, "ba.hay_door": 0.27, "ba.ladder_w": 0.357, "ba.ladder_e": 0.36, "ba.rung_0": 0.37, "ba.rung_1": 0.37, "ba.rung_2": 0.37, "ba.rung_3": 0.37, "ba.rung_4": 0.37, "ba.rung_5": 0.37, "ba.rung_6": 0.37, "ba.rung_7": 0.37, "ba.rung_8": 0.37, "ba.rung_9": 0.37, "ba.rung_10": 0.37, "ba.study_key": 0.364, "ba.harness_rack": 0.251, "ba.lantern_hook_0": 0.067, "ba.tool_rack": 0.357, "ba.lantern_hook_1": 0.067, "ba.harness_rack_1": 0.251, "ba.lantern_hook_2": 0.067, "ba.hay_bale_2": 0.268, "ba.hay_bale_3": 0.254, "ba.hay_w": 0.0, "ba.hay_body": 0.0, "ba.feed_trough": 0.294, "ba.water_bucket": 0.128, "ba.flour_sacks": 0.082, "ba.planks": 0.255, "ba.barrel": 0.192, "ba.milk_churn": 0.357, "ba.hay_bale_1": 0.038, "ba.hay_bale_4": 0.076, "ba.hay_bale_0": 0.246, "ba.bed": 0.187, "ba.water_bucket_1": 0.127, "ba.feed_trough_1": 0.294, "ba.hay_e": 0.0, "ba.goat": 0.192, "ba.log_basket": 0.0, "ba.scarecrow": 0.218}, "byPortal": [0.37, 0.014]}, "r0.40": {"spawnFree": true, "reachableShare": 0.698, "tilesReached": 148, "tilesNotReached": [[17, 4], [18, 4]], "portalNearestReachM": 0.41, "portalFires": true, "pieceNearestM": {"ba.partition_w": 0.42, "ba.partition_e": 0.42, "ba.post_wn": 0.407, "ba.post_ws": 0.407, "ba.post_en": 0.41, "ba.post_es": 0.407, "ba.beam_w": 0.0, "ba.beam_e": 0.0, "ba.loft_deck": 0.0, "ba.loft_deck_w": 0.0, "ba.loft_deck_e": 0.0, "ba.loft_beam": 0.0, "ba.loft_post": 0.41, "ba.loft_hay": 0.0, "ba.hay_door": 0.33, "ba.ladder_w": 0.406, "ba.ladder_e": 0.406, "ba.rung_0": 0.41, "ba.rung_1": 0.41, "ba.rung_2": 0.41, "ba.rung_3": 0.41, "ba.rung_4": 0.41, "ba.rung_5": 0.41, "ba.rung_6": 0.41, "ba.rung_7": 0.41, "ba.rung_8": 0.41, "ba.rung_9": 0.41, "ba.rung_10": 0.41, "ba.study_key": 0.41, "ba.harness_rack": 0.305, "ba.lantern_hook_0": 0.127, "ba.tool_rack": 0.406, "ba.lantern_hook_1": 0.127, "ba.harness_rack_1": 0.305, "ba.lantern_hook_2": 0.127, "ba.hay_bale_2": 0.319, "ba.hay_bale_3": 0.299, "ba.hay_w": 0.0, "ba.hay_body": 0.035, "ba.feed_trough": 0.319, "ba.water_bucket": 0.163, "ba.flour_sacks": 0.103, "ba.planks": 0.275, "ba.barrel": 0.243, "ba.milk_churn": 0.407, "ba.hay_bale_1": 0.057, "ba.hay_bale_4": 0.093, "ba.hay_bale_0": 0.299, "ba.bed": 0.201, "ba.water_bucket_1": 0.163, "ba.feed_trough_1": 0.319, "ba.hay_e": 0.0, "ba.goat": 0.222, "ba.log_basket": 0.0, "ba.scarecrow": 0.269}, "byPortal": [0.41, 0.014]}}
+ROOM spots [{"id": "ba.hay_w", "kind": "hide", "variant": "hayPile", "tile": [3, 3], "tileCentre": [-6.5, 2.5], "piece": "ba.hay_w", "centre": [-6.5, 2.5], "box": [-7.15, 1.869, 0.0, -5.85, 3.131, 1.072], "fromTileM": 0.0, "face": "S", "bodyNearestM": {"r0.30": 0.0, "r0.35": 0.0, "r0.40": 0.0}}, {"id": "ba.hay_e", "kind": "hide", "variant": "hayPile", "tile": [15, 8], "tileCentre": [5.5, -2.5], "piece": "ba.hay_e", "centre": [5.5, -2.5], "box": [4.85, -3.131, 0.0, 6.15, -1.869, 1.072], "fromTileM": 0.0, "face": "S", "bodyNearestM": {"r0.30": 0.0, "r0.35": 0.0, "r0.40": 0.0}}, {"id": "ba.hay_body", "kind": "body", "variant": "hayPile", "tile": [3, 8], "tileCentre": [-6.5, -2.5], "piece": "ba.hay_body", "centre": [-6.5, -2.5], "box": [-7.075, -3.058, 0.0, -5.925, -1.942, 0.948], "fromTileM": 0.0, "face": "S", "bodyNearestM": {"r0.30": 0.0, "r0.35": 0.0, "r0.40": 0.035}}]
+Info: Saved as "barn.blend"
+ROOM saved /workspace/job/out/wdi/barn/build/barn.blend 44276083
+ROOM manifest /workspace/job/out/wdi/barn/build/barn.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
++ /opt/blender/blender -b /workspace/job/out/wdi/barn/built.blend --python-exit-code 1 --python /workspace/job/refine/wdi/contract.py -- dump /workspace/job/out/wdi/barn/contract_built.json
+00:01.959  blend            | Read blend: "/workspace/job/out/wdi/barn/built.blend"
+CONTRACT /workspace/job/out/wdi/barn/contract_built.json {'nodes': 5, 'openings': 2, 'models': 17, 'meshy_tris': 17}
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

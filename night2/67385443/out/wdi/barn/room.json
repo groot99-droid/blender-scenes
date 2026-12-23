@@ -1,0 +1,5011 @@
+{
+ "version": 1,
+ "scene": "barn",
+ "name": "Hale Barn",
+ "built": "2026-12-23 06:59:48",
+ "script": "tools/blender/meshy_room_build.py",
+ "source": {
+  "script": "tools/blender/meshy_room_build.py",
+  "scriptMd5": "2bc27b19a54bc31f922f3251f041ccb7",
+  "room": "tools/blender/meshy_rooms/barn.json",
+  "roomMd5": "725f23613f1cffca76ed90e635d9bd69",
+  "roomBakeMd5": "22050acbe9cc9369c90d79e01632f84a",
+  "look": "tools/blender/meshy_looks/interior_fp.json",
+  "lookMd5": "a7cf9838667302c7edcf6986b2528cf1",
+  "lookBakeMd5": "995378160912bc4ae46fcbbbc38610f5",
+  "lookRoomMd5": "1f390f7ec123a69037042b0f16a8ba79",
+  "kit": "tools/blender/meshy_interior_build.py",
+  "kitMd5": "8a7a0c0668084b48e9e4ec3a0c79126b",
+  "loader": "tools/blender/meshy_room_file.py",
+  "loaderMd5": "011a4a874ae7a3c174a0b55a00939dfc",
+  "roomSchema": "v2",
+  "layout": "default",
+  "argv": [
+   "--scene",
+   "barn",
+   "--out",
+   "build",
+   "--no-bake"
+  ],
+  "blender": "5.2.1 LTS"
+ },
+ "layout": "default",
+ "layouts": {
+  "default": null,
+  "others": []
+ },
+ "light": {
+  "setting": "barn",
+  "weights": {
+   "candle": 1.0,
+   "fill": 0.2
+  },
+  "numbers": {
+   "candle_wall": 31.5,
+   "far_wall": 23.2,
+   "far_wall_is": "Wall_S",
+   "far_over_candle": 0.737,
+   "dim_floor": 49.3
+  },
+  "settings": {
+   "last": {
+    "label": "as the last build",
+    "mix": {
+     "candle": 1.0,
+     "moon": 1.0,
+     "fill": 1.0
+    },
+    "note": "the lamps at the look's own powers (the build of 2026-11-15 that the re-check judged: candle 38 W, moon 0.9, fill 16 W near-white): the dim half lighter and calmer. By light_numbers: the far wall 0.44 of the candle wall, the moon's patch 1.25 times the floor round it"
+   },
+   "midway": {
+    "label": "midway",
+    "mix": {
+     "candle": 1.0,
+     "moon": 2.3,
+     "fill": 0.6
+    },
+    "note": "half way between the other two in those two numbers (the far wall over the candle wall, the moon's patch over the floor round it; the manifest's light.numbers has them for every build)"
+   },
+   "first": {
+    "label": "as the first build",
+    "mix": {
+     "candle": 1.0,
+     "moon": 3.5,
+     "fill": 0.3
+    },
+    "note": "the first build's contrast (it had a 7 W warm fill and let the dim half fall under ink): the fill at 0.3 and the moon at 3.5 times, so the far wall is 0.34 of the candle wall and the patch 1.75 times the floor (the first build: 0.36 and 1.62 by the same measure). The ink floor keeps the dim half's floor and furniture above ink, so the options differ most in the far walls, the ceiling's dim part and the moon's patch"
+   },
+   "barn": {
+    "label": "the barn",
+    "mix": {
+     "candle": 1.0,
+     "fill": 0.2
+    }
+   }
+  },
+  "note": "numbers: meshy_room_build.light_numbers (display luminance 0..255)",
+  "exposureFrom": [
+   "ba.lt_lantern",
+   "ba.lt_lantern_w",
+   "ba.lt_lantern_e"
+  ],
+  "hosts": []
+ },
+ "spots": [
+  {
+   "id": "ba.hay_w",
+   "kind": "hide",
+   "variant": "hayPile",
+   "tile": [
+    3,
+    3
+   ],
+   "tileCentre": [
+    -6.5,
+    2.5
+   ],
+   "piece": "ba.hay_w",
+   "centre": [
+    -6.5,
+    2.5
+   ],
+   "box": [
+    -7.15,
+    1.869,
+    0.0,
+    -5.85,
+    3.131,
+    1.072
+   ],
+   "fromTileM": 0.0,
+   "face": "S",
+   "bodyNearestM": {
+    "r0.30": 0.0,
+    "r0.35": 0.0,
+    "r0.40": 0.0
+   }
+  },
+  {
+   "id": "ba.hay_e",
+   "kind": "hide",
+   "variant": "hayPile",
+   "tile": [
+    15,
+    8
+   ],
+   "tileCentre": [
+    5.5,
+    -2.5
+   ],
+   "piece": "ba.hay_e",
+   "centre": [
+    5.5,
+    -2.5
+   ],
+   "box": [
+    4.85,
+    -3.131,
+    0.0,
+    6.15,
+    -1.869,
+    1.072
+   ],
+   "fromTileM": 0.0,
+   "face": "S",
+   "bodyNearestM": {
+    "r0.30": 0.0,
+    "r0.35": 0.0,
+    "r0.40": 0.0
+   }
+  },
+  {
+   "id": "ba.hay_body",
+   "kind": "body",
+   "variant": "hayPile",
+   "tile": [
+    3,
+    8
+   ],
+   "tileCentre": [
+    -6.5,
+    -2.5
+   ],
+   "piece": "ba.hay_body",
+   "centre": [
+    -6.5,
+    -2.5
+   ],
+   "box": [
+    -7.075,
+    -3.058,
+    0.0,
+    -5.925,
+    -1.942,
+    0.948
+   ],
+   "fromTileM": 0.0,
+   "face": "S",
+   "bodyNearestM": {
+    "r0.30": 0.0,
+    "r0.35": 0.0,
+    "r0.40": 0.035
+   }
+  }
+ ],
+ "pillows": [],
+ "area": {
+  "name": "Area_room_barn",
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "extras": {
+   "wdi_indoor": true,
+   "wdi_exposure": 10.82548,
+   "wdi_baked": true,
+   "wdi_k": 0.09981595582733274,
+   "wdi_scene": "barn",
+   "wdi_name": "Hale Barn",
+   "wdi_light_mode": "COMPAT",
+   "wdi_color0": "baked diffuse light (direct + indirect) x wdi_k, linear, FLOAT VEC3; unlit materials"
+  }
+ },
+ "bounds": {
+  "room": [
+   -9.0,
+   -5.0,
+   0.0,
+   9.0,
+   5.0,
+   4.5
+  ],
+  "wallThickness": 0.3
+ },
+ "openings": [
+  {
+   "id": "ba.door",
+   "kind": "door",
+   "side": "S",
+   "tile": [
+    10,
+    11
+   ],
+   "at": 0.5,
+   "a": -0.05,
+   "b": 1.05,
+   "z0": 0.0,
+   "z1": 2.3,
+   "style": "panel",
+   "portal": "ba.door",
+   "prop": null,
+   "outside": null,
+   "foot": [
+    0.5,
+    -5.0
+   ]
+  },
+  {
+   "id": "ba.loft",
+   "kind": "drop",
+   "side": "N",
+   "tile": [
+    17,
+    1
+   ],
+   "at": 7.5,
+   "a": 7.05,
+   "b": 7.95,
+   "z0": null,
+   "z1": null,
+   "style": null,
+   "portal": "ba.loft",
+   "prop": null,
+   "outside": null,
+   "foot": [
+    7.5,
+    4.4
+   ]
+  }
+ ],
+ "sceneFlags": {
+  "dark": false,
+  "entryNoise": "goat"
+ },
+ "spawns": [
+  {
+   "name": "Spawn_barn_door",
+   "local": [
+    0.5,
+    -4.1,
+    0.0
+   ],
+   "facing": "n",
+   "label": "Inside the barn door",
+   "district": "Hale Barn",
+   "tile": [
+    10,
+    10
+   ],
+   "moved": {
+    "fromM": [
+     0.5,
+     -4.5
+    ],
+    "sideRunBeforeM": 0.5,
+    "sideRunM": 0.9
+   }
+  }
+ ],
+ "portals": [
+  {
+   "name": "Portal_ba.door",
+   "id": "ba.door",
+   "local": [
+    0.5,
+    -5.0,
+    0.0
+   ],
+   "to": "overworld",
+   "toSpawn": "barn",
+   "kind": "door",
+   "tile": [
+    10,
+    11
+   ],
+   "placed": "door_foot",
+   "opening": "ba.door",
+   "noise": "door",
+   "oneWay": false,
+   "elevationDelta": 0
+  },
+  {
+   "name": "Portal_ba.loft",
+   "id": "ba.loft",
+   "local": [
+    7.5,
+    4.4,
+    0.0
+   ],
+   "to": "overworld",
+   "toSpawn": "barn_loft_drop",
+   "kind": "drop",
+   "tile": [
+    17,
+    1
+   ],
+   "placed": "marker_foot",
+   "opening": "ba.loft",
+   "noise": "oneWayDrop",
+   "oneWay": true,
+   "elevationDelta": -3
+  }
+ ],
+ "lights": [
+  {
+   "name": "barn_Light_ba_lt_lantern",
+   "id": "ba.lt_lantern",
+   "kind": "lantern",
+   "type": "POINT",
+   "location": [
+    0.5,
+    4.8,
+    2.007
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 4.4917,
+   "gltfIntensity": 0.35744,
+   "role": "lantern",
+   "group": "candle",
+   "lightName": "ba.lt_lantern",
+   "anchor": {
+    "wall": "N",
+    "along": 0.5,
+    "out": 0.2,
+    "z": 1.995
+   },
+   "at": [
+    0.5,
+    4.8,
+    1.995
+   ]
+  },
+  {
+   "name": "barn_Light_ba_lt_lantern_w",
+   "id": "ba.lt_lantern_w",
+   "kind": "lantern",
+   "type": "POINT",
+   "location": [
+    -4.5,
+    4.8,
+    2.007
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 4.4917,
+   "gltfIntensity": 0.35744,
+   "role": "lantern",
+   "group": "candle",
+   "lightName": "ba.lt_lantern_w",
+   "anchor": {
+    "wall": "N",
+    "along": -4.5,
+    "out": 0.2,
+    "z": 1.995
+   },
+   "at": [
+    -4.5,
+    4.8,
+    1.995
+   ]
+  },
+  {
+   "name": "barn_Light_ba_lt_lantern_e",
+   "id": "ba.lt_lantern_e",
+   "kind": "lantern",
+   "type": "POINT",
+   "location": [
+    5.5,
+    4.8,
+    2.007
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 4.4917,
+   "gltfIntensity": 0.35744,
+   "role": "lantern",
+   "group": "candle",
+   "lightName": "ba.lt_lantern_e",
+   "anchor": {
+    "wall": "N",
+    "along": 5.5,
+    "out": 0.2,
+    "z": 1.995
+   },
+   "at": [
+    5.5,
+    4.8,
+    1.995
+   ]
+  }
+ ],
+ "lightsDropped": [],
+ "bakeGroups": [
+  {
+   "group": "candle",
+   "lights": [
+    "ba.lt_lantern",
+    "ba.lt_lantern_w",
+    "ba.lt_lantern_e"
+   ],
+   "vertices": 317544,
+   "seconds": null
+  },
+  {
+   "group": "fill",
+   "lights": [
+    "fill panel"
+   ],
+   "vertices": 317544,
+   "seconds": null
+  }
+ ],
+ "glows": [
+  {
+   "name": "barn_ba_lt_lantern_glow",
+   "light": "ba.lt_lantern",
+   "piece": null,
+   "shape": "sphere",
+   "material": "M_flame",
+   "points": [
+    [
+     0.5,
+     4.8,
+     1.995
+    ]
+   ]
+  },
+  {
+   "name": "barn_ba_lt_lantern_w_glow",
+   "light": "ba.lt_lantern_w",
+   "piece": null,
+   "shape": "sphere",
+   "material": "M_flame",
+   "points": [
+    [
+     -4.5,
+     4.8,
+     1.995
+    ]
+   ]
+  },
+  {
+   "name": "barn_ba_lt_lantern_e_glow",
+   "light": "ba.lt_lantern_e",
+   "piece": null,
+   "shape": "sphere",
+   "material": "M_flame",
+   "points": [
+    [
+     5.5,
+     4.8,
+     1.995
+    ]
+   ]
+  }
+ ],
+ "exposure": {
+  "E": 1.080555153517236,
+  "E_pool": 1.080555153517236,
+  "E_cap": 12.354820035900484,
+  "pool_p90": 0.07245402950782086,
+  "hot_p99": 0.6208237813614977,
+  "hot_p99_display": 0.7318936529541696,
+  "far_p2": 0.00039408755483188453,
+  "far_p10": 0.0004718876935495086,
+  "ink_D": 0.01101676564186678,
+  "far_p2_over_ink": 0.03865320840558809,
+  "far_p10_over_ink": 0.04628406337414667,
+  "far_p10_display": 0.0004162793840682997,
+  "ink_display": 0.07902901960784313,
+  "pool_p90_each": [
+   0.072454,
+   0.072326,
+   0.072326
+  ],
+  "k": 0.09981595582733274,
+  "wdi_exposure": 10.825475191425719,
+  "ink_target_luma": 22.65,
+  "below_ink_vertices": 307861,
+  "total_vertices": 317544,
+  "below_ink_share": 0.9695,
+  "lilac_fixed_vertices": 0,
+  "purple_guard_vertices": 73,
+  "step_ratio": 2.5,
+  "step_raised_vertices": 4676,
+  "hot_eased_vertices": 4155,
+  "share_at_floor": {
+   "barn_Wall_S": 1.0,
+   "barn_Door_ba_door": 1.0,
+   "barn_ba_partition_w": 1.0,
+   "barn_ba_partition_e": 1.0,
+   "barn_ba_post_wn": 1.0,
+   "barn_ba_post_ws": 1.0,
+   "barn_ba_post_en": 1.0,
+   "barn_ba_post_es": 1.0,
+   "barn_ba_study_key": 1.0,
+   "barn_ba_hay_body": 1.0,
+   "barn_ba_feed_trough": 1.0,
+   "barn_ba_water_bucket": 1.0
+  },
+  "corners": {
+   "SW": {
+    "vertices": 745,
+    "raw_median_ink": 0.12,
+    "raw_p5_ink": 0.03,
+    "lifted_median_ink": 1.16,
+    "lifted_p5_ink": 1.16,
+    "display_median": 0.093
+   },
+   "SE": {
+    "vertices": 1020,
+    "raw_median_ink": 0.12,
+    "raw_p5_ink": 0.03,
+    "lifted_median_ink": 1.16,
+    "lifted_p5_ink": 1.16,
+    "display_median": 0.094
+   },
+   "NW": {
+    "vertices": 965,
+    "raw_median_ink": 0.12,
+    "raw_p5_ink": 0.06,
+    "lifted_median_ink": 1.25,
+    "lifted_p5_ink": 1.15,
+    "display_median": 0.101
+   }
+  },
+  "bakeSeconds": 0.0,
+  "samples": 0,
+  "light": "barn",
+  "weights": {
+   "candle": 1.0,
+   "fill": 0.2
+  },
+  "lightNumbers": {
+   "candle_wall": 31.5,
+   "far_wall": 23.2,
+   "far_wall_is": "Wall_S",
+   "far_over_candle": 0.737,
+   "dim_floor": 49.3
+  }
+ },
+ "counts": {
+  "triangles": 451281,
+  "vertices": 317700
+ },
+ "perObject": {
+  "barn_Floor": [
+   144000,
+   72561
+  ],
+  "barn_Ceiling": [
+   36000,
+   18281
+  ],
+  "barn_Wall_S": [
+   32064,
+   16967
+  ],
+  "barn_Wall_E": [
+   18400,
+   9447
+  ],
+  "barn_Wall_N": [
+   33120,
+   16967
+  ],
+  "barn_Wall_W": [
+   18400,
+   9447
+  ],
+  "barn_Skirting": [
+   8218,
+   4795
+  ],
+  "barn_Door_ba_door": [
+   3964,
+   2038
+  ],
+  "barn_DoorKnob_ba_door": [
+   472,
+   250
+  ],
+  "barn_ba_partition_w": [
+   2240,
+   1122
+  ],
+  "barn_ba_partition_e": [
+   2240,
+   1122
+  ],
+  "barn_ba_post_wn": [
+   528,
+   266
+  ],
+  "barn_ba_post_ws": [
+   528,
+   266
+  ],
+  "barn_ba_post_en": [
+   528,
+   266
+  ],
+  "barn_ba_post_es": [
+   528,
+   266
+  ],
+  "barn_ba_beam_w": [
+   1040,
+   522
+  ],
+  "barn_ba_beam_e": [
+   1040,
+   522
+  ],
+  "barn_ba_loft_deck": [
+   4064,
+   2034
+  ],
+  "barn_ba_loft_deck_w": [
+   416,
+   210
+  ],
+  "barn_ba_loft_deck_e": [
+   224,
+   114
+  ],
+  "barn_ba_loft_beam": [
+   528,
+   266
+  ],
+  "barn_ba_loft_post": [
+   528,
+   266
+  ],
+  "barn_ba_loft_hay": [
+   7820,
+   12750
+  ],
+  "barn_ba_hay_door": [
+   1152,
+   578
+  ],
+  "barn_ba_ladder_w": [
+   260,
+   132
+  ],
+  "barn_ba_ladder_e": [
+   260,
+   132
+  ],
+  "barn_ba_rung_0": [
+   36,
+   20
+  ],
+  "barn_ba_rung_1": [
+   36,
+   20
+  ],
+  "barn_ba_rung_2": [
+   36,
+   20
+  ],
+  "barn_ba_rung_3": [
+   36,
+   20
+  ],
+  "barn_ba_rung_4": [
+   36,
+   20
+  ],
+  "barn_ba_rung_5": [
+   36,
+   20
+  ],
+  "barn_ba_rung_6": [
+   36,
+   20
+  ],
+  "barn_ba_rung_7": [
+   36,
+   20
+  ],
+  "barn_ba_rung_8": [
+   36,
+   20
+  ],
+  "barn_ba_rung_9": [
+   36,
+   20
+  ],
+  "barn_ba_rung_10": [
+   36,
+   20
+  ],
+  "barn_ba_study_key": [
+   96,
+   50
+  ],
+  "barn_ba_harness_rack": [
+   9531,
+   8073
+  ],
+  "barn_ba_lantern_hook_0": [
+   4378,
+   3503
+  ],
+  "barn_ba_tool_rack": [
+   704,
+   354
+  ],
+  "barn_ba_lantern_hook_1": [
+   4378,
+   3503
+  ],
+  "barn_ba_harness_rack_1": [
+   9531,
+   8073
+  ],
+  "barn_ba_lantern_hook_2": [
+   4378,
+   3503
+  ],
+  "barn_ba_hay_bale_2": [
+   12297,
+   9654
+  ],
+  "barn_ba_hay_bale_3": [
+   8198,
+   6436
+  ],
+  "barn_ba_hay_w": [
+   7338,
+   11624
+  ],
+  "barn_ba_hay_body": [
+   6598,
+   10897
+  ],
+  "barn_ba_feed_trough": [
+   320,
+   162
+  ],
+  "barn_ba_water_bucket": [
+   3368,
+   2856
+  ],
+  "barn_ba_flour_sacks": [
+   5256,
+   3906
+  ],
+  "barn_ba_planks": [
+   320,
+   162
+  ],
+  "barn_ba_barrel": [
+   7509,
+   7504
+  ],
+  "barn_ba_milk_churn": [
+   512,
+   258
+  ],
+  "barn_ba_hay_bale_1": [
+   4152,
+   3251
+  ],
+  "barn_ba_hay_bale_4": [
+   4152,
+   3251
+  ],
+  "barn_ba_hay_bale_0": [
+   8198,
+   6436
+  ],
+  "barn_ba_bed": [
+   896,
+   450
+  ],
+  "barn_ba_water_bucket_1": [
+   3368,
+   2856
+  ],
+  "barn_ba_feed_trough_1": [
+   320,
+   162
+  ],
+  "barn_ba_hay_e": [
+   7338,
+   11624
+  ],
+  "barn_ba_goat": [
+   10289,
+   7605
+  ],
+  "barn_ba_log_basket": [
+   4462,
+   3055
+  ],
+  "barn_ba_scarecrow": [
+   4136,
+   26529
+  ],
+  "barn_ba_lt_lantern_glow": [
+   100,
+   52
+  ],
+  "barn_ba_lt_lantern_w_glow": [
+   100,
+   52
+  ],
+  "barn_ba_lt_lantern_e_glow": [
+   100,
+   52
+  ]
+ },
+ "materials": [
+  {
+   "name": "barn_M_floor",
+   "kind": "surface",
+   "image": "barn_T_floor",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.82,
+    0.88,
+    0.74
+   ],
+   "albedo": [
+    0.0741,
+    0.0567,
+    0.0329
+   ],
+   "exported": null
+  },
+  {
+   "name": "barn_M_wall",
+   "kind": "surface",
+   "image": "barn_T_plaster",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.1758,
+    0.1335,
+    0.0858
+   ],
+   "albedo": [
+    0.1441,
+    0.1095,
+    0.0704
+   ],
+   "exported": null
+  },
+  {
+   "name": "barn_M_ceiling",
+   "kind": "surface",
+   "image": "barn_T_plaster",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.1081,
+    0.079,
+    0.0516
+   ],
+   "albedo": [
+    0.0887,
+    0.0648,
+    0.0423
+   ],
+   "exported": null
+  },
+  {
+   "name": "barn_M_wood",
+   "kind": "surface",
+   "image": "barn_T_wood",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.0806,
+    0.0465,
+    0.0228
+   ],
+   "albedo": [
+    0.0685,
+    0.0395,
+    0.0194
+   ],
+   "exported": null
+  },
+  {
+   "name": "barn_M_brass",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.2623,
+    0.1441,
+    0.0319
+   ],
+   "albedo": [
+    0.2623,
+    0.1441,
+    0.0319
+   ],
+   "exported": null
+  },
+  {
+   "name": "barn_M_iron",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.035,
+    0.034,
+    0.033
+   ],
+   "albedo": [
+    0.035,
+    0.034,
+    0.033
+   ],
+   "exported": null
+  },
+  {
+   "name": "barn_M_flame",
+   "kind": "emit",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.5542481871606227,
+    0.3140739727243529,
+    0.12008710721813493
+   ]
+  },
+  {
+   "name": "barn_M_hay_loose_hay_loose",
+   "kind": "surface",
+   "image": "barn_T_hay_loose_hay_loose",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.4361,
+    0.2714,
+    0.0967
+   ],
+   "exported": null
+  },
+  {
+   "name": "barn_M_harness_rack_Material_0",
+   "kind": "surface",
+   "image": "barn_T_harness_rack_Material_0",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1605,
+    0.1406,
+    0.1204
+   ],
+   "exported": null
+  },
+  {
+   "name": "barn_M_storm_lantern_Material_0",
+   "kind": "surface",
+   "image": "barn_T_storm_lantern_Material_0",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.2161,
+    0.2139,
+    0.2084
+   ],
+   "exported": null
+  },
+  {
+   "name": "barn_M_hay_bales_3_Material_0",
+   "kind": "surface",
+   "image": "barn_T_hay_bales_3_Material_0",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.4568,
+    0.3026,
+    0.1477
+   ],
+   "exported": null
+  },
+  {
+   "name": "barn_M_hay_bales_2_Material_0",
+   "kind": "surface",
+   "image": "barn_T_hay_bales_2_Material_0",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.4568,
+    0.3026,
+    0.1477
+   ],
+   "exported": null
+  },
+  {
+   "name": "barn_M_hay_heap_hay_heap",
+   "kind": "surface",
+   "image": "barn_T_hay_heap_hay_heap",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.4361,
+    0.2714,
+    0.0967
+   ],
+   "exported": null
+  },
+  {
+   "name": "barn_M_wooden_bucket_01",
+   "kind": "surface",
+   "image": "barn_T_wooden_bucket_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1202,
+    0.0524,
+    0.0232
+   ],
+   "exported": null
+  },
+  {
+   "name": "barn_M_flour_sacks_Material_0",
+   "kind": "surface",
+   "image": "barn_T_flour_sacks_Material_0",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.4296,
+    0.3633,
+    0.2844
+   ],
+   "exported": null
+  },
+  {
+   "name": "barn_M_wine_barrel_01",
+   "kind": "surface",
+   "image": "barn_T_wine_barrel_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0957,
+    0.0493,
+    0.0256
+   ],
+   "exported": null
+  },
+  {
+   "name": "barn_M_box_iron",
+   "kind": "surface",
+   "image": "barn_T_box_stone",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.1368,
+    0.1368,
+    0.1494
+   ],
+   "albedo": [
+    0.1095,
+    0.1095,
+    0.1195
+   ],
+   "exported": null
+  },
+  {
+   "name": "barn_M_hay_bale_Material_0",
+   "kind": "surface",
+   "image": "barn_T_hay_bale_Material_0",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.4568,
+    0.3026,
+    0.1477
+   ],
+   "exported": null
+  },
+  {
+   "name": "barn_M_box_hay",
+   "kind": "surface",
+   "image": "barn_T_box_hay",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.5992,
+    0.4156,
+    0.1399
+   ],
+   "albedo": [
+    0.4793,
+    0.3325,
+    0.1119
+   ],
+   "exported": null
+  },
+  {
+   "name": "barn_M_goat_Material_0",
+   "kind": "surface",
+   "image": "barn_T_goat_Material_0",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.3209,
+    0.3104,
+    0.2839
+   ],
+   "exported": null
+  },
+  {
+   "name": "barn_M_wicker_basket_02",
+   "kind": "surface",
+   "image": "barn_T_wicker_basket_02",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.398,
+    0.1976,
+    0.0801
+   ],
+   "exported": null
+  },
+  {
+   "name": "barn_M_scarecrow_Material_0",
+   "kind": "surface",
+   "image": "barn_T_scarecrow_Material_0",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1273,
+    0.0814,
+    0.0523
+   ],
+   "exported": null
+  }
+ ],
+ "pieces": [
+  {
+   "id": "ba.partition_w",
+   "slug": "box",
+   "size": [
+    0.1,
+    4.79,
+    1.4
+   ],
+   "box": [
+    -3.55,
+    -2.895,
+    0.0,
+    -3.45,
+    1.895,
+    1.4
+   ],
+   "centre": [
+    -3.5,
+    -0.5
+   ],
+   "face": "E",
+   "place": [
+    "at",
+    -3.5,
+    -0.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     4.79,
+     0.1,
+     1.4
+    ],
+    "label": "Stall partition: rough boards nailed between the posts",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ba.partition_e",
+   "slug": "box",
+   "size": [
+    0.1,
+    4.79,
+    1.4
+   ],
+   "box": [
+    3.45,
+    -2.895,
+    0.0,
+    3.55,
+    1.895,
+    1.4
+   ],
+   "centre": [
+    3.5,
+    -0.5
+   ],
+   "face": "E",
+   "place": [
+    "at",
+    3.5,
+    -0.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     4.79,
+     0.1,
+     1.4
+    ],
+    "label": "Stall partition: rough boards nailed between the posts",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ba.post_wn",
+   "slug": "box",
+   "size": [
+    0.2,
+    0.2,
+    3.49
+   ],
+   "box": [
+    -3.6,
+    1.9,
+    0.0,
+    -3.4,
+    2.1,
+    3.49
+   ],
+   "centre": [
+    -3.5,
+    2.0
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -3.5,
+    2.0
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.2,
+     0.2,
+     3.49
+    ],
+    "label": "Barn post",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ba.post_ws",
+   "slug": "box",
+   "size": [
+    0.2,
+    0.2,
+    3.49
+   ],
+   "box": [
+    -3.6,
+    -3.1,
+    0.0,
+    -3.4,
+    -2.9,
+    3.49
+   ],
+   "centre": [
+    -3.5,
+    -3.0
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -3.5,
+    -3.0
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.2,
+     0.2,
+     3.49
+    ],
+    "label": "Barn post",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ba.post_en",
+   "slug": "box",
+   "size": [
+    0.2,
+    0.2,
+    3.49
+   ],
+   "box": [
+    3.4,
+    1.9,
+    0.0,
+    3.6,
+    2.1,
+    3.49
+   ],
+   "centre": [
+    3.5,
+    2.0
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    3.5,
+    2.0
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.2,
+     0.2,
+     3.49
+    ],
+    "label": "Barn post",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ba.post_es",
+   "slug": "box",
+   "size": [
+    0.2,
+    0.2,
+    3.49
+   ],
+   "box": [
+    3.4,
+    -3.1,
+    0.0,
+    3.6,
+    -2.9,
+    3.49
+   ],
+   "centre": [
+    3.5,
+    -3.0
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    3.5,
+    -3.0
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.2,
+     0.2,
+     3.49
+    ],
+    "label": "Barn post",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ba.beam_w",
+   "slug": "box",
+   "size": [
+    0.2,
+    9.98,
+    0.25
+   ],
+   "box": [
+    -3.6,
+    -4.99,
+    3.5,
+    -3.4,
+    4.99,
+    3.75
+   ],
+   "centre": [
+    -3.5,
+    0.0
+   ],
+   "face": "E",
+   "place": [
+    "at",
+    -3.5,
+    0.0
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     9.98,
+     0.2,
+     0.25
+    ],
+    "label": "Tie beam",
+    "finish": "wood"
+   },
+   "rise": 3.5,
+   "decor": true
+  },
+  {
+   "id": "ba.beam_e",
+   "slug": "box",
+   "size": [
+    0.2,
+    9.98,
+    0.25
+   ],
+   "box": [
+    3.4,
+    -4.99,
+    3.5,
+    3.6,
+    4.99,
+    3.75
+   ],
+   "centre": [
+    3.5,
+    0.0
+   ],
+   "face": "E",
+   "place": [
+    "at",
+    3.5,
+    0.0
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     9.98,
+     0.2,
+     0.25
+    ],
+    "label": "Tie beam",
+    "finish": "wood"
+   },
+   "rise": 3.5,
+   "decor": true
+  },
+  {
+   "id": "ba.loft_deck",
+   "slug": "box",
+   "size": [
+    3.99,
+    2.4,
+    0.15
+   ],
+   "box": [
+    5.005,
+    2.0,
+    2.6,
+    8.995,
+    4.4,
+    2.75
+   ],
+   "centre": [
+    7.0,
+    3.2
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    7.0,
+    3.2
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     3.99,
+     2.4,
+     0.15
+    ],
+    "label": "Hay loft floor (boards)",
+    "finish": "wood"
+   },
+   "rise": 2.6,
+   "decor": true
+  },
+  {
+   "id": "ba.loft_deck_w",
+   "slug": "box",
+   "size": [
+    2.1,
+    0.59,
+    0.15
+   ],
+   "box": [
+    5.0,
+    4.41,
+    2.6,
+    7.1,
+    5.0,
+    2.75
+   ],
+   "centre": [
+    6.05,
+    4.705
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    6.05,
+    4.705
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     2.1,
+     0.59,
+     0.15
+    ],
+    "label": "Hay loft floor (boards)",
+    "finish": "wood"
+   },
+   "rise": 2.6,
+   "decor": true
+  },
+  {
+   "id": "ba.loft_deck_e",
+   "slug": "box",
+   "size": [
+    1.1,
+    0.59,
+    0.15
+   ],
+   "box": [
+    7.9,
+    4.41,
+    2.6,
+    9.0,
+    5.0,
+    2.75
+   ],
+   "centre": [
+    8.45,
+    4.705
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    8.45,
+    4.705
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     1.1,
+     0.59,
+     0.15
+    ],
+    "label": "Hay loft floor (boards)",
+    "finish": "wood"
+   },
+   "rise": 2.6,
+   "decor": true
+  },
+  {
+   "id": "ba.loft_beam",
+   "slug": "box",
+   "size": [
+    3.99,
+    0.18,
+    0.195
+   ],
+   "box": [
+    5.005,
+    2.0,
+    2.4,
+    8.995,
+    2.18,
+    2.595
+   ],
+   "centre": [
+    7.0,
+    2.09
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    7.0,
+    2.09
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     3.99,
+     0.18,
+     0.195
+    ],
+    "label": "Loft beam",
+    "finish": "wood"
+   },
+   "rise": 2.4,
+   "decor": true
+  },
+  {
+   "id": "ba.loft_post",
+   "slug": "box",
+   "size": [
+    0.18,
+    0.18,
+    2.75
+   ],
+   "box": [
+    4.79,
+    2.0,
+    0.0,
+    4.97,
+    2.18,
+    2.75
+   ],
+   "centre": [
+    4.88,
+    2.09
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    4.88,
+    2.09
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.18,
+     0.18,
+     2.75
+    ],
+    "label": "Loft post",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ba.loft_hay",
+   "slug": "hay_loose",
+   "size": [
+    2.6,
+    1.588,
+    0.554
+   ],
+   "box": [
+    5.3,
+    2.606,
+    2.755,
+    7.9,
+    4.194,
+    3.309
+   ],
+   "centre": [
+    6.6,
+    3.4
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    6.6,
+    3.4
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "hay_loose",
+    "size": 2.6
+   },
+   "rise": 2.755,
+   "decor": true
+  },
+  {
+   "id": "ba.hay_door",
+   "slug": "box",
+   "size": [
+    1.2,
+    0.06,
+    1.4
+   ],
+   "box": [
+    5.4,
+    4.92,
+    2.76,
+    6.6,
+    4.98,
+    4.16
+   ],
+   "centre": [
+    6.0,
+    4.95
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    6.0
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     1.2,
+     0.06,
+     1.4
+    ],
+    "label": "The loft's hay door, shut (the drop out to the yard)",
+    "finish": "wood"
+   },
+   "rise": 2.76,
+   "decor": true
+  },
+  {
+   "id": "ba.ladder_w",
+   "slug": "box",
+   "size": [
+    0.06,
+    0.06,
+    3.7
+   ],
+   "box": [
+    7.24,
+    4.85,
+    0.0,
+    7.3,
+    4.91,
+    3.7
+   ],
+   "centre": [
+    7.27,
+    4.88
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    7.27,
+    4.88
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.06,
+     0.06,
+     3.7
+    ],
+    "label": "Loft ladder (rail)",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ba.ladder_e",
+   "slug": "box",
+   "size": [
+    0.06,
+    0.06,
+    3.7
+   ],
+   "box": [
+    7.7,
+    4.85,
+    0.0,
+    7.76,
+    4.91,
+    3.7
+   ],
+   "centre": [
+    7.73,
+    4.88
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    7.73,
+    4.88
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.06,
+     0.06,
+     3.7
+    ],
+    "label": "Loft ladder (rail)",
+    "finish": "wood"
+   },
+   "decor": true
+  },
+  {
+   "id": "ba.rung_0",
+   "slug": "box",
+   "size": [
+    0.392,
+    0.04,
+    0.04
+   ],
+   "box": [
+    7.304,
+    4.86,
+    0.45,
+    7.696,
+    4.9,
+    0.49
+   ],
+   "centre": [
+    7.5,
+    4.88
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    7.5,
+    4.88
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.392,
+     0.04,
+     0.04
+    ],
+    "label": "Loft ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 0.45,
+   "decor": true
+  },
+  {
+   "id": "ba.rung_1",
+   "slug": "box",
+   "size": [
+    0.392,
+    0.04,
+    0.04
+   ],
+   "box": [
+    7.304,
+    4.86,
+    0.75,
+    7.696,
+    4.9,
+    0.79
+   ],
+   "centre": [
+    7.5,
+    4.88
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    7.5,
+    4.88
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.392,
+     0.04,
+     0.04
+    ],
+    "label": "Loft ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 0.75,
+   "decor": true
+  },
+  {
+   "id": "ba.rung_2",
+   "slug": "box",
+   "size": [
+    0.392,
+    0.04,
+    0.04
+   ],
+   "box": [
+    7.304,
+    4.86,
+    1.05,
+    7.696,
+    4.9,
+    1.09
+   ],
+   "centre": [
+    7.5,
+    4.88
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    7.5,
+    4.88
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.392,
+     0.04,
+     0.04
+    ],
+    "label": "Loft ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 1.05,
+   "decor": true
+  },
+  {
+   "id": "ba.rung_3",
+   "slug": "box",
+   "size": [
+    0.392,
+    0.04,
+    0.04
+   ],
+   "box": [
+    7.304,
+    4.86,
+    1.35,
+    7.696,
+    4.9,
+    1.39
+   ],
+   "centre": [
+    7.5,
+    4.88
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    7.5,
+    4.88
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.392,
+     0.04,
+     0.04
+    ],
+    "label": "Loft ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 1.35,
+   "decor": true
+  },
+  {
+   "id": "ba.rung_4",
+   "slug": "box",
+   "size": [
+    0.392,
+    0.04,
+    0.04
+   ],
+   "box": [
+    7.304,
+    4.86,
+    1.65,
+    7.696,
+    4.9,
+    1.69
+   ],
+   "centre": [
+    7.5,
+    4.88
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    7.5,
+    4.88
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.392,
+     0.04,
+     0.04
+    ],
+    "label": "Loft ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 1.65,
+   "decor": true
+  },
+  {
+   "id": "ba.rung_5",
+   "slug": "box",
+   "size": [
+    0.392,
+    0.04,
+    0.04
+   ],
+   "box": [
+    7.304,
+    4.86,
+    1.95,
+    7.696,
+    4.9,
+    1.99
+   ],
+   "centre": [
+    7.5,
+    4.88
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    7.5,
+    4.88
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.392,
+     0.04,
+     0.04
+    ],
+    "label": "Loft ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 1.95,
+   "decor": true
+  },
+  {
+   "id": "ba.rung_6",
+   "slug": "box",
+   "size": [
+    0.392,
+    0.04,
+    0.04
+   ],
+   "box": [
+    7.304,
+    4.86,
+    2.25,
+    7.696,
+    4.9,
+    2.29
+   ],
+   "centre": [
+    7.5,
+    4.88
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    7.5,
+    4.88
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.392,
+     0.04,
+     0.04
+    ],
+    "label": "Loft ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 2.25,
+   "decor": true
+  },
+  {
+   "id": "ba.rung_7",
+   "slug": "box",
+   "size": [
+    0.392,
+    0.04,
+    0.04
+   ],
+   "box": [
+    7.304,
+    4.86,
+    2.55,
+    7.696,
+    4.9,
+    2.59
+   ],
+   "centre": [
+    7.5,
+    4.88
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    7.5,
+    4.88
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.392,
+     0.04,
+     0.04
+    ],
+    "label": "Loft ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 2.55,
+   "decor": true
+  },
+  {
+   "id": "ba.rung_8",
+   "slug": "box",
+   "size": [
+    0.392,
+    0.04,
+    0.04
+   ],
+   "box": [
+    7.304,
+    4.86,
+    2.85,
+    7.696,
+    4.9,
+    2.89
+   ],
+   "centre": [
+    7.5,
+    4.88
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    7.5,
+    4.88
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.392,
+     0.04,
+     0.04
+    ],
+    "label": "Loft ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 2.85,
+   "decor": true
+  },
+  {
+   "id": "ba.rung_9",
+   "slug": "box",
+   "size": [
+    0.392,
+    0.04,
+    0.04
+   ],
+   "box": [
+    7.304,
+    4.86,
+    3.15,
+    7.696,
+    4.9,
+    3.19
+   ],
+   "centre": [
+    7.5,
+    4.88
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    7.5,
+    4.88
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.392,
+     0.04,
+     0.04
+    ],
+    "label": "Loft ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 3.15,
+   "decor": true
+  },
+  {
+   "id": "ba.rung_10",
+   "slug": "box",
+   "size": [
+    0.392,
+    0.04,
+    0.04
+   ],
+   "box": [
+    7.304,
+    4.86,
+    3.45,
+    7.696,
+    4.9,
+    3.49
+   ],
+   "centre": [
+    7.5,
+    4.88
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    7.5,
+    4.88
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.392,
+     0.04,
+     0.04
+    ],
+    "label": "Loft ladder (rung)",
+    "finish": "wood"
+   },
+   "rise": 3.45,
+   "decor": true
+  },
+  {
+   "id": "ba.study_key",
+   "slug": "box",
+   "size": [
+    0.3,
+    0.12,
+    0.3
+   ],
+   "box": [
+    -8.65,
+    4.86,
+    1.35,
+    -8.35,
+    4.98,
+    1.65
+   ],
+   "centre": [
+    -8.5,
+    4.92
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -8.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.3,
+     0.12,
+     0.3
+    ],
+    "label": "Key niche in the boards: the study key on its nail (V1.5)"
+   },
+   "tile": [
+    1,
+    0
+   ],
+   "tileCentre": [
+    -8.5,
+    5.5
+   ],
+   "fromTileM": 0.58,
+   "fromTileXY": [
+    0.0,
+    -0.58
+   ],
+   "refXY": [
+    -8.5,
+    5.5
+   ],
+   "fromRefM": 0.58,
+   "rise": 1.35
+  },
+  {
+   "id": "ba.harness_rack",
+   "slug": "harness_rack",
+   "size": [
+    1.1,
+    0.179,
+    0.923
+   ],
+   "box": [
+    -7.05,
+    4.801,
+    0.9,
+    -5.95,
+    4.98,
+    1.823
+   ],
+   "centre": [
+    -6.5,
+    4.891
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -6.5
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "harness_rack",
+    "size": 1.1
+   },
+   "tile": [
+    3,
+    0
+   ],
+   "tileCentre": [
+    -6.5,
+    5.5
+   ],
+   "fromTileM": 0.609,
+   "fromTileXY": [
+    0.0,
+    -0.609
+   ],
+   "refXY": [
+    -6.5,
+    5.5
+   ],
+   "fromRefM": 0.609,
+   "rise": 0.9
+  },
+  {
+   "id": "ba.lantern_hook_0",
+   "slug": "storm_lantern",
+   "size": [
+    0.189,
+    0.166,
+    0.38
+   ],
+   "box": [
+    -4.595,
+    4.717,
+    1.805,
+    -4.405,
+    4.883,
+    2.185
+   ],
+   "centre": [
+    -4.5,
+    4.8
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -4.5,
+    4.8
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "storm_lantern",
+    "size": 0.38
+   },
+   "tile": [
+    5,
+    0
+   ],
+   "tileCentre": [
+    -4.5,
+    5.5
+   ],
+   "fromTileM": 0.7,
+   "fromTileXY": [
+    0.0,
+    -0.7
+   ],
+   "refXY": [
+    -4.5,
+    5.5
+   ],
+   "fromRefM": 0.7,
+   "rise": 1.805
+  },
+  {
+   "id": "ba.tool_rack",
+   "slug": "box",
+   "size": [
+    1.0,
+    0.25,
+    1.9
+   ],
+   "box": [
+    -3.0,
+    4.73,
+    0.0,
+    -2.0,
+    4.98,
+    1.9
+   ],
+   "centre": [
+    -2.5,
+    4.855
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -2.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     1.0,
+     0.25,
+     1.9
+    ],
+    "label": "Long tools on pegs: hayfork, rake, scythe and spade"
+   },
+   "tile": [
+    7,
+    0
+   ],
+   "tileCentre": [
+    -2.5,
+    5.5
+   ],
+   "fromTileM": 0.645,
+   "fromTileXY": [
+    0.0,
+    -0.645
+   ],
+   "refXY": [
+    -2.5,
+    5.5
+   ],
+   "fromRefM": 0.645
+  },
+  {
+   "id": "ba.lantern_hook_1",
+   "slug": "storm_lantern",
+   "size": [
+    0.189,
+    0.166,
+    0.38
+   ],
+   "box": [
+    0.405,
+    4.717,
+    1.805,
+    0.595,
+    4.883,
+    2.185
+   ],
+   "centre": [
+    0.5,
+    4.8
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    0.5,
+    4.8
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "storm_lantern",
+    "size": 0.38
+   },
+   "tile": [
+    10,
+    0
+   ],
+   "tileCentre": [
+    0.5,
+    5.5
+   ],
+   "fromTileM": 0.7,
+   "fromTileXY": [
+    0.0,
+    -0.7
+   ],
+   "refXY": [
+    0.5,
+    5.5
+   ],
+   "fromRefM": 0.7,
+   "rise": 1.805
+  },
+  {
+   "id": "ba.harness_rack_1",
+   "slug": "harness_rack",
+   "size": [
+    1.1,
+    0.179,
+    0.923
+   ],
+   "box": [
+    1.95,
+    4.801,
+    0.9,
+    3.05,
+    4.98,
+    1.823
+   ],
+   "centre": [
+    2.5,
+    4.891
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    2.5
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "harness_rack",
+    "size": 1.1
+   },
+   "tile": [
+    12,
+    0
+   ],
+   "tileCentre": [
+    2.5,
+    5.5
+   ],
+   "fromTileM": 0.609,
+   "fromTileXY": [
+    0.0,
+    -0.609
+   ],
+   "refXY": [
+    2.5,
+    5.5
+   ],
+   "fromRefM": 0.609,
+   "rise": 0.9
+  },
+  {
+   "id": "ba.lantern_hook_2",
+   "slug": "storm_lantern",
+   "size": [
+    0.189,
+    0.166,
+    0.38
+   ],
+   "box": [
+    5.405,
+    4.717,
+    1.805,
+    5.595,
+    4.883,
+    2.185
+   ],
+   "centre": [
+    5.5,
+    4.8
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    5.5,
+    4.8
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "storm_lantern",
+    "size": 0.38
+   },
+   "tile": [
+    15,
+    0
+   ],
+   "tileCentre": [
+    5.5,
+    5.5
+   ],
+   "fromTileM": 0.7,
+   "fromTileXY": [
+    0.0,
+    -0.7
+   ],
+   "refXY": [
+    5.5,
+    5.5
+   ],
+   "fromRefM": 0.7,
+   "rise": 1.805
+  },
+  {
+   "id": "ba.hay_bale_2",
+   "slug": "hay_bales_3",
+   "size": [
+    0.538,
+    0.979,
+    1.22
+   ],
+   "box": [
+    -8.98,
+    1.01,
+    0.0,
+    -8.442,
+    1.99,
+    1.22
+   ],
+   "centre": [
+    -8.711,
+    1.5
+   ],
+   "face": "E",
+   "place": [
+    "wall",
+    "W",
+    1.5
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "hay_bales_3",
+    "size": 1.22
+   },
+   "tile": [
+    1,
+    4
+   ],
+   "tileCentre": [
+    -8.5,
+    1.5
+   ],
+   "fromTileM": 0.211,
+   "fromTileXY": [
+    -0.211,
+    0.0
+   ],
+   "refXY": [
+    -8.5,
+    1.5
+   ],
+   "fromRefM": 0.211
+  },
+  {
+   "id": "ba.hay_bale_3",
+   "slug": "hay_bales_2",
+   "size": [
+    0.502,
+    0.96,
+    0.82
+   ],
+   "box": [
+    -8.98,
+    0.02,
+    0.0,
+    -8.478,
+    0.98,
+    0.82
+   ],
+   "centre": [
+    -8.729,
+    0.5
+   ],
+   "face": "E",
+   "place": [
+    "wall",
+    "W",
+    0.5
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "hay_bales_2",
+    "size": 0.96
+   },
+   "tile": [
+    1,
+    5
+   ],
+   "tileCentre": [
+    -8.5,
+    0.5
+   ],
+   "fromTileM": 0.229,
+   "fromTileXY": [
+    -0.229,
+    0.0
+   ],
+   "refXY": [
+    -8.5,
+    0.5
+   ],
+   "fromRefM": 0.229
+  },
+  {
+   "id": "ba.hay_w",
+   "slug": "hay_heap",
+   "size": [
+    1.3,
+    1.261,
+    1.072
+   ],
+   "box": [
+    -7.15,
+    1.869,
+    0.0,
+    -5.85,
+    3.131,
+    1.072
+   ],
+   "centre": [
+    -6.5,
+    2.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -6.5,
+    2.5
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "hay_heap",
+    "size": 1.3
+   },
+   "tile": [
+    3,
+    3
+   ],
+   "tileCentre": [
+    -6.5,
+    2.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    -6.5,
+    2.5
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "ba.hay_body",
+   "slug": "hay_heap",
+   "size": [
+    1.15,
+    1.116,
+    0.948
+   ],
+   "box": [
+    -7.075,
+    -3.058,
+    0.0,
+    -5.925,
+    -1.942,
+    0.948
+   ],
+   "centre": [
+    -6.5,
+    -2.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -6.5,
+    -2.5
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "hay_heap",
+    "size": 1.15
+   },
+   "tile": [
+    3,
+    8
+   ],
+   "tileCentre": [
+    -6.5,
+    -2.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    -6.5,
+    -2.5
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "ba.feed_trough",
+   "slug": "box",
+   "size": [
+    0.4,
+    0.95,
+    0.5
+   ],
+   "box": [
+    -4.0,
+    0.025,
+    0.0,
+    -3.6,
+    0.975,
+    0.5
+   ],
+   "centre": [
+    -3.8,
+    0.5
+   ],
+   "face": "W",
+   "place": [
+    "at",
+    -3.8,
+    0.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.95,
+     0.4,
+     0.5
+    ],
+    "label": "Feed trough",
+    "finish": "wood"
+   },
+   "tile": [
+    5,
+    5
+   ],
+   "tileCentre": [
+    -4.5,
+    0.5
+   ],
+   "fromTileM": 0.7,
+   "fromTileXY": [
+    0.7,
+    0.0
+   ],
+   "refXY": [
+    -4.5,
+    0.5
+   ],
+   "fromRefM": 0.7
+  },
+  {
+   "id": "ba.water_bucket",
+   "slug": "wooden_bucket_01",
+   "size": [
+    0.341,
+    0.367,
+    0.551
+   ],
+   "box": [
+    -4.021,
+    -1.684,
+    0.0,
+    -3.679,
+    -1.316,
+    0.551
+   ],
+   "centre": [
+    -3.85,
+    -1.5
+   ],
+   "face": "W",
+   "place": [
+    "at",
+    -3.85,
+    -1.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_bucket_01",
+    "scale": 1.0,
+    "lod": 0.4
+   },
+   "tile": [
+    5,
+    7
+   ],
+   "tileCentre": [
+    -4.5,
+    -1.5
+   ],
+   "fromTileM": 0.65,
+   "fromTileXY": [
+    0.65,
+    0.0
+   ],
+   "refXY": [
+    -4.5,
+    -1.5
+   ],
+   "fromRefM": 0.65
+  },
+  {
+   "id": "ba.flour_sacks",
+   "slug": "flour_sacks",
+   "size": [
+    0.359,
+    0.95,
+    0.572
+   ],
+   "box": [
+    -3.269,
+    1.025,
+    0.0,
+    -2.911,
+    1.975,
+    0.572
+   ],
+   "centre": [
+    -3.09,
+    1.5
+   ],
+   "face": "E",
+   "place": [
+    "at",
+    -3.09,
+    1.5
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "flour_sacks",
+    "size": 0.95
+   },
+   "tile": [
+    7,
+    4
+   ],
+   "tileCentre": [
+    -2.5,
+    1.5
+   ],
+   "fromTileM": 0.59,
+   "fromTileXY": [
+    -0.59,
+    0.0
+   ],
+   "refXY": [
+    -2.5,
+    1.5
+   ],
+   "fromRefM": 0.59
+  },
+  {
+   "id": "ba.planks",
+   "slug": "box",
+   "size": [
+    0.5,
+    0.95,
+    0.45
+   ],
+   "box": [
+    -3.39,
+    -2.975,
+    0.0,
+    -2.89,
+    -2.025,
+    0.45
+   ],
+   "centre": [
+    -3.14,
+    -2.5
+   ],
+   "face": "E",
+   "place": [
+    "at",
+    -3.14,
+    -2.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.95,
+     0.5,
+     0.45
+    ],
+    "label": "Stack of sawn planks",
+    "finish": "wood"
+   },
+   "tile": [
+    7,
+    8
+   ],
+   "tileCentre": [
+    -2.5,
+    -2.5
+   ],
+   "fromTileM": 0.64,
+   "fromTileXY": [
+    -0.64,
+    0.0
+   ],
+   "refXY": [
+    -2.5,
+    -2.5
+   ],
+   "fromRefM": 0.64
+  },
+  {
+   "id": "ba.barrel",
+   "slug": "wine_barrel_01",
+   "size": [
+    0.756,
+    0.742,
+    0.87
+   ],
+   "box": [
+    2.622,
+    1.129,
+    0.0,
+    3.378,
+    1.871,
+    0.87
+   ],
+   "centre": [
+    3.0,
+    1.5
+   ],
+   "face": "W",
+   "place": [
+    "at",
+    3.0,
+    1.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wine_barrel_01",
+    "scale": 1.0,
+    "lod": 0.4
+   },
+   "tile": [
+    12,
+    4
+   ],
+   "tileCentre": [
+    2.5,
+    1.5
+   ],
+   "fromTileM": 0.5,
+   "fromTileXY": [
+    0.5,
+    0.0
+   ],
+   "refXY": [
+    2.5,
+    1.5
+   ],
+   "fromRefM": 0.5
+  },
+  {
+   "id": "ba.milk_churn",
+   "slug": "box",
+   "size": [
+    0.4,
+    0.8,
+    0.95
+   ],
+   "box": [
+    2.98,
+    -2.9,
+    0.0,
+    3.38,
+    -2.1,
+    0.95
+   ],
+   "centre": [
+    3.18,
+    -2.5
+   ],
+   "face": "W",
+   "place": [
+    "at",
+    3.18,
+    -2.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.8,
+     0.4,
+     0.95
+    ],
+    "label": "Milk churns: two steel churns waiting for the cart"
+   },
+   "tile": [
+    12,
+    8
+   ],
+   "tileCentre": [
+    2.5,
+    -2.5
+   ],
+   "fromTileM": 0.68,
+   "fromTileXY": [
+    0.68,
+    0.0
+   ],
+   "refXY": [
+    2.5,
+    -2.5
+   ],
+   "fromRefM": 0.68
+  },
+  {
+   "id": "ba.hay_bale_1",
+   "slug": "hay_bale",
+   "size": [
+    0.95,
+    0.511,
+    0.429
+   ],
+   "box": [
+    3.025,
+    3.245,
+    0.0,
+    3.975,
+    3.755,
+    0.429
+   ],
+   "centre": [
+    3.5,
+    3.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    3.5,
+    3.5
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "hay_bale",
+    "size": 0.95
+   },
+   "tile": [
+    13,
+    2
+   ],
+   "tileCentre": [
+    3.5,
+    3.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    3.5,
+    3.5
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "ba.hay_bale_4",
+   "slug": "hay_bale",
+   "size": [
+    0.511,
+    0.95,
+    0.429
+   ],
+   "box": [
+    4.245,
+    1.025,
+    0.0,
+    4.755,
+    1.975,
+    0.429
+   ],
+   "centre": [
+    4.5,
+    1.5
+   ],
+   "face": "E",
+   "place": [
+    "at",
+    4.5,
+    1.5
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "hay_bale",
+    "size": 0.95
+   },
+   "tile": [
+    14,
+    4
+   ],
+   "tileCentre": [
+    4.5,
+    1.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    4.5,
+    1.5
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "ba.hay_bale_0",
+   "slug": "hay_bales_2",
+   "size": [
+    0.502,
+    0.96,
+    0.82
+   ],
+   "box": [
+    8.478,
+    2.02,
+    0.0,
+    8.98,
+    2.98,
+    0.82
+   ],
+   "centre": [
+    8.729,
+    2.5
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    2.5
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "hay_bales_2",
+    "size": 0.96
+   },
+   "tile": [
+    18,
+    3
+   ],
+   "tileCentre": [
+    8.5,
+    2.5
+   ],
+   "fromTileM": 0.229,
+   "fromTileXY": [
+    0.229,
+    0.0
+   ],
+   "refXY": [
+    8.5,
+    2.5
+   ],
+   "fromRefM": 0.229
+  },
+  {
+   "id": "ba.bed",
+   "slug": "box",
+   "size": [
+    1.85,
+    0.8,
+    0.4
+   ],
+   "box": [
+    7.125,
+    1.1,
+    0.0,
+    8.975,
+    1.9,
+    0.4
+   ],
+   "centre": [
+    8.05,
+    1.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    8.05,
+    1.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     1.85,
+     0.8,
+     0.4
+    ],
+    "label": "Straw pallet: a straw tick on planks, a blanket thrown over"
+   },
+   "tile": [
+    18,
+    4
+   ],
+   "tileCentre": [
+    8.5,
+    1.5
+   ],
+   "fromTileM": 0.45,
+   "fromTileXY": [
+    -0.45,
+    0.0
+   ],
+   "refXY": [
+    8.5,
+    1.5
+   ],
+   "fromRefM": 0.45
+  },
+  {
+   "id": "ba.water_bucket_1",
+   "slug": "wooden_bucket_01",
+   "size": [
+    0.341,
+    0.367,
+    0.551
+   ],
+   "box": [
+    8.639,
+    0.316,
+    0.0,
+    8.98,
+    0.684,
+    0.551
+   ],
+   "centre": [
+    8.809,
+    0.5
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    0.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_bucket_01",
+    "scale": 1.0,
+    "lod": 0.4
+   },
+   "tile": [
+    18,
+    5
+   ],
+   "tileCentre": [
+    8.5,
+    0.5
+   ],
+   "fromTileM": 0.309,
+   "fromTileXY": [
+    0.309,
+    0.0
+   ],
+   "refXY": [
+    8.5,
+    0.5
+   ],
+   "fromRefM": 0.309
+  },
+  {
+   "id": "ba.feed_trough_1",
+   "slug": "box",
+   "size": [
+    0.4,
+    0.95,
+    0.5
+   ],
+   "box": [
+    8.58,
+    -1.975,
+    0.0,
+    8.98,
+    -1.025,
+    0.5
+   ],
+   "centre": [
+    8.78,
+    -1.5
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    -1.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.95,
+     0.4,
+     0.5
+    ],
+    "label": "Feed trough",
+    "finish": "wood"
+   },
+   "tile": [
+    18,
+    7
+   ],
+   "tileCentre": [
+    8.5,
+    -1.5
+   ],
+   "fromTileM": 0.28,
+   "fromTileXY": [
+    0.28,
+    0.0
+   ],
+   "refXY": [
+    8.5,
+    -1.5
+   ],
+   "fromRefM": 0.28
+  },
+  {
+   "id": "ba.hay_e",
+   "slug": "hay_heap",
+   "size": [
+    1.3,
+    1.261,
+    1.072
+   ],
+   "box": [
+    4.85,
+    -3.131,
+    0.0,
+    6.15,
+    -1.869,
+    1.072
+   ],
+   "centre": [
+    5.5,
+    -2.5
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    5.5,
+    -2.5
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "hay_heap",
+    "size": 1.3
+   },
+   "tile": [
+    15,
+    8
+   ],
+   "tileCentre": [
+    5.5,
+    -2.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    5.5,
+    -2.5
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "ba.goat",
+   "slug": "goat",
+   "size": [
+    1.05,
+    0.299,
+    0.776
+   ],
+   "box": [
+    6.975,
+    -3.649,
+    0.0,
+    8.025,
+    -3.351,
+    0.776
+   ],
+   "centre": [
+    7.5,
+    -3.5
+   ],
+   "face": "W",
+   "place": [
+    "at",
+    7.5,
+    -3.5
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "goat",
+    "size": 1.05
+   },
+   "tile": [
+    17,
+    9
+   ],
+   "tileCentre": [
+    7.5,
+    -3.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    7.5,
+    -3.5
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "ba.log_basket",
+   "slug": "wicker_basket_02",
+   "size": [
+    0.357,
+    0.485,
+    0.281
+   ],
+   "box": [
+    8.322,
+    -4.743,
+    0.0,
+    8.678,
+    -4.257,
+    0.281
+   ],
+   "centre": [
+    8.5,
+    -4.5
+   ],
+   "face": "W",
+   "place": [
+    "at",
+    8.5,
+    -4.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wicker_basket_02",
+    "scale": 1.4,
+    "lod": 0.25
+   },
+   "tile": [
+    18,
+    10
+   ],
+   "tileCentre": [
+    8.5,
+    -4.5
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    8.5,
+    -4.5
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "ba.scarecrow",
+   "slug": "scarecrow",
+   "size": [
+    0.424,
+    1.186,
+    1.42
+   ],
+   "box": [
+    -8.712,
+    -4.993,
+    0.0,
+    -8.288,
+    -3.807,
+    1.42
+   ],
+   "centre": [
+    -8.5,
+    -4.4
+   ],
+   "face": "E",
+   "place": [
+    "at",
+    -8.5,
+    -4.4
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "scarecrow",
+    "size": 1.4,
+    "lod": 0.2
+   },
+   "tile": [
+    1,
+    10
+   ],
+   "tileCentre": [
+    -8.5,
+    -4.5
+   ],
+   "fromTileM": 0.1,
+   "fromTileXY": [
+    0.0,
+    0.1
+   ],
+   "refXY": [
+    -8.5,
+    -4.5
+   ],
+   "fromRefM": 0.1
+  }
+ ],
+ "greyBoxes": [
+  {
+   "id": "ba.partition_w",
+   "label": "Stall partition: rough boards nailed between the posts",
+   "size": [
+    4.79,
+    0.1,
+    1.4
+   ],
+   "box": [
+    -3.55,
+    -2.895,
+    0.0,
+    -3.45,
+    1.895,
+    1.4
+   ]
+  },
+  {
+   "id": "ba.partition_e",
+   "label": "Stall partition: rough boards nailed between the posts",
+   "size": [
+    4.79,
+    0.1,
+    1.4
+   ],
+   "box": [
+    3.45,
+    -2.895,
+    0.0,
+    3.55,
+    1.895,
+    1.4
+   ]
+  },
+  {
+   "id": "ba.post_wn",
+   "label": "Barn post",
+   "size": [
+    0.2,
+    0.2,
+    3.49
+   ],
+   "box": [
+    -3.6,
+    1.9,
+    0.0,
+    -3.4,
+    2.1,
+    3.49
+   ]
+  },
+  {
+   "id": "ba.post_ws",
+   "label": "Barn post",
+   "size": [
+    0.2,
+    0.2,
+    3.49
+   ],
+   "box": [
+    -3.6,
+    -3.1,
+    0.0,
+    -3.4,
+    -2.9,
+    3.49
+   ]
+  },
+  {
+   "id": "ba.post_en",
+   "label": "Barn post",
+   "size": [
+    0.2,
+    0.2,
+    3.49
+   ],
+   "box": [
+    3.4,
+    1.9,
+    0.0,
+    3.6,
+    2.1,
+    3.49
+   ]
+  },
+  {
+   "id": "ba.post_es",
+   "label": "Barn post",
+   "size": [
+    0.2,
+    0.2,
+    3.49
+   ],
+   "box": [
+    3.4,
+    -3.1,
+    0.0,
+    3.6,
+    -2.9,
+    3.49
+   ]
+  },
+  {
+   "id": "ba.beam_w",
+   "label": "Tie beam",
+   "size": [
+    9.98,
+    0.2,
+    0.25
+   ],
+   "box": [
+    -3.6,
+    -4.99,
+    3.5,
+    -3.4,
+    4.99,
+    3.75
+   ]
+  },
+  {
+   "id": "ba.beam_e",
+   "label": "Tie beam",
+   "size": [
+    9.98,
+    0.2,
+    0.25
+   ],
+   "box": [
+    3.4,
+    -4.99,
+    3.5,
+    3.6,
+    4.99,
+    3.75
+   ]
+  },
+  {
+   "id": "ba.loft_deck",
+   "label": "Hay loft floor (boards)",
+   "size": [
+    3.99,
+    2.4,
+    0.15
+   ],
+   "box": [
+    5.005,
+    2.0,
+    2.6,
+    8.995,
+    4.4,
+    2.75
+   ]
+  },
+  {
+   "id": "ba.loft_deck_w",
+   "label": "Hay loft floor (boards)",
+   "size": [
+    2.1,
+    0.59,
+    0.15
+   ],
+   "box": [
+    5.0,
+    4.41,
+    2.6,
+    7.1,
+    5.0,
+    2.75
+   ]
+  },
+  {
+   "id": "ba.loft_deck_e",
+   "label": "Hay loft floor (boards)",
+   "size": [
+    1.1,
+    0.59,
+    0.15
+   ],
+   "box": [
+    7.9,
+    4.41,
+    2.6,
+    9.0,
+    5.0,
+    2.75
+   ]
+  },
+  {
+   "id": "ba.loft_beam",
+   "label": "Loft beam",
+   "size": [
+    3.99,
+    0.18,
+    0.195
+   ],
+   "box": [
+    5.005,
+    2.0,
+    2.4,
+    8.995,
+    2.18,
+    2.595
+   ]
+  },
+  {
+   "id": "ba.loft_post",
+   "label": "Loft post",
+   "size": [
+    0.18,
+    0.18,
+    2.75
+   ],
+   "box": [
+    4.79,
+    2.0,
+    0.0,
+    4.97,
+    2.18,
+    2.75
+   ]
+  },
+  {
+   "id": "ba.hay_door",
+   "label": "The loft's hay door, shut (the drop out to the yard)",
+   "size": [
+    1.2,
+    0.06,
+    1.4
+   ],
+   "box": [
+    5.4,
+    4.92,
+    2.76,
+    6.6,
+    4.98,
+    4.16
+   ]
+  },
+  {
+   "id": "ba.ladder_w",
+   "label": "Loft ladder (rail)",
+   "size": [
+    0.06,
+    0.06,
+    3.7
+   ],
+   "box": [
+    7.24,
+    4.85,
+    0.0,
+    7.3,
+    4.91,
+    3.7
+   ]
+  },
+  {
+   "id": "ba.ladder_e",
+   "label": "Loft ladder (rail)",
+   "size": [
+    0.06,
+    0.06,
+    3.7
+   ],
+   "box": [
+    7.7,
+    4.85,
+    0.0,
+    7.76,
+    4.91,
+    3.7
+   ]
+  },
+  {
+   "id": "ba.rung_0",
+   "label": "Loft ladder (rung)",
+   "size": [
+    0.392,
+    0.04,
+    0.04
+   ],
+   "box": [
+    7.304,
+    4.86,
+    0.45,
+    7.696,
+    4.9,
+    0.49
+   ]
+  },
+  {
+   "id": "ba.rung_1",
+   "label": "Loft ladder (rung)",
+   "size": [
+    0.392,
+    0.04,
+    0.04
+   ],
+   "box": [
+    7.304,
+    4.86,
+    0.75,
+    7.696,
+    4.9,
+    0.79
+   ]
+  },
+  {
+   "id": "ba.rung_2",
+   "label": "Loft ladder (rung)",
+   "size": [
+    0.392,
+    0.04,
+    0.04
+   ],
+   "box": [
+    7.304,
+    4.86,
+    1.05,
+    7.696,
+    4.9,
+    1.09
+   ]
+  },
+  {
+   "id": "ba.rung_3",
+   "label": "Loft ladder (rung)",
+   "size": [
+    0.392,
+    0.04,
+    0.04
+   ],
+   "box": [
+    7.304,
+    4.86,
+    1.35,
+    7.696,
+    4.9,
+    1.39
+   ]
+  },
+  {
+   "id": "ba.rung_4",
+   "label": "Loft ladder (rung)",
+   "size": [
+    0.392,
+    0.04,
+    0.04
+   ],
+   "box": [
+    7.304,
+    4.86,
+    1.65,
+    7.696,
+    4.9,
+    1.69
+   ]
+  },
+  {
+   "id": "ba.rung_5",
+   "label": "Loft ladder (rung)",
+   "size": [
+    0.392,
+    0.04,
+    0.04
+   ],
+   "box": [
+    7.304,
+    4.86,
+    1.95,
+    7.696,
+    4.9,
+    1.99
+   ]
+  },
+  {
+   "id": "ba.rung_6",
+   "label": "Loft ladder (rung)",
+   "size": [
+    0.392,
+    0.04,
+    0.04
+   ],
+   "box": [
+    7.304,
+    4.86,
+    2.25,
+    7.696,
+    4.9,
+    2.29
+   ]
+  },
+  {
+   "id": "ba.rung_7",
+   "label": "Loft ladder (rung)",
+   "size": [
+    0.392,
+    0.04,
+    0.04
+   ],
+   "box": [
+    7.304,
+    4.86,
+    2.55,
+    7.696,
+    4.9,
+    2.59
+   ]
+  },
+  {
+   "id": "ba.rung_8",
+   "label": "Loft ladder (rung)",
+   "size": [
+    0.392,
+    0.04,
+    0.04
+   ],
+   "box": [
+    7.304,
+    4.86,
+    2.85,
+    7.696,
+    4.9,
+    2.89
+   ]
+  },
+  {
+   "id": "ba.rung_9",
+   "label": "Loft ladder (rung)",
+   "size": [
+    0.392,
+    0.04,
+    0.04
+   ],
+   "box": [
+    7.304,
+    4.86,
+    3.15,
+    7.696,
+    4.9,
+    3.19
+   ]
+  },
+  {
+   "id": "ba.rung_10",
+   "label": "Loft ladder (rung)",
+   "size": [
+    0.392,
+    0.04,
+    0.04
+   ],
+   "box": [
+    7.304,
+    4.86,
+    3.45,
+    7.696,
+    4.9,
+    3.49
+   ]
+  },
+  {
+   "id": "ba.study_key",
+   "label": "Key niche in the boards: the study key on its nail (V1.5)",
+   "size": [
+    0.3,
+    0.12,
+    0.3
+   ],
+   "box": [
+    -8.65,
+    4.86,
+    1.35,
+    -8.35,
+    4.98,
+    1.65
+   ]
+  },
+  {
+   "id": "ba.tool_rack",
+   "label": "Long tools on pegs: hayfork, rake, scythe and spade",
+   "size": [
+    1.0,
+    0.25,
+    1.9
+   ],
+   "box": [
+    -3.0,
+    4.73,
+    0.0,
+    -2.0,
+    4.98,
+    1.9
+   ]
+  },
+  {
+   "id": "ba.feed_trough",
+   "label": "Feed trough",
+   "size": [
+    0.95,
+    0.4,
+    0.5
+   ],
+   "box": [
+    -4.0,
+    0.025,
+    0.0,
+    -3.6,
+    0.975,
+    0.5
+   ]
+  },
+  {
+   "id": "ba.planks",
+   "label": "Stack of sawn planks",
+   "size": [
+    0.95,
+    0.5,
+    0.45
+   ],
+   "box": [
+    -3.39,
+    -2.975,
+    0.0,
+    -2.89,
+    -2.025,
+    0.45
+   ]
+  },
+  {
+   "id": "ba.milk_churn",
+   "label": "Milk churns: two steel churns waiting for the cart",
+   "size": [
+    0.8,
+    0.4,
+    0.95
+   ],
+   "box": [
+    2.98,
+    -2.9,
+    0.0,
+    3.38,
+    -2.1,
+    0.95
+   ]
+  },
+  {
+   "id": "ba.bed",
+   "label": "Straw pallet: a straw tick on planks, a blanket thrown over",
+   "size": [
+    1.85,
+    0.8,
+    0.4
+   ],
+   "box": [
+    7.125,
+    1.1,
+    0.0,
+    8.975,
+    1.9,
+    0.4
+   ]
+  },
+  {
+   "id": "ba.feed_trough_1",
+   "label": "Feed trough",
+   "size": [
+    0.95,
+    0.4,
+    0.5
+   ],
+   "box": [
+    8.58,
+    -1.975,
+    0.0,
+    8.98,
+    -1.025,
+    0.5
+   ]
+  }
+ ],
+ "coverage": {
+  "ba.study_key": {
+   "by": "piece",
+   "id": "ba.study_key"
+  },
+  "ba.harness_rack": {
+   "by": "piece",
+   "id": "ba.harness_rack"
+  },
+  "ba.lantern_hook_0": {
+   "by": "piece",
+   "id": "ba.lantern_hook_0"
+  },
+  "ba.tool_rack": {
+   "by": "piece",
+   "id": "ba.tool_rack"
+  },
+  "ba.lantern_hook_1": {
+   "by": "piece",
+   "id": "ba.lantern_hook_1"
+  },
+  "ba.harness_rack_1": {
+   "by": "piece",
+   "id": "ba.harness_rack_1"
+  },
+  "ba.lantern_hook_2": {
+   "by": "piece",
+   "id": "ba.lantern_hook_2"
+  },
+  "ba.hay_bale_2": {
+   "by": "piece",
+   "id": "ba.hay_bale_2"
+  },
+  "ba.hay_bale_3": {
+   "by": "piece",
+   "id": "ba.hay_bale_3"
+  },
+  "ba.hay_w": {
+   "by": "piece",
+   "id": "ba.hay_w"
+  },
+  "ba.hay_body": {
+   "by": "piece",
+   "id": "ba.hay_body"
+  },
+  "ba.feed_trough": {
+   "by": "piece",
+   "id": "ba.feed_trough"
+  },
+  "ba.water_bucket": {
+   "by": "piece",
+   "id": "ba.water_bucket"
+  },
+  "ba.flour_sacks": {
+   "by": "piece",
+   "id": "ba.flour_sacks"
+  },
+  "ba.planks": {
+   "by": "piece",
+   "id": "ba.planks"
+  },
+  "ba.barrel": {
+   "by": "piece",
+   "id": "ba.barrel"
+  },
+  "ba.milk_churn": {
+   "by": "piece",
+   "id": "ba.milk_churn"
+  },
+  "ba.hay_bale_1": {
+   "by": "piece",
+   "id": "ba.hay_bale_1"
+  },
+  "ba.hay_bale_4": {
+   "by": "piece",
+   "id": "ba.hay_bale_4"
+  },
+  "ba.hay_bale_0": {
+   "by": "piece",
+   "id": "ba.hay_bale_0"
+  },
+  "ba.bed": {
+   "by": "piece",
+   "id": "ba.bed"
+  },
+  "ba.water_bucket_1": {
+   "by": "piece",
+   "id": "ba.water_bucket_1"
+  },
+  "ba.feed_trough_1": {
+   "by": "piece",
+   "id": "ba.feed_trough_1"
+  },
+  "ba.hay_e": {
+   "by": "piece",
+   "id": "ba.hay_e"
+  },
+  "ba.goat": {
+   "by": "piece",
+   "id": "ba.goat"
+  },
+  "ba.log_basket": {
+   "by": "piece",
+   "id": "ba.log_basket"
+  },
+  "ba.scarecrow": {
+   "by": "piece",
+   "id": "ba.scarecrow"
+  }
+ },
+ "skip": {},
+ "noColor0": [
+  "ba.lt_lantern:glow:ba.lt_lantern",
+  "ba.lt_lantern_e:glow:ba.lt_lantern_e",
+  "ba.lt_lantern_w:glow:ba.lt_lantern_w"
+ ],
+ "collision": {
+  "name": "HM_Collision_room_barn",
+  "boxes": 1095,
+  "triangles": 13140,
+  "boxesSha1": "5357f357a9ac8aa8a0c3e0a335aeeb464b7110dd"
+ },
+ "walk": {
+  "r0.30": {
+   "spawnFree": true,
+   "reachableShare": 0.754,
+   "tilesReached": 148,
+   "tilesNotReached": [
+    [
+     17,
+     4
+    ],
+    [
+     18,
+     4
+    ]
+   ],
+   "portalNearestReachM": 0.31,
+   "portalFires": true,
+   "pieceNearestM": {
+    "ba.partition_w": 0.32,
+    "ba.partition_e": 0.32,
+    "ba.post_wn": 0.309,
+    "ba.post_ws": 0.309,
+    "ba.post_en": 0.31,
+    "ba.post_es": 0.309,
+    "ba.beam_w": 0.0,
+    "ba.beam_e": 0.0,
+    "ba.loft_deck": 0.0,
+    "ba.loft_deck_w": 0.0,
+    "ba.loft_deck_e": 0.0,
+    "ba.loft_beam": 0.0,
+    "ba.loft_post": 0.31,
+    "ba.loft_hay": 0.0,
+    "ba.hay_door": 0.23,
+    "ba.ladder_w": 0.308,
+    "ba.ladder_e": 0.308,
+    "ba.rung_0": 0.31,
+    "ba.rung_1": 0.31,
+    "ba.rung_2": 0.31,
+    "ba.rung_3": 0.31,
+    "ba.rung_4": 0.31,
+    "ba.rung_5": 0.31,
+    "ba.rung_6": 0.31,
+    "ba.rung_7": 0.31,
+    "ba.rung_8": 0.31,
+    "ba.rung_9": 0.31,
+    "ba.rung_10": 0.31,
+    "ba.study_key": 0.31,
+    "ba.harness_rack": 0.195,
+    "ba.lantern_hook_0": 0.027,
+    "ba.tool_rack": 0.307,
+    "ba.lantern_hook_1": 0.027,
+    "ba.harness_rack_1": 0.195,
+    "ba.lantern_hook_2": 0.027,
+    "ba.hay_bale_2": 0.221,
+    "ba.hay_bale_3": 0.201,
+    "ba.hay_w": 0.0,
+    "ba.hay_body": 0.0,
+    "ba.feed_trough": 0.267,
+    "ba.water_bucket": 0.096,
+    "ba.flour_sacks": 0.054,
+    "ba.planks": 0.235,
+    "ba.barrel": 0.145,
+    "ba.milk_churn": 0.309,
+    "ba.hay_bale_1": 0.021,
+    "ba.hay_bale_4": 0.057,
+    "ba.hay_bale_0": 0.201,
+    "ba.bed": 0.174,
+    "ba.water_bucket_1": 0.096,
+    "ba.feed_trough_1": 0.267,
+    "ba.hay_e": 0.0,
+    "ba.goat": 0.161,
+    "ba.log_basket": 0.0,
+    "ba.scarecrow": 0.168
+   },
+   "byPortal": [
+    0.31,
+    0.014
+   ]
+  },
+  "r0.35": {
+   "spawnFree": true,
+   "reachableShare": 0.726,
+   "tilesReached": 148,
+   "tilesNotReached": [
+    [
+     17,
+     4
+    ],
+    [
+     18,
+     4
+    ]
+   ],
+   "portalNearestReachM": 0.37,
+   "portalFires": true,
+   "pieceNearestM": {
+    "ba.partition_w": 0.36,
+    "ba.partition_e": 0.36,
+    "ba.post_wn": 0.357,
+    "ba.post_ws": 0.357,
+    "ba.post_en": 0.361,
+    "ba.post_es": 0.357,
+    "ba.beam_w": 0.0,
+    "ba.beam_e": 0.0,
+    "ba.loft_deck": 0.0,
+    "ba.loft_deck_w": 0.0,
+    "ba.loft_deck_e": 0.0,
+    "ba.loft_beam": 0.0,
+    "ba.loft_post": 0.36,
+    "ba.loft_hay": 0.0,
+    "ba.hay_door": 0.27,
+    "ba.ladder_w": 0.357,
+    "ba.ladder_e": 0.36,
+    "ba.rung_0": 0.37,
+    "ba.rung_1": 0.37,
+    "ba.rung_2": 0.37,
+    "ba.rung_3": 0.37,
+    "ba.rung_4": 0.37,
+    "ba.rung_5": 0.37,
+    "ba.rung_6": 0.37,
+    "ba.rung_7": 0.37,
+    "ba.rung_8": 0.37,
+    "ba.rung_9": 0.37,
+    "ba.rung_10": 0.37,
+    "ba.study_key": 0.364,
+    "ba.harness_rack": 0.251,
+    "ba.lantern_hook_0": 0.067,
+    "ba.tool_rack": 0.357,
+    "ba.lantern_hook_1": 0.067,
+    "ba.harness_rack_1": 0.251,
+    "ba.lantern_hook_2": 0.067,
+    "ba.hay_bale_2": 0.268,
+    "ba.hay_bale_3": 0.254,
+    "ba.hay_w": 0.0,
+    "ba.hay_body": 0.0,
+    "ba.feed_trough": 0.294,
+    "ba.water_bucket": 0.128,
+    "ba.flour_sacks": 0.082,
+    "ba.planks": 0.255,
+    "ba.barrel": 0.192,
+    "ba.milk_churn": 0.357,
+    "ba.hay_bale_1": 0.038,
+    "ba.hay_bale_4": 0.076,
+    "ba.hay_bale_0": 0.246,
+    "ba.bed": 0.187,
+    "ba.water_bucket_1": 0.127,
+    "ba.feed_trough_1": 0.294,
+    "ba.hay_e": 0.0,
+    "ba.goat": 0.192,
+    "ba.log_basket": 0.0,
+    "ba.scarecrow": 0.218
+   },
+   "byPortal": [
+    0.37,
+    0.014
+   ]
+  },
+  "r0.40": {
+   "spawnFree": true,
+   "reachableShare": 0.698,
+   "tilesReached": 148,
+   "tilesNotReached": [
+    [
+     17,
+     4
+    ],
+    [
+     18,
+     4
+    ]
+   ],
+   "portalNearestReachM": 0.41,
+   "portalFires": true,
+   "pieceNearestM": {
+    "ba.partition_w": 0.42,
+    "ba.partition_e": 0.42,
+    "ba.post_wn": 0.407,
+    "ba.post_ws": 0.407,
+    "ba.post_en": 0.41,
+    "ba.post_es": 0.407,
+    "ba.beam_w": 0.0,
+    "ba.beam_e": 0.0,
+    "ba.loft_deck": 0.0,
+    "ba.loft_deck_w": 0.0,
+    "ba.loft_deck_e": 0.0,
+    "ba.loft_beam": 0.0,
+    "ba.loft_post": 0.41,
+    "ba.loft_hay": 0.0,
+    "ba.hay_door": 0.33,
+    "ba.ladder_w": 0.406,
+    "ba.ladder_e": 0.406,
+    "ba.rung_0": 0.41,
+    "ba.rung_1": 0.41,
+    "ba.rung_2": 0.41,
+    "ba.rung_3": 0.41,
+    "ba.rung_4": 0.41,
+    "ba.rung_5": 0.41,
+    "ba.rung_6": 0.41,
+    "ba.rung_7": 0.41,
+    "ba.rung_8": 0.41,
+    "ba.rung_9": 0.41,
+    "ba.rung_10": 0.41,
+    "ba.study_key": 0.41,
+    "ba.harness_rack": 0.305,
+    "ba.lantern_hook_0": 0.127,
+    "ba.tool_rack": 0.406,
+    "ba.lantern_hook_1": 0.127,
+    "ba.harness_rack_1": 0.305,
+    "ba.lantern_hook_2": 0.127,
+    "ba.hay_bale_2": 0.319,
+    "ba.hay_bale_3": 0.299,
+    "ba.hay_w": 0.0,
+    "ba.hay_body": 0.035,
+    "ba.feed_trough": 0.319,
+    "ba.water_bucket": 0.163,
+    "ba.flour_sacks": 0.103,
+    "ba.planks": 0.275,
+    "ba.barrel": 0.243,
+    "ba.milk_churn": 0.407,
+    "ba.hay_bale_1": 0.057,
+    "ba.hay_bale_4": 0.093,
+    "ba.hay_bale_0": 0.299,
+    "ba.bed": 0.201,
+    "ba.water_bucket_1": 0.163,
+    "ba.feed_trough_1": 0.319,
+    "ba.hay_e": 0.0,
+    "ba.goat": 0.222,
+    "ba.log_basket": 0.0,
+    "ba.scarecrow": 0.269
+   },
+   "byPortal": [
+    0.41,
+    0.014
+   ]
+  }
+ },
+ "checks": {
+  "intersections": [],
+  "floating": [
+   {
+    "id": "ba.beam_w",
+    "bottomZ": 3.5
+   },
+   {
+    "id": "ba.beam_e",
+    "bottomZ": 3.5
+   },
+   {
+    "id": "ba.loft_deck",
+    "bottomZ": 2.6
+   },
+   {
+    "id": "ba.loft_deck_w",
+    "bottomZ": 2.6
+   },
+   {
+    "id": "ba.loft_deck_e",
+    "bottomZ": 2.6
+   },
+   {
+    "id": "ba.loft_beam",
+    "bottomZ": 2.4
+   },
+   {
+    "id": "ba.loft_hay",
+    "bottomZ": 2.755
+   },
+   {
+    "id": "ba.hay_door",
+    "bottomZ": 2.76
+   },
+   {
+    "id": "ba.rung_0",
+    "bottomZ": 0.45
+   },
+   {
+    "id": "ba.rung_1",
+    "bottomZ": 0.75
+   },
+   {
+    "id": "ba.rung_2",
+    "bottomZ": 1.05
+   },
+   {
+    "id": "ba.rung_3",
+    "bottomZ": 1.35
+   },
+   {
+    "id": "ba.rung_4",
+    "bottomZ": 1.65
+   },
+   {
+    "id": "ba.rung_5",
+    "bottomZ": 1.95
+   },
+   {
+    "id": "ba.rung_6",
+    "bottomZ": 2.25
+   },
+   {
+    "id": "ba.rung_7",
+    "bottomZ": 2.55
+   },
+   {
+    "id": "ba.rung_8",
+    "bottomZ": 2.85
+   },
+   {
+    "id": "ba.rung_9",
+    "bottomZ": 3.15
+   },
+   {
+    "id": "ba.rung_10",
+    "bottomZ": 3.45
+   },
+   {
+    "id": "ba.study_key",
+    "bottomZ": 1.35
+   },
+   {
+    "id": "ba.harness_rack",
+    "bottomZ": 0.9
+   },
+   {
+    "id": "ba.lantern_hook_0",
+    "bottomZ": 1.805
+   },
+   {
+    "id": "ba.lantern_hook_1",
+    "bottomZ": 1.805
+   },
+   {
+    "id": "ba.harness_rack_1",
+    "bottomZ": 0.9
+   },
+   {
+    "id": "ba.lantern_hook_2",
+    "bottomZ": 1.805
+   }
+  ],
+  "backed": {
+   "ba.partition_w": {},
+   "ba.partition_e": {},
+   "ba.post_wn": {},
+   "ba.post_ws": {},
+   "ba.post_en": {},
+   "ba.post_es": {},
+   "ba.beam_w": {
+    "N": 0.01,
+    "S": 0.01
+   },
+   "ba.beam_e": {
+    "N": 0.01,
+    "S": 0.01
+   },
+   "ba.loft_deck": {
+    "E": 0.005
+   },
+   "ba.loft_deck_w": {
+    "N": 0.0
+   },
+   "ba.loft_deck_e": {
+    "N": 0.0,
+    "E": -0.0
+   },
+   "ba.loft_beam": {
+    "E": 0.005
+   },
+   "ba.loft_post": {},
+   "ba.loft_hay": {},
+   "ba.hay_door": {
+    "N": 0.02
+   },
+   "ba.ladder_w": {
+    "N": 0.09
+   },
+   "ba.ladder_e": {
+    "N": 0.09
+   },
+   "ba.rung_0": {
+    "N": 0.1
+   },
+   "ba.rung_1": {
+    "N": 0.1
+   },
+   "ba.rung_2": {
+    "N": 0.1
+   },
+   "ba.rung_3": {
+    "N": 0.1
+   },
+   "ba.rung_4": {
+    "N": 0.1
+   },
+   "ba.rung_5": {
+    "N": 0.1
+   },
+   "ba.rung_6": {
+    "N": 0.1
+   },
+   "ba.rung_7": {
+    "N": 0.1
+   },
+   "ba.rung_8": {
+    "N": 0.1
+   },
+   "ba.rung_9": {
+    "N": 0.1
+   },
+   "ba.rung_10": {
+    "N": 0.1
+   },
+   "ba.study_key": {
+    "N": 0.02
+   },
+   "ba.harness_rack": {
+    "N": 0.02
+   },
+   "ba.lantern_hook_0": {
+    "N": 0.117
+   },
+   "ba.tool_rack": {
+    "N": 0.02
+   },
+   "ba.lantern_hook_1": {
+    "N": 0.117
+   },
+   "ba.harness_rack_1": {
+    "N": 0.02
+   },
+   "ba.lantern_hook_2": {
+    "N": 0.117
+   },
+   "ba.hay_bale_2": {
+    "W": 0.02
+   },
+   "ba.hay_bale_3": {
+    "W": 0.02
+   },
+   "ba.hay_w": {},
+   "ba.hay_body": {},
+   "ba.feed_trough": {},
+   "ba.water_bucket": {},
+   "ba.flour_sacks": {},
+   "ba.planks": {},
+   "ba.barrel": {},
+   "ba.milk_churn": {},
+   "ba.hay_bale_1": {},
+   "ba.hay_bale_4": {},
+   "ba.hay_bale_0": {
+    "E": 0.02
+   },
+   "ba.bed": {
+    "E": 0.025
+   },
+   "ba.water_bucket_1": {
+    "E": 0.02
+   },
+   "ba.feed_trough_1": {
+    "E": 0.02
+   },
+   "ba.hay_e": {},
+   "ba.goat": {},
+   "ba.log_basket": {},
+   "ba.scarecrow": {
+    "S": 0.007
+   }
+  }
+ },
+ "notes": [],
+ "polyHaven": {
+  "models": [
+   "wicker_basket_02",
+   "wine_barrel_01",
+   "wooden_bucket_01"
+  ],
+  "textures": [
+   "beige_wall_001",
+   "dark_wood",
+   "rock_wall_08",
+   "weathered_planks",
+   "withered_grass"
+  ]
+ },
+ "meshy": [
+  "hay_loose",
+  "harness_rack",
+  "storm_lantern",
+  "storm_lantern",
+  "harness_rack",
+  "storm_lantern",
+  "hay_bales_3",
+  "hay_bales_2",
+  "hay_heap",
+  "hay_heap",
+  "flour_sacks",
+  "hay_bale",
+  "hay_bale",
+  "hay_bales_2",
+  "hay_heap",
+  "goat",
+  "scarecrow"
+ ],
+ "needsOwner": [
+  {
+   "id": "ba.hay_body",
+   "what": "spot",
+   "piece": "ba.hay_body",
+   "fromM": 0.0,
+   "moved": null,
+   "show": false
+  },
+  {
+   "id": "ba.hay_e",
+   "what": "spot",
+   "piece": "ba.hay_e",
+   "fromM": 0.0,
+   "moved": null,
+   "show": false
+  },
+  {
+   "id": "ba.hay_w",
+   "what": "spot",
+   "piece": "ba.hay_w",
+   "fromM": 0.0,
+   "moved": null,
+   "show": false
+  },
+  {
+   "id": "ba.study_key",
+   "what": "task",
+   "piece": "ba.study_key",
+   "fromM": 0.58,
+   "moved": null,
+   "show": false
+  }
+ ],
+ "seconds": 97.5
+}
