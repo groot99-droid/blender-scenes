@@ -1,0 +1,886 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "lira-calyx",
+ "scene": "lira-calyx/harvester-ridge",
+ "tag": "harvester_ridge",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/lira-calyx/harvester-ridge/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 15:26:10",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 925.9,
+  "measure_after": 0.6,
+  "checks": 50.2,
+  "patch": 69.8,
+  "pack": 0.1,
+  "save": 2.1,
+  "total": 1049.0
+ },
+ "tris_before": {
+  "objects": 20,
+  "tris": 1438,
+  "tris_with_instances": 1438
+ },
+ "script": "/workspace/job/refine/esc/lira_calyx/refine_lira_calyx.py",
+ "refine": {
+  "fits": {
+   "exhibits": {
+    "model_dims_m": [
+     1.216,
+     0.556,
+     1.6
+    ],
+    "box_m": [
+     1.2,
+     0.35,
+     1.6
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.59
+   },
+   "gauge": {
+    "model_dims_m": [
+     0.3,
+     0.123,
+     0.291
+    ],
+    "box_m": [
+     0.3,
+     0.12,
+     0.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.874,
+    "worst_side_ratio": 1.27
+   },
+   "harvester": {
+    "model_dims_m": [
+     8.944,
+     7.118,
+     9.0
+    ],
+    "box_m": [
+     6.0,
+     6.0,
+     9.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.49
+   }
+  },
+  "changed": [
+   "ridge-ground -> part of the ground sheet (gravel)",
+   "conifer-1 -> instanced pine",
+   "conifer-2 -> instanced pine",
+   "conifer-3 -> instanced pine",
+   "conifer-4 -> instanced pine",
+   "conifer-5 -> instanced pine",
+   "cliff-back -> bevelled solid, rock",
+   "forest-bench -> bevelled solid, bench",
+   "outcrop -> bevelled solid, rock",
+   "rostrum -> bevelled solid, wood",
+   "rostrum-rail -> family construction",
+   "sleeper-1 -> family construction",
+   "sleeper-2 -> family construction",
+   "sleeper-3 -> family construction",
+   "sleeper-4 -> family construction",
+   "sleeper-5 -> family construction",
+   "sleeper-6 -> family construction",
+   "3 shell solids roughened as bark/bench/crust/crystal/rock/snow (100332 points)",
+   "prop exhibits -> model specimen-shelf",
+   "prop gauge -> model strain-gauge",
+   "prop harvester -> model prototype-harvester",
+   "film dressing: scree on 2 floor patch(es)",
+   "film dressing: pebbles on 2 floor patch(es)",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: 1 of 1 things the story leaves behind built and seated",
+   "story: black flecks lifted in 6 baked textures: Material_0 (metal flecks 1.9%), Material_0 (normal map 1.5% steep: strength 1.0 -> 0.3), Material_0.001 (normal map 0.6% steep: strength 1.0 -> 0.3), Material_0.002 (metal flecks 1.3%), Material_0.002 (normal map 4.4% steep: strength 1.0 -> 0.3), Material_0.002 (0.5% black)",
+   "story cameras: 5 placed from 5 beats",
+   "contact fix: RF_harvester_ridge_PropFit_exhibits lifted 1 mm out of RF_harvester_ridge_Ground"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -13.821,
+     -18.1,
+     3.2
+    ],
+    "look_at": [
+     -25.0,
+     -11.0,
+     1.0
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "b2-hearing",
+    "why": "the place from a little above head height",
+    "openness": 9.47,
+    "lifted": true
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -22.46,
+     -14.218,
+     2.11
+    ],
+    "look_at": [
+     -25.0,
+     -11.0,
+     0.88
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "b2-hearing",
+    "why": "close on 'exhibits' (1 interactions)",
+    "openness": 7.38,
+    "lifted": true
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -10.0,
+     -25.0,
+     1.6
+    ],
+    "look_at": [
+     -8.373,
+     -21.346,
+     1.4
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "b2-hearing",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 8.93,
+    "lifted": true
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_low"
+  ],
+  "lights": [
+   {
+    "scene": "b2-hearing",
+    "key": "harvester-dust",
+    "type": "AREA",
+    "energy": 3000,
+    "world_strength": 0.5,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "rock masses (cliffs and crags, not ground): cliff-back, outcrop",
+   "prop 'harvester' moved -0.144 m to stand on what is under it",
+   "exposure: every scene +0.5 stops on the project's rig value, and b2-hearing +1.3 (the rig was matched to white proxies)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 4 (reveal, harvester) not placed: subject share 1.00 off x31, subject blocked x14, no near shape at the frame's side x8",
+   "storycam: shot 5 (insert, gauge) not placed: against or inside geometry x103, subject not met by the centre ray x61, subject cut by the frame edge x23",
+   "storycam: shot 7 (leading, sleepers) not placed: no candidates"
+  ]
+ },
+ "added_objects": 59,
+ "cameras": {
+  "kept": [
+   "b2-hearing"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 31,
+  "tris": 1921438,
+  "tris_with_instances": 4451204
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 9,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_harvester_ridge_Ground",
+     "top_share": 0.681,
+     "plane_share": 0.722,
+     "thing_share": 0.319,
+     "one_plane": false,
+     "median_m": 5.78
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "RF_harvester_ridge_Ground",
+     "top_share": 0.535,
+     "plane_share": 0.562,
+     "thing_share": 0.208,
+     "one_plane": false,
+     "median_m": 27.4
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.194,
+     "objects": 8,
+     "top_object": "RF_harvester_ridge_Ground",
+     "top_share": 0.403,
+     "plane_share": 0.472,
+     "thing_share": 0.174,
+     "one_plane": false,
+     "median_m": 10.34
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.188,
+     "objects": 8,
+     "top_object": "RF_harvester_ridge_Ground",
+     "top_share": 0.486,
+     "plane_share": 0.556,
+     "thing_share": 0.215,
+     "one_plane": false,
+     "median_m": 30.74
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.0,
+     "objects": 12,
+     "top_object": "RF_harvester_ridge_Ground",
+     "top_share": 0.424,
+     "plane_share": 0.542,
+     "thing_share": 0.271,
+     "one_plane": false,
+     "median_m": 25.35
+    },
+    "RF_Cam_Story_03_low": {
+     "miss": 0.625,
+     "objects": 6,
+     "top_object": "RF_harvester_ridge_Solid_cliff-back",
+     "top_share": 0.125,
+     "plane_share": 0.104,
+     "thing_share": 0.125,
+     "one_plane": false,
+     "median_m": 24.11
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_harvester_ridge_Solid_rostrum",
+     "top_share": 0.861,
+     "plane_share": 1.0,
+     "thing_share": 0.861,
+     "one_plane": true,
+     "median_m": 1.04,
+     "nearly_blank": "one object (RF_harvester_ridge_Solid_rostrum) fills 86% of the frame"
+    },
+    "RF_Cam_Story_05_low": {
+     "miss": 0.09,
+     "objects": 13,
+     "top_object": "RF_harvester_ridge_Ground",
+     "top_share": 0.306,
+     "plane_share": 0.368,
+     "thing_share": 0.243,
+     "one_plane": false,
+     "median_m": 13.39
+    },
+    "b2-hearing": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "RF_harvester_ridge_Ground",
+     "top_share": 0.667,
+     "plane_share": 0.75,
+     "thing_share": 0.125,
+     "one_plane": false,
+     "median_m": 16.86
+    }
+   }
+  },
+  "materials": {
+   "objects": 45,
+   "materials": 20,
+   "fallback_given": {
+    "count": 10,
+    "list": [
+     {
+      "object": "RF_harvester_ridge_Gravel_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_harvester_ridge_Gravel_0_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_harvester_ridge_Pebbles_land_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_harvester_ridge_Pebbles_land_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_harvester_ridge_Pebbles_land_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_harvester_ridge_Pebbles_land_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_harvester_ridge_Scree_land_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_harvester_ridge_Scree_land_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_harvester_ridge_Scree_land_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_harvester_ridge_Scree_land_1_1",
+      "kind": "ground"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 50.1
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/lira-calyx/harvester-ridge.json",
+  "ops": 60,
+  "done": 59,
+  "failed": [
+   {
+    "i": 59,
+    "op": "camera_add",
+    "why": "no clear view: position 1: one object (RF_Fix_OutcropBig_1_Mesh_0) fills 92% of the frame; position 2: one object (RF_Fix_OutcropBig_1_Mesh_0) fills 93% of the frame; position 3: one object (RF_Fix_OutcropBig_1_Mesh_0) fills 94% of the frame"
+   }
+  ],
+  "notes": [
+   "op 8: no surface to give a material (empties?), left alone: RF_Fix_Crag_1, RF_Fix_Crag_2, RF_Fix_Crag_3, RF_Fix_Crag_4 and 14 more",
+   "op 48: grass_medium_02: 1 helper part(s) of the model file kept out of the render (RF_Fix_Grass_1_grass_medium_02_geometry_nodes)",
+   "op 58: RF_Cam_Fix_Camp films story frame 1, like RF_Cam_Story_04_insert, the nearest camera",
+   "op 59: RF_Cam_Fix_Gauge films story frame 1, like RF_Cam_Story_02_entrance, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_Camp",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Wide",
+   "b2-hearing"
+  ],
+  "seconds": 69.8
+ },
+ "unpacked_images": [],
+ "linked_libraries": [
+  "/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/grass_medium_02/grass_medium_02_1k.blend",
+  "/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/shrub_02/shrub_02_1k.blend"
+ ],
+ "refined_bytes": 238925224,
+ "polyhaven": [
+  {
+   "id": "aerial_grass_rock",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/aerial_grass_rock",
+   "in_catalogue": false,
+   "files": [
+    "aerial_grass_rock_ao_2k.jpg",
+    "aerial_grass_rock_arm_2k.jpg",
+    "aerial_grass_rock_diff_2k.jpg",
+    "aerial_grass_rock_disp_2k.jpg",
+    "aerial_grass_rock_nor_gl_2k.jpg",
+    "aerial_grass_rock_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "dirt_floor",
+   "type": "texture",
+   "title": "Dirt Floor",
+   "authors": "eye-candy.xyz",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/dirt_floor",
+   "in_catalogue": true,
+   "files": [
+    "dirt_floor_ao_2k.jpg",
+    "dirt_floor_arm_2k.jpg",
+    "dirt_floor_diff_2k.jpg",
+    "dirt_floor_disp_2k.jpg",
+    "dirt_floor_nor_gl_2k.jpg",
+    "dirt_floor_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "grass_medium_02",
+   "type": "model",
+   "title": "Grass Medium 02",
+   "authors": "Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/grass_medium_02",
+   "in_catalogue": true,
+   "files": [
+    "grass_medium_02_1k.blend"
+   ]
+  },
+  {
+   "id": "gravel",
+   "type": "texture",
+   "title": "Gravel",
+   "authors": "Dimitrios Savva",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/gravel",
+   "in_catalogue": true,
+   "files": [
+    "gravel_diff_2k.jpg",
+    "gravel_disp_2k.jpg",
+    "gravel_nor_gl_2k.jpg",
+    "gravel_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rock_face_01",
+   "type": "model",
+   "title": "Rock Face 01",
+   "authors": "Dario Barresi",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_face_01",
+   "in_catalogue": true,
+   "files": [
+    "rock_face_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "rock_face_02",
+   "type": "model",
+   "title": "Rock Face 02",
+   "authors": "Dario Barresi, Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_face_02",
+   "in_catalogue": true,
+   "files": [
+    "rock_face_02_1k.gltf"
+   ]
+  },
+  {
+   "id": "rock_face_03",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_face_03",
+   "in_catalogue": false,
+   "files": [
+    "rock_face_03_ao_2k.jpg",
+    "rock_face_03_arm_2k.jpg",
+    "rock_face_03_diff_2k.jpg",
+    "rock_face_03_disp_2k.jpg",
+    "rock_face_03_nor_gl_2k.jpg",
+    "rock_face_03_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rock_ground",
+   "type": "texture",
+   "title": "Rock Ground",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_ground",
+   "in_catalogue": true,
+   "files": [
+    "rock_ground_ao_2k.jpg",
+    "rock_ground_arm_2k.jpg",
+    "rock_ground_diff_2k.jpg",
+    "rock_ground_disp_2k.jpg",
+    "rock_ground_nor_gl_2k.jpg",
+    "rock_ground_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "shrub_02",
+   "type": "model",
+   "title": "Shrub 02",
+   "authors": "Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/shrub_02",
+   "in_catalogue": true,
+   "files": [
+    "shrub_02_1k.blend"
+   ]
+  },
+  {
+   "id": "weathered_planks",
+   "type": "texture",
+   "title": "Weathered Planks",
+   "authors": "Dario Barresi, Dimitrios Savva",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/weathered_planks",
+   "in_catalogue": true,
+   "files": [
+    "weathered_planks_ao_2k.jpg",
+    "weathered_planks_arm_2k.jpg",
+    "weathered_planks_diff_2k.jpg",
+    "weathered_planks_disp_2k.jpg",
+    "weathered_planks_nor_gl_2k.jpg",
+    "weathered_planks_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "boulder_set",
+   "section": "wdi_meshy",
+   "file": "boulder_set.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 18
+  },
+  {
+   "id": "dr-tox-altrulan/pilgrim-handcart",
+   "section": "esc_comfy",
+   "file": "pilgrim-handcart.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-fall/generator-cart",
+   "section": "esc_comfy",
+   "file": "generator-cart.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-finale/long-wooden-bench",
+   "section": "esc_comfy",
+   "file": "long-wooden-bench.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 12
+  },
+  {
+   "id": "dr-tox-finale/tarp-tent",
+   "section": "esc_comfy",
+   "file": "tarp-tent.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-rise/ceremony-lectern",
+   "section": "esc_comfy",
+   "file": "ceremony-lectern.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "grass_medium_02",
+   "section": "polyhaven",
+   "file": "grass_medium_02_1k.blend",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 30
+  },
+  {
+   "id": "lira-calyx/board-table",
+   "section": "esc_comfy",
+   "file": "board-table.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lira-calyx/emitter-crate",
+   "section": "esc_comfy",
+   "file": "emitter-crate.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 5
+  },
+  {
+   "id": "lira-calyx/folding-field-table",
+   "section": "esc_comfy",
+   "file": "folding-field-table.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lira-calyx/gravimeter",
+   "section": "esc_comfy",
+   "file": "gravimeter.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lira-calyx/prototype-harvester",
+   "section": "esc_comfy",
+   "file": "prototype-harvester.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lira-calyx/relay-beacon",
+   "section": "esc_comfy",
+   "file": "relay-beacon.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "lira-calyx/specimen-shelf",
+   "section": "esc_comfy",
+   "file": "specimen-shelf.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lira-calyx/strain-gauge",
+   "section": "esc_comfy",
+   "file": "strain-gauge.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lira-calyx/writing-desk-chair",
+   "section": "esc_comfy",
+   "file": "writing-desk-chair.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/split-rail-fence-section",
+   "section": "esc_comfy",
+   "file": "split-rail-fence-section.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 6
+  },
+  {
+   "id": "man-eater/supply-crate",
+   "section": "esc_comfy",
+   "file": "supply-crate.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "man-eater/wooden-chair",
+   "section": "esc_comfy",
+   "file": "wooden-chair.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "rock_face_01",
+   "section": "polyhaven",
+   "file": "rock_face_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 11
+  },
+  {
+   "id": "rock_face_02",
+   "section": "polyhaven",
+   "file": "rock_face_02_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 8
+  },
+  {
+   "id": "shrub_02",
+   "section": "polyhaven",
+   "file": "shrub_02_1k.blend",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 6
+  }
+ ],
+ "warnings": [
+  "patch: op 59 (camera_add): no clear view: position 1: one object (RF_Fix_OutcropBig_1_Mesh_0) fills 92% of the frame; position 2: one object (RF_Fix_OutcropBig_1_Mesh_0) fills 93% of the frame; position 3: one object (RF_Fix_OutcropBig_1_Mesh_0) fills 94% of the frame",
+  "the file links 2 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/grass_medium_02/grass_medium_02_1k.blend; /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/shrub_02/shrub_02_1k.blend"
+ ],
+ "log": [
+  "0s built scene: 27 objects, 1438 triangles, 1 cameras",
+  "0s esc lira-calyx/harvester-ridge: exterior, 17 pieces, 3 props, 1 scenes, tier 2",
+  "4s ph_texture dirt_floor: ao, arm, diff, disp, nor_gl, rough",
+  "4s ph_texture gravel: diff, disp, nor_gl, rough",
+  "5s ground: 613 x 420 lines, 255398 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m",
+  "12s trees: 5 instances in 1 groups",
+  "26s prop RF_harvester_ridge_Prop_exhibits: 1 objects from specimen-shelf.glb",
+  "29s prop RF_harvester_ridge_Prop_gauge: 1 objects from strain-gauge.glb",
+  "31s prop RF_harvester_ridge_Prop_harvester: 1 objects from prototype-harvester.glb",
+  "31s props: 3 swapped, 0 without a usable model",
+  "87s interface: found 0 devices: ",
+  "87s storycam: plan: 14 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "88s storycam: set 150.6 x 80.6 x 30.6 m, exterior, floor 0.00; 0 doors, 1 entries, 2 lights, 0 lamps, 0 mirrors",
+  "921s storycam: placed 5 of 14 shots (28969 rays)",
+  "977s checks: 9 cameras looked through, 0 re-aimed, 0 left out",
+  "977s checks: 0 images relinked, 0 missing, 10 objects given a fallback material, 0 black materials",
+  "977s ph_texture rock_ground: ao, arm, diff, disp, nor_gl, rough",
+  "977s patch 0 texture rock_ground, 5 m, on RF_harvester_ridge_Ground, RF_harvester_ridge_Ground_Apron",
+  "977s ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough",
+  "977s patch 1 texture aerial_grass_rock, 6 m, on RF_harvester_ridge_Solid_forest-bench",
+  "977s prop RF_Fix_ShelfFaceA_1: 1 objects from rock_face_01_1k.gltf",
+  "978s patch 2 add_model 11 copies of prop rock_face_01, 10.09 x 8.07 x 6.91 m: RF_Fix_ShelfFaceA_1, RF_Fix_ShelfFaceA_2, RF_Fix_ShelfFaceA_3, RF_Fix_ShelfFaceA_4 and 7 more",
+  "978s prop RF_Fix_ShelfFaceB_1: 1 objects from rock_face_02_1k.gltf",
+  "979s patch 3 add_model 8 copies of prop rock_face_02, 8.21 x 6.65 x 7.11 m: RF_Fix_ShelfFaceB_1, RF_Fix_ShelfFaceB_2, RF_Fix_ShelfFaceB_3, RF_Fix_ShelfFaceB_4 and 4 more",
+  "980s prop RF_Fix_OutcropBig_1: 1 objects from boulder_set.glb",
+  "980s patch 4 add_model 4 copies of prop boulder_set, 12.00 x 11.05 x 5.79 m: RF_Fix_OutcropBig_1, RF_Fix_OutcropBig_2, RF_Fix_OutcropBig_3, RF_Fix_OutcropBig_4",
+  "980s patch 5 add_model 3 copies of prop boulder_set, 6.74 x 6.79 x 2.41 m: RF_Fix_OutcropMid_1, RF_Fix_OutcropMid_2, RF_Fix_OutcropMid_3",
+  "981s patch 6 add_model 7 copies of prop boulder_set, 3.53 x 3.51 x 1.25 m: RF_Fix_OutcropSmall_1, RF_Fix_OutcropSmall_2, RF_Fix_OutcropSmall_3, RF_Fix_OutcropSmall_4 and 3 more",
+  "981s patch 7 add_model 4 copies of prop boulder_set, 65.01 x 62.56 x 25.00 m: RF_Fix_Crag_1, RF_Fix_Crag_2, RF_Fix_Crag_3, RF_Fix_Crag_4",
+  "981s ph_texture rock_face_03: ao, arm, diff, disp, nor_gl, rough",
+  "981s patch 8 texture rock_face_03, 7 m, on RF_harvester_ridge_Solid_cliff-back, RF_Fix_Crag_1_Mesh_0, RF_Fix_Crag_2_Mesh_0, RF_Fix_Crag_3_Mesh_0 and 15 more",
+  "981s patch 9 move RF_harvester_ridge_PropFit_gauge to [13.5, -0.405, 1.42]",
+  "981s patch 10 duplicate 15 copies of RF_harvester_ridge_Pine_conifer_1: RF_Fix_PineA_1, RF_Fix_PineA_2, RF_Fix_PineA_3, RF_Fix_PineA_4 and 11 more",
+  "981s patch 11 duplicate 13 copies of RF_harvester_ridge_Pine_conifer_2: RF_Fix_PineB_1, RF_Fix_PineB_2, RF_Fix_PineB_3, RF_Fix_PineB_4 and 9 more",
+  "981s patch 12 duplicate 11 copies of RF_harvester_ridge_Pine_conifer_3: RF_Fix_PineC_1, RF_Fix_PineC_2, RF_Fix_PineC_3, RF_Fix_PineC_4 and 7 more",
+  "981s ph_texture weathered_planks: ao, arm, diff, disp, nor_gl, rough",
+  "981s patch 13 texture weathered_planks, 1.8 m, on RF_harvester_ridge_Solid_rostrum",
+  "982s patch 14 duplicate 1 copies of RF_harvester_ridge_Timber_rostrum-rail: RF_Fix_RailTop_1",
+  "982s patch 15 scale RF_Fix_RailTop_1 by [1, 1, 0.12]",
+  "982s patch 16 duplicate 1 copies of RF_harvester_ridge_Timber_rostrum-rail: RF_Fix_RailMid_1",
+  "982s patch 17 scale RF_Fix_RailMid_1 by [1, 1, 0.12]",
+  "982s patch 18 duplicate 1 copies of RF_harvester_ridge_Timber_rostrum-rail: RF_Fix_Post_1",
+  "982s patch 19 scale RF_Fix_Post_1 by [0.02, 1.4, 1]",
+  "982s patch 20 duplicate 7 copies of RF_Fix_Post_1: RF_Fix_Posts_1, RF_Fix_Posts_2, RF_Fix_Posts_3, RF_Fix_Posts_4 and 3 more",
+  "982s patch 21 duplicate 1 copies of RF_harvester_ridge_Timber_rostrum-rail: RF_Fix_Fascia_1",
+  "982s patch 22 scale RF_Fix_Fascia_1 by [1, 1, 0.28]",
+  "982s patch 23 duplicate 1 copies of RF_Fix_Fascia_1: RF_Fix_Sill_1",
+  "982s patch 24 duplicate 1 copies of RF_harvester_ridge_Timber_rostrum-rail: RF_Fix_FasciaSide_1",
+  "982s patch 25 scale RF_Fix_FasciaSide_1 by [0.68, 1, 0.28]",
+  "982s patch 26 duplicate 3 copies of RF_Fix_FasciaSide_1: RF_Fix_SideBeams_1, RF_Fix_SideBeams_2, RF_Fix_SideBeams_3",
+  "982s patch 27 hide 2 objects with what hangs on them (2): RF_harvester_ridge_Timber_rostrum-rail, RF_harvester_ridge_Solid_outcrop",
+  "982s patch 28 duplicate 1 copies of RF_harvester_ridge_Solid_rostrum: RF_Fix_Step1_1",
+  "982s patch 29 scale RF_Fix_Step1_1 by [0.0583, 0.35, 0.75]",
+  "982s patch 30 duplicate 1 copies of RF_harvester_ridge_Solid_rostrum: RF_Fix_Step2_1",
+  "982s patch 31 scale RF_Fix_Step2_1 by [0.0583, 0.35, 0.5]",
+  "982s patch 32 duplicate 1 copies of RF_harvester_ridge_Solid_rostrum: RF_Fix_Step3_1",
+  "982s patch 33 scale RF_Fix_Step3_1 by [0.0583, 0.35, 0.25]",
+  "983s prop RF_Fix_Lectern_1: 1 objects from ceremony-lectern.glb",
+  "984s patch 34 add_model 1 copies of prop dr-tox-rise/ceremony-lectern, 0.68 x 0.62 x 1.20 m: RF_Fix_Lectern_1",
+  "985s prop RF_Fix_ReliefTable_1: 1 objects from board-table.glb",
+  "985s patch 35 add_model 1 copies of prop lira-calyx/board-table, 1.80 x 1.79 x 1.24 m: RF_Fix_ReliefTable_1",
+  "987s prop RF_Fix_ClerkDesk_1: 1 objects from writing-desk-chair.glb",
+  "987s patch 36 add_model 1 copies of prop lira-calyx/writing-desk-chair, 1.20 x 0.95 x 0.76 m: RF_Fix_ClerkDesk_1",
+  "989s prop RF_Fix_Bench_1: 1 objects from long-wooden-bench.glb",
+  "990s patch 37 add_model 12 copies of prop dr-tox-finale/long-wooden-bench, 2.06 x 0.75 x 0.95 m: RF_Fix_Bench_1, RF_Fix_Bench_2, RF_Fix_Bench_3, RF_Fix_Bench_4 and 8 more",
+  "991s prop RF_Fix_Tent_1: 1 objects from tarp-tent.glb",
+  "991s patch 38 add_model 2 copies of prop dr-tox-finale/tarp-tent, 4.23 x 4.07 x 2.93 m: RF_Fix_Tent_1, RF_Fix_Tent_2",
+  "992s prop RF_Fix_FieldTable_1: 1 objects from folding-field-table.glb",
+  "992s patch 39 add_model 1 copies of prop lira-calyx/folding-field-table, 0.98 x 0.75 x 0.80 m: RF_Fix_FieldTable_1",
+  "993s prop RF_Fix_Chair_1: 1 objects from wooden-chair.glb",
+  "993s patch 40 add_model 1 copies of prop man-eater/wooden-chair, 0.77 x 0.73 x 0.85 m: RF_Fix_Chair_1",
+  "994s prop RF_Fix_Relay_1: 1 objects from relay-beacon.glb",
+  "994s patch 41 add_model 2 copies of prop lira-calyx/relay-beacon, 0.96 x 0.92 x 1.60 m: RF_Fix_Relay_1, RF_Fix_Relay_2",
+  "995s prop RF_Fix_Gravimeter_1: 1 objects from gravimeter.glb",
+  "995s patch 42 add_model 1 copies of prop lira-calyx/gravimeter, 1.13 x 1.13 x 1.40 m: RF_Fix_Gravimeter_1",
+  "996s prop RF_Fix_Generator_1: 1 objects from generator-cart.glb",
+  "996s patch 43 add_model 2 copies of prop dr-tox-fall/generator-cart, 1.31 x 1.30 x 1.25 m: RF_Fix_Generator_1, RF_Fix_Generator_2",
+  "998s prop RF_Fix_Crate_1: 1 objects from emitter-crate.glb",
+  "999s patch 44 add_model 5 copies of prop lira-calyx/emitter-crate, 1.08 x 0.85 x 0.41 m: RF_Fix_Crate_1, RF_Fix_Crate_2, RF_Fix_Crate_3, RF_Fix_Crate_4 and 1 more",
+  "1000s prop RF_Fix_Chest_1: 1 objects from supply-crate.glb",
+  "1001s patch 45 add_model 4 copies of prop man-eater/supply-crate, 0.78 x 1.10 x 0.43 m: RF_Fix_Chest_1, RF_Fix_Chest_2, RF_Fix_Chest_3, RF_Fix_Chest_4",
+  "1001s prop RF_Fix_Handcart_1: 1 objects from pilgrim-handcart.glb",
+  "1002s patch 46 add_model 2 copies of prop dr-tox-altrulan/pilgrim-handcart, 2.69 x 2.61 x 1.64 m: RF_Fix_Handcart_1, RF_Fix_Handcart_2",
+  "1002s prop RF_Fix_Cordon_1: 1 objects from split-rail-fence-section.glb",
+  "1003s patch 47 add_model 6 copies of prop man-eater/split-rail-fence-section, 3.03 x 1.10 x 1.54 m: RF_Fix_Cordon_1, RF_Fix_Cordon_2, RF_Fix_Cordon_3, RF_Fix_Cordon_4 and 2 more",
+  "1003s prop RF_Fix_Grass_1: 11 objects from grass_medium_02_1k.blend",
+  "1013s patch 48 add_model 30 copies of prop grass_medium_02, 4.73 x 1.06 x 1.12 m: RF_Fix_Grass_1, RF_Fix_Grass_2, RF_Fix_Grass_3, RF_Fix_Grass_4 and 26 more",
+  "1013s prop RF_Fix_Shrub_1: 12 objects from shrub_02_1k.blend",
+  "1015s patch 49 add_model 6 copies of prop shrub_02, 2.82 x 1.22 x 1.10 m: RF_Fix_Shrub_1, RF_Fix_Shrub_2, RF_Fix_Shrub_3, RF_Fix_Shrub_4 and 2 more",
+  "1015s patch 50 light_set lt-b2-hearing-overcast",
+  "1015s patch 51 exposure -1.10 -> -0.40",
+  "1018s patch 52 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "1022s patch 53 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "1025s patch 54 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted",
+  "1028s patch 55 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted",
+  "1031s patch 56 camera_pose b2-hearing: position 1 of 3 accepted",
+  "1034s patch 57 camera_pose RF_Cam_Story_05_low: position 1 of 3 accepted",
+  "1038s patch 58 camera_add RF_Cam_Fix_Camp: position 1 of 3 accepted",
+  "1047s patch 59 camera_add FAILED: no clear view: position 1: one object (RF_Fix_OutcropBig_1_Mesh_0) fills 92% of the frame; position 2: one object (RF_Fix_OutcropBig_1_Mesh_0) fills 93% of the frame; position 3: one object (RF_Fix_OutcropBig_1_Mesh_0) fills 94% of the frame",
+  "1047s patch harvester-ridge.json: 59 of 60 ops done, 1 failed",
+  "1047s WARNING patch: op 59 (camera_add): no clear view: position 1: one object (RF_Fix_OutcropBig_1_Mesh_0) fills 92% of the frame; position 2: one object (RF_Fix_OutcropBig_1_Mesh_0) fills 93% of the frame; position 3: one object (RF_Fix_OutcropBig_1_Mesh_0) fills 94% of the frame",
+  "1047s WARNING the file links 2 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/grass_medium_02/grass_medium_02_1k.blend; /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/shrub_02/shrub_02_1k.blend",
+  "1049s saved refined.blend: 1438 -> 1921438 triangles, 59 objects added"
+ ]
+}
