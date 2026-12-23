@@ -1,0 +1,318 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "itn",
+ "project_name": "The Intern",
+ "family": "pilots",
+ "scene": "S5C_DeskVoid",
+ "tag": "S5C_DeskVoid",
+ "tier": 2,
+ "built": "/workspace/job/out/itn/S5C_DeskVoid/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 02:03:31",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 3.5,
+  "measure_after": 0.0,
+  "checks": 0.3,
+  "pack": 0.0,
+  "save": 0.1,
+  "total": 4.4
+ },
+ "tris_before": {
+  "objects": 5,
+  "tris": 180,
+  "tris_with_instances": 318
+ },
+ "script": "/workspace/job/refine/itn/pilots/refine_pilots.py",
+ "refine": {
+  "changed": [
+   "added screen RF_S5C_DeskVoid_UI_Screen_01 (screen_harlowe.png)",
+   "the void: one hung fitting and the desk spot make a pool; black beyond, three lamps on far desks, a cold rim",
+   "film look: AgX, Medium High Contrast, exposure +0.3",
+   "contact test of every prop against the static geometry (9 assemblies, 5 mm): 1 dropped onto what is under them, 2 still floating (hung or noted)",
+   "glass lets light through (no caustics): 1 glass parts split off, 0 glass objects cast no shadow",
+   "story cameras: 8 (RF_Cam_Story_01_establishing, RF_Cam_Story_02_high, RF_Cam_Story_03_insert, RF_Cam_Story_04_low, RF_Cam_Story_05_dutch, RF_Cam_Story_06_silhouette, RF_Cam_Story_07_high, RF_Cam_Story_08_low)",
+   "hand-placed story cameras: RF_Cam_Story_70_desk, RF_Cam_Story_71_screen, RF_Cam_Story_72_stapler",
+   "cameras added where storycam found no place: RF_Cam_Story_90_desk, RF_Cam_Story_91_harlowe, RF_Cam_Story_92_stapler"
+  ],
+  "notes": [
+   "storycam: shot 1 (entrance, arrival) not placed: no candidates",
+   "storycam: shot 5 (ots, harlowe) not placed: no near shape at the frame's side x8, subject blocked x2",
+   "storycam: shot 7 (reveal, clock) not placed: mostly sky x21, subject share 0.01 off x21, no near shape at the frame's side x8",
+   "storycam: shot 8 (silhouette, lamps) not placed: outside the set x70, mostly sky x4, foreground covers 22% of the frame x2",
+   "story cameras dropped: RF_Cam_Story_08_low (close 5%, void 85%)",
+   "story cameras dropped, one subject too often: RF_Cam_Story_03_insert (RF_S5C_DeskVoid_UI_Screen_01_Glass again); RF_Cam_Story_04_low (RF_S5C_DeskVoid_Desk again); RF_Cam_Story_06_silhouette (RF_S5C_DeskVoid_UI_Screen_01_Glass again)"
+  ],
+  "contacts": {
+   "assemblies": 9,
+   "dropped": [
+    "RF_S5C_DeskVoid_FarDesk_1 @(4.20,7.80,0.00) by 50 mm"
+   ],
+   "floating": [
+    "RF_S5C_DeskVoid_Clock @(1.49,2.38,0.83) gap none under it",
+    "RF_S5C_DeskVoid_Fitting @(0.00,0.10,2.39) gap none under it"
+   ],
+   "threshold_mm": 5.0
+  },
+  "cameras": [
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_high",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_dutch",
+   "RF_Cam_Story_06_silhouette",
+   "RF_Cam_Story_07_high",
+   "RF_Cam_Story_08_low"
+  ],
+  "rf_objects_made": 11,
+  "kept": [],
+  "lights": []
+ },
+ "added_objects": 34,
+ "cameras": {
+  "kept": [
+   "DV_Cam"
+  ],
+  "added": [
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_high",
+   "RF_Cam_Story_05_dutch",
+   "RF_Cam_Story_07_high",
+   "RF_Cam_Story_70_desk",
+   "RF_Cam_Story_71_screen",
+   "RF_Cam_Story_72_stapler",
+   "RF_Cam_Story_90_desk",
+   "RF_Cam_Story_91_harlowe",
+   "RF_Cam_Story_92_stapler"
+  ]
+ },
+ "tris_after": {
+  "objects": 18,
+  "tris": 10220,
+  "tris_with_instances": 10220
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 11,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "DV_Cam": {
+     "miss": 0.271,
+     "objects": 10,
+     "top_object": "DV_Floor",
+     "top_share": 0.438,
+     "plane_share": 0.438,
+     "thing_share": 0.181,
+     "one_plane": false,
+     "median_m": 3.31
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.382,
+     "objects": 6,
+     "top_object": "DV_Floor",
+     "top_share": 0.451,
+     "plane_share": 0.479,
+     "thing_share": 0.007,
+     "one_plane": false,
+     "median_m": 9.43
+    },
+    "RF_Cam_Story_02_high": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "DV_Floor",
+     "top_share": 0.896,
+     "plane_share": 0.903,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 6.2,
+     "nearly_blank": "one object (DV_Floor) fills 90% of the frame"
+    },
+    "RF_Cam_Story_05_dutch": {
+     "miss": 0.333,
+     "objects": 6,
+     "top_object": "DV_Floor",
+     "top_share": 0.479,
+     "plane_share": 0.507,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 4.47
+    },
+    "RF_Cam_Story_07_high": {
+     "miss": 0.444,
+     "objects": 4,
+     "top_object": "DV_Floor",
+     "top_share": 0.444,
+     "plane_share": 0.451,
+     "thing_share": 0.007,
+     "one_plane": false,
+     "median_m": 11.13
+    },
+    "RF_Cam_Story_70_desk": {
+     "miss": 0.292,
+     "objects": 7,
+     "top_object": "DV_Floor",
+     "top_share": 0.535,
+     "plane_share": 0.542,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 4.12
+    },
+    "RF_Cam_Story_71_screen": {
+     "miss": 0.222,
+     "objects": 9,
+     "top_object": "DV_Floor",
+     "top_share": 0.271,
+     "plane_share": 0.271,
+     "thing_share": 0.181,
+     "one_plane": false,
+     "median_m": 1.29
+    },
+    "RF_Cam_Story_72_stapler": {
+     "miss": 0.181,
+     "objects": 7,
+     "top_object": "RF_S5C_DeskVoid_Desk",
+     "top_share": 0.611,
+     "plane_share": 0.444,
+     "thing_share": 0.611,
+     "one_plane": false,
+     "median_m": 0.62
+    },
+    "RF_Cam_Story_90_desk": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "DV_Floor",
+     "top_share": 0.611,
+     "plane_share": 0.632,
+     "thing_share": 0.236,
+     "one_plane": false,
+     "median_m": 3.18
+    },
+    "RF_Cam_Story_91_harlowe": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "DV_Floor",
+     "top_share": 0.438,
+     "plane_share": 0.438,
+     "thing_share": 0.236,
+     "one_plane": false,
+     "median_m": 1.67
+    },
+    "RF_Cam_Story_92_stapler": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "DV_Floor",
+     "top_share": 0.611,
+     "plane_share": 0.618,
+     "thing_share": 0.188,
+     "one_plane": false,
+     "median_m": 4.25
+    }
+   }
+  },
+  "materials": {
+   "objects": 18,
+   "materials": 40,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [
+   "1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_02_high"
+  ],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.3
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 24188591,
+ "polyhaven": [
+  {
+   "id": "concrete_floor_02",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/concrete_floor_02",
+   "in_catalogue": true,
+   "files": [
+    "concrete_floor_02_ao_2k.jpg",
+    "concrete_floor_02_arm_2k.jpg",
+    "concrete_floor_02_diff_2k.jpg",
+    "concrete_floor_02_disp_2k.jpg",
+    "concrete_floor_02_nor_gl_2k.jpg",
+    "concrete_floor_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "dirty_carpet",
+   "type": "texture",
+   "title": "Dirty Carpet",
+   "authors": "Rohit Seervi",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/dirty_carpet",
+   "in_catalogue": true,
+   "files": [
+    "dirty_carpet_ao_2k.jpg",
+    "dirty_carpet_arm_2k.jpg",
+    "dirty_carpet_diff_2k.jpg",
+    "dirty_carpet_disp_2k.jpg",
+    "dirty_carpet_nor_gl_2k.jpg",
+    "dirty_carpet_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [],
+ "warnings": [
+  "checks: 1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_02_high"
+ ],
+ "log": [
+  "0s built scene: 11 objects, 180 triangles, 1 cameras",
+  "1s ph_texture dirty_carpet: ao, arm, diff, disp, nor_gl, rough",
+  "1s ph_texture concrete_floor_02: ao, arm, diff, disp, nor_gl, rough",
+  "2s storycam: plan: 15 shots (0 cameras kept: none)",
+  "2s storycam: set 16.1 x 16.2 x 6.1 m, exterior, floor 0.00; 0 doors, 0 entries, 7 lights, 6 lamps, 0 mirrors",
+  "4s storycam: placed 8 of 15 shots (52173 rays)",
+  "4s checks: 11 cameras looked through, 0 re-aimed, 0 left out",
+  "4s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "4s WARNING checks: 1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_02_high",
+  "4s saved refined.blend: 180 -> 10220 triangles, 34 objects added"
+ ]
+}
