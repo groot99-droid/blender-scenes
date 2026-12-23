@@ -1,0 +1,935 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "dr-tox-finale",
+ "scene": "dr-tox-finale/final-arcology",
+ "tag": "final_arcology",
+ "tier": 2,
+ "built": "/workspace/job/out/esc/dr-tox-finale/final-arcology/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 08:33:06",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 6597.7,
+  "measure_after": 0.3,
+  "checks": 180.2,
+  "patch": 193.6,
+  "pack": 0.0,
+  "save": 1.4,
+  "total": 6973.2
+ },
+ "tris_before": {
+  "objects": 13,
+  "tris": 156,
+  "tris_with_instances": 156
+ },
+ "script": "/workspace/job/refine/esc/dr_tox_finale/refine_dr_tox_finale.py",
+ "refine": {
+  "fits": {
+   "cistern": {
+    "model_dims_m": [
+     3.0,
+     3.2,
+     2.106
+    ],
+    "box_m": [
+     3.0,
+     3.0,
+     1.6
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.8931,
+    "worst_side_ratio": 1.18
+   },
+   "shanty-1": {
+    "model_dims_m": [
+     3.0,
+     2.731,
+     2.48
+    ],
+    "box_m": [
+     3.0,
+     2.5,
+     2.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9676,
+    "worst_side_ratio": 1.06
+   },
+   "shanty-2": {
+    "model_dims_m": [
+     3.0,
+     2.731,
+     2.48
+    ],
+    "box_m": [
+     3.0,
+     2.5,
+     2.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9676,
+    "worst_side_ratio": 1.06
+   },
+   "shanty-3": {
+    "model_dims_m": [
+     3.0,
+     2.731,
+     2.48
+    ],
+    "box_m": [
+     3.0,
+     2.5,
+     2.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9676,
+    "worst_side_ratio": 1.06
+   },
+   "emitter-1": {
+    "model_dims_m": [
+     0.434,
+     0.415,
+     1.8
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     1.8
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.44
+   },
+   "emitter-2": {
+    "model_dims_m": [
+     0.434,
+     0.415,
+     1.8
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     1.8
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.44
+   },
+   "vent": {
+    "model_dims_m": [
+     3.992,
+     1.737,
+     4.505
+    ],
+    "box_m": [
+     4.0,
+     1.2,
+     4.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.888,
+    "worst_side_ratio": 1.29
+   }
+  },
+  "changed": [
+   "plinth-face -> bevelled solid, stone",
+   "glass-wall -> bevelled solid, glass",
+   "atrium-back -> bevelled solid, stone",
+   "plinth-ground -> rock mass (indoor terrain), soil",
+   "atrium-floor -> poured slabs with saw cuts",
+   "atrium-roof -> ceiling body, glass",
+   "vent-bank -> bevelled solid, stone",
+   "atrium-light -> family construction",
+   "prop cistern -> model cistern-tank",
+   "prop shanty-1 -> model shanty-shelter",
+   "prop shanty-2 -> model shanty-shelter",
+   "prop shanty-3 -> model shanty-shelter",
+   "prop panel -> bevelled stand-in",
+   "prop emitter-1 -> model hardlight-emitter",
+   "prop emitter-2 -> model hardlight-emitter",
+   "prop vent -> model exhaust-vent",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "dressing: 7 catalogue models stood along the walls",
+   "dressing: 13 catalogue models set down in the cameras' views",
+   "film-set clutter: 149 pieces lying on the floors",
+   "added panel RF_final_arcology_UI_Panel_01 (intercom)",
+   "story: 3 lore props laid with contact (worst 4.1 mm into anything), 0 screens, 1 panels, 9 story cameras"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     38.9,
+     -28.9,
+     1.5
+    ],
+    "look_at": [
+     -6.625,
+     3.444,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "s3_atrium_inside",
+    "why": "the whole room from its far corner",
+    "openness": 8.04
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -13.294,
+     -9.17,
+     2.38
+    ],
+    "look_at": [
+     -12.0,
+     -14.0,
+     0.88
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_atrium_inside",
+    "why": "close on 'cistern' (1 interactions)",
+    "openness": 6.57
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     1.5,
+     7.0,
+     1.6
+    ],
+    "look_at": [
+     -13.25,
+     -8.113,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_atrium_inside",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 1.67
+   },
+   "RF_Cam_Story_01_entrance",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_silhouette",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_establishing",
+   "RF_Cam_Story_07_low",
+   "RF_Cam_Story_08_insert",
+   "RF_Cam_Story_09_dutch"
+  ],
+  "lights": [
+   {
+    "scene": "s3_atrium_inside",
+    "key": "atrium",
+    "type": "AREA",
+    "energy": 6000,
+    "world_strength": 0.8,
+    "lights": 3,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s3_atrium_after",
+    "key": "atrium",
+    "type": "AREA",
+    "energy": 5000,
+    "world_strength": 0.7,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s3_arcology_plinth",
+    "key": "exhaust-haze",
+    "type": "AREA",
+    "energy": 2500,
+    "world_strength": 0.5,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "no model: panel (atrium-glass-panel): model rejected by the fit: proportions: a side is off by x3.5 after the best fit",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "story: lore prop dust_in left out: the surface under it is too steep",
+   "storycam: shot 5 (ots, emitters) not placed: subject share 0.00 off x57, subject share 1.00 off x49, against or inside geometry x13"
+  ]
+ },
+ "added_objects": 172,
+ "cameras": {
+  "kept": [
+   "s3_arcology_plinth",
+   "s3_atrium_after",
+   "s3_atrium_inside"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_entrance",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_silhouette",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_establishing",
+   "RF_Cam_Story_07_low",
+   "RF_Cam_Story_08_insert",
+   "RF_Cam_Story_09_dutch",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 56,
+  "tris": 1971337,
+  "tris_with_instances": 5061177
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 10,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.035,
+     "objects": 2,
+     "top_object": "RF_final_arcology_Prop_cistern_cistern-tank",
+     "top_share": 0.736,
+     "plane_share": 0.562,
+     "thing_share": 0.736,
+     "one_plane": false,
+     "median_m": 4.3
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.257,
+     "objects": 12,
+     "top_object": "RF_final_arcology_PropSolid_panel",
+     "top_share": 0.299,
+     "plane_share": 0.347,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 6.62
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.278,
+     "objects": 7,
+     "top_object": "RF_final_arcology_Solid_plinth-ground",
+     "top_share": 0.438,
+     "plane_share": 0.5,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 11.76
+    },
+    "RF_Cam_Story_01_entrance": {
+     "miss": 0.264,
+     "objects": 11,
+     "top_object": "RF_final_arcology_FloorSlabs_atrium-floor",
+     "top_share": 0.243,
+     "plane_share": 0.312,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 9.32
+    },
+    "RF_Cam_Story_02_low": {
+     "miss": 0.549,
+     "objects": 5,
+     "top_object": "RF_final_arcology_PropSolid_panel",
+     "top_share": 0.201,
+     "plane_share": 0.25,
+     "thing_share": 0.118,
+     "one_plane": false,
+     "median_m": 10.71
+    },
+    "RF_Cam_Story_03_silhouette": {
+     "miss": 0.5,
+     "objects": 7,
+     "top_object": "RF_final_arcology_PropSolid_panel",
+     "top_share": 0.194,
+     "plane_share": 0.236,
+     "thing_share": 0.139,
+     "one_plane": false,
+     "median_m": 19.41
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_final_arcology_FloorSlabs_atrium-floor",
+     "top_share": 0.993,
+     "plane_share": 1.0,
+     "thing_share": 0.0,
+     "one_plane": true,
+     "median_m": 2.73,
+     "blank": "one object (RF_final_arcology_FloorSlabs_atrium-floor) fills 99% of the frame"
+    },
+    "RF_Cam_Story_09_dutch": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_final_arcology_FloorSlabs_atrium-floor",
+     "top_share": 0.708,
+     "plane_share": 0.75,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 2.94
+    },
+    "s3_atrium_inside": {
+     "miss": 0.299,
+     "objects": 7,
+     "top_object": "RF_final_arcology_PropSolid_panel",
+     "top_share": 0.5,
+     "plane_share": 0.514,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 9.39
+    },
+    "RF_Cam_Story_05_insert": {
+     "miss": 0.104,
+     "objects": 8,
+     "top_object": "RF_final_arcology_Prop_emitter-1_hardlight-emitter.001",
+     "top_share": 0.479,
+     "plane_share": 0.549,
+     "thing_share": 0.479,
+     "one_plane": false,
+     "median_m": 0.29
+    }
+   }
+  },
+  "materials": {
+   "objects": 64,
+   "materials": 40,
+   "fallback_given": {
+    "count": 4,
+    "list": [
+     {
+      "object": "RF_final_arcology_Dust_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_final_arcology_Dust_0_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_final_arcology_Grit_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_final_arcology_Grit_0_1",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [
+   "camera check stopped at its time limit: 10 of 15 cameras checked, the rest left as they are",
+   "1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_04_insert"
+  ],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 180.1
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/dr-tox-finale/final-arcology.json",
+  "ops": 60,
+  "done": 60,
+  "failed": [],
+  "notes": [
+   "op 11: 2 objects that were not named share these meshes and change too: RF_Fix_Parapet_1, RF_Fix_Parapet_2",
+   "op 13: 2 objects that were not named share these meshes and change too: RF_Fix_EndWall_1, RF_Fix_EndWall_2",
+   "op 58: RF_Cam_Fix_Lobby films story frame 1, like RF_Cam_Entrance, the nearest camera",
+   "op 59: RF_Cam_Fix_Camp films story frame 3, like RF_Cam_Story_08_insert, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_Camp",
+   "RF_Cam_Fix_Lobby",
+   "RF_Cam_Story_01_entrance",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_silhouette",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_establishing",
+   "RF_Cam_Story_07_low",
+   "RF_Cam_Story_08_insert",
+   "RF_Cam_Wide",
+   "s3_arcology_plinth",
+   "s3_atrium_after",
+   "s3_atrium_inside"
+  ],
+  "seconds": 193.6
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 212972448,
+ "polyhaven": [
+  {
+   "id": "brushed_concrete",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/brushed_concrete",
+   "in_catalogue": false,
+   "files": [
+    "brushed_concrete_ao_2k.jpg",
+    "brushed_concrete_arm_2k.jpg",
+    "brushed_concrete_diff_2k.jpg",
+    "brushed_concrete_disp_2k.jpg",
+    "brushed_concrete_nor_gl_2k.jpg",
+    "brushed_concrete_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "concrete_floor_damaged_01",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/concrete_floor_damaged_01",
+   "in_catalogue": false,
+   "files": [
+    "concrete_floor_damaged_01_ao_2k.jpg",
+    "concrete_floor_damaged_01_arm_2k.jpg",
+    "concrete_floor_damaged_01_diff_2k.jpg",
+    "concrete_floor_damaged_01_disp_2k.jpg",
+    "concrete_floor_damaged_01_nor_gl_2k.jpg",
+    "concrete_floor_damaged_01_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "concrete_layers_02",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/concrete_layers_02",
+   "in_catalogue": false,
+   "files": [
+    "concrete_layers_02_ao_2k.jpg",
+    "concrete_layers_02_arm_2k.jpg",
+    "concrete_layers_02_diff_2k.jpg",
+    "concrete_layers_02_disp_2k.jpg",
+    "concrete_layers_02_nor_gl_2k.jpg",
+    "concrete_layers_02_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "behind-the-peephole/reception-desk",
+   "section": "esc_comfy",
+   "file": "reception-desk.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "crates_barrels",
+   "section": "wdi_meshy",
+   "file": "crates_barrels.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-fall/clean-air-column",
+   "section": "esc_comfy",
+   "file": "clean-air-column.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 6
+  },
+  {
+   "id": "dr-tox-fall/dented-bucket",
+   "section": "esc_comfy",
+   "file": "dented-bucket.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "dr-tox-fall/floodlight-truck",
+   "section": "esc_comfy",
+   "file": "floodlight-truck.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-fall/generator-cart",
+   "section": "esc_comfy",
+   "file": "generator-cart.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-fall/laundry-line",
+   "section": "esc_comfy",
+   "file": "laundry-line.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-fall/market-stall",
+   "section": "esc_comfy",
+   "file": "market-stall.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-fall/sandbag-pile",
+   "section": "esc_comfy",
+   "file": "sandbag-pile.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "dr-tox-fall/settlement-shelter",
+   "section": "esc_comfy",
+   "file": "settlement-shelter.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "dr-tox-fall/vent-stack",
+   "section": "esc_comfy",
+   "file": "vent-stack.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-finale/atrium-glass-panel",
+   "section": "esc_comfy",
+   "file": "atrium-glass-panel.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-finale/cistern-tank",
+   "section": "esc_comfy",
+   "file": "cistern-tank.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-finale/exhaust-vent",
+   "section": "esc_comfy",
+   "file": "exhaust-vent.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-finale/floodlight-mast",
+   "section": "esc_comfy",
+   "file": "floodlight-mast.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "dr-tox-finale/folding-cot",
+   "section": "esc_comfy",
+   "file": "folding-cot.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "dr-tox-finale/hardlight-emitter",
+   "section": "esc_comfy",
+   "file": "hardlight-emitter.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-finale/hub-door",
+   "section": "esc_comfy",
+   "file": "hub-door.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-finale/long-wooden-bench",
+   "section": "esc_comfy",
+   "file": "long-wooden-bench.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 6
+  },
+  {
+   "id": "dr-tox-finale/march-handcart",
+   "section": "esc_comfy",
+   "file": "march-handcart.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-finale/shanty-shelter",
+   "section": "esc_comfy",
+   "file": "shanty-shelter.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 5
+  },
+  {
+   "id": "dr-tox-finale/shield-barricade",
+   "section": "esc_comfy",
+   "file": "shield-barricade.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 6
+  },
+  {
+   "id": "dr-tox-finale/tarp-tent",
+   "section": "esc_comfy",
+   "file": "tarp-tent.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-finale/water-kiosk",
+   "section": "esc_comfy",
+   "file": "water-kiosk.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/collapsed-scaffold",
+   "section": "esc_comfy",
+   "file": "collapsed-scaffold.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/road-flare",
+   "section": "esc_comfy",
+   "file": "road-flare.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-rise/supply-crate",
+   "section": "esc_comfy",
+   "file": "supply-crate.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 10
+  },
+  {
+   "id": "dr-tox-rise/water-drum",
+   "section": "esc_comfy",
+   "file": "water-drum.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 10
+  },
+  {
+   "id": "endless-temple/campfire-ring",
+   "section": "esc_comfy",
+   "file": "campfire-ring.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "ph/potted_plant_02",
+   "section": "library",
+   "file": "potted_plant_02.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 6
+  }
+ ],
+ "warnings": [
+  "checks: camera check stopped at its time limit: 10 of 15 cameras checked, the rest left as they are",
+  "checks: 1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_04_insert"
+ ],
+ "log": [
+  "0s built scene: 33 objects, 156 triangles, 3 cameras",
+  "0s esc dr-tox-finale/final-arcology: interior, 8 pieces, 8 props, 3 scenes, tier 2",
+  "1s prop RF_final_arcology_Prop_cistern: 1 objects from cistern-tank.glb",
+  "2s prop RF_final_arcology_Prop_shanty-1: 1 objects from shanty-shelter.glb",
+  "4s prop RF_final_arcology_Prop_panel: 1 objects from atrium-glass-panel.glb",
+  "6s prop RF_final_arcology_Prop_emitter-1: 1 objects from hardlight-emitter.glb",
+  "7s prop RF_final_arcology_Prop_vent: 1 objects from exhaust-vent.glb",
+  "7s props: 7 swapped, 1 without a usable model",
+  "8s prop RF_final_arcology_Dressing_supply-crate_0: 1 objects from supply-crate.glb",
+  "10s prop RF_final_arcology_Dressing_water-drum_1: 1 objects from water-drum.glb",
+  "13s prop RF_final_arcology_Dressing_sandbag-pile_1: 1 objects from sandbag-pile.glb",
+  "16s prop RF_final_arcology_Floor_dented-bucket_0: 1 objects from dented-bucket.glb",
+  "17s prop RF_final_arcology_Floor_road-flare_0: 1 objects from road-flare.glb",
+  "6580s story: PROBLEM lore prop dust_in left out: the surface under it is too steep",
+  "6591s interface: found 0 devices: ",
+  "6591s storycam: plan: 17 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "6591s storycam: set 80.6 x 60.6 x 30.6 m, interior, floor -0.08; 0 doors, 3 entries, 41 lights, 1 lamps, 0 mirrors",
+  "6598s storycam: placed 9 of 17 shots (3259 rays)",
+  "6778s checks: 10 cameras looked through, 0 re-aimed, 0 left out",
+  "6778s checks: 0 images relinked, 0 missing, 4 objects given a fallback material, 0 black materials",
+  "6778s WARNING checks: camera check stopped at its time limit: 10 of 15 cameras checked, the rest left as they are",
+  "6778s WARNING checks: 1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_04_insert",
+  "6778s patch 0 hide 1 objects with what hangs on them (1): RF_final_arcology_PropSolid_panel",
+  "6778s patch 1 move RF_final_arcology_FloorFit_supply-crate_0 to [-0.6, 6.7, 0.0]",
+  "6781s prop RF_Fix_CrackBrace_1: 1 objects from shield-barricade.glb",
+  "6782s patch 2 add_model 1 copies of prop dr-tox-finale/shield-barricade, 3.00 x 1.12 x 2.01 m: RF_Fix_CrackBrace_1",
+  "6783s prop RF_Fix_Scaffold_1: 1 objects from collapsed-scaffold.glb",
+  "6784s patch 3 add_model 1 copies of prop dr-tox-rise/collapsed-scaffold, 3.64 x 3.97 x 4.20 m: RF_Fix_Scaffold_1",
+  "6784s patch 4 duplicate 2 copies of RF_final_arcology_WallCore_atrium-back: RF_Fix_EndWall_1, RF_Fix_EndWall_2",
+  "6784s patch 5 scale RF_Fix_EndWall_1 by [0.36, 1, 1]",
+  "6784s patch 6 scale RF_Fix_EndWall_2 by [0.36, 1, 1]",
+  "6784s patch 7 duplicate 2 copies of RF_final_arcology_Solid_vent-bank: RF_Fix_Parapet_1, RF_Fix_Parapet_2",
+  "6784s patch 8 scale RF_Fix_Parapet_1 by [2, 0.2, 0.1375]",
+  "6784s patch 9 scale RF_Fix_Parapet_2 by [0.73, 0.2, 0.1375]",
+  "6784s ph_texture concrete_floor_damaged_01: ao, arm, diff, disp, nor_gl, rough",
+  "6784s patch 10 texture concrete_floor_damaged_01, 4 m, on RF_final_arcology_Solid_plinth-ground",
+  "6784s ph_texture concrete_layers_02: ao, arm, diff, disp, nor_gl, rough",
+  "6784s patch 11 texture concrete_layers_02, 5 m, on RF_final_arcology_Solid_vent-bank",
+  "6784s patch 12 duplicate 4 copies of RF_final_arcology_PropFit_vent: RF_Fix_Vent_1, RF_Fix_Vent_2, RF_Fix_Vent_3, RF_Fix_Vent_4",
+  "6784s ph_texture brushed_concrete: ao, arm, diff, disp, nor_gl, rough",
+  "6784s patch 13 facade RF_Fix_Facade_RF_final_arcology_WallCore_atrium-back, wall brushed_concrete",
+  "6784s patch 14 facade RF_Fix_Facade_RF_Fix_EndWall_1",
+  "6784s patch 15 facade RF_Fix_Facade_RF_Fix_EndWall_2",
+  "6785s patch 16 facade RF_Fix_Facade_RF_final_arcology_WallCore_plinth-face, wall concrete_layers_02",
+  "6786s prop RF_Fix_AirColumn_1: 1 objects from clean-air-column.glb",
+  "6790s patch 17 add_model 6 copies of prop dr-tox-fall/clean-air-column, 2.91 x 2.81 x 6.00 m: RF_Fix_AirColumn_1, RF_Fix_AirColumn_2, RF_Fix_AirColumn_3, RF_Fix_AirColumn_4 and 2 more",
+  "6791s patch 18 add_model 5 copies of prop dr-tox-finale/shield-barricade, 3.07 x 1.33 x 2.01 m: RF_Fix_Shields_1, RF_Fix_Shields_2, RF_Fix_Shields_3, RF_Fix_Shields_4 and 1 more",
+  "6792s prop RF_Fix_InMast_1: 1 objects from floodlight-mast.glb",
+  "6792s patch 19 add_model 2 copies of prop dr-tox-finale/floodlight-mast, 2.40 x 2.54 x 5.00 m: RF_Fix_InMast_1, RF_Fix_InMast_2",
+  "6793s prop RF_Fix_Generator_1: 1 objects from generator-cart.glb",
+  "6794s patch 20 add_model 2 copies of prop dr-tox-fall/generator-cart, 1.48 x 1.48 x 1.40 m: RF_Fix_Generator_1, RF_Fix_Generator_2",
+  "6796s patch 21 add_model 5 copies of prop dr-tox-rise/supply-crate, 1.32 x 0.97 x 0.77 m: RF_Fix_Stores_1, RF_Fix_Stores_2, RF_Fix_Stores_3, RF_Fix_Stores_4 and 1 more",
+  "6796s prop RF_Fix_Cots_1: 1 objects from folding-cot.glb",
+  "6797s patch 22 add_model 3 copies of prop dr-tox-finale/folding-cot, 0.81 x 1.90 x 0.70 m: RF_Fix_Cots_1, RF_Fix_Cots_2, RF_Fix_Cots_3",
+  "6798s prop RF_Fix_Benches_1: 1 objects from long-wooden-bench.glb",
+  "6799s patch 23 add_model 6 copies of prop dr-tox-finale/long-wooden-bench, 2.40 x 0.83 x 1.12 m: RF_Fix_Benches_1, RF_Fix_Benches_2, RF_Fix_Benches_3, RF_Fix_Benches_4 and 2 more",
+  "6800s prop RF_Fix_Desk_1: 1 objects from reception-desk.glb",
+  "6801s patch 24 add_model 1 copies of prop behind-the-peephole/reception-desk, 5.00 x 1.76 x 1.98 m: RF_Fix_Desk_1",
+  "6802s prop RF_Fix_LobbyDoors_1: 1 objects from hub-door.glb",
+  "6803s patch 25 add_model 2 copies of prop dr-tox-finale/hub-door, 2.20 x 0.91 x 3.00 m: RF_Fix_LobbyDoors_1, RF_Fix_LobbyDoors_2",
+  "6803s prop RF_Fix_Plants_1: 3 objects from potted_plant_02.glb",
+  "6805s patch 26 add_model 6 copies of library ph/potted_plant_02, 1.42 x 1.33 x 1.70 m: RF_Fix_Plants_1, RF_Fix_Plants_2, RF_Fix_Plants_3, RF_Fix_Plants_4 and 2 more",
+  "6806s prop RF_Fix_Shelter_1: 1 objects from settlement-shelter.glb",
+  "6807s patch 27 add_model 4 copies of prop dr-tox-fall/settlement-shelter, 4.03 x 4.17 x 2.71 m: RF_Fix_Shelter_1, RF_Fix_Shelter_2, RF_Fix_Shelter_3, RF_Fix_Shelter_4",
+  "6808s patch 28 add_model 2 copies of prop dr-tox-finale/shanty-shelter, 3.48 x 3.63 x 2.40 m: RF_Fix_ShantyMore_1, RF_Fix_ShantyMore_2",
+  "6808s prop RF_Fix_Tents_1: 1 objects from tarp-tent.glb",
+  "6809s patch 29 add_model 2 copies of prop dr-tox-finale/tarp-tent, 3.95 x 4.01 x 2.45 m: RF_Fix_Tents_1, RF_Fix_Tents_2",
+  "6809s prop RF_Fix_Laundry_1: 1 objects from laundry-line.glb",
+  "6810s patch 30 add_model 2 copies of prop dr-tox-fall/laundry-line, 4.01 x 2.75 x 2.81 m: RF_Fix_Laundry_1, RF_Fix_Laundry_2",
+  "6811s prop RF_Fix_Kiosk_1: 1 objects from water-kiosk.glb",
+  "6812s patch 31 add_model 1 copies of prop dr-tox-finale/water-kiosk, 2.35 x 2.36 x 2.50 m: RF_Fix_Kiosk_1",
+  "6813s prop RF_Fix_Stall_1: 1 objects from market-stall.glb",
+  "6814s patch 32 add_model 1 copies of prop dr-tox-fall/market-stall, 2.10 x 2.89 x 2.48 m: RF_Fix_Stall_1",
+  "6815s prop RF_Fix_Carts_1: 1 objects from march-handcart.glb",
+  "6816s patch 33 add_model 2 copies of prop dr-tox-finale/march-handcart, 2.33 x 2.03 x 1.49 m: RF_Fix_Carts_1, RF_Fix_Carts_2",
+  "6818s prop RF_Fix_Truck_1: 1 objects from floodlight-truck.glb",
+  "6818s patch 34 add_model 1 copies of prop dr-tox-fall/floodlight-truck, 5.40 x 6.70 x 4.62 m: RF_Fix_Truck_1",
+  "6819s patch 35 add_model 2 copies of prop dr-tox-finale/floodlight-mast, 3.70 x 4.04 x 8.00 m: RF_Fix_OutMast_1, RF_Fix_OutMast_2",
+  "6820s prop RF_Fix_Stack_1: 1 objects from vent-stack.glb",
+  "6820s patch 36 add_model 1 copies of prop dr-tox-fall/vent-stack, 2.92 x 4.27 x 7.40 m: RF_Fix_Stack_1",
+  "6821s prop RF_Fix_Fire_1: 1 objects from campfire-ring.glb",
+  "6821s patch 37 add_model 1 copies of prop endless-temple/campfire-ring, 1.39 x 1.40 x 0.38 m: RF_Fix_Fire_1",
+  "6823s patch 38 add_model 4 copies of prop dr-tox-rise/water-drum, 0.63 x 0.63 x 0.90 m: RF_Fix_Drums_1, RF_Fix_Drums_2, RF_Fix_Drums_3, RF_Fix_Drums_4",
+  "6823s prop RF_Fix_Barrels_1: 1 objects from crates_barrels.glb",
+  "6825s patch 39 add_model 2 copies of prop crates_barrels, 2.06 x 2.23 x 1.23 m: RF_Fix_Barrels_1, RF_Fix_Barrels_2",
+  "6825s patch 40 light_set lt-s3_atrium_inside-floods-through",
+  "6825s patch 41 light_add RF_Fix_Light_AtriumFill AREA 1500",
+  "6825s patch 42 light_add RF_Fix_Light_Lobby AREA 1300",
+  "6825s patch 43 light_add RF_Fix_Light_MastW SPOT 1800",
+  "6825s patch 44 light_add RF_Fix_Light_MastE SPOT 1800",
+  "6825s patch 45 light_add RF_Fix_Light_OutMast SPOT 6000",
+  "6825s patch 46 light_add RF_Fix_Light_Fire POINT 140",
+  "6825s patch 47 light_add RF_Fix_Light_ShantyLamp POINT 90",
+  "6825s patch 48 exposure -2.00 -> -1.30",
+  "6825s patch 49 camera_skip RF_Cam_Story_04_insert, RF_Cam_Story_09_dutch: bare floor and nothing else",
+  "6832s patch 50 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "6844s patch 51 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "6861s patch 52 camera_pose RF_Cam_Story_01_entrance: position 1 of 3 accepted",
+  "6878s patch 53 camera_pose RF_Cam_Story_02_low: position 1 of 3 accepted",
+  "6908s patch 54 camera_pose RF_Cam_Story_03_silhouette: position 1 of 3 accepted",
+  "6932s patch 55 camera_pose s3_atrium_inside: position 1 of 3 accepted",
+  "6946s patch 56 camera_pose s3_atrium_after: position 1 of 3 accepted",
+  "6959s patch 57 camera_pose RF_Cam_Story_06_establishing: position 1 of 3 accepted",
+  "6965s patch 58 camera_add RF_Cam_Fix_Lobby: position 1 of 3 accepted",
+  "6972s patch 59 camera_add RF_Cam_Fix_Camp: position 1 of 3 accepted",
+  "6972s patch final-arcology.json: 60 of 60 ops done, 0 failed",
+  "6973s saved refined.blend: 156 -> 1971337 triangles, 172 objects added"
+ ]
+}
