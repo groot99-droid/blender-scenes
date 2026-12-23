@@ -1,0 +1,583 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "rooms",
+ "scene": "crumb_mixing",
+ "tag": "crumb_mixing",
+ "tier": 2,
+ "built": "/workspace/job/out/wdi/crumb_mixing/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 06:57:43",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 162.0,
+  "measure_after": 0.8,
+  "checks": 2.4,
+  "patch": 0.0,
+  "pack": 0.1,
+  "save": 2.0,
+  "total": 167.5
+ },
+ "tris_before": {
+  "objects": 24,
+  "tris": 213615,
+  "tris_with_instances": 213615
+ },
+ "script": "/workspace/job/refine/wdi/rooms/refine_rooms.py",
+ "refine": {
+  "changed": [
+   {
+    "replaced": [
+     "HM_Collision_room_crumb_mixing"
+    ],
+    "why": "the walk collision mesh (no material: it rendered as white boxes round every piece); kept, hidden"
+   },
+   {
+    "replaced": [
+     "crumb_mixing_Wall_S",
+     "crumb_mixing_Wall_E",
+     "crumb_mixing_Wall_N",
+     "crumb_mixing_Wall_W"
+    ],
+    "why": "plaster with lath or brick at the fallen patches (setkit vic.plaster_wall)"
+   },
+   {
+    "what": "walls: hand-laid plaster, damp, soot, fallen patches",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "crumb_mixing_Ceiling"
+    ],
+    "why": "sagging lath-and-plaster ceiling (setkit vic.ceiling)"
+   },
+   {
+    "what": "ceiling: lath and plaster, smoked over the flames",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "crumb_mixing_Floor"
+    ],
+    "why": "separate worn boards or flagstones (setkit)"
+   },
+   {
+    "what": "floor: flagstones with trodden paths",
+    "objects": 3
+   },
+   {
+    "replaced": [
+     "crumb_mixing_cm_chalkboard"
+    ],
+    "why": "cm.chalkboard: a framed slate, chalked (slate_work.png: Segoe Script, Ink Free)"
+   },
+   {
+    "what": "lamp cm_lt_lamp: tallow candle on the candlestick",
+    "objects": 1
+   },
+   {
+    "what": "ware on the bar and the tables (setkit vic.ware)",
+    "objects": 1
+   },
+   {
+    "what": "grit and dust along the walls (setkit scatter.lumps)",
+    "objects": 4
+   },
+   {
+    "replaced": [
+     "crumb_mixing_cm_shelf"
+    ],
+    "why": "cm.shelf: the pale shelf unit -> dark oak back-bar shelving (setkit timber.shelving)"
+   },
+   {
+    "what": "47 bottles, jars, mugs, plates and bowls on the shelves and tables",
+    "objects": 2
+   },
+   {
+    "what": "a folded newspaper on a table",
+    "objects": 1
+   },
+   {
+    "what": "a framed print (print_memorial_card.png) on the S wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (photo_woman_bonnet.png) on the S wall",
+    "objects": 5
+   },
+   {
+    "what": "a drop-dial clock on the N wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (print_landscape_church.png) on the E wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (print_prize_fighter.png) on the W wall",
+    "objects": 5
+   },
+   {
+    "what": "a printed bill (bill_ales.png) on the E wall",
+    "objects": 1
+   },
+   {
+    "what": "a printed bill (bill_reward.png) on the E wall",
+    "objects": 1
+   },
+   {
+    "what": "crates_sacks (catalogue model) against the N wall",
+    "objects": 2
+   },
+   {
+    "what": "a beaded matchboard dado 1.05 m high on every free stretch of wall (setkit vic.matchboard)",
+    "objects": 5
+   },
+   {
+    "what": "spirit casks on a stillage against the W wall (wdi_spirit_casks)",
+    "objects": 2
+   },
+   {
+    "what": "pewter tankards on a hanging rack against the N wall (wdi_tankard_rack)",
+    "objects": 2
+   },
+   {
+    "what": "4 cobwebs in the ceiling corners, at the beam ends and in the inglenook (curves, in code)",
+    "objects": 4
+   },
+   {
+    "what": "a dealt hand of cards and coins laid on a table (wdi_cards_coins, turned flat)",
+    "objects": 2
+   },
+   {
+    "what": "two long clay pipes and a lathe-turned glazed tobacco jar on a table (in code)",
+    "objects": 5
+   },
+   {
+    "what": "crumbs and litter under the tables",
+    "objects": 4
+   },
+   {
+    "what": "story round: 0 lore props placed and contact-checked (<= 5 mm), 0 period devices, 6 story cameras",
+    "objects": 0
+   },
+   {
+    "what": "builder materials relit (unlit export tree -> Principled, same image and factor)",
+    "materials": 14
+   }
+  ],
+  "kept": [
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     0.5,
+     -3.0,
+     1.6
+    ],
+    "target": [
+     0.5,
+     3.5,
+     1.3
+    ],
+    "lens": 20.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     -4.3,
+     -2.8,
+     1.8
+    ],
+    "target": [
+     4.3,
+     2.8,
+     1.0
+    ],
+    "lens": 16.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     1.6,
+     0.0,
+     1.3
+    ],
+    "target": [
+     -1.0,
+     0.0,
+     1.56
+    ],
+    "lens": 28.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     -0.877,
+     -2.542,
+     1.6
+    ],
+    "target": [
+     0.591,
+     1.712,
+     0.9
+    ],
+    "lens": 24.0
+   },
+   "RF_Cam_Story_01_establishing"
+  ],
+  "lights": [
+   {
+    "name": "RF_Crumbmixing_L_Lamp_Candle_cm_lt_lamp",
+    "watts": 9.0,
+    "at": [
+     -1.0,
+     0.0,
+     1.709
+    ]
+   },
+   {
+    "name": "RF_Crumbmixing_L_Lamp_pool_cm_lt_lamp",
+    "watts": 60.0,
+    "at": [
+     -1.0,
+     0.0,
+     1.733
+    ]
+   },
+   {
+    "name": "RF_Crumbmixing_L_Fill_room",
+    "watts": 3.45,
+    "at": [
+     0.0,
+     0.0,
+     2.65
+    ]
+   },
+   {
+    "name": "RF_Crumbmixing_L_Story_keyfill_StoryW_01_low",
+    "watts": 78.7,
+    "at": [
+     2.319,
+     0.97,
+     2.161
+    ]
+   },
+   {
+    "name": "RF_Crumbmixing_L_Story_keyfill_StoryW_02_reveal",
+    "watts": 84.6,
+    "at": [
+     -2.618,
+     2.517,
+     1.982
+    ]
+   },
+   {
+    "name": "RF_Crumbmixing_L_Story_kickfill_StoryW_03_insert",
+    "watts": 3.0,
+    "at": [
+     4.297,
+     1.607,
+     1.864
+    ]
+   },
+   {
+    "name": "RF_Crumbmixing_L_Story_keyfill_StoryW_04_dutch",
+    "watts": 37.5,
+    "at": [
+     3.106,
+     -3.254,
+     1.329
+    ]
+   }
+  ],
+  "notes": [
+   "table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+   "story: not placed: recipe (lost); flour_floor (rejected: pen 0.0 mm into , gap 1000.0 mm); hand_flour (rejected: pen 0.0 mm into , gap 1000.0 mm)",
+   "triangles in the project's meshes before: 206895",
+   "the walk GLB is not rebuilt from this file: the refined .blend is for stills and film; refine/wdi/check.sh proves the contract nodes did not move and runs the project's own checks"
+  ]
+ },
+ "added_objects": 89,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_silhouette",
+   "RF_Cam_Story_04_reveal",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_dutch",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 79,
+  "tris": 3176988,
+  "tris_with_instances": 3297748
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 10,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 15,
+     "top_object": "RF_Crumbmixing_Wall_Plaster",
+     "top_share": 0.326,
+     "plane_share": 0.507,
+     "thing_share": 0.118,
+     "one_plane": false,
+     "median_m": 6.65
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 23,
+     "top_object": "RF_Crumbmixing_Wall_Plaster",
+     "top_share": 0.278,
+     "plane_share": 0.347,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 5.8
+    },
+    "RF_Cam_Group": {
+     "miss": 0.0,
+     "objects": 26,
+     "top_object": "RF_Crumbmixing_Wall_Plaster",
+     "top_share": 0.319,
+     "plane_share": 0.403,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 6.06
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 17,
+     "top_object": "RF_Crumbmixing_Ceiling_Ceiling",
+     "top_share": 0.271,
+     "plane_share": 0.326,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 4.77
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.0,
+     "objects": 20,
+     "top_object": "RF_Crumbmixing_Wall_Plaster",
+     "top_share": 0.306,
+     "plane_share": 0.472,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 5.47
+    },
+    "RF_Cam_Story_02_low": {
+     "miss": 0.0,
+     "objects": 11,
+     "top_object": "RF_Crumbmixing_Wall_Plaster",
+     "top_share": 0.458,
+     "plane_share": 0.701,
+     "thing_share": 0.188,
+     "one_plane": false,
+     "median_m": 4.09
+    },
+    "RF_Cam_Story_03_silhouette": {
+     "miss": 0.0,
+     "objects": 14,
+     "top_object": "RF_Crumbmixing_Wall_Plaster",
+     "top_share": 0.312,
+     "plane_share": 0.403,
+     "thing_share": 0.146,
+     "one_plane": false,
+     "median_m": 4.19
+    },
+    "RF_Cam_Story_04_reveal": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "RF_Crumbmixing_Floor_0",
+     "top_share": 0.278,
+     "plane_share": 0.438,
+     "thing_share": 0.243,
+     "one_plane": false,
+     "median_m": 4.15
+    },
+    "RF_Cam_Story_05_insert": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "crumb_mixing_cm_dough_trough",
+     "top_share": 0.312,
+     "plane_share": 0.354,
+     "thing_share": 0.312,
+     "one_plane": false,
+     "median_m": 3.35
+    },
+    "RF_Cam_Story_06_dutch": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_Crumbmixing_Dado_S1_Boards",
+     "top_share": 0.319,
+     "plane_share": 0.396,
+     "thing_share": 0.319,
+     "one_plane": false,
+     "median_m": 2.24
+    }
+   }
+  },
+  "materials": {
+   "objects": 79,
+   "materials": 96,
+   "fallback_given": {
+    "count": 4,
+    "list": [
+     {
+      "object": "RF_Crumbmixing_Crumbs_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Crumbmixing_Crumbs_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Crumbmixing_Grit_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Crumbmixing_Grit_1",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 2.3
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 235802349,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "crates_sacks",
+   "section": "scp_sets",
+   "file": "crates_sacks.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wdi_cards_coins",
+   "section": "scp_sets",
+   "file": "wdi_cards_coins.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wdi_spirit_casks",
+   "section": "scp_sets",
+   "file": "wdi_spirit_casks.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wdi_tankard_rack",
+   "section": "scp_sets",
+   "file": "wdi_tankard_rack.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 28 objects, 213615 triangles, 0 cameras",
+  "2s step ok: shell: walls",
+  "3s step ok: shell: ceiling",
+  "8s step ok: shell: floor",
+  "10s step ok: grey box cm.chalkboard",
+  "10s step ok: candle cm_lt_lamp",
+  "10s step ok: bar cloth",
+  "10s note: table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+  "13s step ok: ware",
+  "13s step ok: grit",
+  "13s step ok: back bar cm.shelf",
+  "15s step ok: shelf and table ware",
+  "17s step ok: newspaper",
+  "18s step ok: print 0",
+  "18s step ok: print 1",
+  "18s step ok: wall clock",
+  "18s step ok: print 3",
+  "18s step ok: print 4",
+  "18s step ok: bill 0",
+  "18s step ok: bill 1",
+  "19s prop RF_crumb_mixing_crates_sacks: 1 objects from crates_sacks.glb",
+  "19s step ok: clutter crates_sacks",
+  "20s step ok: dado",
+  "20s step ok: wall posts",
+  "26s prop RF_crumb_mixing_wdi_spirit_casks: 1 objects from wdi_spirit_casks.glb",
+  "26s step ok: wdi_spirit_casks",
+  "29s prop RF_crumb_mixing_wdi_tankard_rack: 1 objects from wdi_tankard_rack.glb",
+  "29s step ok: wdi_tankard_rack",
+  "29s step ok: cobwebs",
+  "38s prop RF_crumb_mixing_wdi_cards_coins: 1 objects from wdi_cards_coins.glb",
+  "38s step ok: cards",
+  "38s step ok: clay pipes",
+  "38s step ok: crumbs",
+  "38s step ok: dress",
+  "151s interface: found 0 devices: ",
+  "158s storycam: plan: 2 shots (9 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_low, RF_Cam_StoryW_02_reveal, RF_Cam_StoryW_03_insert, RF_Cam_StoryW_04_dutch, RF_Cam_StoryW_05_silhouette, RF_Cam_Wide)",
+  "158s storycam: set 10.2 x 7.4 x 3.1 m, interior, floor -0.01; 2 doors, 1 entries, 1 lights, 18 lamps, 0 mirrors",
+  "162s storycam: placed 1 of 1 shots (4450 rays)",
+  "162s note: story: not placed: recipe (lost); flour_floor (rejected: pen 0.0 mm into , gap 1000.0 mm); hand_flour (rejected: pen 0.0 mm into , gap 1000.0 mm)",
+  "162s step ok: story",
+  "162s step ok: relight",
+  "165s checks: 10 cameras looked through, 0 re-aimed, 0 left out",
+  "165s checks: 0 images relinked, 0 missing, 4 objects given a fallback material, 0 black materials",
+  "168s saved refined.blend: 213615 -> 3176988 triangles, 89 objects added"
+ ]
+}
