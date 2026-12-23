@@ -1,0 +1,296 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "store_levels",
+ "scene": "store_rdw_house",
+ "tag": "store_rdw_house",
+ "tier": 2,
+ "built": "/workspace/job/out/lot/store_rdw_house/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 07:13:03",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.1,
+  "refine": 19.8,
+  "measure_after": 0.0,
+  "checks": 1.8,
+  "patch": 0.0,
+  "pack": 0.0,
+  "save": 0.3,
+  "total": 22.7
+ },
+ "tris_before": {
+  "objects": 31,
+  "tris": 36779,
+  "tris_with_instances": 36779
+ },
+ "script": "/workspace/job/refine/lot/store_levels/refine_store_levels.py",
+ "refine": {
+  "changed": [
+   "beyond the set: open ground to the horizon, 14 soft pastel hills on the horizon (the set no longer floats in the void)",
+   "7 story cameras (storycam: establishing, entrance, the beats house, stairs, exit, sun, duck, extras)",
+   "2 more cameras of our own: the story subjects storycam could not frame, then eye-level views down the longest sightlines (RF_Cam_Beat_exit, RF_Cam_Beat_sun)",
+   "the wrong exit glows: its red panel lit (emission x2.6) and a red area light in front of it",
+   "500 flakes of party confetti on the floor and the porch",
+   "surface life spliced into 20 of the scene's 28 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "4 faceted round objects of the scene (lamp bases, vases, bowls) shaded smooth",
+   "world: a dream sky gradient at strength 0.95 (the game's world kept as World)",
+   "film light: the sun (RF_StoreRdwHouse_Light_Sun) lowered to 48 degrees, warm, three-quarters against the main view for rim light and long shadows, 3.0 strength; the sky's fill cut to 100%",
+   "32 lamps lit inside the glowing fittings (street lamps, porch lights): they light the ground round them",
+   "neon, lit windows and glowing signs brighter (2 shader nodes x2.2): the evening shows them",
+   "1 more cameras of our own: the story subjects storycam could not frame, then eye-level views down the longest sightlines (RF_Cam_Beat_house)"
+  ],
+  "kept": [
+   "every project object (the levels' art, doors, colliders, zones, the CCTV housings): none deleted or renamed; the replaced cars are in RF_replaced"
+  ],
+  "cameras": [
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_dutch",
+   "RF_Cam_Story_07_low",
+   "RF_Cam_Beat_exit",
+   "RF_Cam_Beat_sun",
+   "RF_Cam_Beat_house"
+  ],
+  "lights": [
+   {
+    "name": "RF_StoreRdwHouse_Light_Sun",
+    "kind": "SUN",
+    "role": "key (film: low, warm, against the view)",
+    "watts": 3.0
+   }
+  ],
+  "notes": [
+   "scene read: 31 meshes, 28 materials, 1 colliders from COL_ objects (0 wall, 0 floor, 0 ceiling, 0 step, 1 furniture boxes), 0 layout points",
+   "set cameras: 16 grid points (step 2.5 m, z 6.30), 10 on a floor, 0 pass the floor/ceiling test, 0 clear, 0 with a view over 6 m; 7 RF cameras already",
+   "cameras looked through and removed: RF_Cam_Story_03_low (inside a mesh)",
+   "set cameras: 16 grid points (step 2.5 m, z 6.30), 10 on a floor, 0 pass the floor/ceiling test, 0 clear, 0 with a view over 6 m; 8 RF cameras already",
+   "cameras after the look-through: RF_Cam_Beat_exit, RF_Cam_Beat_house, RF_Cam_Beat_sun, RF_Cam_Story_01_establishing, RF_Cam_Story_02_entrance, RF_Cam_Story_04_insert, RF_Cam_Story_05_insert, RF_Cam_Story_06_dutch, RF_Cam_Story_07_low",
+   "time of day: a bright, wrong afternoon; the sun high and soft, pastel sky",
+   "no Meshy call made; models used are the Meshy catalogue already on the box (lot_*.glb)"
+  ]
+ },
+ "added_objects": 68,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Beat_exit",
+   "RF_Cam_Beat_house",
+   "RF_Cam_Beat_sun",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_dutch",
+   "RF_Cam_Story_07_low"
+  ]
+ },
+ "tris_after": {
+  "objects": 51,
+  "tris": 107397,
+  "tris_with_instances": 108397
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 9,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Beat_exit": {
+     "miss": 0.264,
+     "objects": 4,
+     "top_object": "RF_Backdrop_ground",
+     "top_share": 0.354,
+     "plane_share": 0.389,
+     "thing_share": 0.194,
+     "one_plane": false,
+     "median_m": 4.4
+    },
+    "RF_Cam_Beat_house": {
+     "miss": 0.375,
+     "objects": 10,
+     "top_object": "RDW_House_walls",
+     "top_share": 0.215,
+     "plane_share": 0.319,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 13.3
+    },
+    "RF_Cam_Beat_sun": {
+     "miss": 0.729,
+     "objects": 5,
+     "top_object": "RF_Backdrop_ground",
+     "top_share": 0.181,
+     "plane_share": 0.194,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 92.31
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.396,
+     "objects": 4,
+     "top_object": "Road_RDW",
+     "top_share": 0.41,
+     "plane_share": 0.556,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 5.15
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.035,
+     "objects": 15,
+     "top_object": "RDW_House_walls",
+     "top_share": 0.472,
+     "plane_share": 0.486,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 7.11
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.014,
+     "objects": 9,
+     "top_object": "RDW_House_walls",
+     "top_share": 0.507,
+     "plane_share": 0.368,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 8.49
+    },
+    "RF_Cam_Story_05_insert": {
+     "miss": 0.014,
+     "objects": 6,
+     "top_object": "Gate_RDW_wall",
+     "top_share": 0.382,
+     "plane_share": 0.319,
+     "thing_share": 0.16,
+     "one_plane": false,
+     "median_m": 2.57
+    },
+    "RF_Cam_Story_06_dutch": {
+     "miss": 0.201,
+     "objects": 13,
+     "top_object": "RDW_House_walls",
+     "top_share": 0.278,
+     "plane_share": 0.34,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 6.76
+    },
+    "RF_Cam_Story_07_low": {
+     "miss": 0.222,
+     "objects": 9,
+     "top_object": "RDW_House_stairs_to_nowhere",
+     "top_share": 0.236,
+     "plane_share": 0.208,
+     "thing_share": 0.236,
+     "one_plane": false,
+     "median_m": 3.99
+    }
+   }
+  },
+  "materials": {
+   "objects": 56,
+   "materials": 37,
+   "fallback_given": {
+    "count": 5,
+    "list": [
+     {
+      "object": "RF_StoreRdwHouse_Flakes_Confetti_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_StoreRdwHouse_Flakes_Confetti_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_StoreRdwHouse_Flakes_Confetti_2",
+      "kind": "default"
+     },
+     {
+      "object": "RF_StoreRdwHouse_Flakes_Confetti_3",
+      "kind": "default"
+     },
+     {
+      "object": "RF_StoreRdwHouse_Flakes_Confetti_4",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 1.7
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 8263745,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "1s built scene: 34 objects, 36779 triangles, 0 cameras",
+  "1s note: scene read: 31 meshes, 28 materials, 1 colliders from COL_ objects (0 wall, 0 floor, 0 ceiling, 0 step, 1 furniture boxes), 0 layout points",
+  "10s changed: beyond the set: open ground to the horizon, 14 soft pastel hills on the horizon (the set no longer floats in the void)",
+  "10s storycam: plan: 16 shots (0 cameras kept: none)",
+  "10s storycam: set 92.3 x 89.5 x 47.3 m, exterior, floor 6.30; 5 doors, 1 entries, 0 lights, 3 lamps, 1 mirrors",
+  "17s storycam: placed 7 of 16 shots (53051 rays)",
+  "17s changed: 7 story cameras (storycam: establishing, entrance, the beats house, stairs, exit, sun, duck, extras)",
+  "17s note: set cameras: 16 grid points (step 2.5 m, z 6.30), 10 on a floor, 0 pass the floor/ceiling test, 0 clear, 0 with a view over 6 m; 7 RF cameras already",
+  "17s changed: 2 more cameras of our own: the story subjects storycam could not frame, then eye-level views down the longest sightlines (RF_Cam_Beat_exit, RF_Cam_Beat_sun)",
+  "17s changed: the wrong exit glows: its red panel lit (emission x2.6) and a red area light in front of it",
+  "19s changed: 500 flakes of party confetti on the floor and the porch",
+  "19s changed: surface life spliced into 20 of the scene's 28 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "19s changed: 4 faceted round objects of the scene (lamp bases, vases, bowls) shaded smooth",
+  "19s changed: world: a dream sky gradient at strength 0.95 (the game's world kept as World)",
+  "19s changed: film light: the sun (RF_StoreRdwHouse_Light_Sun) lowered to 48 degrees, warm, three-quarters against the main view for rim light and long shadows, 3.0 strength; the sky's fill cut to 100%",
+  "19s changed: 32 lamps lit inside the glowing fittings (street lamps, porch lights): they light the ground round them",
+  "19s changed: neon, lit windows and glowing signs brighter (2 shader nodes x2.2): the evening shows them",
+  "20s note: cameras looked through and removed: RF_Cam_Story_03_low (inside a mesh)",
+  "20s note: set cameras: 16 grid points (step 2.5 m, z 6.30), 10 on a floor, 0 pass the floor/ceiling test, 0 clear, 0 with a view over 6 m; 8 RF cameras already",
+  "20s changed: 1 more cameras of our own: the story subjects storycam could not frame, then eye-level views down the longest sightlines (RF_Cam_Beat_house)",
+  "21s note: cameras after the look-through: RF_Cam_Beat_exit, RF_Cam_Beat_house, RF_Cam_Beat_sun, RF_Cam_Story_01_establishing, RF_Cam_Story_02_entrance, RF_Cam_Story_04_insert, RF_Cam_Story_05_insert, RF_Cam_Story_06_dutch, RF_Cam_Story_07_low",
+  "21s note: time of day: a bright, wrong afternoon; the sun high and soft, pastel sky",
+  "21s note: no Meshy call made; models used are the Meshy catalogue already on the box (lot_*.glb)",
+  "22s checks: 9 cameras looked through, 0 re-aimed, 0 left out",
+  "22s checks: 0 images relinked, 0 missing, 5 objects given a fallback material, 0 black materials",
+  "23s saved refined.blend: 36779 -> 107397 triangles, 68 objects added"
+ ]
+}
