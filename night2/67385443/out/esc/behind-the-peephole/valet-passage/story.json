@@ -1,0 +1,165 @@
+{
+ "scene": "behind-the-peephole/valet-passage",
+ "props": [
+  {
+   "id": "valet_plate",
+   "type": "plaque",
+   "what": "The brass plate: Valet Service 1926.",
+   "root": "RF_valet_passage_Lore_valet_plate",
+   "at": [
+    31.4,
+    0.674,
+    1.6
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_valet_passage_Solid_valet-plate",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  },
+  {
+   "id": "lost_label",
+   "type": "label",
+   "what": "The cabinet's label.",
+   "root": "RF_valet_passage_Lore_lost_label",
+   "at": [
+    0.0,
+    -0.223,
+    1.45
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_valet_passage_Prop_lost-property_lost-property-cabinet",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  },
+  {
+   "id": "plate_406",
+   "type": "plaque",
+   "what": "406.",
+   "root": "RF_valet_passage_Lore_plate_406",
+   "at": [
+    25.0,
+    0.556,
+    1.78
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_valet_passage_Prop_door-401_valet-door.005",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  },
+  {
+   "id": "plate_403",
+   "type": "plaque",
+   "what": "403.",
+   "root": "RF_valet_passage_Lore_plate_403",
+   "at": [
+    -5.0,
+    0.556,
+    1.78
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_valet_passage_Prop_door-401_valet-door.002",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  },
+  {
+   "id": "linen_label",
+   "type": "card",
+   "what": "Dora's linen tally on her trolley.",
+   "root": "RF_valet_passage_Lore_linen_label",
+   "at": [
+    29.5,
+    -0.116,
+    1.26
+   ],
+   "scenes": [
+    "end_under_door"
+   ],
+   "tries": 1,
+   "support": "RF_valet_passage_Prop_maids-trolley_maids-trolley.001",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 0.3,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 0
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "rose",
+   "kind": [
+    "insert",
+    "ots"
+   ],
+   "esc_scene": "n1_passage",
+   "focus": "['prop:rose-406', 'prop:door-406']"
+  },
+  {
+   "id": "passage",
+   "kind": "leading",
+   "esc_scene": "n1_passage",
+   "focus": "None"
+  },
+  {
+   "id": "plate",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "lore:valet_plate"
+  },
+  {
+   "id": "cabinet",
+   "kind": "reveal",
+   "esc_scene": null,
+   "focus": "['prop:lost-property']"
+  },
+  {
+   "id": "boards",
+   "kind": "low",
+   "esc_scene": null,
+   "focus": "['piece:loose-board-2', 'piece:loose-board-3']"
+  },
+  {
+   "id": "dark",
+   "kind": "silhouette",
+   "esc_scene": "end_under_door",
+   "focus": "['prop:rose-403', 'prop:door-403']"
+  },
+  {
+   "id": "knock",
+   "kind": "ots",
+   "esc_scene": "end_under_door",
+   "focus": "['piece:office-door-leaf']"
+  }
+ ],
+ "problems": [],
+ "cameras": [
+  "RF_Cam_Story_01_insert",
+  "RF_Cam_Story_02_ots",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_low",
+  "RF_Cam_Story_05_ots",
+  "RF_Cam_Story_06_high",
+  "RF_Cam_Story_07_low",
+  "RF_Cam_Story_08_reveal"
+ ]
+}
