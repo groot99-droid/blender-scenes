@@ -1,0 +1,778 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "dr-tox-rise",
+ "scene": "dr-tox-rise/trial-53-arena",
+ "tag": "trial_53_arena",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/dr-tox-rise/trial-53-arena/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 10:43:39",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 6.5,
+  "measure_after": 0.0,
+  "checks": 0.3,
+  "patch": 11.6,
+  "pack": 0.0,
+  "save": 0.8,
+  "total": 19.6
+ },
+ "tris_before": {
+  "objects": 14,
+  "tris": 168,
+  "tris_with_instances": 168
+ },
+ "script": "/workspace/job/refine/esc/dr_tox_rise/refine_dr_tox_rise.py",
+ "refine": {
+  "fits": {
+   "rack": {
+    "model_dims_m": [
+     1.6,
+     0.236,
+     1.361
+    ],
+    "box_m": [
+     1.6,
+     0.5,
+     1.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0289,
+    "worst_side_ratio": 2.06
+   },
+   "blade-cally": {
+    "model_dims_m": [
+     0.184,
+     0.7,
+     0.099
+    ],
+    "box_m": [
+     0.08,
+     0.7,
+     0.04
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.57
+   },
+   "blade-reese": {
+    "model_dims_m": [
+     0.184,
+     0.7,
+     0.099
+    ],
+    "box_m": [
+     0.08,
+     0.7,
+     0.04
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.57
+   },
+   "speaker-north": {
+    "model_dims_m": [
+     0.4,
+     0.246,
+     0.545
+    ],
+    "box_m": [
+     0.4,
+     0.2,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.7345,
+    "worst_side_ratio": 1.36
+   }
+  },
+  "changed": [
+   "wall-west -> bevelled solid, stone",
+   "wall-east -> bevelled solid, stone",
+   "wall-south -> bevelled solid, stone",
+   "wall-north -> bevelled solid, stone",
+   "floor-west -> poured slabs with saw cuts",
+   "floor-east -> poured slabs with saw cuts",
+   "ceiling -> ceiling body, stone",
+   "seam -> bevelled solid, metal",
+   "gallery-glass -> family construction",
+   "door -> bevelled solid, metal",
+   "cast plinths along 2 concrete wall stretches",
+   "10 cast pilasters along the long concrete walls",
+   "prop rack -> model training-blade-rack",
+   "prop blade-cally -> model training-blade",
+   "prop blade-reese -> model training-blade",
+   "prop speaker-north -> model wall-speaker",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 2 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 9 story cameras"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     13.9,
+     13.9,
+     1.5
+    ],
+    "look_at": [
+     -5.25,
+     -0.462,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "s3_arena",
+    "why": "the whole room from its far corner",
+    "openness": 8.01
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     1.865,
+     -2.854,
+     1.02
+    ],
+    "look_at": [
+     4.0,
+     -2.0,
+     0.042
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_arena",
+    "why": "close on 'blade-cally' (1 interactions)",
+    "openness": 3.49
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -4.0,
+     -3.0,
+     1.6
+    ],
+    "look_at": [
+     -3.0,
+     -0.925,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_arena",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 7.75
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_ots",
+   "RF_Cam_Story_08_high",
+   "RF_Cam_Story_09_low"
+  ],
+  "lights": [
+   {
+    "scene": "s3_arena",
+    "key": "flood-north",
+    "type": "SPOT",
+    "energy": 6000,
+    "world_strength": 0.5,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": [
+     "flood-south"
+    ]
+   },
+   {
+    "scene": "s3_arena_after",
+    "key": "emergency-red",
+    "type": "POINT",
+    "energy": 500,
+    "world_strength": 0.15,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "prop 'blade-cally' moved -0.022 m to stand on what is under it",
+   "prop 'blade-reese' moved -0.020 m to stand on what is under it",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 3 (leading, seam) not placed: outside the set x8",
+   "storycam: shot 7 (low, speaker) not placed: outside the set x92, subject share 0.00 off x80, against or inside geometry x20",
+   "storycam: shot 8 (reflection, gallery) not placed: no candidates"
+  ]
+ },
+ "added_objects": 44,
+ "cameras": {
+  "kept": [
+   "s3_arena",
+   "s3_arena_after"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_ots",
+   "RF_Cam_Story_08_high",
+   "RF_Cam_Story_09_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 22,
+  "tris": 338342,
+  "tris_with_instances": 338342
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 14,
+   "reaimed": [
+    {
+     "camera": "RF_Cam_Detail",
+     "why": "one object (RF_trial_53_arena_FloorSlabs_floor-east) fills 98% of the frame",
+     "old_rot": [
+      1.16866,
+      0.0,
+      -1.19029
+     ],
+     "new_rot": [
+      1.40846,
+      0.0,
+      1.4262
+     ],
+     "target": [
+      -4.0,
+      -2.0,
+      0.049
+     ],
+     "view": {
+      "miss": 0.0,
+      "objects": 4,
+      "top_object": "RF_trial_53_arena_FloorSlabs_floor-west",
+      "top_share": 0.764,
+      "plane_share": 0.819,
+      "thing_share": 0.042,
+      "one_plane": false,
+      "median_m": 6.39
+     }
+    }
+   ],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_trial_53_arena_FloorSlabs_floor-east",
+     "top_share": 0.979,
+     "plane_share": 0.986,
+     "thing_share": 0.021,
+     "one_plane": true,
+     "median_m": 2.61,
+     "blank": "one object (RF_trial_53_arena_FloorSlabs_floor-east) fills 98% of the frame"
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_trial_53_arena_FloorSlabs_floor-west",
+     "top_share": 0.514,
+     "plane_share": 0.667,
+     "thing_share": 0.021,
+     "one_plane": false,
+     "median_m": 8.14
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_trial_53_arena_FloorSlabs_floor-east",
+     "top_share": 0.438,
+     "plane_share": 0.493,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 24.79
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_trial_53_arena_FloorSlabs_floor-east",
+     "top_share": 0.271,
+     "plane_share": 0.556,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 23.93
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_trial_53_arena_FloorSlabs_floor-west",
+     "top_share": 0.514,
+     "plane_share": 0.556,
+     "thing_share": 0.021,
+     "one_plane": false,
+     "median_m": 18.64
+    },
+    "RF_Cam_Story_03_low": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_trial_53_arena_WallCore_wall-west",
+     "top_share": 0.389,
+     "plane_share": 0.528,
+     "thing_share": 0.222,
+     "one_plane": false,
+     "median_m": 14.48
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_trial_53_arena_WallCore_wall-south",
+     "top_share": 0.438,
+     "plane_share": 0.639,
+     "thing_share": 0.118,
+     "one_plane": false,
+     "median_m": 3.92
+    },
+    "RF_Cam_Story_08_high": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_trial_53_arena_FloorSlabs_floor-west",
+     "top_share": 0.292,
+     "plane_share": 0.403,
+     "thing_share": 0.132,
+     "one_plane": false,
+     "median_m": 4.78
+    },
+    "s3_arena": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_trial_53_arena_WallCore_wall-east",
+     "top_share": 0.312,
+     "plane_share": 0.472,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 22.42
+    },
+    "RF_Cam_Story_04_high": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_trial_53_arena_FloorSlabs_floor-east",
+     "top_share": 0.479,
+     "plane_share": 0.764,
+     "thing_share": 0.021,
+     "one_plane": false,
+     "median_m": 8.88
+    },
+    "RF_Cam_Story_05_insert": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_trial_53_arena_FloorSlabs_floor-east",
+     "top_share": 0.479,
+     "plane_share": 1.0,
+     "thing_share": 0.021,
+     "one_plane": true,
+     "median_m": 11.56
+    },
+    "RF_Cam_Story_07_ots": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_trial_53_arena_WallCore_wall-east",
+     "top_share": 0.34,
+     "plane_share": 0.347,
+     "thing_share": 0.181,
+     "one_plane": false,
+     "median_m": 7.49
+    },
+    "RF_Cam_Story_09_low": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_trial_53_arena_WallCore_wall-south",
+     "top_share": 0.715,
+     "plane_share": 0.854,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 7.68,
+     "nearly_blank": "one flat surface (RF_trial_53_arena_WallCore_wall-south) fills 85% of the frame"
+    },
+    "s3_arena_after": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_trial_53_arena_FloorSlabs_floor-east",
+     "top_share": 0.438,
+     "plane_share": 0.889,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 14.21,
+     "nearly_blank": "one flat surface (RF_trial_53_arena_FloorSlabs_floor-east) fills 89% of the frame"
+    }
+   }
+  },
+  "materials": {
+   "objects": 22,
+   "materials": 15,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [
+   "2 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_09_low, s3_arena_after"
+  ],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.3
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/dr-tox-rise/trial-53-arena.json",
+  "ops": 54,
+  "done": 54,
+  "failed": [],
+  "notes": [
+   "op 53: RF_Cam_Fix_Plant films story frame 1, like s3_arena, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_Plant",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_ots",
+   "RF_Cam_Story_08_high",
+   "RF_Cam_Story_09_low",
+   "RF_Cam_Wide",
+   "s3_arena",
+   "s3_arena_after"
+  ],
+  "seconds": 11.6
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 112055425,
+ "polyhaven": [
+  {
+   "id": "concrete_wall_004",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/concrete_wall_004",
+   "in_catalogue": false,
+   "files": [
+    "concrete_wall_004_ao_2k.jpg",
+    "concrete_wall_004_arm_2k.jpg",
+    "concrete_wall_004_diff_2k.jpg",
+    "concrete_wall_004_disp_2k.jpg",
+    "concrete_wall_004_nor_gl_2k.jpg",
+    "concrete_wall_004_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "hangar_concrete_floor",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/hangar_concrete_floor",
+   "in_catalogue": true,
+   "files": [
+    "hangar_concrete_floor_ao_2k.jpg",
+    "hangar_concrete_floor_arm_2k.jpg",
+    "hangar_concrete_floor_diff_2k.jpg",
+    "hangar_concrete_floor_disp_2k.jpg",
+    "hangar_concrete_floor_nor_gl_2k.jpg",
+    "hangar_concrete_floor_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "industrial_wall_sconce",
+   "type": "model",
+   "title": "Industrial Wall Sconce",
+   "authors": "Ulan Cabanilla",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/industrial_wall_sconce",
+   "in_catalogue": true,
+   "files": [
+    "industrial_wall_sconce_1k.gltf"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "dr-tox-fall/generator-cart",
+   "section": "esc_comfy",
+   "file": "generator-cart.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-fall/sandbag-pile",
+   "section": "esc_comfy",
+   "file": "sandbag-pile.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 5
+  },
+  {
+   "id": "dr-tox-finale/air-handler",
+   "section": "esc_comfy",
+   "file": "air-handler.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-finale/blade-crate",
+   "section": "esc_comfy",
+   "file": "blade-crate.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "dr-tox-finale/floodlight-mast",
+   "section": "esc_comfy",
+   "file": "floodlight-mast.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-finale/hub-door",
+   "section": "esc_comfy",
+   "file": "hub-door.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-finale/shield-barricade",
+   "section": "esc_comfy",
+   "file": "shield-barricade.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 6
+  },
+  {
+   "id": "dr-tox-finale/switchboard-console",
+   "section": "esc_comfy",
+   "file": "switchboard-console.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/bench-rig",
+   "section": "esc_comfy",
+   "file": "bench-rig.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/supply-crate",
+   "section": "esc_comfy",
+   "file": "supply-crate.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 10
+  },
+  {
+   "id": "dr-tox-rise/training-blade",
+   "section": "esc_comfy",
+   "file": "training-blade.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-rise/training-blade-rack",
+   "section": "esc_comfy",
+   "file": "training-blade-rack.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/wall-speaker",
+   "section": "esc_comfy",
+   "file": "wall-speaker.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/water-drum",
+   "section": "esc_comfy",
+   "file": "water-drum.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 6
+  },
+  {
+   "id": "industrial_wall_sconce",
+   "section": "polyhaven",
+   "file": "industrial_wall_sconce_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 11
+  },
+  {
+   "id": "ph/ladder_sectioned_01",
+   "section": "library",
+   "file": "ladder_sectioned_01.glb",
+   "source": "Khronos glTF Blender I/O v3.3.32",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  }
+ ],
+ "warnings": [
+  "checks: 2 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_09_low, s3_arena_after"
+ ],
+ "log": [
+  "0s built scene: 24 objects, 168 triangles, 2 cameras",
+  "0s esc dr-tox-rise/trial-53-arena: interior, 10 pieces, 4 props, 2 scenes, tier 3",
+  "2s prop RF_trial_53_arena_Prop_rack: 1 objects from training-blade-rack.glb",
+  "3s prop RF_trial_53_arena_Prop_blade-cally: 1 objects from training-blade.glb",
+  "4s prop RF_trial_53_arena_Prop_speaker-north: 1 objects from wall-speaker.glb",
+  "4s props: 4 swapped, 0 without a usable model",
+  "5s interface: found 0 devices: ",
+  "5s storycam: plan: 17 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "5s storycam: set 30.6 x 30.6 x 12.6 m, interior, floor -0.08; 1 doors, 1 entries, 2 lights, 0 lamps, 0 mirrors",
+  "7s storycam: placed 9 of 17 shots (2133 rays)",
+  "7s checks: 14 cameras looked through, 1 re-aimed, 0 left out",
+  "7s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "7s WARNING checks: 2 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_09_low, s3_arena_after",
+  "7s ph_texture concrete_wall_004: ao, arm, diff, disp, nor_gl, rough",
+  "7s patch 0 texture concrete_wall_004, 3 m, on RF_trial_53_arena_WallCore_wall-east, RF_trial_53_arena_WallCore_wall-north, RF_trial_53_arena_WallCore_wall-south, RF_trial_53_arena_WallCore_wall-west",
+  "7s ph_texture hangar_concrete_floor: ao, arm, diff, disp, nor_gl, rough",
+  "7s patch 1 texture hangar_concrete_floor, 4 m, on RF_trial_53_arena_FloorSlabs_floor-east, RF_trial_53_arena_FloorSlabs_floor-west",
+  "7s patch 2 duplicate 1 copies of RF_trial_53_arena_Pilasters: RF_Fix_PierNE_1",
+  "7s patch 3 duplicate 1 copies of RF_trial_53_arena_Plinths: RF_Fix_PlinthNE_1",
+  "7s patch 4 duplicate 1 copies of RF_trial_53_arena_WallCore_wall-north: RF_Fix_Skin_north_1",
+  "7s patch 5 duplicate 1 copies of RF_trial_53_arena_WallCore_wall-south: RF_Fix_Skin_south_1",
+  "7s patch 6 duplicate 1 copies of RF_trial_53_arena_WallCore_wall-east: RF_Fix_Skin_east_1",
+  "7s patch 7 duplicate 1 copies of RF_trial_53_arena_WallCore_wall-west: RF_Fix_Skin_west_1",
+  "7s patch 8 move RF_trial_53_arena_PropFit_speaker-north by [0, -0.115, 0]",
+  "7s patch 9 hide 1 objects with what hangs on them (1): RF_trial_53_arena_Solid_door",
+  "8s prop RF_Fix_Door_1: 1 objects from hub-door.glb",
+  "8s patch 10 add_model 1 copies of prop dr-tox-finale/hub-door, 2.20 x 0.91 x 3.00 m: RF_Fix_Door_1",
+  "9s prop RF_Fix_Mast_1: 1 objects from floodlight-mast.glb",
+  "9s patch 11 add_model 2 copies of prop dr-tox-finale/floodlight-mast, 3.76 x 3.76 x 7.50 m: RF_Fix_Mast_1, RF_Fix_Mast_2",
+  "10s prop RF_Fix_Barricade_1: 1 objects from shield-barricade.glb",
+  "10s patch 12 add_model 6 copies of prop dr-tox-finale/shield-barricade, 3.02 x 2.79 x 2.01 m: RF_Fix_Barricade_1, RF_Fix_Barricade_2, RF_Fix_Barricade_3, RF_Fix_Barricade_4 and 2 more",
+  "10s patch 13 duplicate 2 copies of RF_trial_53_arena_PropFit_rack: RF_Fix_Rack_1, RF_Fix_Rack_2",
+  "11s prop RF_Fix_Switchboard_1: 1 objects from switchboard-console.glb",
+  "11s patch 14 add_model 1 copies of prop dr-tox-finale/switchboard-console, 1.38 x 0.98 x 2.40 m: RF_Fix_Switchboard_1",
+  "12s prop RF_Fix_AirHandler_1: 1 objects from air-handler.glb",
+  "12s patch 15 add_model 1 copies of prop dr-tox-finale/air-handler, 2.77 x 1.94 x 2.60 m: RF_Fix_AirHandler_1",
+  "12s prop RF_Fix_Ladder_1: 4 objects from ladder_sectioned_01.glb",
+  "12s patch 16 add_model 1 copies of library ph/ladder_sectioned_01, 0.93 x 0.25 x 3.00 m: RF_Fix_Ladder_1",
+  "13s prop RF_Fix_Crate_1: 1 objects from supply-crate.glb",
+  "13s patch 17 add_model 8 copies of prop dr-tox-rise/supply-crate, 1.20 x 0.77 x 0.77 m: RF_Fix_Crate_1, RF_Fix_Crate_2, RF_Fix_Crate_3, RF_Fix_Crate_4 and 4 more",
+  "13s patch 18 add_model 2 copies of prop dr-tox-rise/supply-crate, 1.19 x 0.85 x 0.71 m: RF_Fix_CrateTop_1, RF_Fix_CrateTop_2",
+  "14s prop RF_Fix_BladeCrate_1: 1 objects from blade-crate.glb",
+  "14s patch 19 add_model 4 copies of prop dr-tox-finale/blade-crate, 0.85 x 1.00 x 0.69 m: RF_Fix_BladeCrate_1, RF_Fix_BladeCrate_2, RF_Fix_BladeCrate_3, RF_Fix_BladeCrate_4",
+  "15s prop RF_Fix_Drum_1: 1 objects from water-drum.glb",
+  "15s patch 20 add_model 6 copies of prop dr-tox-rise/water-drum, 0.67 x 0.67 x 0.95 m: RF_Fix_Drum_1, RF_Fix_Drum_2, RF_Fix_Drum_3, RF_Fix_Drum_4 and 2 more",
+  "16s prop RF_Fix_Bench_1: 1 objects from bench-rig.glb",
+  "16s patch 21 add_model 1 copies of prop dr-tox-rise/bench-rig, 0.97 x 1.75 x 1.90 m: RF_Fix_Bench_1",
+  "17s prop RF_Fix_Generator_1: 1 objects from generator-cart.glb",
+  "17s patch 22 add_model 1 copies of prop dr-tox-fall/generator-cart, 1.13 x 1.13 x 1.10 m: RF_Fix_Generator_1",
+  "17s prop RF_Fix_Sandbags_1: 1 objects from sandbag-pile.glb",
+  "18s patch 23 add_model 5 copies of prop dr-tox-fall/sandbag-pile, 2.01 x 1.98 x 0.44 m: RF_Fix_Sandbags_1, RF_Fix_Sandbags_2, RF_Fix_Sandbags_3, RF_Fix_Sandbags_4 and 1 more",
+  "18s prop RF_Fix_WallLamp_1: 1 objects from industrial_wall_sconce_1k.gltf",
+  "18s patch 24 add_model 11 copies of prop industrial_wall_sconce, 0.26 x 0.44 x 0.60 m: RF_Fix_WallLamp_1, RF_Fix_WallLamp_2, RF_Fix_WallLamp_3, RF_Fix_WallLamp_4 and 7 more",
+  "18s patch 25 light_add RF_Fix_Light_Wall1 POINT 130",
+  "18s patch 26 light_add RF_Fix_Light_Wall2 POINT 130",
+  "18s patch 27 light_add RF_Fix_Light_Wall3 POINT 130",
+  "18s patch 28 light_add RF_Fix_Light_Wall4 POINT 130",
+  "18s patch 29 light_add RF_Fix_Light_Wall5 POINT 130",
+  "18s patch 30 light_add RF_Fix_Light_Wall6 POINT 210",
+  "18s patch 31 light_add RF_Fix_Light_Wall7 POINT 210",
+  "18s patch 32 light_add RF_Fix_Light_Wall8 POINT 210",
+  "18s patch 33 light_add RF_Fix_Light_Wall9 POINT 210",
+  "18s patch 34 light_add RF_Fix_Light_Wall10 POINT 210",
+  "18s patch 35 light_add RF_Fix_Light_Wall11 POINT 210",
+  "18s patch 36 light_add RF_Fix_Light_MastNW SPOT 1500",
+  "18s patch 37 light_add RF_Fix_Light_MastSE SPOT 1500",
+  "18s patch 38 exposure 0.80 -> 0.80",
+  "18s patch 39 light_set lt-s3_arena_after-emergency-red",
+  "18s patch 40 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "18s patch 41 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "18s patch 42 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted",
+  "18s patch 43 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted",
+  "18s patch 44 camera_pose RF_Cam_Story_03_low: position 1 of 3 accepted",
+  "18s patch 45 camera_pose RF_Cam_Story_04_high: position 1 of 3 accepted",
+  "18s patch 46 camera_pose RF_Cam_Detail: position 1 of 3 accepted",
+  "18s patch 47 camera_pose s3_arena: position 1 of 3 accepted",
+  "19s patch 48 camera_pose s3_arena_after: position 1 of 3 accepted",
+  "19s patch 49 camera_pose RF_Cam_Story_07_ots: position 1 of 3 accepted",
+  "19s patch 50 camera_pose RF_Cam_Story_08_high: position 1 of 3 accepted",
+  "19s patch 51 camera_pose RF_Cam_Story_09_low: position 1 of 3 accepted",
+  "19s patch 52 camera_skip RF_Cam_Story_05_insert: empty floor with two small blades",
+  "19s patch 53 camera_add RF_Cam_Fix_Plant: position 1 of 3 accepted",
+  "19s patch trial-53-arena.json: 54 of 54 ops done, 0 failed",
+  "20s saved refined.blend: 168 -> 338342 triangles, 44 objects added"
+ ]
+}
