@@ -1,0 +1,119 @@
+{
+ "scene": "behind-the-peephole/back-stair",
+ "props": [
+  {
+   "id": "w_plate",
+   "type": "plaque",
+   "what": "The chute box's brass plate: W.",
+   "root": "RF_back_stair_Lore_w_plate",
+   "at": [
+    0.84,
+    -4.3,
+    0.55
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_back_stair_Prop_chute-box_chute-box.001",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.86,
+   "pen_in": "RF_back_stair_Prop_chute-box_chute-box.001",
+   "tested": 1
+  },
+  {
+   "id": "linen_ticket",
+   "type": "card",
+   "what": "A laundry ticket on the first cart.",
+   "root": "RF_back_stair_Lore_linen_ticket",
+   "at": [
+    -0.95,
+    0.5,
+    1.148
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_back_stair_Prop_cart-1_laundry-cart",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 5.8,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 0
+  },
+  {
+   "id": "lodge_notice",
+   "type": "paper",
+   "what": "The notice under Lew's lodge window.",
+   "root": "RF_back_stair_Lore_lodge_notice",
+   "at": [
+    1.474,
+    4.75,
+    1.3
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_back_stair_Solid_lodge-window",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "box",
+   "kind": [
+    "low",
+    "reveal"
+   ],
+   "esc_scene": null,
+   "focus": "['prop:chute-box']"
+  },
+  {
+   "id": "plate",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "lore:w_plate"
+  },
+  {
+   "id": "well",
+   "kind": "high",
+   "esc_scene": "n3_stairwell",
+   "focus": "['piece:flight-2a-low', 'piece:half-landing-2']"
+  },
+  {
+   "id": "lodge",
+   "kind": "silhouette",
+   "esc_scene": null,
+   "focus": "['piece:lodge-window']"
+  },
+  {
+   "id": "door",
+   "kind": [
+    "ots",
+    "leading"
+   ],
+   "esc_scene": "n6_stairwell",
+   "focus": "['prop:back-office-door']"
+  }
+ ],
+ "problems": [
+  "lore prop chalk_214 left out: surface under it steps 150 mm (an edge); surface under it steps 151 mm (an edge); surface under it steps 152 mm (an edge); surface under it steps 154 mm (an edge); surface under it steps 161 mm (an edge); surface under it steps 164 mm (an edge); surface under it steps 747 mm (an edge); surface under",
+  "beat chalk: none of lore:chalk_214 is in the set"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_low",
+  "RF_Cam_Story_03_reveal",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_ots",
+  "RF_Cam_Story_06_leading",
+  "RF_Cam_Story_07_leading",
+  "RF_Cam_Story_08_high"
+ ]
+}
