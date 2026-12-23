@@ -1,0 +1,716 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "heartstream",
+ "scene": "heartstream/beast-hold",
+ "tag": "beast_hold",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/heartstream/beast-hold/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 15:28:40",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 703.2,
+  "measure_after": 0.3,
+  "checks": 50.6,
+  "patch": 33.4,
+  "pack": 0.0,
+  "save": 1.0,
+  "total": 788.9
+ },
+ "tris_before": {
+  "objects": 12,
+  "tris": 1204,
+  "tris_with_instances": 1204
+ },
+ "script": "/workspace/job/refine/esc/heartstream/refine_heartstream.py",
+ "refine": {
+  "fits": {
+   "old-hook": {
+    "model_dims_m": [
+     0.217,
+     0.043,
+     0.22
+    ],
+    "box_m": [
+     0.06,
+     0.03,
+     0.22
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.5264,
+    "worst_side_ratio": 1.9
+   }
+  },
+  "changed": [
+   "floor -> floor as a dressed solid, membrane",
+   "skin -> bevelled solid, membrane",
+   "fold-1 -> bevelled solid, membrane",
+   "fold-2 -> bevelled solid, membrane",
+   "fold-3 -> bevelled solid, membrane",
+   "rib-1 -> bevelled solid, membrane",
+   "rib-2 -> bevelled solid, membrane",
+   "rib-3 -> bevelled solid, membrane",
+   "rib-4 -> bevelled solid, membrane",
+   "rib-5 -> bevelled solid, membrane",
+   "rib-6 -> bevelled solid, membrane",
+   "11 shell solids roughened as bone/flesh/glow/liquid/membrane (66424 points)",
+   "prop old-hook -> model old-carved-hook",
+   "film dressing: flakes on 4 floor patch(es), lying on the folded surface",
+   "film dressing: bonechips on 4 floor patch(es), lying on the folded surface",
+   "film light: the raft's orange glow, inside the skin",
+   "story: 3 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 8 story cameras"
+  ],
+  "kept": [
+   "raft-glow: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     1.147,
+     -2.293,
+     1.0
+    ],
+    "look_at": [
+     1.5,
+     -1.0,
+     0.121
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_hold",
+    "why": "close on 'old-hook' (2 interactions)",
+    "openness": 2.4
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     -1.0,
+     1.6
+    ],
+    "look_at": [
+     0,
+     0,
+     1.5
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s3_hold",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 7.57
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     0.0,
+     -5.5,
+     1.7
+    ],
+    "look_at": [
+     0.0,
+     3.0,
+     3.0
+    ],
+    "lens_mm": 20,
+    "lit_as_scene": "s3_hold",
+    "why": "the whole hold from inside its skin"
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_leading",
+   "RF_Cam_Story_06_dutch",
+   "RF_Cam_Story_07_leading",
+   "RF_Cam_Story_08_low"
+  ],
+  "lights": [
+   {
+    "scene": "s3_hold",
+    "key": "raft-above",
+    "type": "POINT",
+    "energy": 3000,
+    "world_strength": 0.8,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s3_hold_turn",
+    "key": "skin-diffuse",
+    "type": "AREA",
+    "energy": 900,
+    "world_strength": 0.8,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "glow of 11 liquid, membrane and tissue pieces cut to {'liquid': 0.15, 'membrane': 0.25, 'flesh': 0.25} of the build's",
+   "prop 'old-hook' moved +0.033 m to stand on what is under it",
+   "exposure: every scene +0.5 stops on the project's rig value, and s3_hold +1.3, s3_hold_turn +1.3 (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 4 (low, hook) not placed: not low x80, subject share 0.00 off x72, subject share 0.01 off x28",
+   "storycam: shot 5 (high, ribs) not placed: outside the set x35, not high x29",
+   "storycam: shot 7 (silhouette, glow) not placed: outside the set x12"
+  ]
+ },
+ "added_objects": 64,
+ "cameras": {
+  "kept": [
+   "s3_hold",
+   "s3_hold_turn"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_leading",
+   "RF_Cam_Story_06_dutch",
+   "RF_Cam_Story_07_leading",
+   "RF_Cam_Story_08_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 31,
+  "tris": 214492,
+  "tris_with_instances": 1300092
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 13,
+   "reaimed": [
+    {
+     "camera": "RF_Cam_Detail",
+     "why": "one object (RF_beast_hold_Solid_floor) fills 95% of the frame",
+     "old_rot": [
+      0.99035,
+      -0.0,
+      -0.26651
+     ],
+     "new_rot": [
+      1.19201,
+      -0.0,
+      -2.14712
+     ],
+     "target": [
+      3.001,
+      -3.498,
+      0.12
+     ],
+     "view": {
+      "miss": 0.0,
+      "objects": 4,
+      "top_object": "RF_beast_hold_Solid_fold-2",
+      "top_share": 0.632,
+      "plane_share": 0.486,
+      "thing_share": 0.632,
+      "one_plane": false,
+      "median_m": 2.07
+     }
+    }
+   ],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_beast_hold_Solid_floor",
+     "top_share": 0.951,
+     "plane_share": 1.0,
+     "thing_share": 0.014,
+     "one_plane": true,
+     "median_m": 1.75,
+     "blank": "one object (RF_beast_hold_Solid_floor) fills 95% of the frame"
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_beast_hold_Solid_skin",
+     "top_share": 0.59,
+     "plane_share": 0.347,
+     "thing_share": 0.59,
+     "one_plane": false,
+     "median_m": 8.32
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_beast_hold_Solid_skin",
+     "top_share": 0.75,
+     "plane_share": 0.208,
+     "thing_share": 0.75,
+     "one_plane": false,
+     "median_m": 11.35
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "RF_beast_hold_Solid_floor",
+     "top_share": 0.5,
+     "plane_share": 0.583,
+     "thing_share": 0.375,
+     "one_plane": false,
+     "median_m": 9.19
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_beast_hold_Solid_skin",
+     "top_share": 0.681,
+     "plane_share": 0.382,
+     "thing_share": 0.681,
+     "one_plane": false,
+     "median_m": 6.94
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_beast_hold_Solid_floor",
+     "top_share": 0.903,
+     "plane_share": 0.993,
+     "thing_share": 0.056,
+     "one_plane": true,
+     "median_m": 0.56,
+     "blank": "one flat surface (RF_beast_hold_Solid_floor) fills 99% of the frame"
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_beast_hold_Solid_floor",
+     "top_share": 0.951,
+     "plane_share": 1.0,
+     "thing_share": 0.028,
+     "one_plane": true,
+     "median_m": 0.31,
+     "blank": "one flat surface (RF_beast_hold_Solid_floor) fills 100% of the frame"
+    },
+    "RF_Cam_Story_06_dutch": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_beast_hold_Solid_skin",
+     "top_share": 0.847,
+     "plane_share": 0.285,
+     "thing_share": 0.847,
+     "one_plane": false,
+     "median_m": 12.38
+    },
+    "RF_Cam_Story_07_leading": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_beast_hold_Solid_skin",
+     "top_share": 0.597,
+     "plane_share": 0.326,
+     "thing_share": 0.597,
+     "one_plane": false,
+     "median_m": 11.63
+    },
+    "RF_Cam_Story_08_low": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_beast_hold_Solid_skin",
+     "top_share": 0.875,
+     "plane_share": 0.208,
+     "thing_share": 0.875,
+     "one_plane": false,
+     "median_m": 12.5
+    },
+    "s3_hold": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_beast_hold_Solid_skin",
+     "top_share": 0.444,
+     "plane_share": 0.528,
+     "thing_share": 0.444,
+     "one_plane": false,
+     "median_m": 12.34
+    },
+    "RF_Cam_Story_05_leading": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "RF_beast_hold_Solid_skin",
+     "top_share": 0.562,
+     "plane_share": 0.424,
+     "thing_share": 0.562,
+     "one_plane": false,
+     "median_m": 12.6
+    },
+    "s3_hold_turn": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_beast_hold_Solid_skin",
+     "top_share": 0.958,
+     "plane_share": 0.299,
+     "thing_share": 0.958,
+     "one_plane": false,
+     "median_m": 11.98
+    }
+   }
+  },
+  "materials": {
+   "objects": 47,
+   "materials": 15,
+   "fallback_given": {
+    "count": 16,
+    "list": [
+     {
+      "object": "RF_beast_hold_BoneChips_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_beast_hold_BoneChips_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_beast_hold_BoneChips_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_beast_hold_BoneChips_floor_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_beast_hold_BoneChips_floor_2_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_beast_hold_BoneChips_floor_2_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_beast_hold_BoneChips_floor_3_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_beast_hold_BoneChips_floor_3_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_beast_hold_Flakes_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_beast_hold_Flakes_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_beast_hold_Flakes_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_beast_hold_Flakes_floor_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_beast_hold_Flakes_floor_2_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_beast_hold_Flakes_floor_2_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_beast_hold_Flakes_floor_3_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_beast_hold_Flakes_floor_3_1",
+      "kind": "ground"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [
+   "2 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_03_insert, RF_Cam_Story_04_insert"
+  ],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 50.6
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/heartstream/beast-hold.json",
+  "ops": 44,
+  "done": 43,
+  "failed": [
+   {
+    "i": 43,
+    "op": "camera_pose",
+    "why": "no clear view: position 1: RF_Fix_OldRaft_1_raft in the way at 1.53 of 2.38 m; position 2: RF_Fix_OldRaft_1_raft in the way at 1.56 of 2.35 m; position 3: RF_Fix_OldRaft_1_raft in the way at 1.39 of 2.26 m; RF_Cam_Detail is left where it was and its still is skipped"
+   }
+  ],
+  "notes": [],
+  "cameras_rendering": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_leading",
+   "RF_Cam_Story_06_dutch",
+   "RF_Cam_Story_07_leading",
+   "RF_Cam_Story_08_low",
+   "RF_Cam_Wide",
+   "s3_hold",
+   "s3_hold_turn"
+  ],
+  "seconds": 33.4
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 92084605,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "endless-temple/giant-bone",
+   "section": "esc_comfy",
+   "file": "giant-bone.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "heartstream/bone-bowl",
+   "section": "esc_comfy",
+   "file": "bone-bowl.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "heartstream/gathering-basket",
+   "section": "esc_comfy",
+   "file": "gathering-basket.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "heartstream/gift-awl",
+   "section": "esc_comfy",
+   "file": "gift-awl.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "heartstream/gift-comb",
+   "section": "esc_comfy",
+   "file": "gift-comb.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "heartstream/gift-flute",
+   "section": "esc_comfy",
+   "file": "gift-flute.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "heartstream/gift-scraper",
+   "section": "esc_comfy",
+   "file": "gift-scraper.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "heartstream/mark-stone",
+   "section": "esc_comfy",
+   "file": "mark-stone.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "heartstream/marrow-lamp",
+   "section": "esc_comfy",
+   "file": "marrow-lamp.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "heartstream/membrane-pillar",
+   "section": "esc_comfy",
+   "file": "membrane-pillar.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "heartstream/oar",
+   "section": "esc_comfy",
+   "file": "oar.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "heartstream/old-carved-hook",
+   "section": "esc_comfy",
+   "file": "old-carved-hook.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "heartstream/raft",
+   "section": "esc_comfy",
+   "file": "raft.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "heartstream/resonant-growth",
+   "section": "esc_comfy",
+   "file": "resonant-growth.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "heartstream/river-boulder",
+   "section": "esc_comfy",
+   "file": "river-boulder.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 9
+  },
+  {
+   "id": "wrymwretch/wyrm-rib",
+   "section": "esc_comfy",
+   "file": "wyrm-rib.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 6
+  }
+ ],
+ "warnings": [
+  "checks: 2 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_03_insert, RF_Cam_Story_04_insert",
+  "patch: op 43 (camera_pose): no clear view: position 1: RF_Fix_OldRaft_1_raft in the way at 1.53 of 2.38 m; position 2: RF_Fix_OldRaft_1_raft in the way at 1.56 of 2.35 m; position 3: RF_Fix_OldRaft_1_raft in the way at 1.39 of 2.26 m; RF_Cam_Detail is left where it was and its still is skipped"
+ ],
+ "log": [
+  "0s built scene: 23 objects, 1204 triangles, 2 cameras",
+  "0s esc heartstream/beast-hold: exterior, 12 pieces, 1 props, 2 scenes, tier 3",
+  "12s prop RF_beast_hold_Prop_old-hook: 1 objects from old-carved-hook.glb",
+  "13s props: 1 swapped, 0 without a usable model",
+  "44s interface: found 0 devices: ",
+  "44s storycam: plan: 15 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "45s storycam: set 15.6 x 15.6 x 10.6 m, interior, floor 0.03; 0 doors, 2 entries, 3 lights, 0 lamps, 0 mirrors",
+  "694s storycam: placed 8 of 15 shots (5246 rays)",
+  "754s checks: 13 cameras looked through, 1 re-aimed, 0 left out",
+  "754s checks: 0 images relinked, 0 missing, 16 objects given a fallback material, 0 black materials",
+  "754s WARNING checks: 2 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_03_insert, RF_Cam_Story_04_insert",
+  "755s patch 0 hide 6 objects with what hangs on them (6): RF_beast_hold_Solid_rib-1, RF_beast_hold_Solid_rib-2, RF_beast_hold_Solid_rib-3, RF_beast_hold_Solid_rib-4 and 2 more",
+  "755s patch 1 hide 3 objects with what hangs on them (3): RF_beast_hold_Solid_fold-1, RF_beast_hold_Solid_fold-2, RF_beast_hold_Solid_fold-3",
+  "755s patch 2 hide 2 objects with what hangs on them (4): RF_beast_hold_Lore_sunk_awl, RF_beast_hold_Lore_sunk_comb",
+  "755s prop RF_Fix_Rib_1: 1 objects from wyrm-rib.glb",
+  "755s patch 3 add_model 6 copies of prop wrymwretch/wyrm-rib, 5.22 x 3.30 x 6.60 m: RF_Fix_Rib_1, RF_Fix_Rib_2, RF_Fix_Rib_3, RF_Fix_Rib_4 and 2 more",
+  "756s prop RF_Fix_OldRaft_1: 1 objects from raft.glb",
+  "756s patch 4 add_model 1 copies of prop heartstream/raft, 4.52 x 5.99 x 3.03 m: RF_Fix_OldRaft_1",
+  "756s patch 5 rotate RF_Fix_OldRaft_1 euler [7, 4, 25]",
+  "757s prop RF_Fix_Pillar_1: 1 objects from membrane-pillar.glb",
+  "757s patch 6 add_model 2 copies of prop heartstream/membrane-pillar, 2.62 x 2.57 x 3.00 m: RF_Fix_Pillar_1, RF_Fix_Pillar_2",
+  "757s prop RF_Fix_ClotBig_1: 1 objects from river-boulder.glb",
+  "757s patch 7 add_model 4 copies of prop heartstream/river-boulder, 2.05 x 2.05 x 1.37 m: RF_Fix_ClotBig_1, RF_Fix_ClotBig_2, RF_Fix_ClotBig_3, RF_Fix_ClotBig_4",
+  "757s patch 8 add_model 5 copies of prop heartstream/river-boulder, 0.75 x 0.75 x 0.59 m: RF_Fix_ClotSmall_1, RF_Fix_ClotSmall_2, RF_Fix_ClotSmall_3, RF_Fix_ClotSmall_4 and 1 more",
+  "758s prop RF_Fix_GrowthTall_1: 1 objects from resonant-growth.glb",
+  "758s patch 9 add_model 1 copies of prop heartstream/resonant-growth, 2.30 x 2.30 x 2.40 m: RF_Fix_GrowthTall_1",
+  "758s patch 10 add_model 1 copies of prop heartstream/resonant-growth, 1.34 x 1.34 x 1.70 m: RF_Fix_GrowthLow_1",
+  "759s prop RF_Fix_BigBone_1: 1 objects from giant-bone.glb",
+  "759s patch 11 add_model 1 copies of prop endless-temple/giant-bone, 2.02 x 2.04 x 0.46 m: RF_Fix_BigBone_1",
+  "759s patch 12 add_model 1 copies of prop endless-temple/giant-bone, 1.52 x 1.57 x 0.40 m: RF_Fix_SmallBone_1",
+  "760s prop RF_Fix_MarkStone_1: 1 objects from mark-stone.glb",
+  "760s patch 13 add_model 2 copies of prop heartstream/mark-stone, 1.29 x 1.29 x 1.30 m: RF_Fix_MarkStone_1, RF_Fix_MarkStone_2",
+  "761s prop RF_Fix_Oar_1: 1 objects from oar.glb",
+  "761s patch 14 add_model 2 copies of prop heartstream/oar, 0.86 x 2.03 x 1.96 m: RF_Fix_Oar_1, RF_Fix_Oar_2",
+  "762s prop RF_Fix_Lamp_1: 1 objects from marrow-lamp.glb",
+  "762s patch 15 add_model 1 copies of prop heartstream/marrow-lamp, 0.68 x 0.76 x 0.80 m: RF_Fix_Lamp_1",
+  "762s patch 16 add_model 1 copies of prop heartstream/marrow-lamp, 0.60 x 0.56 x 0.60 m: RF_Fix_LampSmall_1",
+  "763s prop RF_Fix_Basket_1: 1 objects from gathering-basket.glb",
+  "763s patch 17 add_model 3 copies of prop heartstream/gathering-basket, 0.61 x 0.61 x 0.42 m: RF_Fix_Basket_1, RF_Fix_Basket_2, RF_Fix_Basket_3",
+  "764s prop RF_Fix_Bowl_1: 1 objects from bone-bowl.glb",
+  "764s patch 18 add_model 3 copies of prop heartstream/bone-bowl, 0.36 x 0.36 x 0.17 m: RF_Fix_Bowl_1, RF_Fix_Bowl_2, RF_Fix_Bowl_3",
+  "765s prop RF_Fix_Comb_1: 1 objects from gift-comb.glb",
+  "765s patch 19 add_model 2 copies of prop heartstream/gift-comb, 0.15 x 0.06 x 0.08 m: RF_Fix_Comb_1, RF_Fix_Comb_2",
+  "765s prop RF_Fix_Flute_1: 1 objects from gift-flute.glb",
+  "766s patch 20 add_model 2 copies of prop heartstream/gift-flute, 0.11 x 0.26 x 0.05 m: RF_Fix_Flute_1, RF_Fix_Flute_2",
+  "766s prop RF_Fix_Awl_1: 1 objects from gift-awl.glb",
+  "767s patch 21 add_model 2 copies of prop heartstream/gift-awl, 0.15 x 0.17 x 0.05 m: RF_Fix_Awl_1, RF_Fix_Awl_2",
+  "768s prop RF_Fix_Scraper_1: 1 objects from gift-scraper.glb",
+  "768s patch 22 add_model 2 copies of prop heartstream/gift-scraper, 0.22 x 0.19 x 0.03 m: RF_Fix_Scraper_1, RF_Fix_Scraper_2",
+  "768s patch 23 add_model 1 copies of prop heartstream/old-carved-hook, 0.18 x 0.14 x 0.20 m: RF_Fix_OldHook_1",
+  "768s patch 24 light_set lt-s3_hold-skin-diffuse, lt-s3_hold_turn-skin-diffuse",
+  "768s patch 25 light_set RF_beast_hold_Raft_Glow",
+  "768s patch 26 light_add RF_Fix_Light_Blood1 POINT 55",
+  "768s patch 27 light_add RF_Fix_Light_Blood2 POINT 55",
+  "768s patch 28 light_add RF_Fix_Light_Blood3 POINT 55",
+  "768s patch 29 light_add RF_Fix_Light_Blood4 POINT 55",
+  "768s patch 30 light_add RF_Fix_Light_Blood5 POINT 55",
+  "768s patch 31 light_add RF_Fix_Light_Blood6 POINT 70",
+  "768s patch 32 light_add RF_Fix_Light_Lamp POINT 40",
+  "768s patch 33 light_add RF_Fix_Light_LampSmall POINT 18",
+  "771s patch 34 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "773s patch 35 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "775s patch 36 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted",
+  "777s patch 37 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted",
+  "780s patch 38 camera_pose RF_Cam_Story_04_insert: position 1 of 3 accepted",
+  "782s patch 39 camera_pose RF_Cam_Story_05_leading: position 1 of 3 accepted",
+  "784s patch 40 camera_pose RF_Cam_Story_06_dutch: position 1 of 3 accepted",
+  "786s patch 41 camera_pose RF_Cam_Story_07_leading: position 1 of 3 accepted",
+  "788s patch 42 camera_pose RF_Cam_Story_08_low: position 1 of 3 accepted",
+  "788s patch 43 camera_pose FAILED: no clear view: position 1: RF_Fix_OldRaft_1_raft in the way at 1.53 of 2.38 m; position 2: RF_Fix_OldRaft_1_raft in the way at 1.56 of 2.35 m; position 3: RF_Fix_OldRaft_1_raft in the way at 1.39 of 2.26 m; RF_Cam_Detail is left where it was and its still is skipped",
+  "788s patch beast-hold.json: 43 of 44 ops done, 1 failed",
+  "788s WARNING patch: op 43 (camera_pose): no clear view: position 1: RF_Fix_OldRaft_1_raft in the way at 1.53 of 2.38 m; position 2: RF_Fix_OldRaft_1_raft in the way at 1.56 of 2.35 m; position 3: RF_Fix_OldRaft_1_raft in the way at 1.39 of 2.26 m; RF_Cam_Detail is left where it was and its still is skipped",
+  "789s saved refined.blend: 1204 -> 214492 triangles, 64 objects added"
+ ]
+}
