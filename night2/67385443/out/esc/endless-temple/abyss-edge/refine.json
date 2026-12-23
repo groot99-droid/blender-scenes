@@ -1,0 +1,578 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "endless-temple",
+ "scene": "endless-temple/abyss-edge",
+ "tag": "abyss_edge",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/endless-temple/abyss-edge/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 13:24:45",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 25.9,
+  "measure_after": 0.0,
+  "checks": 1.3,
+  "patch": 9.2,
+  "pack": 0.1,
+  "save": 0.4,
+  "total": 37.2
+ },
+ "tris_before": {
+  "objects": 7,
+  "tris": 1980,
+  "tris_with_instances": 1980
+ },
+ "script": "/workspace/job/refine/esc/endless_temple/refine_endless_temple.py",
+ "refine": {
+  "fits": {
+   "cairn-flat-stones": {
+    "model_dims_m": [
+     1.297,
+     1.282,
+     1.2
+    ],
+    "box_m": [
+     0.667,
+     0.667,
+     1.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.8333,
+    "worst_side_ratio": 1.62
+   },
+   "black-book": {
+    "model_dims_m": [
+     1.262,
+     0.852,
+     0.38
+    ],
+    "box_m": [
+     0.28,
+     0.07,
+     0.38
+    ],
+    "fit_rotation_deg": [
+     0,
+     90,
+     90
+    ],
+    "scale": 0.3011,
+    "worst_side_ratio": 1.63
+   },
+   "candle": {
+    "model_dims_m": [
+     0.295,
+     0.352,
+     0.3
+    ],
+    "box_m": [
+     0.12,
+     0.12,
+     0.3
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.93
+   }
+  },
+  "changed": [
+   "rock-platform -> part of the ground sheet (stone)",
+   "boulder-west -> broken boulder",
+   "boulder-east -> broken boulder",
+   "frost-lip -> left out: a plain white bar; broken rock lines the lip instead",
+   "crack -> left out: a flat dark bar on the rock",
+   "ledge-overhang -> bevelled solid, stone",
+   "abyss: the ground beyond the edge cut away (2997 points)",
+   "abyss: 75 broken rocks along the lip",
+   "prop cairn-flat-stones -> model stone-cairn",
+   "prop black-book -> model black-book",
+   "prop candle -> model candlestick",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 1 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 6 story cameras"
+  ],
+  "kept": [
+   "far-rim: sky backdrop, as built",
+   "mist-below: sky backdrop, as built",
+   "mist-curtain: sky backdrop, as built",
+   "mist-behind: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -3.049,
+     15.54,
+     3.2
+    ],
+    "look_at": [
+     -1.7,
+     -0.333,
+     1.0
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_abyss_return",
+    "why": "the place from a little above head height",
+    "openness": 10.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -4.249,
+     0.198,
+     1.42
+    ],
+    "look_at": [
+     -5.0,
+     3.0,
+     0.55
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_abyss_return",
+    "why": "close on 'cairn-flat-stones' (2 interactions)",
+    "openness": 7.26
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     -2.0,
+     1.6
+    ],
+    "look_at": [
+     0.0,
+     6.0,
+     0.4
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s3_abyss_return",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 8.54
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     1.293,
+     -10.995,
+     2.1
+    ],
+    "look_at": [
+     -1.7,
+     -0.333,
+     0.5
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "s3_abyss_return",
+    "why": "the largest group of props (3: cairn-flat-stones, black-book, candle)",
+    "openness": 9.19
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_dutch",
+   "RF_Cam_Story_06_high"
+  ],
+  "lights": [
+   {
+    "scene": "s3_abyss_dream",
+    "key": "mist-glow",
+    "type": "AREA",
+    "energy": 400,
+    "world_strength": 0.2,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": [
+     "cold-fill"
+    ]
+   },
+   {
+    "scene": "s3_abyss_return",
+    "key": "mist-glow",
+    "type": "AREA",
+    "energy": 400,
+    "world_strength": 0.2,
+    "lights": 3,
+    "fills_above_a_tenth_of_the_key": [
+     "cold-fill"
+    ]
+   }
+  ],
+  "notes": [
+   "exposure: every scene +0.8 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "story: lore prop star_names left out: the surface under it is too steep",
+   "storycam: shot 2 (entrance, arrival) not placed: the subject is not in the arrival frame x6",
+   "storycam: shot 3 (ots, edge) not placed: subject share 0.00 off x97, subject share 1.00 off x33, subject blocked x14",
+   "storycam: shot 9 (leading, boulders) not placed: no candidates"
+  ]
+ },
+ "added_objects": 50,
+ "cameras": {
+  "kept": [
+   "s3_abyss_dream",
+   "s3_abyss_return"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_dutch",
+   "RF_Cam_Story_06_high",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 18,
+  "tris": 154726,
+  "tris_with_instances": 189286
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 12,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.514,
+     "objects": 6,
+     "top_object": "RF_abyss_edge_Prop_cairn-flat-stones_stone-cairn",
+     "top_share": 0.271,
+     "plane_share": 0.243,
+     "thing_share": 0.271,
+     "one_plane": false,
+     "median_m": 3.07
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.653,
+     "objects": 3,
+     "top_object": "RF_abyss_edge_Ground",
+     "top_share": 0.333,
+     "plane_share": 0.34,
+     "thing_share": 0.007,
+     "one_plane": true,
+     "median_m": 4.46
+    },
+    "RF_Cam_Group": {
+     "miss": 0.458,
+     "objects": 8,
+     "top_object": "RF_abyss_edge_Ground",
+     "top_share": 0.493,
+     "plane_share": 0.528,
+     "thing_share": 0.007,
+     "one_plane": false,
+     "median_m": 7.98
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.354,
+     "objects": 7,
+     "top_object": "RF_abyss_edge_Abyss_Face",
+     "top_share": 0.299,
+     "plane_share": 0.396,
+     "thing_share": 0.299,
+     "one_plane": false,
+     "median_m": 14.83
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.514,
+     "objects": 8,
+     "top_object": "RF_abyss_edge_Ground_Apron",
+     "top_share": 0.167,
+     "plane_share": 0.375,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 17.51
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.153,
+     "objects": 7,
+     "top_object": "RF_abyss_edge_Ground",
+     "top_share": 0.465,
+     "plane_share": 0.681,
+     "thing_share": 0.132,
+     "one_plane": false,
+     "median_m": 5.04
+    },
+    "RF_Cam_Story_05_dutch": {
+     "miss": 0.264,
+     "objects": 11,
+     "top_object": "RF_abyss_edge_Ground",
+     "top_share": 0.444,
+     "plane_share": 0.59,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 5.38
+    },
+    "s3_abyss_return": {
+     "miss": 0.653,
+     "objects": 3,
+     "top_object": "RF_abyss_edge_Ground",
+     "top_share": 0.326,
+     "plane_share": 0.347,
+     "thing_share": 0.014,
+     "one_plane": true,
+     "median_m": 5.05
+    },
+    "RF_Cam_Story_02_low": {
+     "miss": 0.424,
+     "objects": 3,
+     "top_object": "RF_abyss_edge_Ground",
+     "top_share": 0.549,
+     "plane_share": 0.549,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 1.18
+    },
+    "RF_Cam_Story_04_high": {
+     "miss": 0.368,
+     "objects": 9,
+     "top_object": "RF_abyss_edge_Ground",
+     "top_share": 0.229,
+     "plane_share": 0.451,
+     "thing_share": 0.174,
+     "one_plane": false,
+     "median_m": 10.57
+    },
+    "RF_Cam_Story_06_high": {
+     "miss": 0.264,
+     "objects": 5,
+     "top_object": "RF_abyss_edge_Ground",
+     "top_share": 0.444,
+     "plane_share": 0.722,
+     "thing_share": 0.014,
+     "one_plane": true,
+     "median_m": 11.59
+    },
+    "s3_abyss_dream": {
+     "miss": 0.653,
+     "objects": 3,
+     "top_object": "RF_abyss_edge_Ground",
+     "top_share": 0.326,
+     "plane_share": 0.347,
+     "thing_share": 0.014,
+     "one_plane": true,
+     "median_m": 5.05
+    }
+   }
+  },
+  "materials": {
+   "objects": 33,
+   "materials": 9,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 1.3
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/endless-temple/abyss-edge.json",
+  "ops": 32,
+  "done": 32,
+  "failed": [],
+  "notes": [
+   "op 14: no surface to give a material (empties?), left alone: RF_Fix_CragBack_1, RF_Fix_CragBack_2, RF_Fix_CragBack_3, RF_Fix_CragBack_4 and 55 more"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_05_dutch",
+   "RF_Cam_Wide",
+   "s3_abyss_dream",
+   "s3_abyss_return"
+  ],
+  "seconds": 9.2
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 56235922,
+ "polyhaven": [
+  {
+   "id": "rock_face_03",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_face_03",
+   "in_catalogue": false,
+   "files": [
+    "rock_face_03_ao_2k.jpg",
+    "rock_face_03_arm_2k.jpg",
+    "rock_face_03_diff_2k.jpg",
+    "rock_face_03_disp_2k.jpg",
+    "rock_face_03_nor_gl_2k.jpg",
+    "rock_face_03_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rock_ground",
+   "type": "texture",
+   "title": "Rock Ground",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_ground",
+   "in_catalogue": true,
+   "files": [
+    "rock_ground_ao_2k.jpg",
+    "rock_ground_arm_2k.jpg",
+    "rock_ground_diff_2k.jpg",
+    "rock_ground_disp_2k.jpg",
+    "rock_ground_nor_gl_2k.jpg",
+    "rock_ground_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "boulder_set",
+   "section": "wdi_meshy",
+   "file": "boulder_set.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 54
+  },
+  {
+   "id": "endless-temple/black-book",
+   "section": "esc_comfy",
+   "file": "black-book.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/candlestick",
+   "section": "esc_comfy",
+   "file": "candlestick.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/stone-cairn",
+   "section": "esc_comfy",
+   "file": "stone-cairn.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/split-boulder",
+   "section": "esc_comfy",
+   "file": "split-boulder.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 5
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 26 objects, 1980 triangles, 2 cameras",
+  "0s esc endless-temple/abyss-edge: exterior, 10 pieces, 3 props, 2 scenes, tier 3",
+  "1s ground: 201 x 141 lines, 27661 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m",
+  "3s prop RF_abyss_edge_Prop_cairn-flat-stones: 1 objects from stone-cairn.glb",
+  "5s prop RF_abyss_edge_Prop_black-book: 1 objects from black-book.glb",
+  "7s prop RF_abyss_edge_Prop_candle: 1 objects from candlestick.glb",
+  "7s props: 3 swapped, 0 without a usable model",
+  "10s story: PROBLEM lore prop star_names left out: the surface under it is too steep",
+  "10s interface: found 0 devices: ",
+  "10s storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "10s storycam: set 20.6 x 20.6 x 12.6 m, exterior, floor -0.25; 0 doors, 2 entries, 3 lights, 0 lamps, 0 mirrors",
+  "26s storycam: placed 6 of 16 shots (5377 rays)",
+  "28s checks: 12 cameras looked through, 0 re-aimed, 0 left out",
+  "28s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "28s patch 0 hide 6 objects with what hangs on them (11): RF_abyss_edge_Solid_ledge-overhang, RF_abyss_edge_Ledge_Rocks_0, RF_abyss_edge_Ledge_Rocks_1, RF_abyss_edge_Ledge_Rocks_2 and 2 more",
+  "28s ph_texture rock_ground: ao, arm, diff, disp, nor_gl, rough",
+  "28s patch 1 texture rock_ground, 5 m, on RF_abyss_edge_Ground, RF_abyss_edge_Ground_Apron",
+  "29s prop RF_Fix_Outcrop_1: 1 objects from boulder_set.glb",
+  "29s patch 2 add_model 1 copies of prop boulder_set, 6.27 x 6.04 x 2.41 m: RF_Fix_Outcrop_1",
+  "29s patch 3 add_model 3 copies of prop boulder_set, 6.50 x 6.36 x 2.36 m: RF_Fix_FaceHigh_1, RF_Fix_FaceHigh_2, RF_Fix_FaceHigh_3",
+  "29s patch 4 add_model 4 copies of prop boulder_set, 6.76 x 7.03 x 2.70 m: RF_Fix_FaceLow_1, RF_Fix_FaceLow_2, RF_Fix_FaceLow_3, RF_Fix_FaceLow_4",
+  "29s patch 5 add_model 4 copies of prop boulder_set, 7.10 x 6.70 x 2.99 m: RF_Fix_FaceFoot_1, RF_Fix_FaceFoot_2, RF_Fix_FaceFoot_3, RF_Fix_FaceFoot_4",
+  "30s patch 6 add_model 16 copies of prop boulder_set, 10.86 x 10.79 x 3.86 m: RF_Fix_Flank_1, RF_Fix_Flank_2, RF_Fix_Flank_3, RF_Fix_Flank_4 and 12 more",
+  "30s patch 7 add_model 4 copies of prop boulder_set, 3.14 x 3.02 x 1.21 m: RF_Fix_LipBig_1, RF_Fix_LipBig_2, RF_Fix_LipBig_3, RF_Fix_LipBig_4",
+  "31s patch 8 add_model 3 copies of prop boulder_set, 1.95 x 2.05 x 0.82 m: RF_Fix_LipMid_1, RF_Fix_LipMid_2, RF_Fix_LipMid_3",
+  "31s patch 9 add_model 3 copies of prop boulder_set, 1.20 x 1.15 x 0.48 m: RF_Fix_LipSmall_1, RF_Fix_LipSmall_2, RF_Fix_LipSmall_3",
+  "31s patch 10 add_model 5 copies of prop boulder_set, 5.93 x 5.97 x 2.12 m: RF_Fix_PlainBig_1, RF_Fix_PlainBig_2, RF_Fix_PlainBig_3, RF_Fix_PlainBig_4 and 1 more",
+  "33s prop RF_Fix_PlainMid_1: 1 objects from split-boulder.glb",
+  "34s patch 11 add_model 5 copies of prop missing-campsites/split-boulder, 2.78 x 2.71 x 0.79 m: RF_Fix_PlainMid_1, RF_Fix_PlainMid_2, RF_Fix_PlainMid_3, RF_Fix_PlainMid_4 and 1 more",
+  "34s patch 12 add_model 5 copies of prop boulder_set, 62.41 x 60.06 x 24.00 m: RF_Fix_CragFar_1, RF_Fix_CragFar_2, RF_Fix_CragFar_3, RF_Fix_CragFar_4 and 1 more",
+  "35s patch 13 add_model 6 copies of prop boulder_set, 28.04 x 27.43 x 10.20 m: RF_Fix_CragBack_1, RF_Fix_CragBack_2, RF_Fix_CragBack_3, RF_Fix_CragBack_4 and 2 more",
+  "35s ph_texture rock_face_03: ao, arm, diff, disp, nor_gl, rough",
+  "35s patch 14 texture rock_face_03, 4 m, on RF_Fix_CragBack_1_Mesh_0, RF_Fix_CragBack_2_Mesh_0, RF_Fix_CragBack_3_Mesh_0, RF_Fix_CragBack_4_Mesh_0 and 56 more",
+  "35s patch 15 rotate RF_abyss_edge_Prop_black-book euler [0, 0, 25]",
+  "35s patch 16 move RF_abyss_edge_Prop_black-book to [0.35, -2.4, 0.004]",
+  "35s patch 17 light_add RF_Fix_Light_Moon SUN 0.4",
+  "35s patch 18 light_add RF_Fix_Light_SkyFill SUN 0.1",
+  "35s patch 19 light_set lt-s3_abyss_dream-cold-fill, lt-s3_abyss_return-cold-fill",
+  "35s patch 20 light_set lt-s3_abyss_dream-mist-glow, lt-s3_abyss_return-mist-glow",
+  "35s patch 21 light_set lt-s3_abyss_return-candle",
+  "35s patch 22 camera_skip RF_Cam_Story_03_insert: third close view of the cairn, looks over the paper-thin edge",
+  "35s patch 23 camera_skip RF_Cam_Story_04_high: framed on the slab ledge",
+  "35s patch 24 camera_skip RF_Cam_Story_06_high: empty plain with a seam across it; Establishing now has this view",
+  "35s patch 25 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "35s patch 26 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted",
+  "36s patch 27 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "36s patch 28 camera_pose RF_Cam_Story_02_low: position 1 of 3 accepted",
+  "36s patch 29 camera_pose RF_Cam_Story_05_dutch: position 1 of 3 accepted",
+  "36s patch 30 camera_pose s3_abyss_dream: position 1 of 3 accepted",
+  "37s patch 31 camera_pose s3_abyss_return: position 1 of 3 accepted",
+  "37s patch abyss-edge.json: 32 of 32 ops done, 0 failed",
+  "37s saved refined.blend: 1980 -> 154726 triangles, 50 objects added"
+ ]
+}
