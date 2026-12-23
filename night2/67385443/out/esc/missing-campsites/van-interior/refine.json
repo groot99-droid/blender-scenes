@@ -1,0 +1,686 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "missing-campsites",
+ "scene": "missing-campsites/van-interior",
+ "tag": "van_interior",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/missing-campsites/van-interior/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 12:06:11",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 39.2,
+  "measure_after": 0.0,
+  "checks": 0.3,
+  "patch": 16.2,
+  "pack": 0.2,
+  "save": 0.8,
+  "total": 57.6
+ },
+ "tris_before": {
+  "objects": 20,
+  "tris": 352,
+  "tris_with_instances": 352
+ },
+ "script": "/workspace/job/refine/esc/missing_campsites/refine_missing_campsites.py",
+ "refine": {
+  "fits": {
+   "van-keys": {
+    "model_dims_m": [
+     0.175,
+     0.162,
+     0.12
+    ],
+    "box_m": [
+     0.08,
+     0.02,
+     0.12
+    ],
+    "fit_rotation_deg": [
+     90,
+     0,
+     0
+    ],
+    "scale": 0.3841,
+    "worst_side_ratio": 2.3
+   },
+   "notebook": {
+    "model_dims_m": [
+     0.997,
+     0.715,
+     0.21
+    ],
+    "box_m": [
+     0.15,
+     0.02,
+     0.21
+    ],
+    "fit_rotation_deg": [
+     90,
+     0,
+     0
+    ],
+    "scale": 0.2102,
+    "worst_side_ratio": 1.49
+   }
+  },
+  "changed": [
+   "side-left-high -> bevelled solid, metal",
+   "side-left-low -> bevelled solid, metal",
+   "side-right-high -> bevelled solid, metal",
+   "side-right-low -> bevelled solid, metal",
+   "rear-door -> bevelled solid, metal",
+   "floor -> floor as a dressed solid, metal",
+   "roof -> ceiling body, fabric",
+   "dashboard -> bevelled solid, metal",
+   "radio -> bevelled solid, metal",
+   "steering-wheel -> bevelled solid, metal",
+   "seat-driver -> bevelled solid, fabric",
+   "seat-passenger -> bevelled solid, fabric",
+   "rear-bench -> bevelled solid, fabric",
+   "rear-bench-back -> bevelled solid, fabric",
+   "mirror -> bevelled solid, metal",
+   "prop van-keys -> model van-keys",
+   "prop notebook -> model notebook",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 3 of 3 things the story leaves behind built and seated",
+   "story: black flecks lifted in 4 baked textures: Material_0.001 (metal flecks 1.8%), Material_0.001 (normal map 0.7% steep: strength 1.0 -> 0.3), Material_0.001 (0.4% black), Material_0 (normal map 0.8% steep: strength 1.0 -> 0.3)",
+   "added screen RF_van_interior_UI_Screen_01 (radio_date.png)",
+   "story cameras: 4 placed from 5 beats"
+  ],
+  "kept": [
+   "window-left: kept as built (emissive glass)",
+   "window-right: kept as built (emissive glass)",
+   "windscreen: kept as built (emissive glass)",
+   "highway: sky backdrop, as built",
+   "treeline-left: sky backdrop, as built",
+   "treeline-right: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -0.285,
+     -1.009,
+     1.244
+    ],
+    "look_at": [
+     0.038,
+     0.938,
+     0.76
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "drive_home",
+    "why": "the whole room from its far corner",
+    "openness": 2.79
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -0.0,
+     0.813,
+     1.174
+    ],
+    "look_at": [
+     0.4,
+     2.0,
+     1.196
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "drive_home",
+    "why": "close on 'notebook' (1 interactions)",
+    "openness": -1.86
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     -1.009,
+     1.1
+    ],
+    "look_at": [
+     0.075,
+     1.875,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "drive_home",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": -0.05
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     0.138,
+     -0.084,
+     1.1
+    ],
+    "look_at": [
+     0.075,
+     1.875,
+     1.44
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "drive_home",
+    "why": "the largest group of props (2: notebook, van-keys)",
+    "openness": -6.8
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert"
+  ],
+  "lights": [
+   {
+    "scene": "drive_home",
+    "key": "sun-ahead",
+    "type": "SUN",
+    "energy": 4.0,
+    "world_strength": 0.7,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "exposure: every scene +2.0 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "still blockout primitives: window-left, window-right, windscreen",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 4 (ots, seat) not placed: outside the set x131, below eye height x28, against or inside geometry x21",
+   "storycam: shot 5 (reveal, seat) not placed: outside the set x87, against or inside geometry x13, no near shape at the frame's side x8",
+   "storycam: shot 7 (reflection, road) not placed: no candidates",
+   "story: hid piece:seat-driver (1 meshes): the story's own stands in its place",
+   "story: hid piece:seat-passenger (1 meshes): the story's own stands in its place",
+   "story: screen radio moved 70 mm across, 1.5 mm out, clear of RF_van_interior_Solid_radio",
+   "contact audit: RF_van_interior_PropFit_notebook sunk 0.0 mm, gap 0.0 mm crosses bo-windscreen"
+  ]
+ },
+ "added_objects": 39,
+ "cameras": {
+  "kept": [
+   "drive_home"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 27,
+  "tris": 164464,
+  "tris_with_instances": 164464
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 9,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.028,
+     "objects": 3,
+     "top_object": "bo-windscreen",
+     "top_share": 0.681,
+     "plane_share": 0.694,
+     "thing_share": 0.681,
+     "one_plane": false,
+     "median_m": 1.32
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.069,
+     "objects": 15,
+     "top_object": "RF_van_interior_Solid_roof",
+     "top_share": 0.132,
+     "plane_share": 0.312,
+     "thing_share": 0.118,
+     "one_plane": false,
+     "median_m": 2.23
+    },
+    "RF_Cam_Group": {
+     "miss": 0.146,
+     "objects": 9,
+     "top_object": "bo-windscreen",
+     "top_share": 0.333,
+     "plane_share": 0.333,
+     "thing_share": 0.333,
+     "one_plane": false,
+     "median_m": 2.18
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.042,
+     "objects": 15,
+     "top_object": "RF_van_interior_WallCore_side-right-low",
+     "top_share": 0.16,
+     "plane_share": 0.312,
+     "thing_share": 0.139,
+     "one_plane": false,
+     "median_m": 2.03
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.0,
+     "objects": 11,
+     "top_object": "RF_van_interior_WallCore_side-left-low",
+     "top_share": 0.139,
+     "plane_share": 0.292,
+     "thing_share": 0.132,
+     "one_plane": false,
+     "median_m": 1.74
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.042,
+     "objects": 14,
+     "top_object": "RF_van_interior_WallCore_side-left-low",
+     "top_share": 0.208,
+     "plane_share": 0.41,
+     "thing_share": 0.188,
+     "one_plane": false,
+     "median_m": 2.45
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_van_interior_Solid_dashboard",
+     "top_share": 0.444,
+     "plane_share": 0.611,
+     "thing_share": 0.444,
+     "one_plane": false,
+     "median_m": 0.55
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.028,
+     "objects": 4,
+     "top_object": "RF_van_interior_Solid_radio",
+     "top_share": 0.403,
+     "plane_share": 0.583,
+     "thing_share": 0.403,
+     "one_plane": false,
+     "median_m": 0.31
+    },
+    "drive_home": {
+     "miss": 0.111,
+     "objects": 13,
+     "top_object": "RF_van_interior_Solid_roof",
+     "top_share": 0.153,
+     "plane_share": 0.264,
+     "thing_share": 0.118,
+     "one_plane": false,
+     "median_m": 2.23
+    }
+   }
+  },
+  "materials": {
+   "objects": 27,
+   "materials": 17,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.3
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/missing-campsites/van-interior.json",
+  "ops": 71,
+  "done": 71,
+  "failed": [],
+  "notes": [
+   "op 61: 11 objects that were not named share these meshes and change too: RF_Fix_PostA_1, RF_Fix_Post_1, RF_Fix_Post_2, RF_Fix_Post_3 and 7 more",
+   "op 63: 3 objects that were not named share these meshes and change too: RF_Fix_Kick_1, RF_Fix_Sill_1, RF_Fix_Sill_2",
+   "op 64: 3 objects that were not named share these meshes and change too: RF_Fix_APillar_1, RF_Fix_APillar_2, RF_Fix_Header_1",
+   "op 65: 1 objects that were not named share these meshes and change too: RF_van_interior_Solid_rear-bench",
+   "op 69: RF_Cam_Fix_Passenger films story frame 1, like RF_Cam_Detail, the nearest camera",
+   "op 70: RF_Cam_Fix_Driver films story frame 1, like RF_Cam_Story_01_establishing, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_Driver",
+   "RF_Cam_Fix_Passenger",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Wide",
+   "drive_home"
+  ],
+  "seconds": 16.2
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 140523246,
+ "polyhaven": [
+  {
+   "id": "asphalt_04",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/asphalt_04",
+   "in_catalogue": false,
+   "files": [
+    "asphalt_04_ao_2k.jpg",
+    "asphalt_04_arm_2k.jpg",
+    "asphalt_04_diff_2k.jpg",
+    "asphalt_04_disp_2k.jpg",
+    "asphalt_04_nor_gl_2k.jpg",
+    "asphalt_04_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "dirty_carpet",
+   "type": "texture",
+   "title": "Dirty Carpet",
+   "authors": "Rohit Seervi",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/dirty_carpet",
+   "in_catalogue": true,
+   "files": [
+    "dirty_carpet_ao_2k.jpg",
+    "dirty_carpet_arm_2k.jpg",
+    "dirty_carpet_diff_2k.jpg",
+    "dirty_carpet_disp_2k.jpg",
+    "dirty_carpet_nor_gl_2k.jpg",
+    "dirty_carpet_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "forest_floor",
+   "type": "texture",
+   "title": "Forest Floor",
+   "authors": "eye-candy.xyz",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/forest_floor",
+   "in_catalogue": true,
+   "files": [
+    "forest_floor_ao_2k.jpg",
+    "forest_floor_arm_2k.jpg",
+    "forest_floor_diff_2k.jpg",
+    "forest_floor_disp_2k.jpg",
+    "forest_floor_nor_gl_2k.jpg",
+    "forest_floor_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "leather_red_02",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/leather_red_02",
+   "in_catalogue": false,
+   "files": [
+    "leather_red_02_ao_2k.jpg",
+    "leather_red_02_arm_2k.jpg",
+    "leather_red_02_disp_2k.jpg",
+    "leather_red_02_nor_gl_2k.jpg",
+    "leather_red_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "leather_white",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/leather_white",
+   "in_catalogue": false,
+   "files": [
+    "leather_white_ao_2k.jpg",
+    "leather_white_arm_2k.jpg",
+    "leather_white_diff_2k.jpg",
+    "leather_white_disp_2k.jpg",
+    "leather_white_nor_gl_2k.jpg",
+    "leather_white_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "man-eater/cab-bench-seat",
+   "section": "esc_comfy",
+   "file": "cab-bench-seat.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "man-eater/dashboard",
+   "section": "esc_comfy",
+   "file": "dashboard.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/steering-wheel",
+   "section": "esc_comfy",
+   "file": "steering-wheel.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/camp-lantern",
+   "section": "esc_comfy",
+   "file": "camp-lantern.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/cooler",
+   "section": "esc_comfy",
+   "file": "cooler.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/firewood-bundle",
+   "section": "esc_comfy",
+   "file": "firewood-bundle.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/hiking-pack",
+   "section": "esc_comfy",
+   "file": "hiking-pack.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/notebook",
+   "section": "esc_comfy",
+   "file": "notebook.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/van-keys",
+   "section": "esc_comfy",
+   "file": "van-keys.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "ph/throw_pillows_01",
+   "section": "library",
+   "file": "throw_pillows_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/tree_small_02",
+   "section": "library",
+   "file": "tree_small_02.glb",
+   "source": "Khronos glTF Blender I/O v4.4.56",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 37
+  },
+  {
+   "id": "stuffed-ones/rag-rug",
+   "section": "esc_comfy",
+   "file": "rag-rug.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "1s built scene: 28 objects, 352 triangles, 1 cameras",
+  "1s esc missing-campsites/van-interior: interior, 21 pieces, 2 props, 1 scenes, tier 3",
+  "4s prop RF_van_interior_Prop_van-keys: 1 objects from van-keys.glb",
+  "6s prop RF_van_interior_Prop_notebook: 1 objects from notebook.glb",
+  "6s props: 2 swapped, 0 without a usable model",
+  "36s interface: found 0 devices: ",
+  "36s storycam: plan: 14 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "36s storycam: set 2.8 x 5.1 x 2.5 m, interior, floor 0.00; 1 doors, 1 entries, 2 lights, 4 lamps, 1 mirrors",
+  "38s storycam: placed 4 of 14 shots (15241 rays)",
+  "40s checks: 9 cameras looked through, 0 re-aimed, 0 left out",
+  "40s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "40s patch 0 rotate bo-window-left euler [0, 90, 0]",
+  "40s patch 1 scale bo-window-left by [1, 100, 100]",
+  "40s patch 2 move bo-window-left to [0, 0, -0.64]",
+  "41s ph_texture forest_floor: ao, arm, diff, disp, nor_gl, rough",
+  "41s patch 3 texture forest_floor, 3 m, on bo-window-left",
+  "41s patch 4 rotate bo-window-right euler [0, 90, 0]",
+  "41s patch 5 scale bo-window-right by [1, 100, 10]",
+  "41s patch 6 move bo-window-right to [-1.85, 0, -0.62]",
+  "41s ph_texture asphalt_04: ao, arm, diff, disp, nor_gl, rough",
+  "41s patch 7 texture asphalt_04, 3 m, on bo-window-right",
+  "41s patch 8 rotate RF_van_interior_Solid_rear-bench-back yaw 90",
+  "41s patch 9 scale RF_van_interior_Solid_rear-bench-back by [100, 0.8, 0.0333]",
+  "41s patch 10 move RF_van_interior_Solid_rear-bench-back to [-1.85, 0, -0.6]",
+  "41s patch 11 material_new RF_Fix_RoadYellow on RF_van_interior_Solid_rear-bench-back",
+  "43s prop RF_Fix_Tree_1: 1 objects from tree_small_02.glb",
+  "43s patch 12 add_model 13 copies of library ph/tree_small_02, 6.28 x 8.26 x 8.00 m: RF_Fix_Tree_1, RF_Fix_Tree_2, RF_Fix_Tree_3, RF_Fix_Tree_4 and 9 more",
+  "43s patch 13 add_model 6 copies of library ph/tree_small_02, 9.58 x 8.63 x 8.50 m: RF_Fix_TreeAheadA_1, RF_Fix_TreeAheadA_2, RF_Fix_TreeAheadA_3, RF_Fix_TreeAheadA_4 and 2 more",
+  "43s patch 14 move RF_Fix_TreeAheadA_1, RF_Fix_TreeAheadA_2, RF_Fix_TreeAheadA_3, RF_Fix_TreeAheadA_4 and 2 more by [0, 12, 0]",
+  "43s patch 15 add_model 6 copies of library ph/tree_small_02, 9.77 x 10.11 x 9.00 m: RF_Fix_TreeAheadB_1, RF_Fix_TreeAheadB_2, RF_Fix_TreeAheadB_3, RF_Fix_TreeAheadB_4 and 2 more",
+  "43s patch 16 move RF_Fix_TreeAheadB_1, RF_Fix_TreeAheadB_2, RF_Fix_TreeAheadB_3, RF_Fix_TreeAheadB_4 and 2 more by [0, 28, 0]",
+  "43s patch 17 add_model 6 copies of library ph/tree_small_02, 10.14 x 9.14 x 9.00 m: RF_Fix_TreeAheadC_1, RF_Fix_TreeAheadC_2, RF_Fix_TreeAheadC_3, RF_Fix_TreeAheadC_4 and 2 more",
+  "43s patch 18 move RF_Fix_TreeAheadC_1, RF_Fix_TreeAheadC_2, RF_Fix_TreeAheadC_3, RF_Fix_TreeAheadC_4 and 2 more by [0, 48, 0]",
+  "44s patch 19 add_model 6 copies of library ph/tree_small_02, 9.65 x 10.71 x 9.50 m: RF_Fix_TreeAheadD_1, RF_Fix_TreeAheadD_2, RF_Fix_TreeAheadD_3, RF_Fix_TreeAheadD_4 and 2 more",
+  "44s patch 20 move RF_Fix_TreeAheadD_1, RF_Fix_TreeAheadD_2, RF_Fix_TreeAheadD_3, RF_Fix_TreeAheadD_4 and 2 more by [0, 78, 0]",
+  "44s patch 21 rotate bo-windscreen euler [15, 0, 0]",
+  "44s patch 22 scale bo-windscreen by [0.05, 2.67, 1.2]",
+  "44s patch 23 duplicate 2 copies of bo-windscreen: RF_Fix_APillar_1, RF_Fix_APillar_2",
+  "44s patch 24 scale bo-windscreen by [0.4, 1, 1]",
+  "44s patch 25 move bo-windscreen to [0, 2.08, 1.48]",
+  "44s patch 26 duplicate 1 copies of bo-windscreen: RF_Fix_Header_1",
+  "44s patch 27 scale RF_Fix_Header_1 by [54, 1.8, 0.1]",
+  "44s patch 28 duplicate 1 copies of RF_van_interior_WallCore_side-left-high: RF_Fix_PostA_1",
+  "44s patch 29 scale RF_Fix_PostA_1 by [0.875, 0.02, 5.6]",
+  "44s patch 30 duplicate 9 copies of RF_Fix_PostA_1: RF_Fix_Post_1, RF_Fix_Post_2, RF_Fix_Post_3, RF_Fix_Post_4 and 5 more",
+  "44s patch 31 scale RF_van_interior_WallCore_rear-door by [1, 1, 0.526]",
+  "44s patch 32 move RF_van_interior_WallCore_rear-door to [0, -2.25, 0.5]",
+  "44s patch 33 duplicate 1 copies of RF_van_interior_WallCore_side-left-high: RF_Fix_RearRail_1",
+  "44s patch 34 scale RF_Fix_RearRail_1 by [1, 0.48, 1.87]",
+  "44s patch 35 duplicate 1 copies of RF_van_interior_Solid_dashboard: RF_Fix_Kick_1",
+  "44s patch 36 scale RF_Fix_Kick_1 by [1.02, 0.24, 3.36]",
+  "44s patch 37 duplicate 2 copies of RF_van_interior_Solid_dashboard: RF_Fix_Sill_1, RF_Fix_Sill_2",
+  "44s patch 38 scale RF_Fix_Sill_1 by [0.052, 9, 0.14]",
+  "44s patch 39 scale RF_Fix_Sill_2 by [0.052, 9, 0.14]",
+  "44s patch 40 duplicate 1 copies of RF_van_interior_Solid_rear-bench: RF_Fix_CardA_1",
+  "44s patch 41 scale RF_Fix_CardA_1 by [0.0125, 1.917, 1.11]",
+  "44s patch 42 duplicate 3 copies of RF_Fix_CardA_1: RF_Fix_Card_1, RF_Fix_Card_2, RF_Fix_Card_3",
+  "44s patch 43 hide 5 objects with what hangs on them (5): RF_van_interior_Story_seat-driver-x, RF_van_interior_Story_seat-driver-x_back, RF_van_interior_Story_seat-passenger-x, RF_van_interior_Story_seat-passenger-x_back and 1 more",
+  "45s prop RF_Fix_Seat_1: 1 objects from cab-bench-seat.glb",
+  "45s patch 44 add_model 4 copies of prop man-eater/cab-bench-seat, 0.90 x 0.77 x 0.80 m: RF_Fix_Seat_1, RF_Fix_Seat_2, RF_Fix_Seat_3, RF_Fix_Seat_4",
+  "47s prop RF_Fix_Wheel_1: 1 objects from steering-wheel.glb",
+  "47s patch 45 add_model 1 copies of prop man-eater/steering-wheel, 0.45 x 0.33 x 0.26 m: RF_Fix_Wheel_1",
+  "48s prop RF_Fix_Dash_1: 1 objects from dashboard.glb",
+  "48s patch 46 add_model 1 copies of prop man-eater/dashboard, 2.06 x 1.41 x 1.05 m: RF_Fix_Dash_1",
+  "48s patch 47 scale RF_Fix_Dash_1 by [1, 0.535, 1.066]",
+  "48s patch 48 move RF_van_interior_Solid_dashboard to [0, 2.2, 0.945]",
+  "48s patch 49 hide 1 objects with what hangs on them (1): RF_van_interior_Solid_rear-bench",
+  "48s patch 50 move RF_van_interior_PropFit_van-keys by [0.03, -0.055, 0]",
+  "48s patch 51 move RF_van_interior_Solid_mirror by [0, -0.055, -0.04]",
+  "48s patch 52 material_new RF_Fix_MirrorGlass on RF_van_interior_Solid_mirror",
+  "49s prop RF_Fix_Rug_1: 1 objects from rag-rug.glb",
+  "49s patch 53 add_model 1 copies of prop stuffed-ones/rag-rug, 0.91 x 0.95 x 0.09 m: RF_Fix_Rug_1",
+  "49s patch 54 scale RF_Fix_Rug_1 by [1, 1, 0.25]",
+  "51s prop RF_Fix_Cooler_1: 1 objects from cooler.glb",
+  "51s patch 55 add_model 1 copies of prop missing-campsites/cooler, 0.33 x 0.52 x 0.35 m: RF_Fix_Cooler_1",
+  "52s prop RF_Fix_Firewood_1: 1 objects from firewood-bundle.glb",
+  "52s patch 56 add_model 1 copies of prop missing-campsites/firewood-bundle, 0.50 x 0.39 x 0.27 m: RF_Fix_Firewood_1",
+  "54s prop RF_Fix_Pack_1: 1 objects from hiking-pack.glb",
+  "54s patch 57 add_model 1 copies of prop missing-campsites/hiking-pack, 0.47 x 0.46 x 0.58 m: RF_Fix_Pack_1",
+  "55s prop RF_Fix_Lantern_1: 1 objects from camp-lantern.glb",
+  "55s patch 58 add_model 1 copies of prop missing-campsites/camp-lantern, 0.15 x 0.14 x 0.27 m: RF_Fix_Lantern_1",
+  "55s prop RF_Fix_Pillows_1: 2 objects from throw_pillows_01.glb",
+  "56s patch 59 add_model 1 copies of library ph/throw_pillows_01, 0.60 x 0.37 x 0.26 m: RF_Fix_Pillows_1",
+  "56s ph_texture leather_red_02: ao, arm, disp, nor_gl, rough",
+  "56s patch 60 texture leather_red_02, 0.8 m, on RF_van_interior_WallCore_side-left-low, RF_van_interior_WallCore_side-right-low, RF_van_interior_WallCore_rear-door",
+  "56s ph_texture leather_white: ao, arm, diff, disp, nor_gl, rough",
+  "56s patch 61 texture leather_white, 0.8 m, on RF_van_interior_WallCore_side-left-high, RF_van_interior_WallCore_side-right-high, RF_van_interior_Solid_roof",
+  "56s ph_texture dirty_carpet: ao, arm, diff, disp, nor_gl, rough",
+  "56s patch 62 texture dirty_carpet, 1 m, on RF_van_interior_Solid_floor",
+  "56s patch 63 material_new RF_Fix_DashVinyl on RF_van_interior_Solid_dashboard",
+  "56s patch 64 material_new RF_Fix_FrameTrim on bo-windscreen",
+  "56s patch 65 material_new RF_Fix_CreamPanel on RF_Fix_CardA_1, RF_Fix_Card_1, RF_Fix_Card_2, RF_Fix_Card_3",
+  "56s patch 66 camera_pose RF_Cam_Group: position 1 of 3 accepted",
+  "56s patch 67 camera_pose RF_Cam_Detail: position 1 of 3 accepted",
+  "56s patch 68 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted",
+  "56s patch 69 camera_add RF_Cam_Fix_Passenger: position 1 of 3 accepted",
+  "57s patch 70 camera_add RF_Cam_Fix_Driver: position 1 of 3 accepted",
+  "57s patch van-interior.json: 71 of 71 ops done, 0 failed",
+  "58s saved refined.blend: 352 -> 164464 triangles, 39 objects added"
+ ]
+}
