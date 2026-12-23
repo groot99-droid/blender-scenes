@@ -1,0 +1,575 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "stuffed-ones",
+ "scene": "stuffed-ones/creek-trail",
+ "tag": "creek_trail",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/stuffed-ones/creek-trail/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 11:31:39",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 87.6,
+  "measure_after": 0.1,
+  "checks": 1.2,
+  "patch": 21.6,
+  "pack": 0.0,
+  "save": 0.8,
+  "total": 111.7
+ },
+ "tris_before": {
+  "objects": 18,
+  "tris": 3232,
+  "tris_with_instances": 3232
+ },
+ "script": "/workspace/job/refine/esc/stuffed_ones/refine_stuffed_ones.py",
+ "refine": {
+  "fits": {
+   "camera": {
+    "model_dims_m": [
+     0.14,
+     0.075,
+     0.099
+    ],
+    "box_m": [
+     0.14,
+     0.08,
+     0.09
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9892,
+    "worst_side_ratio": 1.09
+   }
+  },
+  "changed": [
+   "path-ground -> part of the ground sheet (soil)",
+   "creek -> water surface over a lowered bed",
+   "swimming-hole -> water surface over a lowered bed",
+   "bank-west -> part of the ground sheet (grass)",
+   "bank-east -> part of the ground sheet (grass)",
+   "gravel-bar -> part of the ground sheet (gravel)",
+   "tree-1 -> instanced pine",
+   "tree-2 -> instanced pine",
+   "tree-3 -> instanced pine",
+   "tree-4 -> instanced pine",
+   "tree-5 -> instanced pine",
+   "tree-6 -> instanced pine",
+   "tree-7 -> instanced pine",
+   "tree-8 -> instanced pine",
+   "boulder -> broken boulder",
+   "fallen-log -> a real log with bark and end grain",
+   "boulder-moss -> bevelled solid, grass",
+   "prop camera -> model film-camera",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 2 of 2 things the story leaves behind built and seated",
+   "story: black flecks lifted in 2 baked textures: Material_0 (normal map 0.7% steep: strength 1.0 -> 0.3), Material_0 (0.6% black)",
+   "story cameras: 5 placed from 6 beats"
+  ],
+  "kept": [
+   "canopy: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     6.725,
+     99.448,
+     4.1
+    ],
+    "look_at": [
+     2.5,
+     112.0,
+     1.9
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "a3_trail_creek",
+    "why": "the place from a little above head height",
+    "openness": 10.17
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     2.484,
+     110.7,
+     1.9
+    ],
+    "look_at": [
+     2.5,
+     112.0,
+     0.95
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "a3_trail_creek",
+    "why": "close on 'camera' (2 interactions)",
+    "openness": 3.54
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -1.0,
+     -180.0,
+     1.6
+    ],
+    "look_at": [
+     -1.0,
+     -130,
+     1.2
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "a3_trail_creek",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 8.39
+   },
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_02_high",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_dutch"
+  ],
+  "lights": [
+   {
+    "scene": "a3_trail_creek",
+    "key": "midday-sun",
+    "type": "SUN",
+    "energy": 4.5,
+    "world_strength": 0.6,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "prop 'camera' moved -0.224 m to stand on what is under it",
+   "exposure: every scene +1.5 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 1 (establishing, place) not placed: too few things in frame x3, foreground covers 38% of the frame x2, foreground covers 44% of the frame x2",
+   "storycam: shot 2 (entrance, arrival) not placed: foreground covers 44% of the frame x1, foreground covers 53% of the frame x1, foreground covers 42% of the frame x1",
+   "storycam: shot 4 (reveal, hole) not placed: below eye height x53, outside the set x46, subject blocked x12",
+   "storycam: shot 7 (leading, path) not placed: no candidates",
+   "story contact: wet-rock seated at (slid attempt 25); STILL CROSSES RF_creek_trail_Ground; draped 121 vertices (sunk None mm, gap None mm)"
+  ]
+ },
+ "added_objects": 30,
+ "cameras": {
+  "kept": [
+   "a3_trail_creek"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_02_high",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_dutch",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 15,
+  "tris": 1141774,
+  "tris_with_instances": 95209054
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 9,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_creek_trail_Boulder_Rock_0_piece",
+     "top_share": 0.431,
+     "plane_share": 0.542,
+     "thing_share": 0.431,
+     "one_plane": false,
+     "median_m": 3.35
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.194,
+     "objects": 7,
+     "top_object": "RF_creek_trail_Ground",
+     "top_share": 0.361,
+     "plane_share": 0.403,
+     "thing_share": 0.243,
+     "one_plane": false,
+     "median_m": 7.52
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.326,
+     "objects": 5,
+     "top_object": "RF_creek_trail_Ground",
+     "top_share": 0.361,
+     "plane_share": 0.444,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 13.96
+    },
+    "RF_Cam_Story_01_insert": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_creek_trail_Boulder_Rock_0_piece",
+     "top_share": 0.486,
+     "plane_share": 0.556,
+     "thing_share": 0.486,
+     "one_plane": false,
+     "median_m": 0.68
+    },
+    "RF_Cam_Story_02_high": {
+     "miss": 0.16,
+     "objects": 7,
+     "top_object": "RF_creek_trail_Ground",
+     "top_share": 0.417,
+     "plane_share": 0.66,
+     "thing_share": 0.111,
+     "one_plane": false,
+     "median_m": 11.04
+    },
+    "RF_Cam_Story_03_low": {
+     "miss": 0.292,
+     "objects": 5,
+     "top_object": "RF_creek_trail_FallenLog_Log",
+     "top_share": 0.319,
+     "plane_share": 0.312,
+     "thing_share": 0.319,
+     "one_plane": false,
+     "median_m": 1.71
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_creek_trail_Boulder_Rock_0_piece",
+     "top_share": 0.792,
+     "plane_share": 0.799,
+     "thing_share": 0.792,
+     "one_plane": false,
+     "median_m": 0.43
+    },
+    "RF_Cam_Story_05_dutch": {
+     "miss": 0.09,
+     "objects": 7,
+     "top_object": "RF_creek_trail_Ground",
+     "top_share": 0.299,
+     "plane_share": 0.493,
+     "thing_share": 0.125,
+     "one_plane": false,
+     "median_m": 4.33
+    },
+    "a3_trail_creek": {
+     "miss": 0.188,
+     "objects": 7,
+     "top_object": "RF_creek_trail_Ground",
+     "top_share": 0.361,
+     "plane_share": 0.403,
+     "thing_share": 0.299,
+     "one_plane": false,
+     "median_m": 6.87
+    }
+   }
+  },
+  "materials": {
+   "objects": 20,
+   "materials": 16,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 1.1
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/stuffed-ones/creek-trail.json",
+  "ops": 30,
+  "done": 30,
+  "failed": [],
+  "notes": [
+   "op 11: grass_medium_02: 1 helper part(s) of the model file kept out of the render (RF_Fix_Grass_1_grass_medium_02_geometry_nodes)"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_02_high",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_dutch",
+   "RF_Cam_Wide",
+   "a3_trail_creek"
+  ],
+  "seconds": 21.6
+ },
+ "unpacked_images": [],
+ "linked_libraries": [
+  "/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/fern_02/fern_02_1k.blend",
+  "/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/grass_medium_02/grass_medium_02_1k.blend"
+ ],
+ "refined_bytes": 88928486,
+ "polyhaven": [
+  {
+   "id": "dry_branches_medium_01",
+   "type": "model",
+   "title": "Dry Branches Medium 01",
+   "authors": "Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/dry_branches_medium_01",
+   "in_catalogue": true,
+   "files": [
+    "dry_branches_medium_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "fern_02",
+   "type": "model",
+   "title": "Fern 02",
+   "authors": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/fern_02",
+   "in_catalogue": true,
+   "files": [
+    "fern_02_1k.blend"
+   ]
+  },
+  {
+   "id": "forrest_ground_01",
+   "type": "texture",
+   "title": "Forest Ground 01",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/forrest_ground_01",
+   "in_catalogue": true,
+   "files": [
+    "forrest_ground_01_ao_2k.jpg",
+    "forrest_ground_01_arm_2k.jpg",
+    "forrest_ground_01_diff_2k.jpg",
+    "forrest_ground_01_disp_2k.jpg",
+    "forrest_ground_01_nor_gl_2k.jpg",
+    "forrest_ground_01_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "grass_medium_02",
+   "type": "model",
+   "title": "Grass Medium 02",
+   "authors": "Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/grass_medium_02",
+   "in_catalogue": true,
+   "files": [
+    "grass_medium_02_1k.blend"
+   ]
+  },
+  {
+   "id": "mossy_rock",
+   "type": "texture",
+   "title": "Mossy Rock",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/mossy_rock",
+   "in_catalogue": true,
+   "files": [
+    "mossy_rock_ao_2k.jpg",
+    "mossy_rock_arm_2k.jpg",
+    "mossy_rock_diff_2k.jpg",
+    "mossy_rock_disp_2k.jpg",
+    "mossy_rock_nor_gl_2k.jpg",
+    "mossy_rock_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rock_moss_set_01",
+   "type": "model",
+   "title": "Rock Moss Set 01",
+   "authors": "Kless Gyzen",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_moss_set_01",
+   "in_catalogue": true,
+   "files": [
+    "rock_moss_set_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "tree_stump_01",
+   "type": "model",
+   "title": "Tree Stump 01",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/tree_stump_01",
+   "in_catalogue": true,
+   "files": [
+    "tree_stump_01_1k.gltf"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "dry_branches_medium_01",
+   "section": "polyhaven",
+   "file": "dry_branches_medium_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 6
+  },
+  {
+   "id": "fern_02",
+   "section": "polyhaven",
+   "file": "fern_02_1k.blend",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 55
+  },
+  {
+   "id": "grass_medium_02",
+   "section": "polyhaven",
+   "file": "grass_medium_02_1k.blend",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 20
+  },
+  {
+   "id": "hollow_log",
+   "section": "wdi_meshy",
+   "file": "hollow_log.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "missing-campsites/split-boulder",
+   "section": "esc_comfy",
+   "file": "split-boulder.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "rock_moss_set_01",
+   "section": "polyhaven",
+   "file": "rock_moss_set_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 5
+  },
+  {
+   "id": "stuffed-ones/film-camera",
+   "section": "esc_comfy",
+   "file": "film-camera.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "tree_stump_01",
+   "section": "polyhaven",
+   "file": "tree_stump_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 4
+  }
+ ],
+ "warnings": [
+  "the file links 2 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/fern_02/fern_02_1k.blend; /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/grass_medium_02/grass_medium_02_1k.blend"
+ ],
+ "log": [
+  "0s built scene: 25 objects, 3232 triangles, 1 cameras",
+  "0s esc stuffed-ones/creek-trail: exterior, 18 pieces, 1 props, 1 scenes, tier 3",
+  "6s ground: 166 x 1317 lines, 202615 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m",
+  "12s trees: 700 instances in 1 groups",
+  "13s prop RF_creek_trail_Prop_camera: 1 objects from film-camera.glb",
+  "14s props: 1 swapped, 0 without a usable model",
+  "44s interface: found 0 devices: ",
+  "44s storycam: plan: 15 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "44s storycam: set 15.6 x 400.6 x 15.6 m, exterior, floor -0.01; 0 doors, 1 entries, 2 lights, 0 lamps, 0 mirrors",
+  "87s storycam: placed 5 of 15 shots (32231 rays)",
+  "89s checks: 9 cameras looked through, 0 re-aimed, 0 left out",
+  "89s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "89s ph_texture forrest_ground_01: ao, arm, diff, disp, nor_gl, rough",
+  "89s patch 0 texture forrest_ground_01, 2.6 m, on RF_creek_trail_Ground, RF_creek_trail_Ground_Apron",
+  "89s ph_texture mossy_rock: ao, arm, diff, disp, nor_gl, rough",
+  "89s patch 1 texture mossy_rock, 1.6 m, on RF_creek_trail_Boulder_Rock_0_piece",
+  "89s patch 2 hide 1 objects with what hangs on them (1): RF_creek_trail_Story_wet-rock",
+  "89s patch 3 hide 1 objects with what hangs on them (1): RF_creek_trail_Solid_boulder-moss",
+  "90s prop RF_Fix_SplitBoulder_1: 1 objects from split-boulder.glb",
+  "91s patch 4 add_model 3 copies of prop missing-campsites/split-boulder, 2.77 x 3.13 x 0.93 m: RF_Fix_SplitBoulder_1, RF_Fix_SplitBoulder_2, RF_Fix_SplitBoulder_3",
+  "91s patch 5 duplicate 30 copies of RF_creek_trail_Boulder_Rock_0_piece: RF_Fix_PoolRock_1, RF_Fix_PoolRock_2, RF_Fix_PoolRock_3, RF_Fix_PoolRock_4 and 26 more",
+  "91s patch 6 duplicate 14 copies of RF_creek_trail_Boulder_Rock_0_piece: RF_Fix_BankRock_1, RF_Fix_BankRock_2, RF_Fix_BankRock_3, RF_Fix_BankRock_4 and 10 more",
+  "91s patch 7 duplicate 17 copies of RF_creek_trail_Boulder_Rock_0_piece: RF_Fix_TrailRock_1, RF_Fix_TrailRock_2, RF_Fix_TrailRock_3, RF_Fix_TrailRock_4 and 13 more",
+  "91s patch 8 duplicate 12 copies of RF_creek_trail_Boulder_Rock_0_piece: RF_Fix_TrailRockB_1, RF_Fix_TrailRockB_2, RF_Fix_TrailRockB_3, RF_Fix_TrailRockB_4 and 8 more",
+  "91s patch 9 duplicate 2 copies of RF_creek_trail_FallenLog_Log: RF_Fix_Deadfall_1, RF_Fix_Deadfall_2",
+  "91s prop RF_Fix_Fern_1: 4 objects from fern_02_1k.blend",
+  "92s patch 10 add_model 24 copies of prop fern_02, 2.70 x 2.76 x 0.55 m: RF_Fix_Fern_1, RF_Fix_Fern_2, RF_Fix_Fern_3, RF_Fix_Fern_4 and 20 more",
+  "93s prop RF_Fix_Grass_1: 11 objects from grass_medium_02_1k.blend",
+  "96s patch 11 add_model 20 copies of prop grass_medium_02, 1.93 x 2.94 x 0.74 m: RF_Fix_Grass_1, RF_Fix_Grass_2, RF_Fix_Grass_3, RF_Fix_Grass_4 and 16 more",
+  "98s patch 12 add_model 13 copies of prop fern_02, 2.54 x 2.22 x 0.55 m: RF_Fix_RidgeFern_1, RF_Fix_RidgeFern_2, RF_Fix_RidgeFern_3, RF_Fix_RidgeFern_4 and 9 more",
+  "100s patch 13 add_model 18 copies of prop fern_02, 2.77 x 2.42 x 0.60 m: RF_Fix_BankTopFern_1, RF_Fix_BankTopFern_2, RF_Fix_BankTopFern_3, RF_Fix_BankTopFern_4 and 14 more",
+  "101s prop RF_Fix_MossRocks_1: 6 objects from rock_moss_set_01_1k.gltf",
+  "102s patch 14 add_model 5 copies of prop rock_moss_set_01, 2.57 x 2.49 x 0.49 m: RF_Fix_MossRocks_1, RF_Fix_MossRocks_2, RF_Fix_MossRocks_3, RF_Fix_MossRocks_4 and 1 more",
+  "103s prop RF_Fix_Stump_1: 1 objects from tree_stump_01_1k.gltf",
+  "103s patch 15 add_model 4 copies of prop tree_stump_01, 1.82 x 1.85 x 0.50 m: RF_Fix_Stump_1, RF_Fix_Stump_2, RF_Fix_Stump_3, RF_Fix_Stump_4",
+  "104s prop RF_Fix_Branches_1: 3 objects from dry_branches_medium_01_1k.gltf",
+  "105s patch 16 add_model 6 copies of prop dry_branches_medium_01, 1.42 x 1.54 x 0.39 m: RF_Fix_Branches_1, RF_Fix_Branches_2, RF_Fix_Branches_3, RF_Fix_Branches_4 and 2 more",
+  "106s prop RF_Fix_HollowLog_1: 1 objects from hollow_log.glb",
+  "106s patch 17 add_model 2 copies of prop hollow_log, 2.14 x 2.90 x 1.33 m: RF_Fix_HollowLog_1, RF_Fix_HollowLog_2",
+  "106s patch 18 duplicate 8 copies of RF_creek_trail_Pine_trunk_3_piece: RF_Fix_PineA_1, RF_Fix_PineA_2, RF_Fix_PineA_3, RF_Fix_PineA_4 and 4 more",
+  "106s patch 19 duplicate 7 copies of RF_creek_trail_Pine_trunk_2_piece: RF_Fix_PineB_1, RF_Fix_PineB_2, RF_Fix_PineB_3, RF_Fix_PineB_4 and 3 more",
+  "106s patch 20 duplicate 6 copies of RF_creek_trail_Pine_trunk_1_piece: RF_Fix_PineC_1, RF_Fix_PineC_2, RF_Fix_PineC_3, RF_Fix_PineC_4 and 2 more",
+  "106s patch 21 duplicate 2 copies of RF_creek_trail_Pine_trunk_0: RF_Fix_Forest0_1, RF_Fix_Forest0_2",
+  "106s patch 22 duplicate 2 copies of RF_creek_trail_Pine_trunk_1: RF_Fix_Forest1_1, RF_Fix_Forest1_2",
+  "107s patch 23 duplicate 2 copies of RF_creek_trail_Pine_trunk_2: RF_Fix_Forest2_1, RF_Fix_Forest2_2",
+  "107s patch 24 exposure -1.50 -> -0.90",
+  "108s patch 25 camera_pose RF_Cam_Wide: position 1 of 4 accepted",
+  "108s patch 26 camera_pose RF_Cam_Entrance: position 1 of 4 accepted",
+  "109s patch 27 camera_pose RF_Cam_Story_02_high: position 1 of 4 accepted",
+  "110s patch 28 camera_pose RF_Cam_Story_03_low: position 1 of 4 accepted",
+  "111s patch 29 camera_pose RF_Cam_Story_05_dutch: position 1 of 4 accepted",
+  "111s patch creek-trail.json: 30 of 30 ops done, 0 failed",
+  "111s WARNING the file links 2 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/fern_02/fern_02_1k.blend; /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/grass_medium_02/grass_medium_02_1k.blend",
+  "112s saved refined.blend: 3232 -> 1141774 triangles, 30 objects added"
+ ]
+}
