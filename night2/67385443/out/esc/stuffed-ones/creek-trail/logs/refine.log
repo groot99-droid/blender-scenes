@@ -1,0 +1,100 @@
+00:02.801  blend            | Read blend: "/workspace/job/out/esc/stuffed-ones/creek-trail/built.blend"
+[rf    0s] built scene: 25 objects, 3232 triangles, 1 cameras
+[rf    0s] esc stuffed-ones/creek-trail: exterior, 18 pieces, 1 props, 1 scenes, tier 3
+[rf   12s] ground: 166 x 1317 lines, 202615 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m
+[rf   19s] trees: 700 instances in 1 groups
+12:35:09 | INFO: Data are loaded, start creating Blender stuff
+12:35:09 | INFO: Blender create Mesh node film-camera
+12:35:11 | INFO: glTF import finished in 1.95s
+[rf   24s] prop RF_creek_trail_Prop_camera: 1 objects from film-camera.glb
+[rf   25s] props: 1 swapped, 0 without a usable model
+[rf   71s] interface: found 0 devices: 
+[rf   71s] storycam: plan: 15 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)
+[rf   71s] storycam: set 15.6 x 400.6 x 15.6 m, exterior, floor -0.01; 0 doors, 1 entries, 2 lights, 0 lamps, 0 mirrors
+[rf  126s] storycam: placed 5 of 15 shots (32231 rays)
+[rf  129s] checks: 9 cameras looked through, 0 re-aimed, 0 left out
+[rf  129s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf  129s] ph_texture forrest_ground_01: ao, arm, diff, disp, nor_gl, rough
+[rf  129s] patch 0 texture forrest_ground_01, 2.6 m, on RF_creek_trail_Ground, RF_creek_trail_Ground_Apron, RF_creek_trail_Solid_boulder-moss
+[rf  129s] ph_texture mossy_rock: ao, arm, diff, disp, nor_gl, rough
+[rf  129s] patch 1 texture mossy_rock, 1.6 m, on RF_creek_trail_Boulder_Rock_0_piece
+[rf  129s] patch 2 hide 1 objects with what hangs on them (1): RF_creek_trail_Story_wet-rock
+[rf  129s] patch 3 scale RF_creek_trail_Ground by [1, 1, 0.7]
+[rf  129s] patch 4 scale RF_creek_trail_Ground_Apron by [1, 1, 0.7]
+[rf  129s] patch 5 duplicate 1 copies of RF_creek_trail_Ground_Apron: RF_Fix_BankW_1
+[rf  129s] patch 6 duplicate 1 copies of RF_creek_trail_Ground_Apron: RF_Fix_BankE_1
+[rf  129s] patch 7 scale RF_Fix_BankE_1 by [1, 1, 1.3]
+[rf  129s] patch 8 duplicate 33 copies of RF_creek_trail_Solid_boulder-moss: RF_Fix_MoundW_1, RF_Fix_MoundW_2, RF_Fix_MoundW_3, RF_Fix_MoundW_4 and 29 more
+[rf  129s] patch 9 duplicate 35 copies of RF_creek_trail_Solid_boulder-moss: RF_Fix_MoundE_1, RF_Fix_MoundE_2, RF_Fix_MoundE_3, RF_Fix_MoundE_4 and 31 more
+[rf  129s] patch 10 hide 1 objects with what hangs on them (1): RF_creek_trail_Solid_boulder-moss
+12:36:56 | INFO: Data are loaded, start creating Blender stuff
+12:36:56 | INFO: Blender create Mesh node split-boulder
+12:36:57 | INFO: glTF import finished in 0.58s
+[rf  130s] prop RF_Fix_SplitBoulder_1: 1 objects from split-boulder.glb
+[rf  130s] patch 11 add_model 3 copies of prop missing-campsites/split-boulder, 2.77 x 3.13 x 0.93 m: RF_Fix_SplitBoulder_1, RF_Fix_SplitBoulder_2, RF_Fix_SplitBoulder_3
+[rf  130s] patch 12 duplicate 30 copies of RF_creek_trail_Boulder_Rock_0_piece: RF_Fix_PoolRock_1, RF_Fix_PoolRock_2, RF_Fix_PoolRock_3, RF_Fix_PoolRock_4 and 26 more
+[rf  130s] patch 13 duplicate 16 copies of RF_creek_trail_Boulder_Rock_0_piece: RF_Fix_BankRock_1, RF_Fix_BankRock_2, RF_Fix_BankRock_3, RF_Fix_BankRock_4 and 12 more
+[rf  130s] patch 14 duplicate 19 copies of RF_creek_trail_Boulder_Rock_0_piece: RF_Fix_TrailRock_1, RF_Fix_TrailRock_2, RF_Fix_TrailRock_3, RF_Fix_TrailRock_4 and 15 more
+[rf  130s] patch 15 duplicate 7 copies of RF_creek_trail_Boulder_Rock_0_piece: RF_Fix_TrailRockB_1, RF_Fix_TrailRockB_2, RF_Fix_TrailRockB_3, RF_Fix_TrailRockB_4 and 3 more
+12:36:57 | INFO: Data are loaded, start creating Blender stuff
+12:36:57 | INFO: Blender create Mesh node 0
+12:36:58 | INFO: glTF import finished in 0.21s
+[rf  130s] prop RF_Fix_CreekLog_1: 1 objects from hollow_log.glb
+[rf  130s] patch 16 add_model 1 copies of prop hollow_log, 4.78 x 3.29 x 2.26 m: RF_Fix_CreekLog_1
+[rf  130s] patch 17 scale RF_Fix_CreekLog_1 by [1, 0.6, 0.6]
+[rf  130s] patch 18 duplicate 2 copies of RF_Fix_CreekLog_1: RF_Fix_Deadfall_1, RF_Fix_Deadfall_2
+[rf  130s] patch 19 hide 1 objects with what hangs on them (1): RF_creek_trail_FallenLog_Log
+[rf  130s] prop RF_Fix_Fern_1: 4 objects from fern_02_1k.blend
+[rf  131s] patch 20 add_model 16 copies of prop fern_02, 3.15 x 3.12 x 0.55 m: RF_Fix_Fern_1, RF_Fix_Fern_2, RF_Fix_Fern_3, RF_Fix_Fern_4 and 12 more
+[rf  134s] patch 21 add_model 37 copies of prop fern_02, 2.42 x 2.77 x 0.60 m: RF_Fix_SlopeFern_1, RF_Fix_SlopeFern_2, RF_Fix_SlopeFern_3, RF_Fix_SlopeFern_4 and 33 more
+[rf  136s] patch 22 add_model 24 copies of prop fern_02, 2.42 x 2.77 x 0.60 m: RF_Fix_SlopeFernE_1, RF_Fix_SlopeFernE_2, RF_Fix_SlopeFernE_3, RF_Fix_SlopeFernE_4 and 20 more
+[rf  136s] prop RF_Fix_BankShrub_1: 12 objects from shrub_02_1k.blend
+[rf  145s] patch 23 add_model 49 copies of prop shrub_02, 2.84 x 1.09 x 1.10 m: RF_Fix_BankShrub_1, RF_Fix_BankShrub_2, RF_Fix_BankShrub_3, RF_Fix_BankShrub_4 and 45 more
+[rf  145s] prop RF_Fix_Grass_1: 11 objects from grass_medium_02_1k.blend
+[rf  151s] patch 24 add_model 20 copies of prop grass_medium_02, 1.93 x 2.94 x 0.74 m: RF_Fix_Grass_1, RF_Fix_Grass_2, RF_Fix_Grass_3, RF_Fix_Grass_4 and 16 more
+12:37:18 | INFO: Data are loaded, start creating Blender stuff
+12:37:18 | INFO: Blender create Mesh node modelShape.005
+12:37:18 | INFO: Blender create Mesh node modelShape.002
+12:37:18 | INFO: Blender create Mesh node modelShape
+12:37:18 | INFO: Blender create Mesh node medium.001
+12:37:18 | INFO: Blender create Mesh node modelShape.003
+12:37:18 | INFO: Blender create Mesh node mesh1-geometry.003
+12:37:18 | INFO: glTF import finished in 0.40s
+[rf  151s] prop RF_Fix_MossRocks_1: 6 objects from rock_moss_set_01_1k.gltf
+[rf  152s] patch 25 add_model 5 copies of prop rock_moss_set_01, 2.57 x 2.49 x 0.49 m: RF_Fix_MossRocks_1, RF_Fix_MossRocks_2, RF_Fix_MossRocks_3, RF_Fix_MossRocks_4 and 1 more
+12:37:20 | INFO: Data are loaded, start creating Blender stuff
+12:37:20 | INFO: Blender create Mesh node tt_01_rep.001
+12:37:20 | INFO: glTF import finished in 0.28s
+[rf  153s] prop RF_Fix_Stump_1: 1 objects from tree_stump_01_1k.gltf
+[rf  154s] patch 26 add_model 4 copies of prop tree_stump_01, 1.82 x 1.85 x 0.50 m: RF_Fix_Stump_1, RF_Fix_Stump_2, RF_Fix_Stump_3, RF_Fix_Stump_4
+12:37:21 | INFO: Data are loaded, start creating Blender stuff
+12:37:21 | INFO: Blender create Mesh node branches_b_dynamesh.001
+12:37:21 | INFO: Blender create Mesh node branches_b_dynamesh.002
+12:37:21 | INFO: Blender create Mesh node branches_b_dynamesh.003
+12:37:22 | INFO: glTF import finished in 0.13s
+[rf  154s] prop RF_Fix_Branches_1: 3 objects from dry_branches_medium_01_1k.gltf
+[rf  156s] patch 27 add_model 6 copies of prop dry_branches_medium_01, 1.42 x 1.54 x 0.39 m: RF_Fix_Branches_1, RF_Fix_Branches_2, RF_Fix_Branches_3, RF_Fix_Branches_4 and 2 more
+[rf  156s] patch 28 add_model 2 copies of prop hollow_log, 2.14 x 2.90 x 1.33 m: RF_Fix_HollowLog_1, RF_Fix_HollowLog_2
+[rf  157s] patch 29 duplicate 8 copies of RF_creek_trail_Pine_trunk_3_piece: RF_Fix_PineA_1, RF_Fix_PineA_2, RF_Fix_PineA_3, RF_Fix_PineA_4 and 4 more
+[rf  157s] patch 30 duplicate 7 copies of RF_creek_trail_Pine_trunk_2_piece: RF_Fix_PineB_1, RF_Fix_PineB_2, RF_Fix_PineB_3, RF_Fix_PineB_4 and 3 more
+[rf  157s] patch 31 duplicate 6 copies of RF_creek_trail_Pine_trunk_1_piece: RF_Fix_PineC_1, RF_Fix_PineC_2, RF_Fix_PineC_3, RF_Fix_PineC_4 and 2 more
+[rf  157s] patch 32 duplicate 2 copies of RF_creek_trail_Pine_trunk_0: RF_Fix_Forest0_1, RF_Fix_Forest0_2
+[rf  157s] patch 33 duplicate 2 copies of RF_creek_trail_Pine_trunk_1: RF_Fix_Forest1_1, RF_Fix_Forest1_2
+[rf  157s] patch 34 duplicate 2 copies of RF_creek_trail_Pine_trunk_2: RF_Fix_Forest2_1, RF_Fix_Forest2_2
+[rf  157s] patch 35 exposure -1.50 -> -0.90
+[rf  159s] patch 36 camera_pose RF_Cam_Wide: position 1 of 4 accepted
+[rf  160s] patch 37 camera_pose RF_Cam_Entrance: position 1 of 4 accepted
+[rf  161s] patch 38 camera_pose RF_Cam_Story_02_high: position 1 of 4 accepted
+[rf  162s] patch 39 camera_pose RF_Cam_Story_03_low: position 1 of 4 accepted
+[rf  164s] patch 40 camera_pose RF_Cam_Story_05_dutch: position 1 of 4 accepted
+[rf  164s] patch creek-trail.json: 41 of 41 ops done, 0 failed
+Info: Packed 23 file(s)
+[rf  164s] WARNING the file links 3 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/fern_02/fern_02_1k.blend; /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/grass_medium_02/grass_medium_02_1k.blend; /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/shrub_02/shrub_02_1k.blend
+Info: Saved copy as "refined.tmp.blend"
+[rf  165s] saved refined.blend: 3232 -> 1141774 triangles, 30 objects added
+[rf  165s] REFINE OK stuffed-ones/creek-trail in 165s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
