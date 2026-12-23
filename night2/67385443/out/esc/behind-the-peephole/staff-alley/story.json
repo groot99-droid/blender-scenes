@@ -1,0 +1,138 @@
+{
+ "scene": "behind-the-peephole/staff-alley",
+ "props": [
+  {
+   "id": "notice_rota",
+   "type": "paper",
+   "what": "The night rota.",
+   "root": "RF_staff_alley_Lore_notice_rota",
+   "at": [
+    -4.26,
+    -0.501,
+    1.62
+   ],
+   "scenes": null,
+   "tries": 7,
+   "support": "RF_staff_alley_WallCore_hotel-wall-east",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  },
+  {
+   "id": "bell_card",
+   "type": "label",
+   "what": "The card under the bell push.",
+   "root": "RF_staff_alley_Lore_bell_card",
+   "at": [
+    -5.59,
+    -0.596,
+    1.32
+   ],
+   "scenes": null,
+   "tries": 5,
+   "support": "RF_staff_alley_Prop_staff-door_staff-door.001",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  }
+ ],
+ "screens": [],
+ "panels": [
+  {
+   "id": "bell",
+   "on": null,
+   "made": [
+    "RF_staff_alley_UI_Panel_01"
+   ],
+   "centre": [
+    -5.35,
+    -0.504,
+    1.45
+   ],
+   "png": null,
+   "layout": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 0.03,
+     "h": 0.03,
+     "legend": "PUSH",
+     "shape": "round",
+     "height": 0.006,
+     "cap": [
+      0.72,
+      0.56,
+      0.26
+     ],
+     "ink": [
+      0.1,
+      0.08,
+      0.05
+     ],
+     "metal": true,
+     "wear": 0.7
+    }
+   ],
+   "what": "The staff bell push."
+  }
+ ],
+ "found": [],
+ "beats": [
+  {
+   "id": "door",
+   "kind": [
+    "ots",
+    "low"
+   ],
+   "esc_scene": null,
+   "focus": "['prop:staff-door', 'piece:door-canopy']"
+  },
+  {
+   "id": "bell",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "panel:bell"
+  },
+  {
+   "id": "notice",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "['lore:notice_4th', 'prop:noticeboard']"
+  },
+  {
+   "id": "lamp",
+   "kind": "silhouette",
+   "esc_scene": null,
+   "focus": "['prop:lamp-post']"
+  },
+  {
+   "id": "escape",
+   "kind": "low",
+   "esc_scene": null,
+   "focus": "['piece:fire-escape']"
+  },
+  {
+   "id": "stair",
+   "kind": "leading",
+   "esc_scene": null,
+   "focus": "['piece:step-06', 'piece:stair-landing-top']"
+  }
+ ],
+ "problems": [
+  "lore prop notice_4th left out: wall not flat under a corner",
+  "lore prop puddle left out: the surface under it is too steep"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_low",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_low",
+  "RF_Cam_Story_05_silhouette",
+  "RF_Cam_Story_06_high",
+  "RF_Cam_Story_07_low"
+ ]
+}
