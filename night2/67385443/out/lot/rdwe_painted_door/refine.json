@@ -1,0 +1,727 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "rdwe",
+ "scene": "rdwe_painted_door",
+ "tag": "rdwe_painted_door",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/rdwe_painted_door/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 16:34:42",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 22.8,
+  "measure_after": 0.0,
+  "checks": 19.9,
+  "patch": 15.3,
+  "pack": 0.0,
+  "save": 0.6,
+  "total": 58.9
+ },
+ "tris_before": {
+  "objects": 17,
+  "tris": 3152,
+  "tris_with_instances": 3152
+ },
+ "script": "/workspace/job/refine/lot/rdwe/refine_rdwe.py",
+ "refine": {
+  "changed": [
+   "31 faces in 3 of the scene's own meshes set back by 0.4 mm or a little more where two boxes of one prop shared a plane (such patches render black); RF_RDWE_SPLIT=0 leaves them",
+   "cameras turned away from a near wall or a single flat surface: RF_Cam_Detail",
+   "90 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets), drifted against the walls",
+   "walls rebuilt as joinery and paper: 0 m of frame-and-fielded-panel wainscot (stiles, rails, raised fields, stuck ovolos), 0 m of moulded skirting, the dado cap, 0 m2 of printed damask paper in 0.53 m drops (seams, lifting edges, fading, damp), 0 m2 of plaster, picture rails and 0 m of plaster cornice; 0 of the game's wall-dressing meshes to RF_replaced",
+   "ceiling rebuilt: 1 lath-and-plaster coffers (sagging, cracked, smoked over the lamps, a damp stain or two), 0 + 0 moulded beams (sunk soffit panel, ovolo arrises, bed-mould cove into the plaster), 1 plaster roses with a wreath; 1 of the game's ceiling meshes to RF_replaced",
+   "2 door-trim pieces at about 1 openings (casings with back-bands, jamb linings, metal thresholds)",
+   "3 switch and socket plates on the walls",
+   "surface life spliced into 11 of the scene's 11 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "1304 grains of grit and fluff along the foot of the walls, bunched in the corners",
+   "arrises rounded on 3 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 8 left: scaled, smooth or soft things)",
+   "dust laid on 1 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+   "10 cardboard cartons against the walls (open or taped, some stacked)",
+   "walked paths worn into 2 floor materials (a mask image of the shortest ways from the arrival point to every door and spot)",
+   "film light: 1 of the scene's 5 lamps dead and the rest 1.20 x, so the room falls into pools of light and shadow; the world's fill cut to 35%",
+   "story prop ticket (card) on Bench: ADMIT ONE: stand on the mark. (invented) [0.0 mm into anything, 1 tries]",
+   "story round: 1 lore props, 0 devices, 8 story cameras (12 RF_Cam_* in all) from 5 beats of rdwe/story/rdwe_painted_door.json"
+  ],
+  "kept": [
+   "camera 1_arrival",
+   "camera 2_wide",
+   "camera 3_detail",
+   "camera plan",
+   "door casings: the scene has its own",
+   "5 lights of the scene (its own light set, as saved)",
+   "every door, DoorLeaf_, Link_ and Arrive_ (no true exit: the exits stay fixed), the rooms' angles and distortions, the Art, Doors and Layout collections"
+  ],
+  "cameras": [
+   "RF_Cam_Wide",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Detail"
+  ],
+  "lights": [
+   {
+    "name": "End_Spot",
+    "kind": "SPOT",
+    "role": "key (the scene's own)",
+    "watts": 220.0
+   }
+  ],
+  "notes": [
+   "scene read: 11 Art meshes, 11 materials, 15 colliders from COL_ objects (9 wall, 1 floor, 1 ceiling, 4 furniture boxes), 6 layout points, 5 lights that render, 4 cameras",
+   "wall survey: 9 runs on 5 faces; -/- band None holes 0 blocks 1 (24.0 m, z 0.00-3.40); -/- band None holes 0 blocks 1 (24.0 m, z 0.00-3.40); -/- band None holes 0 blocks 1 (2.7 m, z 0.00-3.40); -/- band None holes 0 blocks 1 (2.7 m, z 0.00-3.40); -/- band None holes 0 blocks 1 (0.9 m, z 2.28-3.40); -/- band None holes 0 blocks 1 (2.6 m, z 0.00-3.40); -/- band None holes 0 blocks 1 (2.6 m, z 0.00-3.40); -/- band None holes 0 blocks 1 (1.1 m, z 2.34-3.40); -/- band None holes 0 blocks 1 (1.5 m, z 0.00-2.45)",
+   "story devices found: ",
+   "left out: replacing the rest of the rooms' furniture with catalogue models, soft furnishings, lettering (none of the rooms checked uses a pixel font)"
+  ],
+  "checks": {
+   "story_props": {
+    "ticket": {
+     "label": "ticket",
+     "surface": "Bench",
+     "z": 0.45,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    }
+   },
+   "story": {
+    "beats": 5,
+    "props": 1,
+    "cameras": [
+     "RF_Cam_Story_01_establishing",
+     "RF_Cam_Story_02_high",
+     "RF_Cam_Story_03_leading",
+     "RF_Cam_Story_04_low",
+     "RF_Cam_Story_05_high",
+     "RF_Cam_Story_06_insert",
+     "RF_Cam_Story_07_insert",
+     "RF_Cam_Story_08_reveal"
+    ],
+    "rf_cameras": 12,
+    "hazards": []
+   }
+  }
+ },
+ "added_objects": 124,
+ "cameras": {
+  "kept": [
+   "1_arrival",
+   "2_wide",
+   "3_detail",
+   "plan"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_high",
+   "RF_Cam_Story_03_leading",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_insert",
+   "RF_Cam_Story_08_reveal",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 127,
+  "tris": 65732,
+  "tris_with_instances": 91812
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 16,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.486,
+     "objects": 11,
+     "top_object": "RF_RdwePaintedDoor_Coffer_00_Ceiling",
+     "top_share": 0.167,
+     "plane_share": 0.188,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 7.76
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.549,
+     "objects": 9,
+     "top_object": "RF_RdwePaintedDoor_Coffer_00_Ceiling",
+     "top_share": 0.181,
+     "plane_share": 0.208,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 5.64
+    },
+    "RF_Cam_Group": {
+     "miss": 0.507,
+     "objects": 7,
+     "top_object": "Floor_Checker_Pale",
+     "top_share": 0.208,
+     "plane_share": 0.243,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 5.19
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.542,
+     "objects": 10,
+     "top_object": "RF_RdwePaintedDoor_Coffer_00_Ceiling",
+     "top_share": 0.201,
+     "plane_share": 0.215,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 4.9
+    },
+    "1_arrival": {
+     "miss": 0.465,
+     "objects": 10,
+     "top_object": "RF_RdwePaintedDoor_Coffer_00_Ceiling",
+     "top_share": 0.201,
+     "plane_share": 0.236,
+     "thing_share": 0.069,
+     "one_plane": false,
+     "median_m": 5.12
+    },
+    "2_wide": {
+     "miss": 0.556,
+     "objects": 9,
+     "top_object": "RF_RdwePaintedDoor_Coffer_00_Ceiling",
+     "top_share": 0.181,
+     "plane_share": 0.215,
+     "thing_share": 0.007,
+     "one_plane": false,
+     "median_m": 3.83
+    },
+    "3_detail": {
+     "miss": 0.562,
+     "objects": 10,
+     "top_object": "Wall_Teal_Cream",
+     "top_share": 0.125,
+     "plane_share": 0.125,
+     "thing_share": 0.021,
+     "one_plane": false,
+     "median_m": 5.25
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.535,
+     "objects": 9,
+     "top_object": "Floor_Checker_Pale",
+     "top_share": 0.111,
+     "plane_share": 0.153,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 6.1
+    },
+    "RF_Cam_Story_02_high": {
+     "miss": 0.84,
+     "objects": 2,
+     "top_object": "Floor_Checker_Pale",
+     "top_share": 0.104,
+     "plane_share": 0.16,
+     "thing_share": 0.056,
+     "one_plane": true,
+     "median_m": 2.89
+    },
+    "RF_Cam_Story_03_leading": {
+     "miss": 0.486,
+     "objects": 8,
+     "top_object": "RF_RdwePaintedDoor_Coffer_00_Ceiling",
+     "top_share": 0.174,
+     "plane_share": 0.222,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 6.86
+    },
+    "RF_Cam_Story_04_low": {
+     "miss": 0.431,
+     "objects": 10,
+     "top_object": "RF_RdwePaintedDoor_Coffer_00_Ceiling",
+     "top_share": 0.312,
+     "plane_share": 0.347,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 5.29
+    },
+    "RF_Cam_Story_05_high": {
+     "miss": 0.611,
+     "objects": 8,
+     "top_object": "Pillar",
+     "top_share": 0.125,
+     "plane_share": 0.146,
+     "thing_share": 0.007,
+     "one_plane": false,
+     "median_m": 4.93
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "Bench",
+     "top_share": 0.799,
+     "plane_share": 0.847,
+     "thing_share": 0.799,
+     "one_plane": false,
+     "median_m": 0.3
+    },
+    "RF_Cam_Story_07_insert": {
+     "miss": 0.514,
+     "objects": 2,
+     "top_object": "decor_Mark",
+     "top_share": 0.354,
+     "plane_share": 0.486,
+     "thing_share": 0.354,
+     "one_plane": true,
+     "median_m": 1.55
+    },
+    "RF_Cam_Story_08_reveal": {
+     "miss": 0.507,
+     "objects": 9,
+     "top_object": "RF_RdwePaintedDoor_Coffer_00_Ceiling",
+     "top_share": 0.132,
+     "plane_share": 0.167,
+     "thing_share": 0.021,
+     "one_plane": false,
+     "median_m": 7.31
+    },
+    "plan": {
+     "miss": 0.875,
+     "objects": 1,
+     "top_object": "RF_RdwePaintedDoor_Coffer_00_Ceiling",
+     "top_share": 0.125,
+     "plane_share": 0.125,
+     "thing_share": 0.0,
+     "one_plane": true,
+     "median_m": 36.58
+    }
+   }
+  },
+  "materials": {
+   "objects": 128,
+   "materials": 42,
+   "fallback_given": {
+    "count": 1,
+    "list": [
+     {
+      "object": "RF_RdwePaintedDoor_Grit",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 1,
+    "list": [
+     {
+      "material": "Void",
+      "why": "base colour is black, no texture, no emission",
+      "objects": 1,
+      "for_example": [
+       "Void"
+      ]
+     }
+    ]
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [
+   "1 materials can only render black, first: Void"
+  ],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 19.9
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/lot/rdwe_painted_door.json",
+  "ops": 55,
+  "done": 54,
+  "failed": [
+   {
+    "i": 51,
+    "op": "camera_pose",
+    "why": "no clear view: position 1: one object (RF_Fix_Pouf_2_Ottoman_01) fills 92% of the frame; position 2: one object (RF_Fix_Pouf_2_Ottoman_01) fills 95% of the frame; position 3: one object (RF_Fix_Pouf_2_Ottoman_01) fills 92% of the frame; RF_Cam_Story_06_insert is left where it was and its still is skipped"
+   }
+  ],
+  "notes": [
+   "op 29: RF_Fix_Pouf_5: nothing below it within 20 m, not moved"
+  ],
+  "cameras_rendering": [
+   "1_arrival",
+   "2_wide",
+   "3_detail",
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_high",
+   "RF_Cam_Story_03_leading",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Story_08_reveal",
+   "RF_Cam_Wide"
+  ],
+  "seconds": 15.3
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 63538180,
+ "polyhaven": [
+  {
+   "id": "fancy_picture_frame_02",
+   "type": "model",
+   "title": "Fancy Picture Frame 02",
+   "authors": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/fancy_picture_frame_02",
+   "in_catalogue": true,
+   "files": [
+    "fancy_picture_frame_02_1k.gltf"
+   ]
+  },
+  {
+   "id": "hanging_picture_frame_03",
+   "type": "model",
+   "title": "Hanging Picture Frame 03",
+   "authors": "James Ray Cock",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/hanging_picture_frame_03",
+   "in_catalogue": true,
+   "files": [
+    "hanging_picture_frame_03_1k.gltf"
+   ]
+  },
+  {
+   "id": "herringbone_parquet",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/herringbone_parquet",
+   "in_catalogue": true,
+   "files": [
+    "herringbone_parquet_ao_2k.jpg",
+    "herringbone_parquet_arm_2k.jpg",
+    "herringbone_parquet_diff_2k.jpg",
+    "herringbone_parquet_disp_2k.jpg",
+    "herringbone_parquet_nor_gl_2k.jpg",
+    "herringbone_parquet_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "marble_bust_01",
+   "type": "model",
+   "title": "Marble Bust 01",
+   "authors": "Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/marble_bust_01",
+   "in_catalogue": true,
+   "files": [
+    "marble_bust_01_1k.gltf"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "behind-the-peephole/chandelier",
+   "section": "esc_comfy",
+   "file": "chandelier.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "fancy_picture_frame_02",
+   "section": "polyhaven",
+   "file": "fancy_picture_frame_02_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 3
+  },
+  {
+   "id": "hanging_picture_frame_03",
+   "section": "polyhaven",
+   "file": "hanging_picture_frame_03_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "lot_gallery/waterston-bust",
+   "section": "library",
+   "file": "waterston-bust.glb",
+   "source": "Khronos glTF Blender I/O v3.5.30",
+   "licence": "CC0, Smithsonian Open Access (3d.si.edu)",
+   "count": 1
+  },
+  {
+   "id": "marble_bust_01",
+   "section": "polyhaven",
+   "file": "marble_bust_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "ph/Ottoman_01",
+   "section": "library",
+   "file": "Ottoman_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 6
+  },
+  {
+   "id": "rdwe/HY-06_Hypnos_Wall_Mirror",
+   "section": "library",
+   "file": "HY-06_Hypnos_Wall_Mirror.glb",
+   "source": "Khronos glTF Blender I/O v5.2.40",
+   "licence": "owner's own (Higgsfield 3D, owner's account)",
+   "count": 1
+  },
+  {
+   "id": "rdwe/HY-11_Hypnos_Rug",
+   "section": "library",
+   "file": "HY-11_Hypnos_Rug.glb",
+   "source": "Khronos glTF Blender I/O v5.2.40",
+   "licence": "owner's own (Higgsfield 3D, owner's account)",
+   "count": 1
+  },
+  {
+   "id": "rdwe/MO-06_Morpheus_Wall_Mirror",
+   "section": "library",
+   "file": "MO-06_Morpheus_Wall_Mirror.glb",
+   "source": "Khronos glTF Blender I/O v5.2.40",
+   "licence": "owner's own (Higgsfield 3D, owner's account)",
+   "count": 1
+  },
+  {
+   "id": "rdwe/NX-11_Nyx_Runner",
+   "section": "library",
+   "file": "NX-11_Nyx_Runner.glb",
+   "source": "Khronos glTF Blender I/O v5.2.40",
+   "licence": "owner's own (Higgsfield 3D, owner's account)",
+   "count": 2
+  },
+  {
+   "id": "rdwe/TH-06_Thanatos_Wall_Mirror",
+   "section": "library",
+   "file": "TH-06_Thanatos_Wall_Mirror.glb",
+   "source": "Khronos glTF Blender I/O v5.2.40",
+   "licence": "owner's own (Higgsfield 3D, owner's account)",
+   "count": 1
+  },
+  {
+   "id": "rdwe/hypnos/P10_poppy_urn",
+   "section": "library",
+   "file": "P10_poppy_urn.glb",
+   "source": "Khronos glTF Blender I/O v5.2.40",
+   "licence": "owner's own (Higgsfield 3D)",
+   "count": 2
+  },
+  {
+   "id": "rdwe/nyx/P18_world_egg",
+   "section": "library",
+   "file": "P18_world_egg.glb",
+   "source": "Khronos glTF Blender I/O v5.2.40",
+   "licence": "owner's own (Higgsfield 3D)",
+   "count": 1
+  },
+  {
+   "id": "rdwe/nyx/P9_star_orrery",
+   "section": "library",
+   "file": "P9_star_orrery.glb",
+   "source": "Khronos glTF Blender I/O v5.2.40",
+   "licence": "owner's own (Higgsfield 3D)",
+   "count": 1
+  },
+  {
+   "id": "rdwe/selene/P19_chariot_relief",
+   "section": "library",
+   "file": "P19_chariot_relief.glb",
+   "source": "Khronos glTF Blender I/O v5.2.40",
+   "licence": "owner's own (Higgsfield 3D)",
+   "count": 2
+  },
+  {
+   "id": "rdwe_p4_statue_nyx",
+   "section": "library",
+   "file": "rdwe_p4_statue_nyx.glb",
+   "source": "Khronos glTF Blender I/O v5.2.40",
+   "licence": "owner's own Higgsfield 3D model; owner's own",
+   "count": 1
+  },
+  {
+   "id": "rdwe_p5_thanatos_statue",
+   "section": "library",
+   "file": "rdwe_p5_thanatos_statue.glb",
+   "source": "Khronos glTF Blender I/O v5.2.40",
+   "licence": "owner's own Higgsfield 3D model; owner's own",
+   "count": 1
+  },
+  {
+   "id": "rdwe_p6_sleeping_morpheus",
+   "section": "library",
+   "file": "rdwe_p6_sleeping_morpheus.glb",
+   "source": "Khronos glTF Blender I/O v5.2.40",
+   "licence": "owner's own Higgsfield 3D model; owner's own",
+   "count": 1
+  },
+  {
+   "id": "rdwe_p8_statue_selene",
+   "section": "library",
+   "file": "rdwe_p8_statue_selene.glb",
+   "source": "Khronos glTF Blender I/O v5.2.40",
+   "licence": "owner's own Higgsfield 3D model; owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [
+  "checks: 1 materials can only render black, first: Void",
+  "patch: op 51 (camera_pose): no clear view: position 1: one object (RF_Fix_Pouf_2_Ottoman_01) fills 92% of the frame; position 2: one object (RF_Fix_Pouf_2_Ottoman_01) fills 95% of the frame; position 3: one object (RF_Fix_Pouf_2_Ottoman_01) fills 92% of the frame; RF_Cam_Story_06_insert is left where it was and its still is skipped"
+ ],
+ "log": [
+  "0s built scene: 74 objects, 3152 triangles, 4 cameras",
+  "0s note: scene read: 11 Art meshes, 11 materials, 15 colliders from COL_ objects (9 wall, 1 floor, 1 ceiling, 4 furniture boxes), 6 layout points, 5 lights that render, 4 cameras",
+  "0s changed: 31 faces in 3 of the scene's own meshes set back by 0.4 mm or a little more where two boxes of one prop shared a plane (such patches render black); RF_RDWE_SPLIT=0 leaves them",
+  "0s changed: cameras turned away from a near wall or a single flat surface: RF_Cam_Detail",
+  "1s changed: 90 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets), drifted against the walls",
+  "13s note: wall survey: 9 runs on 5 faces; -/- band None holes 0 blocks 1 (24.0 m, z 0.00-3.40); -/- band None holes 0 blocks 1 (24.0 m, z 0.00-3.40); -/- band None holes 0 blocks 1 (2.7 m, z 0.00-3.40); -/- band None holes 0 blocks 1 (2.7 m, z 0.00-3.40); -/- band None holes 0 blocks 1 (0.9 m, z 2.28-3.40); -/- band None holes 0 blocks 1 (2.6 m, z 0.00-3.40); -/- band None holes 0 blocks 1 (2.6 m, z 0.00-3.40); -/- band None holes 0 blocks 1 (1.1 m, z 2.34-3.40); -/- band None holes 0 blocks 1 (1.5 m, z 0.00-2.45)",
+  "15s changed: walls rebuilt as joinery and paper: 0 m of frame-and-fielded-panel wainscot (stiles, rails, raised fields, stuck ovolos), 0 m of moulded skirting, the dado cap, 0 m2 of printed damask paper in 0.53 m drops (seams, lifting edges, fading, damp), 0 m2 of plaster, picture rails and 0 m of plaster cornice; 0 of the game's wall-dressing meshes to RF_replaced",
+  "18s changed: ceiling rebuilt: 1 lath-and-plaster coffers (sagging, cracked, smoked over the lamps, a damp stain or two), 0 + 0 moulded beams (sunk soffit panel, ovolo arrises, bed-mould cove into the plaster), 1 plaster roses with a wreath; 1 of the game's ceiling meshes to RF_replaced",
+  "18s changed: 2 door-trim pieces at about 1 openings (casings with back-bands, jamb linings, metal thresholds)",
+  "18s changed: 3 switch and socket plates on the walls",
+  "18s changed: surface life spliced into 11 of the scene's 11 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "18s changed: 1304 grains of grit and fluff along the foot of the walls, bunched in the corners",
+  "18s changed: arrises rounded on 3 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 8 left: scaled, smooth or soft things)",
+  "18s changed: dust laid on 1 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+  "18s changed: 10 cardboard cartons against the walls (open or taped, some stacked)",
+  "18s changed: walked paths worn into 2 floor materials (a mask image of the shortest ways from the arrival point to every door and spot)",
+  "18s changed: film light: 1 of the scene's 5 lamps dead and the rest 1.20 x, so the room falls into pools of light and shadow; the world's fill cut to 35%",
+  "19s interface: found 0 devices: ",
+  "19s note: story devices found: ",
+  "19s changed: story prop ticket (card) on Bench: ADMIT ONE: stand on the mark. (invented) [0.0 mm into anything, 1 tries]",
+  "20s story: camera try place/establishing: 96 candidates, placed, 0.4s",
+  "20s story: camera try mark/high: 64 candidates, placed, 0.3s",
+  "20s story: camera try door/leading: 10 candidates, placed, 0.1s",
+  "21s story: camera try close/low: 192 candidates, placed, 0.8s",
+  "21s story: camera try pillars/reveal: 120 candidates, none, 0.6s",
+  "22s story: camera try pillars/high: 64 candidates, placed, 0.4s",
+  "22s story: camera try ticket/insert: 105 candidates, placed, 0.4s",
+  "23s story: camera try mark/insert: 140 candidates, placed, 0.8s",
+  "23s story: camera try door/reveal: 120 candidates, placed, 0.1s",
+  "23s story: cameras: 8 story shots placed (budget 10, 4 kept)",
+  "23s changed: story round: 1 lore props, 0 devices, 8 story cameras (12 RF_Cam_* in all) from 5 beats of rdwe/story/rdwe_painted_door.json",
+  "23s note: left out: replacing the rest of the rooms' furniture with catalogue models, soft furnishings, lettering (none of the rooms checked uses a pixel font)",
+  "43s checks: 16 cameras looked through, 0 re-aimed, 0 left out",
+  "43s checks: 0 images relinked, 0 missing, 1 objects given a fallback material, 1 black materials",
+  "43s WARNING checks: 1 materials can only render black, first: Void",
+  "43s patch 0 hide 2 objects with what hangs on them (2): decor_Gallery_Frames, decor_Gallery_Pictures",
+  "43s patch 1 hide 1 objects with what hangs on them (1): Bench",
+  "43s patch 2 hide 103 objects with what hangs on them (103): RF_RdwePaintedDoor_Litter_000, RF_RdwePaintedDoor_Litter_001, RF_RdwePaintedDoor_Litter_002, RF_RdwePaintedDoor_Litter_003 and 99 more",
+  "43s patch 3 material_new RF_Fix_GalleryWall on Wall_Teal_Cream, decor_Trick_Painted_Wall",
+  "43s ph_texture herringbone_parquet: ao, arm, diff, disp, nor_gl, rough",
+  "43s patch 4 texture herringbone_parquet, 1.6 m, on Floor_Checker_Pale",
+  "43s patch 5 duplicate 1 copies of Pillar: RF_Fix_PillarW_1",
+  "43s patch 6 duplicate 12 copies of Pillar: RF_Fix_Pilaster_1, RF_Fix_Pilaster_2, RF_Fix_Pilaster_3, RF_Fix_Pilaster_4 and 8 more",
+  "43s patch 7 duplicate 1 copies of decor_Skirting: RF_Fix_Dado_1",
+  "43s patch 8 scale RF_Fix_Dado_1 by [1, 1, 0.6]",
+  "43s patch 9 duplicate 1 copies of Pillar: RF_Fix_Pedestal_1",
+  "43s patch 10 scale RF_Fix_Pedestal_1 by [0.75, 0.75, 0.3]",
+  "44s patch 11 duplicate 3 copies of RF_Fix_Pedestal_1: RF_Fix_PedestalB_1, RF_Fix_PedestalB_2, RF_Fix_PedestalB_3",
+  "44s prop RF_Fix_BustA_1: 1 objects from waterston-bust.glb",
+  "44s patch 12 add_model 1 copies of library lot_gallery/waterston-bust, 0.37 x 0.26 x 0.60 m: RF_Fix_BustA_1",
+  "44s prop RF_Fix_BustB_1: 1 objects from marble_bust_01_1k.gltf",
+  "44s patch 13 add_model 1 copies of prop marble_bust_01, 0.32 x 0.35 x 0.60 m: RF_Fix_BustB_1",
+  "44s prop RF_Fix_Urn_1: 1 objects from P10_poppy_urn.glb",
+  "44s patch 14 add_model 2 copies of library rdwe/hypnos/P10_poppy_urn, 0.48 x 0.43 x 0.75 m: RF_Fix_Urn_1, RF_Fix_Urn_2",
+  "44s prop RF_Fix_Nyx_1: 1 objects from rdwe_p4_statue_nyx.glb",
+  "45s patch 15 add_model 1 copies of library rdwe_p4_statue_nyx, 0.56 x 1.18 x 2.40 m: RF_Fix_Nyx_1",
+  "45s prop RF_Fix_Selene_1: 1 objects from rdwe_p8_statue_selene.glb",
+  "45s patch 16 add_model 1 copies of library rdwe_p8_statue_selene, 0.94 x 1.10 x 2.35 m: RF_Fix_Selene_1",
+  "45s prop RF_Fix_Thanatos_1: 1 objects from rdwe_p5_thanatos_statue.glb",
+  "46s patch 17 add_model 1 copies of library rdwe_p5_thanatos_statue, 0.89 x 0.90 x 2.35 m: RF_Fix_Thanatos_1",
+  "46s prop RF_Fix_Sleeper_1: 1 objects from rdwe_p6_sleeping_morpheus.glb",
+  "46s patch 18 add_model 1 copies of library rdwe_p6_sleeping_morpheus, 0.72 x 1.57 x 1.10 m: RF_Fix_Sleeper_1",
+  "46s prop RF_Fix_Relief_1: 1 objects from P19_chariot_relief.glb",
+  "47s patch 19 add_model 2 copies of library rdwe/selene/P19_chariot_relief, 0.11 x 2.20 x 0.73 m: RF_Fix_Relief_1, RF_Fix_Relief_2",
+  "48s prop RF_Fix_Painting_1: 2 objects from fancy_picture_frame_02_1k.gltf",
+  "48s patch 20 add_model 3 copies of prop fancy_picture_frame_02, 0.17 x 1.29 x 1.50 m: RF_Fix_Painting_1, RF_Fix_Painting_2, RF_Fix_Painting_3",
+  "49s prop RF_Fix_Oval_1: 2 objects from hanging_picture_frame_03_1k.gltf",
+  "49s patch 21 add_model 1 copies of prop hanging_picture_frame_03, 0.08 x 1.00 x 1.30 m: RF_Fix_Oval_1",
+  "49s prop RF_Fix_MirrorMO_1: 1 objects from MO-06_Morpheus_Wall_Mirror.glb",
+  "49s patch 22 add_model 1 copies of library rdwe/MO-06_Morpheus_Wall_Mirror, 0.12 x 0.81 x 1.40 m: RF_Fix_MirrorMO_1",
+  "50s prop RF_Fix_MirrorTH_1: 1 objects from TH-06_Thanatos_Wall_Mirror.glb",
+  "50s patch 23 add_model 1 copies of library rdwe/TH-06_Thanatos_Wall_Mirror, 0.13 x 1.01 x 1.40 m: RF_Fix_MirrorTH_1",
+  "50s prop RF_Fix_MirrorHY_1: 1 objects from HY-06_Hypnos_Wall_Mirror.glb",
+  "50s patch 24 add_model 1 copies of library rdwe/HY-06_Hypnos_Wall_Mirror, 0.16 x 0.86 x 1.40 m: RF_Fix_MirrorHY_1",
+  "50s prop RF_Fix_Orrery_1: 1 objects from P9_star_orrery.glb",
+  "50s patch 25 add_model 1 copies of library rdwe/nyx/P9_star_orrery, 0.77 x 0.71 x 1.50 m: RF_Fix_Orrery_1",
+  "50s prop RF_Fix_Egg_1: 1 objects from P18_world_egg.glb",
+  "51s patch 26 add_model 1 copies of library rdwe/nyx/P18_world_egg, 0.73 x 0.75 x 1.20 m: RF_Fix_Egg_1",
+  "51s prop RF_Fix_Rug_1: 1 objects from HY-11_Hypnos_Rug.glb",
+  "51s patch 27 add_model 1 copies of library rdwe/HY-11_Hypnos_Rug, 2.69 x 4.00 x 0.02 m: RF_Fix_Rug_1",
+  "51s prop RF_Fix_Runner_1: 1 objects from NX-11_Nyx_Runner.glb",
+  "51s patch 28 add_model 2 copies of library rdwe/NX-11_Nyx_Runner, 1.04 x 4.20 x 0.02 m: RF_Fix_Runner_1, RF_Fix_Runner_2",
+  "51s prop RF_Fix_Pouf_1: 1 objects from Ottoman_01.glb",
+  "51s patch 29 add_model 6 copies of library ph/Ottoman_01, 0.56 x 0.80 x 0.56 m: RF_Fix_Pouf_1, RF_Fix_Pouf_2, RF_Fix_Pouf_3, RF_Fix_Pouf_4 and 2 more",
+  "51s patch 30 move RF_rdwe_painted_door_Story_ticket by [0.259, -0.113, 0.25]",
+  "51s patch 31 drop 1 of 1 objects stand: RF_rdwe_painted_door_Story_ticket",
+  "52s prop RF_Fix_Chandelier_1: 1 objects from chandelier.glb",
+  "52s patch 32 add_model 3 copies of prop behind-the-peephole/chandelier, 0.89 x 0.89 x 0.95 m: RF_Fix_Chandelier_1, RF_Fix_Chandelier_2, RF_Fix_Chandelier_3",
+  "52s patch 33 light_add RF_Fix_Light_Chandelier1 POINT 35",
+  "53s patch 34 light_add RF_Fix_Light_Chandelier2 POINT 35",
+  "53s patch 35 light_add RF_Fix_Light_Chandelier3 POINT 35",
+  "53s patch 36 light_set Fill_0, Fill_1, Fill_2, Fill_3",
+  "53s patch 37 light_add RF_Fix_Light_SpotNyx SPOT 60",
+  "53s patch 38 light_add RF_Fix_Light_SpotSelene SPOT 60",
+  "53s patch 39 light_add RF_Fix_Light_SpotThanatos SPOT 60",
+  "53s patch 40 light_add RF_Fix_Light_SpotSleeper SPOT 60",
+  "53s patch 41 light_add RF_Fix_Light_SpotPicW SPOT 60",
+  "53s patch 42 light_add RF_Fix_Light_SpotPicE SPOT 60",
+  "53s patch 43 camera_skip plan, RF_Cam_Story_07_insert: map view, mostly black; flat floor mark that Story_02 now shows in its place",
+  "53s patch 44 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "54s patch 45 camera_pose RF_Cam_Detail: position 1 of 3 accepted",
+  "54s patch 46 camera_pose RF_Cam_Group: position 1 of 3 accepted",
+  "55s patch 47 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted",
+  "55s patch 48 camera_pose RF_Cam_Story_02_high: position 1 of 3 accepted",
+  "56s patch 49 camera_pose RF_Cam_Story_03_leading: position 1 of 3 accepted",
+  "56s patch 50 camera_pose RF_Cam_Story_05_high: position 1 of 3 accepted",
+  "57s patch 51 camera_pose FAILED: no clear view: position 1: one object (RF_Fix_Pouf_2_Ottoman_01) fills 92% of the frame; position 2: one object (RF_Fix_Pouf_2_Ottoman_01) fills 95% of the frame; position 3: one object (RF_Fix_Pouf_2_Ottoman_01) fills 92% of the frame; RF_Cam_Story_06_insert is left where it was and its still is skipped",
+  "57s patch 52 camera_pose RF_Cam_Story_08_reveal: position 1 of 3 accepted",
+  "58s patch 53 camera_pose 2_wide: position 1 of 3 accepted",
+  "58s patch 54 camera_pose 3_detail: position 1 of 3 accepted",
+  "58s patch rdwe_painted_door.json: 54 of 55 ops done, 1 failed",
+  "58s WARNING patch: op 51 (camera_pose): no clear view: position 1: one object (RF_Fix_Pouf_2_Ottoman_01) fills 92% of the frame; position 2: one object (RF_Fix_Pouf_2_Ottoman_01) fills 95% of the frame; position 3: one object (RF_Fix_Pouf_2_Ottoman_01) fills 92% of the frame; RF_Cam_Story_06_insert is left where it was and its still is skipped",
+  "59s saved refined.blend: 3152 -> 65732 triangles, 124 objects added"
+ ]
+}
