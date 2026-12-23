@@ -1,0 +1,67 @@
+wdi.sh: crumb_proofing (rooms) from /workspace/job/src/wdi/Who-Did-It-reland rev 0dd8afb6e7c6d5d26147f6f7e9888abdce22efc0, 16 threads, CUDA
++ /opt/blender/blender -b --factory-startup -t 16 --python-exit-code 1 -P tools/blender/meshy_room_build.py -- --scene crumb_proofing --out /workspace/job/out/wdi/crumb_proofing/build --no-bake
+ROOM source {"script": "tools/blender/meshy_room_build.py", "scriptMd5": "2bc27b19a54bc31f922f3251f041ccb7", "room": "tools/blender/meshy_rooms/crumb_proofing.json", "roomMd5": "80105ad1f4d13b913b5eab58ccfbe8da", "roomBakeMd5": "026cc7ea440bc326b6b1ed8669a58e59", "look": "tools/blender/meshy_looks/interior_fp.json", "lookMd5": "a7cf9838667302c7edcf6986b2528cf1", "lookBakeMd5": "3acc7a8b6eb250f8d62d5970117abec3", "lookRoomMd5": "c428b2ccc94032c8c7bdbe15dbe95971", "kit": "tools/blender/meshy_interior_build.py", "kitMd5": "8a7a0c0668084b48e9e4ec3a0c79126b", "loader": "tools/blender/meshy_room_file.py", "loaderMd5": "011a4a874ae7a3c174a0b55a00939dfc", "roomSchema": "v2", "layout": "default", "argv": ["--scene", "crumb_proofing", "--out", "build", "--no-bake"], "blender": "5.2.1 LTS"}
+ROOM crumb_proofing: room 10 x 8 x 3 m, openings door cp.door S -0.95..-0.05
+/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_room_build.py:563: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+ROOM piece cp.proofer: box box [-1.80, 1.20, 0.00, 0.80, 2.80, 1.90] size 2.60 x 1.60 x 1.90
+PLASTER: role plaster (worn_mossy_plasterwall) is locked but not cached; a warm flat plaster stands in (python tools/blender/materials/fetch.py --roles plaster --res 1k)
+07:00:09 | INFO: Data are loaded, start creating Blender stuff
+07:00:09 | INFO: Blender create Mesh node Cube.009
+07:00:09 | INFO: glTF import finished in 0.07s
+PH industrial_wall_sconce: 1 pieces, longest 0.34
+ROOM piece cp.wall_bulb_0: industrial_wall_sconce box [-3.58, 3.73, 1.90, -3.42, 3.98, 2.24] size 0.15 x 0.25 x 0.34
+ROOM piece cp.wall_bulb_1: industrial_wall_sconce box [-0.58, 3.73, 1.90, -0.42, 3.98, 2.24] size 0.15 x 0.25 x 0.34
+ROOM piece cp.chalkboard: box box [1.10, 3.95, 1.20, 1.90, 3.98, 1.80] size 0.80 x 0.03 x 0.60
+ROOM piece cp.wall_bulb_2: industrial_wall_sconce box [3.42, 3.73, 1.90, 3.58, 3.98, 2.24] size 0.15 x 0.25 x 0.34
+07:00:11 | INFO: Data are loaded, start creating Blender stuff
+07:00:11 | INFO: Blender create Mesh node Plane.016
+07:00:11 | INFO: glTF import finished in 0.07s
+PH worn_metal_rack: 1 pieces, longest 1.90
+ROOM piece cp.couche_rack_0: worn_metal_rack box [4.38, 2.04, 0.00, 4.98, 2.96, 1.90] size 0.60 x 0.92 x 1.90
+ROOM piece cp.tray_stack: box box [4.38, 1.10, 0.00, 4.98, 1.90, 1.30] size 0.60 x 0.80 x 1.30
+ROOM piece cp.couche_rack_1: worn_metal_rack box [4.38, 0.04, 0.00, 4.98, 0.96, 1.90] size 0.60 x 0.92 x 1.90
+07:00:11 | INFO: Data are loaded, start creating Blender stuff
+07:00:11 | INFO: Blender create Mesh node Mesh_0.001
+07:00:11 | INFO: glTF import finished in 0.12s
+ROOM piece cp.flour_sacks: flour_sack_pile box [-4.98, 2.05, 0.00, -4.31, 2.95, 0.90] size 0.67 x 0.89 x 0.90
+07:00:13 | INFO: Data are loaded, start creating Blender stuff
+07:00:13 | INFO: Blender create Mesh node 0
+07:00:13 | INFO: glTF import finished in 0.05s
+ROOM piece cp.flour_sacks_0: flour_sacks box [-4.98, 1.05, 0.00, -4.64, 1.95, 0.54] size 0.34 x 0.90 x 0.54
+ROOM piece cp.flour_sacks_1: flour_sacks box [-4.98, 0.05, 0.00, -4.64, 0.95, 0.54] size 0.34 x 0.90 x 0.54
+ROOM lights [('cp.lt_bulb_w', 'candle', (-3.5, 3.7971503734588623, 1.899999976158142)), ('cp.lt_bulb_e', 'candle', (3.5, 3.7971503734588623, 1.899999976158142)), ('cp.lt_cabinet', 'candle', (-0.5, 3.7971503734588623, 1.899999976158142))], pools at [(-3.5, 3.7971503734588623, 1.899999976158142), (3.5, 3.7971503734588623, 1.899999976158142), (-0.5, 3.7971503734588623, 1.899999976158142)], groups ['candle', 'fill'], moon toward (0.0, 0.0, 1.0)
+PH masters removed: 4
+ROOM material seams split: +0 vertices
+ROOM split crumb_proofing_cp_couche_rack_0: +3488 vertices (now 8436)
+ROOM split crumb_proofing_cp_couche_rack_1: +3488 vertices (now 8436)
+ROOM bake targets 20, edges split adding 12468 vertices
+/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_room_build.py:5304: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w.use_nodes = True
+ROOM exposure {"E": 1.3, "E_pool": 0.61954, "E_cap": 8.47723, "pool_p90": 0.12637, "hot_p99": 0.9048, "hot_p99_display": 0.81416, "far_p2": 0.00068, "far_p10": 0.00081, "ink_D": 0.01102, "far_p2_over_ink": 0.08072, "far_p10_over_ink": 0.09585, "far_p10_display": 0.00148, "ink_display": 0.07903, "pool_p90_each": [0.115573, 0.111784, 0.126369], "k": 0.25779, "wdi_exposure": 5.0429, "ink_target_luma": 22.65, "below_ink_vertices": 97303, "total_vertices": 121610, "below_ink_share": 0.8001, "lilac_fixed_vertices": 0, "purple_guard_vertices": 0, "step_ratio": 2.5, "step_raised_vertices": 3993, "hot_eased_vertices": 4748, "share_at_floor": {"crumb_proofing_Door_cp_door": 1.0, "crumb_proofing_cp_tray_stack": 1.0, "crumb_proofing_Skirting": 0.942, "crumb_proofing_cp_proofer": 0.868, "crumb_proofing_cp_couche_rack_1": 0.789, "crumb_proofing_Floor": 0.695, "crumb_proofing_DoorKnob_cp_door": 0.644, "crumb_proofing_cp_couche_rack_0": 0.576, "crumb_proofing_cp_flour_sacks_1": 0.435, "crumb_proofing_cp_chalkboard": 0.432, "crumb_proofing_cp_flour_sacks_0": 0.394, "crumb_proofing_cp_flour_sacks": 0.365}, "corners": {"SW": {"vertices": 1080, "raw_median_ink": 0.29, "raw_p5_ink": 0.07, "lifted_median_ink": 1.25, "lifted_p5_ink": 1.18, "display_median": 0.101}, "SE": {"vertices": 1080, "raw_median_ink": 0.29, "raw_p5_ink": 0.07, "lifted_median_ink": 1.24, "lifted_p5_ink": 1.18, "display_median": 0.1}, "NW": {"vertices": 1080, "raw_median_ink": 1.21, "raw_p5_ink": 0.42, "lifted_median_ink": 2.48, "lifted_p5_ink": 1.22, "display_median": 0.185}, "NE": {"vertices": 1080, "raw_median_ink": 1.16, "raw_p5_ink": 0.4, "lifted_median_ink": 2.45, "lifted_p5_ink": 1.22, "display_median": 0.183}}, "bakeSeconds": 0.0, "samples": 0, "light": "proofing", "weights": {"candle": 1.0, "fill": 0.03}, "lightNumbers": {"candle_wall": 59.8, "far_wall": 25.7, "far_wall_is": "Wall_S", "far_over_candle": 0.43, "dim_floor": 42.8}}
+ROOM collision cp.proofer: 4 boxes
+ROOM collision cp.wall_bulb_0: 0 boxes
+ROOM collision cp.wall_bulb_1: 0 boxes
+ROOM collision cp.chalkboard: 1 boxes
+ROOM collision cp.wall_bulb_2: 0 boxes
+ROOM collision cp.couche_rack_0: 1 boxes
+ROOM collision cp.tray_stack: 1 boxes
+ROOM collision cp.couche_rack_1: 1 boxes
+ROOM collision cp.flour_sacks: 120 boxes
+ROOM collision cp.flour_sacks_0: 56 boxes
+ROOM collision cp.flour_sacks_1: 56 boxes
+ROOM spawn door: moved 0.350 m out of a slot (shortest eye-height run 0.50 -> 0.85 m)
+ROOM walk {"r0.30": {"spawnFree": true, "reachableShare": 0.74, "tilesReached": 68, "tilesNotReached": [], "portalNearestReachM": 0.31, "portalFires": true, "pieceNearestM": {"cp.proofer": 0.309, "cp.wall_bulb_0": 0.038, "cp.wall_bulb_1": 0.038, "cp.chalkboard": 0.308, "cp.wall_bulb_2": 0.038, "cp.couche_rack_0": 0.31, "cp.tray_stack": 0.31, "cp.couche_rack_1": 0.31, "cp.flour_sacks": 0.061, "cp.flour_sacks_0": 0.064, "cp.flour_sacks_1": 0.064}}, "r0.35": {"spawnFree": true, "reachableShare": 0.711, "tilesReached": 68, "tilesNotReached": [], "portalNearestReachM": 0.35, "portalFires": true, "pieceNearestM": {"cp.proofer": 0.357, "cp.wall_bulb_0": 0.098, "cp.wall_bulb_1": 0.098, "cp.chalkboard": 0.357, "cp.wall_bulb_2": 0.098, "cp.couche_rack_0": 0.357, "cp.tray_stack": 0.357, "cp.couche_rack_1": 0.356, "cp.flour_sacks": 0.089, "cp.flour_sacks_0": 0.098, "cp.flour_sacks_1": 0.092}}, "r0.40": {"spawnFree": true, "reachableShare": 0.685, "tilesReached": 68, "tilesNotReached": [], "portalNearestReachM": 0.41, "portalFires": true, "pieceNearestM": {"cp.proofer": 0.407, "cp.wall_bulb_0": 0.138, "cp.wall_bulb_1": 0.138, "cp.chalkboard": 0.406, "cp.wall_bulb_2": 0.138, "cp.couche_rack_0": 0.409, "cp.tray_stack": 0.41, "cp.couche_rack_1": 0.407, "cp.flour_sacks": 0.104, "cp.flour_sacks_0": 0.117, "cp.flour_sacks_1": 0.106}}}
+ROOM spots [{"id": "cp.tray_stack", "kind": "hide", "variant": "trayStack", "tile": [10, 3], "tileCentre": [4.5, 1.5], "piece": "cp.tray_stack", "centre": [4.68, 1.5], "box": [4.38, 1.1, 0.0, 4.98, 1.9, 1.3], "fromTileM": 0.18, "face": "W", "bodyNearestM": {"r0.30": 0.31, "r0.35": 0.357, "r0.40": 0.41}}, {"id": "cp.flour_sacks", "kind": "body", "variant": "flourSacks", "tile": [1, 2], "tileCentre": [-4.5, 2.5], "piece": "cp.flour_sacks", "centre": [-4.647, 2.5], "box": [-4.98, 2.053, 0.0, -4.314, 2.947, 0.9], "fromTileM": 0.147, "face": "E", "bodyNearestM": {"r0.30": 0.061, "r0.35": 0.089, "r0.40": 0.104}}]
+Info: Saved as "crumb_proofing.blend"
+ROOM saved /workspace/job/out/wdi/crumb_proofing/build/crumb_proofing.blend 19424212
+ROOM manifest /workspace/job/out/wdi/crumb_proofing/build/crumb_proofing.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
++ /opt/blender/blender -b /workspace/job/out/wdi/crumb_proofing/built.blend --python-exit-code 1 --python /workspace/job/refine/wdi/contract.py -- dump /workspace/job/out/wdi/crumb_proofing/contract_built.json
+00:01.856  blend            | Read blend: "/workspace/job/out/wdi/crumb_proofing/built.blend"
+CONTRACT /workspace/job/out/wdi/crumb_proofing/contract_built.json {'nodes': 4, 'openings': 2, 'models': 3, 'meshy_tris': 3}
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

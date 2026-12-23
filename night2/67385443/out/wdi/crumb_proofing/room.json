@@ -1,0 +1,1664 @@
+{
+ "version": 1,
+ "scene": "crumb_proofing",
+ "name": "Crumb's proofing room",
+ "built": "2026-12-23 07:00:33",
+ "script": "tools/blender/meshy_room_build.py",
+ "source": {
+  "script": "tools/blender/meshy_room_build.py",
+  "scriptMd5": "2bc27b19a54bc31f922f3251f041ccb7",
+  "room": "tools/blender/meshy_rooms/crumb_proofing.json",
+  "roomMd5": "80105ad1f4d13b913b5eab58ccfbe8da",
+  "roomBakeMd5": "026cc7ea440bc326b6b1ed8669a58e59",
+  "look": "tools/blender/meshy_looks/interior_fp.json",
+  "lookMd5": "a7cf9838667302c7edcf6986b2528cf1",
+  "lookBakeMd5": "3acc7a8b6eb250f8d62d5970117abec3",
+  "lookRoomMd5": "c428b2ccc94032c8c7bdbe15dbe95971",
+  "kit": "tools/blender/meshy_interior_build.py",
+  "kitMd5": "8a7a0c0668084b48e9e4ec3a0c79126b",
+  "loader": "tools/blender/meshy_room_file.py",
+  "loaderMd5": "011a4a874ae7a3c174a0b55a00939dfc",
+  "roomSchema": "v2",
+  "layout": "default",
+  "argv": [
+   "--scene",
+   "crumb_proofing",
+   "--out",
+   "build",
+   "--no-bake"
+  ],
+  "blender": "5.2.1 LTS"
+ },
+ "layout": "default",
+ "layouts": {
+  "default": null,
+  "others": []
+ },
+ "light": {
+  "setting": "proofing",
+  "weights": {
+   "candle": 1.0,
+   "fill": 0.03
+  },
+  "numbers": {
+   "candle_wall": 59.8,
+   "far_wall": 25.7,
+   "far_wall_is": "Wall_S",
+   "far_over_candle": 0.43,
+   "dim_floor": 42.8
+  },
+  "settings": {
+   "last": {
+    "label": "as the last build",
+    "mix": {
+     "candle": 1.0,
+     "moon": 1.0,
+     "fill": 1.0
+    },
+    "note": "the lamps at the look's own powers (the build of 2026-11-15 that the re-check judged: candle 38 W, moon 0.9, fill 16 W near-white): the dim half lighter and calmer. By light_numbers: the far wall 0.44 of the candle wall, the moon's patch 1.25 times the floor round it"
+   },
+   "midway": {
+    "label": "midway",
+    "mix": {
+     "candle": 1.0,
+     "moon": 2.3,
+     "fill": 0.6
+    },
+    "note": "half way between the other two in those two numbers (the far wall over the candle wall, the moon's patch over the floor round it; the manifest's light.numbers has them for every build)"
+   },
+   "first": {
+    "label": "as the first build",
+    "mix": {
+     "candle": 1.0,
+     "moon": 3.5,
+     "fill": 0.3
+    },
+    "note": "the first build's contrast (it had a 7 W warm fill and let the dim half fall under ink): the fill at 0.3 and the moon at 3.5 times, so the far wall is 0.34 of the candle wall and the patch 1.75 times the floor (the first build: 0.36 and 1.62 by the same measure). The ink floor keeps the dim half's floor and furniture above ink, so the options differ most in the far walls, the ceiling's dim part and the moon's patch"
+   },
+   "proofing": {
+    "label": "the proofing room",
+    "mix": {
+     "candle": 1.0,
+     "fill": 0.03
+    }
+   }
+  },
+  "note": "numbers: meshy_room_build.light_numbers (display luminance 0..255)",
+  "exposureFrom": [
+   "cp.lt_bulb_w",
+   "cp.lt_bulb_e",
+   "cp.lt_cabinet"
+  ],
+  "hosts": [
+   "cp.wall_bulb_0",
+   "cp.wall_bulb_2",
+   "cp.wall_bulb_1"
+  ]
+ },
+ "spots": [
+  {
+   "id": "cp.tray_stack",
+   "kind": "hide",
+   "variant": "trayStack",
+   "tile": [
+    10,
+    3
+   ],
+   "tileCentre": [
+    4.5,
+    1.5
+   ],
+   "piece": "cp.tray_stack",
+   "centre": [
+    4.68,
+    1.5
+   ],
+   "box": [
+    4.38,
+    1.1,
+    0.0,
+    4.98,
+    1.9,
+    1.3
+   ],
+   "fromTileM": 0.18,
+   "face": "W",
+   "bodyNearestM": {
+    "r0.30": 0.31,
+    "r0.35": 0.357,
+    "r0.40": 0.41
+   }
+  },
+  {
+   "id": "cp.flour_sacks",
+   "kind": "body",
+   "variant": "flourSacks",
+   "tile": [
+    1,
+    2
+   ],
+   "tileCentre": [
+    -4.5,
+    2.5
+   ],
+   "piece": "cp.flour_sacks",
+   "centre": [
+    -4.647,
+    2.5
+   ],
+   "box": [
+    -4.98,
+    2.053,
+    0.0,
+    -4.314,
+    2.947,
+    0.9
+   ],
+   "fromTileM": 0.147,
+   "face": "E",
+   "bodyNearestM": {
+    "r0.30": 0.061,
+    "r0.35": 0.089,
+    "r0.40": 0.104
+   }
+  }
+ ],
+ "pillows": [],
+ "area": {
+  "name": "Area_room_crumb_proofing",
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "extras": {
+   "wdi_indoor": true,
+   "wdi_exposure": 5.0429,
+   "wdi_baked": true,
+   "wdi_k": 0.257788231759998,
+   "wdi_scene": "crumb_proofing",
+   "wdi_name": "Crumb's proofing room",
+   "wdi_light_mode": "COMPAT",
+   "wdi_color0": "baked diffuse light (direct + indirect) x wdi_k, linear, FLOAT VEC3; unlit materials"
+  }
+ },
+ "bounds": {
+  "room": [
+   -5.0,
+   -4.0,
+   0.0,
+   5.0,
+   4.0,
+   3.0
+  ],
+  "wallThickness": 0.3
+ },
+ "openings": [
+  {
+   "id": "cp.door",
+   "kind": "door",
+   "side": "S",
+   "tile": [
+    5,
+    9
+   ],
+   "at": -0.5,
+   "a": -0.95,
+   "b": -0.05,
+   "z0": 0.0,
+   "z1": 2.15,
+   "style": "panel",
+   "portal": "cp.door",
+   "prop": null,
+   "outside": null,
+   "foot": [
+    -0.5,
+    -4.0
+   ]
+  }
+ ],
+ "sceneFlags": {
+  "dark": false
+ },
+ "spawns": [
+  {
+   "name": "Spawn_crumb_proofing_door",
+   "local": [
+    -0.5,
+    -3.15,
+    0.0
+   ],
+   "facing": "n",
+   "label": "By the door to the bakery",
+   "district": "Crumb's proofing room",
+   "tile": [
+    5,
+    8
+   ],
+   "moved": {
+    "fromM": [
+     -0.5,
+     -3.5
+    ],
+    "sideRunBeforeM": 0.5,
+    "sideRunM": 0.85
+   }
+  }
+ ],
+ "portals": [
+  {
+   "name": "Portal_cp.door",
+   "id": "cp.door",
+   "local": [
+    -0.5,
+    -4.0,
+    0.0
+   ],
+   "to": "bakery",
+   "toSpawn": "proofing_room",
+   "kind": "door",
+   "tile": [
+    5,
+    9
+   ],
+   "placed": "door_foot",
+   "opening": "cp.door",
+   "noise": "door",
+   "oneWay": false,
+   "elevationDelta": 0
+  }
+ ],
+ "lights": [
+  {
+   "name": "crumb_proofing_Light_cp_lt_bulb_w",
+   "id": "cp.lt_bulb_w",
+   "kind": "lamp",
+   "type": "POINT",
+   "location": [
+    -3.5,
+    3.797,
+    1.912
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 9.796,
+   "gltfIntensity": 0.77954,
+   "role": "lamp",
+   "group": "candle",
+   "lightName": "cp.lt_bulb_w",
+   "anchor": {
+    "piece": "cp.wall_bulb_0",
+    "name": "flame"
+   },
+   "at": [
+    -3.5,
+    3.7972,
+    1.9
+   ]
+  },
+  {
+   "name": "crumb_proofing_Light_cp_lt_bulb_e",
+   "id": "cp.lt_bulb_e",
+   "kind": "lamp",
+   "type": "POINT",
+   "location": [
+    3.5,
+    3.797,
+    1.912
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 9.796,
+   "gltfIntensity": 0.77954,
+   "role": "lamp",
+   "group": "candle",
+   "lightName": "cp.lt_bulb_e",
+   "anchor": {
+    "piece": "cp.wall_bulb_2",
+    "name": "flame"
+   },
+   "at": [
+    3.5,
+    3.7972,
+    1.9
+   ]
+  },
+  {
+   "name": "crumb_proofing_Light_cp_lt_cabinet",
+   "id": "cp.lt_cabinet",
+   "kind": "lamp",
+   "type": "POINT",
+   "location": [
+    -0.5,
+    3.797,
+    1.912
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 9.796,
+   "gltfIntensity": 0.77954,
+   "role": "lamp",
+   "group": "candle",
+   "lightName": "cp.lt_cabinet",
+   "anchor": {
+    "piece": "cp.wall_bulb_1",
+    "name": "flame"
+   },
+   "at": [
+    -0.5,
+    3.7972,
+    1.9
+   ]
+  }
+ ],
+ "lightsDropped": [],
+ "bakeGroups": [
+  {
+   "group": "candle",
+   "lights": [
+    "cp.lt_bulb_w",
+    "cp.lt_bulb_e",
+    "cp.lt_cabinet"
+   ],
+   "vertices": 121610,
+   "seconds": null
+  },
+  {
+   "group": "fill",
+   "lights": [
+    "fill panel"
+   ],
+   "vertices": 121610,
+   "seconds": null
+  }
+ ],
+ "glows": [],
+ "exposure": {
+  "E": 1.3,
+  "E_pool": 0.6195373141268783,
+  "E_cap": 8.477233364738202,
+  "pool_p90": 0.12636942633245843,
+  "hot_p99": 0.9047959119107534,
+  "hot_p99_display": 0.8141596055719403,
+  "far_p2": 0.0006840875656483408,
+  "far_p10": 0.0008122909595390638,
+  "ink_D": 0.01101676564186678,
+  "far_p2_over_ink": 0.08072367737071601,
+  "far_p10_over_ink": 0.09585192984298144,
+  "far_p10_display": 0.001483758782863156,
+  "ink_display": 0.07902901960784313,
+  "pool_p90_each": [
+   0.115573,
+   0.111784,
+   0.126369
+  ],
+  "k": 0.257788231759998,
+  "wdi_exposure": 5.042898937335146,
+  "ink_target_luma": 22.65,
+  "below_ink_vertices": 97303,
+  "total_vertices": 121610,
+  "below_ink_share": 0.8001,
+  "lilac_fixed_vertices": 0,
+  "purple_guard_vertices": 0,
+  "step_ratio": 2.5,
+  "step_raised_vertices": 3993,
+  "hot_eased_vertices": 4748,
+  "share_at_floor": {
+   "crumb_proofing_Door_cp_door": 1.0,
+   "crumb_proofing_cp_tray_stack": 1.0,
+   "crumb_proofing_Skirting": 0.942,
+   "crumb_proofing_cp_proofer": 0.868,
+   "crumb_proofing_cp_couche_rack_1": 0.789,
+   "crumb_proofing_Floor": 0.695,
+   "crumb_proofing_DoorKnob_cp_door": 0.644,
+   "crumb_proofing_cp_couche_rack_0": 0.576,
+   "crumb_proofing_cp_flour_sacks_1": 0.435,
+   "crumb_proofing_cp_chalkboard": 0.432,
+   "crumb_proofing_cp_flour_sacks_0": 0.394,
+   "crumb_proofing_cp_flour_sacks": 0.365
+  },
+  "corners": {
+   "SW": {
+    "vertices": 1080,
+    "raw_median_ink": 0.29,
+    "raw_p5_ink": 0.07,
+    "lifted_median_ink": 1.25,
+    "lifted_p5_ink": 1.18,
+    "display_median": 0.101
+   },
+   "SE": {
+    "vertices": 1080,
+    "raw_median_ink": 0.29,
+    "raw_p5_ink": 0.07,
+    "lifted_median_ink": 1.24,
+    "lifted_p5_ink": 1.18,
+    "display_median": 0.1
+   },
+   "NW": {
+    "vertices": 1080,
+    "raw_median_ink": 1.21,
+    "raw_p5_ink": 0.42,
+    "lifted_median_ink": 2.48,
+    "lifted_p5_ink": 1.22,
+    "display_median": 0.185
+   },
+   "NE": {
+    "vertices": 1080,
+    "raw_median_ink": 1.16,
+    "raw_p5_ink": 0.4,
+    "lifted_median_ink": 2.45,
+    "lifted_p5_ink": 1.22,
+    "display_median": 0.183
+   }
+  },
+  "bakeSeconds": 0.0,
+  "samples": 0,
+  "light": "proofing",
+  "weights": {
+   "candle": 1.0,
+   "fill": 0.03
+  },
+  "lightNumbers": {
+   "candle_wall": 59.8,
+   "far_wall": 25.7,
+   "far_wall_is": "Wall_S",
+   "far_over_candle": 0.43,
+   "dim_floor": 42.8
+  }
+ },
+ "counts": {
+  "triangles": 199034,
+  "vertices": 121610
+ },
+ "perObject": {
+  "crumb_proofing_Floor": [
+   64000,
+   32361
+  ],
+  "crumb_proofing_Ceiling": [
+   16000,
+   8181
+  ],
+  "crumb_proofing_Wall_S": [
+   11972,
+   6633
+  ],
+  "crumb_proofing_Wall_E": [
+   9920,
+   5152
+  ],
+  "crumb_proofing_Wall_N": [
+   12400,
+   6432
+  ],
+  "crumb_proofing_Wall_W": [
+   9920,
+   5152
+  ],
+  "crumb_proofing_Skirting": [
+   5256,
+   3068
+  ],
+  "crumb_proofing_Door_cp_door": [
+   3804,
+   1950
+  ],
+  "crumb_proofing_DoorKnob_cp_door": [
+   472,
+   250
+  ],
+  "crumb_proofing_cp_proofer": [
+   5120,
+   2562
+  ],
+  "crumb_proofing_cp_wall_bulb_0": [
+   5114,
+   4220
+  ],
+  "crumb_proofing_cp_wall_bulb_1": [
+   5114,
+   4220
+  ],
+  "crumb_proofing_cp_chalkboard": [
+   320,
+   162
+  ],
+  "crumb_proofing_cp_wall_bulb_2": [
+   5114,
+   4220
+  ],
+  "crumb_proofing_cp_couche_rack_0": [
+   8474,
+   8436
+  ],
+  "crumb_proofing_cp_tray_stack": [
+   1280,
+   642
+  ],
+  "crumb_proofing_cp_couche_rack_1": [
+   8474,
+   8436
+  ],
+  "crumb_proofing_cp_flour_sacks": [
+   15768,
+   11721
+  ],
+  "crumb_proofing_cp_flour_sacks_0": [
+   5256,
+   3906
+  ],
+  "crumb_proofing_cp_flour_sacks_1": [
+   5256,
+   3906
+  ]
+ },
+ "materials": [
+  {
+   "name": "crumb_proofing_M_floor",
+   "kind": "surface",
+   "image": "crumb_proofing_T_floor",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.95,
+    0.93,
+    0.88
+   ],
+   "albedo": [
+    0.0906,
+    0.0753,
+    0.0559
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_proofing_M_wall",
+   "kind": "surface",
+   "image": "crumb_proofing_T_plaster",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.2722,
+    0.2373,
+    0.1723
+   ],
+   "albedo": [
+    0.2232,
+    0.1946,
+    0.1413
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_proofing_M_ceiling",
+   "kind": "surface",
+   "image": "crumb_proofing_T_plaster",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.4287,
+    0.3774,
+    0.2588
+   ],
+   "albedo": [
+    0.3515,
+    0.3095,
+    0.2122
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_proofing_M_wood",
+   "kind": "surface",
+   "image": "crumb_proofing_T_wood",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.0532,
+    0.0284,
+    0.0145
+   ],
+   "albedo": [
+    0.0452,
+    0.0242,
+    0.0123
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_proofing_M_brass",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.2623,
+    0.1441,
+    0.0319
+   ],
+   "albedo": [
+    0.2623,
+    0.1441,
+    0.0319
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_proofing_M_iron",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.035,
+    0.034,
+    0.033
+   ],
+   "albedo": [
+    0.035,
+    0.034,
+    0.033
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_proofing_M_industrial_wall_bracket",
+   "kind": "surface",
+   "image": "crumb_proofing_T_industrial_wall_bracket",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1426,
+    0.11,
+    0.0839
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_proofing_M_industrial_wall_bracket_bulb",
+   "kind": "surface",
+   "image": "crumb_proofing_T_industrial_wall_bracket_bulb",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.4558,
+    0.4554,
+    0.4549
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_proofing_M_box_slate",
+   "kind": "surface",
+   "image": "crumb_proofing_T_box_stone",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.122,
+    0.1399,
+    0.1527
+   ],
+   "albedo": [
+    0.0976,
+    0.1119,
+    0.1221
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_proofing_M_worn_metal_rack",
+   "kind": "surface",
+   "image": "crumb_proofing_T_worn_metal_rack",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1534,
+    0.1309,
+    0.1005
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_proofing_M_flour_sack_pile_Material_0",
+   "kind": "surface",
+   "image": "crumb_proofing_T_flour_sack_pile_Material_0",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.4296,
+    0.3633,
+    0.2844
+   ],
+   "exported": null
+  },
+  {
+   "name": "crumb_proofing_M_flour_sacks_Material_0",
+   "kind": "surface",
+   "image": "crumb_proofing_T_flour_sacks_Material_0",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.4296,
+    0.3633,
+    0.2844
+   ],
+   "exported": null
+  }
+ ],
+ "pieces": [
+  {
+   "id": "cp.proofer",
+   "slug": "box",
+   "size": [
+    2.6,
+    1.6,
+    1.9
+   ],
+   "box": [
+    -1.8,
+    1.2,
+    0.0,
+    0.8,
+    2.8,
+    1.9
+   ],
+   "centre": [
+    -0.5,
+    2.0
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -0.5,
+    2.0
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     2.6,
+     1.6,
+     1.9
+    ],
+    "label": "Proofing cabinet (la chambre de pousse): a glass-fronted wooden cupboard of shelves, the dough rising behind its panes"
+   },
+   "tile": [
+    5,
+    3
+   ],
+   "tileCentre": [
+    -0.5,
+    1.5
+   ],
+   "fromTileM": 0.5,
+   "fromTileXY": [
+    0.0,
+    0.5
+   ],
+   "refXY": [
+    -0.5,
+    2.0
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "cp.wall_bulb_0",
+   "slug": "industrial_wall_sconce",
+   "size": [
+    0.15,
+    0.252,
+    0.342
+   ],
+   "box": [
+    -3.575,
+    3.728,
+    1.9,
+    -3.425,
+    3.98,
+    2.242
+   ],
+   "centre": [
+    -3.5,
+    3.854
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -3.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "industrial_wall_sconce",
+    "scale": 1.0,
+    "lod": 0.5,
+    "anchors": {
+     "flame": [
+      0.0,
+      -0.057,
+      0.0
+     ]
+    }
+   },
+   "tile": [
+    2,
+    0
+   ],
+   "tileCentre": [
+    -3.5,
+    4.5
+   ],
+   "fromTileM": 0.646,
+   "fromTileXY": [
+    0.0,
+    -0.646
+   ],
+   "refXY": [
+    -3.5,
+    4.5
+   ],
+   "fromRefM": 0.646,
+   "rise": 1.9
+  },
+  {
+   "id": "cp.wall_bulb_1",
+   "slug": "industrial_wall_sconce",
+   "size": [
+    0.15,
+    0.252,
+    0.342
+   ],
+   "box": [
+    -0.575,
+    3.728,
+    1.9,
+    -0.425,
+    3.98,
+    2.242
+   ],
+   "centre": [
+    -0.5,
+    3.854
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -0.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "industrial_wall_sconce",
+    "scale": 1.0,
+    "lod": 0.5,
+    "anchors": {
+     "flame": [
+      0.0,
+      -0.057,
+      0.0
+     ]
+    }
+   },
+   "tile": [
+    5,
+    0
+   ],
+   "tileCentre": [
+    -0.5,
+    4.5
+   ],
+   "fromTileM": 0.646,
+   "fromTileXY": [
+    0.0,
+    -0.646
+   ],
+   "refXY": [
+    -0.5,
+    4.5
+   ],
+   "fromRefM": 0.646,
+   "rise": 1.9
+  },
+  {
+   "id": "cp.chalkboard",
+   "slug": "box",
+   "size": [
+    0.8,
+    0.03,
+    0.6
+   ],
+   "box": [
+    1.1,
+    3.95,
+    1.2,
+    1.9,
+    3.98,
+    1.8
+   ],
+   "centre": [
+    1.5,
+    3.965
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    1.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.8,
+     0.03,
+     0.6
+    ],
+    "label": "Proving slate: the proving times chalked up (the writing waits for G18)"
+   },
+   "tile": [
+    7,
+    0
+   ],
+   "tileCentre": [
+    1.5,
+    4.5
+   ],
+   "fromTileM": 0.535,
+   "fromTileXY": [
+    0.0,
+    -0.535
+   ],
+   "refXY": [
+    1.5,
+    4.5
+   ],
+   "fromRefM": 0.535,
+   "rise": 1.2
+  },
+  {
+   "id": "cp.wall_bulb_2",
+   "slug": "industrial_wall_sconce",
+   "size": [
+    0.15,
+    0.252,
+    0.342
+   ],
+   "box": [
+    3.425,
+    3.728,
+    1.9,
+    3.575,
+    3.98,
+    2.242
+   ],
+   "centre": [
+    3.5,
+    3.854
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    3.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "industrial_wall_sconce",
+    "scale": 1.0,
+    "lod": 0.5,
+    "anchors": {
+     "flame": [
+      0.0,
+      -0.057,
+      0.0
+     ]
+    }
+   },
+   "tile": [
+    9,
+    0
+   ],
+   "tileCentre": [
+    3.5,
+    4.5
+   ],
+   "fromTileM": 0.646,
+   "fromTileXY": [
+    0.0,
+    -0.646
+   ],
+   "refXY": [
+    3.5,
+    4.5
+   ],
+   "fromRefM": 0.646,
+   "rise": 1.9
+  },
+  {
+   "id": "cp.couche_rack_0",
+   "slug": "worn_metal_rack",
+   "size": [
+    0.6,
+    0.915,
+    1.9
+   ],
+   "box": [
+    4.38,
+    2.042,
+    0.0,
+    4.98,
+    2.958,
+    1.9
+   ],
+   "centre": [
+    4.68,
+    2.5
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    2.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "worn_metal_rack",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "tile": [
+    10,
+    2
+   ],
+   "tileCentre": [
+    4.5,
+    2.5
+   ],
+   "fromTileM": 0.18,
+   "fromTileXY": [
+    0.18,
+    0.0
+   ],
+   "refXY": [
+    4.5,
+    2.5
+   ],
+   "fromRefM": 0.18
+  },
+  {
+   "id": "cp.tray_stack",
+   "slug": "box",
+   "size": [
+    0.6,
+    0.8,
+    1.3
+   ],
+   "box": [
+    4.38,
+    1.1,
+    0.0,
+    4.98,
+    1.9,
+    1.3
+   ],
+   "centre": [
+    4.68,
+    1.5
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    1.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.8,
+     0.6,
+     1.3
+    ],
+    "label": "Tray stack (the hide spot): baking trays stacked on a low trolley, to crouch behind"
+   },
+   "tile": [
+    10,
+    3
+   ],
+   "tileCentre": [
+    4.5,
+    1.5
+   ],
+   "fromTileM": 0.18,
+   "fromTileXY": [
+    0.18,
+    0.0
+   ],
+   "refXY": [
+    4.5,
+    1.5
+   ],
+   "fromRefM": 0.18
+  },
+  {
+   "id": "cp.couche_rack_1",
+   "slug": "worn_metal_rack",
+   "size": [
+    0.6,
+    0.915,
+    1.9
+   ],
+   "box": [
+    4.38,
+    0.042,
+    0.0,
+    4.98,
+    0.958,
+    1.9
+   ],
+   "centre": [
+    4.68,
+    0.5
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    0.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "worn_metal_rack",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "tile": [
+    10,
+    4
+   ],
+   "tileCentre": [
+    4.5,
+    0.5
+   ],
+   "fromTileM": 0.18,
+   "fromTileXY": [
+    0.18,
+    0.0
+   ],
+   "refXY": [
+    4.5,
+    0.5
+   ],
+   "fromRefM": 0.18
+  },
+  {
+   "id": "cp.flour_sacks",
+   "slug": "flour_sack_pile",
+   "size": [
+    0.666,
+    0.895,
+    0.9
+   ],
+   "box": [
+    -4.98,
+    2.053,
+    0.0,
+    -4.314,
+    2.947,
+    0.9
+   ],
+   "centre": [
+    -4.647,
+    2.5
+   ],
+   "face": "E",
+   "place": [
+    "wall",
+    "W",
+    2.5
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "flour_sack_pile",
+    "size": 0.9
+   },
+   "tile": [
+    1,
+    2
+   ],
+   "tileCentre": [
+    -4.5,
+    2.5
+   ],
+   "fromTileM": 0.147,
+   "fromTileXY": [
+    -0.147,
+    0.0
+   ],
+   "refXY": [
+    -4.5,
+    2.5
+   ],
+   "fromRefM": 0.147
+  },
+  {
+   "id": "cp.flour_sacks_0",
+   "slug": "flour_sacks",
+   "size": [
+    0.34,
+    0.9,
+    0.542
+   ],
+   "box": [
+    -4.98,
+    1.05,
+    0.0,
+    -4.64,
+    1.95,
+    0.542
+   ],
+   "centre": [
+    -4.81,
+    1.5
+   ],
+   "face": "E",
+   "place": [
+    "wall",
+    "W",
+    1.5
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "flour_sacks",
+    "size": 0.9
+   },
+   "tile": [
+    1,
+    3
+   ],
+   "tileCentre": [
+    -4.5,
+    1.5
+   ],
+   "fromTileM": 0.31,
+   "fromTileXY": [
+    -0.31,
+    0.0
+   ],
+   "refXY": [
+    -4.5,
+    1.5
+   ],
+   "fromRefM": 0.31
+  },
+  {
+   "id": "cp.flour_sacks_1",
+   "slug": "flour_sacks",
+   "size": [
+    0.34,
+    0.9,
+    0.542
+   ],
+   "box": [
+    -4.98,
+    0.05,
+    0.0,
+    -4.64,
+    0.95,
+    0.542
+   ],
+   "centre": [
+    -4.81,
+    0.5
+   ],
+   "face": "E",
+   "place": [
+    "wall",
+    "W",
+    0.5
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "flour_sacks",
+    "size": 0.9
+   },
+   "tile": [
+    1,
+    4
+   ],
+   "tileCentre": [
+    -4.5,
+    0.5
+   ],
+   "fromTileM": 0.31,
+   "fromTileXY": [
+    -0.31,
+    0.0
+   ],
+   "refXY": [
+    -4.5,
+    0.5
+   ],
+   "fromRefM": 0.31
+  }
+ ],
+ "greyBoxes": [
+  {
+   "id": "cp.proofer",
+   "label": "Proofing cabinet (la chambre de pousse): a glass-fronted wooden cupboard of shelves, the dough rising behind its panes",
+   "size": [
+    2.6,
+    1.6,
+    1.9
+   ],
+   "box": [
+    -1.8,
+    1.2,
+    0.0,
+    0.8,
+    2.8,
+    1.9
+   ]
+  },
+  {
+   "id": "cp.chalkboard",
+   "label": "Proving slate: the proving times chalked up (the writing waits for G18)",
+   "size": [
+    0.8,
+    0.03,
+    0.6
+   ],
+   "box": [
+    1.1,
+    3.95,
+    1.2,
+    1.9,
+    3.98,
+    1.8
+   ]
+  },
+  {
+   "id": "cp.tray_stack",
+   "label": "Tray stack (the hide spot): baking trays stacked on a low trolley, to crouch behind",
+   "size": [
+    0.8,
+    0.6,
+    1.3
+   ],
+   "box": [
+    4.38,
+    1.1,
+    0.0,
+    4.98,
+    1.9,
+    1.3
+   ]
+  }
+ ],
+ "coverage": {
+  "cp.proofer": {
+   "by": "piece",
+   "id": "cp.proofer"
+  },
+  "cp.wall_bulb_0": {
+   "by": "piece",
+   "id": "cp.wall_bulb_0"
+  },
+  "cp.wall_bulb_1": {
+   "by": "piece",
+   "id": "cp.wall_bulb_1"
+  },
+  "cp.chalkboard": {
+   "by": "piece",
+   "id": "cp.chalkboard"
+  },
+  "cp.wall_bulb_2": {
+   "by": "piece",
+   "id": "cp.wall_bulb_2"
+  },
+  "cp.couche_rack_0": {
+   "by": "piece",
+   "id": "cp.couche_rack_0"
+  },
+  "cp.tray_stack": {
+   "by": "piece",
+   "id": "cp.tray_stack"
+  },
+  "cp.couche_rack_1": {
+   "by": "piece",
+   "id": "cp.couche_rack_1"
+  },
+  "cp.flour_sacks": {
+   "by": "piece",
+   "id": "cp.flour_sacks"
+  },
+  "cp.flour_sacks_0": {
+   "by": "piece",
+   "id": "cp.flour_sacks_0"
+  },
+  "cp.flour_sacks_1": {
+   "by": "piece",
+   "id": "cp.flour_sacks_1"
+  }
+ },
+ "skip": {},
+ "noColor0": [],
+ "collision": {
+  "name": "HM_Collision_room_crumb_proofing",
+  "boxes": 249,
+  "triangles": 2988,
+  "boxesSha1": "cf38ef7d9eeeb5d017367094a2bfcc3ab53c06e1"
+ },
+ "walk": {
+  "r0.30": {
+   "spawnFree": true,
+   "reachableShare": 0.74,
+   "tilesReached": 68,
+   "tilesNotReached": [],
+   "portalNearestReachM": 0.31,
+   "portalFires": true,
+   "pieceNearestM": {
+    "cp.proofer": 0.309,
+    "cp.wall_bulb_0": 0.038,
+    "cp.wall_bulb_1": 0.038,
+    "cp.chalkboard": 0.308,
+    "cp.wall_bulb_2": 0.038,
+    "cp.couche_rack_0": 0.31,
+    "cp.tray_stack": 0.31,
+    "cp.couche_rack_1": 0.31,
+    "cp.flour_sacks": 0.061,
+    "cp.flour_sacks_0": 0.064,
+    "cp.flour_sacks_1": 0.064
+   }
+  },
+  "r0.35": {
+   "spawnFree": true,
+   "reachableShare": 0.711,
+   "tilesReached": 68,
+   "tilesNotReached": [],
+   "portalNearestReachM": 0.35,
+   "portalFires": true,
+   "pieceNearestM": {
+    "cp.proofer": 0.357,
+    "cp.wall_bulb_0": 0.098,
+    "cp.wall_bulb_1": 0.098,
+    "cp.chalkboard": 0.357,
+    "cp.wall_bulb_2": 0.098,
+    "cp.couche_rack_0": 0.357,
+    "cp.tray_stack": 0.357,
+    "cp.couche_rack_1": 0.356,
+    "cp.flour_sacks": 0.089,
+    "cp.flour_sacks_0": 0.098,
+    "cp.flour_sacks_1": 0.092
+   }
+  },
+  "r0.40": {
+   "spawnFree": true,
+   "reachableShare": 0.685,
+   "tilesReached": 68,
+   "tilesNotReached": [],
+   "portalNearestReachM": 0.41,
+   "portalFires": true,
+   "pieceNearestM": {
+    "cp.proofer": 0.407,
+    "cp.wall_bulb_0": 0.138,
+    "cp.wall_bulb_1": 0.138,
+    "cp.chalkboard": 0.406,
+    "cp.wall_bulb_2": 0.138,
+    "cp.couche_rack_0": 0.409,
+    "cp.tray_stack": 0.41,
+    "cp.couche_rack_1": 0.407,
+    "cp.flour_sacks": 0.104,
+    "cp.flour_sacks_0": 0.117,
+    "cp.flour_sacks_1": 0.106
+   }
+  }
+ },
+ "checks": {
+  "intersections": [],
+  "floating": [
+   {
+    "id": "cp.wall_bulb_0",
+    "bottomZ": 1.9
+   },
+   {
+    "id": "cp.wall_bulb_1",
+    "bottomZ": 1.9
+   },
+   {
+    "id": "cp.chalkboard",
+    "bottomZ": 1.2
+   },
+   {
+    "id": "cp.wall_bulb_2",
+    "bottomZ": 1.9
+   }
+  ],
+  "backed": {
+   "cp.proofer": {},
+   "cp.wall_bulb_0": {
+    "N": 0.02
+   },
+   "cp.wall_bulb_1": {
+    "N": 0.02
+   },
+   "cp.chalkboard": {
+    "N": 0.02
+   },
+   "cp.wall_bulb_2": {
+    "N": 0.02
+   },
+   "cp.couche_rack_0": {
+    "E": 0.02
+   },
+   "cp.tray_stack": {
+    "E": 0.02
+   },
+   "cp.couche_rack_1": {
+    "E": 0.02
+   },
+   "cp.flour_sacks": {
+    "W": 0.02
+   },
+   "cp.flour_sacks_0": {
+    "W": 0.02
+   },
+   "cp.flour_sacks_1": {
+    "W": 0.02
+   }
+  }
+ },
+ "notes": [],
+ "polyHaven": {
+  "models": [
+   "industrial_wall_sconce",
+   "worn_metal_rack"
+  ],
+  "textures": [
+   "beige_wall_001",
+   "dark_wood",
+   "rock_wall_08"
+  ]
+ },
+ "meshy": [
+  "flour_sack_pile",
+  "flour_sacks",
+  "flour_sacks"
+ ],
+ "needsOwner": [
+  {
+   "id": "cp.flour_sacks",
+   "what": "spot",
+   "piece": "cp.flour_sacks",
+   "fromM": 0.147,
+   "moved": null,
+   "show": false
+  },
+  {
+   "id": "cp.proofer",
+   "what": "task",
+   "piece": "cp.proofer",
+   "fromM": 0.0,
+   "moved": null,
+   "show": false
+  },
+  {
+   "id": "cp.tray_stack",
+   "what": "spot",
+   "piece": "cp.tray_stack",
+   "fromM": 0.18,
+   "moved": null,
+   "show": false
+  }
+ ],
+ "seconds": 46.1
+}
