@@ -1,0 +1,388 @@
+{
+  "game": "lord-of-the-sea",
+  "location": "tidewater",
+  "scene": "s-tidewater",
+  "materials": {
+    "harbour-water": {
+      "color": [
+        0.18,
+        0.243,
+        0.306
+      ],
+      "roughness": 0.08
+    },
+    "quay-stone": {
+      "color": [
+        0.604,
+        0.58,
+        0.541
+      ],
+      "roughness": 0.9
+    },
+    "whitewash": {
+      "color": [
+        0.957,
+        0.945,
+        0.91
+      ],
+      "roughness": 0.9
+    },
+    "company-blue": {
+      "color": [
+        0.122,
+        0.18,
+        0.29
+      ],
+      "roughness": 0.6
+    },
+    "slate": {
+      "color": [
+        0.361,
+        0.376,
+        0.4
+      ],
+      "roughness": 0.7
+    },
+    "iron": {
+      "color": [
+        0.227,
+        0.227,
+        0.227
+      ],
+      "roughness": 0.5,
+      "metallic": 0.7
+    }
+  },
+  "pieces": [
+    {
+      "id": "basin",
+      "shape": "box",
+      "role": "water",
+      "size_m": [
+        80,
+        160,
+        0
+      ],
+      "location": [
+        -20,
+        -20,
+        0
+      ],
+      "material": "harbour-water"
+    },
+    {
+      "id": "harbour-mouth",
+      "shape": "box",
+      "role": "water",
+      "size_m": [
+        80,
+        20,
+        0
+      ],
+      "location": [
+        -20,
+        -110,
+        0
+      ],
+      "material": "harbour-water"
+    },
+    {
+      "id": "quay-east",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        130,
+        160,
+        1.8
+      ],
+      "location": [
+        85,
+        -20,
+        0.9
+      ],
+      "material": "quay-stone"
+    },
+    {
+      "id": "quay-west",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        90,
+        160,
+        1.8
+      ],
+      "location": [
+        -105,
+        -20,
+        0.9
+      ],
+      "material": "quay-stone"
+    },
+    {
+      "id": "quay-head",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        300,
+        40,
+        1.8
+      ],
+      "location": [
+        0,
+        80,
+        0.9
+      ],
+      "material": "quay-stone"
+    },
+    {
+      "id": "bollards",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.4,
+        150,
+        0.6
+      ],
+      "location": [
+        21,
+        -20,
+        2.1
+      ],
+      "material": "iron"
+    },
+    {
+      "id": "ferry-pontoon",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        16,
+        12,
+        0.8
+      ],
+      "location": [
+        -50,
+        -40,
+        0.4
+      ],
+      "material": "quay-stone"
+    },
+    {
+      "id": "warehouse-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        64,
+        20,
+        12.2
+      ],
+      "location": [
+        -48,
+        90,
+        7.9
+      ],
+      "material": "whitewash"
+    },
+    {
+      "id": "warehouse-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        64,
+        20,
+        12.2
+      ],
+      "location": [
+        28,
+        90,
+        7.9
+      ],
+      "material": "whitewash"
+    },
+    {
+      "id": "warehouse-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        12,
+        20,
+        5.2
+      ],
+      "location": [
+        -10,
+        90,
+        11.4
+      ],
+      "material": "whitewash"
+    },
+    {
+      "id": "warehouse-door",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        12,
+        0.3,
+        7
+      ],
+      "location": [
+        -10,
+        79.8,
+        5.3
+      ],
+      "material": "slate",
+      "collide": false
+    },
+    {
+      "id": "tavern-row",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        40,
+        120,
+        16
+      ],
+      "location": [
+        130,
+        -10,
+        9.8
+      ],
+      "material": "whitewash"
+    },
+    {
+      "id": "tavern-door",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        0.3,
+        3,
+        4
+      ],
+      "location": [
+        109.8,
+        -30,
+        3.8
+      ],
+      "material": "company-blue",
+      "collide": false
+    },
+    {
+      "id": "west-house",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        50,
+        80,
+        14
+      ],
+      "location": [
+        -125,
+        -40,
+        8.8
+      ],
+      "material": "whitewash"
+    },
+    {
+      "id": "school-step-1",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        40,
+        2,
+        1.8
+      ],
+      "location": [
+        -20,
+        59,
+        0.9
+      ],
+      "material": "quay-stone"
+    },
+    {
+      "id": "school-step-2",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        40,
+        2,
+        1.35
+      ],
+      "location": [
+        -20,
+        57,
+        0.675
+      ],
+      "material": "quay-stone"
+    },
+    {
+      "id": "school-step-3",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        40,
+        2,
+        0.9
+      ],
+      "location": [
+        -20,
+        55,
+        0.45
+      ],
+      "material": "quay-stone"
+    },
+    {
+      "id": "school-step-4",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        40,
+        2,
+        0.45
+      ],
+      "location": [
+        -20,
+        53,
+        0.225
+      ],
+      "material": "quay-stone"
+    }
+  ],
+  "light_colors": {
+    "sun-high": [
+      1.0,
+      0.98,
+      0.94
+    ],
+    "tavern-glow": [
+      1.0,
+      0.75,
+      0.45
+    ]
+  },
+  "player_start": {
+    "location": [
+      30,
+      -73.5,
+      1.8
+    ],
+    "facing_deg": -20
+  },
+  "interactions": [
+    {
+      "prop": "ferry",
+      "verb": "Ride one crossing"
+    },
+    {
+      "prop": "notice-board",
+      "verb": "Read the notices"
+    },
+    {
+      "prop": "rope-chandlery",
+      "verb": "Go in by the chandlery's half-shut door",
+      "leads_to": "s-chandlery"
+    },
+    {
+      "prop": "tea-chest-tavern",
+      "verb": "Go in by the tavern door",
+      "leads_to": "g-liars-tidewater"
+    }
+  ]
+}
