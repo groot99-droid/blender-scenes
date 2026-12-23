@@ -1,0 +1,996 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "wrymwretch",
+ "scene": "wrymwretch/heart-of-wound",
+ "tag": "heart_of_wound",
+ "tier": 2,
+ "built": "/workspace/job/out/esc/wrymwretch/heart-of-wound/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 16:19:23",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 4719.4,
+  "measure_after": 1.2,
+  "checks": 180.6,
+  "patch": 244.6,
+  "pack": 0.1,
+  "save": 2.1,
+  "total": 5148.1
+ },
+ "tris_before": {
+  "objects": 11,
+  "tris": 916,
+  "tris_with_instances": 916
+ },
+ "script": "/workspace/job/refine/esc/wrymwretch/refine_wrymwretch.py",
+ "refine": {
+  "fits": {
+   "crystal-wound": {
+    "model_dims_m": [
+     1.899,
+     1.112,
+     1.895
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     1.3
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6861,
+    "worst_side_ratio": 2.17
+   },
+   "king-statue": {
+    "model_dims_m": [
+     0.619,
+     0.603,
+     1.899
+    ],
+    "box_m": [
+     6.0,
+     8.0,
+     10.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 5.2653,
+    "worst_side_ratio": 2.52
+   },
+   "queen-statue": {
+    "model_dims_m": [
+     0.505,
+     0.503,
+     1.899
+    ],
+    "box_m": [
+     4.0,
+     4.0,
+     10.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 5.2651,
+    "worst_side_ratio": 1.51
+   }
+  },
+  "changed": [
+   "arena-base -> floor as a dressed solid, metal",
+   "gold-half -> floor as a dressed solid, metal",
+   "the-crack -> bevelled solid, void",
+   "arena-lip -> bevelled solid, metal",
+   "plinth-king -> bevelled solid, bone",
+   "plinth-king-top -> bevelled solid, metal",
+   "plinth-queen -> bevelled solid, bone",
+   "plinth-queen-top -> bevelled solid, metal",
+   "3 shell solids roughened as bone/crystal/glow/rock/void (101550 points)",
+   "prop crystal-wound -> model memory-crystal",
+   "prop king-statue -> model king-statue",
+   "prop queen-statue -> model queen-statue",
+   "film dressing: boneshards on 12 floor patch(es)",
+   "film dressing: ash on 12 floor patch(es)",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: 1 of 2 things the story leaves behind built and seated",
+   "story cameras: 6 placed from 7 beats",
+   "contact fix: RF_heart_of_wound_PropFit_king-statue lifted 1 mm out of RF_heart_of_wound_Solid_plinth-king-top"
+  ],
+  "kept": [
+   "veil: sky backdrop, as built",
+   "veil-torn: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -4.375,
+     -5.5,
+     3.2
+    ],
+    "look_at": [
+     0.0,
+     -18.0,
+     1.0
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s_last_witness",
+    "why": "the place from a little above head height",
+    "openness": 9.57
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     -22.0,
+     1.6
+    ],
+    "look_at": [
+     1.5,
+     4.0,
+     12.0
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s_last_witness",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 10.5
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -4.5,
+     -11.0,
+     3.5
+    ],
+    "look_at": [
+     -12.0,
+     0.0,
+     6.6
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s_last_witness",
+    "why": "the King of Dragons on his plinth"
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_dutch"
+  ],
+  "lights": [
+   {
+    "scene": "s_last_witness",
+    "key": "veil-glow",
+    "type": "AREA",
+    "energy": 5200,
+    "world_strength": 0.05,
+    "lights": 4,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s_heart_of_wound",
+    "key": "sun-gold",
+    "type": "SPOT",
+    "energy": 9000,
+    "world_strength": 0.08,
+    "lights": 4,
+    "fills_above_a_tenth_of_the_key": [
+     "moon-silver"
+    ]
+   },
+   {
+    "scene": "s_battle_echo",
+    "key": "veil-bulge",
+    "type": "AREA",
+    "energy": 12000.0,
+    "world_strength": 0.12,
+    "lights": 3,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s_choice",
+    "key": "sun-gold",
+    "type": "SPOT",
+    "energy": 7000,
+    "world_strength": 0.06,
+    "lights": 3,
+    "fills_above_a_tenth_of_the_key": [
+     "moon-silver"
+    ]
+   },
+   {
+    "scene": "s_end_rememberer",
+    "key": "moon-silver",
+    "type": "SPOT",
+    "energy": 3000,
+    "world_strength": 0.5,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s_end_whole",
+    "key": "veil-mended",
+    "type": "AREA",
+    "energy": 2000,
+    "world_strength": 0.8,
+    "lights": 3,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s_end_saddle",
+    "key": "sun-gold",
+    "type": "SPOT",
+    "energy": 2600,
+    "world_strength": 0.35,
+    "lights": 4,
+    "fills_above_a_tenth_of_the_key": [
+     "moon-silver"
+    ]
+   }
+  ],
+  "notes": [
+   "bone, rock, crystal and void pieces roughened; glows keep the build file's emission",
+   "prop 'crystal-wound' moved +0.100 m to stand on what is under it",
+   "prop 'queen-statue' moved -0.598 m to stand on what is under it",
+   "exposure: every scene +0.0 stops on the project's rig value, and s_end_rememberer +1.0, s_end_whole +1.0 (the rig was matched to white proxies)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 4 (reveal, statues) not placed: mostly sky x77, subject share 0.59 off x8, subject share 0.68 off x8",
+   "storycam: shot 5 (leading, crack) not placed: no candidates",
+   "storycam: shot 6 (high, crack) not placed: outside the set x33, not high x31",
+   "storycam: shot 9 (silhouette, choice) not placed: mostly sky x10, outside the set x2",
+   "storycam: shot 10 (ots, choice) not placed: straight up or down x102, in the floor x27, against or inside geometry x21",
+   "story: king-runes (decal) nothing met by the ray: not placed"
+  ]
+ },
+ "added_objects": 139,
+ "cameras": {
+  "kept": [
+   "s_battle_echo",
+   "s_choice",
+   "s_end_rememberer",
+   "s_end_saddle",
+   "s_end_whole",
+   "s_heart_of_wound",
+   "s_last_witness"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_dutch",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 68,
+  "tris": 1131926,
+  "tris_with_instances": 7344966
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 9,
+   "reaimed": [
+    {
+     "camera": "RF_Cam_Detail",
+     "why": "87% of the frame looks at nothing",
+     "old_rot": [
+      1.79957,
+      0.0,
+      0.59842
+     ],
+     "new_rot": [
+      1.30527,
+      -0.0,
+      -0.38815
+     ],
+     "target": [
+      0.001,
+      0.007,
+      0.266
+     ],
+     "view": {
+      "miss": 0.25,
+      "objects": 8,
+      "top_object": "RF_heart_of_wound_Solid_gold-half",
+      "top_share": 0.562,
+      "plane_share": 0.729,
+      "thing_share": 0.562,
+      "one_plane": false,
+      "median_m": 10.22
+     }
+    },
+    {
+     "camera": "RF_Cam_Entrance",
+     "why": "93% of the frame looks at nothing",
+     "old_rot": [
+      1.95073,
+      -0.0,
+      -0.05763
+     ],
+     "new_rot": [
+      1.36141,
+      -0.0,
+      0.0
+     ],
+     "target": [
+      0.0,
+      -18.0,
+      0.75
+     ],
+     "view": {
+      "miss": 0.167,
+      "objects": 16,
+      "top_object": "RF_heart_of_wound_Solid_gold-half",
+      "top_share": 0.403,
+      "plane_share": 0.722,
+      "thing_share": 0.403,
+      "one_plane": false,
+      "median_m": 5.4
+     }
+    }
+   ],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.868,
+     "objects": 1,
+     "top_object": "RF_heart_of_wound_Prop_king-statue_Mesh_0.001",
+     "top_share": 0.132,
+     "plane_share": 0.111,
+     "thing_share": 0.132,
+     "one_plane": false,
+     "median_m": 12.39,
+     "blank": "87% of the frame looks at nothing"
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.931,
+     "objects": 2,
+     "top_object": "RF_heart_of_wound_Prop_king-statue_Mesh_0.001",
+     "top_share": 0.035,
+     "plane_share": 0.035,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 24.79,
+     "blank": "93% of the frame looks at nothing"
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.486,
+     "objects": 7,
+     "top_object": "RF_heart_of_wound_Solid_gold-half",
+     "top_share": 0.375,
+     "plane_share": 0.514,
+     "thing_share": 0.375,
+     "one_plane": true,
+     "median_m": 9.23
+    },
+    "RF_Cam_Story_05_insert": {
+     "miss": 0.0,
+     "objects": 12,
+     "top_object": "RF_heart_of_wound_Solid_arena-base",
+     "top_share": 0.375,
+     "plane_share": 0.812,
+     "thing_share": 0.375,
+     "one_plane": false,
+     "median_m": 4.43
+    },
+    "s_last_witness": {
+     "miss": 0.924,
+     "objects": 2,
+     "top_object": "RF_heart_of_wound_Prop_king-statue_Mesh_0.001",
+     "top_share": 0.049,
+     "plane_share": 0.049,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 26.46
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.41,
+     "objects": 14,
+     "top_object": "RF_heart_of_wound_Solid_gold-half",
+     "top_share": 0.264,
+     "plane_share": 0.507,
+     "thing_share": 0.264,
+     "one_plane": false,
+     "median_m": 14.62
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.438,
+     "objects": 13,
+     "top_object": "RF_heart_of_wound_Solid_gold-half",
+     "top_share": 0.319,
+     "plane_share": 0.417,
+     "thing_share": 0.319,
+     "one_plane": false,
+     "median_m": 9.07
+    },
+    "RF_Cam_Story_03_low": {
+     "miss": 0.917,
+     "objects": 3,
+     "top_object": "RF_heart_of_wound_Prop_king-statue_Mesh_0.001",
+     "top_share": 0.056,
+     "plane_share": 0.049,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 22.21
+    },
+    "s_heart_of_wound": {
+     "miss": 0.222,
+     "objects": 13,
+     "top_object": "RF_heart_of_wound_Solid_gold-half",
+     "top_share": 0.431,
+     "plane_share": 0.66,
+     "thing_share": 0.431,
+     "one_plane": false,
+     "median_m": 12.53
+    }
+   }
+  },
+  "materials": {
+   "objects": 124,
+   "materials": 38,
+   "fallback_given": {
+    "count": 56,
+    "list": [
+     {
+      "object": "RF_heart_of_wound_Ash_arena-base_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_Ash_arena-base_0_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_Ash_arena-base_1_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_Ash_arena-base_1_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_Ash_arena-base_2_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_Ash_arena-base_2_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_Ash_arena-base_3_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_Ash_arena-base_3_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_Ash_arena-base_4_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_Ash_arena-base_4_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_Ash_arena-base_5_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_Ash_arena-base_5_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_Ash_gold-half_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_Ash_gold-half_0_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_Ash_gold-half_1_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_Ash_gold-half_1_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_Ash_gold-half_2_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_Ash_gold-half_2_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_Ash_gold-half_3_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_Ash_gold-half_3_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_Ash_gold-half_4_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_Ash_gold-half_4_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_Ash_gold-half_5_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_Ash_gold-half_5_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_BoneShards_arena-base_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_BoneShards_arena-base_0_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_BoneShards_arena-base_1_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_BoneShards_arena-base_1_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_BoneShards_arena-base_2_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_BoneShards_arena-base_2_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_BoneShards_arena-base_3_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_BoneShards_arena-base_3_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_BoneShards_arena-base_4_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_BoneShards_arena-base_4_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_BoneShards_arena-base_5_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_BoneShards_arena-base_5_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_BoneShards_gold-half_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_BoneShards_gold-half_0_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_BoneShards_gold-half_1_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heart_of_wound_BoneShards_gold-half_1_1",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [
+   "camera check stopped at its time limit: 9 of 16 cameras checked, the rest left as they are"
+  ],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 180.5
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/wrymwretch/heart-of-wound.json",
+  "ops": 51,
+  "done": 51,
+  "failed": [],
+  "notes": [
+   "op 14: no surface to give a material (empties?), left alone: RF_Fix_Rockfall_1, RF_Fix_Rockfall_2, RF_Fix_Rockfall_3, RF_Fix_Rockfall_4 and 31 more"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Wide",
+   "s_battle_echo",
+   "s_choice",
+   "s_end_rememberer",
+   "s_end_saddle",
+   "s_end_whole",
+   "s_heart_of_wound",
+   "s_last_witness"
+  ],
+  "seconds": 244.6
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 244633259,
+ "polyhaven": [
+  {
+   "id": "large_sandstone_blocks_01",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/large_sandstone_blocks_01",
+   "in_catalogue": false,
+   "files": [
+    "large_sandstone_blocks_01_ao_2k.jpg",
+    "large_sandstone_blocks_01_arm_2k.jpg",
+    "large_sandstone_blocks_01_diff_2k.jpg",
+    "large_sandstone_blocks_01_disp_2k.jpg",
+    "large_sandstone_blocks_01_nor_gl_2k.jpg",
+    "large_sandstone_blocks_01_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "medieval_blocks_05",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/medieval_blocks_05",
+   "in_catalogue": false,
+   "files": [
+    "medieval_blocks_05_ao_2k.jpg",
+    "medieval_blocks_05_arm_2k.jpg",
+    "medieval_blocks_05_diff_2k.jpg",
+    "medieval_blocks_05_disp_2k.jpg",
+    "medieval_blocks_05_nor_gl_2k.jpg",
+    "medieval_blocks_05_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "monastery_stone_floor",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/monastery_stone_floor",
+   "in_catalogue": false,
+   "files": [
+    "monastery_stone_floor_ao_2k.jpg",
+    "monastery_stone_floor_arm_2k.jpg",
+    "monastery_stone_floor_diff_2k.jpg",
+    "monastery_stone_floor_disp_2k.jpg",
+    "monastery_stone_floor_nor_gl_2k.jpg",
+    "monastery_stone_floor_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rock_face_01",
+   "type": "model",
+   "title": "Rock Face 01",
+   "authors": "Dario Barresi",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_face_01",
+   "in_catalogue": true,
+   "files": [
+    "rock_face_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "rock_face_02",
+   "type": "model",
+   "title": "Rock Face 02",
+   "authors": "Dario Barresi, Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_face_02",
+   "in_catalogue": true,
+   "files": [
+    "rock_face_02_1k.gltf"
+   ]
+  },
+  {
+   "id": "rock_face_03",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_face_03",
+   "in_catalogue": false,
+   "files": [
+    "rock_face_03_ao_2k.jpg",
+    "rock_face_03_arm_2k.jpg",
+    "rock_face_03_diff_2k.jpg",
+    "rock_face_03_disp_2k.jpg",
+    "rock_face_03_nor_gl_2k.jpg",
+    "rock_face_03_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rock_ground",
+   "type": "texture",
+   "title": "Rock Ground",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_ground",
+   "in_catalogue": true,
+   "files": [
+    "rock_ground_ao_2k.jpg",
+    "rock_ground_arm_2k.jpg",
+    "rock_ground_diff_2k.jpg",
+    "rock_ground_disp_2k.jpg",
+    "rock_ground_nor_gl_2k.jpg",
+    "rock_ground_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "boulder_set",
+   "section": "wdi_meshy",
+   "file": "boulder_set.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 35
+  },
+  {
+   "id": "endless-temple/giant-bone",
+   "section": "esc_comfy",
+   "file": "giant-bone.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "esc_crystal_shard",
+   "section": "scp_sets",
+   "file": "esc_crystal_shard.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "esc_king_statue",
+   "section": "scp_sets",
+   "file": "esc_king_statue.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "esc_monolith",
+   "section": "scp_sets",
+   "file": "esc_monolith.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 6
+  },
+  {
+   "id": "esc_queen_statue",
+   "section": "scp_sets",
+   "file": "esc_queen_statue.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "esc_wrymwretch_lantern_crystal",
+   "section": "trellis",
+   "file": "esc_wrymwretch_lantern_crystal.glb",
+   "source": "ComfyUI TRELLIS.2",
+   "licence": "owner's own",
+   "count": 5
+  },
+  {
+   "id": "esc_wyrm_skull",
+   "section": "scp_sets",
+   "file": "esc_wyrm_skull.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lira-calyx/crystal-cluster",
+   "section": "esc_comfy",
+   "file": "crystal-cluster.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 5
+  },
+  {
+   "id": "missing-campsites/split-boulder",
+   "section": "esc_comfy",
+   "file": "split-boulder.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 8
+  },
+  {
+   "id": "rock_face_01",
+   "section": "polyhaven",
+   "file": "rock_face_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 8
+  },
+  {
+   "id": "rock_face_02",
+   "section": "polyhaven",
+   "file": "rock_face_02_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 7
+  },
+  {
+   "id": "wrymwretch/tribe-banner",
+   "section": "esc_comfy",
+   "file": "tribe-banner.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "wrymwretch/wyrm-rib",
+   "section": "esc_comfy",
+   "file": "wyrm-rib.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 6
+  }
+ ],
+ "warnings": [
+  "checks: camera check stopped at its time limit: 9 of 16 cameras checked, the rest left as they are"
+ ],
+ "log": [
+  "0s built scene: 55 objects, 916 triangles, 7 cameras",
+  "0s esc wrymwretch/heart-of-wound: exterior, 10 pieces, 3 props, 7 scenes, tier 2",
+  "19s prop RF_heart_of_wound_Prop_crystal-wound: 1 objects from esc_crystal_shard.glb",
+  "23s prop RF_heart_of_wound_Prop_king-statue: 1 objects from esc_king_statue.glb",
+  "27s prop RF_heart_of_wound_Prop_queen-statue: 1 objects from esc_queen_statue.glb",
+  "28s props: 3 swapped, 0 without a usable model",
+  "262s interface: found 0 devices: ",
+  "262s storycam: plan: 17 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "270s storycam: set 50.6 x 50.6 x 30.6 m, exterior, floor -0.20; 0 doors, 4 entries, 4 lights, 1 lamps, 0 mirrors",
+  "4665s storycam: placed 6 of 17 shots (3958 rays)",
+  "4901s checks: 9 cameras looked through, 2 re-aimed, 0 left out",
+  "4901s checks: 0 images relinked, 0 missing, 56 objects given a fallback material, 0 black materials",
+  "4901s WARNING checks: camera check stopped at its time limit: 9 of 16 cameras checked, the rest left as they are",
+  "4901s patch 0 scale RF_heart_of_wound_Solid_arena-lip by [7, 7, 1]",
+  "4901s patch 1 move RF_heart_of_wound_Solid_arena-lip by [0, 0, 0.12]",
+  "4903s ph_texture rock_ground: ao, arm, diff, disp, nor_gl, rough",
+  "4903s patch 2 texture rock_ground, 5 m, on RF_heart_of_wound_Solid_arena-lip",
+  "4903s ph_texture monastery_stone_floor: ao, arm, diff, disp, nor_gl, rough",
+  "4903s patch 3 texture monastery_stone_floor, 4 m, on RF_heart_of_wound_Solid_arena-base",
+  "4903s ph_texture large_sandstone_blocks_01: ao, arm, diff, disp, nor_gl, rough",
+  "4903s patch 4 texture large_sandstone_blocks_01, 4 m, on RF_heart_of_wound_Solid_gold-half",
+  "4904s ph_texture medieval_blocks_05: ao, arm, diff, disp, nor_gl, rough",
+  "4904s patch 5 texture medieval_blocks_05, 2.5 m, on RF_heart_of_wound_Solid_plinth-king, RF_heart_of_wound_Solid_plinth-king-top, RF_heart_of_wound_Solid_plinth-queen, RF_heart_of_wound_Solid_plinth-queen-top",
+  "4904s patch 6 material_new RF_Fix_WoundGlow on RF_heart_of_wound_Solid_the-crack",
+  "4905s prop RF_Fix_CraterWall_1: 1 objects from rock_face_01_1k.gltf",
+  "4906s patch 7 add_model 8 copies of prop rock_face_01, 33.96 x 35.37 x 20.15 m: RF_Fix_CraterWall_1, RF_Fix_CraterWall_2, RF_Fix_CraterWall_3, RF_Fix_CraterWall_4 and 4 more",
+  "4906s prop RF_Fix_CraterJoint_1: 1 objects from rock_face_02_1k.gltf",
+  "4906s patch 8 add_model 7 copies of prop rock_face_02, 21.81 x 24.29 x 18.24 m: RF_Fix_CraterJoint_1, RF_Fix_CraterJoint_2, RF_Fix_CraterJoint_3, RF_Fix_CraterJoint_4 and 3 more",
+  "4906s prop RF_Fix_SouthTor_1: 1 objects from boulder_set.glb",
+  "4907s patch 9 add_model 3 copies of prop boulder_set, 32.74 x 31.28 x 13.00 m: RF_Fix_SouthTor_1, RF_Fix_SouthTor_2, RF_Fix_SouthTor_3",
+  "4907s patch 10 add_model 8 copies of prop boulder_set, 8.29 x 8.65 x 3.38 m: RF_Fix_Rockfall_1, RF_Fix_Rockfall_2, RF_Fix_Rockfall_3, RF_Fix_Rockfall_4 and 4 more",
+  "4908s prop RF_Fix_EdgeBoulder_1: 1 objects from split-boulder.glb",
+  "4908s patch 11 add_model 8 copies of prop missing-campsites/split-boulder, 3.85 x 3.41 x 1.14 m: RF_Fix_EdgeBoulder_1, RF_Fix_EdgeBoulder_2, RF_Fix_EdgeBoulder_3, RF_Fix_EdgeBoulder_4 and 4 more",
+  "4908s patch 12 add_model 12 copies of prop boulder_set, 1.50 x 1.38 x 0.72 m: RF_Fix_Rubble_1, RF_Fix_Rubble_2, RF_Fix_Rubble_3, RF_Fix_Rubble_4 and 8 more",
+  "4909s patch 13 add_model 12 copies of prop boulder_set, 0.80 x 0.74 x 0.39 m: RF_Fix_RubbleSmall_1, RF_Fix_RubbleSmall_2, RF_Fix_RubbleSmall_3, RF_Fix_RubbleSmall_4 and 8 more",
+  "4909s ph_texture rock_face_03: ao, arm, diff, disp, nor_gl, rough",
+  "4909s patch 14 texture rock_face_03, 4 m, on RF_Fix_Rockfall_1_Mesh_0, RF_Fix_Rockfall_2_Mesh_0, RF_Fix_Rockfall_3_Mesh_0, RF_Fix_Rockfall_4_Mesh_0 and 55 more",
+  "4910s prop RF_Fix_WoundCrystal_1: 1 objects from crystal-cluster.glb",
+  "4910s patch 15 add_model 5 copies of prop lira-calyx/crystal-cluster, 1.31 x 1.08 x 1.30 m: RF_Fix_WoundCrystal_1, RF_Fix_WoundCrystal_2, RF_Fix_WoundCrystal_3, RF_Fix_WoundCrystal_4 and 1 more",
+  "4912s prop RF_Fix_Obelisk_1: 1 objects from esc_monolith.glb",
+  "4913s patch 16 add_model 6 copies of prop esc_monolith, 2.51 x 2.51 x 9.00 m: RF_Fix_Obelisk_1, RF_Fix_Obelisk_2, RF_Fix_Obelisk_3, RF_Fix_Obelisk_4 and 2 more",
+  "4920s prop RF_Fix_WyrmSkull_1: 1 objects from esc_wyrm_skull.glb",
+  "4920s patch 17 add_model 1 copies of prop esc_wyrm_skull, 5.61 x 9.33 x 6.84 m: RF_Fix_WyrmSkull_1",
+  "4921s prop RF_Fix_RibWest_1: 1 objects from wyrm-rib.glb",
+  "4922s patch 18 add_model 3 copies of prop wrymwretch/wyrm-rib, 7.12 x 4.49 x 9.00 m: RF_Fix_RibWest_1, RF_Fix_RibWest_2, RF_Fix_RibWest_3",
+  "4922s patch 19 add_model 3 copies of prop wrymwretch/wyrm-rib, 7.12 x 4.49 x 9.00 m: RF_Fix_RibEast_1, RF_Fix_RibEast_2, RF_Fix_RibEast_3",
+  "4923s prop RF_Fix_GreatBone_1: 1 objects from giant-bone.glb",
+  "4923s patch 20 add_model 2 copies of prop endless-temple/giant-bone, 4.55 x 4.48 x 1.05 m: RF_Fix_GreatBone_1, RF_Fix_GreatBone_2",
+  "4925s prop RF_Fix_Banner_1: 1 objects from tribe-banner.glb",
+  "4925s patch 21 add_model 4 copies of prop wrymwretch/tribe-banner, 2.87 x 1.05 x 5.50 m: RF_Fix_Banner_1, RF_Fix_Banner_2, RF_Fix_Banner_3, RF_Fix_Banner_4",
+  "4926s prop RF_Fix_Lantern_1: 1 objects from esc_wrymwretch_lantern_crystal.glb",
+  "4935s patch 22 add_model 5 copies of trellis esc_wrymwretch_lantern_crystal, 0.55 x 0.55 x 0.90 m: RF_Fix_Lantern_1, RF_Fix_Lantern_2, RF_Fix_Lantern_3, RF_Fix_Lantern_4 and 1 more",
+  "4935s patch 23 light_add RF_Fix_Light_Moonwash SUN 0.3",
+  "4935s patch 24 light_add RF_Fix_Light_Skull POINT 90",
+  "4935s patch 25 light_add RF_Fix_Light_Ribs POINT 110",
+  "4935s patch 26 light_add RF_Fix_Light_KingLantern POINT 12",
+  "4935s patch 27 light_add RF_Fix_Light_QueenLantern POINT 12",
+  "4935s patch 28 light_set lt-s_last_witness-veil-glow",
+  "4935s patch 29 light_set lt-s_last_witness-crystal-glow",
+  "4935s patch 30 light_set lt-s_heart_of_wound-moon-silver, lt-s_heart_of_wound-sun-gold",
+  "4935s patch 31 light_set lt-s_heart_of_wound-veil-glow",
+  "4935s patch 32 light_set lt-s_battle_echo-moon-silver, lt-s_battle_echo-sun-gold",
+  "4935s patch 33 light_set lt-s_choice-moon-silver, lt-s_choice-sun-gold",
+  "4935s patch 34 light_set lt-s_end_saddle-moon-silver, lt-s_end_saddle-sun-gold",
+  "4935s patch 35 light_set lt-s_end_saddle-veil-column",
+  "4935s patch 36 light_set lt-s_end_rememberer-dawn",
+  "4935s patch 37 light_set lt-s_end_whole-whole-moon, lt-s_end_whole-whole-sun",
+  "4965s patch 38 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "4982s patch 39 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "4993s patch 40 camera_pose RF_Cam_Detail: position 1 of 3 accepted",
+  "5008s patch 41 camera_pose s_last_witness: position 1 of 3 accepted",
+  "5039s patch 42 camera_pose s_heart_of_wound: position 1 of 3 accepted",
+  "5061s patch 43 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted",
+  "5074s patch 44 camera_pose RF_Cam_Story_03_low: position 1 of 3 accepted",
+  "5088s patch 45 camera_pose RF_Cam_Story_04_insert: position 1 of 3 accepted",
+  "5101s patch 46 camera_pose s_battle_echo: position 1 of 3 accepted",
+  "5114s patch 47 camera_pose s_choice: position 1 of 3 accepted",
+  "5130s patch 48 camera_pose s_end_saddle: position 1 of 3 accepted",
+  "5146s patch 49 camera_pose s_end_rememberer: position 1 of 3 accepted",
+  "5146s patch 50 camera_skip RF_Cam_Story_06_dutch: headless king and bare floor; other views show him whole",
+  "5146s patch heart-of-wound.json: 51 of 51 ops done, 0 failed",
+  "5148s saved refined.blend: 916 -> 1131926 triangles, 139 objects added"
+ ]
+}
