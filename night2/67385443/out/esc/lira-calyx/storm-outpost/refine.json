@@ -1,0 +1,584 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "lira-calyx",
+ "scene": "lira-calyx/storm-outpost",
+ "tag": "storm_outpost",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/lira-calyx/storm-outpost/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 12:39:43",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 839.9,
+  "measure_after": 0.3,
+  "checks": 67.0,
+  "patch": 0.0,
+  "pack": 0.1,
+  "save": 0.6,
+  "total": 908.2
+ },
+ "tris_before": {
+  "objects": 26,
+  "tris": 536,
+  "tris_with_instances": 536
+ },
+ "script": "/workspace/job/refine/esc/lira_calyx/refine_lira_calyx.py",
+ "refine": {
+  "fits": {
+   "table": {
+    "model_dims_m": [
+     1.0,
+     0.698,
+     0.886
+    ],
+    "box_m": [
+     1.0,
+     0.6,
+     0.75
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.8995,
+    "worst_side_ratio": 1.11
+   },
+   "gravimeter": {
+    "model_dims_m": [
+     0.884,
+     0.884,
+     1.4
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     1.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.47
+   },
+   "relay": {
+    "model_dims_m": [
+     0.764,
+     0.7,
+     1.6
+    ],
+    "box_m": [
+     0.4,
+     0.4,
+     1.6
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.91
+   }
+  },
+  "changed": [
+   "hut-west-side-w -> bevelled solid, plaster",
+   "hut-west-side-e -> bevelled solid, plaster",
+   "hut-east-side-w -> bevelled solid, plaster",
+   "hut-east-side-e -> bevelled solid, plaster",
+   "hut-east-front-w -> bevelled solid, plaster",
+   "hut-east-lintel -> bevelled solid, plaster",
+   "hut-east-front-e -> bevelled solid, plaster",
+   "hut-west-front-w -> bevelled solid, plaster",
+   "hut-west-lintel -> bevelled solid, plaster",
+   "hut-west-front-e -> bevelled solid, plaster",
+   "hut-east-back -> bevelled solid, plaster",
+   "hut-west-back -> bevelled solid, plaster",
+   "hut-west-roof -> ceiling body, paint",
+   "hut-east-roof -> ceiling body, paint",
+   "ground -> part of the ground sheet (gravel)",
+   "ridge-north -> bevelled solid, rock",
+   "ridge-west -> bevelled solid, rock",
+   "ridge-east -> bevelled solid, rock",
+   "scorch-ring -> bevelled solid, crystal",
+   "radio-mast -> family construction",
+   "mast-crossbar -> bevelled solid, metal",
+   "fence -> family construction",
+   "4 shell solids roughened as bark/bench/crust/crystal/rock/snow (20092 points)",
+   "prop table -> model folding-field-table",
+   "prop gravimeter -> model gravimeter",
+   "prop relay -> model relay-beacon",
+   "prop fragment -> bevelled stand-in",
+   "film light: 1 practical(s) in lamp/bulb/beacon props",
+   "film dressing: scree on 2 floor patch(es)",
+   "film dressing: pebbles on 2 floor patch(es)",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: 2 of 2 things the story leaves behind built and seated",
+   "story: black flecks lifted in 5 baked textures: Material_0.001 (normal map 1.3% steep: strength 1.0 -> 0.3), Material_0.002 (metal flecks 1.6%), Material_0.002 (normal map 0.9% steep: strength 1.0 -> 0.3), Material_0.002 (9.9% black), Material_0 (normal map 0.7% steep: strength 1.0 -> 0.3)",
+   "story cameras: 7 placed from 6 beats",
+   "contact fix: RF_storm_outpost_PropFit_gravimeter lifted 5 mm out of RF_storm_outpost_Solid_scorch-ring",
+   "contact fix: RF_storm_outpost_PropFit_relay lifted 1 mm out of RF_storm_outpost_Ground"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     4.241,
+     -17.399,
+     3.22
+    ],
+    "look_at": [
+     -2.5,
+     -6.0,
+     1.02
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "b1-outpost",
+    "why": "the place from a little above head height",
+    "openness": 9.66,
+    "lifted": true
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -0.705,
+     -9.688,
+     1.88
+    ],
+    "look_at": [
+     -1.0,
+     -6.0,
+     0.77
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "b1-outpost",
+    "why": "close on 'gravimeter' (1 interactions)",
+    "openness": 7.48,
+    "lifted": true
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     -15.0,
+     1.6
+    ],
+    "look_at": [
+     0.0,
+     -11.0,
+     1.4
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "b1-outpost",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 8.92,
+    "lifted": true
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     -4.482,
+     -11.897,
+     2.12
+    ],
+    "look_at": [
+     -2.5,
+     -6.0,
+     0.52
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "b1-outpost",
+    "why": "the largest group of props (2: gravimeter, fragment)",
+    "openness": 8.35,
+    "lifted": true
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_high"
+  ],
+  "lights": [
+   {
+    "scene": "b1-outpost",
+    "key": "storm-flash",
+    "type": "AREA",
+    "energy": 6000,
+    "world_strength": 0.4,
+    "lights": 3,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "rock masses (cliffs and crags, not ground): ridge-north, ridge-west, ridge-east",
+   "prop 'gravimeter' moved +0.058 m to stand on what is under it",
+   "exposure: every scene +0.5 stops on the project's rig value, and b1-outpost +0.8 (the rig was matched to white proxies)",
+   "no model: fragment (fused-glass-fragment): no model: prop 'lira-calyx/fused-glass-fragment' is not in props.json",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 7 (silhouette, mast) not placed: subject blocked x8, against or inside geometry x2, outside the set x2"
+  ]
+ },
+ "added_objects": 67,
+ "cameras": {
+  "kept": [
+   "b1-outpost"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_high",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 39,
+  "tris": 436590,
+  "tris_with_instances": 1328590
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 12,
+   "reaimed": [
+    {
+     "camera": "RF_Cam_Detail",
+     "why": "one flat surface (RF_storm_outpost_Ground) fills 90% of the frame",
+     "old_rot": [
+      1.27932,
+      -0.0,
+      0.07982
+     ],
+     "new_rot": [
+      1.28054,
+      0.0,
+      0.16524
+     ],
+     "target": [
+      -1.32,
+      -6.0,
+      0.763
+     ],
+     "view": {
+      "miss": 0.0,
+      "objects": 7,
+      "top_object": "RF_storm_outpost_Ground",
+      "top_share": 0.819,
+      "plane_share": 0.875,
+      "thing_share": 0.111,
+      "one_plane": false,
+      "median_m": 5.98
+     }
+    }
+   ],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_storm_outpost_Ground",
+     "top_share": 0.84,
+     "plane_share": 0.896,
+     "thing_share": 0.097,
+     "one_plane": false,
+     "median_m": 6.47,
+     "blank": "one flat surface (RF_storm_outpost_Ground) fills 90% of the frame"
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.188,
+     "objects": 11,
+     "top_object": "RF_storm_outpost_Ground",
+     "top_share": 0.438,
+     "plane_share": 0.556,
+     "thing_share": 0.139,
+     "one_plane": false,
+     "median_m": 13.39
+    },
+    "RF_Cam_Group": {
+     "miss": 0.0,
+     "objects": 12,
+     "top_object": "RF_storm_outpost_Ground",
+     "top_share": 0.674,
+     "plane_share": 0.812,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 8.66
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.153,
+     "objects": 17,
+     "top_object": "RF_storm_outpost_Ground",
+     "top_share": 0.493,
+     "plane_share": 0.597,
+     "thing_share": 0.118,
+     "one_plane": false,
+     "median_m": 14.7
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.236,
+     "objects": 12,
+     "top_object": "RF_storm_outpost_Ground",
+     "top_share": 0.458,
+     "plane_share": 0.549,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 18.38
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.222,
+     "objects": 15,
+     "top_object": "RF_storm_outpost_Ground",
+     "top_share": 0.382,
+     "plane_share": 0.479,
+     "thing_share": 0.139,
+     "one_plane": false,
+     "median_m": 14.9
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_storm_outpost_Ground",
+     "top_share": 0.66,
+     "plane_share": 0.681,
+     "thing_share": 0.319,
+     "one_plane": false,
+     "median_m": 0.58
+    },
+    "RF_Cam_Story_04_low": {
+     "miss": 0.035,
+     "objects": 13,
+     "top_object": "RF_storm_outpost_Ground",
+     "top_share": 0.451,
+     "plane_share": 0.528,
+     "thing_share": 0.125,
+     "one_plane": false,
+     "median_m": 11.35
+    },
+    "RF_Cam_Story_05_insert": {
+     "miss": 0.014,
+     "objects": 8,
+     "top_object": "RF_storm_outpost_Ground",
+     "top_share": 0.722,
+     "plane_share": 0.833,
+     "thing_share": 0.139,
+     "one_plane": false,
+     "median_m": 6.15
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_storm_outpost_Prop_table_folding-field-table",
+     "top_share": 0.708,
+     "plane_share": 0.854,
+     "thing_share": 0.708,
+     "one_plane": false,
+     "median_m": 1.03
+    },
+    "RF_Cam_Story_07_high": {
+     "miss": 0.0,
+     "objects": 13,
+     "top_object": "RF_storm_outpost_Ground",
+     "top_share": 0.736,
+     "plane_share": 0.861,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 13.32
+    },
+    "b1-outpost": {
+     "miss": 0.0,
+     "objects": 17,
+     "top_object": "RF_storm_outpost_Ground",
+     "top_share": 0.576,
+     "plane_share": 0.653,
+     "thing_share": 0.208,
+     "one_plane": false,
+     "median_m": 16.88
+    }
+   }
+  },
+  "materials": {
+   "objects": 49,
+   "materials": 22,
+   "fallback_given": {
+    "count": 10,
+    "list": [
+     {
+      "object": "RF_storm_outpost_Gravel_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_storm_outpost_Gravel_0_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_storm_outpost_Pebbles_land_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_storm_outpost_Pebbles_land_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_storm_outpost_Pebbles_land_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_storm_outpost_Pebbles_land_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_storm_outpost_Scree_land_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_storm_outpost_Scree_land_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_storm_outpost_Scree_land_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_storm_outpost_Scree_land_1_1",
+      "kind": "ground"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 66.9
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 44818403,
+ "polyhaven": [
+  {
+   "id": "dirt_floor",
+   "type": "texture",
+   "title": "Dirt Floor",
+   "authors": "eye-candy.xyz",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/dirt_floor",
+   "in_catalogue": true,
+   "files": [
+    "dirt_floor_ao_2k.jpg",
+    "dirt_floor_arm_2k.jpg",
+    "dirt_floor_diff_2k.jpg",
+    "dirt_floor_disp_2k.jpg",
+    "dirt_floor_nor_gl_2k.jpg",
+    "dirt_floor_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "gravel",
+   "type": "texture",
+   "title": "Gravel",
+   "authors": "Dimitrios Savva",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/gravel",
+   "in_catalogue": true,
+   "files": [
+    "gravel_diff_2k.jpg",
+    "gravel_disp_2k.jpg",
+    "gravel_nor_gl_2k.jpg",
+    "gravel_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "lira-calyx/folding-field-table",
+   "section": "esc_comfy",
+   "file": "folding-field-table.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lira-calyx/gravimeter",
+   "section": "esc_comfy",
+   "file": "gravimeter.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lira-calyx/relay-beacon",
+   "section": "esc_comfy",
+   "file": "relay-beacon.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 35 objects, 536 triangles, 1 cameras",
+  "0s esc lira-calyx/storm-outpost: exterior, 22 pieces, 4 props, 1 scenes, tier 2",
+  "3s ph_texture dirt_floor: ao, arm, diff, disp, nor_gl, rough",
+  "3s ph_texture gravel: diff, disp, nor_gl, rough",
+  "4s ground: 289 x 239 lines, 68019 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m",
+  "15s prop RF_storm_outpost_Prop_table: 1 objects from folding-field-table.glb",
+  "17s prop RF_storm_outpost_Prop_gravimeter: 1 objects from gravimeter.glb",
+  "18s prop RF_storm_outpost_Prop_relay: 1 objects from relay-beacon.glb",
+  "18s props: 3 swapped, 1 without a usable model",
+  "49s interface: found 0 devices: ",
+  "49s storycam: plan: 15 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "49s storycam: set 40.6 x 40.6 x 12.6 m, exterior, floor -0.00; 0 doors, 1 entries, 4 lights, 0 lamps, 0 mirrors",
+  "831s storycam: placed 7 of 15 shots (33701 rays)",
+  "908s checks: 12 cameras looked through, 1 re-aimed, 0 left out",
+  "908s checks: 0 images relinked, 0 missing, 10 objects given a fallback material, 0 black materials",
+  "908s saved refined.blend: 536 -> 436590 triangles, 67 objects added"
+ ]
+}

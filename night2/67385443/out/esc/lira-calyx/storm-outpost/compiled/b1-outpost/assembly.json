@@ -1,0 +1,150 @@
+{
+  "assets": [
+    {
+      "name": "gravimeter",
+      "glb": "models/gravimeter.glb",
+      "target_height_m": 1.4,
+      "location": [
+        -1,
+        -6,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "fragment",
+      "glb": "models/fused-glass-fragment.glb",
+      "target_height_m": 0.12,
+      "location": [
+        -4,
+        -6,
+        0.04
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "relay",
+      "glb": "models/relay-beacon.glb",
+      "target_height_m": 1.6,
+      "location": [
+        2.8,
+        10,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "table",
+      "glb": "models/folding-field-table.glb",
+      "target_height_m": 0.75,
+      "location": [
+        10.5,
+        4,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "ridge-day",
+      "type": "SUN",
+      "location": [
+        0,
+        -20,
+        30
+      ],
+      "energy": 1.5,
+      "size": 4,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "storm-flash",
+      "type": "AREA",
+      "location": [
+        -4,
+        -6,
+        11
+      ],
+      "energy": 6000,
+      "size": 8,
+      "look_at": [
+        -4,
+        -6,
+        0
+      ]
+    },
+    {
+      "name": "hut-east-inside",
+      "type": "POINT",
+      "location": [
+        9,
+        3.5,
+        2.8
+      ],
+      "energy": 40,
+      "size": 0.5
+    }
+  ],
+  "camera": {
+    "location": [
+      0.0,
+      -18.5,
+      2.65
+    ],
+    "look_at": [
+      0.0,
+      -11.0,
+      1.4
+    ],
+    "lens_mm": 31
+  },
+  "world": {
+    "color": [
+      0.29,
+      0.29,
+      0.361
+    ],
+    "strength": 0.4
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "b1-outpost.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "b1-outpost.blend",
+    "glb": "b1-outpost.glb",
+    "include_floor": false
+  }
+}
