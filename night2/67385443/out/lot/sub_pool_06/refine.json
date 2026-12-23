@@ -1,0 +1,562 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "hotel",
+ "scene": "sub_pool_06",
+ "tag": "sub_pool_06",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/sub_pool_06/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 16:39:23",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 18.0,
+  "measure_after": 0.2,
+  "checks": 1.9,
+  "patch": 27.4,
+  "pack": 0.0,
+  "save": 0.7,
+  "total": 48.5
+ },
+ "tris_before": {
+  "objects": 120,
+  "tris": 10367,
+  "tris_with_instances": 10367
+ },
+ "script": "/workspace/job/refine/lot/hotel/refine_hotel.py",
+ "refine": {
+  "changed": [
+   "film light: evening. Daylight off, the street's sodium glow on; 0 ceiling cans at 60 %, the chandelier at 90 %, 0 wall and table lamps at 320 % and warmer, a white bounce under the ceiling; 17 ceiling panels left at their own power and colour",
+   "ceiling services: 7 sprinkler heads, 3 smoke detectors, 1 air diffusers",
+   "surface life spliced into 16 of the scene's 20 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "arrises rounded on 82 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 37 left: scaled, smooth or soft things)",
+   "dust laid on 0 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+   "2 low-poly plants regrown as frond plants with real leaflets (the originals are in RF_replaced, hidden from render)",
+   "Panel_05: panel rebuilt (membrane4)",
+   "Panel_06: panel rebuilt (membrane4)",
+   "Panel_09: panel rebuilt (membrane4)",
+   "Panel_10: panel rebuilt (membrane4)",
+   "Panel_01: panel rebuilt (membrane4)",
+   "Panel_02: panel rebuilt (membrane4)",
+   "Panel_04: panel rebuilt (membrane4)",
+   "Panel_07: panel rebuilt (membrane4)",
+   "Panel_08: panel rebuilt (membrane4)",
+   "Panel_11: panel rebuilt (membrane4)",
+   "Panel_13: panel rebuilt (membrane4)",
+   "Panel_14: panel rebuilt (membrane4)",
+   "Panel_00: panel rebuilt (membrane4)",
+   "Panel_03: panel rebuilt (membrane4)",
+   "Panel_12: panel rebuilt (membrane4)",
+   "Panel_15: panel rebuilt (membrane4)",
+   "story: clipboard log: the water-test clipboard",
+   "story: stain stain: wet footprints' puddle on the deck"
+  ],
+  "kept": [
+   "17 lights of the scene (its own light set, as saved)",
+   "29 colliders, every layout empty (Link_, Arrive_, Marker_, Spot_, DoorLeaf_), the Art, Doors, Layout and Export collections: unmoved"
+  ],
+  "cameras": [
+   "RF_Cam_Wide",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Detail",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_01_entrance",
+   "RF_Cam_Story_01_leading"
+  ],
+  "lights": [
+   {
+    "role": "fill: a white bounce under the ceiling, about a tenth of the key",
+    "kind": "AREA"
+   },
+   {
+    "role": "key: the wall lights and table lamps (the scene's own practicals)",
+    "kind": "POINT"
+   },
+   {
+    "name": "Lamp_16",
+    "kind": "AREA",
+    "role": "key (the scene's own)",
+    "watts": 792.0
+   }
+  ],
+  "notes": [
+   "scene read: 119 Art meshes, 20 materials, 29 colliders from COL_ objects (6 wall, 2 floor, 1 ceiling, 8 step, 12 furniture boxes), 8 layout points, 17 lights that render, 0 cameras",
+   "no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)",
+   "left out, still to do for the film standard: glazing in the shop fronts, the newsstand's papers, a fire exit sign that works",
+   "storycam: shot 3 (high, water) not placed: outside the set x41, subject blocked x21, against or inside geometry x2",
+   "storycam: shot 4 (reflection, water) not placed: subject blocked x1",
+   "storycam: shot 5 (low, steps) not placed: subject blocked x105, not low x79, against or inside geometry x5",
+   "storycam: shot 9 (reveal, columns) not placed: outside the set x29, against or inside geometry x10, no near shape at the frame's side x8"
+  ],
+  "checks": {
+   "story_prop_penetration_mm_max": 0.0
+  }
+ },
+ "added_objects": 113,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_leading",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 206,
+  "tris": 77820,
+  "tris_with_instances": 77820
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 9,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.229,
+     "objects": 11,
+     "top_object": "Deck_Tile_Deck",
+     "top_share": 0.271,
+     "plane_share": 0.306,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 5.76
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.188,
+     "objects": 18,
+     "top_object": "Deck_Tile_Deck",
+     "top_share": 0.25,
+     "plane_share": 0.319,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 7.99
+    },
+    "RF_Cam_Group": {
+     "miss": 0.181,
+     "objects": 8,
+     "top_object": "Wall_W_Tile_Wall",
+     "top_share": 0.375,
+     "plane_share": 0.403,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 7.07
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.16,
+     "objects": 22,
+     "top_object": "Deck_Tile_Deck",
+     "top_share": 0.215,
+     "plane_share": 0.319,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 7.02
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.104,
+     "objects": 20,
+     "top_object": "Ceiling_Ceiling_Paint",
+     "top_share": 0.264,
+     "plane_share": 0.396,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 10.12
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.146,
+     "objects": 13,
+     "top_object": "Deck_Tile_Deck",
+     "top_share": 0.194,
+     "plane_share": 0.278,
+     "thing_share": 0.007,
+     "one_plane": false,
+     "median_m": 9.18
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.035,
+     "objects": 5,
+     "top_object": "Basin_Tile_Pool",
+     "top_share": 0.41,
+     "plane_share": 0.215,
+     "thing_share": 0.201,
+     "one_plane": false,
+     "median_m": 1.3
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.438,
+     "objects": 6,
+     "top_object": "Deck_Tile_Deck",
+     "top_share": 0.451,
+     "plane_share": 0.451,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 0.86
+    },
+    "RF_Cam_Story_05_leading": {
+     "miss": 0.153,
+     "objects": 20,
+     "top_object": "Ceiling_Ceiling_Paint",
+     "top_share": 0.229,
+     "plane_share": 0.243,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 11.8
+    }
+   }
+  },
+  "materials": {
+   "objects": 206,
+   "materials": 34,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.2,
+   "cameras": 1.7
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/lot/sub_pool_06.json",
+  "ops": 42,
+  "done": 42,
+  "failed": [],
+  "notes": [],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_Duck",
+   "RF_Cam_Fix_EastRow",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_05_leading",
+   "RF_Cam_Wide"
+  ],
+  "seconds": 27.4
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 53498744,
+ "polyhaven": [
+  {
+   "id": "fine_grained_wood",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/fine_grained_wood",
+   "in_catalogue": false,
+   "files": [
+    "fine_grained_wood_ao_2k.jpg",
+    "fine_grained_wood_arm_2k.jpg",
+    "fine_grained_wood_diff_2k.jpg",
+    "fine_grained_wood_nor_gl_2k.jpg",
+    "fine_grained_wood_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "painted_wooden_bench",
+   "type": "model",
+   "title": "Painted Wooden Bench",
+   "authors": "Kirill Sannikov",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/painted_wooden_bench",
+   "in_catalogue": true,
+   "files": [
+    "painted_wooden_bench_1k.gltf"
+   ]
+  },
+  {
+   "id": "round_wooden_table_01",
+   "type": "model",
+   "title": "Round Wooden Table 01",
+   "authors": "Ulan Cabanilla",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/round_wooden_table_01",
+   "in_catalogue": true,
+   "files": [
+    "round_wooden_table_01_1k.gltf"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "behind-the-peephole/laundry-cart",
+   "section": "esc_comfy",
+   "file": "laundry-cart.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "behind-the-peephole/maids-trolley",
+   "section": "esc_comfy",
+   "file": "maids-trolley.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "painted_wooden_bench",
+   "section": "polyhaven",
+   "file": "painted_wooden_bench_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 2
+  },
+  {
+   "id": "ph/WetFloorSign_01",
+   "section": "library",
+   "file": "WetFloorSign_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/korean_fire_extinguisher_01",
+   "section": "library",
+   "file": "korean_fire_extinguisher_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/life_jacket",
+   "section": "library",
+   "file": "life_jacket.glb",
+   "source": "Khronos glTF Blender I/O v5.1.20",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 2
+  },
+  {
+   "id": "ph/lifebuoy",
+   "section": "library",
+   "file": "lifebuoy.glb",
+   "source": "Khronos glTF Blender I/O v5.1.19",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 5
+  },
+  {
+   "id": "ph/plastic_monobloc_chair_01",
+   "section": "library",
+   "file": "plastic_monobloc_chair_01.glb",
+   "source": "Khronos glTF Blender I/O v3.3.32",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 3
+  },
+  {
+   "id": "ph/potted_plant_01",
+   "section": "library",
+   "file": "potted_plant_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 4
+  },
+  {
+   "id": "ph/potted_plant_02",
+   "section": "library",
+   "file": "potted_plant_02.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 3
+  },
+  {
+   "id": "ph/rubber_duck_toy",
+   "section": "library",
+   "file": "rubber_duck_toy.glb",
+   "source": "Khronos glTF Blender I/O v3.3.32",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/side_table_01",
+   "section": "library",
+   "file": "side_table_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.8",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 4
+  },
+  {
+   "id": "ph/wall_clock",
+   "section": "library",
+   "file": "wall_clock.glb",
+   "source": "Khronos glTF Blender I/O v5.1.20",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "round_wooden_table_01",
+   "section": "polyhaven",
+   "file": "round_wooden_table_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/coffee-mug",
+   "section": "esc_comfy",
+   "file": "coffee-mug.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "stuffed-ones/jamies-bag",
+   "section": "esc_comfy",
+   "file": "jamies-bag.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wdi_prop/coat_hook_board",
+   "section": "library",
+   "file": "coat_hook_board.glb",
+   "source": "props_new/assets.json",
+   "licence": "owner's own (Meshy, owner's account); CREDITS row needed",
+   "count": 2
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 195 objects, 10367 triangles, 0 cameras",
+  "0s note: scene read: 119 Art meshes, 20 materials, 29 colliders from COL_ objects (6 wall, 2 floor, 1 ceiling, 8 step, 12 furniture boxes), 8 layout points, 17 lights that render, 0 cameras",
+  "1s changed: film light: evening. Daylight off, the street's sodium glow on; 0 ceiling cans at 60 %, the chandelier at 90 %, 0 wall and table lamps at 320 % and warmer, a white bounce under the ceiling; 17 ceiling panels left at their own power and colour",
+  "1s changed: ceiling services: 7 sprinkler heads, 3 smoke detectors, 1 air diffusers",
+  "1s changed: surface life spliced into 16 of the scene's 20 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "1s changed: arrises rounded on 82 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 37 left: scaled, smooth or soft things)",
+  "1s changed: dust laid on 0 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+  "1s changed: 2 low-poly plants regrown as frond plants with real leaflets (the originals are in RF_replaced, hidden from render)",
+  "1s note: no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)",
+  "1s note: left out, still to do for the film standard: glazing in the shop fronts, the newsstand's papers, a fire exit sign that works",
+  "2s interface: found 16 devices: control/panel, control/panel, control/panel, control/panel, control/panel, control/panel, control/panel, control/panel, control/panel, control/panel, control/panel, control/panel, control/panel, control/panel, control/panel, control/panel",
+  "2s interface: 0 screens rebuilt (0 live feeds)",
+  "3s interface: 16 controls rebuilt",
+  "4s storycam: plan: 9 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "4s storycam: set 20.5 x 20.5 x 7.7 m, interior, floor -0.00; 1 doors, 4 entries, 18 lights, 32 lamps, 20 mirrors",
+  "5s storycam: placed 1 of 1 shots (3516 rays)",
+  "5s storycam: set 20.5 x 20.5 x 7.7 m, interior, floor -0.00; 1 doors, 4 entries, 18 lights, 32 lamps, 20 mirrors",
+  "5s storycam: placed 1 of 1 shots (1014 rays)",
+  "6s storycam: set 20.5 x 20.5 x 7.7 m, interior, floor -0.00; 1 doors, 4 entries, 18 lights, 32 lamps, 20 mirrors",
+  "6s storycam: placed 0 of 1 shots (496 rays)",
+  "6s storycam: set 20.5 x 20.5 x 7.7 m, interior, floor -0.00; 1 doors, 4 entries, 18 lights, 32 lamps, 20 mirrors",
+  "6s storycam: placed 0 of 1 shots (73 rays)",
+  "6s storycam: set 20.5 x 20.5 x 7.7 m, interior, floor -0.00; 1 doors, 4 entries, 18 lights, 32 lamps, 20 mirrors",
+  "7s storycam: placed 0 of 1 shots (2458 rays)",
+  "8s storycam: set 20.5 x 20.5 x 7.7 m, interior, floor -0.00; 1 doors, 4 entries, 18 lights, 32 lamps, 20 mirrors",
+  "9s storycam: placed 1 of 1 shots (3507 rays)",
+  "9s storycam: set 20.5 x 20.5 x 7.7 m, interior, floor -0.00; 1 doors, 4 entries, 18 lights, 32 lamps, 20 mirrors",
+  "10s storycam: placed 0 of 1 shots (4375 rays)",
+  "18s lotstory: story round 17s: 2 props, 16 devices, 5 cameras",
+  "20s checks: 9 cameras looked through, 0 re-aimed, 0 left out",
+  "20s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "21s ph_texture fine_grained_wood: ao, arm, diff, nor_gl, rough",
+  "21s patch 0 texture fine_grained_wood, 1 m, on decor_Lounger_0, decor_Lounger_1, decor_Lounger_2",
+  "21s patch 1 duplicate 3 copies of decor_Lounger_0: RF_Fix_Lounger_1, RF_Fix_Lounger_2, RF_Fix_Lounger_3",
+  "21s patch 2 rotate decor_Lounger_0 yaw 90",
+  "21s patch 3 move decor_Lounger_0 to [-10.0, 3.24, 0]",
+  "21s patch 4 rotate decor_Lounger_1 yaw -92",
+  "21s patch 5 move decor_Lounger_1 to [8.37, 3.076, 0]",
+  "21s patch 6 rotate decor_Lounger_2 yaw -88",
+  "21s patch 7 move decor_Lounger_2 to [11.624, 3.405, 0]",
+  "21s prop RF_Fix_SideTable_1: 1 objects from side_table_01.glb",
+  "23s patch 8 add_model 4 copies of library ph/side_table_01, 0.45 x 0.37 x 0.45 m: RF_Fix_SideTable_1, RF_Fix_SideTable_2, RF_Fix_SideTable_3, RF_Fix_SideTable_4",
+  "25s prop RF_Fix_Mug_1: 1 objects from coffee-mug.glb",
+  "26s patch 9 add_model 3 copies of prop stuffed-ones/coffee-mug, 0.17 x 0.16 x 0.10 m: RF_Fix_Mug_1, RF_Fix_Mug_2, RF_Fix_Mug_3",
+  "29s prop RF_Fix_Bag_1: 1 objects from jamies-bag.glb",
+  "29s patch 10 add_model 1 copies of prop stuffed-ones/jamies-bag, 0.58 x 0.51 x 0.38 m: RF_Fix_Bag_1",
+  "29s prop RF_Fix_Table_1: 2 objects from round_wooden_table_01_1k.gltf",
+  "30s patch 11 add_model 1 copies of prop round_wooden_table_01, 1.00 x 1.00 x 0.72 m: RF_Fix_Table_1",
+  "30s prop RF_Fix_Chair_1: 1 objects from plastic_monobloc_chair_01.glb",
+  "31s patch 12 add_model 3 copies of library ph/plastic_monobloc_chair_01, 0.73 x 0.74 x 0.88 m: RF_Fix_Chair_1, RF_Fix_Chair_2, RF_Fix_Chair_3",
+  "31s patch 13 rotate RF_sub_pool_06_Story_log yaw -11",
+  "31s patch 14 move RF_sub_pool_06_Story_log to [-7.9, -5.3, 1.0]",
+  "31s patch 15 drop 1 of 1 objects stand: RF_sub_pool_06_Story_log",
+  "34s prop RF_Fix_TowelTrolley_1: 1 objects from maids-trolley.glb",
+  "34s patch 16 add_model 1 copies of prop behind-the-peephole/maids-trolley, 1.20 x 0.54 x 1.05 m: RF_Fix_TowelTrolley_1",
+  "37s prop RF_Fix_LaundryCart_1: 1 objects from laundry-cart.glb",
+  "38s patch 17 add_model 1 copies of prop behind-the-peephole/laundry-cart, 0.95 x 0.64 x 0.83 m: RF_Fix_LaundryCart_1",
+  "38s prop RF_Fix_HookBoard_1: 1 objects from coat_hook_board.glb",
+  "38s patch 18 add_model 2 copies of library wdi_prop/coat_hook_board, 0.40 x 0.07 x 0.12 m: RF_Fix_HookBoard_1, RF_Fix_HookBoard_2",
+  "39s prop RF_Fix_LifeJacket_1: 1 objects from life_jacket.glb",
+  "39s patch 19 add_model 2 copies of library ph/life_jacket, 0.49 x 0.13 x 0.70 m: RF_Fix_LifeJacket_1, RF_Fix_LifeJacket_2",
+  "40s prop RF_Fix_Clock_1: 4 objects from wall_clock.glb",
+  "40s patch 20 add_model 1 copies of library ph/wall_clock, 0.40 x 0.06 x 0.40 m: RF_Fix_Clock_1",
+  "40s prop RF_Fix_Extinguisher_1: 1 objects from korean_fire_extinguisher_01.glb",
+  "41s patch 21 add_model 1 copies of library ph/korean_fire_extinguisher_01, 0.25 x 0.33 x 0.60 m: RF_Fix_Extinguisher_1",
+  "41s prop RF_Fix_Lifebuoy_1: 1 objects from lifebuoy.glb",
+  "42s patch 22 add_model 5 copies of library ph/lifebuoy, 0.70 x 0.14 x 0.75 m: RF_Fix_Lifebuoy_1, RF_Fix_Lifebuoy_2, RF_Fix_Lifebuoy_3, RF_Fix_Lifebuoy_4 and 1 more",
+  "42s prop RF_Fix_WetFloor_1: 1 objects from WetFloorSign_01.glb",
+  "42s patch 23 add_model 1 copies of library ph/WetFloorSign_01, 0.42 x 0.45 x 0.65 m: RF_Fix_WetFloor_1",
+  "42s prop RF_Fix_Bench_1: 1 objects from painted_wooden_bench_1k.gltf",
+  "42s patch 24 add_model 2 copies of prop painted_wooden_bench, 0.64 x 1.50 x 1.15 m: RF_Fix_Bench_1, RF_Fix_Bench_2",
+  "43s prop RF_Fix_PlantLow_1: 3 objects from potted_plant_02.glb",
+  "44s patch 25 add_model 3 copies of library ph/potted_plant_02, 1.10 x 1.08 x 1.00 m: RF_Fix_PlantLow_1, RF_Fix_PlantLow_2, RF_Fix_PlantLow_3",
+  "45s prop RF_Fix_PlantTall_1: 4 objects from potted_plant_01.glb",
+  "45s patch 26 add_model 4 copies of library ph/potted_plant_01, 0.61 x 0.66 x 1.40 m: RF_Fix_PlantTall_1, RF_Fix_PlantTall_2, RF_Fix_PlantTall_3, RF_Fix_PlantTall_4",
+  "45s patch 27 hide 2 objects with what hangs on them (2): decor_Duck_3_Beak, decor_Duck_3_Body",
+  "46s prop RF_Fix_Duck_1: 1 objects from rubber_duck_toy.glb",
+  "46s patch 28 add_model 1 copies of library ph/rubber_duck_toy, 0.64 x 0.75 x 0.60 m: RF_Fix_Duck_1",
+  "46s patch 29 light_set Lamp_00, Lamp_01, Lamp_02, Lamp_03 and 12 more",
+  "46s patch 30 exposure 0.00 -> -0.20",
+  "46s patch 31 light_add RF_Fix_Light_Pool0 POINT 45",
+  "46s patch 32 light_add RF_Fix_Light_Pool1 POINT 45",
+  "46s patch 33 light_add RF_Fix_Light_Pool2 POINT 45",
+  "46s patch 34 camera_skip RF_Cam_Story_04_insert: bare floor and the foot of a door",
+  "46s patch 35 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "46s patch 36 camera_pose RF_Cam_Group: position 1 of 3 accepted",
+  "47s patch 37 camera_pose RF_Cam_Detail: position 1 of 3 accepted",
+  "47s patch 38 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted",
+  "47s patch 39 camera_pose RF_Cam_Story_03_insert: position 1 of 3 accepted",
+  "47s patch 40 camera_add RF_Cam_Fix_Duck: position 1 of 3 accepted",
+  "48s patch 41 camera_add RF_Cam_Fix_EastRow: position 1 of 3 accepted",
+  "48s patch sub_pool_06.json: 42 of 42 ops done, 0 failed",
+  "48s saved refined.blend: 10367 -> 77820 triangles, 113 objects added"
+ ]
+}
