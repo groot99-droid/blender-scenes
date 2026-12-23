@@ -1,0 +1,581 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "lord-of-the-sea",
+ "scene": "lord-of-the-sea/boat-deck",
+ "tag": "boat_deck",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/lord-of-the-sea/boat-deck/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 15:30:46",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 40.1,
+  "measure_after": 0.2,
+  "checks": 0.3,
+  "patch": 3.9,
+  "pack": 0.1,
+  "save": 0.8,
+  "total": 45.6
+ },
+ "tris_before": {
+  "objects": 26,
+  "tris": 1596,
+  "tris_with_instances": 1596
+ },
+ "script": "/workspace/job/refine/esc/lord_of_the_sea/refine_lord_of_the_sea.py",
+ "refine": {
+  "fits": {
+   "dinghy": {
+    "model_dims_m": [
+     1.678,
+     3.2,
+     1.381
+    ],
+    "box_m": [
+     1.4,
+     3.2,
+     0.6
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.7129,
+    "worst_side_ratio": 1.64
+   },
+   "rope-dinghy-line": {
+    "model_dims_m": [
+     0.6,
+     0.57,
+     0.066
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     0.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.4711,
+    "worst_side_ratio": 2.06
+   },
+   "rope-mast": {
+    "model_dims_m": [
+     0.6,
+     0.57,
+     0.066
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     0.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.4711,
+    "worst_side_ratio": 2.06
+   },
+   "lantern-mast": {
+    "model_dims_m": [
+     0.213,
+     0.225,
+     0.4
+    ],
+    "box_m": [
+     0.2,
+     0.2,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.12
+   }
+  },
+  "changed": [
+   "transom -> bevelled solid, wood",
+   "bow-bulwark -> bevelled solid, wood",
+   "bulwark-port -> bevelled solid, wood",
+   "bulwark-stbd-aft -> bevelled solid, wood",
+   "bulwark-stbd-fore -> bevelled solid, wood",
+   "deck -> nailed boards",
+   "bow-deck -> nailed boards",
+   "hull-below -> bevelled solid, wood",
+   "rail-stbd-aft -> family construction",
+   "rail-stbd-fore -> family construction",
+   "gangway -> bevelled solid, wood",
+   "bowsprit -> family construction",
+   "hatch-coaming -> bevelled solid, wood",
+   "mast -> family construction",
+   "yard -> family construction",
+   "furled-sail -> bevelled solid, fabric",
+   "sail-patch -> bevelled solid, fabric",
+   "sea -> open water, 545 x 534 lines, swell 0.30 m",
+   "sea -> family construction",
+   "headland-far -> bevelled solid, rock",
+   "1 shell solids roughened as rock/snow/thatch (5390 points)",
+   "prop dinghy -> model dinghy",
+   "prop rope-dinghy-line -> model rope-coil",
+   "prop rope-mast -> model rope-coil",
+   "prop oar-1 -> bevelled stand-in",
+   "prop oar-2 -> bevelled stand-in",
+   "prop lantern-mast -> model ship-lantern",
+   "film light: 1 practical(s) in lantern/lamp props",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: 2 of 2 things the story leaves behind built and seated",
+   "story: black flecks lifted in 4 baked textures: Material_0 (metal flecks 2.1%), Material_0 (normal map 0.7% steep: strength 1.0 -> 0.3), Material_0.004 (normal map 1.0% steep: strength 1.0 -> 0.3), Material_0.001 (normal map 3.2% steep: strength 1.0 -> 0.3)",
+   "story cameras: 6 placed from 5 beats",
+   "contact fix: RF_boat_deck_PropFit_dinghy lifted 7 mm",
+   "contact fix: RF_boat_deck_PropFit_rope-dinghy-line lifted 2 mm out of RF_boat_deck_Floor_deck_Floor_boards",
+   "contact fix: RF_boat_deck_PropFit_rope-mast lifted 1 mm out of RF_boat_deck_Floor_deck_Floor_boards"
+  ],
+  "kept": [
+   "beach-far: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -8.843,
+     -7.555,
+     3.65
+    ],
+    "look_at": [
+     1.5,
+     0.717,
+     1.45
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s-deck-dinghy",
+    "why": "the place from a little above head height",
+    "openness": 10.19
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -0.329,
+     0.871,
+     1.0
+    ],
+    "look_at": [
+     1.6,
+     1.7,
+     0.11
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s-deck-dinghy",
+    "why": "close on 'rope-dinghy-line' (1 interactions)",
+    "openness": 2.81
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -4.0,
+     -0.8,
+     1.6
+    ],
+    "look_at": [
+     2.0,
+     1.0,
+     0.5
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s-deck-dinghy",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 0.81
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     -6.631,
+     2.227,
+     2.55
+    ],
+    "look_at": [
+     1.5,
+     0.717,
+     0.95
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "s-deck-dinghy",
+    "why": "the largest group of props (6: dinghy, oar-1, oar-2, rope-mast, rope-dinghy-line, lantern-mast)",
+    "openness": 9.4
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_high",
+   "RF_Cam_Story_04_reveal",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_insert"
+  ],
+  "lights": [
+   {
+    "scene": "s-deck-dinghy",
+    "key": "sun-dawn",
+    "type": "SUN",
+    "energy": 3.5,
+    "world_strength": 0.6,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "1 water piece(s) as open water with swell and chop",
+   "exposure: every scene +0.4 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "no model: oar-1 (oar): model rejected by the fit: proportions: a side is off by x3.7 after the best fit; oar-2 (oar): model rejected by the fit: proportions: a side is off by x3.7 after the best fit",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 6 (silhouette, mast) not placed: outside the set x4, mostly sky x2",
+   "storycam: shot 8 (leading, bow) not placed: no candidates"
+  ]
+ },
+ "added_objects": 50,
+ "cameras": {
+  "kept": [
+   "s-deck-dinghy"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_high",
+   "RF_Cam_Story_04_reveal",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 32,
+  "tris": 1026013,
+  "tris_with_instances": 1026013
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 11,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_boat_deck_Floor_deck_Floor_boards",
+     "top_share": 0.458,
+     "plane_share": 0.549,
+     "thing_share": 0.167,
+     "one_plane": false,
+     "median_m": 2.27
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.201,
+     "objects": 12,
+     "top_object": "RF_boat_deck_Floor_deck_Floor_boards",
+     "top_share": 0.319,
+     "plane_share": 0.569,
+     "thing_share": 0.222,
+     "one_plane": false,
+     "median_m": 5.34
+    },
+    "RF_Cam_Group": {
+     "miss": 0.208,
+     "objects": 9,
+     "top_object": "RF_boat_deck_Sea_sea",
+     "top_share": 0.382,
+     "plane_share": 0.458,
+     "thing_share": 0.382,
+     "one_plane": false,
+     "median_m": 10.07
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.306,
+     "objects": 10,
+     "top_object": "RF_boat_deck_Sea_sea",
+     "top_share": 0.431,
+     "plane_share": 0.458,
+     "thing_share": 0.431,
+     "one_plane": false,
+     "median_m": 14.28
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.215,
+     "objects": 12,
+     "top_object": "RF_boat_deck_Sea_sea",
+     "top_share": 0.556,
+     "plane_share": 0.556,
+     "thing_share": 0.556,
+     "one_plane": false,
+     "median_m": 12.84
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.382,
+     "objects": 10,
+     "top_object": "RF_boat_deck_Floor_deck_Floor_boards",
+     "top_share": 0.174,
+     "plane_share": 0.312,
+     "thing_share": 0.125,
+     "one_plane": false,
+     "median_m": 4.91
+    },
+    "RF_Cam_Story_03_high": {
+     "miss": 0.0,
+     "objects": 15,
+     "top_object": "RF_boat_deck_Floor_deck_Floor_boards",
+     "top_share": 0.368,
+     "plane_share": 0.514,
+     "thing_share": 0.347,
+     "one_plane": false,
+     "median_m": 9.08
+    },
+    "RF_Cam_Story_04_reveal": {
+     "miss": 0.167,
+     "objects": 11,
+     "top_object": "RF_boat_deck_WallCore_bulwark-port",
+     "top_share": 0.229,
+     "plane_share": 0.333,
+     "thing_share": 0.194,
+     "one_plane": false,
+     "median_m": 5.76
+    },
+    "RF_Cam_Story_05_low": {
+     "miss": 0.958,
+     "objects": 1,
+     "top_object": "RF_boat_deck_Solid_furled-sail",
+     "top_share": 0.042,
+     "plane_share": 0.042,
+     "thing_share": 0.042,
+     "one_plane": true,
+     "median_m": 6.2
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_boat_deck_Prop_rope-dinghy-line_rope-coil",
+     "top_share": 0.819,
+     "plane_share": 0.833,
+     "thing_share": 0.819,
+     "one_plane": false,
+     "median_m": 0.83
+    },
+    "s-deck-dinghy": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_boat_deck_Sea_sea",
+     "top_share": 0.743,
+     "plane_share": 0.743,
+     "thing_share": 0.743,
+     "one_plane": false,
+     "median_m": 18.5
+    }
+   }
+  },
+  "materials": {
+   "objects": 32,
+   "materials": 18,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.3
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/lord-of-the-sea/boat-deck.json",
+  "ops": 37,
+  "done": 36,
+  "failed": [
+   {
+    "i": 34,
+    "op": "camera_pose",
+    "why": "no clear view: position 1: one object (RF_Fix_Gullwife_1_gullwife-boat) fills 94% of the frame; position 2: one object (RF_Fix_Gullwife_1_gullwife-boat) fills 96% of the frame; position 3: one object (RF_Fix_Gullwife_1_gullwife-boat) fills 92% of the frame; RF_Cam_Story_06_insert is left where it was and its still is skipped"
+   }
+  ],
+  "notes": [
+   "op 16: 1 objects that were not named share these meshes and change too: RF_boat_deck_WallCore_bulwark-stbd-fore",
+   "op 24: 1 Background nodes are driven by other nodes and left alone",
+   "op 36: RF_Cam_Fix_Mooring films story frame 1, like RF_Cam_Entrance, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_Mooring",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_high",
+   "RF_Cam_Story_04_reveal",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Wide",
+   "s-deck-dinghy"
+  ],
+  "seconds": 3.9
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 71504793,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "lord-of-the-sea/company-buoy",
+   "section": "esc_comfy",
+   "file": "company-buoy.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/dinghy",
+   "section": "esc_comfy",
+   "file": "dinghy.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/gullwife-boat",
+   "section": "esc_comfy",
+   "file": "gullwife-boat.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/oar",
+   "section": "esc_comfy",
+   "file": "oar.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "lord-of-the-sea/rope-coil",
+   "section": "esc_comfy",
+   "file": "rope-coil.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "lord-of-the-sea/ship-lantern",
+   "section": "esc_comfy",
+   "file": "ship-lantern.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [
+  "patch: op 34 (camera_pose): no clear view: position 1: one object (RF_Fix_Gullwife_1_gullwife-boat) fills 94% of the frame; position 2: one object (RF_Fix_Gullwife_1_gullwife-boat) fills 96% of the frame; position 3: one object (RF_Fix_Gullwife_1_gullwife-boat) fills 92% of the frame; RF_Cam_Story_06_insert is left where it was and its still is skipped"
+ ],
+ "log": [
+  "0s built scene: 33 objects, 1596 triangles, 1 cameras",
+  "0s esc lord-of-the-sea/boat-deck: exterior, 20 pieces, 6 props, 1 scenes, tier 3",
+  "6s prop RF_boat_deck_Prop_dinghy: 1 objects from dinghy.glb",
+  "8s prop RF_boat_deck_Prop_rope-dinghy-line: 1 objects from rope-coil.glb",
+  "10s prop RF_boat_deck_Prop_oar-1: 1 objects from oar.glb",
+  "11s prop RF_boat_deck_Prop_oar-2: 1 objects from oar.glb",
+  "12s prop RF_boat_deck_Prop_lantern-mast: 1 objects from ship-lantern.glb",
+  "12s props: 4 swapped, 2 without a usable model",
+  "34s interface: found 0 devices: ",
+  "34s storycam: plan: 15 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "34s storycam: set 14.6 x 5.1 x 10.6 m, exterior, floor -0.12; 1 doors, 1 entries, 3 lights, 0 lamps, 0 mirrors",
+  "36s storycam: placed 6 of 15 shots (15072 rays)",
+  "41s checks: 11 cameras looked through, 0 re-aimed, 0 left out",
+  "41s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "42s prop RF_Fix_Gullwife_1: 1 objects from gullwife-boat.glb",
+  "42s patch 0 add_model 1 copies of prop lord-of-the-sea/gullwife-boat, 12.00 x 5.57 x 9.97 m: RF_Fix_Gullwife_1",
+  "42s patch 1 scale RF_boat_deck_PropFit_dinghy by 1.4",
+  "42s patch 2 move RF_boat_deck_PropFit_dinghy to [-2.4, -3.6, -1.16]",
+  "43s prop RF_Fix_OarA_1: 1 objects from oar.glb",
+  "43s patch 3 add_model 1 copies of prop lord-of-the-sea/oar, 1.50 x 1.08 x 1.62 m: RF_Fix_OarA_1",
+  "43s patch 4 rotate RF_Fix_OarA_1 euler [134.6, -47.04, -173.51]",
+  "43s patch 5 move RF_Fix_OarA_1 to [-2.059, -3.839, 0.409]",
+  "43s patch 6 add_model 1 copies of prop lord-of-the-sea/oar, 1.50 x 1.08 x 1.62 m: RF_Fix_OarB_1",
+  "43s patch 7 rotate RF_Fix_OarB_1 euler [134.6, -47.04, -165.41]",
+  "43s patch 8 move RF_Fix_OarB_1 to [-1.991, -4.324, 0.409]",
+  "44s prop RF_Fix_Buoy_1: 1 objects from company-buoy.glb",
+  "44s patch 9 add_model 1 copies of prop lord-of-the-sea/company-buoy, 1.76 x 1.76 x 2.56 m: RF_Fix_Buoy_1",
+  "44s patch 10 duplicate 1 copies of RF_boat_deck_WallCore_bulwark-stbd-fore: RF_Fix_Painter_1",
+  "44s patch 11 scale RF_Fix_Painter_1 by [1.1684, 0.2333, 0.07]",
+  "44s patch 12 rotate RF_Fix_Painter_1 euler [0, -22.92, 30.74]",
+  "44s patch 13 duplicate 1 copies of RF_boat_deck_WallCore_bulwark-stbd-fore: RF_Fix_MooringLine_1",
+  "44s patch 14 scale RF_Fix_MooringLine_1 by [2.6224, 0.3333, 0.1]",
+  "44s patch 15 rotate RF_Fix_MooringLine_1 euler [0, 16.05, 10.86]",
+  "44s patch 16 material_new RF_Fix_Hemp on RF_Fix_Painter_1, RF_Fix_MooringLine_1",
+  "44s patch 17 hide 26 objects with what hangs on them (28): RF_boat_deck_Floor_bow-deck_Floor_boards, RF_boat_deck_Floor_bow-deck_Floor_dirt, RF_boat_deck_Floor_bow-deck_Floor_nails, RF_boat_deck_Floor_deck_Floor_boards and 22 more",
+  "44s patch 18 scale RF_boat_deck_PropFit_rope-dinghy-line by 0.85",
+  "44s patch 19 move RF_boat_deck_PropFit_rope-dinghy-line to [1.0, -1.2, 0.35]",
+  "44s patch 20 move RF_boat_deck_PropFit_lantern-mast to [-0.85, 0.25, 1.1]",
+  "44s patch 21 drop 2 of 2 objects stand: RF_boat_deck_PropFit_rope-dinghy-line, RF_boat_deck_PropFit_lantern-mast",
+  "44s patch 22 light_set RF_boat_deck_Practical_lantern-mast",
+  "44s patch 23 light_add RF_Fix_Light_Lantern POINT 30",
+  "44s patch 24 world strength 0.6 -> 0.75",
+  "44s patch 25 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "44s patch 26 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted",
+  "44s patch 27 camera_pose RF_Cam_Group: position 1 of 3 accepted",
+  "44s patch 28 camera_pose s-deck-dinghy: position 1 of 3 accepted",
+  "44s patch 29 camera_pose RF_Cam_Story_03_high: position 1 of 3 accepted",
+  "44s patch 30 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted",
+  "44s patch 31 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "44s patch 32 camera_pose RF_Cam_Story_04_reveal: position 1 of 3 accepted",
+  "44s patch 33 camera_pose RF_Cam_Story_05_low: position 1 of 3 accepted",
+  "45s patch 34 camera_pose FAILED: no clear view: position 1: one object (RF_Fix_Gullwife_1_gullwife-boat) fills 94% of the frame; position 2: one object (RF_Fix_Gullwife_1_gullwife-boat) fills 96% of the frame; position 3: one object (RF_Fix_Gullwife_1_gullwife-boat) fills 92% of the frame; RF_Cam_Story_06_insert is left where it was and its still is skipped",
+  "45s patch 35 camera_pose RF_Cam_Detail: position 1 of 3 accepted",
+  "45s patch 36 camera_add RF_Cam_Fix_Mooring: position 1 of 3 accepted",
+  "45s patch boat-deck.json: 36 of 37 ops done, 1 failed",
+  "45s WARNING patch: op 34 (camera_pose): no clear view: position 1: one object (RF_Fix_Gullwife_1_gullwife-boat) fills 94% of the frame; position 2: one object (RF_Fix_Gullwife_1_gullwife-boat) fills 96% of the frame; position 3: one object (RF_Fix_Gullwife_1_gullwife-boat) fills 92% of the frame; RF_Cam_Story_06_insert is left where it was and its still is skipped",
+  "46s saved refined.blend: 1596 -> 1026013 triangles, 50 objects added"
+ ]
+}

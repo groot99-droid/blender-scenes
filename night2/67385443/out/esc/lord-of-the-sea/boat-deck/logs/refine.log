@@ -1,0 +1,88 @@
+00:01.800  blend            | Read blend: "/workspace/job/out/esc/lord-of-the-sea/boat-deck/built.blend"
+[rf    0s] built scene: 33 objects, 1596 triangles, 1 cameras
+[rf    0s] esc lord-of-the-sea/boat-deck: exterior, 20 pieces, 6 props, 1 scenes, tier 3
+15:30:50 | INFO: Data are loaded, start creating Blender stuff
+15:30:50 | INFO: Blender create Mesh node dinghy
+15:30:51 | INFO: glTF import finished in 1.26s
+[rf    6s] prop RF_boat_deck_Prop_dinghy: 1 objects from dinghy.glb
+15:30:52 | INFO: Data are loaded, start creating Blender stuff
+15:30:52 | INFO: Blender create Mesh node rope-coil
+15:30:54 | INFO: glTF import finished in 1.57s
+[rf    8s] prop RF_boat_deck_Prop_rope-dinghy-line: 1 objects from rope-coil.glb
+15:30:54 | INFO: Data are loaded, start creating Blender stuff
+15:30:54 | INFO: Blender create Mesh node oar
+15:30:55 | INFO: glTF import finished in 1.07s
+[rf   10s] prop RF_boat_deck_Prop_oar-1: 1 objects from oar.glb
+15:30:55 | INFO: Data are loaded, start creating Blender stuff
+15:30:55 | INFO: Blender create Mesh node oar
+15:30:56 | INFO: glTF import finished in 0.90s
+[rf   11s] prop RF_boat_deck_Prop_oar-2: 1 objects from oar.glb
+15:30:56 | INFO: Data are loaded, start creating Blender stuff
+15:30:56 | INFO: Blender create Mesh node ship-lantern
+15:30:57 | INFO: glTF import finished in 1.20s
+[rf   12s] prop RF_boat_deck_Prop_lantern-mast: 1 objects from ship-lantern.glb
+[rf   12s] props: 4 swapped, 2 without a usable model
+[rf   34s] interface: found 0 devices: 
+[rf   34s] storycam: plan: 15 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf   34s] storycam: set 14.6 x 5.1 x 10.6 m, exterior, floor -0.12; 1 doors, 1 entries, 3 lights, 0 lamps, 0 mirrors
+[rf   36s] storycam: placed 6 of 15 shots (15072 rays)
+[rf   41s] checks: 11 cameras looked through, 0 re-aimed, 0 left out
+[rf   41s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+15:31:27 | INFO: Data are loaded, start creating Blender stuff
+15:31:27 | INFO: Blender create Mesh node gullwife-boat
+15:31:28 | INFO: glTF import finished in 1.44s
+[rf   42s] prop RF_Fix_Gullwife_1: 1 objects from gullwife-boat.glb
+[rf   42s] patch 0 add_model 1 copies of prop lord-of-the-sea/gullwife-boat, 12.00 x 5.57 x 9.97 m: RF_Fix_Gullwife_1
+[rf   42s] patch 1 scale RF_boat_deck_PropFit_dinghy by 1.4
+[rf   42s] patch 2 move RF_boat_deck_PropFit_dinghy to [-2.4, -3.6, -1.16]
+15:31:28 | INFO: Data are loaded, start creating Blender stuff
+15:31:28 | INFO: Blender create Mesh node oar
+15:31:29 | INFO: glTF import finished in 0.61s
+[rf   43s] prop RF_Fix_OarA_1: 1 objects from oar.glb
+[rf   43s] patch 3 add_model 1 copies of prop lord-of-the-sea/oar, 1.50 x 1.08 x 1.62 m: RF_Fix_OarA_1
+[rf   43s] patch 4 rotate RF_Fix_OarA_1 euler [134.6, -47.04, -173.51]
+[rf   43s] patch 5 move RF_Fix_OarA_1 to [-2.059, -3.839, 0.409]
+[rf   43s] patch 6 add_model 1 copies of prop lord-of-the-sea/oar, 1.50 x 1.08 x 1.62 m: RF_Fix_OarB_1
+[rf   43s] patch 7 rotate RF_Fix_OarB_1 euler [134.6, -47.04, -165.41]
+[rf   43s] patch 8 move RF_Fix_OarB_1 to [-1.991, -4.324, 0.409]
+15:31:29 | INFO: Data are loaded, start creating Blender stuff
+15:31:29 | INFO: Blender create Mesh node company-buoy
+15:31:29 | INFO: glTF import finished in 0.67s
+[rf   44s] prop RF_Fix_Buoy_1: 1 objects from company-buoy.glb
+[rf   44s] patch 9 add_model 1 copies of prop lord-of-the-sea/company-buoy, 1.76 x 1.76 x 2.56 m: RF_Fix_Buoy_1
+[rf   44s] patch 10 duplicate 1 copies of RF_boat_deck_WallCore_bulwark-stbd-fore: RF_Fix_Painter_1
+[rf   44s] patch 11 scale RF_Fix_Painter_1 by [1.1684, 0.2333, 0.07]
+[rf   44s] patch 12 rotate RF_Fix_Painter_1 euler [0, -22.92, 30.74]
+[rf   44s] patch 13 duplicate 1 copies of RF_boat_deck_WallCore_bulwark-stbd-fore: RF_Fix_MooringLine_1
+[rf   44s] patch 14 scale RF_Fix_MooringLine_1 by [2.6224, 0.3333, 0.1]
+[rf   44s] patch 15 rotate RF_Fix_MooringLine_1 euler [0, 16.05, 10.86]
+[rf   44s] patch 16 material_new RF_Fix_Hemp on RF_Fix_Painter_1, RF_Fix_MooringLine_1
+[rf   44s] patch 17 hide 26 objects with what hangs on them (28): RF_boat_deck_Floor_bow-deck_Floor_boards, RF_boat_deck_Floor_bow-deck_Floor_dirt, RF_boat_deck_Floor_bow-deck_Floor_nails, RF_boat_deck_Floor_deck_Floor_boards and 22 more
+[rf   44s] patch 18 scale RF_boat_deck_PropFit_rope-dinghy-line by 0.85
+[rf   44s] patch 19 move RF_boat_deck_PropFit_rope-dinghy-line to [1.0, -1.2, 0.35]
+[rf   44s] patch 20 move RF_boat_deck_PropFit_lantern-mast to [-0.85, 0.25, 1.1]
+[rf   44s] patch 21 drop 2 of 2 objects stand: RF_boat_deck_PropFit_rope-dinghy-line, RF_boat_deck_PropFit_lantern-mast
+[rf   44s] patch 22 light_set RF_boat_deck_Practical_lantern-mast
+[rf   44s] patch 23 light_add RF_Fix_Light_Lantern POINT 30
+[rf   44s] patch 24 world strength 0.6 -> 0.75
+[rf   44s] patch 25 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf   44s] patch 26 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted
+[rf   44s] patch 27 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf   44s] patch 28 camera_pose s-deck-dinghy: position 1 of 3 accepted
+[rf   44s] patch 29 camera_pose RF_Cam_Story_03_high: position 1 of 3 accepted
+[rf   44s] patch 30 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted
+[rf   44s] patch 31 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf   44s] patch 32 camera_pose RF_Cam_Story_04_reveal: position 1 of 3 accepted
+[rf   44s] patch 33 camera_pose RF_Cam_Story_05_low: position 1 of 3 accepted
+[rf   45s] patch 34 camera_pose FAILED: no clear view: position 1: one object (RF_Fix_Gullwife_1_gullwife-boat) fills 94% of the frame; position 2: one object (RF_Fix_Gullwife_1_gullwife-boat) fills 96% of the frame; position 3: one object (RF_Fix_Gullwife_1_gullwife-boat) fills 92% of the frame; RF_Cam_Story_06_insert is left where it was and its still is skipped
+[rf   45s] patch 35 camera_pose RF_Cam_Detail: position 1 of 3 accepted
+[rf   45s] patch 36 camera_add RF_Cam_Fix_Mooring: position 1 of 3 accepted
+[rf   45s] patch boat-deck.json: 36 of 37 ops done, 1 failed
+[rf   45s] WARNING patch: op 34 (camera_pose): no clear view: position 1: one object (RF_Fix_Gullwife_1_gullwife-boat) fills 94% of the frame; position 2: one object (RF_Fix_Gullwife_1_gullwife-boat) fills 96% of the frame; position 3: one object (RF_Fix_Gullwife_1_gullwife-boat) fills 92% of the frame; RF_Cam_Story_06_insert is left where it was and its still is skipped
+Info: Packed 6 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   46s] saved refined.blend: 1596 -> 1026013 triangles, 50 objects added
+[rf   46s] REFINE OK lord-of-the-sea/boat-deck in 46s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
