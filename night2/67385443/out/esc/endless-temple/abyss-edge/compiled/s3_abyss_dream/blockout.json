@@ -1,0 +1,254 @@
+{
+  "game": "endless-temple",
+  "location": "abyss-edge",
+  "scene": "s3_abyss_dream",
+  "materials": {
+    "rock": {
+      "color": [
+        0.1,
+        0.12,
+        0.16
+      ],
+      "roughness": 0.95
+    },
+    "frost": {
+      "color": [
+        0.8,
+        0.88,
+        0.95
+      ],
+      "roughness": 0.4,
+      "emission": 0.15
+    },
+    "crack": {
+      "color": [
+        0.03,
+        0.04,
+        0.06
+      ],
+      "roughness": 1.0
+    },
+    "mist": {
+      "color": [
+        0.3,
+        0.37,
+        0.48
+      ],
+      "roughness": 1.0,
+      "emission": 0.3
+    },
+    "blue-black": {
+      "color": [
+        0.04,
+        0.06,
+        0.1
+      ],
+      "roughness": 1.0
+    }
+  },
+  "pieces": [
+    {
+      "id": "rock-platform",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        20.0,
+        14.0,
+        1.0
+      ],
+      "location": [
+        0.0,
+        -3.0,
+        -0.5
+      ],
+      "material": "rock"
+    },
+    {
+      "id": "frost-lip",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        20.0,
+        0.4,
+        0.06
+      ],
+      "location": [
+        0.0,
+        3.8,
+        0.03
+      ],
+      "material": "frost",
+      "collide": false
+    },
+    {
+      "id": "crack",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.12,
+        9.0,
+        0.02
+      ],
+      "location": [
+        -1.2,
+        -1.5,
+        0.01
+      ],
+      "material": "crack",
+      "rotation_deg": [
+        0.0,
+        0.0,
+        18.0
+      ],
+      "collide": false
+    },
+    {
+      "id": "ledge-overhang",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        5.0,
+        1.6,
+        0.7
+      ],
+      "location": [
+        7.0,
+        4.6,
+        -0.3
+      ],
+      "material": "rock"
+    },
+    {
+      "id": "boulder-west",
+      "shape": "sphere",
+      "role": "structure",
+      "size_m": [
+        3.0,
+        3.0,
+        2.0
+      ],
+      "location": [
+        -8.0,
+        -6.0,
+        0.4
+      ],
+      "material": "rock"
+    },
+    {
+      "id": "boulder-east",
+      "shape": "sphere",
+      "role": "structure",
+      "size_m": [
+        2.5,
+        2.0,
+        1.5
+      ],
+      "location": [
+        8.5,
+        -4.0,
+        0.3
+      ],
+      "material": "rock"
+    },
+    {
+      "id": "far-rim",
+      "shape": "box",
+      "role": "sky",
+      "size_m": [
+        80.0,
+        3.0,
+        4.0
+      ],
+      "location": [
+        0.0,
+        34.0,
+        -1.0
+      ],
+      "material": "blue-black",
+      "collide": false
+    },
+    {
+      "id": "mist-below",
+      "shape": "plane",
+      "role": "sky",
+      "size_m": [
+        60.0,
+        40.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        24.0,
+        -8.0
+      ],
+      "material": "mist",
+      "collide": false
+    },
+    {
+      "id": "mist-curtain",
+      "shape": "plane",
+      "role": "sky",
+      "size_m": [
+        60.0,
+        0.0,
+        20.0
+      ],
+      "location": [
+        0.0,
+        16.0,
+        4.0
+      ],
+      "material": "mist",
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "collide": false
+    },
+    {
+      "id": "mist-behind",
+      "shape": "plane",
+      "role": "sky",
+      "size_m": [
+        60.0,
+        0.0,
+        20.0
+      ],
+      "location": [
+        0.0,
+        -14.0,
+        6.0
+      ],
+      "material": "mist",
+      "collide": false
+    }
+  ],
+  "light_colors": {
+    "mist-glow": [
+      0.55,
+      0.65,
+      0.8
+    ],
+    "cold-fill": [
+      0.6,
+      0.7,
+      0.85
+    ]
+  },
+  "player_start": {
+    "location": [
+      0.0,
+      -2.0,
+      0.0
+    ],
+    "facing_deg": 0.0
+  },
+  "interactions": [
+    {
+      "prop": "cairn-flat-stones",
+      "verb": "Walk to the edge",
+      "leads_to": "s3_room_morning"
+    }
+  ]
+}
