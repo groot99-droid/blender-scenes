@@ -1,0 +1,206 @@
+{
+  "game": "dr-tox-rise",
+  "location": "printer-room",
+  "scene": "s3_printer_room",
+  "materials": {
+    "concrete": {
+      "color": [
+        0.37,
+        0.45,
+        0.46
+      ],
+      "roughness": 0.9
+    },
+    "concrete-dark": {
+      "color": [
+        0.2,
+        0.24,
+        0.25
+      ],
+      "roughness": 0.92
+    },
+    "blue-emergency": {
+      "color": [
+        0.3,
+        0.45,
+        0.8
+      ],
+      "roughness": 0.5,
+      "emission": 1.5
+    },
+    "steel": {
+      "color": [
+        0.5,
+        0.52,
+        0.53
+      ],
+      "roughness": 0.45,
+      "metallic": 0.8
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        14,
+        12,
+        0.2
+      ],
+      "location": [
+        0,
+        0,
+        -0.1
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "wall-north",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        14,
+        0.3,
+        7
+      ],
+      "location": [
+        0,
+        6.15,
+        3.5
+      ],
+      "material": "concrete-dark"
+    },
+    {
+      "id": "wall-south",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        14,
+        0.3,
+        7
+      ],
+      "location": [
+        0,
+        -6.15,
+        3.5
+      ],
+      "material": "concrete-dark"
+    },
+    {
+      "id": "wall-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        12,
+        7
+      ],
+      "location": [
+        7.15,
+        0,
+        3.5
+      ],
+      "material": "concrete-dark"
+    },
+    {
+      "id": "wall-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        12,
+        7
+      ],
+      "location": [
+        -7.15,
+        0,
+        3.5
+      ],
+      "material": "concrete-dark"
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        14,
+        12,
+        0.2
+      ],
+      "location": [
+        0,
+        0,
+        7.1
+      ],
+      "material": "concrete-dark"
+    },
+    {
+      "id": "vapour",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        6,
+        6,
+        0.3
+      ],
+      "location": [
+        0,
+        0,
+        0.15
+      ],
+      "material": "blue-emergency",
+      "collide": false
+    },
+    {
+      "id": "door",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        1.2,
+        0.1,
+        2.2
+      ],
+      "location": [
+        0,
+        -6.0,
+        1.1
+      ],
+      "material": "steel"
+    }
+  ],
+  "light_colors": {
+    "soft-blue": [
+      0.45,
+      0.6,
+      1.0
+    ],
+    "seam-backlight": [
+      0.45,
+      0.6,
+      1.0
+    ]
+  },
+  "player_start": {
+    "location": [
+      0,
+      -4,
+      0
+    ],
+    "facing_deg": 0
+  },
+  "interactions": [
+    {
+      "prop": "terminal",
+      "verb": "Read the screen"
+    },
+    {
+      "prop": "terminal",
+      "verb": "Tear the printout"
+    },
+    {
+      "prop": "column",
+      "verb": "Stay"
+    }
+  ]
+}

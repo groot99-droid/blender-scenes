@@ -1,0 +1,138 @@
+{
+ "scene": "dr-tox-rise/printer-room",
+ "props": [
+  {
+   "id": "tag_w2",
+   "type": "label",
+   "what": "Another vat tag.",
+   "root": "RF_printer_room_Lore_tag_w2",
+   "at": [
+    -6.999,
+    1.68,
+    1.5
+   ],
+   "scenes": null,
+   "tries": 9,
+   "support": "RF_printer_room_WallCore_wall-west",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 2
+  },
+  {
+   "id": "torn_sheet",
+   "type": "paper",
+   "what": "The spec sheet, torn from the printer slot.",
+   "root": "RF_printer_room_Lore_torn_sheet",
+   "at": [
+    2.0,
+    -0.4,
+    1.2
+   ],
+   "scenes": [
+    "s3_printer_room_after"
+   ],
+   "tries": 1,
+   "support": "RF_printer_room_Solid_vapour",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 0.0,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  }
+ ],
+ "screens": [
+  {
+   "id": "spec",
+   "on": null,
+   "made": [
+    "RF_printer_room_UI_Screen_01"
+   ],
+   "centre": [
+    2.331,
+    0.565,
+    1.101
+   ],
+   "png": "printer-room__spec.png",
+   "layout": null,
+   "what": "The terminal's spec sheet."
+  },
+  {
+   "id": "face",
+   "on": null,
+   "made": [
+    "RF_printer_room_UI_Screen_06"
+   ],
+   "centre": [
+    2.331,
+    0.565,
+    1.101
+   ],
+   "png": "printer-room__face.png",
+   "layout": null,
+   "what": "One still of his own face at the housing."
+  }
+ ],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "column",
+   "kind": [
+    "low",
+    "silhouette"
+   ],
+   "esc_scene": "s3_printer_room",
+   "focus": "['prop:column']"
+  },
+  {
+   "id": "spec",
+   "kind": [
+    "insert",
+    "reveal"
+   ],
+   "esc_scene": "s3_printer_room",
+   "focus": "screen:spec"
+  },
+  {
+   "id": "vats",
+   "kind": [
+    "high",
+    "insert"
+   ],
+   "esc_scene": null,
+   "focus": "['prop:vat-e1', 'lore:tag_e1']"
+  },
+  {
+   "id": "face",
+   "kind": "insert",
+   "esc_scene": "s3_printer_room_after",
+   "focus": "screen:face"
+  },
+  {
+   "id": "torn",
+   "kind": "insert",
+   "esc_scene": "s3_printer_room_after",
+   "focus": "lore:torn_sheet"
+  }
+ ],
+ "problems": [
+  "lore prop plaque left out: wall not flat under a corner",
+  "lore prop tag_e1 left out: wall not flat under a corner",
+  "beat plaque: none of lore:plaque is in the set"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_low",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_high",
+  "RF_Cam_Story_06_insert",
+  "RF_Cam_Story_07_insert",
+  "RF_Cam_Story_08_dutch",
+  "RF_Cam_Story_09_leading"
+ ]
+}
