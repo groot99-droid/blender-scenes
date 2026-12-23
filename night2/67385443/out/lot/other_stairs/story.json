@@ -1,0 +1,94 @@
+{
+ "scene": "other_stairs",
+ "family": "hotel",
+ "title": "The other staircase",
+ "fixes": [],
+ "added": [],
+ "props": [
+  {
+   "id": "note",
+   "type": "note",
+   "status": "placed",
+   "objects": [
+    "RF_other_stairs_Story_note"
+   ],
+   "mode": "wall",
+   "at": [
+    -2.452,
+    3.0,
+    1.5
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 1,
+   "what": "a taped note",
+   "seconds": 0.3
+  },
+  {
+   "id": "torch",
+   "type": "torch",
+   "status": "placed",
+   "objects": [
+    "RF_other_stairs_Story_torch"
+   ],
+   "mode": "floor",
+   "at": [
+    0.731,
+    0.424,
+    0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.7,
+   "tried": 1,
+   "what": "a torch on the landing",
+   "seconds": 0.5
+  }
+ ],
+ "devices": [],
+ "beats": [
+  {
+   "id": "flight",
+   "focus": [
+    "col:Step_st_0_a_1",
+    "~Step_st"
+   ],
+   "resolved": "{'min': [-2.5999999046325684, -1.399999976158142, 0.0], 'max': [-0.09999990463256836, -1.100000023841858, 0.25], 'label': 'collider Step_st_0_a_1'}"
+  },
+  {
+   "id": "exit",
+   "focus": [
+    "~[Ee]xit"
+   ],
+   "resolved": "['Exit_DoorLeaf_atrium_L0_Face', 'Exit_DoorLeaf_atrium_L0_Letters', 'Exit_DoorLeaf_atrium_L0_Housing']"
+  },
+  {
+   "id": "note",
+   "focus": [
+    "@prop:note"
+   ],
+   "resolved": "['RF_other_stairs_Story_note']"
+  },
+  {
+   "id": "torch",
+   "focus": [
+    "@prop:torch"
+   ],
+   "resolved": "['RF_other_stairs_Story_torch']"
+  },
+  {
+   "id": "well",
+   "focus": [
+    "col:Half_Landing_1",
+    "~Landing"
+   ],
+   "resolved": "{'min': [-2.5999999046325684, 1.0, 5.699999809265137], 'max': [2.5999999046325684, 3.0, 6.0], 'label': 'collider Half_Landing_1'}"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_low",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_insert"
+ ],
+ "seconds": 8.3
+}
