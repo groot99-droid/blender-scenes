@@ -1,0 +1,126 @@
+00:02.322  blend            | Read blend: "/workspace/job/out/wdi/under_swallow/built.blend"
+[rf    0s] built scene: 73 objects, 459961 triangles, 0 cameras
+[rf    1s] shell steps: 75% of the vertices of 6 chunks lie on a 0.125 m level in z (about 4 % would by chance)
+[rf    9s] step ok: smooth shell
+[rf   13s] section swallow (lakeclay): 31 shell chunks, 38 solid objects, 5 spawns, 4 portals, 7 traverse zones, 1 mouths
+[rf   13s] step ok: relight
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf   13s] ph_texture seaside_rock: ao, arm, diff, disp, nor_gl, rough
+[rf   13s] ph_texture brown_mud_rocks_01: ao, arm, diff, disp, nor_gl, rough
+[rf   20s] step ok: cave materials
+[rf   21s] formation object um_swallow_form_rock_lakeclay: 354 pieces
+[rf   21s] um_swallow_form_rock_lakeclay: 1008 vertices of flat pools turned to still water
+[rf   22s] formation object um_swallow_form_speleothem_flowstone: 434 pieces
+[rf   29s] um_swallow_form_speleothem_flowstone: 728 vertices of flat pools turned to still water
+[rf   31s] step ok: formations
+[rf   31s] step ok: rubble
+[rf   31s] note: straws: no calcite roof between 2.7 and 11 m over a walking floor
+[rf   31s] step ok: straws
+[rf   31s] step ok: drift timber
+[rf   31s] step ok: roots
+[rf   31s] step ok: mouth life
+15:56:59 | INFO: Data are loaded, start creating Blender stuff
+15:56:59 | INFO: Blender create Mesh node 0
+15:57:00 | INFO: glTF import finished in 0.53s
+[rf   40s] prop RF_under_swallow_crates_barrels: 1 objects from crates_barrels.glb
+[rf   40s] leftover crates_barrels: raw (2.35, 2.16, 1.3) m, flat pieces removed [], scale 0.681
+15:57:00 | INFO: Data are loaded, start creating Blender stuff
+15:57:00 | INFO: Blender create Mesh node Cube.006
+15:57:00 | INFO: Blender create Mesh node Cube.008
+15:57:00 | INFO: glTF import finished in 0.09s
+[rf   40s] prop RF_under_swallow_wooden_crate_02: 2 objects from wooden_crate_02_1k.gltf
+[rf   40s] leftover wooden_crate_02: raw (1.28, 0.96, 0.46) m, flat pieces removed [], scale 0.586
+[rf   40s] step ok: leftovers
+[rf   41s] step ok: lamps
+[rf   41s] step ok: project lights
+[rf   42s] step ok: cameras
+[rf   60s] step ok: displacement
+[rf   60s] interface: found 0 devices: 
+[rf   74s] storycam: plan: 5 shots (6 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_high, RF_Cam_StoryW_02_establishing, RF_Cam_Wide)
+[rf   74s] storycam: set 113.2 x 38.4 x 32.3 m, exterior, floor -25.85; 0 doors, 5 entries, 0 lights, 6 lamps, 0 mirrors
+[rf   88s] storycam: placed 0 of 4 shots (5860 rays)
+[rf   88s] note: story: not placed: prints (lost); stub (lost)
+[rf   88s] step ok: story
+[rf   88s] step ok: moon mouth
+[rf   88s] step ok: haze
+[rf   92s] checks: 6 cameras looked through, 1 re-aimed, 0 left out
+[rf   92s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+[rf   92s] patch 0 hide 5 objects with what hangs on them (6): RF_Underswallow_Speleothems, RF_Underswallow_Drops, RF_Underswallow_Kept_0, RF_Underswallow_Kept_1 and 1 more
+[rf   92s] patch 1 hide 1 objects with what hangs on them (2): RF_Underswallow_MouthBracken
+[rf   92s] patch 2 world strength 0.06 -> 0
+[rf   92s] ph_texture rock_surface: ao, arm, diff, disp, nor_gl, rough
+[rf   92s] patch 3 texture rock_surface, 0.8 m, on RF_Underswallow_Blocks_0_piece, RF_Underswallow_Blocks_1_piece, RF_Underswallow_Blocks_2_piece, RF_Underswallow_Rubble_0_piece and 3 more
+[rf   92s] patch 4 light_set RF_Underswallow_L_Lamp_Lamp_1, RF_Underswallow_L_Lamp_Lamp_2, RF_Underswallow_L_Lamp_Lamp_3
+[rf   92s] patch 5 light_set RF_Underswallow_L_Lamp_Lamp_4
+[rf   92s] patch 6 light_add RF_Fix_Light_HallMid AREA 500
+[rf   92s] patch 7 light_add RF_Fix_Light_HallEast AREA 260
+[rf   92s] patch 8 light_add RF_Fix_Light_HallWest AREA 260
+[rf   92s] patch 9 light_add RF_Fix_Light_HallFillE POINT 230
+[rf   92s] patch 10 light_add RF_Fix_Light_HallFillW POINT 230
+15:57:52 | INFO: Data are loaded, start creating Blender stuff
+15:57:52 | INFO: Blender create Mesh node realCap_Model_3
+15:57:53 | INFO: glTF import finished in 0.31s
+[rf   93s] prop RF_Fix_BlockA_1: 1 objects from rock_07_1k.gltf
+[rf   93s] patch 11 add_model 5 copies of prop rock_07, 3.02 x 3.36 x 1.35 m: RF_Fix_BlockA_1, RF_Fix_BlockA_2, RF_Fix_BlockA_3, RF_Fix_BlockA_4 and 1 more
+[rf   93s] patch 12 rotate RF_Fix_BlockA_2 euler [90, 14, 40]
+[rf   93s] patch 13 drop 1 of 1 objects stand: RF_Fix_BlockA_2
+[rf   93s] patch 14 rotate RF_Fix_BlockA_4 euler [20, 12, 20]
+[rf   93s] patch 15 drop 1 of 1 objects stand: RF_Fix_BlockA_4
+[rf   94s] patch 16 add_model 10 copies of prop rock_07, 1.92 x 1.63 x 0.76 m: RF_Fix_BlockB_1, RF_Fix_BlockB_2, RF_Fix_BlockB_3, RF_Fix_BlockB_4 and 6 more
+[rf   96s] patch 17 add_model 13 copies of prop rock_07, 0.95 x 0.71 x 0.38 m: RF_Fix_BlockC_1, RF_Fix_BlockC_2, RF_Fix_BlockC_3, RF_Fix_BlockC_4 and 9 more
+15:57:56 | INFO: Data are loaded, start creating Blender stuff
+15:57:56 | INFO: Blender create Mesh node 0
+15:57:57 | INFO: glTF import finished in 1.04s
+[rf   97s] prop RF_Fix_Tub_1: 1 objects from ore_cart.glb
+[rf   97s] patch 18 add_model 3 copies of prop ore_cart, 2.20 x 1.04 x 1.39 m: RF_Fix_Tub_1, RF_Fix_Tub_2, RF_Fix_Tub_3
+[rf   98s] patch 19 add_model 2 copies of prop crates_barrels, 1.90 x 1.42 x 1.30 m: RF_Fix_StoreMain_1, RF_Fix_StoreMain_2
+15:57:58 | INFO: Data are loaded, start creating Blender stuff
+15:57:58 | INFO: Blender create Mesh node 0
+15:57:58 | INFO: glTF import finished in 0.59s
+[rf   98s] prop RF_Fix_StoreKegs_1: 1 objects from powder_kegs.glb
+[rf   99s] patch 20 add_model 2 copies of prop powder_kegs, 1.70 x 0.85 x 1.08 m: RF_Fix_StoreKegs_1, RF_Fix_StoreKegs_2
+15:57:59 | INFO: Data are loaded, start creating Blender stuff
+15:57:59 | INFO: Blender create Mesh node 0
+15:58:00 | INFO: glTF import finished in 0.87s
+[rf  100s] prop RF_Fix_StoreSacks_1: 1 objects from crates_sacks.glb
+[rf  100s] patch 21 add_model 1 copies of prop crates_sacks, 1.70 x 1.42 x 1.22 m: RF_Fix_StoreSacks_1
+15:58:00 | INFO: Data are loaded, start creating Blender stuff
+15:58:00 | INFO: Blender create Mesh node DiameterSmall.012
+15:58:00 | INFO: Blender create Mesh node Cylinder.014
+15:58:00 | INFO: Blender create Mesh node Plane.006
+15:58:00 | INFO: Blender create Mesh node DiameterSmall.004
+15:58:00 | INFO: glTF import finished in 0.20s
+[rf  100s] prop RF_Fix_StoreBarrel_1: 4 objects from wine_barrel_01_1k.gltf
+[rf  100s] patch 22 add_model 2 copies of prop wine_barrel_01, 1.04 x 1.04 x 0.95 m: RF_Fix_StoreBarrel_1, RF_Fix_StoreBarrel_2
+[rf  100s] patch 23 add_model 2 copies of prop wooden_crate_02, 1.24 x 0.73 x 0.47 m: RF_Fix_StoreCrate_1, RF_Fix_StoreCrate_2
+15:58:00 | INFO: Data are loaded, start creating Blender stuff
+15:58:00 | INFO: Blender create Mesh node rope-coil
+15:58:02 | INFO: glTF import finished in 1.35s
+[rf  102s] prop RF_Fix_StoreRope_1: 1 objects from rope-coil.glb
+[rf  102s] patch 24 add_model 1 copies of prop lord-of-the-sea/rope-coil, 0.65 x 0.62 x 0.07 m: RF_Fix_StoreRope_1
+15:58:02 | INFO: Data are loaded, start creating Blender stuff
+15:58:02 | INFO: Blender create Mesh node Slice.003
+15:58:02 | INFO: glTF import finished in 0.17s
+[rf  102s] prop RF_Fix_Stool_1: 1 objects from wooden_stool_01_1k.gltf
+[rf  102s] patch 25 add_model 2 copies of prop wooden_stool_01, 0.57 x 0.58 x 0.45 m: RF_Fix_Stool_1, RF_Fix_Stool_2
+[rf  102s] patch 26 hide 2 objects with what hangs on them (5): RF_Underswallow_Left_crates_barrels, RF_Underswallow_Left_wooden_crate_02
+[rf  102s] patch 27 add_model 1 copies of prop powder_kegs, 0.75 x 1.50 x 0.96 m: RF_Fix_ArchKegs_1
+[rf  102s] patch 28 add_model 1 copies of prop wooden_crate_02, 0.59 x 1.05 x 0.40 m: RF_Fix_ArchCrate_1
+[rf  102s] patch 29 rotate RF_Fix_ArchCrate_1 euler [10, 20, 8]
+[rf  102s] patch 30 light_add RF_Fix_Light_ArchFill POINT 90
+[rf  102s] patch 31 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf  102s] patch 32 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf  103s] patch 33 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf  103s] patch 34 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted
+[rf  103s] patch 35 camera_pose RF_Cam_Detail: position 1 of 3 accepted
+[rf  103s] patch 36 camera_pose RF_Cam_Story_02_high: position 1 of 3 accepted
+[rf  103s] patch 37 camera_add RF_Cam_Fix_Stores: position 1 of 3 accepted
+[rf  103s] patch under_swallow.json: 38 of 38 ops done, 0 failed
+Info: Packed 15 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  104s] saved refined.blend: 459961 -> 827615 triangles, 66 objects added
+[rf  104s] REFINE OK under_swallow in 104s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
