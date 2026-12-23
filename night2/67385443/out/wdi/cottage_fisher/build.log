@@ -1,0 +1,132 @@
+wdi.sh: cottage_fisher (rooms) from /workspace/job/src/wdi/Who-Did-It-reland rev 0dd8afb6e7c6d5d26147f6f7e9888abdce22efc0, 16 threads, CUDA
++ /opt/blender/blender -b --factory-startup -t 16 --python-exit-code 1 -P tools/blender/meshy_room_build.py -- --scene cottage_fisher --out /workspace/job/out/wdi/cottage_fisher/build --no-bake
+ROOM source {"script": "tools/blender/meshy_room_build.py", "scriptMd5": "2bc27b19a54bc31f922f3251f041ccb7", "room": "tools/blender/meshy_rooms/cottage_fisher.json", "roomMd5": "e3ca513f96091c04c7262ac2ec982d8d", "roomBakeMd5": "ac7c67b1fc893e61a14acda286f988a9", "look": "tools/blender/meshy_looks/interior_fp.json", "lookMd5": "a7cf9838667302c7edcf6986b2528cf1", "lookBakeMd5": "8c5dccc93bd5499d0245e4917981e800", "lookRoomMd5": "011e245c87b18741c167db570a494d20", "kit": "tools/blender/meshy_interior_build.py", "kitMd5": "8a7a0c0668084b48e9e4ec3a0c79126b", "loader": "tools/blender/meshy_room_file.py", "loaderMd5": "011a4a874ae7a3c174a0b55a00939dfc", "roomSchema": "v2", "layout": "default", "argv": ["--scene", "cottage_fisher", "--out", "build", "--no-bake"], "blender": "5.2.1 LTS"}
+ROOM cottage_fisher: room 10 x 7 x 2.7 m, openings door fc.door S -0.95..-0.05
+/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_room_build.py:563: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+06:18:07 | INFO: Data are loaded, start creating Blender stuff
+06:18:07 | INFO: Blender create Mesh node Plane.004
+06:18:07 | INFO: Blender create Mesh node Plane.008
+06:18:07 | INFO: Blender create Mesh node Plane.007
+06:18:07 | INFO: Blender create Mesh node Plane.001
+06:18:07 | INFO: Blender create Mesh node Plane.000
+06:18:07 | INFO: glTF import finished in 0.40s
+PH GothicCabinet_01 doors {'GothicCabinet_01_door1': 0.0, 'GothicCabinet_01_door2': 0.0, 'GothicCabinet_01_door3': 0.0, 'GothicCabinet_01_door4': 0.0}: 12170 faces, 1.719, 1.016, 2.361 m
+06:18:07 | INFO: Data are loaded, start creating Blender stuff
+06:18:07 | INFO: Blender create Mesh node Plane.004
+06:18:08 | INFO: Blender create Mesh node Plane.008
+06:18:08 | INFO: Blender create Mesh node Plane.007
+06:18:08 | INFO: Blender create Mesh node Plane.001
+06:18:08 | INFO: Blender create Mesh node Plane.000
+06:18:08 | INFO: glTF import finished in 0.35s
+PH GothicCabinet_01 doors {'GothicCabinet_01_door1': 0.0, 'GothicCabinet_01_door2': 0.0, 'GothicCabinet_01_door3': 0.0, 'GothicCabinet_01_door4': 0.0}: 7302 faces, 1.722, 1.016, 2.361 m
+ROOM scan T_GothicCabinet_01: contrast gamma 0.52
+ROOM piece fc.wardrobe: GothicCabinet_01 box [-4.27, 2.58, 0.00, -2.73, 3.48, 2.10] size 1.53 x 0.90 x 2.10
+PLASTER: role plaster (worn_mossy_plasterwall) is locked but not cached; a warm flat plaster stands in (python tools/blender/materials/fetch.py --roles plaster --res 1k)
+06:18:19 | INFO: Data are loaded, start creating Blender stuff
+06:18:19 | INFO: Blender create Mesh node Cylinder.001
+06:18:20 | INFO: glTF import finished in 0.55s
+PH rusted_spade_01: 1 pieces, longest 1.10
+ROOM piece fc.spade: rusted_spade_01 box [-2.50, 3.43, 0.00, -2.34, 3.48, 1.10] size 0.17 x 0.05 x 1.10
+ROOM piece fc.tool_rack: box box [-2.10, 3.26, 0.00, -0.90, 3.48, 1.90] size 1.20 x 0.22 x 1.90
+ROOM piece fc.nets: box box [0.80, 3.36, 0.30, 2.20, 3.48, 1.90] size 1.40 x 0.12 x 1.60
+06:18:24 | INFO: Data are loaded, start creating Blender stuff
+06:18:24 | INFO: Blender create Mesh node mesh
+06:18:24 | INFO: Blender create Mesh node mesh.001
+06:18:24 | INFO: glTF import finished in 0.41s
+PH wicker_basket_02: 4462 faces, 0.346, 0.255, 0.200 m
+ROOM piece fc.basket: wicker_basket_02 box [2.52, 3.15, 0.00, 2.98, 3.48, 0.26] size 0.45 x 0.33 x 0.26
+06:18:31 | INFO: Data are loaded, start creating Blender stuff
+06:18:31 | INFO: Blender create Mesh node Cylinder.001
+06:18:31 | INFO: glTF import finished in 0.31s
+PH metal_jug: 1 pieces, longest 0.29
+06:18:36 | INFO: Data are loaded, start creating Blender stuff
+06:18:36 | INFO: Blender create Mesh node Cylinder
+06:18:36 | INFO: glTF import finished in 0.16s
+PH jug_01: 1 pieces, longest 0.28
+ROOM hearth fc.fireplace_e: stone in stone, opening 0.85 x 0.85 m, mantel 1.20..1.30 m, breast to 2.7, fire at [-4.68, 1.0, 0.32], dress ['metal_jug', 'jug_01']
+ROOM piece fc.fireplace_e: hearth box [-4.98, 0.25, 0.00, -4.38, 1.75, 2.70] size 0.60 x 1.50 x 2.70
+06:18:40 | INFO: Data are loaded, start creating Blender stuff
+06:18:40 | INFO: Blender create Mesh node bed.001
+06:18:40 | INFO: glTF import finished in 0.08s
+PH vintage_day_bed: 1 pieces, longest 1.97
+ROOM day bed fc.cot: mattress probed: top 0.526 m, x -0.29..0.34, y -0.95..0.95 in the bed's frame (its head +y)
+ROOM pillow 1: {"grid_top": [35, 23], "grid_under": [69, 44], "lattice": [135, 90], "steep_thresholds": [0.042, 0.011], "verts": 3841, "faces": 7678, "passes": 4, "bedding_edge_samples": 55682, "air_over_1cm_share": 0.0607, "air_max": 0.1904, "air_median": 0.0035, "least_clearance": 0.00248, "thick_min": 0.0204, "thick_max": 0.2405, "top_max": 0.8143, "bedding": [0.374, 0.751]}
+ROOM piece fc.cot stands 0.50 m from its reference point (-4.5, -1): moved, 0.5 m south along the west wall (D4): at its tile (y -1.0) the bed's head left 0.26 m to the hearth, and the floor tile between them, (1,4), could not be stood on (the first no-bake build's walk)
+ROOM piece fc.cot: vintage_day_bed box [-4.98, -2.49, 0.00, -4.13, -0.51, 1.13] size 0.85 x 1.97 x 1.13
+06:18:55 | INFO: Data are loaded, start creating Blender stuff
+06:18:55 | INFO: Blender create Mesh node Cube.003
+06:18:55 | INFO: glTF import finished in 0.16s
+PH wooden_table_02: 1 pieces, longest 1.13
+06:18:55 | INFO: Data are loaded, start creating Blender stuff
+06:18:55 | INFO: Blender create Mesh node Mesh
+06:18:58 | INFO: glTF import finished in 3.33s
+PH wooden_candlestick: 1 pieces, longest 0.22
+06:19:13 | INFO: Data are loaded, start creating Blender stuff
+06:19:13 | INFO: Blender create Mesh node Cube.002
+06:19:13 | INFO: glTF import finished in 0.23s
+PH wooden_cutting_board: 1 pieces, longest 0.45
+ROOM scan T_wooden_table_02: contrast gamma 0.76
+ROOM piece fc.dining_table: wooden_table_02 box [-1.03, 0.67, 0.00, 0.03, 1.33, 1.00] size 1.07 x 0.66 x 1.00
+06:19:20 | INFO: Data are loaded, start creating Blender stuff
+06:19:20 | INFO: Blender create Mesh node Slice.003
+06:19:20 | INFO: glTF import finished in 0.08s
+PH wooden_stool_01: 1 pieces, longest 0.44
+ROOM piece fc.stool_n: wooden_stool_01 box [-0.71, 1.56, 0.00, -0.29, 2.00, 0.44] size 0.43 x 0.44 x 0.44
+ROOM piece fc.stool_s: wooden_stool_01 box [-0.96, -0.00, 0.00, -0.54, 0.44, 0.44] size 0.43 x 0.44 x 0.44
+06:19:21 | INFO: Data are loaded, start creating Blender stuff
+06:19:21 | INFO: Blender create Mesh node Cube.006
+06:19:21 | INFO: Blender create Mesh node Cube.008
+06:19:21 | INFO: glTF import finished in 0.05s
+PH wooden_crate_02: 2588 faces, 0.529, 1.166, 0.464 m
+06:19:21 | INFO: Data are loaded, start creating Blender stuff
+06:19:21 | INFO: Blender create Mesh node Cube.005
+06:19:21 | INFO: Blender create Mesh node Cube.020
+06:19:21 | INFO: Blender create Mesh node Cube.001
+06:19:21 | INFO: glTF import finished in 0.07s
+PH wooden_crate_01: 3288 faces, 0.825, 0.409, 0.350 m
+ROOM scan T_wooden_crate_02: contrast gamma 0.61
+ROOM scan T_wooden_crate_01: contrast gamma 0.71
+ROOM piece fc.crate_pile: wooden_crate_02 box [1.92, -0.42, 0.00, 3.08, 0.42, 0.81] size 1.17 x 0.84 x 0.81
+06:19:24 | INFO: Data are loaded, start creating Blender stuff
+06:19:24 | INFO: Blender create Mesh node Cylinder
+06:19:24 | INFO: Blender create Mesh node Plane
+06:19:24 | INFO: glTF import finished in 0.20s
+PH wooden_bucket_01: 2046 faces, 0.367, 0.341, 0.551 m
+ROOM scan T_wooden_bucket_01: contrast gamma 0.64
+ROOM piece fc.bucket: wooden_bucket_01 box [-4.05, -2.54, 0.00, -3.71, -2.18, 0.55] size 0.34 x 0.37 x 0.55
+ROOM lights [('fc.lt_lamp', 'candle', (-0.699999988079071, 1.0, 1.0169999599456787)), ('fc.lt_hearth', 'fire', (-4.679999828338623, 1.0, 0.3199999928474426))], pools at [(-0.699999988079071, 1.0, 1.0169999599456787), (-4.679999828338623, 1.0, 0.3199999928474426)], groups ['candle', 'fire', 'fill'], moon toward (0.0, 0.0, 1.0)
+PH masters removed: 21
+ROOM material seams split: +8 vertices
+ROOM split cottage_fisher_fc_wardrobe: +10172 vertices (now 18752)
+ROOM bake targets 23, edges split adding 21783 vertices
+/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_room_build.py:5304: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w.use_nodes = True
+ROOM exposure {"E": 0.39752, "E_pool": 0.39752, "E_cap": 12.43868, "pool_p90": 0.19695, "hot_p99": 0.61664, "hot_p99_display": 0.55734, "far_p2": 0.00048, "far_p10": 0.0006, "ink_D": 0.01102, "far_p2_over_ink": 0.01726, "far_p10_over_ink": 0.02167, "far_p10_display": 0.0, "ink_display": 0.07903, "pool_p90_each": [0.032862, 0.196945], "k": 0.0631, "wdi_exposure": 6.3, "ink_target_luma": 22.65, "below_ink_vertices": 114464, "total_vertices": 123773, "below_ink_share": 0.9248, "lilac_fixed_vertices": 0, "purple_guard_vertices": 15, "step_ratio": 2.5, "step_raised_vertices": 576, "hot_eased_vertices": 1292, "share_at_floor": {"cottage_fisher_Wall_E": 1.0, "cottage_fisher_Door_fc_door": 1.0, "cottage_fisher_fc_wardrobe": 1.0, "cottage_fisher_fc_spade": 1.0, "cottage_fisher_fc_tool_rack": 1.0, "cottage_fisher_fc_basket": 1.0, "cottage_fisher_fc_bucket": 1.0, "cottage_fisher_Skirting": 0.959, "cottage_fisher_Floor": 0.907, "cottage_fisher_DoorKnob_fc_door": 0.904, "cottage_fisher_fc_cot": 0.891, "cottage_fisher_fc_nets": 0.855}, "corners": {"SW": {"vertices": 1080, "raw_median_ink": 0.16, "raw_p5_ink": 0.02, "lifted_median_ink": 1.24, "lifted_p5_ink": 1.15, "display_median": 0.101}, "SE": {"vertices": 1080, "raw_median_ink": 0.12, "raw_p5_ink": 0.01, "lifted_median_ink": 1.16, "lifted_p5_ink": 1.15, "display_median": 0.093}, "NW": {"vertices": 924, "raw_median_ink": 0.42, "raw_p5_ink": 0.07, "lifted_median_ink": 1.56, "lifted_p5_ink": 1.19, "display_median": 0.125}, "NE": {"vertices": 1080, "raw_median_ink": 0.11, "raw_p5_ink": 0.02, "lifted_median_ink": 1.17, "lifted_p5_ink": 1.15, "display_median": 0.094}}, "bakeSeconds": 0.0, "samples": 0, "light": "cottage", "weights": {"candle": 1.2, "fire": 2.5, "fill": 0.06}, "lightNumbers": {"candle_wall": 27.3, "far_wall": 23.3, "far_wall_is": "Wall_E", "far_over_candle": 0.853, "dim_floor": 36.2}}
+ROOM collision fc.wardrobe: 3 boxes
+ROOM collision fc.spade: 2 boxes
+ROOM collision fc.tool_rack: 4 boxes
+ROOM collision fc.nets: 4 boxes
+ROOM collision fc.basket: 0 boxes
+ROOM collision fc.fireplace_e: 2 boxes
+ROOM collision fc.cot: 48 boxes
+ROOM collision fc.dining_table: 1 boxes
+ROOM collision fc.stool_n: 12 boxes
+ROOM collision fc.stool_s: 12 boxes
+ROOM collision fc.crate_pile: 28 boxes
+ROOM collision fc.bucket: 3 boxes
+ROOM spawn door: moved 0.350 m out of a slot (shortest eye-height run 0.50 -> 0.85 m)
+ROOM walk {"r0.30": {"spawnFree": true, "reachableShare": 0.706, "tilesReached": 64, "tilesNotReached": [[1, 3], [1, 5], [1, 6]], "portalNearestReachM": 0.31, "portalFires": true, "pieceNearestM": {"fc.wardrobe": 0.267, "fc.spade": 0.304, "fc.tool_rack": 0.309, "fc.nets": 0.309, "fc.basket": 0.0, "fc.fireplace_e": 0.3, "fc.cot": 0.234, "fc.dining_table": 0.304, "fc.stool_n": 0.118, "fc.stool_s": 0.101, "fc.crate_pile": 0.0, "fc.bucket": 0.11}}, "r0.35": {"spawnFree": true, "reachableShare": 0.675, "tilesReached": 64, "tilesNotReached": [[1, 3], [1, 5], [1, 6]], "portalNearestReachM": 0.35, "portalFires": true, "pieceNearestM": {"fc.wardrobe": 0.327, "fc.spade": 0.444, "fc.tool_rack": 0.357, "fc.nets": 0.357, "fc.basket": 0.019, "fc.fireplace_e": 0.36, "fc.cot": 0.28, "fc.dining_table": 0.355, "fc.stool_n": 0.132, "fc.stool_s": 0.125, "fc.crate_pile": 0.012, "fc.bucket": 0.146}}, "r0.40": {"spawnFree": true, "reachableShare": 0.644, "tilesReached": 63, "tilesNotReached": [[1, 1], [1, 3], [1, 5], [1, 6]], "portalNearestReachM": 0.41, "portalFires": true, "pieceNearestM": {"fc.wardrobe": 0.367, "fc.spade": 0.525, "fc.tool_rack": 0.407, "fc.nets": 0.407, "fc.basket": 0.059, "fc.fireplace_e": 0.41, "fc.cot": 0.324, "fc.dining_table": 0.402, "fc.stool_n": 0.159, "fc.stool_s": 0.139, "fc.crate_pile": 0.032, "fc.bucket": 0.175}}}
+ROOM spots [{"id": "fc.wardrobe", "kind": "hide", "variant": "wardrobe", "tile": [2, 1], "tileCentre": [-3.5, 3.0], "piece": "fc.wardrobe", "centre": [-3.5, 3.028], "box": [-4.266, 2.577, 0.0, -2.734, 3.48, 2.1], "fromTileM": 0.028, "face": "S", "bodyNearestM": {"r0.30": 0.267, "r0.35": 0.327, "r0.40": 0.367}}, {"id": "fc.crate_pile", "kind": "body", "variant": "cratePile", "tile": [8, 4], "tileCentre": [2.5, 0.0], "piece": "fc.crate_pile", "centre": [2.5, 0.0], "box": [1.917, -0.418, 0.0, 3.083, 0.418, 0.814], "fromTileM": 0.0, "face": "W", "bodyNearestM": {"r0.30": 0.0, "r0.35": 0.012, "r0.40": 0.032}}]
+Info: Saved as "cottage_fisher.blend"
+ROOM saved /workspace/job/out/wdi/cottage_fisher/build/cottage_fisher.blend 24771538
+ROOM manifest /workspace/job/out/wdi/cottage_fisher/build/cottage_fisher.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
++ /opt/blender/blender -b /workspace/job/out/wdi/cottage_fisher/built.blend --python-exit-code 1 --python /workspace/job/refine/wdi/contract.py -- dump /workspace/job/out/wdi/cottage_fisher/contract_built.json
+00:05.571  blend            | Read blend: "/workspace/job/out/wdi/cottage_fisher/built.blend"
+CONTRACT /workspace/job/out/wdi/cottage_fisher/contract_built.json {'nodes': 4, 'openings': 2, 'models': 0, 'meshy_tris': 0}
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
