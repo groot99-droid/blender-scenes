@@ -1,0 +1,124 @@
+{
+ "scene": "dr-tox-fall/salvage-settlement",
+ "props": [
+  {
+   "id": "cup_drum",
+   "type": "mug",
+   "what": "A tin cup on the drum.",
+   "root": "RF_salvage_settlement_Lore_cup_drum",
+   "at": [
+    -7.973,
+    -1.883,
+    0.614
+   ],
+   "scenes": null,
+   "tries": 15,
+   "support": "RF_salvage_settlement_Prop_drum-1_water-drum",
+   "gap_mm": 0.4,
+   "spread_mm": 19.06,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 3
+  },
+  {
+   "id": "rust",
+   "type": "stain",
+   "what": "Spore rust across the ground.",
+   "root": "RF_salvage_settlement_Lore_rust",
+   "at": [
+    -10.0,
+    1.0,
+    1.2
+   ],
+   "scenes": [
+    "s3_settlement_lost"
+   ],
+   "tries": 1,
+   "support": "RF_salvage_settlement_Ground",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 103.8,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 2
+  }
+ ],
+ "screens": [
+  {
+   "id": "broadcast",
+   "on": "prop:monitors",
+   "made": [
+    "RF_salvage_settlement_UI_Screen_01"
+   ],
+   "centre": [
+    -47.01,
+    -25.152,
+    1.08
+   ],
+   "png": "salvage-settlement__broadcast.png",
+   "layout": null,
+   "what": "The broadcast on the CRT stack."
+  }
+ ],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "drums",
+   "kind": [
+    "insert",
+    "low"
+   ],
+   "esc_scene": "s3_settlement_day",
+   "focus": "['prop:drum-1', 'lore:drum_tally']"
+  },
+  {
+   "id": "crt",
+   "kind": "insert",
+   "esc_scene": "s3_settlement_day",
+   "focus": "screen:broadcast"
+  },
+  {
+   "id": "span",
+   "kind": [
+    "low",
+    "establishing"
+   ],
+   "esc_scene": null,
+   "focus": "['prop:span']"
+  },
+  {
+   "id": "clinic",
+   "kind": "reveal",
+   "esc_scene": "s3_settlement_day",
+   "focus": "['prop:shelter-1', 'lore:clinic_sign']"
+  },
+  {
+   "id": "raid",
+   "kind": "silhouette",
+   "esc_scene": "s3_settlement_raid",
+   "focus": "['prop:truck']"
+  },
+  {
+   "id": "lost",
+   "kind": "high",
+   "esc_scene": "s3_settlement_lost",
+   "focus": "['lore:rust', 'prop:drum-3']"
+  }
+ ],
+ "problems": [
+  "lore prop drum_tally left out: no wall in that direction; wall not flat under a corner",
+  "lore prop clinic_sign left out: not a wall (normal z 0.62); wall not flat under a corner"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_entrance",
+  "RF_Cam_Story_02_insert",
+  "RF_Cam_Story_03_low",
+  "RF_Cam_Story_04_low",
+  "RF_Cam_Story_05_establishing",
+  "RF_Cam_Story_06_reveal",
+  "RF_Cam_Story_07_high",
+  "RF_Cam_Story_08_high"
+ ]
+}
