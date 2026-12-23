@@ -1,0 +1,16 @@
+wdi.sh: outskirts_trestle (outskirts) from /workspace/job/src/wdi/Who-Did-It-reland rev 0dd8afb6e7c6d5d26147f6f7e9888abdce22efc0, 16 threads, CUDA
++ /opt/blender/blender -b /workspace/job/out/wdi/_cache/hollowmere_base.blend -t 16 --python-exit-code 1 --python /workspace/job/refine/wdi/apply_look.py -- --tools /workspace/job/src/wdi/Who-Did-It-reland/tools/blender --look /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_looks/final.json --views-file /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_views/outskirts.json --save /workspace/job/out/wdi/outskirts_trestle/built.blend
+00:03.071  blend            | Read blend: "/workspace/job/out/wdi/_cache/hollowmere_base.blend"
+LOOK final applied; keys ['color', 'emissive', 'fog', 'lights', 'moon', 'name', 'post', 'render', 'sky', 'snow', 'snowfall', 'water']
+CAMERAS ['WDI_Cam_mill_front', 'WDI_Cam_mill_wide', 'WDI_Cam_hideout_close', 'WDI_Cam_hideout_far', 'WDI_Cam_station_street', 'WDI_Cam_railyard', 'WDI_Cam_union_hall', 'WDI_Cam_waystation', 'WDI_Cam_trestle', 'WDI_Cam_crypt', 'WDI_Cam_trapper', 'WDI_Cam_hermit', 'WDI_Cam_dark_mass_chapel', 'WDI_Cam_aerial_east', 'WDI_Cam_aerial_west']
+Info: Saved as "built.blend"
+SAVED /workspace/job/out/wdi/outskirts_trestle/built.blend missing images: 0 []
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
++ /opt/blender/blender -b /workspace/job/out/wdi/outskirts_trestle/built.blend --python-exit-code 1 --python /workspace/job/refine/wdi/contract.py -- dump /workspace/job/out/wdi/outskirts_trestle/contract_built.json
+00:03.200  blend            | Read blend: "/workspace/job/out/wdi/outskirts_trestle/built.blend"
+CONTRACT /workspace/job/out/wdi/outskirts_trestle/contract_built.json {'nodes': 0, 'openings': 0, 'models': 867, 'meshy_tris': 92}
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
