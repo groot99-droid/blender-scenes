@@ -1,0 +1,70 @@
+00:02.467  blend            | Read blend: "/workspace/job/out/esc/dr-tox-fall/relief-hall/refined.blend"
+[sc 1s] instancers: 4 instances: 37240
+[sc 59s] gathered 270 objects, 198828 islands, 13753860 tris; skipped hang/scatter/hidden: 8 28 23
+[sc 96s] BVH built over 13753860 tris
+[sc 150s] contacts 2000 / 29099
+[sc 207s] contacts 4000 / 29099
+[sc 238s] contacts 6000 / 29099
+[sc 255s] contacts 8000 / 29099
+[sc 263s] contacts 10000 / 29099
+[sc 325s] contacts 12000 / 29099
+[sc 358s] contacts 14000 / 29099
+[sc 402s] contacts 16000 / 29099
+[sc 438s] contacts 18000 / 29099
+[sc 465s] contacts 20000 / 29099
+[sc 522s] contacts 22000 / 29099
+[sc 538s] contacts 24000 / 29099
+[sc 565s] contacts 26000 / 29099
+[sc 595s] contacts 28000 / 29099
+[sc 611s] contacts done in 515s
+[sc 750s] rigid bodies: 479 from 29099 islands
+[sc 751s] support resolved in 4 rounds; 35 unsupported bodies of 479
+[sc 803s] supported-only BVH built
+[sc 804s] findings: 620 {'floating': 9, 'leaning on air': 21, 'overlapping': 590}
+[sc 805s] wrote /workspace/job/out/esc/dr-tox-fall/relief-hall/support.json
+13:32.230  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+/workspace/job/sets/box/support_check.py:676: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w.use_nodes = True
+/workspace/job/sets/box/support_check.py:681: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+13:33.108  cycles           | ERROR Failed to retain CUDA context (Out of memory)
+13:33.108  cycles           | ERROR Refer to the Cycles GPU rendering documentation for possible solutions:
+                            | https://docs.blender.org/manual/en/latest/render/cycles/gpu_rendering.html
+                            | 
+13:33.110  cycles           | ERROR Invalid value in cuCtxPushCurrent(device->cuContext) (intern/cycles/device/cuda/util.cpp:14)
+13:33.110  cycles           | ERROR Invalid context in cuStreamCreate(&cuda_stream_, CU_STREAM_NON_BLOCKING) (intern/cycles/device/cuda/queue.cpp:21)
+13:33.110  cycles           | ERROR Invalid context in cuCtxPopCurrent(nullptr) (intern/cycles/device/cuda/util.cpp:19)
+13:33.121  cycles           | ERROR Invalid value in cuCtxPushCurrent(device->cuContext) (intern/cycles/device/cuda/util.cpp:14)
+13:33.121  cycles           | ERROR Invalid context in cuCtxPopCurrent(nullptr) (intern/cycles/device/cuda/util.cpp:19)
+Error: Failed to retain CUDA context (Out of memory)
+Error: Failed to retain CUDA context (Out of memory)
+[sc 806s] render failed (Error: Failed to retain CUDA context (Out of memory)
+Error: ); switching to CPU
+13:34.452  cycles           | ERROR Failed to retain CUDA context (Out of memory)
+13:34.452  cycles           | ERROR Refer to the Cycles GPU rendering documentation for possible solutions:
+                            | https://docs.blender.org/manual/en/latest/render/cycles/gpu_rendering.html
+                            | 
+Traceback (most recent call last):
+  File "/workspace/job/sets/box/support_check.py", line 817, in <module>
+    bpy.ops.render.render(write_still=True)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+RuntimeError: Error: Failed to retain CUDA context (Out of memory)
+Error: Failed to retain CUDA context (Out of memory)
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/job/sets/box/support_check.py", line 823, in <module>
+    bpy.ops.render.render(write_still=True)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+RuntimeError: Error: Failed to retain CUDA context (Out of memory)
+Error: Failed to retain CUDA context (Out of memory)
+
+Error: Failed to retain CUDA context (Out of memory)
+Error: Failed to retain CUDA context (Out of memory)
+
+Error: script failed, file: '/workspace/job/sets/box/support_check.py', exiting.
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
