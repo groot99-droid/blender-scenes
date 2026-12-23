@@ -1,0 +1,502 @@
+{
+  "game": "man-eater",
+  "location": "perimeter",
+  "scene": "n7_set_down",
+  "materials": {
+    "bark": {
+      "color": [
+        0.15,
+        0.12,
+        0.1
+      ],
+      "roughness": 0.95
+    },
+    "concrete": {
+      "color": [
+        0.45,
+        0.45,
+        0.44
+      ],
+      "roughness": 0.95
+    },
+    "frost": {
+      "color": [
+        0.486,
+        0.549,
+        0.6
+      ],
+      "roughness": 0.7
+    },
+    "ink": {
+      "color": [
+        0.106,
+        0.114,
+        0.122
+      ],
+      "roughness": 0.9
+    },
+    "snow": {
+      "color": [
+        0.933,
+        0.945,
+        0.949
+      ],
+      "roughness": 0.95
+    },
+    "spruce": {
+      "color": [
+        0.08,
+        0.11,
+        0.1
+      ],
+      "roughness": 0.95
+    },
+    "steel": {
+      "color": [
+        0.541,
+        0.561,
+        0.576
+      ],
+      "roughness": 0.55,
+      "metallic": 0.8
+    },
+    "timber": {
+      "color": [
+        0.33,
+        0.29,
+        0.24
+      ],
+      "roughness": 0.95
+    }
+  },
+  "pieces": [
+    {
+      "id": "snowfield",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        30,
+        460,
+        0.3
+      ],
+      "location": [
+        0,
+        0,
+        -0.15
+      ],
+      "material": "snow"
+    },
+    {
+      "id": "drift-1",
+      "shape": "sphere",
+      "role": "terrain",
+      "size_m": [
+        12,
+        30,
+        0.8
+      ],
+      "location": [
+        -6,
+        -120,
+        0.0
+      ],
+      "material": "snow"
+    },
+    {
+      "id": "drift-2",
+      "shape": "sphere",
+      "role": "terrain",
+      "size_m": [
+        14,
+        40,
+        0.9
+      ],
+      "location": [
+        7,
+        40,
+        0.0
+      ],
+      "material": "snow"
+    },
+    {
+      "id": "wire",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        30,
+        0.02,
+        1.4
+      ],
+      "location": [
+        0,
+        -200,
+        1.6
+      ],
+      "material": "ink",
+      "collide": false
+    },
+    {
+      "id": "split-rail",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        24,
+        0.12,
+        0.9
+      ],
+      "location": [
+        0,
+        150,
+        0.6
+      ],
+      "material": "timber"
+    },
+    {
+      "id": "wood-floor",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        30,
+        30,
+        0.1
+      ],
+      "location": [
+        0,
+        215,
+        0.02
+      ],
+      "material": "frost"
+    },
+    {
+      "id": "forest-band",
+      "shape": "box",
+      "role": "sky",
+      "size_m": [
+        400,
+        60,
+        30
+      ],
+      "location": [
+        0,
+        270,
+        15
+      ],
+      "material": "spruce"
+    },
+    {
+      "id": "base-behind",
+      "shape": "box",
+      "role": "sky",
+      "size_m": [
+        80,
+        20,
+        6
+      ],
+      "location": [
+        0,
+        -250,
+        3
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "searchlight-tower",
+      "shape": "cylinder",
+      "role": "sky",
+      "size_m": [
+        1,
+        1,
+        12
+      ],
+      "location": [
+        -12,
+        -235,
+        6
+      ],
+      "material": "steel"
+    },
+    {
+      "id": "trunk-1",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        0.45,
+        0.45,
+        7.2
+      ],
+      "location": [
+        -12,
+        204,
+        3.6
+      ],
+      "material": "bark"
+    },
+    {
+      "id": "crown-1",
+      "shape": "cone",
+      "role": "structure",
+      "size_m": [
+        4,
+        4,
+        14.4
+      ],
+      "location": [
+        -12,
+        204,
+        10.8
+      ],
+      "material": "spruce"
+    },
+    {
+      "id": "trunk-2",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        0.45,
+        0.45,
+        8.0
+      ],
+      "location": [
+        -6,
+        210,
+        4.0
+      ],
+      "material": "bark"
+    },
+    {
+      "id": "crown-2",
+      "shape": "cone",
+      "role": "structure",
+      "size_m": [
+        4,
+        4,
+        16.0
+      ],
+      "location": [
+        -6,
+        210,
+        12.0
+      ],
+      "material": "spruce"
+    },
+    {
+      "id": "trunk-3",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        0.45,
+        0.45,
+        6.4
+      ],
+      "location": [
+        0,
+        203,
+        3.2
+      ],
+      "material": "bark"
+    },
+    {
+      "id": "crown-3",
+      "shape": "cone",
+      "role": "structure",
+      "size_m": [
+        4,
+        4,
+        12.8
+      ],
+      "location": [
+        0,
+        203,
+        9.6
+      ],
+      "material": "spruce"
+    },
+    {
+      "id": "trunk-4",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        0.45,
+        0.45,
+        7.6
+      ],
+      "location": [
+        5,
+        214,
+        3.8
+      ],
+      "material": "bark"
+    },
+    {
+      "id": "crown-4",
+      "shape": "cone",
+      "role": "structure",
+      "size_m": [
+        4,
+        4,
+        15.2
+      ],
+      "location": [
+        5,
+        214,
+        11.4
+      ],
+      "material": "spruce"
+    },
+    {
+      "id": "trunk-5",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        0.45,
+        0.45,
+        6.8
+      ],
+      "location": [
+        11,
+        206,
+        3.4
+      ],
+      "material": "bark"
+    },
+    {
+      "id": "crown-5",
+      "shape": "cone",
+      "role": "structure",
+      "size_m": [
+        4,
+        4,
+        13.6
+      ],
+      "location": [
+        11,
+        206,
+        10.2
+      ],
+      "material": "spruce"
+    },
+    {
+      "id": "trunk-6",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        0.45,
+        0.45,
+        8.0
+      ],
+      "location": [
+        -9,
+        222,
+        4.0
+      ],
+      "material": "bark"
+    },
+    {
+      "id": "crown-6",
+      "shape": "cone",
+      "role": "structure",
+      "size_m": [
+        4,
+        4,
+        16.0
+      ],
+      "location": [
+        -9,
+        222,
+        12.0
+      ],
+      "material": "spruce"
+    },
+    {
+      "id": "trunk-7",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        0.45,
+        0.45,
+        7.2
+      ],
+      "location": [
+        3,
+        226,
+        3.6
+      ],
+      "material": "bark"
+    },
+    {
+      "id": "crown-7",
+      "shape": "cone",
+      "role": "structure",
+      "size_m": [
+        4,
+        4,
+        14.4
+      ],
+      "location": [
+        3,
+        226,
+        10.8
+      ],
+      "material": "spruce"
+    },
+    {
+      "id": "trunk-8",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        0.45,
+        0.45,
+        7.6
+      ],
+      "location": [
+        9,
+        224,
+        3.8
+      ],
+      "material": "bark"
+    },
+    {
+      "id": "crown-8",
+      "shape": "cone",
+      "role": "structure",
+      "size_m": [
+        4,
+        4,
+        15.2
+      ],
+      "location": [
+        9,
+        224,
+        11.4
+      ],
+      "material": "spruce"
+    }
+  ],
+  "light_colors": {
+    "moon": [
+      0.62,
+      0.7,
+      0.9
+    ],
+    "searchlight": [
+      1.0,
+      0.97,
+      0.9
+    ]
+  },
+  "player_start": {
+    "location": [
+      2,
+      206,
+      0.0
+    ],
+    "facing_deg": 180
+  },
+  "interactions": [
+    {
+      "prop": "post-3",
+      "verb": "Turn back toward the wire",
+      "leads_to": "n7_snow_back"
+    }
+  ]
+}
