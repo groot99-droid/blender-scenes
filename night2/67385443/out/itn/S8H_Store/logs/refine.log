@@ -1,0 +1,88 @@
+00:01.466  blend            | Read blend: "/workspace/job/out/itn/S8H_Store/built.blend"
+[rf    0s] built scene: 18 objects, 1236 triangles, 1 cameras
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf    0s] ph_texture painted_plaster_wall: ao, arm, diff, disp, nor_gl, rough
+[rf    0s] ph_texture dark_brick_wall: ao, arm, diff, disp, nor_gl, rough
+[rf   14s] ph_texture asphalt_02: ao, arm, diff, disp, nor_gl, rough
+12:13:26 | INFO: Data are loaded, start creating Blender stuff
+12:13:26 | INFO: Blender create Mesh node 0
+12:13:28 | INFO: glTF import finished in 1.76s
+[rf   30s] storycam: plan: 13 shots (0 cameras kept: none)
+[rf   30s] storycam: set 12.0 x 12.1 x 4.7 m, interior, floor 0.00; 0 doors, 0 entries, 5 lights, 4 lamps, 0 mirrors
+[rf   32s] storycam: placed 6 of 13 shots (19588 rays)
+[rf   33s] checks: 11 cameras looked through, 0 re-aimed, 0 left out
+[rf   33s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+[rf   33s] patch 0 hide 1 objects with what hangs on them (1): ST_Counter
+12:13:45 | INFO: Data are loaded, start creating Blender stuff
+12:13:45 | INFO: Blender create Mesh node modern_wooden_cabinet_body
+12:13:46 | INFO: Blender create Mesh node modern_wooden_cabinet_door_l
+12:13:46 | INFO: Blender create Mesh node modern_wooden_cabinet_door_r
+12:13:46 | INFO: glTF import finished in 0.49s
+[rf   34s] prop RF_Fix_Counter_1: 5 objects from modern_wooden_cabinet.glb
+[rf   34s] patch 1 add_model 2 copies of library ph/modern_wooden_cabinet, 2.00 x 0.43 x 0.56 m: RF_Fix_Counter_1, RF_Fix_Counter_2
+[rf   34s] patch 2 scale RF_Fix_Counter_1 by [1.0, 0.75, 1.794]
+[rf   34s] patch 3 scale RF_Fix_Counter_2 by [1.0, 0.75, 1.794]
+[rf   34s] patch 4 drop 2 of 2 objects stand: RF_Fix_Counter_1, RF_Fix_Counter_2
+[rf   34s] patch 5 drop 1 of 1 objects stand: RF_S8H_Store_UI_Screen_01
+[rf   34s] prop RF_Fix_Register_1: 2 objects from CashRegister_01_1k.blend
+[rf   34s] patch 6 add_model 1 copies of prop CashRegister_01, 0.38 x 0.40 x 0.40 m: RF_Fix_Register_1
+12:13:46 | INFO: Data are loaded, start creating Blender stuff
+12:13:46 | INFO: Blender create Mesh node geometry_0
+12:13:46 | INFO: glTF import finished in 0.21s
+[rf   34s] prop RF_Fix_Sweets_1: 1 objects from sugar_rush.glb
+[rf   34s] patch 7 add_model 2 copies of library lot_item/sugar_rush, 0.18 x 0.09 x 0.20 m: RF_Fix_Sweets_1, RF_Fix_Sweets_2
+12:13:46 | INFO: Data are loaded, start creating Blender stuff
+12:13:46 | INFO: Blender create Mesh node 0
+12:13:54 | INFO: glTF import finished in 7.67s
+[rf   42s] prop RF_Fix_Baskets_1: 1 objects from lot_hand_baskets.glb
+[rf   45s] patch 8 add_model 1 copies of prop lot_hand_baskets, 0.31 x 0.45 x 0.31 m: RF_Fix_Baskets_1
+[rf   45s] patch 9 material_assign MAT_rf_itn_art_goods_atlas on RF_S8H_Store_CounterBack
+[rf   45s] patch 10 hide 1 objects with what hangs on them (1): ST_Cooler
+[rf   45s] patch 11 duplicate 1 copies of RF_S8H_Store_DrinksCooler: RF_Fix_Cooler2_1
+[rf   45s] patch 12 scale RF_Fix_Cooler2_1 by [0.86, 1.0, 1.0]
+[rf   45s] patch 13 duplicate 1 copies of RF_S8H_Store_DrinksCooler_Glass: RF_Fix_Cooler2Bottles_1
+[rf   45s] patch 14 scale RF_Fix_Cooler2Bottles_1 by [0.86, 1.0, 1.0]
+[rf   45s] patch 15 move RF_S8H_Store_Clock, RF_S8H_Store_Clock_Glass by [0.0, 0.7, 0.0]
+12:13:57 | INFO: Data are loaded, start creating Blender stuff
+12:13:57 | INFO: Blender create Mesh node 0
+12:14:11 | INFO: glTF import finished in 14.27s
+[rf   59s] prop RF_Fix_Trolley_1: 1 objects from lot_shopping_trolley.glb
+[rf   61s] patch 16 add_model 1 copies of prop lot_shopping_trolley, 0.57 x 0.94 x 0.95 m: RF_Fix_Trolley_1
+12:14:13 | INFO: Data are loaded, start creating Blender stuff
+12:14:13 | INFO: Blender create Mesh node Cube.002
+12:14:13 | INFO: glTF import finished in 0.11s
+[rf   61s] prop RF_Fix_Crate_1: 1 objects from plastic_crate_02.glb
+[rf   61s] patch 17 add_model 2 copies of library ph/plastic_crate_02, 0.56 x 0.70 x 0.35 m: RF_Fix_Crate_1, RF_Fix_Crate_2
+12:14:13 | INFO: Data are loaded, start creating Blender stuff
+12:14:13 | INFO: Blender create Mesh node cardboard_box_01
+12:14:14 | INFO: glTF import finished in 0.18s
+[rf   61s] prop RF_Fix_Carton_1: 1 objects from cardboard_box_01.glb
+[rf   61s] patch 18 add_model 3 copies of library ph/cardboard_box_01, 0.40 x 0.52 x 0.33 m: RF_Fix_Carton_1, RF_Fix_Carton_2, RF_Fix_Carton_3
+12:14:14 | INFO: Data are loaded, start creating Blender stuff
+12:14:14 | INFO: Blender create Mesh node 02_low
+12:14:14 | INFO: glTF import finished in 0.15s
+[rf   62s] prop RF_Fix_Extinguisher_1: 1 objects from korean_fire_extinguisher_01.glb
+[rf   62s] patch 19 add_model 1 copies of library ph/korean_fire_extinguisher_01, 0.33 x 0.25 x 0.60 m: RF_Fix_Extinguisher_1
+12:14:14 | INFO: Data are loaded, start creating Blender stuff
+12:14:14 | INFO: Blender create Mesh node Mesh
+12:14:14 | INFO: glTF import finished in 0.02s
+[rf   62s] prop RF_Fix_WetFloor_1: 1 objects from WetFloorSign_01.glb
+[rf   62s] patch 20 add_model 1 copies of library ph/WetFloorSign_01, 0.40 x 0.43 x 0.60 m: RF_Fix_WetFloor_1
+[rf   62s] patch 21 duplicate 2 copies of RF_S8H_Store_Strips: RF_Fix_Tubes_1, RF_Fix_Tubes_2
+[rf   62s] patch 22 light_add RF_Fix_Light_TubesFrontL AREA 40
+[rf   62s] patch 23 light_add RF_Fix_Light_TubesFrontR AREA 40
+[rf   62s] patch 24 light_add RF_Fix_Light_TubesBack AREA 35
+[rf   62s] patch 25 camera_pose RF_Cam_Story_06_low: position 1 of 3 accepted
+[rf   62s] patch 26 camera_pose RF_Cam_Story_75_goods: position 1 of 3 accepted
+[rf   62s] patch 27 camera_add RF_Cam_Fix_Coolers: position 1 of 3 accepted
+[rf   62s] patch 28 camera_add RF_Cam_Fix_Arrival: position 1 of 3 accepted
+[rf   62s] patch S8H_Store.json: 29 of 29 ops done, 0 failed
+Info: Packed 22 file(s)
+[rf   62s] WARNING the file links 1 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/CashRegister_01/CashRegister_01_1k.blend
+Info: Saved copy as "refined.tmp.blend"
+[rf   63s] saved refined.blend: 1236 -> 113633 triangles, 31 objects added
+[rf   63s] REFINE OK S8H_Store in 63s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
