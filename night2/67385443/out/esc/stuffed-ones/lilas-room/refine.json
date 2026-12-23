@@ -1,0 +1,499 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "stuffed-ones",
+ "scene": "stuffed-ones/lilas-room",
+ "tag": "lilas_room",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/stuffed-ones/lilas-room/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 06:00:00",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 83.7,
+  "measure_after": 0.1,
+  "checks": 3.1,
+  "patch": 0.0,
+  "pack": 0.0,
+  "save": 0.5,
+  "total": 87.8
+ },
+ "tris_before": {
+  "objects": 20,
+  "tris": 240,
+  "tris_with_instances": 240
+ },
+ "script": "/workspace/job/refine/esc/stuffed_ones/refine_stuffed_ones.py",
+ "refine": {
+  "fits": {
+   "nightstand": {
+    "model_dims_m": [
+     0.664,
+     0.665,
+     0.6
+    ],
+    "box_m": [
+     0.45,
+     0.45,
+     0.6
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0003,
+    "worst_side_ratio": 1.48
+   },
+   "rug": {
+    "model_dims_m": [
+     1.8,
+     1.721,
+     0.18
+    ],
+    "box_m": [
+     1.8,
+     1.2,
+     0.02
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     90
+    ],
+    "scale": 0.8349,
+    "worst_side_ratio": 2.74
+   },
+   "bed": {
+    "model_dims_m": [
+     1.355,
+     2.0,
+     1.165
+    ],
+    "box_m": [
+     1.0,
+     2.0,
+     1.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.8588,
+    "worst_side_ratio": 1.16
+   },
+   "lamp": {
+    "model_dims_m": [
+     0.359,
+     0.31,
+     0.45
+    ],
+    "box_m": [
+     0.25,
+     0.25,
+     0.45
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.0,
+    "fit_mode": "height"
+   }
+  },
+  "changed": [
+   "nightstand -> catalogue model bedside-table (x1.00)",
+   "wall-west-0 -> wall core under boards",
+   "wall-west-1-head -> wall core under boards",
+   "wall-west-2 -> wall core under boards",
+   "wall-east -> wall core under boards",
+   "wall-south -> wall core under boards",
+   "wall-north-0 -> wall core under boards",
+   "wall-north-1-sill -> wall core under boards",
+   "wall-north-2-head -> wall core under boards",
+   "wall-north-4 -> wall core under boards",
+   "floor -> floor as a dressed solid, carpet",
+   "ceiling -> ceiling body, plaster",
+   "ceiling: sagging lath-and-plaster skin under it",
+   "dresser -> bevelled solid, wood",
+   "curtain-left -> bevelled solid, fabric",
+   "curtain-right -> bevelled solid, fabric",
+   "framed-picture -> bevelled solid, paint",
+   "outside the 2 outer wall(s) with openings: ground, 63 pines, undergrowth",
+   "ceiling: hewn joists under it",
+   "prop rug -> model rag-rug",
+   "prop bed -> model quilted-bed",
+   "prop lamp -> model guest-lamp",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "film light: a low sun (a moon at night) through the outer windows, keyed per scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 4 of 4 things the story leaves behind built and seated",
+   "story: black flecks lifted in 5 baked textures: Material_0 (unwelded bake: inside shown in its own colour), Material_0.002 (normal map 1.6% steep: strength 1.0 -> 0.3), Material_0.003 (metal flecks 7.4%), Material_0.003 (normal map 0.2% steep: strength 1.0 -> 0.3), Material_0.001 (normal map 3.6% steep: strength 1.0 -> 0.3)",
+   "story cameras: 7 placed from 6 beats",
+   "contact fix: RF_lilas_room_PropFit_bed lifted 1 mm out of RF_lilas_room_Solid_floor",
+   "contact fix: RF_lilas_room_PropFit_rug lifted 1 mm out of RF_lilas_room_Solid_floor"
+  ],
+  "kept": [
+   "wall run Run_x-208_-175: 3 boxes kept as dressed cores behind the new faces",
+   "wall run Run_x208_-175: 1 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y-182_-200: 1 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y182_-200: 4 boxes kept as dressed cores behind the new faces",
+   "wall-north-3-glass: kept as built (it lights the scene)",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -1.22,
+     -0.79,
+     1.464
+    ],
+    "look_at": [
+     0.15,
+     0.217,
+     0.96
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "a3_warmth",
+    "why": "the whole room from its far corner",
+    "openness": 1.76
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -0.36,
+     0.917,
+     1.177
+    ],
+    "look_at": [
+     1.5,
+     1.45,
+     0.848
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "a3_warmth",
+    "why": "close on 'lamp' (0 interactions)",
+    "openness": 2.38
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -1.257,
+     -0.824,
+     1.318
+    ],
+    "look_at": [
+     0.3,
+     0.433,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "a3_warmth",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": -0.43
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     -1.214,
+     -0.917,
+     1.415
+    ],
+    "look_at": [
+     1.0,
+     1.1,
+     0.8
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "a3_warmth",
+    "why": "the largest group of props (2: bed, lamp)",
+    "openness": -10.65
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_reveal"
+  ],
+  "lights": [
+   {
+    "scene": "a3_warmth",
+    "key": "window-sun",
+    "type": "AREA",
+    "energy": 260,
+    "world_strength": 0.4,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "exposure: every scene +1.5 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 7 (silhouette, window) not placed: outside the set x4, subject blocked x2",
+   "storycam: shot 9 (ots, door) not placed: outside the set x240"
+  ]
+ },
+ "added_objects": 81,
+ "cameras": {
+  "kept": [
+   "a3_warmth"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_reveal",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 51,
+  "tris": 1195044,
+  "tris_with_instances": 15995544
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 12,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 11,
+     "top_object": "RF_lilas_room_Wall_x208_-175_n_Boards0_Boards",
+     "top_share": 0.271,
+     "plane_share": 0.375,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 1.91
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 13,
+     "top_object": "RF_lilas_room_Outside_Pine_2_piece",
+     "top_share": 0.257,
+     "plane_share": 0.285,
+     "thing_share": 0.257,
+     "one_plane": false,
+     "median_m": 2.67
+    },
+    "RF_Cam_Group": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "RF_lilas_room_Outside_Pine_2_piece",
+     "top_share": 0.417,
+     "plane_share": 0.285,
+     "thing_share": 0.417,
+     "one_plane": false,
+     "median_m": 2.62
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 15,
+     "top_object": "RF_lilas_room_Outside_Pine_2_piece",
+     "top_share": 0.208,
+     "plane_share": 0.215,
+     "thing_share": 0.208,
+     "one_plane": false,
+     "median_m": 2.58
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.0,
+     "objects": 18,
+     "top_object": "RF_lilas_room_Prop_bed_quilted-bed",
+     "top_share": 0.243,
+     "plane_share": 0.194,
+     "thing_share": 0.243,
+     "one_plane": false,
+     "median_m": 1.67
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.0,
+     "objects": 15,
+     "top_object": "RF_lilas_room_Outside_Pine_2_piece",
+     "top_share": 0.312,
+     "plane_share": 0.25,
+     "thing_share": 0.312,
+     "one_plane": false,
+     "median_m": 2.46
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_lilas_room_Prop_bed_quilted-bed",
+     "top_share": 0.743,
+     "plane_share": 0.493,
+     "thing_share": 0.743,
+     "one_plane": false,
+     "median_m": 0.73
+    },
+    "RF_Cam_Story_04_low": {
+     "miss": 0.0,
+     "objects": 17,
+     "top_object": "RF_lilas_room_Outside_Pine_2_piece",
+     "top_share": 0.188,
+     "plane_share": 0.25,
+     "thing_share": 0.188,
+     "one_plane": false,
+     "median_m": 2.2
+    },
+    "RF_Cam_Story_05_insert": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_lilas_room_Prop_bed_quilted-bed",
+     "top_share": 0.792,
+     "plane_share": 0.618,
+     "thing_share": 0.792,
+     "one_plane": false,
+     "median_m": 0.76
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_lilas_room_Solid_dresser",
+     "top_share": 0.806,
+     "plane_share": 1.0,
+     "thing_share": 0.806,
+     "one_plane": true,
+     "median_m": 0.69
+    },
+    "RF_Cam_Story_07_reveal": {
+     "miss": 0.0,
+     "objects": 11,
+     "top_object": "RF_lilas_room_Outside_Pine_0_piece",
+     "top_share": 0.257,
+     "plane_share": 0.326,
+     "thing_share": 0.257,
+     "one_plane": false,
+     "median_m": 2.11
+    },
+    "a3_warmth": {
+     "miss": 0.0,
+     "objects": 17,
+     "top_object": "RF_lilas_room_Outside_Pine_2_piece",
+     "top_share": 0.243,
+     "plane_share": 0.188,
+     "thing_share": 0.243,
+     "one_plane": false,
+     "median_m": 2.66
+    }
+   }
+  },
+  "materials": {
+   "objects": 61,
+   "materials": 49,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 3.1
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 76519744,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "stuffed-ones/bedside-table",
+   "section": "esc_comfy",
+   "file": "bedside-table.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/guest-lamp",
+   "section": "esc_comfy",
+   "file": "guest-lamp.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/quilted-bed",
+   "section": "esc_comfy",
+   "file": "quilted-bed.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/rag-rug",
+   "section": "esc_comfy",
+   "file": "rag-rug.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 26 objects, 240 triangles, 1 cameras",
+  "0s esc stuffed-ones/lilas-room: interior, 17 pieces, 3 props, 1 scenes, tier 3",
+  "2s prop RF_lilas_room_Model_nightstand: 1 objects from bedside-table.glb",
+  "11s prop RF_lilas_room_Prop_rug: 1 objects from rag-rug.glb",
+  "12s prop RF_lilas_room_Prop_bed: 1 objects from quilted-bed.glb",
+  "13s prop RF_lilas_room_Prop_lamp: 1 objects from guest-lamp.glb",
+  "13s props: 3 swapped, 0 without a usable model",
+  "37s interface: found 0 devices: ",
+  "37s storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "38s storycam: set 4.6 x 4.1 x 3.0 m, interior, floor -0.24; 0 doors, 1 entries, 4 lights, 2 lamps, 0 mirrors",
+  "82s storycam: placed 7 of 16 shots (24275 rays)",
+  "87s checks: 12 cameras looked through, 0 re-aimed, 0 left out",
+  "87s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "88s saved refined.blend: 240 -> 1195044 triangles, 81 objects added"
+ ]
+}
