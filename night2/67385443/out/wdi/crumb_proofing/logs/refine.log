@@ -1,0 +1,141 @@
+00:01.684  blend            | Read blend: "/workspace/job/out/wdi/crumb_proofing/built.blend"
+[rf    0s] built scene: 27 objects, 202022 triangles, 0 cameras
+[rf    2s] step ok: shell: walls
+[rf    3s] step ok: shell: ceiling
+[rf    7s] step ok: shell: floor
+[rf    7s] step ok: grey box cp.proofer
+[rf    9s] step ok: grey box cp.chalkboard
+[rf    9s] step ok: grey box cp.tray_stack
+[rf    9s] note: no model (grey boxes left as built): cp.proofer (Proofing cabinet (la chambre de pousse): a glass-fronted wooden cupboard of shelves, the dough rising behind its panes); cp.tray_stack (Tray stack (the hide spot): baking trays stacked on a low trolley, to crouch behind)
+[rf    9s] step ok: candle cp_lt_bulb_w
+[rf    9s] step ok: candle cp_lt_bulb_e
+[rf    9s] step ok: candle cp_lt_cabinet
+[rf    9s] step ok: bar cloth
+[rf    9s] note: table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top
+[rf    9s] step ok: grit
+[rf    9s] step ok: print 0
+[rf    9s] step ok: print 1
+[rf    9s] step ok: wall clock
+[rf    9s] step ok: print 3
+[rf    9s] step ok: print 4
+[rf    9s] step ok: bill 0
+[rf   10s] step ok: bill 1
+10:47:18 | INFO: Data are loaded, start creating Blender stuff
+10:47:18 | INFO: Blender create Mesh node 0
+10:47:19 | INFO: glTF import finished in 0.56s
+[rf   10s] prop RF_crumb_proofing_crates_sacks: 1 objects from crates_sacks.glb
+[rf   10s] step ok: clutter crates_sacks
+[rf   12s] step ok: dado
+[rf   12s] step ok: wall posts
+10:47:22 | INFO: Data are loaded, start creating Blender stuff
+10:47:22 | INFO: Blender create Mesh node 0
+10:47:26 | INFO: glTF import finished in 3.89s
+[rf   18s] prop RF_crumb_proofing_wdi_spirit_casks: 1 objects from wdi_spirit_casks.glb
+[rf   18s] step ok: wdi_spirit_casks
+10:47:26 | INFO: Data are loaded, start creating Blender stuff
+10:47:26 | INFO: Blender create Mesh node 0
+10:47:29 | INFO: glTF import finished in 3.06s
+[rf   21s] prop RF_crumb_proofing_wdi_tankard_rack: 1 objects from wdi_tankard_rack.glb
+[rf   21s] step ok: wdi_tankard_rack
+[rf   21s] step ok: cobwebs
+[rf   21s] step ok: dress
+[rf   30s] interface: found 0 devices: 
+[rf   42s] storycam: plan: 2 shots (10 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_reflection, RF_Cam_StoryW_02_silhouette, RF_Cam_StoryW_03_insert, RF_Cam_StoryW_04_reveal, RF_Cam_StoryW_05_dutch, RF_Cam_StoryW_06_low, RF_Cam_Wide)
+[rf   42s] storycam: set 10.2 x 8.4 x 3.1 m, interior, floor -0.01; 2 doors, 1 entries, 3 lights, 17 lamps, 0 mirrors
+[rf   42s] storycam: placed 1 of 1 shots (4283 rays)
+[rf   42s] note: story: not placed: flour_trays (rejected: pen 0.0 mm into , gap 1000.0 mm)
+[rf   42s] step ok: story
+[rf   42s] step ok: relight
+[rf   43s] checks: 11 cameras looked through, 1 re-aimed, 0 left out
+[rf   43s] checks: 0 images relinked, 0 missing, 2 objects given a fallback material, 0 black materials
+[rf   43s] patch 0 hide 1 objects with what hangs on them (1): crumb_proofing_cp_proofer
+[rf   43s] patch 1 hide 1 objects with what hangs on them (1): crumb_proofing_cp_tray_stack
+[rf   43s] patch 2 move crumb_proofing_cp_couche_rack_0 by [0, 0.4, 0]
+[rf   43s] patch 3 move crumb_proofing_cp_couche_rack_1 by [0, -0.2, 0]
+10:47:52 | INFO: Data are loaded, start creating Blender stuff
+10:47:52 | INFO: Blender create Mesh node Mesh_0
+10:47:52 | INFO: glTF import finished in 0.02s
+[rf   43s] prop RF_Fix_Proofer_1: 1 objects from proofing_cabinet.glb
+[rf   44s] patch 4 add_model 2 copies of library wdi_prop/proofing_cabinet, 1.79 x 1.77 x 1.90 m: RF_Fix_Proofer_1, RF_Fix_Proofer_2
+10:47:52 | INFO: Data are loaded, start creating Blender stuff
+10:47:52 | INFO: Blender create Mesh node Mesh_0
+10:47:52 | INFO: glTF import finished in 0.02s
+[rf   44s] prop RF_Fix_CoucheRack_1: 1 objects from couche_proofing_rack.glb
+[rf   44s] patch 5 add_model 1 copies of library wdi_prop/couche_proofing_rack, 0.78 x 1.50 x 1.38 m: RF_Fix_CoucheRack_1
+10:47:52 | INFO: Data are loaded, start creating Blender stuff
+10:47:52 | INFO: Blender create Mesh node Mesh_0
+10:47:52 | INFO: glTF import finished in 0.01s
+[rf   44s] prop RF_Fix_ShapingTable_1: 1 objects from shaping_table.glb
+[rf   44s] patch 6 add_model 2 copies of library wdi_prop/shaping_table, 1.50 x 0.77 x 0.93 m: RF_Fix_ShapingTable_1, RF_Fix_ShapingTable_2
+10:47:52 | INFO: Data are loaded, start creating Blender stuff
+10:47:52 | INFO: Blender create Mesh node Mesh_0
+10:47:52 | INFO: glTF import finished in 0.01s
+[rf   44s] prop RF_Fix_Mixer_1: 1 objects from dough_mixer.glb
+[rf   44s] patch 7 add_model 1 copies of library wdi_prop/dough_mixer, 1.28 x 1.37 x 1.20 m: RF_Fix_Mixer_1
+10:47:52 | INFO: Data are loaded, start creating Blender stuff
+10:47:52 | INFO: Blender create Mesh node Mesh_0
+10:47:52 | INFO: glTF import finished in 0.01s
+[rf   44s] prop RF_Fix_Trough_1: 1 objects from dough_trough.glb
+[rf   44s] patch 8 add_model 1 copies of library wdi_prop/dough_trough, 2.11 x 2.05 x 0.66 m: RF_Fix_Trough_1
+10:47:52 | INFO: Data are loaded, start creating Blender stuff
+10:47:52 | INFO: Blender create Mesh node Mesh_0
+10:47:52 | INFO: glTF import finished in 0.01s
+[rf   44s] prop RF_Fix_FlourBin_1: 1 objects from flour_bin.glb
+[rf   44s] patch 9 add_model 1 copies of library wdi_prop/flour_bin, 1.02 x 1.02 x 0.67 m: RF_Fix_FlourBin_1
+10:47:52 | INFO: Data are loaded, start creating Blender stuff
+10:47:52 | INFO: Blender create Mesh node Mesh_0
+10:47:52 | INFO: glTF import finished in 0.02s
+[rf   44s] prop RF_Fix_BreadShelf_1: 1 objects from bread_shelf.glb
+[rf   44s] patch 10 add_model 1 copies of library wdi_prop/bread_shelf, 1.53 x 1.55 x 1.20 m: RF_Fix_BreadShelf_1
+10:47:52 | INFO: Data are loaded, start creating Blender stuff
+10:47:52 | INFO: Blender create Mesh node Mesh_0
+10:47:52 | INFO: glTF import finished in 0.02s
+[rf   44s] prop RF_Fix_StoreShelf_1: 1 objects from store_shelf.glb
+[rf   44s] patch 11 add_model 1 copies of library wdi_prop/store_shelf, 1.21 x 1.51 x 1.70 m: RF_Fix_StoreShelf_1
+10:47:53 | INFO: Data are loaded, start creating Blender stuff
+10:47:53 | INFO: Blender create Mesh node Mesh_0
+10:47:53 | INFO: glTF import finished in 0.01s
+[rf   44s] prop RF_Fix_Churn_1: 1 objects from milk_churn.glb
+[rf   44s] patch 12 add_model 2 copies of library wdi_prop/milk_churn, 0.53 x 0.52 x 0.70 m: RF_Fix_Churn_1, RF_Fix_Churn_2
+10:47:53 | INFO: Data are loaded, start creating Blender stuff
+10:47:53 | INFO: Blender create Mesh node Mesh_0
+10:47:53 | INFO: glTF import finished in 0.02s
+[rf   44s] prop RF_Fix_Bucket_1: 1 objects from water_bucket.glb
+[rf   44s] patch 13 add_model 2 copies of library wdi_prop/water_bucket, 0.44 x 0.41 x 0.31 m: RF_Fix_Bucket_1, RF_Fix_Bucket_2
+10:47:53 | INFO: Data are loaded, start creating Blender stuff
+10:47:53 | INFO: Blender create Mesh node Mesh_0
+10:47:53 | INFO: glTF import finished in 0.02s
+[rf   44s] prop RF_Fix_GrainSack_1: 1 objects from grain_sack.glb
+[rf   44s] patch 14 add_model 1 copies of library wdi_prop/grain_sack, 0.79 x 0.80 x 0.75 m: RF_Fix_GrainSack_1
+10:47:53 | INFO: Data are loaded, start creating Blender stuff
+10:47:53 | INFO: Blender create Mesh node Slice.003
+10:47:53 | INFO: glTF import finished in 0.06s
+[rf   44s] prop RF_Fix_Stool_1: 1 objects from wooden_stool_01_1k.gltf
+[rf   44s] patch 15 add_model 1 copies of prop wooden_stool_01, 0.63 x 0.64 x 0.50 m: RF_Fix_Stool_1
+10:47:53 | INFO: Data are loaded, start creating Blender stuff
+10:47:53 | INFO: Blender create Mesh node bread-loaf
+10:47:54 | INFO: glTF import finished in 0.70s
+[rf   45s] prop RF_Fix_RackLoaf_1: 1 objects from bread-loaf.glb
+[rf   47s] patch 16 add_model 28 copies of prop man-eater/bread-loaf, 0.26 x 0.17 x 0.15 m: RF_Fix_RackLoaf_1, RF_Fix_RackLoaf_2, RF_Fix_RackLoaf_3, RF_Fix_RackLoaf_4 and 24 more
+10:47:56 | INFO: Data are loaded, start creating Blender stuff
+10:47:56 | INFO: Blender create Mesh node Mesh_0
+10:47:56 | INFO: glTF import finished in 0.01s
+[rf   47s] prop RF_Fix_HangLamp_1: 1 objects from hanging_bar_lamp.glb
+[rf   48s] patch 17 add_model 2 copies of library wdi_prop/hanging_bar_lamp, 0.24 x 0.21 x 0.88 m: RF_Fix_HangLamp_1, RF_Fix_HangLamp_2
+[rf   48s] patch 18 light_add RF_Fix_Light_LampA POINT 90
+[rf   48s] patch 19 light_add RF_Fix_Light_LampB POINT 90
+[rf   48s] patch 20 light_add RF_Fix_Light_Ambient AREA 90
+[rf   48s] patch 21 light_set RF_Crumbproofing_L_Story_keyfill_StoryW_01_reflection
+[rf   48s] patch 22 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf   48s] patch 23 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf   48s] patch 24 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted
+[rf   48s] patch 25 camera_pose RF_Cam_Story_03_reflection: position 1 of 3 accepted
+[rf   48s] patch 26 camera_pose RF_Cam_Detail: position 1 of 3 accepted
+[rf   48s] patch crumb_proofing.json: 27 of 27 ops done, 0 failed
+Info: Packed 21 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   49s] saved refined.blend: 202022 -> 1968228 triangles, 80 objects added
+[rf   49s] REFINE OK crumb_proofing in 49s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
