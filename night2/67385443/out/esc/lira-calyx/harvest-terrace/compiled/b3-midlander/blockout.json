@@ -1,0 +1,398 @@
+{
+  "game": "lira-calyx",
+  "location": "harvest-terrace",
+  "scene": "b3-midlander",
+  "materials": {
+    "terrace": {
+      "color": [
+        0.541,
+        0.541,
+        0.282
+      ],
+      "roughness": 1.0
+    },
+    "hillside": {
+      "color": [
+        0.353,
+        0.416,
+        0.173
+      ],
+      "roughness": 1.0
+    },
+    "gorge-rock": {
+      "color": [
+        0.227,
+        0.251,
+        0.157
+      ],
+      "roughness": 0.95
+    },
+    "drystone": {
+      "color": [
+        0.42,
+        0.416,
+        0.384
+      ],
+      "roughness": 0.95
+    },
+    "straw": {
+      "color": [
+        0.847,
+        0.722,
+        0.376
+      ],
+      "roughness": 1.0
+    },
+    "threshing": {
+      "color": [
+        0.541,
+        0.353,
+        0.188
+      ],
+      "roughness": 0.8
+    },
+    "river": {
+      "color": [
+        0.22,
+        0.878,
+        0.847
+      ],
+      "roughness": 0.2,
+      "emission": 1.5
+    },
+    "flood": {
+      "color": [
+        0.416,
+        0.69,
+        0.753
+      ],
+      "roughness": 0.1
+    },
+    "timber": {
+      "color": [
+        0.353,
+        0.251,
+        0.157
+      ],
+      "roughness": 0.9
+    }
+  },
+  "pieces": [
+    {
+      "id": "gorge-floor",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        14,
+        40,
+        1
+      ],
+      "location": [
+        27,
+        0,
+        -0.5
+      ],
+      "material": "gorge-rock"
+    },
+    {
+      "id": "river",
+      "shape": "box",
+      "role": "water",
+      "size_m": [
+        5,
+        40,
+        0.3
+      ],
+      "location": [
+        27,
+        0,
+        0.15
+      ],
+      "material": "river"
+    },
+    {
+      "id": "terrace",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        70,
+        36,
+        15
+      ],
+      "location": [
+        -15,
+        -2,
+        7.5
+      ],
+      "material": "terrace"
+    },
+    {
+      "id": "far-bank",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        16,
+        40,
+        17
+      ],
+      "location": [
+        42,
+        0,
+        8.5
+      ],
+      "material": "gorge-rock"
+    },
+    {
+      "id": "hillside",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        100,
+        14,
+        12
+      ],
+      "location": [
+        0,
+        20,
+        20
+      ],
+      "material": "hillside",
+      "rotation_deg": [
+        -25,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "wall-front",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        70,
+        0.6,
+        0.8
+      ],
+      "location": [
+        -15,
+        -19.7,
+        15.4
+      ],
+      "material": "drystone"
+    },
+    {
+      "id": "wall-west",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.6,
+        36,
+        0.8
+      ],
+      "location": [
+        -49.7,
+        -2,
+        15.4
+      ],
+      "material": "drystone"
+    },
+    {
+      "id": "wall-east",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.6,
+        36,
+        0.8
+      ],
+      "location": [
+        19.7,
+        -2,
+        15.4
+      ],
+      "material": "drystone"
+    },
+    {
+      "id": "wall-back",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        70,
+        0.6,
+        0.8
+      ],
+      "location": [
+        -15,
+        15.7,
+        15.4
+      ],
+      "material": "drystone"
+    },
+    {
+      "id": "threshing-floor",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        12,
+        7,
+        0.1
+      ],
+      "location": [
+        -8,
+        -6,
+        15.05
+      ],
+      "material": "threshing"
+    },
+    {
+      "id": "grain-1",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        16,
+        4,
+        1.2
+      ],
+      "location": [
+        -30,
+        8,
+        15.6
+      ],
+      "material": "straw"
+    },
+    {
+      "id": "grain-2",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        14,
+        4,
+        1.2
+      ],
+      "location": [
+        0,
+        10,
+        15.6
+      ],
+      "material": "straw"
+    },
+    {
+      "id": "drowned-twin",
+      "shape": "box",
+      "role": "water",
+      "size_m": [
+        10,
+        12,
+        0.3
+      ],
+      "location": [
+        42,
+        10,
+        17.15
+      ],
+      "material": "flood"
+    },
+    {
+      "id": "drowned-twin-wall",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        11,
+        0.5,
+        0.7
+      ],
+      "location": [
+        42,
+        3.75,
+        17.35
+      ],
+      "material": "drystone"
+    },
+    {
+      "id": "drowned-hut",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        2.4,
+        2,
+        1.6
+      ],
+      "location": [
+        44,
+        12,
+        17.9
+      ],
+      "material": "timber"
+    },
+    {
+      "id": "sluice-house",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        4,
+        3,
+        2.6
+      ],
+      "location": [
+        16.5,
+        9,
+        16.3
+      ],
+      "material": "drystone"
+    },
+    {
+      "id": "sluice-desk",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        1.2,
+        0.6,
+        0.8
+      ],
+      "location": [
+        16.5,
+        6.9,
+        15.4
+      ],
+      "material": "drystone"
+    }
+  ],
+  "light_colors": {
+    "harvest-sun": [
+      1.0,
+      0.784,
+      0.471
+    ],
+    "river-glow": [
+      0.22,
+      0.878,
+      0.847
+    ]
+  },
+  "player_start": {
+    "location": [
+      6,
+      -10,
+      15
+    ],
+    "facing_deg": 270
+  },
+  "interactions": [
+    {
+      "prop": "table",
+      "verb": "Look across at the drowned terrace"
+    },
+    {
+      "prop": "sluice-log",
+      "verb": "Read the sluice log"
+    },
+    {
+      "prop": "journal",
+      "verb": "Read page 112"
+    },
+    {
+      "prop": "recorder",
+      "verb": "Record the chant",
+      "leads_to": "b3-cipher-3"
+    }
+  ]
+}
