@@ -1,0 +1,220 @@
+wdi.sh: manor_hall (rooms) from /workspace/job/src/wdi/Who-Did-It-reland rev 0dd8afb6e7c6d5d26147f6f7e9888abdce22efc0, 16 threads, CUDA
++ /opt/blender/blender -b --factory-startup -t 16 --python-exit-code 1 -P tools/blender/meshy_room_build.py -- --scene manor_hall --out /workspace/job/out/wdi/manor_hall/build --no-bake
+ROOM source {"script": "tools/blender/meshy_room_build.py", "scriptMd5": "2bc27b19a54bc31f922f3251f041ccb7", "room": "tools/blender/meshy_rooms/manor_hall.json", "roomMd5": "8a2cc715aa914e88829f9a77763dba1d", "roomBakeMd5": "958b2ea228f70729b70b3847cb9bd2eb", "look": "tools/blender/meshy_looks/interior_fp.json", "lookMd5": "a7cf9838667302c7edcf6986b2528cf1", "lookBakeMd5": "8faebe0562f9d7e729636f0117297215", "lookRoomMd5": "ccb0e43004fba8be24734dc56c22d86f", "kit": "tools/blender/meshy_interior_build.py", "kitMd5": "8a7a0c0668084b48e9e4ec3a0c79126b", "loader": "tools/blender/meshy_room_file.py", "loaderMd5": "011a4a874ae7a3c174a0b55a00939dfc", "roomSchema": "v2", "layout": "default", "argv": ["--scene", "manor_hall", "--out", "build", "--no-bake"], "blender": "5.2.1 LTS"}
+ROOM manor_hall: room 26 x 14 x 3.6 m, openings door mh.pantry_door N -2.20..-1.40, door mh.front S 6.00..7.00, door mh.back S -7.95..-7.05, window mh.draped_window_0 N -10.00..-9.00, window mh.draped_window_1 N 7.00..8.00
+/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_room_build.py:563: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+00:48:06 | INFO: Data are loaded, start creating Blender stuff
+00:48:06 | INFO: Blender create Mesh node 0
+00:48:06 | INFO: glTF import finished in 0.93s
+00:48:09 | INFO: Data are loaded, start creating Blender stuff
+00:48:09 | INFO: Blender create Mesh node Mesh_0
+00:48:10 | INFO: glTF import finished in 0.95s
+00:48:15 | INFO: Data are loaded, start creating Blender stuff
+00:48:15 | INFO: Blender create Mesh node 0
+00:48:16 | INFO: glTF import finished in 1.11s
+ROOM outside: 3 Meshy houses, 7117 faces
+00:48:18 | INFO: Data are loaded, start creating Blender stuff
+00:48:18 | INFO: Blender create Mesh node 0
+00:48:19 | INFO: glTF import finished in 0.28s
+00:48:20 | INFO: Data are loaded, start creating Blender stuff
+00:48:20 | INFO: Blender create Mesh node 0
+00:48:20 | INFO: glTF import finished in 0.20s
+ROOM outside: 16 Meshy pines, 11248 faces
+ROOM piece mh.alcove_wall: wall box [10.00, -5.00, 0.00, 13.00, 0.00, 3.60] size 3.00 x 5.00 x 3.60
+00:48:22 | INFO: Data are loaded, start creating Blender stuff
+00:48:22 | INFO: Blender create Mesh node Mesh_0
+00:48:22 | INFO: glTF import finished in 0.06s
+ROOM piece mh.clock: longcase_clock box [-3.75, 6.68, 0.00, -3.25, 6.98, 2.19] size 0.50 x 0.30 x 2.19
+00:48:24 | INFO: Data are loaded, start creating Blender stuff
+00:48:24 | INFO: Blender create Mesh node 0
+00:48:24 | INFO: glTF import finished in 0.06s
+ROOM piece mh.safe: iron_safe box [4.24, 6.42, 0.00, 4.76, 6.98, 0.76] size 0.53 x 0.56 x 0.76
+PLASTER: role plaster (worn_mossy_plasterwall) is locked but not cached; a warm flat plaster stands in (python tools/blender/materials/fetch.py --roles plaster --res 1k)
+00:48:26 | INFO: Data are loaded, start creating Blender stuff
+00:48:26 | INFO: Blender create Mesh node Plane
+00:48:26 | INFO: Blender create Mesh node Plane.003
+00:48:26 | INFO: glTF import finished in 0.11s
+PH fancy_picture_frame_02: 17551 faces, 0.661, 0.089, 0.771 m
+ROOM piece mh.vane_portrait: fancy_picture_frame_02 box [-6.90, 6.87, 1.50, -6.10, 6.98, 2.43] size 0.79 x 0.11 x 0.93
+00:48:27 | INFO: Data are loaded, start creating Blender stuff
+00:48:27 | INFO: Blender create Mesh node Circle.003
+00:48:27 | INFO: Blender create Mesh node Circle.005
+00:48:27 | INFO: Blender create Mesh node Circle.006
+00:48:27 | INFO: Blender create Mesh node Circle.007
+00:48:27 | INFO: glTF import finished in 0.04s
+PH GothicCommode_01: 2338 faces, 1.203, 0.581, 1.212 m
+ROOM scan T_GothicCommode_01: contrast gamma 0.67
+ROOM piece mh.sideboard stands 0.79 m from its reference point (-10.5, 6.5): moved, 0.75 m west along the north wall (D4): at its tile's centre (x -10.5) it stood in the west window's curtain (from x -10.52)
+ROOM piece mh.sideboard: GothicCommode_01 box [-11.76, 6.49, 0.00, -10.74, 6.98, 1.03] size 1.02 x 0.49 x 1.03
+00:48:28 | INFO: Data are loaded, start creating Blender stuff
+00:48:28 | INFO: Blender create Mesh node Plane.004
+00:48:28 | INFO: Blender create Mesh node Plane.008
+00:48:28 | INFO: Blender create Mesh node Plane.007
+00:48:28 | INFO: Blender create Mesh node Plane.001
+00:48:28 | INFO: Blender create Mesh node Plane.000
+00:48:28 | INFO: glTF import finished in 0.13s
+PH GothicCabinet_01 doors {'GothicCabinet_01_door1': 0.0, 'GothicCabinet_01_door2': 0.0, 'GothicCabinet_01_door3': 0.0, 'GothicCabinet_01_door4': 0.0}: 12170 faces, 1.719, 1.016, 2.361 m
+00:48:28 | INFO: Data are loaded, start creating Blender stuff
+00:48:28 | INFO: Blender create Mesh node Plane.004
+00:48:28 | INFO: Blender create Mesh node Plane.008
+00:48:28 | INFO: Blender create Mesh node Plane.007
+00:48:28 | INFO: Blender create Mesh node Plane.001
+00:48:28 | INFO: Blender create Mesh node Plane.000
+00:48:28 | INFO: glTF import finished in 0.11s
+PH GothicCabinet_01 doors {'GothicCabinet_01_door1': 0.0, 'GothicCabinet_01_door2': 0.0, 'GothicCabinet_01_door3': 0.0, 'GothicCabinet_01_door4': 0.0}: 7302 faces, 1.722, 1.016, 2.361 m
+ROOM scan T_GothicCabinet_01: contrast gamma 0.52
+ROOM piece mh.wardrobe_w: GothicCabinet_01 box [-12.98, 3.73, 0.00, -12.08, 5.27, 2.10] size 0.90 x 1.53 x 2.10
+ROOM piece mh.wardrobe_e: GothicCabinet_01 box [12.08, 3.73, 0.00, 12.98, 5.27, 2.10] size 0.90 x 1.53 x 2.10
+00:48:30 | INFO: Data are loaded, start creating Blender stuff
+00:48:30 | INFO: Blender create Mesh node Cube.009
+00:48:30 | INFO: glTF import finished in 0.06s
+PH wooden_bookshelf_worn: 1 pieces, longest 2.06
+ROOM piece mh.bookcase_0: wooden_bookshelf_worn box [-4.98, 1.21, 0.00, -3.60, 1.79, 2.06] size 1.37 x 0.58 x 2.06
+ROOM piece mh.bookcase_b_0: wooden_bookshelf_worn box [-3.55, 1.21, 0.00, -2.17, 1.79, 2.06] size 1.37 x 0.58 x 2.06
+ROOM piece mh.bookcase_2: wooden_bookshelf_worn box [-2.12, 1.21, 0.00, -0.74, 1.79, 2.06] size 1.37 x 0.58 x 2.06
+ROOM piece mh.bookcase_3: wooden_bookshelf_worn box [-0.69, 1.21, 0.00, 0.69, 1.79, 2.06] size 1.37 x 0.58 x 2.06
+ROOM piece mh.bookcase_5: wooden_bookshelf_worn box [0.74, 1.21, 0.00, 2.12, 1.79, 2.06] size 1.37 x 0.58 x 2.06
+ROOM piece mh.bookcase_b_1: wooden_bookshelf_worn box [2.17, 1.21, 0.00, 3.55, 1.79, 2.06] size 1.37 x 0.58 x 2.06
+ROOM piece mh.bookcase_6: wooden_bookshelf_worn box [3.60, 1.21, 0.00, 4.98, 1.79, 2.06] size 1.37 x 0.58 x 2.06
+00:48:31 | INFO: Data are loaded, start creating Blender stuff
+00:48:31 | INFO: Blender create Mesh node Cube.001
+00:48:31 | INFO: glTF import finished in 0.05s
+PH side_table_tall_01: 1 pieces, longest 0.76
+00:48:31 | INFO: Data are loaded, start creating Blender stuff
+00:48:31 | INFO: Blender create Mesh node Mesh
+00:48:32 | INFO: glTF import finished in 0.95s
+PH wooden_candlestick: 1 pieces, longest 0.22
+ROOM scan T_side_table_tall_01: contrast gamma 0.77
+ROOM piece mh.lamp_table_0: side_table_tall_01 box [5.31, 1.31, 0.00, 5.69, 1.69, 1.01] size 0.38 x 0.38 x 1.01
+00:48:38 | INFO: Data are loaded, start creating Blender stuff
+00:48:38 | INFO: Blender create Mesh node Cube.003
+00:48:38 | INFO: glTF import finished in 0.04s
+PH wooden_table_02: 1 pieces, longest 1.13
+00:48:38 | INFO: Data are loaded, start creating Blender stuff
+00:48:38 | INFO: Blender create Mesh node Circle.002
+00:48:38 | INFO: glTF import finished in 0.05s
+PH carved_wooden_plate: 1 pieces, longest 0.27
+ROOM scan T_wooden_table_02: contrast gamma 0.76
+ROOM piece mh.dining_table: wooden_table_02 box [-0.54, -0.84, 0.00, 0.54, -0.16, 1.01] size 1.08 x 0.67 x 1.01
+ROOM piece mh.decor.table_w: wooden_table_02 box [-1.64, -0.84, 0.00, -0.56, -0.16, 0.80] size 1.08 x 0.67 x 0.80
+ROOM piece mh.decor.table_e: wooden_table_02 box [0.56, -0.84, 0.00, 1.64, -0.16, 0.80] size 1.08 x 0.67 x 0.80
+00:48:39 | INFO: Data are loaded, start creating Blender stuff
+00:48:39 | INFO: Blender create Mesh node 0
+00:48:39 | INFO: glTF import finished in 0.06s
+ROOM piece mh.tin_cabinet_0: glass_case box [-4.98, -2.81, 0.00, -3.02, -2.19, 0.91] size 1.96 x 0.63 x 0.91
+ROOM piece mh.tin_cabinet_2: glass_case box [-2.98, -2.81, 0.00, -1.02, -2.19, 0.91] size 1.96 x 0.63 x 0.91
+ROOM piece mh.tin_cabinet_b: glass_case box [-0.98, -2.81, 0.00, 0.98, -2.19, 0.91] size 1.96 x 0.63 x 0.91
+ROOM piece mh.tin_cabinet_5: glass_case box [1.02, -2.81, 0.00, 2.98, -2.19, 0.91] size 1.96 x 0.63 x 0.91
+ROOM piece mh.tin_cabinet_7: glass_case box [3.02, -2.81, 0.00, 4.98, -2.19, 0.91] size 1.96 x 0.63 x 0.91
+00:48:41 | INFO: Data are loaded, start creating Blender stuff
+00:48:41 | INFO: Blender create Mesh node Plane.001
+00:48:41 | INFO: glTF import finished in 0.09s
+PH ornate_mirror_01: 1 pieces, longest 0.74
+ROOM mh.fireplace_e: 743 mirror glass faces in the black cloth's material
+ROOM hearth mh.fireplace_e: surround in marble, opening 0.85 x 0.9 m, mantel 1.23..1.30 m, breast to 3.6, fire at [-12.755, -0.5, 0.32], dress ['ornate_mirror_01']
+ROOM piece mh.fireplace_e: hearth box [-12.98, -1.45, 0.00, -12.53, 0.45, 3.60] size 0.45 x 1.90 x 3.60
+00:48:42 | INFO: Data are loaded, start creating Blender stuff
+00:48:42 | INFO: Blender create Mesh node classic-chair.003
+00:48:42 | INFO: glTF import finished in 0.04s
+PH GreenChair_01: 1 pieces, longest 1.06
+ROOM scan T_GreenChair_01: contrast gamma 0.54
+ROOM piece mh.armchair: GreenChair_01 box [-11.73, 0.16, 0.00, -11.07, 0.84, 1.06] size 0.66 x 0.67 x 1.06
+ROOM piece mh.lamp_table_1 stands 0.85 m from its reference point (-11.5, -0.5): moved, 0.85 m south (D4): at its tile's centre (y -0.5) it stood squarely before the fire's mouth and hid it in the first bake's stills; now before the hearth's south jamb
+ROOM piece mh.lamp_table_1: side_table_tall_01 box [-11.69, -1.54, 0.00, -11.31, -1.16, 1.01] size 0.38 x 0.38 x 1.01
+00:48:42 | INFO: Data are loaded, start creating Blender stuff
+00:48:42 | INFO: Blender create Mesh node 0
+00:48:42 | INFO: glTF import finished in 0.04s
+ROOM piece mh.coat_stand: coat_stand box [-9.70, -6.98, 0.00, -9.30, -6.69, 1.80] size 0.40 x 0.29 x 1.80
+00:48:43 | INFO: Data are loaded, start creating Blender stuff
+00:48:43 | INFO: Blender create Mesh node bench.002
+00:48:43 | INFO: glTF import finished in 0.02s
+PH painted_wooden_bench: 1 pieces, longest 1.16
+ROOM scan T_painted_wooden_bench: contrast gamma 0.56
+ROOM piece mh.boot_rack: painted_wooden_bench box [8.00, -6.98, 0.00, 9.00, -6.56, 0.76] size 0.99 x 0.42 x 0.76
+ROOM piece mh.boot_rack.boots: box box [9.02, -6.95, 0.00, 9.62, -6.65, 0.20] size 0.60 x 0.30 x 0.20
+00:48:44 | INFO: Data are loaded, start creating Blender stuff
+00:48:44 | INFO: Blender create Mesh node bed.001
+00:48:44 | INFO: glTF import finished in 0.07s
+PH vintage_day_bed: 1 pieces, longest 1.97
+ROOM day bed mh.bed: mattress probed: top 0.484 m, x -0.27..0.32, y -0.87..0.87 in the bed's frame (its head +y)
+ROOM pillow 1: {"grid_top": [32, 23], "grid_under": [63, 43], "lattice": [125, 90], "steep_thresholds": [0.0336, 0.011], "verts": 3445, "faces": 6886, "passes": 4, "bedding_edge_samples": 55236, "air_over_1cm_share": 0.0766, "air_max": 0.1678, "air_median": 0.0034, "least_clearance": 0.00248, "thick_min": 0.0182, "thick_max": 0.2306, "top_max": 0.7541, "bedding": [0.344, 0.691]}
+ROOM piece mh.bed: vintage_day_bed box [11.01, -3.84, 0.00, 11.80, -2.02, 1.04] size 0.79 x 1.81 x 1.04
+ROOM piece mh.curtain_alcove: box box [12.82, -2.85, 0.00, 12.98, -2.05, 2.60] size 0.16 x 0.80 x 2.60
+00:56.424  cycles           | WARNING Image file  does not exist.
+00:56.675  cycles           | ERROR Failed to load 1 image files
+Info: Baking map saved to internal image, save it externally or pack it
+ROOM piece mh.decor.rug_hall: rug box [1.20, 2.80, 0.00, 4.80, 5.20, 0.01] size 3.60 x 2.40 x 0.01
+00:58.312  cycles           | WARNING Image file  does not exist.
+00:58.922  cycles           | ERROR Failed to load 1 image files
+Info: Baking map saved to internal image, save it externally or pack it
+ROOM piece mh.decor.carpet: rug box [-2.50, -6.10, 0.00, 2.50, -3.90, 0.01] size 5.00 x 2.20 x 0.01
+ROOM lights [('mh.lt_lamp_w', 'candle', (-11.5, -1.350000023841858, 1.0260000228881836)), ('mh.lt_lamp_e', 'candle', (5.5, 1.5, 1.0260000228881836)), ('mh.lt_fire', 'fire', (-12.755000114440918, -0.5, 0.3199999928474426)), ('mh.lt_table', 'candle', (-0.44999998807907104, -0.5, 1.024999976158142)), ('mh.lt_moon', 'moon', None)], pools at [(-11.5, -1.350000023841858, 1.0260000228881836), (5.5, 1.5, 1.0260000228881836), (-12.755000114440918, -0.5, 0.3199999928474426), (-0.44999998807907104, -0.5, 1.024999976158142)], groups ['candle', 'fire', 'moon', 'fill'], moon toward (0.219, 0.819, 0.53)
+PH masters removed: 20
+ROOM material seams split: +492 vertices
+ROOM split manor_hall_Cornice: +4736 vertices (now 9536)
+ROOM split manor_hall_Stairs_mh_stairs: +9581 vertices (now 9933)
+ROOM split manor_hall_mh_sideboard: +4418 vertices (now 6929)
+ROOM split manor_hall_mh_wardrobe_w: +10172 vertices (now 18752)
+ROOM split manor_hall_mh_wardrobe_e: +10172 vertices (now 18752)
+ROOM split manor_hall_mh_bookcase_0: +10163 vertices (now 13185)
+ROOM split manor_hall_mh_bookcase_b_0: +10163 vertices (now 13185)
+ROOM split manor_hall_mh_bookcase_2: +10163 vertices (now 13185)
+ROOM split manor_hall_mh_bookcase_3: +10163 vertices (now 13185)
+ROOM split manor_hall_mh_bookcase_5: +10163 vertices (now 13185)
+ROOM split manor_hall_mh_bookcase_b_1: +10163 vertices (now 13185)
+ROOM split manor_hall_mh_bookcase_6: +10163 vertices (now 13185)
+ROOM split manor_hall_mh_fireplace_e: +4012 vertices (now 13336)
+ROOM bake targets 71, edges split adding 154838 vertices
+/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_room_build.py:5304: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w.use_nodes = True
+ROOM exposure {"E": 0.4802, "E_pool": 0.4802, "E_cap": 16.90277, "pool_p90": 0.16304, "hot_p99": 0.45378, "hot_p99_display": 0.53573, "far_p2": 0.00039, "far_p10": 0.00048, "ink_D": 0.01102, "far_p2_over_ink": 0.01703, "far_p10_over_ink": 0.02094, "far_p10_display": 0.0, "ink_display": 0.07903, "pool_p90_each": [0.080418, 0.029873, 0.163036, 0.029951], "k": 0.07622, "wdi_exposure": 6.3, "ink_target_luma": 22.65, "below_ink_vertices": 619556, "total_vertices": 639739, "below_ink_share": 0.9685, "lilac_fixed_vertices": 0, "purple_guard_vertices": 10, "step_ratio": 2.5, "step_raised_vertices": 1123, "hot_eased_vertices": 3173, "share_at_floor": {"manor_hall_Wall_E": 1.0, "manor_hall_Wall_N": 1.0, "manor_hall_PictureRail": 1.0, "manor_hall_Door_mh_pantry_door": 1.0, "manor_hall_Door_mh_front": 1.0, "manor_hall_Door_mh_back": 1.0, "manor_hall_Curtains_mh_draped_window_0": 1.0, "manor_hall_Swag_mh_draped_window_0": 1.0, "manor_hall_Curtains_mh_draped_window_1": 1.0, "manor_hall_Swag_mh_draped_window_1": 1.0, "manor_hall_mh_alcove_wall_Skirting": 1.0, "manor_hall_mh_alcove_wall_PictureRail": 1.0}, "corners": {"SW": {"vertices": 1119, "raw_median_ink": 0.09, "raw_p5_ink": 0.03, "lifted_median_ink": 1.19, "lifted_p5_ink": 1.16, "display_median": 0.096}, "SE": {"vertices": 1119, "raw_median_ink": 0.06, "raw_p5_ink": 0.01, "lifted_median_ink": 1.15, "lifted_p5_ink": 1.15, "display_median": 0.093}, "NW": {"vertices": 1138, "raw_median_ink": 0.07, "raw_p5_ink": 0.02, "lifted_median_ink": 1.17, "lifted_p5_ink": 1.15, "display_median": 0.094}, "NE": {"vertices": 1138, "raw_median_ink": 0.07, "raw_p5_ink": 0.02, "lifted_median_ink": 1.16, "lifted_p5_ink": 1.15, "display_median": 0.093}}, "bakeSeconds": 0.0, "samples": 0, "light": "hall", "weights": {"candle": 1.0, "fire": 1.0, "moon": 3.0, "fill": 0.5}, "lightNumbers": {"candle_wall": 30.4, "far_wall": 22.9, "far_wall_is": "Wall_E", "far_over_candle": 0.753, "moon_patch": 42.8, "floor_round": 42.8, "moon_over_floor": 1.0, "dim_floor": 42.7}}
+ROOM collision curtains_mh.draped_window_0: 58 boxes
+ROOM collision curtains_mh.draped_window_1: 58 boxes
+ROOM collision mh.clock: 4 boxes
+ROOM collision mh.safe: 6 boxes
+ROOM collision mh.vane_portrait: 6 boxes
+ROOM collision mh.sideboard: 1 boxes
+ROOM collision mh.wardrobe_w: 10 boxes
+ROOM collision mh.wardrobe_e: 7 boxes
+ROOM collision mh.bookcase_0: 7 boxes
+ROOM collision mh.bookcase_b_0: 7 boxes
+ROOM collision mh.bookcase_2: 7 boxes
+ROOM collision mh.bookcase_3: 7 boxes
+ROOM collision mh.bookcase_5: 7 boxes
+ROOM collision mh.bookcase_b_1: 7 boxes
+ROOM collision mh.bookcase_6: 7 boxes
+ROOM collision mh.lamp_table_0: 11 boxes
+ROOM collision mh.dining_table: 1 boxes
+ROOM collision mh.decor.table_w: 1 boxes
+ROOM collision mh.decor.table_e: 1 boxes
+ROOM collision mh.tin_cabinet_0: 1 boxes
+ROOM collision mh.tin_cabinet_2: 1 boxes
+ROOM collision mh.tin_cabinet_b: 1 boxes
+ROOM collision mh.tin_cabinet_5: 1 boxes
+ROOM collision mh.tin_cabinet_7: 1 boxes
+ROOM collision mh.fireplace_e: 2 boxes
+ROOM collision mh.armchair: 34 boxes
+ROOM collision mh.lamp_table_1: 11 boxes
+ROOM collision mh.coat_stand: 15 boxes
+ROOM collision mh.boot_rack: 5 boxes
+ROOM collision mh.boot_rack.boots: 0 boxes
+ROOM collision mh.bed: 76 boxes
+ROOM collision mh.curtain_alcove: 4 boxes
+ROOM spawn front: moved 0.400 m out of a slot (shortest eye-height run 0.50 -> 0.90 m)
+ROOM spawn back: moved 0.400 m out of a slot (shortest eye-height run 0.50 -> 0.90 m)
+ROOM spawn stairs: moved 0.532 m out of a slot (shortest eye-height run 0.50 -> 0.85 m)
+ROOM walk {"r0.30": {"spawnFree": true, "reachableShare": 0.769, "tilesReached": 318, "tilesNotReached": [[13, 1], [13, 2], [13, 3], [13, 4], [25, 10], [25, 11]], "portalNearestReachM": 0.31, "portalFires": true, "pieceNearestM": {"mh.alcove_wall": 0.0, "mh.clock": 0.255, "mh.safe": 0.251, "mh.vane_portrait": 0.298, "mh.sideboard": 0.309, "mh.wardrobe_w": 0.287, "mh.wardrobe_e": 0.267, "mh.bookcase_0": 0.279, "mh.bookcase_b_0": 0.299, "mh.bookcase_2": 0.299, "mh.bookcase_3": 0.299, "mh.bookcase_5": 0.299, "mh.bookcase_b_1": 0.299, "mh.bookcase_6": 0.289, "mh.lamp_table_0": 0.21, "mh.dining_table": 0.315, "mh.decor.table_w": 0.306, "mh.decor.table_e": 0.315, "mh.tin_cabinet_0": 0.301, "mh.tin_cabinet_2": 0.316, "mh.tin_cabinet_b": 0.316, "mh.tin_cabinet_5": 0.316, "mh.tin_cabinet_7": 0.305, "mh.fireplace_e": 0.31, "mh.armchair": 0.201, "mh.lamp_table_1": 0.202, "mh.coat_stand": 0.218, "mh.boot_rack": 0.296, "mh.boot_rack.boots": 0.0, "mh.bed": 0.223, "mh.curtain_alcove": 0.307}, "byPortal": [0.31, 0.31, 0.31]}, "r0.35": {"spawnFree": true, "reachableShare": 0.747, "tilesReached": 314, "tilesNotReached": [[2, 1], [13, 1], [18, 1], [13, 2], [13, 3], [13, 4], [1, 8], [2, 9], [25, 10], [25, 11]], "portalNearestReachM": 0.37, "portalFires": true, "pieceNearestM": {"mh.alcove_wall": 0.0, "mh.clock": 0.305, "mh.safe": 0.299, "mh.vane_portrait": 0.343, "mh.sideboard": 0.356, "mh.wardrobe_w": 0.336, "mh.wardrobe_e": 0.327, "mh.bookcase_0": 0.333, "mh.bookcase_b_0": 0.339, "mh.bookcase_2": 0.339, "mh.bookcase_3": 0.339, "mh.bookcase_5": 0.339, "mh.bookcase_b_1": 0.339, "mh.bookcase_6": 0.336, "mh.lamp_table_0": 0.266, "mh.dining_table": 0.355, "mh.decor.table_w": 0.355, "mh.decor.table_e": 0.355, "mh.tin_cabinet_0": 0.35, "mh.tin_cabinet_2": 0.356, "mh.tin_cabinet_b": 0.356, "mh.tin_cabinet_5": 0.356, "mh.tin_cabinet_7": 0.356, "mh.fireplace_e": 0.36, "mh.armchair": 0.219, "mh.lamp_table_1": 0.259, "mh.coat_stand": 0.268, "mh.boot_rack": 0.331, "mh.boot_rack.boots": 0.02, "mh.bed": 0.25, "mh.curtain_alcove": 0.358}, "byPortal": [0.37, 0.37, 0.35]}, "r0.40": {"spawnFree": true, "reachableShare": 0.723, "tilesReached": 312, "tilesNotReached": [[2, 1], [13, 1], [18, 1], [13, 2], [13, 3], [13, 4], [1, 7], [1, 8], [1, 9], [2, 9], [25, 10], [25, 11]], "portalNearestReachM": 0.41, "portalFires": true, "pieceNearestM": {"mh.alcove_wall": 0.0, "mh.clock": 0.355, "mh.safe": 0.351, "mh.vane_portrait": 0.4, "mh.sideboard": 0.406, "mh.wardrobe_w": 0.387, "mh.wardrobe_e": 0.367, "mh.bookcase_0": 0.379, "mh.bookcase_b_0": 0.399, "mh.bookcase_2": 0.399, "mh.bookcase_3": 0.399, "mh.bookcase_5": 0.399, "mh.bookcase_b_1": 0.399, "mh.bookcase_6": 0.386, "mh.lamp_table_0": 0.31, "mh.dining_table": 0.415, "mh.decor.table_w": 0.407, "mh.decor.table_e": 0.415, "mh.tin_cabinet_0": 0.4, "mh.tin_cabinet_2": 0.416, "mh.tin_cabinet_b": 0.416, "mh.tin_cabinet_5": 0.416, "mh.tin_cabinet_7": 0.403, "mh.fireplace_e": 0.412, "mh.armchair": 0.24, "mh.lamp_table_1": 0.301, "mh.coat_stand": 0.317, "mh.boot_rack": 0.365, "mh.boot_rack.boots": 0.06, "mh.bed": 0.273, "mh.curtain_alcove": 0.408}, "byPortal": [0.41, 0.41, 0.41]}}
+ROOM spots [{"id": "mh.wardrobe_w", "kind": "hide", "variant": "wardrobe", "tile": [1, 3], "tileCentre": [-12.5, 4.5], "piece": "mh.wardrobe_w", "centre": [-12.528, 4.5], "box": [-12.98, 3.734, 0.0, -12.077, 5.266, 2.1], "fromTileM": 0.028, "face": "E", "bodyNearestM": {"r0.30": 0.287, "r0.35": 0.336, "r0.40": 0.387}}, {"id": "mh.wardrobe_e", "kind": "hide", "variant": "wardrobe", "tile": [26, 3], "tileCentre": [12.5, 4.5], "piece": "mh.wardrobe_e", "centre": [12.528, 4.5], "box": [12.077, 3.734, 0.0, 12.98, 5.266, 2.1], "fromTileM": 0.028, "face": "W", "bodyNearestM": {"r0.30": 0.267, "r0.35": 0.327, "r0.40": 0.367}}, {"id": "mh.curtain_alcove", "kind": "hide", "variant": "curtain", "tile": [26, 10], "tileCentre": [12.5, -2.5], "piece": "mh.curtain_alcove", "centre": [12.9, -2.45], "box": [12.82, -2.85, 0.0, 12.98, -2.05, 2.6], "fromTileM": 0.403, "face": "W", "bodyNearestM": {"r0.30": 0.307, "r0.35": 0.358, "r0.40": 0.408}}]
+Info: Saved as "manor_hall.blend"
+ROOM saved /workspace/job/out/wdi/manor_hall/build/manor_hall.blend 92787314
+ROOM manifest /workspace/job/out/wdi/manor_hall/build/manor_hall.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
++ /opt/blender/blender -b /workspace/job/out/wdi/manor_hall/built.blend --python-exit-code 1 --python /workspace/job/refine/wdi/contract.py -- dump /workspace/job/out/wdi/manor_hall/contract_built.json
+00:01.953  blend            | Read blend: "/workspace/job/out/wdi/manor_hall/built.blend"
+CONTRACT /workspace/job/out/wdi/manor_hall/contract_built.json {'nodes': 8, 'openings': 11, 'models': 10, 'meshy_tris': 10}
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

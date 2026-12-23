@@ -1,0 +1,809 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "rooms",
+ "scene": "manor_hall",
+ "tag": "manor_hall",
+ "tier": 1,
+ "built": "/workspace/job/out/wdi/manor_hall/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 00:50:46",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.1,
+  "import_script": 0.0,
+  "refine": 299.9,
+  "measure_after": 0.8,
+  "checks": 21.6,
+  "pack": 0.4,
+  "save": 5.0,
+  "total": 328.0
+ },
+ "tris_before": {
+  "objects": 81,
+  "tris": 1066349,
+  "tris_with_instances": 1066349
+ },
+ "script": "/workspace/job/refine/wdi/rooms/refine_rooms.py",
+ "refine": {
+  "changed": [
+   {
+    "replaced": [
+     "HM_Collision_room_manor_hall"
+    ],
+    "why": "the walk collision mesh (no material: it rendered as white boxes round every piece); kept, hidden"
+   },
+   {
+    "replaced": [
+     "manor_hall_Wall_S",
+     "manor_hall_Wall_E",
+     "manor_hall_Wall_N",
+     "manor_hall_Wall_W"
+    ],
+    "why": "plaster with lath or brick at the fallen patches (setkit vic.plaster_wall)"
+   },
+   {
+    "what": "walls: hand-laid plaster, damp, soot, fallen patches",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "manor_hall_Floor"
+    ],
+    "why": "separate worn boards or flagstones (setkit)"
+   },
+   {
+    "what": "floor: flagstones with trodden paths",
+    "objects": 5
+   },
+   {
+    "replaced": [
+     "manor_hall_mh_boot_rack_boots"
+    ],
+    "why": "mh.boot_rack.boots: open oak shelving (setkit timber.shelving)"
+   },
+   {
+    "replaced": [
+     "manor_hall_mh_lamp_table_1_flame"
+    ],
+    "why": "the flame cone -> a tallow candle with its flame (setkit metal.candle)"
+   },
+   {
+    "what": "lamp mh_lt_lamp_w: tallow candle on the candlestick",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "manor_hall_mh_lamp_table_0_flame"
+    ],
+    "why": "the flame cone -> a tallow candle with its flame (setkit metal.candle)"
+   },
+   {
+    "what": "lamp mh_lt_lamp_e: tallow candle on the candlestick",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "manor_hall_mh_fireplace_e_glow"
+    ],
+    "why": "the coals' glow box -> a real fire (setkit fire)"
+   },
+   {
+    "what": "hearth mh.fireplace_e: logs, embers and a flame volume",
+    "objects": 3
+   },
+   {
+    "replaced": [
+     "manor_hall_mh_dining_table_flame"
+    ],
+    "why": "the flame cone -> a tallow candle with its flame (setkit metal.candle)"
+   },
+   {
+    "what": "lamp mh_lt_table: tallow candle on the candlestick",
+    "objects": 1
+   },
+   {
+    "what": "ware on the bar and the tables (setkit vic.ware)",
+    "objects": 1
+   },
+   {
+    "what": "grit and dust along the walls (setkit scatter.lumps)",
+    "objects": 4
+   },
+   {
+    "what": "cinders and ash before the hearth",
+    "objects": 4
+   },
+   {
+    "what": "71 bottles, jars, mugs, plates and bowls on the shelves and tables",
+    "objects": 2
+   },
+   {
+    "what": "a folded newspaper on a table",
+    "objects": 1
+   },
+   {
+    "what": "a framed print (print_bridge_river.png) on the N wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (print_landscape_church.png) on the W wall",
+    "objects": 5
+   },
+   {
+    "what": "a drop-dial clock on the E wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (photo_man_cap.png) on the W wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (print_memorial_card.png) on the W wall",
+    "objects": 5
+   },
+   {
+    "what": "1 more glasses, mugs and plates along the bar, a dog's bowl by the hearth",
+    "objects": 1
+   },
+   {
+    "what": "a printed bill (bill_ales.png) on the S wall",
+    "objects": 1
+   },
+   {
+    "what": "a printed bill (bill_reward.png) on the W wall",
+    "objects": 1
+   },
+   {
+    "what": "crates_sacks (catalogue model) against the N wall",
+    "objects": 2
+   },
+   {
+    "what": "a beaded matchboard dado 1.05 m high on every free stretch of wall (setkit vic.matchboard)",
+    "objects": 8
+   },
+   {
+    "what": "spirit casks on a stillage against the S wall (wdi_spirit_casks)",
+    "objects": 2
+   },
+   {
+    "what": "pewter tankards on a hanging rack against the N wall (wdi_tankard_rack)",
+    "objects": 2
+   },
+   {
+    "what": "an iron coal scuttle by the hearth (wdi_spittoon_scuttle)",
+    "objects": 2
+   },
+   {
+    "what": "6 cobwebs in the ceiling corners, at the beam ends and in the inglenook (curves, in code)",
+    "objects": 6
+   },
+   {
+    "what": "a fowling piece on two forged hooks over the fire (wdi_fowling_piece, hooks setkit metal.bar)",
+    "objects": 4
+   },
+   {
+    "what": "two long clay pipes and a lathe-turned glazed tobacco jar on a table (in code)",
+    "objects": 5
+   },
+   {
+    "what": "crumbs and litter under the tables",
+    "objects": 4
+   },
+   {
+    "what": "story round: 5 lore props placed and contact-checked (<= 5 mm), 1 period devices, 10 story cameras",
+    "objects": 15
+   },
+   {
+    "what": "builder materials relit (unlit export tree -> Principled, same image and factor)",
+    "materials": 46
+   }
+  ],
+  "kept": [
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     0.5,
+     6.5,
+     1.6
+    ],
+    "target": [
+     0.5,
+     -7.0,
+     1.2
+    ],
+    "lens": 20.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     -12.3,
+     -6.3,
+     1.8
+    ],
+    "target": [
+     12.3,
+     6.3,
+     1.0
+    ],
+    "lens": 16.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     -10.157,
+     -0.398,
+     1.3
+    ],
+    "target": [
+     -12.755,
+     -0.5,
+     0.8
+    ],
+    "lens": 28.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     -0.654,
+     -3.444,
+     1.6
+    ],
+    "target": [
+     0.185,
+     0.977,
+     0.9
+    ],
+    "lens": 24.0
+   }
+  ],
+  "lights": [
+   {
+    "name": "RF_Manorhall_L_Moon",
+    "watts": 520.0,
+    "note": "the moon through its window; a weak sun for the night outside"
+   },
+   {
+    "name": "RF_Manorhall_L_Lamp_Candle_mh_lt_lamp_w",
+    "watts": 9.0,
+    "at": [
+     -11.5,
+     -1.35,
+     1.108
+    ]
+   },
+   {
+    "name": "RF_Manorhall_L_Lamp_pool_mh_lt_lamp_w",
+    "watts": 60.0,
+    "at": [
+     -11.5,
+     -1.35,
+     1.135
+    ]
+   },
+   {
+    "name": "RF_Manorhall_L_Lamp_Candle_mh_lt_lamp_e",
+    "watts": 9.0,
+    "at": [
+     5.5,
+     1.5,
+     1.086
+    ]
+   },
+   {
+    "name": "RF_Manorhall_L_Lamp_pool_mh_lt_lamp_e",
+    "watts": 60.0,
+    "at": [
+     5.5,
+     1.5,
+     1.114
+    ]
+   },
+   {
+    "name": "RF_Manorhall_L_Fire_Fire_mh_lt_fire_Flame",
+    "watts": 14.29,
+    "at": [
+     -12.74,
+     -0.5,
+     0.328
+    ]
+   },
+   {
+    "name": "RF_Manorhall_L_Fire_key_mh_lt_fire",
+    "watts": 68.4,
+    "at": [
+     -11.655,
+     -0.5,
+     0.52
+    ]
+   },
+   {
+    "name": "RF_Manorhall_L_Lamp_Candle_mh_lt_table",
+    "watts": 9.0,
+    "at": [
+     -0.45,
+     -0.5,
+     1.095
+    ]
+   },
+   {
+    "name": "RF_Manorhall_L_Lamp_pool_mh_lt_table",
+    "watts": 60.0,
+    "at": [
+     -0.45,
+     -0.5,
+     1.127
+    ]
+   },
+   {
+    "name": "RF_Manorhall_L_Fill_room",
+    "watts": 13.77,
+    "at": [
+     0.0,
+     0.0,
+     3.25
+    ]
+   },
+   {
+    "name": "RF_Manorhall_L_Story_kickfill_StoryW_01_insert",
+    "watts": 3.0,
+    "at": [
+     -2.996,
+     6.281,
+     2.49
+    ]
+   },
+   {
+    "name": "RF_Manorhall_L_Story_keyfill_StoryW_02_low",
+    "watts": 63.7,
+    "at": [
+     -2.392,
+     5.392,
+     2.424
+    ]
+   },
+   {
+    "name": "RF_Manorhall_L_Story_kickfill_StoryW_03_insert",
+    "watts": 4.0,
+    "at": [
+     5.378,
+     5.895,
+     1.478
+    ]
+   },
+   {
+    "name": "RF_Manorhall_L_Story_keyfill_StoryW_04_leading",
+    "watts": 80.8,
+    "at": [
+     5.27,
+     -3.721,
+     1.484
+    ]
+   },
+   {
+    "name": "RF_Manorhall_L_Story_kickfill_StoryW_05_insert",
+    "watts": 3.0,
+    "at": [
+     -10.845,
+     6.337,
+     1.546
+    ]
+   },
+   {
+    "name": "RF_Manorhall_L_Story_keyfill_StoryW_06_reveal",
+    "watts": 88.8,
+    "at": [
+     -5.71,
+     4.932,
+     3.532
+    ]
+   },
+   {
+    "name": "RF_Manorhall_L_Story_keyfill_StoryW_07_low",
+    "watts": 56.8,
+    "at": [
+     -1.701,
+     -2.726,
+     1.712
+    ]
+   },
+   {
+    "name": "RF_Manorhall_L_Story_kickfill_StoryW_08_insert",
+    "watts": 5.0,
+    "at": [
+     5.255,
+     6.524,
+     0.399
+    ]
+   },
+   {
+    "name": "RF_Manorhall_L_Story_keyfill_StoryW_09_dutch",
+    "watts": 53.1,
+    "at": [
+     0.629,
+     -0.471,
+     1.469
+    ]
+   },
+   {
+    "name": "RF_Manorhall_L_Story_keyfill_StoryW_10_high",
+    "watts": 90.8,
+    "at": [
+     4.349,
+     -5.276,
+     1.574
+    ]
+   }
+  ],
+  "notes": [
+   "ceiling kept (a flight goes up through it)",
+   "no model (grey boxes left as built): mh.curtain_alcove (Alcove curtain, drawn back into the corner (the hide))",
+   "curtains kept as built (pleated geometry); a cloth-solver pair per window is the next step for tier 0 and 1",
+   "table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+   "step failed: table runner: RuntimeError: no table top found",
+   "triangles in the project's meshes before: 1061741",
+   "the walk GLB is not rebuilt from this file: the refined .blend is for stills and film; refine/wdi/check.sh proves the contract nodes did not move and runs the project's own checks",
+   "steps that failed and were left out: table runner"
+  ]
+ },
+ "added_objects": 144,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_leading",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_reveal",
+   "RF_Cam_Story_08_low",
+   "RF_Cam_Story_09_insert",
+   "RF_Cam_Story_10_dutch",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 162,
+  "tris": 6008265,
+  "tris_with_instances": 6374145
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 14,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "manor_hall_mh_fireplace_e",
+     "top_share": 0.431,
+     "plane_share": 0.486,
+     "thing_share": 0.431,
+     "one_plane": false,
+     "median_m": 2.79
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "manor_hall_Stairs_mh_stairs",
+     "top_share": 0.403,
+     "plane_share": 0.236,
+     "thing_share": 0.403,
+     "one_plane": false,
+     "median_m": 4.74
+    },
+    "RF_Cam_Group": {
+     "miss": 0.007,
+     "objects": 28,
+     "top_object": "RF_Manorhall_Wall_Plaster",
+     "top_share": 0.132,
+     "plane_share": 0.257,
+     "thing_share": 0.069,
+     "one_plane": false,
+     "median_m": 5.8
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 18,
+     "top_object": "manor_hall_Ceiling",
+     "top_share": 0.299,
+     "plane_share": 0.361,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 5.61
+    },
+    "RF_Cam_Story_01_insert": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_Manorhall_Wall_Plaster",
+     "top_share": 0.639,
+     "plane_share": 0.639,
+     "thing_share": 0.181,
+     "one_plane": false,
+     "median_m": 1.8
+    },
+    "RF_Cam_Story_02_low": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_Manorhall_Wall_Plaster",
+     "top_share": 0.507,
+     "plane_share": 0.903,
+     "thing_share": 0.229,
+     "one_plane": false,
+     "median_m": 3.03
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "manor_hall_mh_safe",
+     "top_share": 0.5,
+     "plane_share": 0.5,
+     "thing_share": 0.5,
+     "one_plane": false,
+     "median_m": 1.8
+    },
+    "RF_Cam_Story_04_high": {
+     "miss": 0.0,
+     "objects": 12,
+     "top_object": "RF_Manorhall_Floor_2",
+     "top_share": 0.438,
+     "plane_share": 0.924,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 3.32
+    },
+    "RF_Cam_Story_05_leading": {
+     "miss": 0.0,
+     "objects": 12,
+     "top_object": "RF_Manorhall_Floor_2",
+     "top_share": 0.208,
+     "plane_share": 0.528,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 4.08
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "manor_hall_mh_sideboard",
+     "top_share": 0.653,
+     "plane_share": 1.0,
+     "thing_share": 0.653,
+     "one_plane": true,
+     "median_m": 0.87
+    },
+    "RF_Cam_Story_07_reveal": {
+     "miss": 0.0,
+     "objects": 13,
+     "top_object": "RF_Manorhall_Wall_Plaster",
+     "top_share": 0.708,
+     "plane_share": 0.896,
+     "thing_share": 0.069,
+     "one_plane": false,
+     "median_m": 4.27
+    },
+    "RF_Cam_Story_08_low": {
+     "miss": 0.0,
+     "objects": 17,
+     "top_object": "manor_hall_mh_tin_cabinet_2",
+     "top_share": 0.243,
+     "plane_share": 0.222,
+     "thing_share": 0.243,
+     "one_plane": false,
+     "median_m": 4.94
+    },
+    "RF_Cam_Story_09_insert": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_Manorhall_Floor_2",
+     "top_share": 0.521,
+     "plane_share": 0.708,
+     "thing_share": 0.222,
+     "one_plane": false,
+     "median_m": 0.71
+    },
+    "RF_Cam_Story_10_dutch": {
+     "miss": 0.0,
+     "objects": 15,
+     "top_object": "manor_hall_mh_tin_cabinet_b",
+     "top_share": 0.285,
+     "plane_share": 0.493,
+     "thing_share": 0.285,
+     "one_plane": false,
+     "median_m": 2.68
+    }
+   }
+  },
+  "materials": {
+   "objects": 162,
+   "materials": 143,
+   "fallback_given": {
+    "count": 6,
+    "list": [
+     {
+      "object": "RF_Manorhall_Cinders_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Manorhall_Cinders_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Manorhall_Crumbs_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Manorhall_Crumbs_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Manorhall_Grit_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Manorhall_Grit_1",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 21.5
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 325574186,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "crates_sacks",
+   "section": "scp_sets",
+   "file": "crates_sacks.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "kitchen_chair",
+   "section": "scp_sets",
+   "file": "kitchen_chair.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wdi_fowling_piece",
+   "section": "scp_sets",
+   "file": "wdi_fowling_piece.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wdi_spirit_casks",
+   "section": "scp_sets",
+   "file": "wdi_spirit_casks.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wdi_spittoon_scuttle",
+   "section": "scp_sets",
+   "file": "wdi_spittoon_scuttle.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wdi_tankard_rack",
+   "section": "scp_sets",
+   "file": "wdi_tankard_rack.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 93 objects, 1066349 triangles, 0 cameras",
+  "4s step ok: shell: walls",
+  "4s note: ceiling kept (a flight goes up through it)",
+  "4s step ok: shell: ceiling",
+  "36s step ok: shell: floor",
+  "36s step ok: grey box mh.boot_rack.boots",
+  "36s step ok: grey box mh.curtain_alcove",
+  "36s note: no model (grey boxes left as built): mh.curtain_alcove (Alcove curtain, drawn back into the corner (the hide))",
+  "36s step ok: candle mh_lt_lamp_w",
+  "36s step ok: candle mh_lt_lamp_e",
+  "37s step ok: hearth dress mh.fireplace_e",
+  "37s step ok: fire mh_lt_fire",
+  "37s step ok: candle mh_lt_table",
+  "37s step ok: bar cloth",
+  "37s note: curtains kept as built (pleated geometry); a cloth-solver pair per window is the next step for tier 0 and 1",
+  "37s note: table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+  "38s step ok: ware",
+  "38s step ok: grit",
+  "38s step ok: cinders",
+  "40s step ok: shelf and table ware",
+  "43s step ok: newspaper",
+  "43s step ok: print 0",
+  "43s step ok: print 1",
+  "43s step ok: wall clock",
+  "43s step ok: print 3",
+  "43s step ok: print 4",
+  "43s step ok: bar ware",
+  "43s step ok: bill 0",
+  "43s step ok: bill 1",
+  "44s prop RF_manor_hall_crates_sacks: 1 objects from crates_sacks.glb",
+  "44s step ok: clutter crates_sacks",
+  "45s step ok: dado",
+  "45s step ok: wall posts",
+  "53s prop RF_manor_hall_wdi_spirit_casks: 1 objects from wdi_spirit_casks.glb",
+  "53s step ok: wdi_spirit_casks",
+  "58s prop RF_manor_hall_wdi_tankard_rack: 1 objects from wdi_tankard_rack.glb",
+  "58s step ok: wdi_tankard_rack",
+  "69s prop RF_manor_hall_wdi_spittoon_scuttle: 1 objects from wdi_spittoon_scuttle.glb",
+  "69s step ok: coal scuttle",
+  "69s step ok: cobwebs",
+  "70s prop RF_manor_hall_wdi_fowling_piece: 1 objects from wdi_fowling_piece.glb",
+  "70s step ok: fowling piece",
+  "70s step ok: clay pipes",
+  "70s note: step failed: table runner: RuntimeError: no table top found",
+  "70s Traceback (most recent call last):\n  File \"/workspace/job/refine/wdi/wdi_common.py\", line 111, in step\n    out = fn(*a, **kw)\n  File \"/workspace/job/refine/wdi/rooms/refine_rooms.py\", line 1318, in runner\n    raise RuntimeError(\"no table top found\")\nRuntimeError: no table top found\n",
+  "70s step ok: crumbs",
+  "70s step ok: dress",
+  "135s prop RF_manor_hall_kitchen_chair: 1 objects from kitchen_chair.glb",
+  "136s interface: found 0 devices: ",
+  "300s storycam: plan: 2 shots (14 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_insert, RF_Cam_StoryW_02_low, RF_Cam_StoryW_03_insert, RF_Cam_StoryW_04_leading, RF_Cam_StoryW_05_insert, RF_Cam_StoryW_06_reveal, RF_Cam_StoryW_07_low, RF_Cam_StoryW_08_insert, RF_Cam_StoryW_09_dutch, RF_Cam_StoryW_10_high, RF_Cam_Wide)",
+  "300s step ok: story",
+  "300s step ok: relight",
+  "323s checks: 14 cameras looked through, 0 re-aimed, 0 left out",
+  "323s checks: 0 images relinked, 0 missing, 6 objects given a fallback material, 0 black materials",
+  "328s saved refined.blend: 1066349 -> 6008265 triangles, 144 objects added"
+ ]
+}

@@ -1,0 +1,86 @@
+00:01.776  blend            | Read blend: "/workspace/job/out/wdi/manor_hall/built.blend"
+[rf    0s] built scene: 93 objects, 1066349 triangles, 0 cameras
+[rf    4s] step ok: shell: walls
+[rf    4s] note: ceiling kept (a flight goes up through it)
+[rf    4s] step ok: shell: ceiling
+[rf   36s] step ok: shell: floor
+[rf   36s] step ok: grey box mh.boot_rack.boots
+[rf   36s] step ok: grey box mh.curtain_alcove
+[rf   36s] note: no model (grey boxes left as built): mh.curtain_alcove (Alcove curtain, drawn back into the corner (the hide))
+[rf   36s] step ok: candle mh_lt_lamp_w
+[rf   36s] step ok: candle mh_lt_lamp_e
+[rf   37s] step ok: hearth dress mh.fireplace_e
+[rf   37s] step ok: fire mh_lt_fire
+[rf   37s] step ok: candle mh_lt_table
+[rf   37s] step ok: bar cloth
+[rf   37s] note: curtains kept as built (pleated geometry); a cloth-solver pair per window is the next step for tier 0 and 1
+[rf   37s] note: table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top
+[rf   38s] step ok: ware
+[rf   38s] step ok: grit
+[rf   38s] step ok: cinders
+[rf   40s] step ok: shelf and table ware
+[rf   43s] step ok: newspaper
+[rf   43s] step ok: print 0
+[rf   43s] step ok: print 1
+[rf   43s] step ok: wall clock
+[rf   43s] step ok: print 3
+[rf   43s] step ok: print 4
+[rf   43s] step ok: bar ware
+[rf   43s] step ok: bill 0
+[rf   43s] step ok: bill 1
+00:51:30 | INFO: Data are loaded, start creating Blender stuff
+00:51:30 | INFO: Blender create Mesh node 0
+00:51:30 | INFO: glTF import finished in 0.29s
+[rf   44s] prop RF_manor_hall_crates_sacks: 1 objects from crates_sacks.glb
+[rf   44s] step ok: clutter crates_sacks
+[rf   45s] step ok: dado
+[rf   45s] step ok: wall posts
+00:51:35 | INFO: Data are loaded, start creating Blender stuff
+00:51:35 | INFO: Blender create Mesh node 0
+00:51:39 | INFO: glTF import finished in 3.94s
+[rf   53s] prop RF_manor_hall_wdi_spirit_casks: 1 objects from wdi_spirit_casks.glb
+[rf   53s] step ok: wdi_spirit_casks
+00:51:39 | INFO: Data are loaded, start creating Blender stuff
+00:51:39 | INFO: Blender create Mesh node 0
+00:51:44 | INFO: glTF import finished in 4.93s
+[rf   58s] prop RF_manor_hall_wdi_tankard_rack: 1 objects from wdi_tankard_rack.glb
+[rf   58s] step ok: wdi_tankard_rack
+00:51:44 | INFO: Data are loaded, start creating Blender stuff
+00:51:44 | INFO: Blender create Mesh node 0
+00:51:56 | INFO: glTF import finished in 11.19s
+[rf   69s] prop RF_manor_hall_wdi_spittoon_scuttle: 1 objects from wdi_spittoon_scuttle.glb
+[rf   69s] step ok: coal scuttle
+[rf   69s] step ok: cobwebs
+00:51:56 | INFO: Data are loaded, start creating Blender stuff
+00:51:56 | INFO: Blender create Mesh node 0
+00:51:56 | INFO: glTF import finished in 0.53s
+[rf   70s] prop RF_manor_hall_wdi_fowling_piece: 1 objects from wdi_fowling_piece.glb
+[rf   70s] step ok: fowling piece
+[rf   70s] step ok: clay pipes
+[rf   70s] note: step failed: table runner: RuntimeError: no table top found
+[rf   70s] Traceback (most recent call last):
+  File "/workspace/job/refine/wdi/wdi_common.py", line 111, in step
+    out = fn(*a, **kw)
+  File "/workspace/job/refine/wdi/rooms/refine_rooms.py", line 1318, in runner
+    raise RuntimeError("no table top found")
+RuntimeError: no table top found
+
+[rf   70s] step ok: crumbs
+[rf   70s] step ok: dress
+00:53:01 | INFO: Data are loaded, start creating Blender stuff
+00:53:01 | INFO: Blender create Mesh node 0
+00:53:01 | INFO: glTF import finished in 0.12s
+[rf  135s] prop RF_manor_hall_kitchen_chair: 1 objects from kitchen_chair.glb
+[rf  136s] interface: found 0 devices: 
+[rf  300s] storycam: plan: 2 shots (14 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_insert, RF_Cam_StoryW_02_low, RF_Cam_StoryW_03_insert, RF_Cam_StoryW_04_leading, RF_Cam_StoryW_05_insert, RF_Cam_StoryW_06_reveal, RF_Cam_StoryW_07_low, RF_Cam_StoryW_08_insert, RF_Cam_StoryW_09_dutch, RF_Cam_StoryW_10_high, RF_Cam_Wide)
+[rf  300s] step ok: story
+[rf  300s] step ok: relight
+[rf  323s] checks: 14 cameras looked through, 0 re-aimed, 0 left out
+[rf  323s] checks: 0 images relinked, 0 missing, 6 objects given a fallback material, 0 black materials
+Info: Packed 55 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  328s] saved refined.blend: 1066349 -> 6008265 triangles, 144 objects added
+[rf  328s] REFINE OK manor_hall in 328s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
