@@ -1,0 +1,456 @@
+{
+  "game": "lira-calyx",
+  "location": "small-room",
+  "scene": "end-written",
+  "materials": {
+    "plaster": {
+      "color": [
+        0.796,
+        0.741,
+        0.612
+      ],
+      "roughness": 0.9
+    },
+    "floorboard": {
+      "color": [
+        0.361,
+        0.275,
+        0.188
+      ],
+      "roughness": 0.8
+    },
+    "beam": {
+      "color": [
+        0.165,
+        0.125,
+        0.094
+      ],
+      "roughness": 0.85
+    },
+    "furniture": {
+      "color": [
+        0.29,
+        0.188,
+        0.125
+      ],
+      "roughness": 0.75
+    },
+    "linen": {
+      "color": [
+        0.91,
+        0.863,
+        0.753
+      ],
+      "roughness": 0.95
+    },
+    "window": {
+      "color": [
+        0.847,
+        0.878,
+        0.91
+      ],
+      "roughness": 0.1,
+      "emission": 0.6
+    },
+    "door": {
+      "color": [
+        0.227,
+        0.157,
+        0.094
+      ],
+      "roughness": 0.8
+    },
+    "bulb": {
+      "color": [
+        1.0,
+        0.878,
+        0.627
+      ],
+      "roughness": 0.3,
+      "emission": 5.0
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        8,
+        6,
+        0.1
+      ],
+      "location": [
+        0,
+        0,
+        -0.05
+      ],
+      "material": "floorboard"
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        8,
+        6,
+        0.15
+      ],
+      "location": [
+        0,
+        0,
+        3.075
+      ],
+      "material": "beam"
+    },
+    {
+      "id": "wall-north-w",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        3.3,
+        0.2,
+        3
+      ],
+      "location": [
+        -2.35,
+        3.1,
+        1.5
+      ],
+      "material": "plaster"
+    },
+    {
+      "id": "wall-north-e",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        3.5,
+        0.2,
+        3
+      ],
+      "location": [
+        2.25,
+        3.1,
+        1.5
+      ],
+      "material": "plaster"
+    },
+    {
+      "id": "wall-north-sill",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1.2,
+        0.2,
+        1.1
+      ],
+      "location": [
+        -0.1,
+        3.1,
+        0.55
+      ],
+      "material": "plaster"
+    },
+    {
+      "id": "wall-north-head",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1.2,
+        0.2,
+        0.7
+      ],
+      "location": [
+        -0.1,
+        3.1,
+        2.65
+      ],
+      "material": "plaster"
+    },
+    {
+      "id": "window",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        1.2,
+        0.05,
+        1.2
+      ],
+      "location": [
+        -0.1,
+        3.05,
+        1.7
+      ],
+      "material": "window",
+      "collide": false
+    },
+    {
+      "id": "wall-west-n",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.2,
+        4.1,
+        3
+      ],
+      "location": [
+        -4.1,
+        0.95,
+        1.5
+      ],
+      "material": "plaster"
+    },
+    {
+      "id": "wall-west-s",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.2,
+        0.9,
+        3
+      ],
+      "location": [
+        -4.1,
+        -2.55,
+        1.5
+      ],
+      "material": "plaster"
+    },
+    {
+      "id": "wall-west-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.2,
+        1.0,
+        0.9
+      ],
+      "location": [
+        -4.1,
+        -1.6,
+        2.55
+      ],
+      "material": "plaster"
+    },
+    {
+      "id": "door",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        0.06,
+        1.0,
+        2.1
+      ],
+      "location": [
+        -4.0,
+        -1.6,
+        1.05
+      ],
+      "material": "door",
+      "collide": false
+    },
+    {
+      "id": "wall-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.2,
+        6,
+        3
+      ],
+      "location": [
+        4.1,
+        0,
+        1.5
+      ],
+      "material": "plaster"
+    },
+    {
+      "id": "wall-south",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        8,
+        0.2,
+        3
+      ],
+      "location": [
+        0,
+        -3.1,
+        1.5
+      ],
+      "material": "plaster"
+    },
+    {
+      "id": "desk",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        1.4,
+        0.75,
+        0.75
+      ],
+      "location": [
+        0,
+        1.4,
+        0.375
+      ],
+      "material": "furniture"
+    },
+    {
+      "id": "chair",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.45,
+        0.45,
+        0.95
+      ],
+      "location": [
+        0.9,
+        1.0,
+        0.475
+      ],
+      "material": "furniture"
+    },
+    {
+      "id": "bed",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        1.0,
+        2.0,
+        0.5
+      ],
+      "location": [
+        3.3,
+        1.6,
+        0.25
+      ],
+      "material": "linen"
+    },
+    {
+      "id": "bed-head",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        1.1,
+        0.08,
+        0.9
+      ],
+      "location": [
+        3.3,
+        2.65,
+        0.45
+      ],
+      "material": "furniture"
+    },
+    {
+      "id": "radio-cabinet",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.8,
+        0.45,
+        1.0
+      ],
+      "location": [
+        -3.4,
+        2.5,
+        0.5
+      ],
+      "material": "furniture"
+    },
+    {
+      "id": "bulb",
+      "shape": "sphere",
+      "role": "trim",
+      "size_m": [
+        0.12,
+        0.12,
+        0.12
+      ],
+      "location": [
+        0,
+        0.6,
+        2.55
+      ],
+      "material": "bulb",
+      "collide": false
+    },
+    {
+      "id": "beam-1",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.2,
+        6,
+        0.2
+      ],
+      "location": [
+        -2.6,
+        0,
+        2.9
+      ],
+      "material": "beam"
+    },
+    {
+      "id": "beam-2",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.2,
+        6,
+        0.2
+      ],
+      "location": [
+        0,
+        0,
+        2.9
+      ],
+      "material": "beam"
+    },
+    {
+      "id": "beam-3",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.2,
+        6,
+        0.2
+      ],
+      "location": [
+        2.6,
+        0,
+        2.9
+      ],
+      "material": "beam"
+    }
+  ],
+  "light_colors": {
+    "desk-lamp": [
+      1.0,
+      0.812,
+      0.502
+    ],
+    "night-window": [
+      0.314,
+      0.376,
+      0.627
+    ]
+  },
+  "player_start": {
+    "location": [
+      -0.5,
+      -1.2,
+      0
+    ],
+    "facing_deg": 0
+  },
+  "interactions": [
+    {
+      "prop": "journal",
+      "verb": "Close the book, or keep going"
+    }
+  ]
+}

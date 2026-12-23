@@ -1,0 +1,107 @@
+{
+  "assets": [
+    {
+      "name": "journal",
+      "glb": "models/field-journal.glb",
+      "target_height_m": 0.24,
+      "location": [
+        0.1,
+        1.3,
+        0.75
+      ],
+      "rotation_deg": [
+        90,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "lamp",
+      "glb": "models/hand-lamp.glb",
+      "target_height_m": 0.32,
+      "location": [
+        -0.5,
+        1.5,
+        0.75
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "morning-window",
+      "type": "AREA",
+      "location": [
+        -0.1,
+        3.4,
+        1.7
+      ],
+      "energy": 250,
+      "size": 1.2,
+      "look_at": [
+        0.5,
+        0,
+        0.3
+      ]
+    },
+    {
+      "name": "morning-sun",
+      "type": "SUN",
+      "location": [
+        0,
+        20,
+        10
+      ],
+      "energy": 2.0,
+      "size": 1.0,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      1.2,
+      -2.7,
+      2.3
+    ],
+    "look_at": [
+      -0.3,
+      1.4,
+      0.9
+    ],
+    "lens_mm": 31
+  },
+  "world": {
+    "color": [
+      0.878,
+      0.831,
+      0.722
+    ],
+    "strength": 0.4
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "end-in-time.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "end-in-time.blend",
+    "glb": "end-in-time.glb",
+    "include_floor": false
+  }
+}
