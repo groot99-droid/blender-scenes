@@ -1,0 +1,341 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "rdwe_gods",
+ "scene": "rdwe_god_thanatos",
+ "tag": "rdwe_god_thanatos",
+ "tier": 2,
+ "built": "/workspace/job/out/lot/rdwe_god_thanatos/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 15:53:23",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.1,
+  "import_script": 0.0,
+  "refine": 515.8,
+  "measure_after": 0.1,
+  "checks": 11.2,
+  "patch": 0.0,
+  "pack": 0.0,
+  "save": 0.5,
+  "total": 527.8
+ },
+ "tris_before": {
+  "objects": 103,
+  "tris": 278315,
+  "tris_with_instances": 278315
+ },
+ "script": "/workspace/job/refine/lot/rdwe_gods/refine_rdwe_gods.py",
+ "refine": {
+  "changed": [
+   "1 sign atlas(es) re-lettered in real typefaces, same layout and boards (Thanatos_Placard): 1 texture slots swapped",
+   "on the floor: 160 petals, 36 wax drips by the lamps, 24 spent matches",
+   "1330 motes of dust and fluff along the foot of the walls",
+   "a velvet throw, folded in four, laid across the foot of the bed (setkit.cloth: real folds, solved)",
+   "an open book on the table by the bed, its pages a dream journal set in a real serif (8 lines) and the god's name in Greek capitals",
+   "gentle wear (corner grime, patches, roughness, fine bump at 45 %) in 33 of the room's own shell materials; the god furniture's untouched",
+   "film light: the world's fill cut to 35% so the scene's own lamps model the room",
+   "story: rdwe_god_thanatos_plaque.png printed on Placard's face",
+   "story: rdwe_god_thanatos_plaque.png printed on Placard_x's face",
+   "story round: 0 lore props, 0 devices, 7 story cameras (12 RF_Cam_* in all) from 6 beats of rdwe_gods/story/rdwe_god_thanatos.json"
+  ],
+  "kept": [
+   "the god furniture, the Higgs props, the stars, the trims and every layout empty: untouched"
+  ],
+  "cameras": [
+   "RF_Cam_Wide",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Detail",
+   "RF_Cam_Close_Book"
+  ],
+  "lights": [],
+  "notes": [
+   "scene read: 103 Art meshes, 41 materials, 53 colliders from COL_ objects, 6 layout points, 13 lights that render, 0 cameras",
+   "a god room: refined lightly. The god furniture (Higgs sets, reduced game copies) and the room's own trims, stars and glow are kept as built",
+   "story devices found: ",
+   "story prop card (card) left out: no surface near TH-01_bedside_table_N took it without touching something",
+   "story beat card: its focus @prop:card is not in the file (a prop left out?)",
+   "no Poly Haven asset was added by this script",
+   "left out: soft furnishings (rumpled sheets, a dropped robe): cloth needs setkit.cloth solves, ask the lead"
+  ],
+  "checks": {
+   "story_props": {
+    "card": "not placed"
+   },
+   "story": {
+    "beats": 6,
+    "props": 0,
+    "cameras": [
+     "RF_Cam_Story_01_establishing",
+     "RF_Cam_Story_02_leading",
+     "RF_Cam_Story_03_low",
+     "RF_Cam_Story_04_high",
+     "RF_Cam_Story_05_high",
+     "RF_Cam_Story_06_insert",
+     "RF_Cam_Story_07_insert"
+    ],
+    "rf_cameras": 12,
+    "hazards": []
+   }
+  }
+ },
+ "added_objects": 53,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Close_Book",
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_leading",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_insert",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 141,
+  "tris": 418163,
+  "tris_with_instances": 449835
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 12,
+   "reaimed": [],
+   "skipped": [
+    {
+     "camera": "RF_Cam_Wide",
+     "why": "93% of the frame looks at nothing",
+     "aims_tried": 2
+    }
+   ],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Close_Book": {
+     "miss": 0.125,
+     "objects": 6,
+     "top_object": "TH-03_dresser",
+     "top_share": 0.243,
+     "plane_share": 0.264,
+     "thing_share": 0.243,
+     "one_plane": false,
+     "median_m": 0.72
+    },
+    "RF_Cam_Detail": {
+     "miss": 0.153,
+     "objects": 5,
+     "top_object": "Apse_Walls",
+     "top_share": 0.667,
+     "plane_share": 0.333,
+     "thing_share": 0.139,
+     "one_plane": false,
+     "median_m": 2.76
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.25,
+     "objects": 10,
+     "top_object": "Nave_Column_Band",
+     "top_share": 0.222,
+     "plane_share": 0.208,
+     "thing_share": 0.069,
+     "one_plane": false,
+     "median_m": 4.66
+    },
+    "RF_Cam_Group": {
+     "miss": 0.181,
+     "objects": 12,
+     "top_object": "Apse_Walls",
+     "top_share": 0.222,
+     "plane_share": 0.236,
+     "thing_share": 0.146,
+     "one_plane": false,
+     "median_m": 5.64
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.931,
+     "objects": 3,
+     "top_object": "Apse_Column_Band",
+     "top_share": 0.028,
+     "plane_share": 0.049,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 13.29,
+     "blank": "93% of the frame looks at nothing"
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.132,
+     "objects": 11,
+     "top_object": "Apse_Walls",
+     "top_share": 0.354,
+     "plane_share": 0.368,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 6.69
+    },
+    "RF_Cam_Story_02_leading": {
+     "miss": 0.25,
+     "objects": 17,
+     "top_object": "Nave_Wall_Cream",
+     "top_share": 0.167,
+     "plane_share": 0.278,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 5.82
+    },
+    "RF_Cam_Story_03_low": {
+     "miss": 0.118,
+     "objects": 9,
+     "top_object": "Apse_Walls",
+     "top_share": 0.417,
+     "plane_share": 0.361,
+     "thing_share": 0.118,
+     "one_plane": false,
+     "median_m": 3.43
+    },
+    "RF_Cam_Story_04_high": {
+     "miss": 0.243,
+     "objects": 10,
+     "top_object": "Apse_Walls",
+     "top_share": 0.257,
+     "plane_share": 0.451,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 4.29
+    },
+    "RF_Cam_Story_05_high": {
+     "miss": 0.243,
+     "objects": 11,
+     "top_object": "Apse_Walls",
+     "top_share": 0.333,
+     "plane_share": 0.326,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 6.35
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.312,
+     "objects": 3,
+     "top_object": "Nave_Floor_Checker",
+     "top_share": 0.597,
+     "plane_share": 0.597,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 2.23
+    },
+    "RF_Cam_Story_07_insert": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "DoorLeaf_Thanatos_Exit",
+     "top_share": 0.785,
+     "plane_share": 0.826,
+     "thing_share": 0.097,
+     "one_plane": false,
+     "median_m": 1.04
+    }
+   }
+  },
+  "materials": {
+   "objects": 102,
+   "materials": 44,
+   "fallback_given": {
+    "count": 3,
+    "list": [
+     {
+      "object": "RF_RdweGodThanatos_Drips_Wax",
+      "kind": "default"
+     },
+     {
+      "object": "RF_RdweGodThanatos_Dust",
+      "kind": "default"
+     },
+     {
+      "object": "RF_RdweGodThanatos_Flakes_Petals",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 11.1
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 37647226,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 286 objects, 278315 triangles, 0 cameras",
+  "0s changed: 1 sign atlas(es) re-lettered in real typefaces, same layout and boards (Thanatos_Placard): 1 texture slots swapped",
+  "0s note: scene read: 103 Art meshes, 41 materials, 53 colliders from COL_ objects, 6 layout points, 13 lights that render, 0 cameras",
+  "0s note: a god room: refined lightly. The god furniture (Higgs sets, reduced game copies) and the room's own trims, stars and glow are kept as built",
+  "1s changed: on the floor: 160 petals, 36 wax drips by the lamps, 24 spent matches",
+  "1s changed: 1330 motes of dust and fluff along the foot of the walls",
+  "490s changed: a velvet throw, folded in four, laid across the foot of the bed (setkit.cloth: real folds, solved)",
+  "491s changed: an open book on the table by the bed, its pages a dream journal set in a real serif (8 lines) and the god's name in Greek capitals",
+  "491s changed: gentle wear (corner grime, patches, roughness, fine bump at 45 %) in 33 of the room's own shell materials; the god furniture's untouched",
+  "491s changed: film light: the world's fill cut to 35% so the scene's own lamps model the room",
+  "492s changed: story: rdwe_god_thanatos_plaque.png printed on Placard's face",
+  "492s changed: story: rdwe_god_thanatos_plaque.png printed on Placard_x's face",
+  "492s interface: found 0 devices: ",
+  "492s note: story devices found: ",
+  "493s note: story prop card (card) left out: no surface near TH-01_bedside_table_N took it without touching something",
+  "493s note: story beat card: its focus @prop:card is not in the file (a prop left out?)",
+  "498s story: camera try place/establishing: 240 candidates, placed, 4.5s",
+  "499s story: camera try nave/leading: 22 candidates, placed, 0.9s",
+  "503s story: camera try statue/low: 192 candidates, placed, 3.5s",
+  "505s story: camera try door/reveal: 120 candidates, none, 2.3s",
+  "506s story: camera try door/high: 64 candidates, placed, 1.2s",
+  "507s story: camera try bed/high: 64 candidates, placed, 0.9s",
+  "511s story: camera try butterflies/insert: 140 candidates, placed, 4.0s",
+  "512s story: camera try statue/silhouette: 96 candidates, none, 1.3s",
+  "516s story: camera try door/insert: 105 candidates, placed, 3.4s",
+  "516s story: cameras: 7 story shots placed (budget 9, 5 kept)",
+  "516s changed: story round: 0 lore props, 0 devices, 7 story cameras (12 RF_Cam_* in all) from 6 beats of rdwe_gods/story/rdwe_god_thanatos.json",
+  "516s note: no Poly Haven asset was added by this script",
+  "516s note: left out: soft furnishings (rumpled sheets, a dropped robe): cloth needs setkit.cloth solves, ask the lead",
+  "527s checks: 12 cameras looked through, 0 re-aimed, 1 left out",
+  "527s checks: 0 images relinked, 0 missing, 3 objects given a fallback material, 0 black materials",
+  "528s saved refined.blend: 278315 -> 418163 triangles, 53 objects added"
+ ]
+}
