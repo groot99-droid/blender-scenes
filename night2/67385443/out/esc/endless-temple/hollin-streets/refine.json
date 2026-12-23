@@ -1,0 +1,436 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "endless-temple",
+ "scene": "endless-temple/hollin-streets",
+ "tag": "hollin_streets",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/endless-temple/hollin-streets/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 16:36:23",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 16.9,
+  "measure_after": 0.1,
+  "checks": 0.3,
+  "patch": 0.0,
+  "pack": 0.0,
+  "save": 0.5,
+  "total": 18.2
+ },
+ "tris_before": {
+  "objects": 26,
+  "tris": 362,
+  "tris_with_instances": 362
+ },
+ "script": "/workspace/job/refine/esc/endless_temple/refine_endless_temple.py",
+ "refine": {
+  "fits": {
+   "umbrella": {
+    "model_dims_m": [
+     1.1,
+     1.178,
+     1.138
+    ],
+    "box_m": [
+     1.1,
+     1.1,
+     0.95
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.8348,
+    "worst_side_ratio": 1.2
+   }
+  },
+  "changed": [
+   "cobbles -> part of the ground sheet (stone)",
+   "gutter-north -> water surface over a lowered bed",
+   "gutter-south -> water surface over a lowered bed",
+   "houses-north-west -> bevelled solid, stone",
+   "roof-north-west -> bevelled solid, stone",
+   "houses-north-mid -> bevelled solid, plaster",
+   "roof-north-mid -> bevelled solid, stone",
+   "houses-north-east -> bevelled solid, stone",
+   "roof-north-east -> bevelled solid, stone",
+   "houses-south-west -> bevelled solid, stone",
+   "roof-south-west -> bevelled solid, stone",
+   "houses-south-mid -> bevelled solid, plaster",
+   "roof-south-mid -> bevelled solid, stone",
+   "houses-south-east -> bevelled solid, stone",
+   "roof-south-east -> bevelled solid, stone",
+   "office -> bevelled solid, stone",
+   "bell-tower -> bevelled solid, stone",
+   "tower-spire -> bevelled solid, stone",
+   "tower-slats -> bevelled solid, wood",
+   "office-door -> bevelled solid, wood",
+   "prop umbrella -> model clerk-umbrella",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "set dressing: 6 of 6 pieces placed",
+   "air: a thin haze, so beams and distance show",
+   "story: 2 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 5 story cameras"
+  ],
+  "kept": [
+   "lamp-window-a: kept as built (emissive glass)",
+   "lamp-window-b: kept as built (emissive glass)",
+   "lamp-window-c: kept as built (emissive glass)",
+   "lamp-window-d: kept as built (emissive glass)",
+   "office-window: kept as built (emissive glass)",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     31.191,
+     -2.628,
+     3.2
+    ],
+    "look_at": [
+     43.6,
+     2.0,
+     1.0
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_hollin_streets",
+    "why": "the place from a little above head height",
+    "openness": 9.58
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     43.663,
+     -1.099,
+     1.452
+    ],
+    "look_at": [
+     43.6,
+     2.0,
+     0.522
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_hollin_streets",
+    "why": "close on 'umbrella' (1 interactions)",
+    "openness": 4.88
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -55.0,
+     0.0,
+     1.6
+    ],
+    "look_at": [
+     44.0,
+     0.0,
+     4.0
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s3_hollin_streets",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 9.41
+   },
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_dutch",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_reveal"
+  ],
+  "lights": [
+   {
+    "scene": "s3_hollin_streets",
+    "key": "storm-light",
+    "type": "SUN",
+    "energy": 0.6,
+    "world_strength": 0.35,
+    "lights": 4,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "exposure: every scene +0.8 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "still blockout primitives: lamp-window-a, lamp-window-b, lamp-window-c, lamp-window-d, office-window",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 1 (entrance, arrival) not placed: foreground covers 40% of the frame x6, foreground covers 44% of the frame x2",
+   "storycam: shot 2 (leading, street) not placed: no candidates",
+   "storycam: shot 3 (establishing, street) not placed: subject blocked x48, too few things in frame x12, against or inside geometry x6",
+   "storycam: shot 5 (insert, gutter) not placed: outside the set x220, subject blocked x20",
+   "storycam: shot 7 (ots, door) not placed: a blank wall x69, subject blocked x51, against or inside geometry x41",
+   "storycam: shot 8 (silhouette, window) not placed: inside a closed mesh x8, subject share 0.67 off x2, subject share 0.64 off x1"
+  ]
+ },
+ "added_objects": 66,
+ "cameras": {
+  "kept": [
+   "s3_hollin_streets"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_dutch",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_reveal",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 47,
+  "tris": 469478,
+  "tris_with_instances": 469478
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 9,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_hollin_streets_Ground",
+     "top_share": 0.521,
+     "plane_share": 0.646,
+     "thing_share": 0.188,
+     "one_plane": false,
+     "median_m": 4.4
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.097,
+     "objects": 16,
+     "top_object": "RF_hollin_streets_Ground",
+     "top_share": 0.299,
+     "plane_share": 0.368,
+     "thing_share": 0.25,
+     "one_plane": false,
+     "median_m": 12.06
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_hollin_streets_Ground",
+     "top_share": 0.347,
+     "plane_share": 0.403,
+     "thing_share": 0.264,
+     "one_plane": false,
+     "median_m": 11.09
+    },
+    "RF_Cam_Story_01_low": {
+     "miss": 0.688,
+     "objects": 3,
+     "top_object": "RF_hollin_streets_Solid_bell-tower",
+     "top_share": 0.271,
+     "plane_share": 0.16,
+     "thing_share": 0.271,
+     "one_plane": false,
+     "median_m": 7.59
+    },
+    "RF_Cam_Story_02_insert": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_hollin_streets_Ground",
+     "top_share": 0.597,
+     "plane_share": 0.694,
+     "thing_share": 0.125,
+     "one_plane": false,
+     "median_m": 3.82
+    },
+    "RF_Cam_Story_03_dutch": {
+     "miss": 0.556,
+     "objects": 4,
+     "top_object": "RF_hollin_streets_Solid_bell-tower",
+     "top_share": 0.208,
+     "plane_share": 0.188,
+     "thing_share": 0.208,
+     "one_plane": false,
+     "median_m": 14.03
+    },
+    "RF_Cam_Story_04_high": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_hollin_streets_Ground",
+     "top_share": 0.507,
+     "plane_share": 0.569,
+     "thing_share": 0.208,
+     "one_plane": false,
+     "median_m": 4.95
+    },
+    "RF_Cam_Story_05_reveal": {
+     "miss": 0.146,
+     "objects": 9,
+     "top_object": "RF_hollin_streets_Solid_houses-south-mid",
+     "top_share": 0.618,
+     "plane_share": 0.708,
+     "thing_share": 0.618,
+     "one_plane": false,
+     "median_m": 3.1
+    },
+    "s3_hollin_streets": {
+     "miss": 0.097,
+     "objects": 15,
+     "top_object": "RF_hollin_streets_Ground",
+     "top_share": 0.306,
+     "plane_share": 0.368,
+     "thing_share": 0.25,
+     "one_plane": false,
+     "median_m": 9.82
+    }
+   }
+  },
+  "materials": {
+   "objects": 47,
+   "materials": 15,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.3
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 29887401,
+ "polyhaven": [
+  {
+   "id": "wine_barrel_01",
+   "type": "model",
+   "title": "Wine Barrel 01",
+   "authors": "James Ray Cock",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wine_barrel_01",
+   "in_catalogue": true,
+   "files": [
+    "wine_barrel_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "wooden_bucket_01",
+   "type": "model",
+   "title": "Wooden Bucket 01",
+   "authors": "James Ray Cock",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wooden_bucket_01",
+   "in_catalogue": true,
+   "files": [
+    "wooden_bucket_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "wooden_crate_01",
+   "type": "model",
+   "title": "Wooden Crate 01",
+   "authors": "James Ray Cock",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wooden_crate_01",
+   "in_catalogue": true,
+   "files": [
+    "wooden_crate_01_1k.gltf"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "coster_barrow",
+   "section": "scp_sets",
+   "file": "coster_barrow.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/clerk-umbrella",
+   "section": "esc_comfy",
+   "file": "clerk-umbrella.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wine_barrel_01",
+   "section": "polyhaven",
+   "file": "wine_barrel_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 2
+  },
+  {
+   "id": "wooden_bucket_01",
+   "section": "polyhaven",
+   "file": "wooden_bucket_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "wooden_crate_01",
+   "section": "polyhaven",
+   "file": "wooden_crate_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 2
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 33 objects, 362 triangles, 1 cameras",
+  "0s esc endless-temple/hollin-streets: exterior, 25 pieces, 1 props, 1 scenes, tier 3",
+  "6s ground: 467 x 289 lines, 133455 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m",
+  "8s prop RF_hollin_streets_Prop_umbrella: 1 objects from clerk-umbrella.glb",
+  "9s props: 1 swapped, 0 without a usable model",
+  "9s prop RF_hollin_streets_Dress_00_winebarrel01: 4 objects from wine_barrel_01_1k.gltf",
+  "9s prop RF_hollin_streets_Dress_01_woodencrate01: 3 objects from wooden_crate_01_1k.gltf",
+  "11s prop RF_hollin_streets_Dress_03_costerbarrow: 1 objects from coster_barrow.glb",
+  "11s prop RF_hollin_streets_Dress_04_woodenbucket01: 2 objects from wooden_bucket_01_1k.gltf",
+  "13s interface: found 0 devices: ",
+  "13s storycam: plan: 15 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "13s storycam: set 120.6 x 40.6 x 20.6 m, interior, floor 0.00; 1 doors, 1 entries, 4 lights, 5 lamps, 0 mirrors",
+  "17s storycam: placed 5 of 15 shots (43917 rays)",
+  "18s checks: 9 cameras looked through, 0 re-aimed, 0 left out",
+  "18s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "18s saved refined.blend: 362 -> 469478 triangles, 66 objects added"
+ ]
+}

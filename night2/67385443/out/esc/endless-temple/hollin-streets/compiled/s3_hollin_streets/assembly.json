@@ -1,0 +1,108 @@
+{
+  "assets": [
+    {
+      "name": "umbrella",
+      "glb": "models/clerk-umbrella.glb",
+      "target_height_m": 0.95,
+      "location": [
+        43.6,
+        2.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "storm-light",
+      "type": "SUN",
+      "location": [
+        0.0,
+        0.0,
+        100.0
+      ],
+      "energy": 0.6,
+      "size": 1,
+      "look_at": [
+        20.0,
+        10.0,
+        0.0
+      ]
+    },
+    {
+      "name": "window-a",
+      "type": "POINT",
+      "location": [
+        -41.0,
+        4.0,
+        5.5
+      ],
+      "energy": 200,
+      "size": 0.5
+    },
+    {
+      "name": "window-c",
+      "type": "POINT",
+      "location": [
+        10.0,
+        4.0,
+        5.5
+      ],
+      "energy": 200,
+      "size": 0.5
+    },
+    {
+      "name": "office-lamp",
+      "type": "POINT",
+      "location": [
+        44.0,
+        4.5,
+        5.0
+      ],
+      "energy": 150,
+      "size": 0.5
+    }
+  ],
+  "camera": {
+    "location": [
+      -55.0,
+      0.0,
+      1.5
+    ],
+    "look_at": [
+      44.0,
+      0.0,
+      4.0
+    ],
+    "lens_mm": 24
+  },
+  "world": {
+    "color": [
+      0.12,
+      0.14,
+      0.18
+    ],
+    "strength": 0.35
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_hollin_streets.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_hollin_streets.blend",
+    "glb": "s3_hollin_streets.glb",
+    "include_floor": false
+  }
+}
