@@ -1,0 +1,522 @@
+{
+  "game": "lord-of-the-sea",
+  "location": "counting-house",
+  "scene": "s-the-cup",
+  "materials": {
+    "plank": {
+      "color": [
+        0.18,
+        0.165,
+        0.149
+      ],
+      "roughness": 0.9
+    },
+    "panel": {
+      "color": [
+        0.165,
+        0.141,
+        0.125
+      ],
+      "roughness": 0.8
+    },
+    "ink-blue": {
+      "color": [
+        0.122,
+        0.18,
+        0.29
+      ],
+      "roughness": 0.8
+    },
+    "window-night": {
+      "color": [
+        0.102,
+        0.165,
+        0.267
+      ],
+      "roughness": 0.1,
+      "emission": 0.3
+    },
+    "sea": {
+      "color": [
+        0.063,
+        0.102,
+        0.149
+      ],
+      "roughness": 0.1
+    },
+    "ledger-red": {
+      "color": [
+        0.549,
+        0.169,
+        0.169
+      ],
+      "roughness": 0.8
+    },
+    "shelf-paper": {
+      "color": [
+        0.784,
+        0.749,
+        0.651
+      ],
+      "roughness": 0.9
+    },
+    "porcelain": {
+      "color": [
+        0.957,
+        0.945,
+        0.91
+      ],
+      "roughness": 0.3
+    }
+  },
+  "pieces": [
+    {
+      "id": "sea-under",
+      "shape": "box",
+      "role": "water",
+      "size_m": [
+        46.0,
+        24.0,
+        0
+      ],
+      "location": [
+        0,
+        0,
+        -0.5
+      ],
+      "material": "sea"
+    },
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        40.0,
+        18.0,
+        0.15
+      ],
+      "location": [
+        0,
+        0,
+        -0.075
+      ],
+      "material": "plank"
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        40.0,
+        18.0,
+        0.2
+      ],
+      "location": [
+        0,
+        0,
+        9.1
+      ],
+      "material": "panel"
+    },
+    {
+      "id": "wall-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        18.0,
+        9.0
+      ],
+      "location": [
+        -20.15,
+        0,
+        4.5
+      ],
+      "material": "panel"
+    },
+    {
+      "id": "wall-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        18.0,
+        9.0
+      ],
+      "location": [
+        20.15,
+        0,
+        4.5
+      ],
+      "material": "panel"
+    },
+    {
+      "id": "wall-north-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        10.75,
+        0.3,
+        9.0
+      ],
+      "location": [
+        -14.625,
+        9.15,
+        4.5
+      ],
+      "material": "panel"
+    },
+    {
+      "id": "wall-north-mid",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        13.5,
+        0.3,
+        9.0
+      ],
+      "location": [
+        0,
+        9.15,
+        4.5
+      ],
+      "material": "panel"
+    },
+    {
+      "id": "wall-north-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        10.75,
+        0.3,
+        9.0
+      ],
+      "location": [
+        14.625,
+        9.15,
+        4.5
+      ],
+      "material": "panel"
+    },
+    {
+      "id": "window-1-sill",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        2.5,
+        0.3,
+        1.2
+      ],
+      "location": [
+        -8.0,
+        9.15,
+        0.6
+      ],
+      "material": "panel"
+    },
+    {
+      "id": "window-1-head",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        2.5,
+        0.3,
+        3.0
+      ],
+      "location": [
+        -8.0,
+        9.15,
+        7.5
+      ],
+      "material": "panel"
+    },
+    {
+      "id": "window-1",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        2.5,
+        0.05,
+        4.8
+      ],
+      "location": [
+        -8.0,
+        9.05,
+        3.6
+      ],
+      "material": "window-night",
+      "collide": false
+    },
+    {
+      "id": "window-2-sill",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        2.5,
+        0.3,
+        1.2
+      ],
+      "location": [
+        8.0,
+        9.15,
+        0.6
+      ],
+      "material": "panel"
+    },
+    {
+      "id": "window-2-head",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        2.5,
+        0.3,
+        3.0
+      ],
+      "location": [
+        8.0,
+        9.15,
+        7.5
+      ],
+      "material": "panel"
+    },
+    {
+      "id": "window-2",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        2.5,
+        0.05,
+        4.8
+      ],
+      "location": [
+        8.0,
+        9.05,
+        3.6
+      ],
+      "material": "window-night",
+      "collide": false
+    },
+    {
+      "id": "wall-south-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        19.0,
+        0.3,
+        9.0
+      ],
+      "location": [
+        -10.5,
+        -9.15,
+        4.5
+      ],
+      "material": "panel"
+    },
+    {
+      "id": "wall-south-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        19.0,
+        0.3,
+        9.0
+      ],
+      "location": [
+        10.5,
+        -9.15,
+        4.5
+      ],
+      "material": "panel"
+    },
+    {
+      "id": "wall-south-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        2,
+        0.3,
+        6.0
+      ],
+      "location": [
+        0,
+        -9.15,
+        6.0
+      ],
+      "material": "panel"
+    },
+    {
+      "id": "counter-west",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        1.2,
+        14,
+        1.1
+      ],
+      "location": [
+        -14,
+        0,
+        0.55
+      ],
+      "material": "panel"
+    },
+    {
+      "id": "counter-east",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        1.2,
+        14,
+        1.1
+      ],
+      "location": [
+        14,
+        0,
+        0.55
+      ],
+      "material": "panel"
+    },
+    {
+      "id": "shelves-north",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        10,
+        0.5,
+        6
+      ],
+      "location": [
+        0,
+        8.75,
+        4.0
+      ],
+      "material": "shelf-paper"
+    },
+    {
+      "id": "shelves-west",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.5,
+        14,
+        6
+      ],
+      "location": [
+        -19.75,
+        0,
+        4.0
+      ],
+      "material": "shelf-paper"
+    },
+    {
+      "id": "shelves-east",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.5,
+        14,
+        6
+      ],
+      "location": [
+        19.75,
+        0,
+        4.0
+      ],
+      "material": "shelf-paper"
+    },
+    {
+      "id": "lords-desk",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        4,
+        1.2,
+        0.8
+      ],
+      "location": [
+        0,
+        6.5,
+        0.4
+      ],
+      "material": "panel"
+    },
+    {
+      "id": "game-table",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        1.2,
+        1.2,
+        0.75
+      ],
+      "location": [
+        0,
+        -2,
+        0.375
+      ],
+      "material": "ink-blue"
+    },
+    {
+      "id": "ledger-rail",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        40.0,
+        0.05,
+        0.05
+      ],
+      "location": [
+        0,
+        8.95,
+        1.1
+      ],
+      "material": "ledger-red"
+    }
+  ],
+  "light_colors": {
+    "desk-lamp-west": [
+      0.92,
+      0.94,
+      1.0
+    ],
+    "desk-lamp-east": [
+      0.92,
+      0.94,
+      1.0
+    ],
+    "board-lamp": [
+      0.92,
+      0.94,
+      1.0
+    ],
+    "night-windows": [
+      0.35,
+      0.45,
+      0.75
+    ]
+  },
+  "player_start": {
+    "location": [
+      0,
+      -4.6,
+      0
+    ],
+    "facing_deg": 0
+  },
+  "interactions": [
+    {
+      "prop": "tea-board",
+      "verb": "Drink the cup"
+    },
+    {
+      "prop": "ledger-desk",
+      "verb": "Take the salary",
+      "leads_to": "s-tideline-final"
+    },
+    {
+      "prop": "tea-board",
+      "verb": "Sit at the board",
+      "leads_to": "g-tea-final"
+    }
+  ]
+}
