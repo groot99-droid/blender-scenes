@@ -1,0 +1,77 @@
+{
+ "scene": "maze_07",
+ "family": "hotel",
+ "title": "Anomaly maze: The stairs that end in a wall",
+ "fixes": [],
+ "added": [],
+ "props": [
+  {
+   "id": "note",
+   "type": "note",
+   "status": "placed",
+   "objects": [
+    "RF_maze_07_Story_note"
+   ],
+   "mode": "floor",
+   "at": [
+    2.103,
+    0.793,
+    0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a note on the floor",
+   "seconds": 4.0
+  }
+ ],
+ "devices": [],
+ "beats": [
+  {
+   "id": "wrong",
+   "focus": [
+    "~[Ee]xit|STAIRS|[Ff]ire",
+    "col:Maze_Wall_1"
+   ],
+   "resolved": "['Exit_0_2_Face', 'Exit_0_2_Letters', 'Exit_0_2_Housing', 'FireDoor_0_3_Glass']"
+  },
+  {
+   "id": "puzzle",
+   "focus": [
+    "Spot_puzzle_1",
+    "~Spot_puzzle"
+   ],
+   "resolved": "['Spot_puzzle_1']"
+  },
+  {
+   "id": "note",
+   "focus": [
+    "@prop:note"
+   ],
+   "resolved": "['RF_maze_07_Story_note']"
+  },
+  {
+   "id": "walls",
+   "focus": [
+    "col:Maze_Wall_1",
+    "~Maze_Wall"
+   ],
+   "resolved": "{'min': [-6.099999904632568, 5.900000095367432, 0.0], 'max': [-1.9000000953674316, 6.099999904632568, 3.0], 'label': 'collider Maze_Wall_1'}"
+  },
+  {
+   "id": "door",
+   "focus": [
+    "~DoorLeaf",
+    "col:Maze_Wall_W_1"
+   ],
+   "resolved": "['DoorLeaf_entry']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_reveal",
+  "RF_Cam_Story_02_low",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_ots"
+ ],
+ "seconds": 97.4
+}
