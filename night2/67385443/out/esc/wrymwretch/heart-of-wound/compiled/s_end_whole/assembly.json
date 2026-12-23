@@ -1,0 +1,123 @@
+{
+  "assets": [
+    {
+      "name": "king-statue",
+      "glb": "models/king-statue.glb",
+      "target_height_m": 10.0,
+      "location": [
+        -12,
+        0,
+        2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        90
+      ],
+      "ground": true
+    },
+    {
+      "name": "queen-statue",
+      "glb": "models/queen-statue.glb",
+      "target_height_m": 10.0,
+      "location": [
+        12,
+        0,
+        2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -90
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "whole-sun",
+      "type": "SUN",
+      "location": [
+        -30,
+        -30,
+        40
+      ],
+      "energy": 3.5,
+      "size": 1,
+      "rotation_deg": [
+        45,
+        0,
+        -40
+      ]
+    },
+    {
+      "name": "whole-moon",
+      "type": "SUN",
+      "location": [
+        30,
+        -30,
+        40
+      ],
+      "energy": 1.5,
+      "size": 1,
+      "rotation_deg": [
+        45,
+        0,
+        40
+      ]
+    },
+    {
+      "name": "veil-mended",
+      "type": "AREA",
+      "location": [
+        3,
+        8,
+        20
+      ],
+      "energy": 2000,
+      "size": 10,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      0,
+      -34,
+      14
+    ],
+    "look_at": [
+      0,
+      0,
+      8
+    ],
+    "lens_mm": 24
+  },
+  "world": {
+    "color": [
+      0.722,
+      0.784,
+      0.878
+    ],
+    "strength": 0.8
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s_end_whole.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s_end_whole.blend",
+    "glb": "s_end_whole.glb",
+    "include_floor": false
+  }
+}
