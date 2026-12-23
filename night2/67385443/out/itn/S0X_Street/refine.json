@@ -1,0 +1,352 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "itn",
+ "project_name": "The Intern",
+ "family": "pilots",
+ "scene": "S0X_Street",
+ "tag": "S0X_Street",
+ "tier": 2,
+ "built": "/workspace/job/out/itn/S0X_Street/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 00:58:29",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 192.8,
+  "measure_after": 0.0,
+  "checks": 0.2,
+  "pack": 0.0,
+  "save": 0.4,
+  "total": 193.8
+ },
+ "tris_before": {
+  "objects": 12,
+  "tris": 1168,
+  "tris_with_instances": 1168
+ },
+ "script": "/workspace/job/refine/itn/pilots/refine_pilots.py",
+ "refine": {
+  "changed": [
+   "dawn, 06:52: sun 8 degrees up behind the camera, every shadow pointing at the tower; peach sky, cold blue zenith",
+   "film look: AgX, Medium High Contrast, exposure -0.2",
+   "contact test of every prop against the static geometry (43 assemblies, 5 mm): 1 dropped onto what is under them, 6 still floating (hung or noted)",
+   "glass lets light through (no caustics): 5 glass parts split off, 0 glass objects cast no shadow",
+   "story cameras: 8 (RF_Cam_Story_01_leading, RF_Cam_Story_02_reveal, RF_Cam_Story_03_insert, RF_Cam_Story_04_high, RF_Cam_Story_05_dutch, RF_Cam_Story_06_leading, RF_Cam_Story_07_high, RF_Cam_Story_08_low)",
+   "hand-placed story cameras: RF_Cam_Story_70_establishing, RF_Cam_Story_71_tower_low, RF_Cam_Story_72_address, RF_Cam_Story_73_reverse"
+  ],
+  "notes": [
+   "Poly Haven square_concrete_pavers not on the box (Poly Haven 'square_concrete_pavers': no maps under REFINE_PH_ROOTS (/workspace/job/ph:/workspace/job/src:/workspace/job/sets/art)): plain material instead",
+   "Poly Haven square_concrete_pavers not on the box (Poly Haven 'square_concrete_pavers': no maps under REFINE_PH_ROOTS (/workspace/job/ph:/workspace/job/src:/workspace/job/sets/art)): plain material instead",
+   "storycam: shot 1 (establishing, place) not placed: in the floor x32",
+   "storycam: shot 2 (entrance, arrival) not placed: the subject is not in the arrival frame x10, foreground covers 33% of the frame x4, foreground covers 44% of the frame x2",
+   "storycam: shot 3 (low, tower) not placed: outside the set x114, subject blocked x32, straight up or down x32",
+   "storycam: shot 7 (insert, paper) not placed: subject not met by the centre ray x182, in the floor x53, against or inside geometry x5",
+   "story cameras dropped: RF_Cam_Story_06_leading (repeats another frame)",
+   "story cameras dropped, one subject too often: RF_Cam_Story_05_dutch (RF_S0X_Street_TowerDoor again)"
+  ],
+  "contacts": {
+   "assemblies": 43,
+   "dropped": [
+    "RF_S0X_Street_Car_2_part00 @(5.80,14.22,0.71) by 361 mm"
+   ],
+   "floating": [
+    "RF_S0X_Street_Car_1_part00 @(-5.69,10.64,1.10) gap none under it",
+    "RF_S0X_Street_Car_1_part00 @(-5.72,10.61,1.06) gap none under it",
+    "RF_S0X_Street_Car_1_part00 @(-5.89,10.57,1.02) gap none under it",
+    "RF_S0X_Street_Car_1_part00 @(-5.86,10.45,0.86) gap 505 mm",
+    "RF_S0X_Street_StreetClockDrum @(5.40,10.00,3.32) gap none under it",
+    "RF_S0X_Street_StreetSigns @(3.60,3.08,0.15) gap 150 mm"
+   ],
+   "threshold_mm": 5.0
+  },
+  "cameras": [
+   "RF_Cam_Story_01_leading",
+   "RF_Cam_Story_02_reveal",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_dutch",
+   "RF_Cam_Story_06_leading",
+   "RF_Cam_Story_07_high",
+   "RF_Cam_Story_08_low"
+  ],
+  "rf_objects_made": 12,
+  "kept": [],
+  "lights": []
+ },
+ "added_objects": 31,
+ "cameras": {
+  "kept": [
+   "SR_Cam"
+  ],
+  "added": [
+   "RF_Cam_Story_01_leading",
+   "RF_Cam_Story_02_reveal",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_07_high",
+   "RF_Cam_Story_08_low",
+   "RF_Cam_Story_70_establishing",
+   "RF_Cam_Story_71_tower_low",
+   "RF_Cam_Story_72_address",
+   "RF_Cam_Story_73_reverse"
+  ]
+ },
+ "tris_after": {
+  "objects": 27,
+  "tris": 109850,
+  "tris_with_instances": 109850
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 11,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Story_01_leading": {
+     "miss": 0.049,
+     "objects": 8,
+     "top_object": "RF_S0X_Street_StreetBlocks",
+     "top_share": 0.701,
+     "plane_share": 0.451,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 13.56
+    },
+    "RF_Cam_Story_02_reveal": {
+     "miss": 0.076,
+     "objects": 6,
+     "top_object": "RF_S0X_Street_TowerDoor_Glass",
+     "top_share": 0.375,
+     "plane_share": 0.597,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 2.44
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.028,
+     "objects": 17,
+     "top_object": "SR_BuildingR",
+     "top_share": 0.264,
+     "plane_share": 0.472,
+     "thing_share": 0.264,
+     "one_plane": false,
+     "median_m": 3.78
+    },
+    "RF_Cam_Story_04_high": {
+     "miss": 0.0,
+     "objects": 15,
+     "top_object": "SR_Road",
+     "top_share": 0.25,
+     "plane_share": 0.472,
+     "thing_share": 0.16,
+     "one_plane": false,
+     "median_m": 13.45
+    },
+    "RF_Cam_Story_07_high": {
+     "miss": 0.021,
+     "objects": 15,
+     "top_object": "SR_Road",
+     "top_share": 0.257,
+     "plane_share": 0.438,
+     "thing_share": 0.132,
+     "one_plane": false,
+     "median_m": 10.66
+    },
+    "RF_Cam_Story_08_low": {
+     "miss": 0.139,
+     "objects": 13,
+     "top_object": "SR_BuildingR",
+     "top_share": 0.299,
+     "plane_share": 0.444,
+     "thing_share": 0.299,
+     "one_plane": false,
+     "median_m": 14.02
+    },
+    "RF_Cam_Story_70_establishing": {
+     "miss": 0.069,
+     "objects": 14,
+     "top_object": "RF_S0X_Street_StreetBlocks",
+     "top_share": 0.34,
+     "plane_share": 0.319,
+     "thing_share": 0.111,
+     "one_plane": false,
+     "median_m": 14.65
+    },
+    "RF_Cam_Story_71_tower_low": {
+     "miss": 0.146,
+     "objects": 8,
+     "top_object": "RF_S0X_Street_StreetBlocks",
+     "top_share": 0.486,
+     "plane_share": 0.361,
+     "thing_share": 0.097,
+     "one_plane": false,
+     "median_m": 16.02
+    },
+    "RF_Cam_Story_72_address": {
+     "miss": 0.09,
+     "objects": 4,
+     "top_object": "SR_Tower",
+     "top_share": 0.535,
+     "plane_share": 0.826,
+     "thing_share": 0.535,
+     "one_plane": false,
+     "median_m": 8.11
+    },
+    "RF_Cam_Story_73_reverse": {
+     "miss": 0.062,
+     "objects": 12,
+     "top_object": "SR_BuildingR",
+     "top_share": 0.236,
+     "plane_share": 0.375,
+     "thing_share": 0.236,
+     "one_plane": false,
+     "median_m": 13.99
+    },
+    "SR_Cam": {
+     "miss": 0.028,
+     "objects": 15,
+     "top_object": "SR_BuildingR",
+     "top_share": 0.174,
+     "plane_share": 0.299,
+     "thing_share": 0.174,
+     "one_plane": false,
+     "median_m": 14.9
+    }
+   }
+  },
+  "materials": {
+   "objects": 27,
+   "materials": 43,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.2
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 60279584,
+ "polyhaven": [
+  {
+   "id": "asphalt_02",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/asphalt_02",
+   "in_catalogue": true,
+   "files": [
+    "asphalt_02_ao_2k.jpg",
+    "asphalt_02_arm_2k.jpg",
+    "asphalt_02_diff_2k.jpg",
+    "asphalt_02_disp_2k.jpg",
+    "asphalt_02_nor_gl_2k.jpg",
+    "asphalt_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "painted_metal_shutter",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/painted_metal_shutter",
+   "in_catalogue": true,
+   "files": [
+    "painted_metal_shutter_ao_2k.jpg",
+    "painted_metal_shutter_arm_2k.jpg",
+    "painted_metal_shutter_diff_2k.jpg",
+    "painted_metal_shutter_disp_2k.jpg",
+    "painted_metal_shutter_nor_gl_2k.jpg",
+    "painted_metal_shutter_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "red_brick_03",
+   "type": "texture",
+   "title": "Red Brick 03",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/red_brick_03",
+   "in_catalogue": true,
+   "files": [
+    "red_brick_03_ao_2k.jpg",
+    "red_brick_03_arm_2k.jpg",
+    "red_brick_03_diff_2k.jpg",
+    "red_brick_03_disp_2k.jpg",
+    "red_brick_03_nor_gl_2k.jpg",
+    "red_brick_03_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "red_bricks_04",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/red_bricks_04",
+   "in_catalogue": true,
+   "files": [
+    "red_bricks_04_ao_2k.jpg",
+    "red_bricks_04_arm_2k.jpg",
+    "red_bricks_04_diff_2k.jpg",
+    "red_bricks_04_disp_2k.jpg",
+    "red_bricks_04_nor_gl_2k.jpg",
+    "red_bricks_04_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 15 objects, 1168 triangles, 1 cameras",
+  "1s ph_texture asphalt_02: ao, arm, diff, disp, nor_gl, rough",
+  "1s ph_texture red_brick_03: ao, arm, diff, disp, nor_gl, rough",
+  "1s ph_texture red_bricks_04: ao, arm, diff, disp, nor_gl, rough",
+  "7s ph_texture painted_metal_shutter: ao, arm, diff, disp, nor_gl, rough",
+  "192s storycam: plan: 15 shots (0 cameras kept: none)",
+  "192s storycam: set 32.4 x 86.1 x 45.0 m, exterior, floor 14.00; 2 doors, 0 entries, 2 lights, 1 lamps, 0 mirrors",
+  "193s storycam: placed 8 of 15 shots (32904 rays)",
+  "193s checks: 11 cameras looked through, 0 re-aimed, 0 left out",
+  "193s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "194s saved refined.blend: 1168 -> 109850 triangles, 31 objects added"
+ ]
+}

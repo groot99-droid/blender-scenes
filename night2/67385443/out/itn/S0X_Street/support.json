@@ -1,0 +1,769 @@
+{
+ "scene": "refined.blend",
+ "seconds": 359.0,
+ "params": {
+  "max_islands_per_object": 80,
+  "contact_mm": 12.0,
+  "balance_margin_mm": 10.0,
+  "deep_frac": 0.25,
+  "speck_cm": 1.5
+ },
+ "stats": {
+  "objects": 26,
+  "islands": 2504,
+  "tested_nodes": 29,
+  "unsupported_bodies": 2,
+  "tris": 109575,
+  "skipped_hang": [
+   "SR_Haze"
+  ],
+  "skipped_scatter": 0,
+  "cameras": 11
+ },
+ "findings": [
+  {
+   "object": "SR_Road",
+   "island": 0,
+   "size_m": 42.755,
+   "pos": [
+    0.0,
+    19.0,
+    -0.025
+   ],
+   "bbox_min": [
+    -4.0,
+    -2.0,
+    -0.05
+   ],
+   "bbox_max": [
+    4.0,
+    40.0,
+    0.0
+   ],
+   "cam_dist": 5.28,
+   "score": 3.8746,
+   "tris": 12,
+   "islands_in_body": 1,
+   "body_objects": [
+    "SR_Road"
+   ],
+   "assembly": "SR_Road",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.29,
+   "inside": "RF_S0X_Street_StreetBlocks",
+   "inside_is_shell": true,
+   "still": "s00.png",
+   "view_dir": [
+    -0.84,
+    0.49,
+    0.24
+   ]
+  },
+  {
+   "object": "SR_Sidewalks",
+   "island": 1,
+   "size_m": 42.107,
+   "pos": [
+    5.5,
+    19.0,
+    0.075
+   ],
+   "bbox_min": [
+    4.0,
+    -2.0,
+    0.0
+   ],
+   "bbox_max": [
+    7.0,
+    40.0,
+    0.15
+   ],
+   "cam_dist": 8.69,
+   "score": 2.7005,
+   "tris": 12,
+   "islands_in_body": 1,
+   "body_objects": [
+    "SR_Sidewalks"
+   ],
+   "assembly": "SR_Sidewalks",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.82,
+   "inside": "RF_S0X_Street_StreetBlocks",
+   "inside_is_shell": true,
+   "still": "s01.png",
+   "view_dir": [
+    -0.84,
+    0.49,
+    0.24
+   ]
+  },
+  {
+   "object": "SR_TrafficLight",
+   "island": 0,
+   "size_m": 6.325,
+   "pos": [
+    -2.947,
+    2.1,
+    3.152
+   ],
+   "bbox_min": [
+    -3.9,
+    2.0,
+    0.0
+   ],
+   "bbox_max": [
+    0.5,
+    2.2,
+    4.54
+   ],
+   "cam_dist": 4.85,
+   "score": 2.4161,
+   "tris": 24,
+   "islands_in_body": 2,
+   "body_objects": [
+    "SR_TrafficLight"
+   ],
+   "assembly": "SR_TrafficLight",
+   "kind": "leaning on air",
+   "gap_mm": 947.4,
+   "near": "RF_S0X_Street_Street",
+   "overhang_mm": 753.3,
+   "contacts": 33,
+   "touches": [
+    "RF_S0X_Street_Street",
+    "SR_Road"
+   ],
+   "still": "s02.png",
+   "view_dir": [
+    0.42,
+    -0.73,
+    0.53
+   ]
+  },
+  {
+   "object": "SR_TrafficLight",
+   "island": 2,
+   "size_m": 0.82,
+   "pos": [
+    0.43,
+    2.12,
+    3.97
+   ],
+   "bbox_min": [
+    0.3,
+    2.0,
+    3.6
+   ],
+   "bbox_max": [
+    0.56,
+    2.24,
+    4.34
+   ],
+   "cam_dist": 3.84,
+   "score": 0.3597,
+   "tris": 12,
+   "islands_in_body": 1,
+   "body_objects": [
+    "SR_TrafficLight"
+   ],
+   "assembly": "SR_TrafficLight",
+   "kind": "floating",
+   "gap_mm": 2695.6,
+   "near": "RF_S0X_Street_StreetSigns",
+   "note": "no contact",
+   "still": "s03.png",
+   "view_dir": [
+    -0.0,
+    -0.97,
+    0.24
+   ]
+  },
+  {
+   "object": "SR_Awnings",
+   "island": 1,
+   "size_m": 2.291,
+   "pos": [
+    -7.05,
+    11.1,
+    3.2
+   ],
+   "bbox_min": [
+    -7.3,
+    10.0,
+    3.0
+   ],
+   "bbox_max": [
+    -6.8,
+    12.2,
+    3.4
+   ],
+   "cam_dist": 7.06,
+   "score": 0.1709,
+   "tris": 12,
+   "islands_in_body": 1,
+   "body_objects": [
+    "SR_Awnings"
+   ],
+   "assembly": "SR_Awnings",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.67,
+   "inside": "SR_BuildingL",
+   "inside_is_shell": false,
+   "still": "s04.png",
+   "view_dir": [
+    0.0,
+    0.97,
+    0.24
+   ]
+  },
+  {
+   "object": "SR_Awnings",
+   "island": 2,
+   "size_m": 2.291,
+   "pos": [
+    -7.05,
+    15.1,
+    3.2
+   ],
+   "bbox_min": [
+    -7.3,
+    14.0,
+    3.0
+   ],
+   "bbox_max": [
+    -6.8,
+    16.2,
+    3.4
+   ],
+   "cam_dist": 7.69,
+   "score": 0.1608,
+   "tris": 12,
+   "islands_in_body": 1,
+   "body_objects": [
+    "SR_Awnings"
+   ],
+   "assembly": "SR_Awnings",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.38,
+   "inside": "SR_BuildingL",
+   "inside_is_shell": false,
+   "still": "s05.png",
+   "view_dir": [
+    -0.0,
+    -0.97,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_S0X_Street_StreetClock",
+   "island": 0,
+   "size_m": 0.935,
+   "pos": [
+    5.4,
+    9.917,
+    3.65
+   ],
+   "bbox_min": [
+    5.07,
+    9.89,
+    3.32
+   ],
+   "bbox_max": [
+    5.73,
+    9.942,
+    3.98
+   ],
+   "cam_dist": 1.59,
+   "score": 0.1528,
+   "tris": 792,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_S0X_Street_StreetClock"
+   ],
+   "assembly": "RF_S0X_Street",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.84,
+   "inside": "SR_BuildingR",
+   "inside_is_shell": false,
+   "still": "s06.png",
+   "view_dir": [
+    -0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_S0X_Street_StreetClockDrum",
+   "island": 0,
+   "size_m": 0.941,
+   "pos": [
+    5.4,
+    10.0,
+    3.65
+   ],
+   "bbox_min": [
+    5.07,
+    9.94,
+    3.32
+   ],
+   "bbox_max": [
+    5.73,
+    10.06,
+    3.98
+   ],
+   "cam_dist": 1.67,
+   "score": 0.1512,
+   "tris": 792,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_S0X_Street_StreetClockDrum"
+   ],
+   "assembly": "RF_S0X_Street",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.95,
+   "inside": "SR_BuildingR",
+   "inside_is_shell": false,
+   "still": "s07.png",
+   "view_dir": [
+    -0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "SR_Awnings",
+   "island": 0,
+   "size_m": 2.291,
+   "pos": [
+    -7.05,
+    7.1,
+    3.2
+   ],
+   "bbox_min": [
+    -7.3,
+    6.0,
+    3.0
+   ],
+   "bbox_max": [
+    -6.8,
+    8.2,
+    3.4
+   ],
+   "cam_dist": 8.52,
+   "score": 0.1492,
+   "tris": 12,
+   "islands_in_body": 1,
+   "body_objects": [
+    "SR_Awnings"
+   ],
+   "assembly": "SR_Awnings",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.41,
+   "inside": "SR_BuildingL",
+   "inside_is_shell": false,
+   "still": "s08.png",
+   "view_dir": [
+    -0.49,
+    0.84,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_S0X_Street_TowerDoor",
+   "island": 0,
+   "size_m": 1.048,
+   "pos": [
+    0.0,
+    54.925,
+    3.61
+   ],
+   "bbox_min": [
+    -0.47,
+    54.9,
+    3.38
+   ],
+   "bbox_max": [
+    0.47,
+    54.95,
+    3.84
+   ],
+   "cam_dist": 2.3,
+   "score": 0.1484,
+   "tris": 14,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_S0X_Street_TowerDoor"
+   ],
+   "assembly": "RF_S0X_Street",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.58,
+   "inside": "SR_Tower",
+   "inside_is_shell": false,
+   "still": "s09.png",
+   "view_dir": [
+    0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_S0X_Street_StreetClock_back",
+   "island": 0,
+   "size_m": 0.935,
+   "pos": [
+    5.4,
+    10.083,
+    3.65
+   ],
+   "bbox_min": [
+    5.07,
+    10.058,
+    3.32
+   ],
+   "bbox_max": [
+    5.73,
+    10.11,
+    3.98
+   ],
+   "cam_dist": 1.75,
+   "score": 0.1476,
+   "tris": 544,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_S0X_Street_StreetClock_back"
+   ],
+   "assembly": "RF_S0X_Street_StreetClock",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.9,
+   "inside": "SR_BuildingR",
+   "inside_is_shell": false,
+   "still": "s10.png",
+   "view_dir": [
+    -0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_S0X_Street_TowerDoor",
+   "island": 1,
+   "size_m": 0.993,
+   "pos": [
+    0.0,
+    54.898,
+    3.61
+   ],
+   "bbox_min": [
+    -0.45,
+    54.898,
+    3.4
+   ],
+   "bbox_max": [
+    0.45,
+    54.898,
+    3.82
+   ],
+   "cam_dist": 2.29,
+   "score": 0.1408,
+   "tris": 14,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_S0X_Street_TowerDoor"
+   ],
+   "assembly": "RF_S0X_Street",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.5,
+   "inside": "SR_Tower",
+   "inside_is_shell": false,
+   "still": "s11.png",
+   "view_dir": [
+    -0.0,
+    -0.97,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_S0X_Street_StreetClock",
+   "island": 1,
+   "size_m": 0.823,
+   "pos": [
+    5.4,
+    9.928,
+    3.65
+   ],
+   "bbox_min": [
+    5.109,
+    9.928,
+    3.359
+   ],
+   "bbox_max": [
+    5.691,
+    9.928,
+    3.941
+   ],
+   "cam_dist": 1.6,
+   "score": 0.1342,
+   "tris": 90,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_S0X_Street_StreetClock"
+   ],
+   "assembly": "RF_S0X_Street",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.5,
+   "inside": "SR_BuildingR",
+   "inside_is_shell": false,
+   "still": "s12.png",
+   "view_dir": [
+    -0.49,
+    -0.84,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_S0X_Street_StreetClock_Glass",
+   "island": 0,
+   "size_m": 0.815,
+   "pos": [
+    5.4,
+    9.898,
+    3.65
+   ],
+   "bbox_min": [
+    5.112,
+    9.896,
+    3.362
+   ],
+   "bbox_max": [
+    5.688,
+    9.901,
+    3.938
+   ],
+   "cam_dist": 1.57,
+   "score": 0.1336,
+   "tris": 416,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_S0X_Street_StreetClock_Glass"
+   ],
+   "assembly": "RF_S0X_Street_StreetClock",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 1.05,
+   "inside": "SR_BuildingR",
+   "inside_is_shell": false,
+   "still": "s13.png",
+   "view_dir": [
+    -0.49,
+    -0.84,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_S0X_Street_StreetClock",
+   "island": 2,
+   "size_m": 0.806,
+   "pos": [
+    5.4,
+    9.942,
+    3.65
+   ],
+   "bbox_min": [
+    5.115,
+    9.942,
+    3.365
+   ],
+   "bbox_max": [
+    5.685,
+    9.942,
+    3.935
+   ],
+   "cam_dist": 1.61,
+   "score": 0.131,
+   "tris": 792,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_S0X_Street_StreetClock"
+   ],
+   "assembly": "RF_S0X_Street",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.74,
+   "inside": "SR_BuildingR",
+   "inside_is_shell": false,
+   "still": "s14.png",
+   "view_dir": [
+    -0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_S0X_Street_StreetClock_back",
+   "island": 1,
+   "size_m": 0.823,
+   "pos": [
+    5.4,
+    10.072,
+    3.65
+   ],
+   "bbox_min": [
+    5.109,
+    10.072,
+    3.359
+   ],
+   "bbox_max": [
+    5.691,
+    10.072,
+    3.941
+   ],
+   "cam_dist": 1.74,
+   "score": 0.1303,
+   "tris": 90,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_S0X_Street_StreetClock_back"
+   ],
+   "assembly": "RF_S0X_Street_StreetClock",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.79,
+   "inside": "SR_BuildingR",
+   "inside_is_shell": false,
+   "still": "s15.png",
+   "view_dir": [
+    -0.49,
+    -0.84,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_S0X_Street_StreetClock_back_Glass",
+   "island": 0,
+   "size_m": 0.815,
+   "pos": [
+    5.4,
+    10.102,
+    3.65
+   ],
+   "bbox_min": [
+    5.112,
+    10.099,
+    3.362
+   ],
+   "bbox_max": [
+    5.688,
+    10.104,
+    3.938
+   ],
+   "cam_dist": 1.77,
+   "score": 0.1282,
+   "tris": 416,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_S0X_Street_StreetClock_back_Glass"
+   ],
+   "assembly": "RF_S0X_Street_StreetClock_back",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 1.0,
+   "inside": "SR_BuildingR",
+   "inside_is_shell": false,
+   "still": "s16.png",
+   "view_dir": [
+    0.84,
+    0.49,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_S0X_Street_StreetClock_back",
+   "island": 2,
+   "size_m": 0.806,
+   "pos": [
+    5.4,
+    10.058,
+    3.65
+   ],
+   "bbox_min": [
+    5.115,
+    10.058,
+    3.365
+   ],
+   "bbox_max": [
+    5.685,
+    10.058,
+    3.935
+   ],
+   "cam_dist": 1.72,
+   "score": 0.128,
+   "tris": 544,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_S0X_Street_StreetClock_back"
+   ],
+   "assembly": "RF_S0X_Street_StreetClock",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 1.1,
+   "inside": "SR_BuildingR",
+   "inside_is_shell": false,
+   "still": "s17.png",
+   "view_dir": [
+    -0.73,
+    -0.42,
+    0.53
+   ]
+  },
+  {
+   "object": "RF_S0X_Street_StreetClockDrum",
+   "island": 1,
+   "size_m": 0.16,
+   "pos": [
+    5.4,
+    10.0,
+    3.363
+   ],
+   "bbox_min": [
+    5.35,
+    9.95,
+    3.326
+   ],
+   "bbox_max": [
+    5.45,
+    10.05,
+    3.4
+   ],
+   "cam_dist": 1.72,
+   "score": 0.0254,
+   "tris": 792,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_S0X_Street_StreetClockDrum"
+   ],
+   "assembly": "RF_S0X_Street",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.95,
+   "inside": "SR_BuildingR",
+   "inside_is_shell": false,
+   "still": "s18.png",
+   "view_dir": [
+    -0.57,
+    0.0,
+    0.82
+   ]
+  }
+ ]
+}
