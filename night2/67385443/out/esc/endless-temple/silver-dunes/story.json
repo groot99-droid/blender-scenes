@@ -1,0 +1,86 @@
+{
+ "scene": "endless-temple/silver-dunes",
+ "props": [
+  {
+   "id": "headcloth",
+   "type": "cloth",
+   "what": "The head-cloth dug from the pack.",
+   "root": "RF_silver_dunes_Lore_headcloth",
+   "at": [
+    12.0,
+    -14.435,
+    1.0
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_silver_dunes_Ground",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 4.1,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "vines",
+   "kind": [
+    "leading",
+    "establishing"
+   ],
+   "esc_scene": "s3_moonlit_dunes",
+   "focus": "['piece:vine-a', 'piece:vine-b']"
+  },
+  {
+   "id": "pack",
+   "kind": "insert",
+   "esc_scene": "s3_dunes_day",
+   "focus": "['prop:pack', 'lore:headcloth']"
+  },
+  {
+   "id": "leaves",
+   "kind": "insert",
+   "esc_scene": "s3_dunes_day",
+   "focus": "['prop:leaf-shoes']"
+  },
+  {
+   "id": "cairn",
+   "kind": [
+    "insert",
+    "low"
+   ],
+   "esc_scene": "s3_cairns",
+   "focus": "['prop:cairn-mark', 'lore:father_sign']"
+  },
+  {
+   "id": "camp",
+   "kind": "high",
+   "esc_scene": "s3_evening_camp",
+   "focus": "['prop:camp-fire', 'piece:camp-hollow']"
+  },
+  {
+   "id": "tree",
+   "kind": "silhouette",
+   "esc_scene": "s3_moonlit_dunes",
+   "focus": "['piece:dead-tree']"
+  }
+ ],
+ "problems": [
+  "lore prop father_sign left out: the surface under it is too steep",
+  "lore prop ember left out: the surface under it is too steep"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_entrance",
+  "RF_Cam_Story_02_insert",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_low",
+  "RF_Cam_Story_06_high",
+  "RF_Cam_Story_07_dutch"
+ ]
+}
