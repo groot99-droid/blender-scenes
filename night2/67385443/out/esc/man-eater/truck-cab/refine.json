@@ -1,0 +1,764 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "man-eater",
+ "scene": "man-eater/truck-cab",
+ "tag": "truck_cab",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/man-eater/truck-cab/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 11:29:35",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 61.4,
+  "measure_after": 0.1,
+  "checks": 11.6,
+  "patch": 71.4,
+  "pack": 0.0,
+  "save": 2.6,
+  "total": 147.6
+ },
+ "tris_before": {
+  "objects": 21,
+  "tris": 476,
+  "tris_with_instances": 476
+ },
+ "script": "/workspace/job/refine/esc/man_eater/refine_man_eater.py",
+ "refine": {
+  "fits": {
+   "bench-seat": {
+    "model_dims_m": [
+     1.7,
+     1.452,
+     1.519
+    ],
+    "box_m": [
+     1.7,
+     0.595,
+     0.825
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6061,
+    "worst_side_ratio": 1.65,
+    "fit_mode": "mean"
+   },
+   "dashboard": {
+    "model_dims_m": [
+     1.9,
+     1.301,
+     0.968
+    ],
+    "box_m": [
+     1.9,
+     0.3,
+     0.35
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.4368,
+    "worst_side_ratio": 2.29,
+    "fit_mode": "mean"
+   },
+   "steering-wheel": {
+    "model_dims_m": [
+     0.45,
+     0.333,
+     0.264
+    ],
+    "box_m": [
+     0.45,
+     0.45,
+     0.04
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.1628,
+    "worst_side_ratio": 1.0,
+    "fit_mode": "footprint"
+   },
+   "door-open": {
+    "model_dims_m": [
+     1.0,
+     0.276,
+     1.3
+    ],
+    "box_m": [
+     0.06,
+     1.0,
+     1.3
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     90
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.0,
+    "fit_mode": "height"
+   },
+   "truck": {
+    "model_dims_m": [
+     3.036,
+     7.0,
+     3.83
+    ],
+    "box_m": [
+     2.5,
+     5.2,
+     3.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.7825,
+    "worst_side_ratio": 1.05
+   }
+  },
+  "changed": [
+   "bench-seat -> catalogue model cab-bench-seat (x0.61)",
+   "bench-back -> catalogue model cab-bench-seat (x0.61)",
+   "dashboard -> catalogue model dashboard (x0.44)",
+   "steering-wheel -> catalogue model steering-wheel (x1.16)",
+   "door-open -> catalogue model truck-door (x1.00)",
+   "snow-ground -> bevelled solid, snow",
+   "drift-against-cab -> bevelled solid, snow",
+   "cab-floor -> bevelled solid, metal",
+   "cab-back-wall -> bevelled solid, paint",
+   "cab-roof -> bevelled solid, paint",
+   "cab-far-wall -> bevelled solid, paint",
+   "glovebox -> bevelled solid, paint",
+   "glovebox-door -> bevelled solid, paint",
+   "letters-in-glovebox -> bevelled solid, paint",
+   "letters-on-seat -> bevelled solid, paint",
+   "door-step -> bevelled solid, metal",
+   "lamp-post -> bevelled solid, paint",
+   "fence-line -> bevelled solid, paint",
+   "2 shell solids roughened as rock/snow (117814 points)",
+   "prop truck -> model army-truck",
+   "film dressing: grit on 4 floor patch(es)",
+   "film dressing: scraps on 4 floor patch(es)",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: 2 of 2 things the story leaves behind built and seated",
+   "story: black flecks lifted in 8 baked textures: Material_0 (metal flecks 1.9%), Material_0 (normal map 1.3% steep: strength 1.0 -> 0.3), Material_0.001 (metal flecks 0.3%), Material_0.001 (normal map 1.4% steep: strength 1.0 -> 0.3), Material_0.003 (metal flecks 6.4%), Material_0.002 (metal flecks 4.5%)",
+   "story cameras: 6 placed from 5 beats"
+  ],
+  "kept": [
+   "windscreen: kept as built (emissive glass)",
+   "far-window: kept as built (emissive glass)",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -2.9,
+     -3.9,
+     1.5
+    ],
+    "look_at": [
+     1.2,
+     -1.4,
+     1.0
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "n3_glovebox",
+    "why": "the place from a little above head height",
+    "openness": 5.95
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -3.217,
+     -3.743,
+     3.15
+    ],
+    "look_at": [
+     1.2,
+     -1.4,
+     1.65
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "n3_glovebox",
+    "why": "close on 'truck' (1 interactions)",
+    "openness": 4.89
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -0.592,
+     1.858,
+     1.6
+    ],
+    "look_at": [
+     1.2,
+     -1.4,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "n3_glovebox",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": -4.52
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_silhouette",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_high"
+  ],
+  "lights": [
+   {
+    "scene": "n3_glovebox",
+    "key": "yard-lamp",
+    "type": "POINT",
+    "energy": 180,
+    "world_strength": 0.12,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "prop 'truck' moved +0.047 m to stand on what is under it",
+   "exposure: every scene +0.6 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "still blockout primitives: windscreen, far-window",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 4 (insert, letter) not placed: subject not met by the centre ray x101, against or inside geometry x28, in the floor x11",
+   "storycam: shot 5 (ots, door) not placed: subject blocked x46, below eye height x44, against or inside geometry x18"
+  ]
+ },
+ "added_objects": 71,
+ "cameras": {
+  "kept": [
+   "n3_glovebox"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_silhouette",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_high",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 38,
+  "tris": 618052,
+  "tris_with_instances": 1059012
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 10,
+   "reaimed": [
+    {
+     "camera": "RF_Cam_Detail",
+     "why": "one object (RF_truck_cab_Prop_truck_army-truck) fills 94% of the frame",
+     "old_rot": [
+      1.27934,
+      -0.0,
+      -1.08309
+     ],
+     "new_rot": [
+      1.03953,
+      -0.0,
+      -0.70978
+     ],
+     "target": [
+      -0.015,
+      -0.016,
+      0.262
+     ],
+     "view": {
+      "miss": 0.0,
+      "objects": 9,
+      "top_object": "RF_truck_cab_Solid_snow-ground",
+      "top_share": 0.625,
+      "plane_share": 0.66,
+      "thing_share": 0.25,
+      "one_plane": false,
+      "median_m": 5.38
+     }
+    }
+   ],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.056,
+     "objects": 2,
+     "top_object": "RF_truck_cab_Prop_truck_army-truck",
+     "top_share": 0.938,
+     "plane_share": 0.688,
+     "thing_share": 0.938,
+     "one_plane": false,
+     "median_m": 4.3,
+     "blank": "one object (RF_truck_cab_Prop_truck_army-truck) fills 94% of the frame"
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.188,
+     "objects": 5,
+     "top_object": "RF_truck_cab_Prop_truck_army-truck",
+     "top_share": 0.528,
+     "plane_share": 0.319,
+     "thing_share": 0.528,
+     "one_plane": false,
+     "median_m": 1.65
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.132,
+     "objects": 11,
+     "top_object": "RF_truck_cab_Prop_truck_army-truck",
+     "top_share": 0.486,
+     "plane_share": 0.347,
+     "thing_share": 0.486,
+     "one_plane": false,
+     "median_m": 3.97
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.417,
+     "objects": 11,
+     "top_object": "RF_truck_cab_Solid_snow-ground",
+     "top_share": 0.278,
+     "plane_share": 0.278,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 5.25
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.236,
+     "objects": 5,
+     "top_object": "RF_truck_cab_Solid_snow-ground",
+     "top_share": 0.361,
+     "plane_share": 0.361,
+     "thing_share": 0.326,
+     "one_plane": false,
+     "median_m": 2.63
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_truck_cab_Solid_glovebox",
+     "top_share": 0.41,
+     "plane_share": 0.368,
+     "thing_share": 0.41,
+     "one_plane": false,
+     "median_m": 0.81
+    },
+    "RF_Cam_Story_04_silhouette": {
+     "miss": 0.285,
+     "objects": 13,
+     "top_object": "RF_truck_cab_Solid_fence-line",
+     "top_share": 0.236,
+     "plane_share": 0.236,
+     "thing_share": 0.236,
+     "one_plane": false,
+     "median_m": 5.14
+    },
+    "RF_Cam_Story_05_low": {
+     "miss": 0.507,
+     "objects": 10,
+     "top_object": "RF_truck_cab_Solid_snow-ground",
+     "top_share": 0.215,
+     "plane_share": 0.222,
+     "thing_share": 0.167,
+     "one_plane": false,
+     "median_m": 5.36
+    },
+    "RF_Cam_Story_06_high": {
+     "miss": 0.41,
+     "objects": 7,
+     "top_object": "RF_truck_cab_Prop_truck_army-truck",
+     "top_share": 0.25,
+     "plane_share": 0.319,
+     "thing_share": 0.25,
+     "one_plane": false,
+     "median_m": 6.72
+    },
+    "n3_glovebox": {
+     "miss": 0.007,
+     "objects": 10,
+     "top_object": "RF_truck_cab_Model_door-open_Mesh_0",
+     "top_share": 0.306,
+     "plane_share": 0.319,
+     "thing_share": 0.188,
+     "one_plane": false,
+     "median_m": 1.53
+    }
+   }
+  },
+  "materials": {
+   "objects": 54,
+   "materials": 24,
+   "fallback_given": {
+    "count": 16,
+    "list": [
+     {
+      "object": "RF_truck_cab_Grit_drift-against-cab_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_truck_cab_Grit_drift-against-cab_0_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_truck_cab_Grit_drift-against-cab_1_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_truck_cab_Grit_drift-against-cab_1_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_truck_cab_Grit_snow-ground_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_truck_cab_Grit_snow-ground_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_truck_cab_Grit_snow-ground_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_truck_cab_Grit_snow-ground_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_truck_cab_Scraps_drift-against-cab_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_truck_cab_Scraps_drift-against-cab_0_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_truck_cab_Scraps_drift-against-cab_1_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_truck_cab_Scraps_drift-against-cab_1_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_truck_cab_Scraps_snow-ground_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_truck_cab_Scraps_snow-ground_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_truck_cab_Scraps_snow-ground_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_truck_cab_Scraps_snow-ground_1_1",
+      "kind": "ground"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 11.6
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/man-eater/truck-cab.json",
+  "ops": 35,
+  "done": 35,
+  "failed": [],
+  "notes": [
+   "op 20: size means nothing for a SUN"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_silhouette",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_high",
+   "RF_Cam_Wide",
+   "n3_glovebox"
+  ],
+  "seconds": 71.4
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 251694094,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "Blackpine_Bunkhouse",
+   "section": "wdi_meshy",
+   "file": "Blackpine_Bunkhouse.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "Frostbitten_Woodshed",
+   "section": "wdi_meshy",
+   "file": "Frostbitten_Woodshed.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "esc_gaz_jeep",
+   "section": "scp_sets",
+   "file": "esc_gaz_jeep.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "esc_oil_drums",
+   "section": "scp_sets",
+   "file": "esc_oil_drums.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/army-truck",
+   "section": "esc_comfy",
+   "file": "army-truck.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/cab-bench-seat",
+   "section": "esc_comfy",
+   "file": "cab-bench-seat.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/dashboard",
+   "section": "esc_comfy",
+   "file": "dashboard.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/envelope-bundle",
+   "section": "esc_comfy",
+   "file": "envelope-bundle.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/kit-bag",
+   "section": "esc_comfy",
+   "file": "kit-bag.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/mail-sack",
+   "section": "esc_comfy",
+   "file": "mail-sack.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "man-eater/small-generator",
+   "section": "esc_comfy",
+   "file": "small-generator.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/split-rail-fence-section",
+   "section": "esc_comfy",
+   "file": "split-rail-fence-section.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 6
+  },
+  {
+   "id": "man-eater/steering-wheel",
+   "section": "esc_comfy",
+   "file": "steering-wheel.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/supply-crate",
+   "section": "esc_comfy",
+   "file": "supply-crate.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "man-eater/truck-door",
+   "section": "esc_comfy",
+   "file": "truck-door.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/yard-lamp",
+   "section": "esc_comfy",
+   "file": "yard-lamp.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "missing-campsites/camp-lantern",
+   "section": "esc_comfy",
+   "file": "camp-lantern.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "pine_short",
+   "section": "wdi_meshy",
+   "file": "pine_short.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 12
+  },
+  {
+   "id": "pine_tall",
+   "section": "wdi_meshy",
+   "file": "pine_tall.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 10
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 26 objects, 476 triangles, 1 cameras",
+  "0s esc man-eater/truck-cab: interior, 20 pieces, 1 props, 1 scenes, tier 3",
+  "2s prop RF_truck_cab_Model_bench-seat: 1 objects from cab-bench-seat.glb",
+  "5s prop RF_truck_cab_Model_dashboard: 1 objects from dashboard.glb",
+  "6s prop RF_truck_cab_Model_steering-wheel: 1 objects from steering-wheel.glb",
+  "8s prop RF_truck_cab_Model_door-open: 1 objects from truck-door.glb",
+  "43s prop RF_truck_cab_Prop_truck: 1 objects from army-truck.glb",
+  "43s props: 1 swapped, 0 without a usable model",
+  "53s interface: found 0 devices: ",
+  "53s storycam: plan: 15 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "53s storycam: set 8.6 x 10.6 x 4.6 m, exterior, floor 0.02; 3 doors, 1 entries, 2 lights, 1 lamps, 0 mirrors",
+  "60s storycam: placed 6 of 15 shots (25497 rays)",
+  "74s checks: 10 cameras looked through, 1 re-aimed, 0 left out",
+  "74s checks: 0 images relinked, 0 missing, 16 objects given a fallback material, 0 black materials",
+  "74s patch 0 hide 27 objects with what hangs on them (43): RF_truck_cab_Solid_cab-back-wall, RF_truck_cab_Solid_cab-far-wall, RF_truck_cab_Solid_cab-floor, RF_truck_cab_Solid_cab-roof and 23 more",
+  "74s patch 1 duplicate 1 copies of RF_truck_cab_Solid_snow-ground: RF_Fix_Snowfield_1",
+  "74s patch 2 scale RF_Fix_Snowfield_1 by [9, 8, 1]",
+  "74s prop RF_Fix_PineTall_1: 1 objects from pine_tall.glb",
+  "74s patch 3 add_model 10 copies of prop pine_tall, 7.33 x 6.73 x 13.00 m: RF_Fix_PineTall_1, RF_Fix_PineTall_2, RF_Fix_PineTall_3, RF_Fix_PineTall_4 and 6 more",
+  "74s prop RF_Fix_PineShort_1: 1 objects from pine_short.glb",
+  "75s patch 4 add_model 12 copies of prop pine_short, 8.03 x 6.23 x 7.50 m: RF_Fix_PineShort_1, RF_Fix_PineShort_2, RF_Fix_PineShort_3, RF_Fix_PineShort_4 and 8 more",
+  "76s prop RF_Fix_Barracks_1: 1 objects from Blackpine_Bunkhouse.glb",
+  "76s patch 5 add_model 1 copies of prop Blackpine_Bunkhouse, 14.00 x 6.21 x 4.75 m: RF_Fix_Barracks_1",
+  "77s prop RF_Fix_Shed_1: 1 objects from Frostbitten_Woodshed.glb",
+  "77s patch 6 add_model 1 copies of prop Frostbitten_Woodshed, 3.96 x 5.20 x 3.21 m: RF_Fix_Shed_1",
+  "79s prop RF_Fix_Fence_1: 1 objects from split-rail-fence-section.glb",
+  "79s patch 7 add_model 6 copies of prop man-eater/split-rail-fence-section, 3.10 x 1.03 x 1.59 m: RF_Fix_Fence_1, RF_Fix_Fence_2, RF_Fix_Fence_3, RF_Fix_Fence_4 and 2 more",
+  "80s prop RF_Fix_YardLamp_1: 1 objects from yard-lamp.glb",
+  "81s patch 8 add_model 3 copies of prop man-eater/yard-lamp, 1.54 x 0.76 x 3.50 m: RF_Fix_YardLamp_1, RF_Fix_YardLamp_2, RF_Fix_YardLamp_3",
+  "90s prop RF_Fix_Jeep_1: 1 objects from esc_gaz_jeep.glb",
+  "91s patch 9 add_model 1 copies of prop esc_gaz_jeep, 2.56 x 3.82 x 1.74 m: RF_Fix_Jeep_1",
+  "93s prop RF_Fix_Crate_1: 1 objects from supply-crate.glb",
+  "94s patch 10 add_model 4 copies of prop man-eater/supply-crate, 0.60 x 1.30 x 0.56 m: RF_Fix_Crate_1, RF_Fix_Crate_2, RF_Fix_Crate_3, RF_Fix_Crate_4",
+  "111s prop RF_Fix_Drums_1: 1 objects from esc_oil_drums.glb",
+  "114s patch 11 add_model 1 copies of prop esc_oil_drums, 2.17 x 2.08 x 1.80 m: RF_Fix_Drums_1",
+  "115s prop RF_Fix_MailSack_1: 1 objects from mail-sack.glb",
+  "116s patch 12 add_model 3 copies of prop man-eater/mail-sack, 0.78 x 0.71 x 0.80 m: RF_Fix_MailSack_1, RF_Fix_MailSack_2, RF_Fix_MailSack_3",
+  "117s prop RF_Fix_KitBag_1: 1 objects from kit-bag.glb",
+  "118s patch 13 add_model 1 copies of prop man-eater/kit-bag, 0.68 x 0.72 x 0.85 m: RF_Fix_KitBag_1",
+  "120s prop RF_Fix_Generator_1: 1 objects from small-generator.glb",
+  "120s patch 14 add_model 1 copies of prop man-eater/small-generator, 0.89 x 0.98 x 0.64 m: RF_Fix_Generator_1",
+  "121s prop RF_Fix_Lantern_1: 1 objects from camp-lantern.glb",
+  "121s patch 15 add_model 1 copies of prop missing-campsites/camp-lantern, 0.16 x 0.16 x 0.30 m: RF_Fix_Lantern_1",
+  "122s prop RF_Fix_Letters_1: 1 objects from envelope-bundle.glb",
+  "122s patch 16 add_model 1 copies of prop man-eater/envelope-bundle, 0.14 x 0.27 x 0.14 m: RF_Fix_Letters_1",
+  "122s patch 17 move RF_truck_cab_Story_duarte-env to [-1.86, 1.78, 1.1]",
+  "122s patch 18 rotate RF_truck_cab_Story_duarte-env yaw -60",
+  "122s patch 19 drop 1 of 1 objects stand: RF_truck_cab_Story_duarte-env",
+  "122s patch 20 light_add RF_Fix_Light_Moon SUN 0.8",
+  "122s patch 21 light_add RF_Fix_Light_YardFront POINT 160",
+  "122s patch 22 light_add RF_Fix_Light_Barracks POINT 220",
+  "122s patch 23 light_add RF_Fix_Light_Lantern POINT 14",
+  "122s patch 24 light_add RF_Fix_Light_FrontFill AREA 260",
+  "123s patch 25 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted",
+  "125s patch 26 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "130s patch 27 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "138s patch 28 camera_pose RF_Cam_Story_04_silhouette: position 1 of 3 accepted",
+  "139s patch 29 camera_pose RF_Cam_Story_05_low: position 1 of 3 accepted",
+  "140s patch 30 camera_pose RF_Cam_Story_06_high: position 1 of 3 accepted",
+  "141s patch 31 camera_pose n3_glovebox: position 1 of 3 accepted",
+  "144s patch 32 camera_pose RF_Cam_Detail: position 1 of 3 accepted",
+  "145s patch 33 camera_pose RF_Cam_Story_03_insert: position 1 of 3 accepted",
+  "145s patch 34 camera_skip RF_Cam_Story_02_entrance: pressed against the truck side, mostly empty snow; Entrance covers the arrival",
+  "145s patch truck-cab.json: 35 of 35 ops done, 0 failed",
+  "148s saved refined.blend: 476 -> 618052 triangles, 71 objects added"
+ ]
+}
