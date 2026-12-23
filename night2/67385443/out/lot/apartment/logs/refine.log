@@ -1,0 +1,226 @@
+00:02.744  blend            | Read blend: "/workspace/job/out/lot/apartment/built.blend"
+[rf    1s] built scene: 73 objects, 3122 triangles, 0 cameras
+[rf    1s] note: scene read: 45 Art meshes, 24 materials, 9 colliders from apartment.json (code-first scene) (0 building, 0 lamp post, 4 wall, 1 ground, 3 other boxes), 2 layout points, 2 lights that render, 0 cameras
+[rf    1s] changed: plaster coving under the ceiling on 4 wall faces (above head height)
+[rf    1s] changed: surface life spliced into 20 of the scene's 24 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)
+[rf    1s] changed: 424 grains of grit and fluff along the foot of the walls, bunched in the corners
+[rf    1s] changed: arrises rounded on 28 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 17 left: scaled, smooth or soft things)
+[rf    2s] changed: walked paths worn into 2 floor materials (a mask image of the shortest ways from the arrival point to every door and spot)
+[rf    2s] note: Poly Haven textures used (credited by ctx.ph_texture): none (maps not found on the box)
+[rf    2s] interface: found 3 devices: control/keyboard, screen/lcd, screen/lcd
+[rf    2s] interface: 0 screens rebuilt (0 live feeds)
+[rf    4s] interface: 1 controls rebuilt
+[rf    7s] storycam: plan: 9 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf    7s] storycam: set 15.2 x 40.0 x 16.0 m, exterior, floor -4.00; 3 doors, 0 entries, 2 lights, 4 lamps, 0 mirrors
+[rf    7s] storycam: placed 1 of 1 shots (1486 rays)
+[rf    8s] storycam: set 15.2 x 40.0 x 16.0 m, exterior, floor -4.00; 3 doors, 0 entries, 2 lights, 4 lamps, 0 mirrors
+[rf    8s] storycam: placed 0 of 1 shots (418 rays)
+[rf    9s] storycam: set 15.2 x 40.0 x 16.0 m, exterior, floor -4.00; 3 doors, 0 entries, 2 lights, 4 lamps, 0 mirrors
+[rf    9s] storycam: placed 0 of 1 shots (985 rays)
+[rf    9s] storycam: set 15.2 x 40.0 x 16.0 m, exterior, floor -4.00; 3 doors, 0 entries, 2 lights, 4 lamps, 0 mirrors
+[rf    9s] storycam: placed 0 of 1 shots (2764 rays)
+[rf   12s] storycam: set 15.2 x 40.0 x 16.0 m, exterior, floor -4.00; 3 doors, 0 entries, 2 lights, 4 lamps, 0 mirrors
+[rf   12s] storycam: placed 1 of 1 shots (1155 rays)
+00:18.159  render           | Saved: '/tmp/lotstory_dark_206583.png'
+00:19.357  render           | Saved: '/tmp/lotstory_dark_206583.png'
+00:20.553  render           | Saved: '/tmp/lotstory_dark_206583.png'
+00:21.541  render           | Saved: '/tmp/lotstory_dark_206583.png'
+00:22.559  render           | Saved: '/tmp/lotstory_dark_206583.png'
+00:23.863  render           | Saved: '/tmp/lotstory_dark_206583.png'
+[rf   21s] lotstory: story round 19s: 4 props, 3 devices, 6 cameras
+[rf   22s] checks: 10 cameras looked through, 0 re-aimed, 0 left out
+[rf   22s] checks: 0 images relinked, 0 missing, 1 objects given a fallback material, 0 black materials
+[rf   22s] patch 0 hide 4 objects with what hangs on them (4): Bed_Frame, Bed_Mattress, Bed_Blanket, Bed_Pillows
+[rf   22s] patch 1 hide 2 objects with what hangs on them (2): Decal_Stain_W, Decal_Stain_N
+[rf   23s] patch 2 hide 1 objects with what hangs on them (1): RF_apartment_UI_Rest_Computer_Shell
+[rf   23s] patch 3 hide 2 objects with what hangs on them (2): Fridge_Body, Fridge_Handles
+09:13:22 | INFO: Data are loaded, start creating Blender stuff
+09:13:22 | INFO: Blender create Mesh node old-refrigerator
+09:13:24 | INFO: glTF import finished in 2.09s
+[rf   25s] prop RF_Fix_Fridge_1: 1 objects from old-refrigerator.glb
+[rf   25s] patch 4 add_model 1 copies of prop stuffed-ones/old-refrigerator, 0.76 x 0.85 x 1.60 m: RF_Fix_Fridge_1
+09:13:24 | INFO: Data are loaded, start creating Blender stuff
+09:13:24 | INFO: Blender create Mesh node quilted-bed
+09:13:26 | INFO: glTF import finished in 1.61s
+[rf   26s] prop RF_Fix_Bed_1: 1 objects from quilted-bed.glb
+[rf   26s] patch 5 add_model 1 copies of prop stuffed-ones/quilted-bed, 1.36 x 2.00 x 1.16 m: RF_Fix_Bed_1
+[rf   26s] patch 6 move Poster, Poster_Frame by [0, 0, 0.2]
+09:13:26 | INFO: Data are loaded, start creating Blender stuff
+09:13:26 | INFO: Blender create Mesh node nightstand.024
+09:13:26 | INFO: Blender create Mesh node nightstand.025
+09:13:26 | INFO: glTF import finished in 0.06s
+[rf   27s] prop RF_Fix_Nightstand_1: 2 objects from painted_wooden_nightstand_1k.gltf
+[rf   27s] patch 7 add_model 1 copies of prop painted_wooden_nightstand, 0.45 x 0.45 x 0.55 m: RF_Fix_Nightstand_1
+09:13:26 | INFO: Data are loaded, start creating Blender stuff
+09:13:26 | INFO: Blender create Mesh node guest-lamp
+09:13:27 | INFO: glTF import finished in 1.21s
+[rf   28s] prop RF_Fix_BedLamp_1: 1 objects from guest-lamp.glb
+[rf   28s] patch 8 add_model 1 copies of prop stuffed-ones/guest-lamp, 0.34 x 0.29 x 0.42 m: RF_Fix_BedLamp_1
+[rf   28s] patch 9 light_add RF_Fix_Light_BedLamp POINT 8
+09:13:27 | INFO: Data are loaded, start creating Blender stuff
+09:13:27 | INFO: Blender create Mesh node wicker-laundry-basket
+09:13:29 | INFO: glTF import finished in 1.62s
+[rf   30s] prop RF_Fix_Laundry_1: 1 objects from wicker-laundry-basket.glb
+[rf   30s] patch 10 add_model 1 copies of prop man-eater/wicker-laundry-basket, 0.48 x 0.48 x 0.38 m: RF_Fix_Laundry_1
+09:13:29 | INFO: Data are loaded, start creating Blender stuff
+09:13:29 | INFO: Blender create Mesh node cream-stove
+09:13:32 | INFO: glTF import finished in 3.18s
+[rf   33s] prop RF_Fix_Stove_1: 1 objects from cream-stove.glb
+[rf   33s] patch 11 add_model 1 copies of prop stuffed-ones/cream-stove, 0.69 x 0.67 x 1.02 m: RF_Fix_Stove_1
+09:13:32 | INFO: Data are loaded, start creating Blender stuff
+09:13:32 | INFO: Blender create Mesh node blue-kettle
+09:13:35 | INFO: glTF import finished in 2.68s
+[rf   36s] prop RF_Fix_Kettle_1: 1 objects from blue-kettle.glb
+[rf   36s] patch 12 add_model 1 copies of prop missing-campsites/blue-kettle, 0.29 x 0.28 x 0.25 m: RF_Fix_Kettle_1
+09:13:35 | INFO: Data are loaded, start creating Blender stuff
+09:13:35 | INFO: Blender create Mesh node commode.014
+09:13:35 | INFO: Blender create Mesh node commode.015
+09:13:35 | INFO: Blender create Mesh node commode.016
+09:13:35 | INFO: Blender create Mesh node commode.017
+09:13:35 | INFO: Blender create Mesh node commode.018
+09:13:35 | INFO: glTF import finished in 0.11s
+[rf   36s] prop RF_Fix_Counter_1: 5 objects from painted_wooden_cabinet_1k.gltf
+[rf   36s] patch 13 add_model 1 copies of prop painted_wooden_cabinet, 0.48 x 0.93 x 0.92 m: RF_Fix_Counter_1
+09:13:35 | INFO: Data are loaded, start creating Blender stuff
+09:13:35 | INFO: Blender create Mesh node bread-loaf
+09:13:36 | INFO: glTF import finished in 1.33s
+[rf   37s] prop RF_Fix_Bread_1: 1 objects from bread-loaf.glb
+[rf   37s] patch 14 add_model 1 copies of prop man-eater/bread-loaf, 0.23 x 0.29 x 0.15 m: RF_Fix_Bread_1
+09:13:37 | INFO: Data are loaded, start creating Blender stuff
+09:13:37 | INFO: Blender create Mesh node chili-bowl
+09:13:38 | INFO: glTF import finished in 1.19s
+[rf   39s] prop RF_Fix_Bowl_1: 1 objects from chili-bowl.glb
+[rf   39s] patch 15 add_model 2 copies of prop stuffed-ones/chili-bowl, 0.16 x 0.16 x 0.08 m: RF_Fix_Bowl_1, RF_Fix_Bowl_2
+09:13:38 | INFO: Data are loaded, start creating Blender stuff
+09:13:38 | INFO: Blender create Mesh node coffee-mug
+09:13:39 | INFO: glTF import finished in 1.19s
+[rf   40s] prop RF_Fix_Mug_1: 1 objects from coffee-mug.glb
+[rf   40s] patch 16 add_model 2 copies of prop stuffed-ones/coffee-mug, 0.15 x 0.15 x 0.09 m: RF_Fix_Mug_1, RF_Fix_Mug_2
+09:13:39 | INFO: Data are loaded, start creating Blender stuff
+09:13:39 | INFO: Blender create Mesh node open-shelves-stoneware
+09:13:41 | INFO: glTF import finished in 1.79s
+[rf   42s] prop RF_Fix_WallShelf_1: 1 objects from open-shelves-stoneware.glb
+[rf   42s] patch 17 add_model 1 copies of prop stuffed-ones/open-shelves-stoneware, 0.22 x 1.00 x 0.61 m: RF_Fix_WallShelf_1
+09:13:41 | INFO: Data are loaded, start creating Blender stuff
+09:13:41 | INFO: Blender create Mesh node Cube.001
+09:13:41 | INFO: Blender create Mesh node Cube.007
+09:13:41 | INFO: Blender create Mesh node Cube.008
+09:13:41 | INFO: Blender create Mesh node Cube.009
+09:13:41 | INFO: Blender create Mesh node Cube.010
+09:13:41 | INFO: glTF import finished in 0.36s
+[rf   42s] prop RF_Fix_Shelves_1: 5 objects from drawer_cabinet.glb
+[rf   42s] patch 18 add_model 1 copies of library ph/drawer_cabinet, 1.03 x 0.44 x 1.70 m: RF_Fix_Shelves_1
+09:13:41 | INFO: Data are loaded, start creating Blender stuff
+09:13:41 | INFO: Blender create Mesh node Cube.004
+09:13:42 | INFO: Blender create Mesh node Cube.049
+09:13:42 | INFO: Blender create Mesh node Cube.050
+09:13:42 | INFO: Blender create Mesh node Cube.051
+09:13:42 | INFO: Blender create Mesh node Cube.052
+09:13:42 | INFO: Blender create Mesh node Cube.053
+09:13:42 | INFO: Blender create Mesh node Cube.054
+09:13:42 | INFO: Blender create Mesh node Cube.055
+09:13:42 | INFO: Blender create Mesh node Cube.056
+09:13:42 | INFO: Blender create Mesh node Cube.057
+09:13:42 | INFO: Blender create Mesh node Cube.058
+09:13:42 | INFO: Blender create Mesh node Cube.059
+09:13:42 | INFO: Blender create Mesh node Cube.060
+09:13:42 | INFO: Blender create Mesh node Cube.061
+09:13:42 | INFO: Blender create Mesh node Cube.062
+09:13:42 | INFO: Blender create Mesh node Cube.063
+09:13:42 | INFO: Blender create Mesh node Cube.064
+09:13:42 | INFO: Blender create Mesh node Cube.065
+09:13:43 | INFO: Blender create Mesh node Cube.066
+09:13:43 | INFO: Blender create Mesh node Cube.067
+09:13:43 | INFO: glTF import finished in 1.12s
+[rf   43s] prop RF_Fix_Books_1: 20 objects from book_encyclopedia_set_01_1k.gltf
+[rf   44s] patch 19 add_model 2 copies of prop book_encyclopedia_set_01, 0.50 x 0.15 x 0.22 m: RF_Fix_Books_1, RF_Fix_Books_2
+09:13:43 | INFO: Data are loaded, start creating Blender stuff
+09:13:43 | INFO: Blender create Mesh node Cylinder.009
+09:13:43 | INFO: glTF import finished in 0.13s
+[rf   44s] prop RF_Fix_Vase_1: 1 objects from ceramic_vase_01_1k.gltf
+[rf   44s] patch 20 add_model 1 copies of prop ceramic_vase_01, 0.10 x 0.10 x 0.20 m: RF_Fix_Vase_1
+09:13:43 | INFO: Data are loaded, start creating Blender stuff
+09:13:43 | INFO: Blender create Mesh node Plane.095
+09:13:43 | INFO: glTF import finished in 0.15s
+[rf   44s] prop RF_Fix_Boombox_1: 1 objects from boombox.glb
+[rf   44s] patch 21 add_model 1 copies of library ph/boombox, 0.60 x 0.15 x 0.39 m: RF_Fix_Boombox_1
+09:13:43 | INFO: Data are loaded, start creating Blender stuff
+09:13:43 | INFO: Blender create Mesh node frame.001
+09:13:43 | INFO: Blender create Mesh node hours.001
+09:13:43 | INFO: Blender create Mesh node minutes.001
+09:13:43 | INFO: Blender create Mesh node hub.001
+09:13:43 | INFO: glTF import finished in 0.08s
+[rf   44s] prop RF_Fix_Clock_1: 4 objects from wall_clock.glb
+[rf   44s] patch 22 add_model 1 copies of library ph/wall_clock, 0.33 x 0.05 x 0.33 m: RF_Fix_Clock_1
+09:13:43 | INFO: Data are loaded, start creating Blender stuff
+09:13:43 | INFO: Blender create Mesh node couch
+09:13:45 | INFO: glTF import finished in 1.41s
+[rf   46s] prop RF_Fix_Couch_1: 1 objects from couch.glb
+[rf   46s] patch 23 add_model 1 copies of prop stuffed-ones/couch, 1.85 x 0.98 x 0.98 m: RF_Fix_Couch_1
+09:13:45 | INFO: Data are loaded, start creating Blender stuff
+09:13:45 | INFO: Blender create Mesh node Plane
+09:13:45 | INFO: Blender create Mesh node Plane.003
+09:13:45 | INFO: glTF import finished in 0.42s
+[rf   46s] prop RF_Fix_Painting_1: 2 objects from fancy_picture_frame_02_1k.gltf
+[rf   46s] patch 24 add_model 1 copies of prop fancy_picture_frame_02, 0.56 x 0.08 x 0.65 m: RF_Fix_Painting_1
+[rf   46s] patch 25 move decor_rug by [-0.65, 0.05, 0]
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf   47s] ph_texture dirty_carpet: ao, arm, diff, disp, nor_gl, rough
+[rf   47s] patch 26 texture dirty_carpet, 1.2 m, on decor_rug
+09:13:46 | INFO: Data are loaded, start creating Blender stuff
+09:13:46 | INFO: Blender create Mesh node Cube.003
+09:13:46 | INFO: glTF import finished in 0.09s
+[rf   47s] prop RF_Fix_CoffeeTable_1: 1 objects from modern_coffee_table_01.glb
+[rf   47s] patch 27 add_model 1 copies of library ph/modern_coffee_table_01, 1.10 x 0.55 x 0.36 m: RF_Fix_CoffeeTable_1
+09:13:46 | INFO: Data are loaded, start creating Blender stuff
+09:13:46 | INFO: Blender create Mesh node laced-boots
+09:13:47 | INFO: glTF import finished in 1.35s
+[rf   48s] prop RF_Fix_Boots_1: 1 objects from laced-boots.glb
+[rf   48s] patch 28 add_model 1 copies of prop man-eater/laced-boots, 0.30 x 0.34 x 0.29 m: RF_Fix_Boots_1
+09:13:47 | INFO: Data are loaded, start creating Blender stuff
+09:13:47 | INFO: Blender create Mesh node cardboard_box_01
+09:13:48 | INFO: glTF import finished in 0.18s
+[rf   48s] prop RF_Fix_Boxes_1: 1 objects from cardboard_box_01.glb
+[rf   49s] patch 29 add_model 2 copies of library ph/cardboard_box_01, 0.41 x 0.52 x 0.33 m: RF_Fix_Boxes_1, RF_Fix_Boxes_2
+09:13:48 | INFO: Data are loaded, start creating Blender stuff
+09:13:48 | INFO: Blender create Mesh node sampler
+09:13:51 | INFO: glTF import finished in 2.66s
+[rf   51s] prop RF_Fix_Sampler_1: 1 objects from sampler.glb
+[rf   51s] patch 30 add_model 1 copies of prop stuffed-ones/sampler, 0.05 x 0.50 x 0.45 m: RF_Fix_Sampler_1
+09:13:51 | INFO: Data are loaded, start creating Blender stuff
+09:13:51 | INFO: Blender create Mesh node Plane.070
+09:13:51 | INFO: Blender create Mesh node Circle.008
+09:13:51 | INFO: Blender create Mesh node Circle.002
+09:13:51 | INFO: Blender create Mesh node potted_plant_01_base_low
+09:13:52 | INFO: glTF import finished in 0.85s
+[rf   52s] prop RF_Fix_Plant_1: 4 objects from potted_plant_01.glb
+[rf   52s] patch 31 add_model 1 copies of library ph/potted_plant_01, 0.37 x 0.40 x 0.85 m: RF_Fix_Plant_1
+[rf   52s] patch 32 move Desk_Lamp_Arm, Desk_Lamp_Shade, Desk_Lamp_Bulb by [-0.22, 0.2, 0]
+[rf   52s] patch 33 light_set Desk_Light
+[rf   52s] patch 34 light_add RF_Fix_Light_Desk SPOT 26
+[rf   52s] patch 35 move RF_apartment_Story_list to [-2.252, -2.0, 1.22]
+[rf   52s] patch 36 scale RF_apartment_Story_list by 1.8
+[rf   52s] patch 37 move decor_backdrop by [0, 0, 2.0]
+[rf   52s] patch 38 light_set Ceiling_Light
+[rf   52s] patch 39 light_add RF_Fix_Light_Bounce AREA 45
+[rf   53s] patch 40 light_add RF_Fix_Light_Dusk AREA 35
+[rf   53s] patch 41 camera_skip RF_Cam_Story_01_establishing, RF_Cam_Story_05_silhouette: outside the set: bare back of the walls
+[rf   54s] patch 42 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf   55s] patch 43 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf   55s] patch 44 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf   56s] patch 45 camera_pose RF_Cam_Detail: position 3 of 3 accepted
+[rf   56s] patch 46 camera_add RF_Cam_Fix_Window: position 1 of 3 accepted
+[rf   57s] patch 47 camera_add RF_Cam_Fix_Kitchen: position 1 of 3 accepted
+[rf   57s] patch 48 camera_add RF_Cam_Fix_Bed: position 1 of 3 accepted
+[rf   58s] patch 49 camera_add RF_Cam_Fix_Couch: position 1 of 3 accepted
+[rf   60s] patch 50 camera_pose FAILED: no clear view: position 1: one object (RF_Fix_Fridge_1_old-refrigerator) fills 91% of the frame; position 2: one object (RF_Fix_Fridge_1_old-refrigerator) fills 91% of the frame; position 3: one object (RF_Fix_Fridge_1_old-refrigerator) fills 92% of the frame; RF_Cam_Story_03_insert is left where it was and its still is skipped
+[rf   60s] patch apartment.json: 50 of 51 ops done, 1 failed
+[rf   60s] WARNING patch: op 50 (camera_pose): no clear view: position 1: one object (RF_Fix_Fridge_1_old-refrigerator) fills 91% of the frame; position 2: one object (RF_Fix_Fridge_1_old-refrigerator) fills 91% of the frame; position 3: one object (RF_Fix_Fridge_1_old-refrigerator) fills 92% of the frame; RF_Cam_Story_03_insert is left where it was and its still is skipped
+Info: Packed 6 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   61s] saved refined.blend: 3122 -> 27770 triangles, 31 objects added
+[rf   61s] REFINE OK apartment in 61s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
