@@ -1,0 +1,164 @@
+{
+ "scene": "motel_a",
+ "family": "hotel",
+ "title": "Motel room A (floor 1)",
+ "fixes": [],
+ "added": [
+  {
+   "id": "tv",
+   "status": "not added: the set has one (tv|television|screen|monitor)"
+  }
+ ],
+ "props": [
+  {
+   "id": "card",
+   "type": "card",
+   "status": "placed",
+   "objects": [
+    "RF_motel_a_Story_card"
+   ],
+   "mode": "floor",
+   "at": [
+    2.211,
+    4.737,
+    -0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a CHECK OUT card on the bed",
+   "seconds": 1.4
+  },
+  {
+   "id": "key",
+   "type": "keycard",
+   "status": "placed",
+   "objects": [
+    "RF_motel_a_Story_key"
+   ],
+   "mode": "on",
+   "at": [
+    -0.899,
+    2.635,
+    1.26
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "the room key",
+   "seconds": 2.0
+  },
+  {
+   "id": "mug",
+   "type": "mug",
+   "status": "placed",
+   "objects": [
+    "RF_motel_a_Story_mug"
+   ],
+   "mode": "on",
+   "at": [
+    -0.837,
+    2.807,
+    1.26
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "a glass of water gone flat",
+   "seconds": 2.0
+  }
+ ],
+ "devices": [
+  {
+   "kind": "control",
+   "sub": "knob",
+   "obj": "TV_Knob",
+   "made": 5,
+   "center": [
+    -0.75,
+    2.37,
+    0.94
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "tv",
+   "obj": "TV",
+   "made": 5,
+   "center": [
+    -0.96,
+    2.6,
+    0.84
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "tv",
+   "obj": "TV_Screen",
+   "made": 5,
+   "center": [
+    -0.75,
+    2.62,
+    1.06
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "knob",
+   "obj": "decor_bath_knob",
+   "made": 5,
+   "center": [
+    -0.18,
+    4.84,
+    0.97
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "bed",
+   "focus": [
+    "~[Bb]ed"
+   ],
+   "resolved": "['Bed_Pillow_0', 'Bed_Turn', 'Bed_Sheet', 'Bed_Pillow_1']"
+  },
+  {
+   "id": "tv",
+   "focus": [
+    "@screen:tv|television|screen|monitor",
+    "@added:tv"
+   ],
+   "resolved": "<Item screen/tv TV#0 0.583x0.510>"
+  },
+  {
+   "id": "card",
+   "focus": [
+    "@prop:card"
+   ],
+   "resolved": "['RF_motel_a_Story_card']"
+  },
+  {
+   "id": "window",
+   "focus": [
+    "~[Ww]indow"
+   ],
+   "resolved": null
+  },
+  {
+   "id": "key",
+   "focus": [
+    "@prop:key"
+   ],
+   "resolved": "['RF_motel_a_Story_key']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_high",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_insert"
+ ],
+ "seconds": 45.1
+}
