@@ -1,0 +1,414 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "rdwe",
+ "scene": "rdwe_laundromat",
+ "tag": "rdwe_laundromat",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/rdwe_laundromat/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 14:21:46",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 153.5,
+  "measure_after": 0.0,
+  "checks": 5.6,
+  "patch": 0.0,
+  "pack": 0.1,
+  "save": 0.2,
+  "total": 160.0
+ },
+ "tris_before": {
+  "objects": 59,
+  "tris": 13274,
+  "tris_with_instances": 13274
+ },
+ "script": "/workspace/job/refine/lot/rdwe/refine_rdwe.py",
+ "refine": {
+  "changed": [
+   "1 sign atlas(es) re-lettered in real typefaces, same layout and boards (rdwe_laundromat_atlas): 1 texture slots swapped",
+   "74 faces in 7 of the scene's own meshes set back by 0.4 mm or a little more where two boxes of one prop shared a plane (such patches render black); RF_RDWE_SPLIT=0 leaves them",
+   "cameras turned away from a near wall or a single flat surface: RF_Cam_Detail",
+   "90 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets), drifted against the walls",
+   "walls rebuilt as joinery and paper: 0 m of frame-and-fielded-panel wainscot (stiles, rails, raised fields, stuck ovolos), 0 m of moulded skirting, the dado cap, 0 m2 of printed damask paper in 0.53 m drops (seams, lifting edges, fading, damp), 0 m2 of plaster, picture rails and 0 m of plaster cornice; 0 of the game's wall-dressing meshes to RF_replaced",
+   "ceiling rebuilt: 3 lath-and-plaster coffers (sagging, cracked, smoked over the lamps, a damp stain or two), 8 + 0 moulded beams (sunk soffit panel, ovolo arrises, bed-mould cove into the plaster), 0 plaster roses with a wreath; 1 of the game's ceiling meshes to RF_replaced",
+   "floors rebuilt: 0 m2 of woven Axminster at a real 0.91 m repeat (256 knots a repeat, pile bump, Poly Haven pile normal, sheen), worn on the walked paths, cup rings and dried spills, the feet of furniture long gone, the grey line along the skirting; 1568 separate glazed tiles on grout, 0 marble slabs, 0 m2 of parquet; 1 game floor meshes to RF_replaced",
+   "2 door-trim pieces at about 1 openings (casings with back-bands, jamb linings, metal thresholds)",
+   "ceiling services: 4 sprinkler heads, 1 smoke detectors, 0 air diffusers",
+   "6 switch and socket plates on the walls",
+   "surface life spliced into 17 of the scene's 22 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "695 grains of grit and fluff along the foot of the walls, bunched in the corners",
+   "arrises rounded on 26 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 31 left: scaled, smooth or soft things)",
+   "dust laid on 0 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+   "12 cardboard cartons against the walls (open or taped, some stacked)",
+   "walked paths worn into 1 floor materials (a mask image of the shortest ways from the arrival point to every door and spot)",
+   "2 faceted round objects of the scene (lamp bases, vases, bowls) shaded smooth",
+   "film light: the world's fill cut to 35% so the scene's own lamps model the room",
+   "story prop ticket (card) on Folding_Table: A laundry ticket: No. 13, never collected. (invented) [0.0 mm into anything, 1 tries]",
+   "story round: 1 lore props, 0 devices, 7 story cameras (11 RF_Cam_* in all) from 6 beats of rdwe/story/rdwe_laundromat.json"
+  ],
+  "kept": [
+   "camera 1_arrival",
+   "camera 2_wide",
+   "camera 3_detail",
+   "camera plan",
+   "door casings: the scene has its own",
+   "8 lights of the scene (its own light set, as saved)",
+   "every door, DoorLeaf_, Link_ and Arrive_ (no true exit: the exits stay fixed), the rooms' angles and distortions, the Art, Doors and Layout collections"
+  ],
+  "cameras": [
+   "RF_Cam_Wide",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Detail"
+  ],
+  "lights": [
+   {
+    "name": "Lamp_00",
+    "kind": "AREA",
+    "role": "key (the scene's own)",
+    "watts": 55.0
+   }
+  ],
+  "notes": [
+   "scene read: 57 Art meshes, 22 materials, 24 colliders from COL_ objects (9 wall, 1 floor, 1 ceiling, 13 furniture boxes), 6 layout points, 8 lights that render, 4 cameras",
+   "wall survey: 9 runs on 5 faces; -/- band None holes 0 blocks 4 (3.5 m, z 0.00-3.20); -/- band None holes 0 blocks 3 (3.5 m, z 0.00-3.20); -/- band None holes 0 blocks 0 (1.0 m, z 2.14-3.20); -/- band None holes 0 blocks 1 (8.0 m, z 0.00-3.20); -/- band None holes 0 blocks 33 (16.4 m, z 0.00-3.20); -/- band None holes 0 blocks 13 (11.5 m, z 0.00-3.20); -/- band None holes 0 blocks 1 (3.5 m, z 0.00-3.20); -/- band None holes 0 blocks 0 (1.4 m, z 1.84-3.20); -/- band None holes 0 blocks 1 (1.9 m, z 0.00-1.95)",
+   "story devices found: control/panel:decor_Washer_6_Panel, control/panel:decor_Washer_5_Panel, control/panel:decor_Washer_4_Panel, control/panel:decor_Washer_3_Panel, control/panel:decor_Washer_2_Panel, control/knob:decor_Giant_Dial, control/panel:decor_Washer_1_Panel",
+   "story beat drum (reveal) has no shot: reveal: outside the set x57, subject blocked x45, against or inside geometry x14; high: subject blocked x29, outside the set x26, against or inside geometry x9; low: outside the set x72, subject blocked x71, against or inside geometry x49",
+   "left out: replacing the rest of the rooms' furniture with catalogue models, soft furnishings, lettering (none of the rooms checked uses a pixel font)"
+  ],
+  "checks": {
+   "story_props": {
+    "ticket": {
+     "label": "ticket",
+     "surface": "Folding_Table",
+     "z": 0.9,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    }
+   },
+   "story": {
+    "beats": 6,
+    "props": 1,
+    "cameras": [
+     "RF_Cam_Story_01_establishing",
+     "RF_Cam_Story_02_high",
+     "RF_Cam_Story_03_insert",
+     "RF_Cam_Story_04_insert",
+     "RF_Cam_Story_05_leading",
+     "RF_Cam_Story_06_insert",
+     "RF_Cam_Story_07_insert"
+    ],
+    "rf_cameras": 11,
+    "hazards": []
+   }
+  }
+ },
+ "added_objects": 133,
+ "cameras": {
+  "kept": [
+   "1_arrival",
+   "2_wide",
+   "3_detail",
+   "plan"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_high",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_leading",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_insert",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 178,
+  "tris": 137062,
+  "tris_with_instances": 150962
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 15,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.014,
+     "objects": 21,
+     "top_object": "RF_RdweLaundromat_Tiles_0",
+     "top_share": 0.368,
+     "plane_share": 0.382,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 8.32
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 12,
+     "top_object": "RF_RdweLaundromat_Tiles_0",
+     "top_share": 0.292,
+     "plane_share": 0.458,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 6.15
+    },
+    "RF_Cam_Group": {
+     "miss": 0.007,
+     "objects": 19,
+     "top_object": "RF_RdweLaundromat_Tiles_0",
+     "top_share": 0.229,
+     "plane_share": 0.333,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 4.52
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 24,
+     "top_object": "RF_RdweLaundromat_Tiles_0",
+     "top_share": 0.299,
+     "plane_share": 0.326,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 4.64
+    },
+    "1_arrival": {
+     "miss": 0.028,
+     "objects": 23,
+     "top_object": "RF_RdweLaundromat_Tiles_0",
+     "top_share": 0.299,
+     "plane_share": 0.333,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 4.45
+    },
+    "2_wide": {
+     "miss": 0.035,
+     "objects": 20,
+     "top_object": "RF_RdweLaundromat_Tiles_0",
+     "top_share": 0.264,
+     "plane_share": 0.306,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 3.93
+    },
+    "3_detail": {
+     "miss": 0.007,
+     "objects": 15,
+     "top_object": "RF_RdweLaundromat_Tiles_0",
+     "top_share": 0.222,
+     "plane_share": 0.618,
+     "thing_share": 0.069,
+     "one_plane": false,
+     "median_m": 4.1
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.021,
+     "objects": 27,
+     "top_object": "RF_RdweLaundromat_Tiles_0",
+     "top_share": 0.375,
+     "plane_share": 0.451,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 6.69
+    },
+    "RF_Cam_Story_02_high": {
+     "miss": 0.007,
+     "objects": 13,
+     "top_object": "decor_Giant_Facade",
+     "top_share": 0.361,
+     "plane_share": 0.715,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 4.57
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.014,
+     "objects": 4,
+     "top_object": "Room_Wall_E_1",
+     "top_share": 0.493,
+     "plane_share": 0.917,
+     "thing_share": 0.431,
+     "one_plane": false,
+     "median_m": 1.85
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "Folding_Table",
+     "top_share": 0.681,
+     "plane_share": 0.708,
+     "thing_share": 0.681,
+     "one_plane": false,
+     "median_m": 0.69
+    },
+    "RF_Cam_Story_05_leading": {
+     "miss": 0.021,
+     "objects": 24,
+     "top_object": "RF_RdweLaundromat_Tiles_0",
+     "top_share": 0.188,
+     "plane_share": 0.271,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 7.17
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "decor_Giant_Top",
+     "top_share": 0.59,
+     "plane_share": 0.681,
+     "thing_share": 0.59,
+     "one_plane": false,
+     "median_m": 1.25
+    },
+    "RF_Cam_Story_07_insert": {
+     "miss": 0.0,
+     "objects": 11,
+     "top_object": "decor_Giant_Facade",
+     "top_share": 0.59,
+     "plane_share": 0.903,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 3.27
+    },
+    "plan": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "Room_Ceiling",
+     "top_share": 0.958,
+     "plane_share": 0.986,
+     "thing_share": 0.0,
+     "one_plane": true,
+     "median_m": 19.75,
+     "blank": "one flat surface (Room_Ceiling) fills 99% of the frame"
+    }
+   }
+  },
+  "materials": {
+   "objects": 179,
+   "materials": 51,
+   "fallback_given": {
+    "count": 1,
+    "list": [
+     {
+      "object": "RF_RdweLaundromat_Grit",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 1,
+    "list": [
+     {
+      "material": "Void_Black",
+      "why": "base colour is black, no texture, no emission",
+      "objects": 2,
+      "for_example": [
+       "Beyond_drum",
+       "Beyond_lockers"
+      ]
+     }
+    ]
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [
+   "1 materials can only render black, first: Void_Black"
+  ],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 5.6
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 26934161,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [
+  "checks: 1 materials can only render black, first: Void_Black"
+ ],
+ "log": [
+  "0s built scene: 123 objects, 13274 triangles, 4 cameras",
+  "1s changed: 1 sign atlas(es) re-lettered in real typefaces, same layout and boards (rdwe_laundromat_atlas): 1 texture slots swapped",
+  "1s note: scene read: 57 Art meshes, 22 materials, 24 colliders from COL_ objects (9 wall, 1 floor, 1 ceiling, 13 furniture boxes), 6 layout points, 8 lights that render, 4 cameras",
+  "1s changed: 74 faces in 7 of the scene's own meshes set back by 0.4 mm or a little more where two boxes of one prop shared a plane (such patches render black); RF_RDWE_SPLIT=0 leaves them",
+  "2s changed: cameras turned away from a near wall or a single flat surface: RF_Cam_Detail",
+  "2s changed: 90 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets), drifted against the walls",
+  "14s note: wall survey: 9 runs on 5 faces; -/- band None holes 0 blocks 4 (3.5 m, z 0.00-3.20); -/- band None holes 0 blocks 3 (3.5 m, z 0.00-3.20); -/- band None holes 0 blocks 0 (1.0 m, z 2.14-3.20); -/- band None holes 0 blocks 1 (8.0 m, z 0.00-3.20); -/- band None holes 0 blocks 33 (16.4 m, z 0.00-3.20); -/- band None holes 0 blocks 13 (11.5 m, z 0.00-3.20); -/- band None holes 0 blocks 1 (3.5 m, z 0.00-3.20); -/- band None holes 0 blocks 0 (1.4 m, z 1.84-3.20); -/- band None holes 0 blocks 1 (1.9 m, z 0.00-1.95)",
+  "16s changed: walls rebuilt as joinery and paper: 0 m of frame-and-fielded-panel wainscot (stiles, rails, raised fields, stuck ovolos), 0 m of moulded skirting, the dado cap, 0 m2 of printed damask paper in 0.53 m drops (seams, lifting edges, fading, damp), 0 m2 of plaster, picture rails and 0 m of plaster cornice; 0 of the game's wall-dressing meshes to RF_replaced",
+  "17s changed: ceiling rebuilt: 3 lath-and-plaster coffers (sagging, cracked, smoked over the lamps, a damp stain or two), 8 + 0 moulded beams (sunk soffit panel, ovolo arrises, bed-mould cove into the plaster), 0 plaster roses with a wreath; 1 of the game's ceiling meshes to RF_replaced",
+  "142s changed: floors rebuilt: 0 m2 of woven Axminster at a real 0.91 m repeat (256 knots a repeat, pile bump, Poly Haven pile normal, sheen), worn on the walked paths, cup rings and dried spills, the feet of furniture long gone, the grey line along the skirting; 1568 separate glazed tiles on grout, 0 marble slabs, 0 m2 of parquet; 1 game floor meshes to RF_replaced",
+  "142s changed: 2 door-trim pieces at about 1 openings (casings with back-bands, jamb linings, metal thresholds)",
+  "142s changed: ceiling services: 4 sprinkler heads, 1 smoke detectors, 0 air diffusers",
+  "142s changed: 6 switch and socket plates on the walls",
+  "143s changed: surface life spliced into 17 of the scene's 22 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "143s changed: 695 grains of grit and fluff along the foot of the walls, bunched in the corners",
+  "143s changed: arrises rounded on 26 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 31 left: scaled, smooth or soft things)",
+  "143s changed: dust laid on 0 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+  "143s changed: 12 cardboard cartons against the walls (open or taped, some stacked)",
+  "143s changed: walked paths worn into 1 floor materials (a mask image of the shortest ways from the arrival point to every door and spot)",
+  "143s changed: 2 faceted round objects of the scene (lamp bases, vases, bowls) shaded smooth",
+  "143s changed: film light: the world's fill cut to 35% so the scene's own lamps model the room",
+  "145s interface: found 7 devices: control/panel, control/panel, control/panel, control/panel, control/panel, control/knob, control/panel",
+  "145s note: story devices found: control/panel:decor_Washer_6_Panel, control/panel:decor_Washer_5_Panel, control/panel:decor_Washer_4_Panel, control/panel:decor_Washer_3_Panel, control/panel:decor_Washer_2_Panel, control/knob:decor_Giant_Dial, control/panel:decor_Washer_1_Panel",
+  "145s changed: story prop ticket (card) on Folding_Table: A laundry ticket: No. 13, never collected. (invented) [0.0 mm into anything, 1 tries]",
+  "147s story: camera try place/establishing: 96 candidates, placed, 1.1s",
+  "147s story: camera try drum/reveal: 120 candidates, none, 0.4s",
+  "147s story: camera try drum/high: 64 candidates, none, 0.1s",
+  "148s story: camera try drum/low: 192 candidates, none, 0.4s",
+  "148s note: story beat drum (reveal) has no shot: reveal: outside the set x57, subject blocked x45, against or inside geometry x14; high: subject blocked x29, outside the set x26, against or inside geometry x9; low: outside the set x72, subject blocked x71, against or inside geometry x49",
+  "148s story: camera try door/reveal: 120 candidates, none, 0.8s",
+  "149s story: camera try door/high: 64 candidates, placed, 0.5s",
+  "150s story: camera try notice/insert: 105 candidates, placed, 1.2s",
+  "151s story: camera try ticket/insert: 105 candidates, placed, 1.0s",
+  "152s story: camera try washers/leading: 24 candidates, placed, 0.3s",
+  "153s story: camera try dial/insert: 105 candidates, placed, 1.0s",
+  "153s story: camera try drum/low: 192 candidates, none, 0.3s",
+  "154s story: camera try door/insert: 105 candidates, placed, 0.8s",
+  "154s story: cameras: 7 story shots placed (budget 10, 4 kept)",
+  "154s changed: story round: 1 lore props, 0 devices, 7 story cameras (11 RF_Cam_* in all) from 6 beats of rdwe/story/rdwe_laundromat.json",
+  "154s note: left out: replacing the rest of the rooms' furniture with catalogue models, soft furnishings, lettering (none of the rooms checked uses a pixel font)",
+  "160s checks: 15 cameras looked through, 0 re-aimed, 0 left out",
+  "160s checks: 0 images relinked, 0 missing, 1 objects given a fallback material, 1 black materials",
+  "160s WARNING checks: 1 materials can only render black, first: Void_Black",
+  "160s saved refined.blend: 13274 -> 137062 triangles, 133 objects added"
+ ]
+}
