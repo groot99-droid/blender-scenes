@@ -1,0 +1,554 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "itn",
+ "project_name": "The Intern",
+ "family": "pilots",
+ "scene": "S8C_Mailroom",
+ "tag": "S8C_Mailroom",
+ "tier": 2,
+ "built": "/workspace/job/out/itn/S8C_Mailroom/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 11:32:38",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 8.9,
+  "measure_after": 0.0,
+  "checks": 0.4,
+  "patch": 40.1,
+  "pack": 0.0,
+  "save": 1.4,
+  "total": 51.3
+ },
+ "tris_before": {
+  "objects": 7,
+  "tris": 480,
+  "tris_with_instances": 928
+ },
+ "script": "/workspace/job/refine/itn/pilots/refine_pilots.py",
+ "refine": {
+  "changed": [
+   "no people on a film set: MR_Clerk_Inst to RF_replaced",
+   "closed the set's open side(s) s with walls (reverse shots need four walls)",
+   "the 6 box towers rebuilt as pallets of taped cartons with labels (THE ASSIGNED PARTY, FRAGILE, THIS WAY DOWN)",
+   "the soggy package rebuilt: soft damp kraft parcel (sagging top, bulging sides), twine both ways, a shipping label, a wet stain; seated on the surface under it at z 1.030",
+   "added screen RF_S8C_Mailroom_UI_Screen_01 (screen_mail.png)",
+   "no people on a film set: MR_Clerk_Inst to RF_replaced",
+   "warehouse night: eight high-bay domes (one dead) throwing cones through the fog, the counter's screen amber",
+   "film look: AgX, Medium High Contrast, exposure +0.2",
+   "contact test of every prop against the static geometry (26 assemblies, 5 mm): 2 dropped onto what is under them, 2 still floating (hung or noted)",
+   "glass lets light through (no caustics): 1 glass parts split off, 0 glass objects cast no shadow",
+   "story cameras: 8 (RF_Cam_Story_01_establishing, RF_Cam_Story_02_low, RF_Cam_Story_03_insert, RF_Cam_Story_04_high, RF_Cam_Story_05_dutch, RF_Cam_Story_06_leading, RF_Cam_Story_07_silhouette, RF_Cam_Story_08_high)",
+   "hand-placed story cameras: RF_Cam_Story_70_ledger, RF_Cam_Story_71_package, RF_Cam_Story_72_towers",
+   "cameras added where storycam found no place: RF_Cam_Story_91_package"
+  ],
+  "notes": [
+   "storycam: shot 1 (entrance, arrival) not placed: no candidates",
+   "storycam: shot 5 (reveal, package) not placed: subject share 0.01 off x13, outside the set x12, no near shape at the frame's side x8",
+   "storycam: shot 7 (ots, stool) not placed: subject blocked x62, a blank wall x27, below eye height x12",
+   "story cameras dropped, one subject too often: RF_Cam_Story_05_dutch (RF_S8C_Mailroom_Ledger again); RF_Cam_Story_08_high (RF_S8C_Mailroom_Package again)"
+  ],
+  "contacts": {
+   "assemblies": 26,
+   "dropped": [
+    "RF_S8C_Mailroom_Postal @(3.20,2.00,0.10) by 100 mm",
+    "RF_S8C_Mailroom_Postal @(4.30,2.40,0.10) by 100 mm"
+   ],
+   "floating": [
+    "RF_S8C_Mailroom_Counter @(0.00,3.80,1.00) gap none under it",
+    "RF_S8C_Mailroom_Counter @(0.00,3.48,0.31) gap 310 mm"
+   ],
+   "threshold_mm": 5.0
+  },
+  "cameras": [
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_dutch",
+   "RF_Cam_Story_06_leading",
+   "RF_Cam_Story_07_silhouette",
+   "RF_Cam_Story_08_high"
+  ],
+  "rf_objects_made": 10,
+  "kept": [],
+  "lights": []
+ },
+ "added_objects": 35,
+ "cameras": {
+  "kept": [
+   "MR_Cam"
+  ],
+  "added": [
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_06_leading",
+   "RF_Cam_Story_07_silhouette",
+   "RF_Cam_Story_70_ledger",
+   "RF_Cam_Story_71_package",
+   "RF_Cam_Story_72_towers",
+   "RF_Cam_Story_91_package"
+  ]
+ },
+ "tris_after": {
+  "objects": 21,
+  "tris": 22770,
+  "tris_with_instances": 22770
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 11,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "MR_Cam": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "MR_Walls",
+     "top_share": 0.347,
+     "plane_share": 0.326,
+     "thing_share": 0.194,
+     "one_plane": false,
+     "median_m": 7.08
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "MR_Walls",
+     "top_share": 0.403,
+     "plane_share": 0.438,
+     "thing_share": 0.076,
+     "one_plane": false,
+     "median_m": 13.19
+    },
+    "RF_Cam_Story_02_low": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "MR_Ceiling",
+     "top_share": 0.562,
+     "plane_share": 0.597,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 11.26
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "MR_Floor",
+     "top_share": 0.347,
+     "plane_share": 0.41,
+     "thing_share": 0.312,
+     "one_plane": false,
+     "median_m": 1.72
+    },
+    "RF_Cam_Story_04_high": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_S8C_Mailroom_Counter",
+     "top_share": 0.396,
+     "plane_share": 0.438,
+     "thing_share": 0.396,
+     "one_plane": false,
+     "median_m": 2.14
+    },
+    "RF_Cam_Story_06_leading": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "MR_Floor",
+     "top_share": 0.264,
+     "plane_share": 0.333,
+     "thing_share": 0.25,
+     "one_plane": false,
+     "median_m": 9.8
+    },
+    "RF_Cam_Story_07_silhouette": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "MR_Counter",
+     "top_share": 0.458,
+     "plane_share": 0.549,
+     "thing_share": 0.458,
+     "one_plane": false,
+     "median_m": 3.65
+    },
+    "RF_Cam_Story_70_ledger": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_S8C_Mailroom_Counter",
+     "top_share": 0.569,
+     "plane_share": 0.778,
+     "thing_share": 0.569,
+     "one_plane": false,
+     "median_m": 0.95
+    },
+    "RF_Cam_Story_71_package": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "MR_Walls",
+     "top_share": 0.285,
+     "plane_share": 0.403,
+     "thing_share": 0.215,
+     "one_plane": false,
+     "median_m": 1.44
+    },
+    "RF_Cam_Story_72_towers": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "MR_Walls",
+     "top_share": 0.319,
+     "plane_share": 0.333,
+     "thing_share": 0.118,
+     "one_plane": false,
+     "median_m": 12.26
+    },
+    "RF_Cam_Story_91_package": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_S8C_Mailroom_Wall_s",
+     "top_share": 0.347,
+     "plane_share": 0.347,
+     "thing_share": 0.306,
+     "one_plane": false,
+     "median_m": 1.14
+    }
+   }
+  },
+  "materials": {
+   "objects": 22,
+   "materials": 50,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.4
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/itn/S8C_Mailroom.json",
+  "ops": 32,
+  "done": 32,
+  "failed": [],
+  "notes": [],
+  "cameras_rendering": [
+   "MR_Cam",
+   "RF_Cam_Fix_Dock",
+   "RF_Cam_Fix_Sorting",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_06_leading",
+   "RF_Cam_Story_07_silhouette",
+   "RF_Cam_Story_70_ledger",
+   "RF_Cam_Story_71_package",
+   "RF_Cam_Story_72_towers",
+   "RF_Cam_Story_91_package"
+  ],
+  "seconds": 40.1
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 175484500,
+ "polyhaven": [
+  {
+   "id": "concrete_floor_02",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/concrete_floor_02",
+   "in_catalogue": true,
+   "files": [
+    "concrete_floor_02_ao_2k.jpg",
+    "concrete_floor_02_arm_2k.jpg",
+    "concrete_floor_02_diff_2k.jpg",
+    "concrete_floor_02_disp_2k.jpg",
+    "concrete_floor_02_nor_gl_2k.jpg",
+    "concrete_floor_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "dark_wood",
+   "type": "texture",
+   "title": "Dark Wood",
+   "authors": "Dario Barresi, Dimitrios Savva, Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/dark_wood",
+   "in_catalogue": true,
+   "files": [
+    "dark_wood_ao_2k.jpg",
+    "dark_wood_arm_2k.jpg",
+    "dark_wood_diff_2k.jpg",
+    "dark_wood_disp_2k.jpg",
+    "dark_wood_nor_gl_2k.jpg",
+    "dark_wood_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "hangar_concrete_floor",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/hangar_concrete_floor",
+   "in_catalogue": true,
+   "files": [
+    "hangar_concrete_floor_ao_2k.jpg",
+    "hangar_concrete_floor_arm_2k.jpg",
+    "hangar_concrete_floor_diff_2k.jpg",
+    "hangar_concrete_floor_disp_2k.jpg",
+    "hangar_concrete_floor_nor_gl_2k.jpg",
+    "hangar_concrete_floor_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "behind-the-peephole/noticeboard",
+   "section": "esc_comfy",
+   "file": "noticeboard.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-fall/steel-shelving-rack",
+   "section": "esc_comfy",
+   "file": "steel-shelving-rack.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 10
+  },
+  {
+   "id": "lot_forklift",
+   "section": "scp_sets",
+   "file": "lot_forklift.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lot_pallet_jack",
+   "section": "scp_sets",
+   "file": "lot_pallet_jack.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/heavy-door-square-window",
+   "section": "esc_comfy",
+   "file": "heavy-door-square-window.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/long-steel-table",
+   "section": "esc_comfy",
+   "file": "long-steel-table.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "man-eater/mail-sack",
+   "section": "esc_comfy",
+   "file": "mail-sack.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 8
+  },
+  {
+   "id": "man-eater/painted-steel-radiator",
+   "section": "esc_comfy",
+   "file": "painted-steel-radiator.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/roller-shutter-door",
+   "section": "esc_comfy",
+   "file": "roller-shutter-door.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/supply-crate",
+   "section": "esc_comfy",
+   "file": "supply-crate.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "ph/cardboard_box_01",
+   "section": "library",
+   "file": "cardboard_box_01.glb",
+   "source": "Khronos glTF Blender I/O v3.3.32",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 10
+  },
+  {
+   "id": "ph/desk_lamp_arm_01",
+   "section": "library",
+   "file": "desk_lamp_arm_01.glb",
+   "source": "Khronos glTF Blender I/O v3.2.40",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/hand_truck",
+   "section": "library",
+   "file": "hand_truck.glb",
+   "source": "Khronos glTF Blender I/O v5.1.18",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/industrial_storage_cart",
+   "section": "library",
+   "file": "industrial_storage_cart.glb",
+   "source": "Khronos glTF Blender I/O v5.1.19",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/korean_fire_extinguisher_01",
+   "section": "library",
+   "file": "korean_fire_extinguisher_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 2
+  },
+  {
+   "id": "ph/metal_office_desk",
+   "section": "library",
+   "file": "metal_office_desk.glb",
+   "source": "Khronos glTF Blender I/O v5.1.18",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/metal_stool_01",
+   "section": "library",
+   "file": "metal_stool_01.glb",
+   "source": "Khronos glTF Blender I/O v5.1.18",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "wdi_item/parcel",
+   "section": "library",
+   "file": "parcel.glb",
+   "source": "props_new/assets.json",
+   "licence": "owner's own (Meshy, owner's account); CREDITS row needed",
+   "count": 2
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 18 objects, 480 triangles, 1 cameras",
+  "1s ph_texture concrete_floor_02: ao, arm, diff, disp, nor_gl, rough",
+  "1s ph_texture concrete_floor_02: ao, arm, diff, disp, nor_gl, rough",
+  "1s ph_texture hangar_concrete_floor: ao, arm, diff, disp, nor_gl, rough",
+  "4s ph_texture dark_wood: ao, arm, diff, disp, nor_gl, rough",
+  "6s storycam: plan: 14 shots (0 cameras kept: none)",
+  "6s storycam: set 16.3 x 16.3 x 6.2 m, interior, floor 0.00; 0 doors, 0 entries, 10 lights, 2 lamps, 0 mirrors",
+  "9s storycam: placed 8 of 14 shots (51477 rays)",
+  "10s checks: 11 cameras looked through, 0 re-aimed, 0 left out",
+  "10s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "10s patch 0 duplicate 1 copies of RF_S8C_Mailroom_Postal: RF_Fix_PigeonWest_1",
+  "10s patch 1 move RF_S8C_Mailroom_Postal by [15.65, 1.4, 0]",
+  "10s patch 2 hide 1 objects with what hangs on them (1): RF_S8C_Mailroom_ClerkStool",
+  "10s prop RF_Fix_Stool_1: 1 objects from metal_stool_01.glb",
+  "10s patch 3 add_model 1 copies of library ph/metal_stool_01, 0.37 x 0.37 x 0.75 m: RF_Fix_Stool_1",
+  "10s prop RF_Fix_Desk_1: 9 objects from metal_office_desk.glb",
+  "10s patch 4 add_model 1 copies of library ph/metal_office_desk, 1.93 x 0.91 x 0.76 m: RF_Fix_Desk_1",
+  "10s prop RF_Fix_DeskBox_1: 1 objects from cardboard_box_01.glb",
+  "11s patch 5 add_model 3 copies of library ph/cardboard_box_01, 0.44 x 0.55 x 0.33 m: RF_Fix_DeskBox_1, RF_Fix_DeskBox_2, RF_Fix_DeskBox_3",
+  "11s prop RF_Fix_DeskParcel_1: 1 objects from parcel.glb",
+  "11s patch 6 add_model 2 copies of library wdi_item/parcel, 0.47 x 0.40 x 0.09 m: RF_Fix_DeskParcel_1, RF_Fix_DeskParcel_2",
+  "12s prop RF_Fix_DeskLamp_1: 1 objects from desk_lamp_arm_01.glb",
+  "12s patch 7 add_model 1 copies of library ph/desk_lamp_arm_01, 0.32 x 0.42 x 0.60 m: RF_Fix_DeskLamp_1",
+  "16s prop RF_Fix_Sack_1: 1 objects from mail-sack.glb",
+  "16s patch 8 add_model 8 copies of prop man-eater/mail-sack, 0.72 x 0.59 x 0.90 m: RF_Fix_Sack_1, RF_Fix_Sack_2, RF_Fix_Sack_3, RF_Fix_Sack_4 and 4 more",
+  "20s prop RF_Fix_RackNorth_1: 1 objects from steel-shelving-rack.glb",
+  "20s patch 9 add_model 4 copies of prop dr-tox-fall/steel-shelving-rack, 1.51 x 1.22 x 2.40 m: RF_Fix_RackNorth_1, RF_Fix_RackNorth_2, RF_Fix_RackNorth_3, RF_Fix_RackNorth_4",
+  "20s patch 10 add_model 2 copies of prop dr-tox-fall/steel-shelving-rack, 1.22 x 1.51 x 2.40 m: RF_Fix_RackEast_1, RF_Fix_RackEast_2",
+  "20s patch 11 add_model 1 copies of prop dr-tox-fall/steel-shelving-rack, 1.22 x 1.51 x 2.40 m: RF_Fix_RackWest_1",
+  "21s patch 12 add_model 3 copies of prop dr-tox-fall/steel-shelving-rack, 1.51 x 1.22 x 2.40 m: RF_Fix_RackSouth_1, RF_Fix_RackSouth_2, RF_Fix_RackSouth_3",
+  "23s prop RF_Fix_WallTable_1: 1 objects from long-steel-table.glb",
+  "23s patch 13 add_model 2 copies of prop man-eater/long-steel-table, 1.38 x 2.98 x 0.80 m: RF_Fix_WallTable_1, RF_Fix_WallTable_2",
+  "25s prop RF_Fix_Shutter_1: 1 objects from roller-shutter-door.glb",
+  "25s patch 14 add_model 1 copies of prop man-eater/roller-shutter-door, 3.40 x 3.41 x 3.20 m: RF_Fix_Shutter_1",
+  "37s prop RF_Fix_Forklift_1: 1 objects from lot_forklift.glb",
+  "37s patch 15 add_model 1 copies of prop lot_forklift, 3.30 x 2.52 x 1.96 m: RF_Fix_Forklift_1",
+  "39s prop RF_Fix_PalletJack_1: 1 objects from lot_pallet_jack.glb",
+  "39s patch 16 add_model 1 copies of prop lot_pallet_jack, 1.27 x 1.85 x 1.04 m: RF_Fix_PalletJack_1",
+  "40s prop RF_Fix_Cart_1: 1 objects from industrial_storage_cart.glb",
+  "40s patch 17 add_model 1 copies of library ph/industrial_storage_cart, 1.24 x 1.53 x 1.15 m: RF_Fix_Cart_1",
+  "40s prop RF_Fix_HandTruck_1: 1 objects from hand_truck.glb",
+  "40s patch 18 add_model 1 copies of library ph/hand_truck, 0.74 x 0.78 x 1.25 m: RF_Fix_HandTruck_1",
+  "41s prop RF_Fix_Crate_1: 1 objects from supply-crate.glb",
+  "41s patch 19 add_model 4 copies of prop man-eater/supply-crate, 1.23 x 0.70 x 0.50 m: RF_Fix_Crate_1, RF_Fix_Crate_2, RF_Fix_Crate_3, RF_Fix_Crate_4",
+  "42s patch 20 add_model 7 copies of library ph/cardboard_box_01, 0.50 x 0.64 x 0.40 m: RF_Fix_FloorBox_1, RF_Fix_FloorBox_2, RF_Fix_FloorBox_3, RF_Fix_FloorBox_4 and 3 more",
+  "42s prop RF_Fix_Extinguisher_1: 1 objects from korean_fire_extinguisher_01.glb",
+  "42s patch 21 add_model 2 copies of library ph/korean_fire_extinguisher_01, 0.25 x 0.33 x 0.60 m: RF_Fix_Extinguisher_1, RF_Fix_Extinguisher_2",
+  "43s prop RF_Fix_Door_1: 1 objects from heavy-door-square-window.glb",
+  "43s patch 22 add_model 1 copies of prop man-eater/heavy-door-square-window, 2.32 x 0.53 x 2.20 m: RF_Fix_Door_1",
+  "45s prop RF_Fix_Radiator_1: 1 objects from painted-steel-radiator.glb",
+  "45s patch 23 add_model 1 copies of prop man-eater/painted-steel-radiator, 1.12 x 0.29 x 0.75 m: RF_Fix_Radiator_1",
+  "47s prop RF_Fix_Notices_1: 1 objects from noticeboard.glb",
+  "47s patch 24 add_model 1 copies of prop behind-the-peephole/noticeboard, 1.02 x 0.13 x 0.90 m: RF_Fix_Notices_1",
+  "47s patch 25 light_set RF_S8C_Mailroom_HighBay_5",
+  "47s patch 26 light_add RF_Fix_Light_West AREA 180",
+  "47s patch 27 light_add RF_Fix_Light_East AREA 180",
+  "47s patch 28 camera_skip RF_Cam_Story_02_low: mostly dark ceiling and lamp discs",
+  "47s patch 29 camera_pose RF_Cam_Story_07_silhouette: position 1 of 3 accepted",
+  "48s patch 30 camera_add RF_Cam_Fix_Sorting: position 1 of 3 accepted",
+  "50s patch 31 camera_add RF_Cam_Fix_Dock: position 1 of 3 accepted",
+  "50s patch S8C_Mailroom.json: 32 of 32 ops done, 0 failed",
+  "51s saved refined.blend: 480 -> 22770 triangles, 35 objects added"
+ ]
+}
