@@ -1,0 +1,141 @@
+{
+  "id": "bp_mill",
+  "prefix": "bs",
+  "name": "Vane Sawmill",
+  "zoneId": "bp_mill",
+  "profile": "small",
+  "kind": "interior",
+  "biome": "house",
+  "dark": false,
+  "size": { "w": 24, "h": 14 },
+  "notes": "Head saw beside the log carriage rails along y 7, the waterwheel gearing on the north wall, the plank stack (task source of planks), the sawdust pile, the log chute down to the race (body spot). Main door east, yard door south where daylight falls in. Round 8 (8K): the gearing stands in front of the north wall between a window and a workbench; lamp posts by the saw and the main door; logs, a saw horse and an axe block on the west side, a wheelbarrow, rope and crates by the plank stack; sawdust round the saw.",
+  "worldRef": "4.10",
+  "portals": [
+    {
+      "id": "bs.door",
+      "from": "bp_mill",
+      "x": 23,
+      "y": 7,
+      "kind": "door",
+      "to": "bp_camp",
+      "toSpawn": "mill",
+      "oneWay": false,
+      "lock": null,
+      "window": null,
+      "noise": "door",
+      "elevationDelta": 0,
+      "minProfile": "small",
+      "ships": "V1"
+    },
+    {
+      "id": "bs.yard",
+      "from": "bp_mill",
+      "x": 6,
+      "y": 13,
+      "kind": "door",
+      "to": "bp_camp",
+      "toSpawn": "mill_yard",
+      "oneWay": false,
+      "lock": null,
+      "window": null,
+      "noise": "door",
+      "elevationDelta": 0,
+      "minProfile": "small",
+      "ships": "V1"
+    }
+  ],
+  "spawns": [
+    { "id": "door", "x": 22, "y": 7, "z": 0, "facing": "w" },
+    { "id": "yard", "x": 6, "y": 12, "z": 0, "facing": "n" }
+  ],
+  "spots": [
+    {
+      "id": "bs.sawdust",
+      "kind": "hide",
+      "variant": "sawdustPile",
+      "x": 3,
+      "y": 2,
+      "childOnly": false
+    },
+    {
+      "id": "bs.log_chute",
+      "kind": "body",
+      "variant": "logChute",
+      "x": 1,
+      "y": 11,
+      "childOnly": false
+    }
+  ],
+  "props": [
+    {
+      "id": "bs.head_saw",
+      "kind": "decor",
+      "x": 11,
+      "y": 5,
+      "footprint": { "x": 10, "y": 5, "w": 3, "h": 2 }
+    },
+    { "id": "bs.gearing", "kind": "decor", "x": 12, "y": 1 },
+    { "id": "bs.plank_stack", "kind": "taskSource", "x": 18, "y": 12, "item": "planks" },
+    { "id": "bs.lamp_post_0", "kind": "dressing", "x": 13, "y": 8 },
+    { "id": "bs.lamp_post_1", "kind": "dressing", "x": 21, "y": 9 },
+    { "id": "bs.window_0", "kind": "dressing", "x": 6, "y": 1 },
+    { "id": "bs.window_1", "kind": "dressing", "x": 18, "y": 1 },
+    { "id": "bs.workbench", "kind": "dressing", "x": 15, "y": 1 },
+    { "id": "bs.barrel", "kind": "dressing", "x": 22, "y": 1 },
+    { "id": "bs.log_0", "kind": "dressing", "x": 1, "y": 4 },
+    { "id": "bs.log_1", "kind": "dressing", "x": 1, "y": 5 },
+    { "id": "bs.saw_horse", "kind": "dressing", "x": 8, "y": 10 },
+    { "id": "bs.axe_block", "kind": "dressing", "x": 4, "y": 9 },
+    { "id": "bs.wheelbarrow", "kind": "dressing", "x": 16, "y": 12 },
+    { "id": "bs.rope_coil", "kind": "dressing", "x": 21, "y": 12 },
+    { "id": "bs.crates", "kind": "dressing", "x": 22, "y": 12 },
+    { "id": "bs.rack_tally", "kind": "rack", "x": 20, "y": 2 },
+    { "id": "bs.bed", "kind": "bed", "x": 1, "y": 12 }
+  ],
+  "gates": [],
+  "paths": [],
+  "lights": [
+    { "id": "bs.lt_lamp_saw", "kind": "lamp", "x": 13, "y": 8, "radiusTiles": 2.5 },
+    { "id": "bs.lt_lamp_door", "kind": "lamp", "x": 21, "y": 9, "radiusTiles": 2 },
+    {
+      "id": "bs.lt_daylight",
+      "kind": "shaft",
+      "x": 6,
+      "y": 11,
+      "radiusTiles": 2.5,
+      "phases": ["day", "dusk"]
+    }
+  ],
+  "grid": [
+    "########################",
+    "#.....#.....#..#..#...##",
+    "#..H................#..#",
+    "#......................#",
+    "##.....................#",
+    "##........###..........#",
+    "#.........###..........#",
+    "#.....................SD",
+    "#............#.........#",
+    "#...#................#.#",
+    "#.......#..............#",
+    "#B.....................#",
+    "#.....S.........#.#..###",
+    "######D#################"
+  ],
+  "material": [
+    "WWWWWWWWWWWWWWWWWWWWWWWW",
+    "WwwwwwPwwwwwPwwPwwPwwwPW",
+    "WwlwlwwwwwwwwwwwwwwwPwwW",
+    "WwwwlwwwwwwwwwwwwwwwwwwW",
+    "WPwwwwwwwllllwwwwwwwwwwW",
+    "WPwwwwwwwlPPPlwwwwwwwwwW",
+    "WwwwwwwwwlPPPlwwwwwwwwwW",
+    "Ww===================wwW",
+    "WwwwwwwwwwwwwPwwwwwwwwwW",
+    "WwwwPwwwwwwwwwwwwwwwwPwW",
+    "WwwwwwwwPwwwwwwwwwwwwwwW",
+    "WWwwwwwwwwwwwwwwwwwwwwwW",
+    "WwwwwwwwwwwwwwwwPwPwwPPW",
+    "WWWWWWWWWWWWWWWWWWWWWWWW"
+  ]
+}
