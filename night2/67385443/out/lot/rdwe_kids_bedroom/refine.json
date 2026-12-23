@@ -1,0 +1,760 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "rdwe",
+ "scene": "rdwe_kids_bedroom",
+ "tag": "rdwe_kids_bedroom",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/rdwe_kids_bedroom/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 16:33:48",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 12.0,
+  "measure_after": 0.0,
+  "checks": 7.2,
+  "patch": 43.3,
+  "pack": 0.1,
+  "save": 1.4,
+  "total": 64.3
+ },
+ "tris_before": {
+  "objects": 21,
+  "tris": 3166,
+  "tris_with_instances": 3166
+ },
+ "script": "/workspace/job/refine/lot/rdwe/refine_rdwe.py",
+ "refine": {
+  "changed": [
+   "201 faces in 9 of the scene's own meshes set back by 0.4 mm or a little more where two boxes of one prop shared a plane (such patches render black); RF_RDWE_SPLIT=0 leaves them",
+   "90 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets), drifted against the walls",
+   "walls rebuilt as joinery and paper: 0 m of frame-and-fielded-panel wainscot (stiles, rails, raised fields, stuck ovolos), 0 m of moulded skirting, the dado cap, 0 m2 of printed damask paper in 0.53 m drops (seams, lifting edges, fading, damp), 0 m2 of plaster, picture rails and 0 m of plaster cornice; 0 of the game's wall-dressing meshes to RF_replaced",
+   "ceiling rebuilt: 1 lath-and-plaster coffers (sagging, cracked, smoked over the lamps, a damp stain or two), 0 + 0 moulded beams (sunk soffit panel, ovolo arrises, bed-mould cove into the plaster), 0 plaster roses with a wreath; 0 of the game's ceiling meshes to RF_replaced",
+   "1 door-trim pieces at about 1 openings (casings with back-bands, jamb linings, metal thresholds)",
+   "1 switch and socket plates on the walls",
+   "surface life spliced into 16 of the scene's 18 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "581 grains of grit and fluff along the foot of the walls, bunched in the corners",
+   "arrises rounded on 6 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 10 left: scaled, smooth or soft things)",
+   "dust laid on 1 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+   "10 cardboard cartons against the walls (open or taped, some stacked)",
+   "walked paths worn into 1 floor materials (a mask image of the shortest ways from the arrival point to every door and spot)",
+   "film light: the world's fill cut to 35% so the scene's own lamps model the room",
+   "story prop tally (note) on Desk: A sheet of tally marks: days counted. (invented count) [0.0 mm into anything, 1 tries]",
+   "story prop drawing (note) on Wall_Clouds: A crayon drawing of six doors, a star over one. (invented) [0.0 mm into anything, 1 tries]",
+   "story round: 2 lore props, 0 devices, 7 story cameras (12 RF_Cam_* in all) from 6 beats of rdwe/story/rdwe_kids_bedroom.json"
+  ],
+  "kept": [
+   "camera 1_arrival",
+   "camera 2_wide",
+   "camera 3_detail",
+   "camera plan",
+   "door casings: the scene has its own",
+   "5 lights of the scene (its own light set, as saved)",
+   "every door, DoorLeaf_, Link_ and Arrive_ (no true exit: the exits stay fixed), the rooms' angles and distortions, the Art, Doors and Layout collections"
+  ],
+  "cameras": [
+   "RF_Cam_Wide",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Detail",
+   "RF_Cam_Close_Shelf"
+  ],
+  "lights": [
+   {
+    "name": "decor_Pendant_L",
+    "kind": "POINT",
+    "role": "key (the scene's own)",
+    "watts": 40.0
+   }
+  ],
+  "notes": [
+   "scene read: 16 Art meshes, 18 materials, 15 colliders from COL_ objects (7 wall, 1 floor, 1 ceiling, 6 furniture boxes), 6 layout points, 5 lights that render, 4 cameras",
+   "wall survey: 7 runs on 5 faces; -/- band None holes 0 blocks 5 (8.0 m, z 0.00-2.80); -/- band None holes 0 blocks 2 (5.4 m, z 0.00-2.80); -/- band None holes 0 blocks 1 (1.4 m, z 0.00-2.80); -/- band None holes 0 blocks 1 (1.2 m, z 2.08-2.80); -/- band None holes 0 blocks 3 (1.6 m, z 0.00-2.19); -/- band None holes 0 blocks 3 (8.4 m, z 0.00-2.80); -/- band None holes 0 blocks 7 (8.4 m, z 0.00-2.80)",
+   "story devices found: ",
+   "story prop torch (torch) left out: no surface near Bed took it without touching something",
+   "story beat stars (high) has no shot: high: outside the set x64; reveal: outside the set x120; low: outside the set x192",
+   "left out: replacing the rest of the rooms' furniture with catalogue models, soft furnishings, lettering (none of the rooms checked uses a pixel font)"
+  ],
+  "checks": {
+   "story_props": {
+    "tally": {
+     "label": "tally",
+     "surface": "Desk",
+     "z": 0.75,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    },
+    "drawing": {
+     "label": "drawing",
+     "surface": "Wall_Clouds",
+     "z": 1.35,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    },
+    "torch": "not placed"
+   },
+   "story": {
+    "beats": 6,
+    "props": 2,
+    "cameras": [
+     "RF_Cam_Story_01_establishing",
+     "RF_Cam_Story_02_high",
+     "RF_Cam_Story_03_insert",
+     "RF_Cam_Story_04_reveal",
+     "RF_Cam_Story_05_low",
+     "RF_Cam_Story_06_insert",
+     "RF_Cam_Story_07_low"
+    ],
+    "rf_cameras": 12,
+    "hazards": []
+   }
+  }
+ },
+ "added_objects": 120,
+ "cameras": {
+  "kept": [
+   "1_arrival",
+   "2_wide",
+   "3_detail",
+   "plan"
+  ],
+  "added": [
+   "RF_Cam_Close_Shelf",
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_high",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_reveal",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 128,
+  "tris": 45202,
+  "tris_with_instances": 56822
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 16,
+   "reaimed": [
+    {
+     "camera": "RF_Cam_Close_Shelf",
+     "why": "one object (Bookshelf) fills 100% of the frame",
+     "old_rot": [
+      1.32082,
+      -0.0,
+      1.5708
+     ],
+     "new_rot": [
+      1.38649,
+      0.0,
+      -1.49467
+     ],
+     "target": [
+      3.725,
+      -1.114,
+      0.258
+     ],
+     "view": {
+      "miss": 0.444,
+      "objects": 14,
+      "top_object": "decor_Rug",
+      "top_share": 0.132,
+      "plane_share": 0.236,
+      "thing_share": 0.132,
+      "one_plane": false,
+      "median_m": 5.92
+     }
+    }
+   ],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Close_Shelf": {
+     "miss": 0.0,
+     "objects": 1,
+     "top_object": "Bookshelf",
+     "top_share": 1.0,
+     "plane_share": 0.889,
+     "thing_share": 1.0,
+     "one_plane": false,
+     "median_m": 1.08,
+     "blank": "one object (Bookshelf) fills 100% of the frame"
+    },
+    "RF_Cam_Detail": {
+     "miss": 0.583,
+     "objects": 11,
+     "top_object": "Wall_Clouds",
+     "top_share": 0.118,
+     "plane_share": 0.118,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 3.41
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.396,
+     "objects": 13,
+     "top_object": "RF_RdweKidsBedroom_Coffer_00_Ceiling",
+     "top_share": 0.181,
+     "plane_share": 0.271,
+     "thing_share": 0.062,
+     "one_plane": false,
+     "median_m": 4.36
+    },
+    "RF_Cam_Group": {
+     "miss": 0.639,
+     "objects": 8,
+     "top_object": "Bed",
+     "top_share": 0.139,
+     "plane_share": 0.125,
+     "thing_share": 0.139,
+     "one_plane": false,
+     "median_m": 5.04
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.375,
+     "objects": 16,
+     "top_object": "RF_RdweKidsBedroom_Coffer_00_Ceiling",
+     "top_share": 0.236,
+     "plane_share": 0.271,
+     "thing_share": 0.09,
+     "one_plane": false,
+     "median_m": 4.5
+    },
+    "1_arrival": {
+     "miss": 0.444,
+     "objects": 15,
+     "top_object": "RF_RdweKidsBedroom_Coffer_00_Ceiling",
+     "top_share": 0.188,
+     "plane_share": 0.229,
+     "thing_share": 0.076,
+     "one_plane": false,
+     "median_m": 3.86
+    },
+    "2_wide": {
+     "miss": 0.333,
+     "objects": 18,
+     "top_object": "RF_RdweKidsBedroom_Coffer_00_Ceiling",
+     "top_share": 0.319,
+     "plane_share": 0.333,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 3.24
+    },
+    "3_detail": {
+     "miss": 0.632,
+     "objects": 9,
+     "top_object": "Bed",
+     "top_share": 0.132,
+     "plane_share": 0.153,
+     "thing_share": 0.132,
+     "one_plane": false,
+     "median_m": 2.35
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.458,
+     "objects": 14,
+     "top_object": "decor_Rug",
+     "top_share": 0.174,
+     "plane_share": 0.354,
+     "thing_share": 0.174,
+     "one_plane": false,
+     "median_m": 3.56
+    },
+    "RF_Cam_Story_02_high": {
+     "miss": 0.451,
+     "objects": 8,
+     "top_object": "Bed",
+     "top_share": 0.278,
+     "plane_share": 0.236,
+     "thing_share": 0.278,
+     "one_plane": false,
+     "median_m": 2.69
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.09,
+     "objects": 6,
+     "top_object": "Desk",
+     "top_share": 0.667,
+     "plane_share": 0.66,
+     "thing_share": 0.667,
+     "one_plane": false,
+     "median_m": 0.88
+    },
+    "RF_Cam_Story_04_reveal": {
+     "miss": 0.618,
+     "objects": 8,
+     "top_object": "Wall_Clouds",
+     "top_share": 0.194,
+     "plane_share": 0.215,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 3.33
+    },
+    "RF_Cam_Story_05_low": {
+     "miss": 0.472,
+     "objects": 6,
+     "top_object": "Toy_Chest",
+     "top_share": 0.319,
+     "plane_share": 0.201,
+     "thing_share": 0.319,
+     "one_plane": false,
+     "median_m": 1.07
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.465,
+     "objects": 3,
+     "top_object": "RF_rdwe_kids_bedroom_Story_drawing",
+     "top_share": 0.271,
+     "plane_share": 0.535,
+     "thing_share": 0.271,
+     "one_plane": true,
+     "median_m": 0.86
+    },
+    "RF_Cam_Story_07_low": {
+     "miss": 0.368,
+     "objects": 9,
+     "top_object": "Bed",
+     "top_share": 0.382,
+     "plane_share": 0.243,
+     "thing_share": 0.382,
+     "one_plane": false,
+     "median_m": 0.71
+    },
+    "plan": {
+     "miss": 0.062,
+     "objects": 3,
+     "top_object": "RF_RdweKidsBedroom_Coffer_00_Ceiling",
+     "top_share": 0.889,
+     "plane_share": 0.938,
+     "thing_share": 0.007,
+     "one_plane": true,
+     "median_m": 37.18
+    }
+   }
+  },
+  "materials": {
+   "objects": 129,
+   "materials": 47,
+   "fallback_given": {
+    "count": 1,
+    "list": [
+     {
+      "object": "RF_RdweKidsBedroom_Grit",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 1,
+    "list": [
+     {
+      "material": "Void",
+      "why": "base colour is black, no texture, no emission",
+      "objects": 1,
+      "for_example": [
+       "Void"
+      ]
+     }
+    ]
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [
+   "1 materials can only render black, first: Void"
+  ],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 7.1
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/lot/rdwe_kids_bedroom.json",
+  "ops": 37,
+  "done": 37,
+  "failed": [],
+  "notes": [
+   "op 13: RF_Fix_ToyCrate_1: nothing below it within 20 m, not moved",
+   "op 25: RF_Fix_Balls_1: nothing below it within 20 m, not moved"
+  ],
+  "cameras_rendering": [
+   "1_arrival",
+   "2_wide",
+   "3_detail",
+   "RF_Cam_Close_Shelf",
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_high",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_reveal",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_07_low",
+   "RF_Cam_Wide"
+  ],
+  "seconds": 43.3
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 122925666,
+ "polyhaven": [
+  {
+   "id": "book_encyclopedia_set_01",
+   "type": "model",
+   "title": "Book Encyclopedia Set 01",
+   "authors": "John Malcolm",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/book_encyclopedia_set_01",
+   "in_catalogue": true,
+   "files": [
+    "book_encyclopedia_set_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "painted_wooden_nightstand",
+   "type": "model",
+   "title": "Painted Wooden Nightstand",
+   "authors": "Kirill Sannikov",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/painted_wooden_nightstand",
+   "in_catalogue": true,
+   "files": [
+    "painted_wooden_nightstand_1k.gltf"
+   ]
+  },
+  {
+   "id": "treasure_chest",
+   "type": "model",
+   "title": "Treasure Chest",
+   "authors": "Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/treasure_chest",
+   "in_catalogue": true,
+   "files": [
+    "treasure_chest_1k.gltf"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "behind-the-peephole/desk",
+   "section": "esc_comfy",
+   "file": "desk.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "book_encyclopedia_set_01",
+   "section": "polyhaven",
+   "file": "book_encyclopedia_set_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/child-bicycle",
+   "section": "esc_comfy",
+   "file": "child-bicycle.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/toy-crate",
+   "section": "esc_comfy",
+   "file": "toy-crate.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "painted_wooden_nightstand",
+   "section": "polyhaven",
+   "file": "painted_wooden_nightstand_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "people-of-the-bark/twigs-kite",
+   "section": "esc_comfy",
+   "file": "twigs-kite.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "ph/american_football",
+   "section": "library",
+   "file": "american_football.glb",
+   "source": "Khronos glTF Blender I/O v3.6.27",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/boombox",
+   "section": "library",
+   "file": "boombox.glb",
+   "source": "Khronos glTF Blender I/O v3.6.27",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/carved_wooden_elephant",
+   "section": "library",
+   "file": "carved_wooden_elephant.glb",
+   "source": "Khronos glTF Blender I/O v1.7.33",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 2
+  },
+  {
+   "id": "ph/football",
+   "section": "library",
+   "file": "football.glb",
+   "source": "Khronos glTF Blender I/O v3.3.32",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/painted_wooden_chair_01",
+   "section": "library",
+   "file": "painted_wooden_chair_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/rubber_duck_toy",
+   "section": "library",
+   "file": "rubber_duck_toy.glb",
+   "source": "Khronos glTF Blender I/O v3.3.32",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 4
+  },
+  {
+   "id": "ph/throw_pillows_01",
+   "section": "library",
+   "file": "throw_pillows_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/counting-game-board",
+   "section": "esc_comfy",
+   "file": "counting-game-board.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/game-box",
+   "section": "esc_comfy",
+   "file": "game-box.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "stuffed-ones/guest-lamp",
+   "section": "esc_comfy",
+   "file": "guest-lamp.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "stuffed-ones/quilted-bed",
+   "section": "esc_comfy",
+   "file": "quilted-bed.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/rocking-chair",
+   "section": "esc_comfy",
+   "file": "rocking-chair.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/rucksack",
+   "section": "esc_comfy",
+   "file": "rucksack.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/sketchbook",
+   "section": "esc_comfy",
+   "file": "sketchbook.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/toy-shelf",
+   "section": "esc_comfy",
+   "file": "toy-shelf.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "treasure_chest",
+   "section": "polyhaven",
+   "file": "treasure_chest_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  }
+ ],
+ "warnings": [
+  "checks: 1 materials can only render black, first: Void"
+ ],
+ "log": [
+  "0s built scene: 82 objects, 3166 triangles, 4 cameras",
+  "0s note: scene read: 16 Art meshes, 18 materials, 15 colliders from COL_ objects (7 wall, 1 floor, 1 ceiling, 6 furniture boxes), 6 layout points, 5 lights that render, 4 cameras",
+  "0s changed: 201 faces in 9 of the scene's own meshes set back by 0.4 mm or a little more where two boxes of one prop shared a plane (such patches render black); RF_RDWE_SPLIT=0 leaves them",
+  "1s changed: 90 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets), drifted against the walls",
+  "5s note: wall survey: 7 runs on 5 faces; -/- band None holes 0 blocks 5 (8.0 m, z 0.00-2.80); -/- band None holes 0 blocks 2 (5.4 m, z 0.00-2.80); -/- band None holes 0 blocks 1 (1.4 m, z 0.00-2.80); -/- band None holes 0 blocks 1 (1.2 m, z 2.08-2.80); -/- band None holes 0 blocks 3 (1.6 m, z 0.00-2.19); -/- band None holes 0 blocks 3 (8.4 m, z 0.00-2.80); -/- band None holes 0 blocks 7 (8.4 m, z 0.00-2.80)",
+  "7s changed: walls rebuilt as joinery and paper: 0 m of frame-and-fielded-panel wainscot (stiles, rails, raised fields, stuck ovolos), 0 m of moulded skirting, the dado cap, 0 m2 of printed damask paper in 0.53 m drops (seams, lifting edges, fading, damp), 0 m2 of plaster, picture rails and 0 m of plaster cornice; 0 of the game's wall-dressing meshes to RF_replaced",
+  "8s changed: ceiling rebuilt: 1 lath-and-plaster coffers (sagging, cracked, smoked over the lamps, a damp stain or two), 0 + 0 moulded beams (sunk soffit panel, ovolo arrises, bed-mould cove into the plaster), 0 plaster roses with a wreath; 0 of the game's ceiling meshes to RF_replaced",
+  "8s changed: 1 door-trim pieces at about 1 openings (casings with back-bands, jamb linings, metal thresholds)",
+  "8s changed: 1 switch and socket plates on the walls",
+  "8s changed: surface life spliced into 16 of the scene's 18 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "8s changed: 581 grains of grit and fluff along the foot of the walls, bunched in the corners",
+  "8s changed: arrises rounded on 6 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 10 left: scaled, smooth or soft things)",
+  "8s changed: dust laid on 1 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+  "8s changed: 10 cardboard cartons against the walls (open or taped, some stacked)",
+  "8s changed: walked paths worn into 1 floor materials (a mask image of the shortest ways from the arrival point to every door and spot)",
+  "8s changed: film light: the world's fill cut to 35% so the scene's own lamps model the room",
+  "9s interface: found 0 devices: ",
+  "9s note: story devices found: ",
+  "9s changed: story prop tally (note) on Desk: A sheet of tally marks: days counted. (invented count) [0.0 mm into anything, 1 tries]",
+  "9s changed: story prop drawing (note) on Wall_Clouds: A crayon drawing of six doors, a star over one. (invented) [0.0 mm into anything, 1 tries]",
+  "9s note: story prop torch (torch) left out: no surface near Bed took it without touching something",
+  "10s story: camera try place/establishing: 96 candidates, placed, 0.3s",
+  "10s story: camera try notes/insert: 140 candidates, none, 0.3s",
+  "10s story: camera try notes/reveal: 120 candidates, none, 0.3s",
+  "11s story: camera try notes/high: 64 candidates, placed, 0.2s",
+  "11s story: camera try tally/insert: 105 candidates, placed, 0.3s",
+  "11s story: camera try stars/high: 64 candidates, none, 0.0s",
+  "11s story: camera try stars/reveal: 120 candidates, none, 0.0s",
+  "11s story: camera try stars/low: 192 candidates, none, 0.0s",
+  "11s note: story beat stars (high) has no shot: high: outside the set x64; reveal: outside the set x120; low: outside the set x192",
+  "11s story: camera try closet/reflection: 0 candidates, none, 0.0s",
+  "11s story: camera try closet/reveal: 120 candidates, placed, 0.2s",
+  "11s story: camera try chest/low: 192 candidates, placed, 0.2s",
+  "12s story: camera try drawing/insert: 105 candidates, placed, 0.5s",
+  "12s story: camera try notes/low: 192 candidates, placed, 0.3s",
+  "12s story: cameras: 7 story shots placed (budget 9, 5 kept)",
+  "12s changed: story round: 2 lore props, 0 devices, 7 story cameras (12 RF_Cam_* in all) from 6 beats of rdwe/story/rdwe_kids_bedroom.json",
+  "12s note: left out: replacing the rest of the rooms' furniture with catalogue models, soft furnishings, lettering (none of the rooms checked uses a pixel font)",
+  "19s checks: 16 cameras looked through, 1 re-aimed, 0 left out",
+  "19s checks: 0 images relinked, 0 missing, 1 objects given a fallback material, 1 black materials",
+  "19s WARNING checks: 1 materials can only render black, first: Void",
+  "19s patch 0 hide 1 objects with what hangs on them (1): Bed",
+  "19s patch 1 hide 1 objects with what hangs on them (1): Toy_Chest",
+  "20s patch 2 hide 3 objects with what hangs on them (3): Nightstand, Desk, Desk_Chair",
+  "20s patch 3 hide 1 objects with what hangs on them (1): decor_Toys",
+  "20s patch 4 hide 59 objects with what hangs on them (59): RF_RdweKidsBedroom_Litter_000, RF_RdweKidsBedroom_Litter_002, RF_RdweKidsBedroom_Litter_003, RF_RdweKidsBedroom_Litter_004 and 55 more",
+  "20s patch 5 hide 3 objects with what hangs on them (3): RF_RdweKidsBedroom_Carton_03_0_0, RF_RdweKidsBedroom_Carton_03_1_0, RF_RdweKidsBedroom_Carton_04_0_0",
+  "22s prop RF_Fix_Bed_1: 1 objects from quilted-bed.glb",
+  "22s patch 6 add_model 1 copies of prop stuffed-ones/quilted-bed, 1.49 x 2.20 x 1.28 m: RF_Fix_Bed_1",
+  "22s prop RF_Fix_Nightstand_1: 2 objects from painted_wooden_nightstand_1k.gltf",
+  "22s patch 7 add_model 1 copies of prop painted_wooden_nightstand, 0.45 x 0.45 x 0.55 m: RF_Fix_Nightstand_1",
+  "23s prop RF_Fix_Lamp_1: 1 objects from guest-lamp.glb",
+  "24s patch 8 add_model 1 copies of prop stuffed-ones/guest-lamp, 0.36 x 0.31 x 0.45 m: RF_Fix_Lamp_1",
+  "25s prop RF_Fix_Desk_1: 1 objects from desk.glb",
+  "25s patch 9 add_model 1 copies of prop behind-the-peephole/desk, 1.17 x 0.79 x 0.75 m: RF_Fix_Desk_1",
+  "25s patch 10 add_model 1 copies of prop stuffed-ones/guest-lamp, 0.38 x 0.32 x 0.47 m: RF_Fix_DeskLamp_1",
+  "25s prop RF_Fix_DeskChair_1: 1 objects from painted_wooden_chair_01.glb",
+  "25s patch 11 add_model 1 copies of library ph/painted_wooden_chair_01, 0.56 x 0.62 x 0.90 m: RF_Fix_DeskChair_1",
+  "26s prop RF_Fix_ToyChest_1: 5 objects from treasure_chest_1k.gltf",
+  "26s patch 12 add_model 1 copies of prop treasure_chest, 1.17 x 0.74 x 0.71 m: RF_Fix_ToyChest_1",
+  "28s prop RF_Fix_ToyCrate_1: 1 objects from toy-crate.glb",
+  "29s patch 13 add_model 2 copies of prop dr-tox-rise/toy-crate, 0.57 x 0.69 x 0.34 m: RF_Fix_ToyCrate_1, RF_Fix_ToyCrate_2",
+  "31s prop RF_Fix_Bicycle_1: 1 objects from child-bicycle.glb",
+  "31s patch 14 add_model 1 copies of prop dr-tox-rise/child-bicycle, 1.26 x 0.95 x 0.79 m: RF_Fix_Bicycle_1",
+  "33s prop RF_Fix_ToyShelf_1: 1 objects from toy-shelf.glb",
+  "34s patch 15 add_model 1 copies of prop stuffed-ones/toy-shelf, 1.20 x 0.45 x 1.60 m: RF_Fix_ToyShelf_1",
+  "34s prop RF_Fix_Boombox_1: 1 objects from boombox.glb",
+  "35s patch 16 add_model 1 copies of library ph/boombox, 0.50 x 0.13 x 0.32 m: RF_Fix_Boombox_1",
+  "35s prop RF_Fix_ShelfDuck_1: 1 objects from rubber_duck_toy.glb",
+  "35s patch 17 add_model 2 copies of library ph/rubber_duck_toy, 0.20 x 0.24 x 0.20 m: RF_Fix_ShelfDuck_1, RF_Fix_ShelfDuck_2",
+  "35s prop RF_Fix_Elephant_1: 1 objects from carved_wooden_elephant.glb",
+  "36s patch 18 add_model 2 copies of library ph/carved_wooden_elephant, 0.23 x 0.17 x 0.18 m: RF_Fix_Elephant_1, RF_Fix_Elephant_2",
+  "40s prop RF_Fix_ShelfGame_1: 1 objects from game-box.glb",
+  "40s patch 19 add_model 1 copies of prop stuffed-ones/game-box, 0.32 x 0.23 x 0.26 m: RF_Fix_ShelfGame_1",
+  "43s prop RF_Fix_ShelfBooks_1: 20 objects from book_encyclopedia_set_01_1k.gltf",
+  "43s patch 20 add_model 1 copies of prop book_encyclopedia_set_01, 0.56 x 0.16 x 0.24 m: RF_Fix_ShelfBooks_1",
+  "44s prop RF_Fix_Rugby_1: 1 objects from american_football.glb",
+  "44s patch 21 add_model 1 copies of library ph/american_football, 0.32 x 0.24 x 0.16 m: RF_Fix_Rugby_1",
+  "47s prop RF_Fix_GameBoard_1: 1 objects from counting-game-board.glb",
+  "48s patch 22 add_model 1 copies of prop stuffed-ones/counting-game-board, 0.66 x 0.66 x 0.05 m: RF_Fix_GameBoard_1",
+  "48s patch 23 add_model 1 copies of prop stuffed-ones/game-box, 0.55 x 0.50 x 0.37 m: RF_Fix_GameBox_1",
+  "48s patch 24 add_model 2 copies of library ph/rubber_duck_toy, 0.25 x 0.26 x 0.20 m: RF_Fix_Duck_1, RF_Fix_Duck_2",
+  "49s prop RF_Fix_Balls_1: 2 objects from football.glb",
+  "49s patch 25 add_model 1 copies of library ph/football, 0.54 x 0.44 x 0.22 m: RF_Fix_Balls_1",
+  "49s prop RF_Fix_Cushions_1: 2 objects from throw_pillows_01.glb",
+  "49s patch 26 add_model 1 copies of library ph/throw_pillows_01, 0.61 x 1.00 x 0.44 m: RF_Fix_Cushions_1",
+  "51s prop RF_Fix_Rucksack_1: 1 objects from rucksack.glb",
+  "52s patch 27 add_model 1 copies of prop stuffed-ones/rucksack, 0.50 x 0.52 x 0.42 m: RF_Fix_Rucksack_1",
+  "54s prop RF_Fix_Sketchbook_1: 1 objects from sketchbook.glb",
+  "54s patch 28 add_model 1 copies of prop stuffed-ones/sketchbook, 0.34 x 0.37 x 0.06 m: RF_Fix_Sketchbook_1",
+  "56s prop RF_Fix_Rocker_1: 1 objects from rocking-chair.glb",
+  "57s patch 29 add_model 1 copies of prop stuffed-ones/rocking-chair, 1.02 x 1.02 x 1.00 m: RF_Fix_Rocker_1",
+  "59s prop RF_Fix_Kite_1: 1 objects from twigs-kite.glb",
+  "59s patch 30 add_model 1 copies of prop people-of-the-bark/twigs-kite, 0.64 x 0.17 x 0.90 m: RF_Fix_Kite_1",
+  "59s patch 31 move decor_Notes by [0, 0.6, 0]",
+  "59s patch 32 exposure 2.27 -> 1.97",
+  "60s patch 33 camera_pose RF_Cam_Detail: position 1 of 3 accepted",
+  "62s patch 34 camera_pose RF_Cam_Story_02_high: position 1 of 3 accepted",
+  "63s patch 35 camera_pose RF_Cam_Story_04_reveal: position 1 of 3 accepted",
+  "63s patch 36 camera_skip plan, RF_Cam_Story_06_insert: working plan through the ceiling; near-blank sheet close-up",
+  "63s patch rdwe_kids_bedroom.json: 37 of 37 ops done, 0 failed",
+  "64s saved refined.blend: 3166 -> 45202 triangles, 120 objects added"
+ ]
+}
