@@ -1,0 +1,549 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "people-of-the-bark",
+ "scene": "people-of-the-bark/highridge-square",
+ "tag": "highridge_square",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/people-of-the-bark/highridge-square/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 02:32:02",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 122.4,
+  "measure_after": 0.1,
+  "checks": 2.9,
+  "pack": 0.0,
+  "save": 0.4,
+  "total": 126.2
+ },
+ "tris_before": {
+  "objects": 17,
+  "tris": 204,
+  "tris_with_instances": 204
+ },
+ "script": "/workspace/job/refine/esc/people_of_the_bark/refine_people_of_the_bark.py",
+ "refine": {
+  "fits": {
+   "drum-east": {
+    "model_dims_m": [
+     0.004,
+     0.004,
+     0.005
+    ],
+    "box_m": [
+     4.0,
+     4.0,
+     4.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 827.3023,
+    "worst_side_ratio": 1.21
+   },
+   "drum-west": {
+    "model_dims_m": [
+     0.004,
+     0.004,
+     0.005
+    ],
+    "box_m": [
+     4.0,
+     4.0,
+     4.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 827.3023,
+    "worst_side_ratio": 1.21
+   },
+   "lantern-east": {
+    "model_dims_m": [
+     0.004,
+     0.003,
+     0.008
+    ],
+    "box_m": [
+     2.0,
+     2.0,
+     8.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1000.0,
+    "worst_side_ratio": 1.8
+   },
+   "lantern-west": {
+    "model_dims_m": [
+     0.004,
+     0.003,
+     0.008
+    ],
+    "box_m": [
+     2.0,
+     2.0,
+     8.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1000.0,
+    "worst_side_ratio": 1.8
+   }
+  },
+  "changed": [
+   "square-paving -> floor as a dressed solid, stone",
+   "bark-slab -> bevelled solid, giantbark",
+   "square-ridge -> bevelled solid, giantbark",
+   "platform-knot -> bevelled solid, giantbark",
+   "platform-battlements -> bevelled solid, giantbark",
+   "platform-scroll -> bevelled solid, giantbark",
+   "ridge-west -> bevelled solid, giantbark",
+   "ridge-east -> bevelled solid, giantbark",
+   "hall-west -> bevelled solid, giantbark",
+   "hall-east -> bevelled solid, giantbark",
+   "frost-edge -> bevelled solid, snow",
+   "frost-crack -> bevelled solid, snow",
+   "11 shell solids roughened as giantbark/lichen/snow/splinter/void (122452 points)",
+   "prop rope -> bevelled stand-in",
+   "prop drum-east -> model chant-drum",
+   "prop drum-west -> model chant-drum",
+   "prop lantern-east -> model lichen-lantern",
+   "prop lantern-west -> model lichen-lantern",
+   "bark crumbs and fallen chips on every ledge",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: 8 of 8 things the story leaves behind built and seated",
+   "story: black flecks lifted in 4 baked textures: Material_0.001 (metal flecks 27.8%), Material_0.001 (normal map 1.9% steep: strength 1.0 -> 0.3), Material_0.002 (normal map 2.3% steep: strength 1.0 -> 0.3), Material_0.002 (4.2% black)",
+   "story cameras: 4 placed from 6 beats",
+   "contact fix: RF_highridge_square_PropFit_drum-east lifted 1 mm out of RF_highridge_square_Solid_square-paving",
+   "contact fix: RF_highridge_square_PropFit_drum-west lifted 1 mm out of RF_highridge_square_Solid_square-paving"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     4.8,
+     -33.0,
+     27.4
+    ],
+    "look_at": [
+     0.0,
+     8.2,
+     23.4
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "c5_count",
+    "why": "the whole face from the open air, raking"
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -22.0,
+     -12.0,
+     20.2
+    ],
+    "look_at": [
+     -16.0,
+     4.0,
+     17.2
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "c5_count",
+    "why": "close on the face: close on 'drum-west' (1 interactions)"
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -16.0,
+     3.5,
+     17.6
+    ],
+    "look_at": [
+     0.2,
+     5.0,
+     16.0
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "c5_count",
+    "why": "along 'square-paving' at a person's eye (3 props on it)"
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     -10.0,
+     -21.0,
+     11.0
+    ],
+    "look_at": [
+     0.0,
+     5.0,
+     15.0
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "c5_count",
+    "why": "the busiest group (3 props), from below"
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_reveal",
+   "RF_Cam_Story_03_high",
+   "RF_Cam_Story_04_insert"
+  ],
+  "lights": [
+   {
+    "scene": "c5_count",
+    "key": "cold-noon",
+    "type": "SUN",
+    "energy": 3.0,
+    "world_strength": 0.7,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "c3_thumb",
+    "key": "festival-evening",
+    "type": "SUN",
+    "energy": 2.2,
+    "world_strength": 0.8,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "built at x1000 (a millimetre set): planned in the metres it was built at, every length of the build file x1000",
+   "4 bark 'terrain' pieces are cliffs of the bark (gravity runs down the face): roughened solids, no ground sheet",
+   "prop 'lantern-east' moved -0.120 m to stand on what is under it",
+   "prop 'lantern-west' moved +0.103 m to stand on what is under it",
+   "exposure: every scene +0.5 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "no model: rope (balance-rope): model rejected by the fit: proportions: a side is off by x3.1 after the best fit",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 1 (entrance, arrival) not placed: mostly sky x6",
+   "storycam: shot 3 (insert, deck) not placed: subject not met by the centre ray x114, against or inside geometry x16, in the floor x10",
+   "storycam: shot 4 (high, deck) not placed: straight up or down x64",
+   "story: hid prop:rope (1 meshes): the story's own stands in its place",
+   "story contact: festival-table seated at (slid no); uneven support (106 mm) (sunk 0.0 mm, gap 33.2 mm)",
+   "story contact: rope-line strung; CROSSES RF_highridge_square_Solid_platform-scroll (sunk None mm, gap None mm)",
+   "contact audit: festival-table sunk 0.0 mm, gap 33.2 mm"
+  ]
+ },
+ "added_objects": 73,
+ "cameras": {
+  "kept": [
+   "c3_thumb",
+   "c5_count"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_reveal",
+   "RF_Cam_Story_03_high",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 40,
+  "tris": 574226,
+  "tris_with_instances": 701346
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 10,
+   "reaimed": [],
+   "skipped": [
+    {
+     "camera": "RF_Cam_Entrance",
+     "why": "one object (RF_highridge_square_Prop_drum-east_chant-drum.001) fills 100% of the frame",
+     "aims_tried": 0
+    }
+   ],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.028,
+     "objects": 15,
+     "top_object": "RF_highridge_square_Solid_ridge-west",
+     "top_share": 0.243,
+     "plane_share": 0.299,
+     "thing_share": 0.243,
+     "one_plane": false,
+     "median_m": 20.96
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 1,
+     "top_object": "RF_highridge_square_Prop_drum-east_chant-drum.001",
+     "top_share": 1.0,
+     "plane_share": 0.507,
+     "thing_share": 1.0,
+     "one_plane": false,
+     "median_m": 1.22,
+     "blank": "one object (RF_highridge_square_Prop_drum-east_chant-drum.001) fills 100% of the frame"
+    },
+    "RF_Cam_Group": {
+     "miss": 0.021,
+     "objects": 9,
+     "top_object": "RF_highridge_square_Solid_square-ridge",
+     "top_share": 0.5,
+     "plane_share": 0.556,
+     "thing_share": 0.5,
+     "one_plane": false,
+     "median_m": 28.28
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.181,
+     "objects": 17,
+     "top_object": "RF_highridge_square_Solid_bark-slab",
+     "top_share": 0.299,
+     "plane_share": 0.326,
+     "thing_share": 0.125,
+     "one_plane": false,
+     "median_m": 46.57
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.188,
+     "objects": 17,
+     "top_object": "RF_highridge_square_Solid_square-ridge",
+     "top_share": 0.257,
+     "plane_share": 0.243,
+     "thing_share": 0.257,
+     "one_plane": false,
+     "median_m": 26.27
+    },
+    "RF_Cam_Story_02_reveal": {
+     "miss": 0.083,
+     "objects": 21,
+     "top_object": "RF_highridge_square_Solid_bark-slab",
+     "top_share": 0.285,
+     "plane_share": 0.292,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 20.03
+    },
+    "RF_Cam_Story_03_high": {
+     "miss": 0.0,
+     "objects": 19,
+     "top_object": "RF_highridge_square_Solid_bark-slab",
+     "top_share": 0.333,
+     "plane_share": 0.347,
+     "thing_share": 0.139,
+     "one_plane": false,
+     "median_m": 11.93
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_highridge_square_Solid_hall-west",
+     "top_share": 0.542,
+     "plane_share": 0.903,
+     "thing_share": 0.542,
+     "one_plane": false,
+     "median_m": 4.27
+    },
+    "c5_count": {
+     "miss": 0.097,
+     "objects": 19,
+     "top_object": "RF_highridge_square_Solid_square-ridge",
+     "top_share": 0.319,
+     "plane_share": 0.424,
+     "thing_share": 0.319,
+     "one_plane": false,
+     "median_m": 47.04
+    },
+    "c3_thumb": {
+     "miss": 0.0,
+     "objects": 17,
+     "top_object": "RF_highridge_square_Solid_bark-slab",
+     "top_share": 0.278,
+     "plane_share": 0.59,
+     "thing_share": 0.236,
+     "one_plane": false,
+     "median_m": 31.66
+    }
+   }
+  },
+  "materials": {
+   "objects": 56,
+   "materials": 25,
+   "fallback_given": {
+    "count": 16,
+    "list": [
+     {
+      "object": "RF_highridge_square_Chips_platform-battlements_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Chips_platform-battlements_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Chips_platform-knot_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Chips_platform-knot_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Chips_platform-scroll_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Chips_platform-scroll_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Chips_square-paving_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Chips_square-paving_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Crumbs_platform-battlements_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Crumbs_platform-battlements_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Crumbs_platform-knot_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Crumbs_platform-knot_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Crumbs_platform-scroll_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Crumbs_platform-scroll_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Crumbs_square-paving_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Crumbs_square-paving_1",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 2.9
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 20222237,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "people-of-the-bark/balance-rope",
+   "section": "esc_comfy",
+   "file": "balance-rope.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "people-of-the-bark/chant-drum",
+   "section": "esc_comfy",
+   "file": "chant-drum.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "people-of-the-bark/lichen-lantern",
+   "section": "esc_comfy",
+   "file": "lichen-lantern.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "wdi_prop/card_table",
+   "section": "library",
+   "file": "card_table.glb",
+   "source": "props_new/assets.json",
+   "licence": "owner's own (Meshy, owner's account); CREDITS row needed",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 24 objects, 204 triangles, 2 cameras",
+  "1s esc people-of-the-bark/highridge-square: exterior, 12 pieces, 5 props, 2 scenes, tier 3",
+  "38s prop RF_highridge_square_Prop_rope: 1 objects from balance-rope.glb",
+  "39s prop RF_highridge_square_Prop_drum-east: 1 objects from chant-drum.glb",
+  "40s prop RF_highridge_square_Prop_lantern-east: 1 objects from lichen-lantern.glb",
+  "40s props: 4 swapped, 1 without a usable model",
+  "43s prop RF_highridge_square_Story_festival-table: 1 objects from card_table.glb",
+  "62s interface: found 0 devices: ",
+  "62s storycam: plan: 14 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "62s storycam: set 40.6 x 60.6 x 40.6 m, exterior, floor -0.30; 0 doors, 2 entries, 1 lights, 0 lamps, 0 mirrors",
+  "118s storycam: placed 4 of 14 shots (12382 rays)",
+  "126s checks: 10 cameras looked through, 0 re-aimed, 1 left out",
+  "126s checks: 0 images relinked, 0 missing, 16 objects given a fallback material, 0 black materials",
+  "126s saved refined.blend: 204 -> 574226 triangles, 73 objects added"
+ ]
+}
