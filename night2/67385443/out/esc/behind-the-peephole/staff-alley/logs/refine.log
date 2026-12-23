@@ -1,0 +1,142 @@
+00:02.315  blend            | Read blend: "/workspace/job/out/esc/behind-the-peephole/staff-alley/built.blend"
+[rf    0s] built scene: 47 objects, 668 triangles, 1 cameras
+[rf    0s] esc behind-the-peephole/staff-alley: interior, 32 pieces, 6 props, 1 scenes, tier 3
+09:19:36 | INFO: Data are loaded, start creating Blender stuff
+09:19:36 | INFO: Blender create Mesh node iron-lamp-post
+09:19:37 | INFO: glTF import finished in 1.37s
+[rf   11s] prop RF_staff_alley_Prop_lamp-post: 1 objects from iron-lamp-post.glb
+09:19:38 | INFO: Data are loaded, start creating Blender stuff
+09:19:38 | INFO: Blender create Mesh node staff-door
+09:19:40 | INFO: glTF import finished in 1.89s
+[rf   13s] prop RF_staff_alley_Prop_staff-door: 1 objects from staff-door.glb
+09:19:40 | INFO: Data are loaded, start creating Blender stuff
+09:19:40 | INFO: Blender create Mesh node dustbin
+09:19:41 | INFO: glTF import finished in 1.23s
+[rf   14s] prop RF_staff_alley_Prop_dustbin-1: 1 objects from dustbin.glb
+09:19:41 | INFO: Data are loaded, start creating Blender stuff
+09:19:41 | INFO: Blender create Mesh node noticeboard
+09:19:44 | INFO: glTF import finished in 2.95s
+[rf   18s] prop RF_staff_alley_Prop_noticeboard: 1 objects from noticeboard.glb
+[rf   18s] props: 6 swapped, 0 without a usable model
+[rf   21s] story: PROBLEM lore prop notice_4th left out: wall not flat under a corner
+[rf   23s] story: PROBLEM lore prop puddle left out: the surface under it is too steep
+[rf   24s] interface: found 0 devices: 
+[rf   24s] storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf   24s] storycam: set 30.6 x 9.6 x 8.6 m, exterior, floor -0.30; 3 doors, 1 entries, 4 lights, 0 lamps, 0 mirrors
+[rf   41s] storycam: placed 7 of 16 shots (42793 rays)
+[rf   42s] checks: 12 cameras looked through, 0 re-aimed, 0 left out
+[rf   42s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+[rf   42s] patch 0 hide 1 objects with what hangs on them (2): RF_staff_alley_Heap_cobbles_0
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf   43s] ph_texture cobblestone_floor_04: ao, arm, diff, disp, nor_gl, rough
+[rf   43s] patch 1 texture cobblestone_floor_04, 2 m, on RF_staff_alley_Solid_cobbles
+[rf   43s] ph_texture brown_brick_02: ao, arm, diff, disp, nor_gl, rough
+[rf   43s] patch 2 texture brown_brick_02, 1.8 m, on RF_staff_alley_WallCore_hotel-wall-east, RF_staff_alley_WallCore_hotel-wall-west, RF_staff_alley_WallCore_hotel-wall-over-door, RF_staff_alley_WallCore_end-wall-west
+[rf   43s] ph_texture red_brick_03: ao, arm, diff, disp, nor_gl, rough
+[rf   43s] patch 3 texture red_brick_03, 1.8 m, on RF_staff_alley_WallCore_opposite-wall
+[rf   43s] patch 4 move RF_staff_alley_PropFit_noticeboard by [0, 0.014, 0]
+[rf   43s] patch 5 move RF_staff_alley_Pipe_drainpipe-2 by [-1.0, 0, 0]
+[rf   43s] patch 6 material_new RF_Fix_facade_glass_lit on RF_staff_alley_Heap_cobbles_0_piece
+[rf   43s] patch 7 material_new RF_Fix_facade_glass_lit_2 on RF_staff_alley_Heap_cobbles_0_piece
+[rf   43s] patch 8 material_new RF_Fix_facade_glass_lit_3 on RF_staff_alley_Heap_cobbles_0_piece
+[rf   43s] patch 9 duplicate 1 copies of RF_staff_alley_WallCore_opposite-wall: RF_Fix_HotelUpper_1
+[rf   43s] patch 10 scale RF_Fix_HotelUpper_1 by [1, 1, 0.625]
+[rf   43s] patch 11 duplicate 2 copies of RF_staff_alley_WallCore_opposite-wall: RF_Fix_HotelGround_1, RF_Fix_HotelGround_2
+[rf   43s] patch 12 scale RF_Fix_HotelGround_1 by [0.28, 1, 0.3575]
+[rf   43s] patch 13 scale RF_Fix_HotelGround_2 by [0.25, 1, 0.3575]
+[rf   43s] patch 14 facade RF_Fix_Facade_RF_staff_alley_WallCore_opposite-wall
+[rf   43s] patch 15 facade RF_Fix_Facade_RF_Fix_HotelUpper_1
+[rf   43s] patch 16 facade RF_Fix_Facade_RF_Fix_HotelGround_1
+[rf   43s] patch 17 facade RF_Fix_Facade_RF_Fix_HotelGround_2
+[rf   43s] patch 18 facade RF_Fix_Facade_RF_staff_alley_WallCore_end-wall-west
+[rf   43s] patch 19 hide 3 objects with what hangs on them (3): RF_Fix_HotelUpper_1, RF_Fix_HotelGround_1, RF_Fix_HotelGround_2
+[rf   43s] patch 20 move RF_staff_alley_Solid_fire-escape by [0, 0, -0.64]
+[rf   43s] ph_texture metal_grate_rusty: ao, arm, diff, disp, nor_gl, rough
+[rf   43s] patch 21 texture metal_grate_rusty, 1 m, on RF_staff_alley_Solid_fire-escape
+[rf   43s] patch 22 duplicate 1 copies of RF_staff_alley_Solid_fire-escape-rail: RF_Fix_Post_1
+[rf   43s] patch 23 scale RF_Fix_Post_1 by [0.01, 1, 0.96]
+[rf   43s] patch 24 duplicate 22 copies of RF_Fix_Post_1: RF_Fix_Baluster_1, RF_Fix_Baluster_2, RF_Fix_Baluster_3, RF_Fix_Baluster_4 and 18 more
+[rf   43s] patch 25 move RF_staff_alley_Solid_fire-escape-rail to [9.0, -1.58, 4.86]
+[rf   43s] patch 26 scale RF_staff_alley_Solid_fire-escape-rail by [1, 1, 0.045]
+[rf   43s] patch 27 duplicate 1 copies of RF_staff_alley_Solid_fire-escape-rail: RF_Fix_EndRail_1
+[rf   43s] patch 28 scale RF_Fix_EndRail_1 by [0.27, 1, 1]
+[rf   43s] patch 29 duplicate 1 copies of RF_Fix_Post_1: RF_Fix_Brace_1
+[rf   43s] patch 30 scale RF_Fix_Brace_1 by [1.5, 1.5, 1.14]
+[rf   43s] patch 31 rotate RF_Fix_Brace_1 euler [47, 0, 0]
+[rf   43s] patch 32 duplicate 2 copies of RF_Fix_Brace_1: RF_Fix_BraceB_1, RF_Fix_BraceB_2
+09:20:10 | INFO: Data are loaded, start creating Blender stuff
+09:20:10 | INFO: Blender create Mesh node Plane.038
+09:20:10 | INFO: Blender create Mesh node Cube.011
+09:20:10 | INFO: Blender create Mesh node Cube.024
+09:20:10 | INFO: Blender create Mesh node Cube.040
+09:20:10 | INFO: glTF import finished in 0.57s
+[rf   44s] prop RF_Fix_Ladder_1: 4 objects from ladder_sectioned_01.glb
+[rf   44s] patch 33 add_model 1 copies of library ph/ladder_sectioned_01, 0.31 x 1.16 x 3.75 m: RF_Fix_Ladder_1
+[rf   44s] patch 34 scale RF_Fix_Ladder_1 by [0.85, 1, 1]
+[rf   44s] patch 35 duplicate 1 copies of RF_staff_alley_Solid_cobbles: RF_Fix_Quay_1
+[rf   44s] patch 36 scale RF_Fix_Quay_1 by [0.2, 8, 1]
+[rf   44s] patch 37 duplicate 1 copies of RF_staff_alley_WallCore_end-wall-west: RF_Fix_Parapet_1
+[rf   44s] patch 38 scale RF_Fix_Parapet_1 by [1, 6, 0.128]
+[rf   44s] patch 39 duplicate 1 copies of RF_staff_alley_PropFit_lamp-post: RF_Fix_QuayLamp_1
+09:20:11 | INFO: Data are loaded, start creating Blender stuff
+09:20:11 | INFO: Blender create Mesh node mooring-bollard
+09:20:12 | INFO: glTF import finished in 1.71s
+[rf   46s] prop RF_Fix_Bollard_1: 1 objects from mooring-bollard.glb
+[rf   46s] patch 40 add_model 2 copies of prop behind-the-peephole/mooring-bollard, 0.97 x 0.97 x 0.80 m: RF_Fix_Bollard_1, RF_Fix_Bollard_2
+09:20:13 | INFO: Data are loaded, start creating Blender stuff
+09:20:13 | INFO: Blender create Mesh node 0
+09:20:14 | INFO: glTF import finished in 0.66s
+[rf   47s] prop RF_Fix_Crates_1: 1 objects from crates_barrels.glb
+[rf   47s] patch 41 add_model 1 copies of prop crates_barrels, 1.60 x 1.19 x 1.09 m: RF_Fix_Crates_1
+09:20:14 | INFO: Data are loaded, start creating Blender stuff
+09:20:14 | INFO: Blender create Mesh node 0
+09:20:33 | INFO: glTF import finished in 19.03s
+[rf   67s] prop RF_Fix_Handcart_1: 1 objects from wdi_churn_handcart.glb
+[rf   73s] patch 42 add_model 1 copies of prop wdi_churn_handcart, 1.50 x 1.04 x 1.00 m: RF_Fix_Handcart_1
+09:20:40 | INFO: Data are loaded, start creating Blender stuff
+09:20:40 | INFO: Blender create Mesh node laundry-cart
+09:20:43 | INFO: glTF import finished in 2.78s
+[rf   76s] prop RF_Fix_LaundryCart_1: 1 objects from laundry-cart.glb
+[rf   76s] patch 43 add_model 1 copies of prop behind-the-peephole/laundry-cart, 1.14 x 0.77 x 1.00 m: RF_Fix_LaundryCart_1
+09:20:43 | INFO: Data are loaded, start creating Blender stuff
+09:20:43 | INFO: Blender create Mesh node wicker-laundry-basket
+09:20:46 | INFO: glTF import finished in 2.93s
+[rf   79s] prop RF_Fix_Basket_1: 1 objects from wicker-laundry-basket.glb
+[rf   80s] patch 44 add_model 1 copies of prop man-eater/wicker-laundry-basket, 0.91 x 0.92 x 0.59 m: RF_Fix_Basket_1
+09:20:46 | INFO: Data are loaded, start creating Blender stuff
+09:20:46 | INFO: Blender create Mesh node Cube.006
+09:20:47 | INFO: Blender create Mesh node Cube.008
+09:20:47 | INFO: glTF import finished in 0.13s
+[rf   80s] prop RF_Fix_CrateA_1: 2 objects from wooden_crate_02_1k.gltf
+[rf   80s] patch 45 add_model 1 copies of prop wooden_crate_02, 0.32 x 0.70 x 0.28 m: RF_Fix_CrateA_1
+09:20:47 | INFO: Data are loaded, start creating Blender stuff
+09:20:47 | INFO: Blender create Mesh node Cube.005
+09:20:47 | INFO: Blender create Mesh node Cube.020
+09:20:47 | INFO: Blender create Mesh node Cube.001
+09:20:47 | INFO: glTF import finished in 0.18s
+[rf   80s] prop RF_Fix_CrateB_1: 3 objects from wooden_crate_01_1k.gltf
+[rf   81s] patch 46 add_model 1 copies of prop wooden_crate_01, 0.58 x 0.35 x 0.23 m: RF_Fix_CrateB_1
+09:20:47 | INFO: Data are loaded, start creating Blender stuff
+09:20:47 | INFO: Blender create Mesh node dented-bucket
+09:20:48 | INFO: glTF import finished in 1.24s
+[rf   82s] prop RF_Fix_Bucket_1: 1 objects from dented-bucket.glb
+[rf   82s] patch 47 add_model 1 copies of prop dr-tox-fall/dented-bucket, 0.32 x 0.28 x 0.30 m: RF_Fix_Bucket_1
+[rf   82s] patch 48 duplicate 2 copies of RF_staff_alley_PropFit_dustbin-1: RF_Fix_Bin_1, RF_Fix_Bin_2
+[rf   82s] patch 49 light_set lt-n1_arrival-sodium-lamp
+[rf   82s] patch 50 light_set lt-n1_arrival-caged-bulb
+[rf   82s] patch 51 light_add RF_Fix_Light_QuayLamp POINT 250
+[rf   82s] patch 52 light_add RF_Fix_Light_Sky AREA 300
+[rf   82s] patch 53 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf   83s] patch 54 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted
+[rf   83s] patch 55 camera_pose RF_Cam_Story_04_low: position 1 of 3 accepted
+[rf   83s] patch 56 camera_pose RF_Cam_Story_05_silhouette: position 1 of 3 accepted
+[rf   83s] patch 57 camera_skip RF_Cam_Story_07_low: plain step blocks of the bare back stair seen from below
+[rf   83s] patch staff-alley.json: 58 of 58 ops done, 0 failed
+Info: Packed 21 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   85s] saved refined.blend: 668 -> 809475 triangles, 80 objects added
+[rf   85s] REFINE OK behind-the-peephole/staff-alley in 85s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
