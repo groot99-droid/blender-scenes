@@ -1,0 +1,459 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "rdwe",
+ "scene": "rdwe_kids_bedroom",
+ "tag": "rdwe_kids_bedroom",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/rdwe_kids_bedroom/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 13:35:51",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 14.5,
+  "measure_after": 0.0,
+  "checks": 4.9,
+  "patch": 0.0,
+  "pack": 0.0,
+  "save": 0.1,
+  "total": 19.9
+ },
+ "tris_before": {
+  "objects": 21,
+  "tris": 3166,
+  "tris_with_instances": 3166
+ },
+ "script": "/workspace/job/refine/lot/rdwe/refine_rdwe.py",
+ "refine": {
+  "changed": [
+   "201 faces in 9 of the scene's own meshes set back by 0.4 mm or a little more where two boxes of one prop shared a plane (such patches render black); RF_RDWE_SPLIT=0 leaves them",
+   "90 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets), drifted against the walls",
+   "walls rebuilt as joinery and paper: 0 m of frame-and-fielded-panel wainscot (stiles, rails, raised fields, stuck ovolos), 0 m of moulded skirting, the dado cap, 0 m2 of printed damask paper in 0.53 m drops (seams, lifting edges, fading, damp), 0 m2 of plaster, picture rails and 0 m of plaster cornice; 0 of the game's wall-dressing meshes to RF_replaced",
+   "ceiling rebuilt: 1 lath-and-plaster coffers (sagging, cracked, smoked over the lamps, a damp stain or two), 0 + 0 moulded beams (sunk soffit panel, ovolo arrises, bed-mould cove into the plaster), 0 plaster roses with a wreath; 0 of the game's ceiling meshes to RF_replaced",
+   "1 door-trim pieces at about 1 openings (casings with back-bands, jamb linings, metal thresholds)",
+   "1 switch and socket plates on the walls",
+   "surface life spliced into 16 of the scene's 18 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "581 grains of grit and fluff along the foot of the walls, bunched in the corners",
+   "arrises rounded on 6 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 10 left: scaled, smooth or soft things)",
+   "dust laid on 1 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+   "10 cardboard cartons against the walls (open or taped, some stacked)",
+   "walked paths worn into 1 floor materials (a mask image of the shortest ways from the arrival point to every door and spot)",
+   "film light: the world's fill cut to 35% so the scene's own lamps model the room",
+   "story prop tally (note) on Desk: A sheet of tally marks: days counted. (invented count) [0.0 mm into anything, 1 tries]",
+   "story prop drawing (note) on Wall_Clouds: A crayon drawing of six doors, a star over one. (invented) [0.0 mm into anything, 1 tries]",
+   "story round: 2 lore props, 0 devices, 7 story cameras (12 RF_Cam_* in all) from 6 beats of rdwe/story/rdwe_kids_bedroom.json"
+  ],
+  "kept": [
+   "camera 1_arrival",
+   "camera 2_wide",
+   "camera 3_detail",
+   "camera plan",
+   "door casings: the scene has its own",
+   "5 lights of the scene (its own light set, as saved)",
+   "every door, DoorLeaf_, Link_ and Arrive_ (no true exit: the exits stay fixed), the rooms' angles and distortions, the Art, Doors and Layout collections"
+  ],
+  "cameras": [
+   "RF_Cam_Wide",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Detail",
+   "RF_Cam_Close_Shelf"
+  ],
+  "lights": [
+   {
+    "name": "decor_Pendant_L",
+    "kind": "POINT",
+    "role": "key (the scene's own)",
+    "watts": 40.0
+   }
+  ],
+  "notes": [
+   "scene read: 16 Art meshes, 18 materials, 15 colliders from COL_ objects (7 wall, 1 floor, 1 ceiling, 6 furniture boxes), 6 layout points, 5 lights that render, 4 cameras",
+   "wall survey: 7 runs on 5 faces; -/- band None holes 0 blocks 5 (8.0 m, z 0.00-2.80); -/- band None holes 0 blocks 2 (5.4 m, z 0.00-2.80); -/- band None holes 0 blocks 1 (1.4 m, z 0.00-2.80); -/- band None holes 0 blocks 1 (1.2 m, z 2.08-2.80); -/- band None holes 0 blocks 3 (1.6 m, z 0.00-2.19); -/- band None holes 0 blocks 3 (8.4 m, z 0.00-2.80); -/- band None holes 0 blocks 7 (8.4 m, z 0.00-2.80)",
+   "story devices found: ",
+   "story prop torch (torch) left out: no surface near Bed took it without touching something",
+   "story beat stars (high) has no shot: high: outside the set x64; reveal: outside the set x120; low: outside the set x192",
+   "left out: replacing the rest of the rooms' furniture with catalogue models, soft furnishings, lettering (none of the rooms checked uses a pixel font)"
+  ],
+  "checks": {
+   "story_props": {
+    "tally": {
+     "label": "tally",
+     "surface": "Desk",
+     "z": 0.75,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    },
+    "drawing": {
+     "label": "drawing",
+     "surface": "Wall_Clouds",
+     "z": 1.35,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    },
+    "torch": "not placed"
+   },
+   "story": {
+    "beats": 6,
+    "props": 2,
+    "cameras": [
+     "RF_Cam_Story_01_establishing",
+     "RF_Cam_Story_02_high",
+     "RF_Cam_Story_03_insert",
+     "RF_Cam_Story_04_reveal",
+     "RF_Cam_Story_05_low",
+     "RF_Cam_Story_06_insert",
+     "RF_Cam_Story_07_low"
+    ],
+    "rf_cameras": 12,
+    "hazards": []
+   }
+  }
+ },
+ "added_objects": 120,
+ "cameras": {
+  "kept": [
+   "1_arrival",
+   "2_wide",
+   "3_detail",
+   "plan"
+  ],
+  "added": [
+   "RF_Cam_Close_Shelf",
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_high",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_reveal",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 128,
+  "tris": 45202,
+  "tris_with_instances": 56822
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 16,
+   "reaimed": [
+    {
+     "camera": "RF_Cam_Close_Shelf",
+     "why": "one object (Bookshelf) fills 100% of the frame",
+     "old_rot": [
+      1.32082,
+      -0.0,
+      1.5708
+     ],
+     "new_rot": [
+      1.38649,
+      0.0,
+      -1.49467
+     ],
+     "target": [
+      3.725,
+      -1.114,
+      0.258
+     ],
+     "view": {
+      "miss": 0.444,
+      "objects": 14,
+      "top_object": "decor_Rug",
+      "top_share": 0.132,
+      "plane_share": 0.236,
+      "thing_share": 0.132,
+      "one_plane": false,
+      "median_m": 5.92
+     }
+    }
+   ],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Close_Shelf": {
+     "miss": 0.0,
+     "objects": 1,
+     "top_object": "Bookshelf",
+     "top_share": 1.0,
+     "plane_share": 0.889,
+     "thing_share": 1.0,
+     "one_plane": false,
+     "median_m": 1.08,
+     "blank": "one object (Bookshelf) fills 100% of the frame"
+    },
+    "RF_Cam_Detail": {
+     "miss": 0.583,
+     "objects": 11,
+     "top_object": "Wall_Clouds",
+     "top_share": 0.118,
+     "plane_share": 0.118,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 3.41
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.396,
+     "objects": 13,
+     "top_object": "RF_RdweKidsBedroom_Coffer_00_Ceiling",
+     "top_share": 0.181,
+     "plane_share": 0.271,
+     "thing_share": 0.062,
+     "one_plane": false,
+     "median_m": 4.36
+    },
+    "RF_Cam_Group": {
+     "miss": 0.639,
+     "objects": 8,
+     "top_object": "Bed",
+     "top_share": 0.139,
+     "plane_share": 0.125,
+     "thing_share": 0.139,
+     "one_plane": false,
+     "median_m": 5.04
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.375,
+     "objects": 16,
+     "top_object": "RF_RdweKidsBedroom_Coffer_00_Ceiling",
+     "top_share": 0.236,
+     "plane_share": 0.271,
+     "thing_share": 0.09,
+     "one_plane": false,
+     "median_m": 4.5
+    },
+    "1_arrival": {
+     "miss": 0.444,
+     "objects": 15,
+     "top_object": "RF_RdweKidsBedroom_Coffer_00_Ceiling",
+     "top_share": 0.188,
+     "plane_share": 0.229,
+     "thing_share": 0.076,
+     "one_plane": false,
+     "median_m": 3.86
+    },
+    "2_wide": {
+     "miss": 0.333,
+     "objects": 18,
+     "top_object": "RF_RdweKidsBedroom_Coffer_00_Ceiling",
+     "top_share": 0.319,
+     "plane_share": 0.333,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 3.24
+    },
+    "3_detail": {
+     "miss": 0.632,
+     "objects": 9,
+     "top_object": "Bed",
+     "top_share": 0.132,
+     "plane_share": 0.153,
+     "thing_share": 0.132,
+     "one_plane": false,
+     "median_m": 2.35
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.458,
+     "objects": 14,
+     "top_object": "decor_Rug",
+     "top_share": 0.174,
+     "plane_share": 0.354,
+     "thing_share": 0.174,
+     "one_plane": false,
+     "median_m": 3.56
+    },
+    "RF_Cam_Story_02_high": {
+     "miss": 0.451,
+     "objects": 8,
+     "top_object": "Bed",
+     "top_share": 0.278,
+     "plane_share": 0.236,
+     "thing_share": 0.278,
+     "one_plane": false,
+     "median_m": 2.69
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.09,
+     "objects": 6,
+     "top_object": "Desk",
+     "top_share": 0.667,
+     "plane_share": 0.66,
+     "thing_share": 0.667,
+     "one_plane": false,
+     "median_m": 0.88
+    },
+    "RF_Cam_Story_04_reveal": {
+     "miss": 0.618,
+     "objects": 8,
+     "top_object": "Wall_Clouds",
+     "top_share": 0.194,
+     "plane_share": 0.215,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 3.33
+    },
+    "RF_Cam_Story_05_low": {
+     "miss": 0.472,
+     "objects": 6,
+     "top_object": "Toy_Chest",
+     "top_share": 0.319,
+     "plane_share": 0.201,
+     "thing_share": 0.319,
+     "one_plane": false,
+     "median_m": 1.07
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.465,
+     "objects": 3,
+     "top_object": "RF_rdwe_kids_bedroom_Story_drawing",
+     "top_share": 0.271,
+     "plane_share": 0.535,
+     "thing_share": 0.271,
+     "one_plane": true,
+     "median_m": 0.86
+    },
+    "RF_Cam_Story_07_low": {
+     "miss": 0.368,
+     "objects": 9,
+     "top_object": "Bed",
+     "top_share": 0.382,
+     "plane_share": 0.243,
+     "thing_share": 0.382,
+     "one_plane": false,
+     "median_m": 0.71
+    },
+    "plan": {
+     "miss": 0.062,
+     "objects": 3,
+     "top_object": "RF_RdweKidsBedroom_Coffer_00_Ceiling",
+     "top_share": 0.889,
+     "plane_share": 0.938,
+     "thing_share": 0.007,
+     "one_plane": true,
+     "median_m": 37.18
+    }
+   }
+  },
+  "materials": {
+   "objects": 129,
+   "materials": 47,
+   "fallback_given": {
+    "count": 1,
+    "list": [
+     {
+      "object": "RF_RdweKidsBedroom_Grit",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 1,
+    "list": [
+     {
+      "material": "Void",
+      "why": "base colour is black, no texture, no emission",
+      "objects": 1,
+      "for_example": [
+       "Void"
+      ]
+     }
+    ]
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [
+   "1 materials can only render black, first: Void"
+  ],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 4.8
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 29450694,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [
+  "checks: 1 materials can only render black, first: Void"
+ ],
+ "log": [
+  "0s built scene: 82 objects, 3166 triangles, 4 cameras",
+  "0s note: scene read: 16 Art meshes, 18 materials, 15 colliders from COL_ objects (7 wall, 1 floor, 1 ceiling, 6 furniture boxes), 6 layout points, 5 lights that render, 4 cameras",
+  "0s changed: 201 faces in 9 of the scene's own meshes set back by 0.4 mm or a little more where two boxes of one prop shared a plane (such patches render black); RF_RDWE_SPLIT=0 leaves them",
+  "1s changed: 90 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets), drifted against the walls",
+  "6s note: wall survey: 7 runs on 5 faces; -/- band None holes 0 blocks 5 (8.0 m, z 0.00-2.80); -/- band None holes 0 blocks 2 (5.4 m, z 0.00-2.80); -/- band None holes 0 blocks 1 (1.4 m, z 0.00-2.80); -/- band None holes 0 blocks 1 (1.2 m, z 2.08-2.80); -/- band None holes 0 blocks 3 (1.6 m, z 0.00-2.19); -/- band None holes 0 blocks 3 (8.4 m, z 0.00-2.80); -/- band None holes 0 blocks 7 (8.4 m, z 0.00-2.80)",
+  "8s changed: walls rebuilt as joinery and paper: 0 m of frame-and-fielded-panel wainscot (stiles, rails, raised fields, stuck ovolos), 0 m of moulded skirting, the dado cap, 0 m2 of printed damask paper in 0.53 m drops (seams, lifting edges, fading, damp), 0 m2 of plaster, picture rails and 0 m of plaster cornice; 0 of the game's wall-dressing meshes to RF_replaced",
+  "9s changed: ceiling rebuilt: 1 lath-and-plaster coffers (sagging, cracked, smoked over the lamps, a damp stain or two), 0 + 0 moulded beams (sunk soffit panel, ovolo arrises, bed-mould cove into the plaster), 0 plaster roses with a wreath; 0 of the game's ceiling meshes to RF_replaced",
+  "9s changed: 1 door-trim pieces at about 1 openings (casings with back-bands, jamb linings, metal thresholds)",
+  "9s changed: 1 switch and socket plates on the walls",
+  "9s changed: surface life spliced into 16 of the scene's 18 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "9s changed: 581 grains of grit and fluff along the foot of the walls, bunched in the corners",
+  "9s changed: arrises rounded on 6 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 10 left: scaled, smooth or soft things)",
+  "9s changed: dust laid on 1 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+  "9s changed: 10 cardboard cartons against the walls (open or taped, some stacked)",
+  "9s changed: walked paths worn into 1 floor materials (a mask image of the shortest ways from the arrival point to every door and spot)",
+  "9s changed: film light: the world's fill cut to 35% so the scene's own lamps model the room",
+  "10s interface: found 0 devices: ",
+  "10s note: story devices found: ",
+  "10s changed: story prop tally (note) on Desk: A sheet of tally marks: days counted. (invented count) [0.0 mm into anything, 1 tries]",
+  "10s changed: story prop drawing (note) on Wall_Clouds: A crayon drawing of six doors, a star over one. (invented) [0.0 mm into anything, 1 tries]",
+  "10s note: story prop torch (torch) left out: no surface near Bed took it without touching something",
+  "11s story: camera try place/establishing: 96 candidates, placed, 0.4s",
+  "11s story: camera try notes/insert: 140 candidates, none, 0.5s",
+  "12s story: camera try notes/reveal: 120 candidates, none, 0.4s",
+  "12s story: camera try notes/high: 64 candidates, placed, 0.3s",
+  "13s story: camera try tally/insert: 105 candidates, placed, 0.5s",
+  "13s story: camera try stars/high: 64 candidates, none, 0.0s",
+  "13s story: camera try stars/reveal: 120 candidates, none, 0.0s",
+  "13s story: camera try stars/low: 192 candidates, none, 0.0s",
+  "13s note: story beat stars (high) has no shot: high: outside the set x64; reveal: outside the set x120; low: outside the set x192",
+  "13s story: camera try closet/reflection: 0 candidates, none, 0.0s",
+  "13s story: camera try closet/reveal: 120 candidates, placed, 0.4s",
+  "13s story: camera try chest/low: 192 candidates, placed, 0.4s",
+  "14s story: camera try drawing/insert: 105 candidates, placed, 0.8s",
+  "15s story: camera try notes/low: 192 candidates, placed, 0.4s",
+  "15s story: cameras: 7 story shots placed (budget 9, 5 kept)",
+  "15s changed: story round: 2 lore props, 0 devices, 7 story cameras (12 RF_Cam_* in all) from 6 beats of rdwe/story/rdwe_kids_bedroom.json",
+  "15s note: left out: replacing the rest of the rooms' furniture with catalogue models, soft furnishings, lettering (none of the rooms checked uses a pixel font)",
+  "20s checks: 16 cameras looked through, 1 re-aimed, 0 left out",
+  "20s checks: 0 images relinked, 0 missing, 1 objects given a fallback material, 1 black materials",
+  "20s WARNING checks: 1 materials can only render black, first: Void",
+  "20s saved refined.blend: 3166 -> 45202 triangles, 120 objects added"
+ ]
+}
