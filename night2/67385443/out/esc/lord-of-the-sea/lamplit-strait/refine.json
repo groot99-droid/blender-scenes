@@ -1,0 +1,738 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "lord-of-the-sea",
+ "scene": "lord-of-the-sea/lamplit-strait",
+ "tag": "lamplit_strait",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/lord-of-the-sea/lamplit-strait/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 12:03:59",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 79.4,
+  "measure_after": 0.2,
+  "checks": 0.3,
+  "patch": 11.6,
+  "pack": 0.1,
+  "save": 0.9,
+  "total": 92.7
+ },
+ "tris_before": {
+  "objects": 27,
+  "tris": 2504,
+  "tris_with_instances": 2504
+ },
+ "script": "/workspace/job/refine/esc/lord_of_the_sea/refine_lord_of_the_sea.py",
+ "refine": {
+  "fits": {
+   "tideline-stone": {
+    "model_dims_m": [
+     0.869,
+     0.827,
+     1.4
+    ],
+    "box_m": [
+     0.6,
+     0.4,
+     1.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.07
+   },
+   "landing-lantern": {
+    "model_dims_m": [
+     0.213,
+     0.225,
+     0.4
+    ],
+    "box_m": [
+     0.2,
+     0.2,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.12
+   },
+   "lighthouse-lamp": {
+    "model_dims_m": [
+     0.555,
+     0.482,
+     0.9
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     0.9
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.25
+   },
+   "lamp-room-lantern": {
+    "model_dims_m": [
+     0.213,
+     0.225,
+     0.4
+    ],
+    "box_m": [
+     0.2,
+     0.2,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.12
+   }
+  },
+  "changed": [
+   "light-5-lantern -> not needed (the wide sea sheet, or the lamp's own model)",
+   "sea -> open water, 526 x 536 lines, swell 0.40 m",
+   "sea -> family construction",
+   "headland-west -> bevelled solid, rock",
+   "headland-east -> family construction",
+   "headland-west-point -> bevelled solid, rock",
+   "ledge-west -> bevelled solid, stone",
+   "landing -> bevelled solid, stone",
+   "cliff-stair-1 -> bevelled solid, stone",
+   "cliff-stair-2 -> bevelled solid, stone",
+   "cliff-stair-3 -> bevelled solid, stone",
+   "cliff-stair-4 -> bevelled solid, stone",
+   "cliff-stair-5 -> bevelled solid, stone",
+   "cliff-stair-6 -> bevelled solid, stone",
+   "light-1-tower -> bevelled solid, stone",
+   "light-2-tower -> bevelled solid, stone",
+   "light-3-tower -> bevelled solid, stone",
+   "light-4-tower -> bevelled solid, stone",
+   "light-5-tower -> bevelled solid, stone",
+   "signal-mast -> family construction",
+   "2 shell solids roughened as rock/snow/thatch (100816 points)",
+   "prop tideline-stone -> model tideline-stone",
+   "prop landing-lantern -> model ship-lantern",
+   "prop lighthouse-lamp -> model lighthouse-lamp",
+   "prop lamp-room-lantern -> model ship-lantern",
+   "film light: 3 practical(s) in lantern/lamp props",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: 2 of 2 things the story leaves behind built and seated",
+   "story: black flecks lifted in 3 baked textures: Material_0.001 (normal map 1.0% steep: strength 1.0 -> 0.3), Material_0.002 (normal map 0.5% steep: strength 1.0 -> 0.3), Material_0 (normal map 2.0% steep: strength 1.0 -> 0.3)",
+   "story cameras: 4 placed from 6 beats",
+   "contact fix: RF_lamplit_strait_PropFit_lighthouse-lamp lifted 1 mm out of RF_lamplit_strait_Solid_light-5-tower",
+   "contact fix: RF_lamplit_strait_PropFit_tideline-stone lifted 1 mm out of RF_lamplit_strait_Solid_ledge-west"
+  ],
+  "kept": [
+   "light-1-lantern: kept as built (emissive glass)",
+   "light-2-lantern: kept as built (emissive glass)",
+   "light-3-lantern: kept as built (emissive glass)",
+   "light-4-lantern: kept as built (emissive glass)",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     44.871,
+     -151.007,
+     2.791
+    ],
+    "look_at": [
+     40,
+     0,
+     10
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s-lamplit-strait",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 4.5
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     0.0,
+     -196.0,
+     38.0
+    ],
+    "look_at": [
+     0.0,
+     60.0,
+     22.0
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s-lamplit-strait",
+    "why": "down the strait from above: the five lights"
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     24.0,
+     -166.0,
+     6.0
+    ],
+    "look_at": [
+     50.0,
+     -136.0,
+     8.0
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s-lamplit-strait",
+    "why": "the landing and the cliff stair from the water"
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     37.6,
+     -147.6,
+     2.5
+    ],
+    "look_at": [
+     40.1,
+     -145.0,
+     2.5
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s-lamplit-strait",
+    "why": "the landing lantern on its post"
+   },
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low"
+  ],
+  "lights": [
+   {
+    "scene": "s-lamplit-strait",
+    "key": "light-1",
+    "type": "POINT",
+    "energy": 4000,
+    "world_strength": 0.3,
+    "lights": 7,
+    "fills_above_a_tenth_of_the_key": [
+     "light-2",
+     "light-3",
+     "light-4",
+     "light-5"
+    ]
+   }
+  ],
+  "notes": [
+   "rock masses (cliffs and crags, not ground): headland-west, headland-east, headland-west-point",
+   "1 water piece(s) as open water with swell and chop",
+   "exposure: every scene +0.4 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "still blockout primitives: light-1-lantern, light-2-lantern, light-3-lantern, light-4-lantern",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 1 (establishing, place) not placed: too few things in frame x33, against or inside geometry x20, foreground covers 27% of the frame x4",
+   "storycam: shot 2 (entrance, arrival) not placed: foreground covers 29% of the frame x2, foreground covers 27% of the frame x1",
+   "storycam: shot 3 (silhouette, lights) not placed: no candidates",
+   "storycam: shot 4 (leading, lights) not placed: no candidates",
+   "storycam: shot 8 (leading, stair) not placed: no candidates",
+   "storycam: shot 9 (reveal, stone) not placed: subject share 0.77 off x10, subject share 0.49 off x8, no near shape at the frame's side x8"
+  ]
+ },
+ "added_objects": 46,
+ "cameras": {
+  "kept": [
+   "s-lamplit-strait"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 31,
+  "tris": 1329062,
+  "tris_with_instances": 1329062
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 9,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_lamplit_strait_Solid_cliff-stair-1",
+     "top_share": 0.347,
+     "plane_share": 0.792,
+     "thing_share": 0.347,
+     "one_plane": false,
+     "median_m": 15.21
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.139,
+     "objects": 7,
+     "top_object": "RF_lamplit_strait_Sea_sea",
+     "top_share": 0.201,
+     "plane_share": 0.271,
+     "thing_share": 0.201,
+     "one_plane": false,
+     "median_m": 17.4
+    },
+    "RF_Cam_Group": {
+     "miss": 0.014,
+     "objects": 10,
+     "top_object": "RF_lamplit_strait_Solid_headland-east_0",
+     "top_share": 0.361,
+     "plane_share": 0.382,
+     "thing_share": 0.361,
+     "one_plane": false,
+     "median_m": 38.93
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.444,
+     "objects": 6,
+     "top_object": "RF_lamplit_strait_Sea_sea",
+     "top_share": 0.201,
+     "plane_share": 0.229,
+     "thing_share": 0.201,
+     "one_plane": false,
+     "median_m": 115.96
+    },
+    "RF_Cam_Story_01_low": {
+     "miss": 0.514,
+     "objects": 7,
+     "top_object": "RF_lamplit_strait_Solid_light-5-tower",
+     "top_share": 0.188,
+     "plane_share": 0.188,
+     "thing_share": 0.188,
+     "one_plane": false,
+     "median_m": 1.71
+    },
+    "RF_Cam_Story_02_insert": {
+     "miss": 0.111,
+     "objects": 6,
+     "top_object": "RF_lamplit_strait_Solid_light-5-tower",
+     "top_share": 0.361,
+     "plane_share": 0.361,
+     "thing_share": 0.361,
+     "one_plane": false,
+     "median_m": 2.62
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_lamplit_strait_Solid_landing",
+     "top_share": 0.799,
+     "plane_share": 1.0,
+     "thing_share": 0.188,
+     "one_plane": true,
+     "median_m": 1.02
+    },
+    "RF_Cam_Story_04_low": {
+     "miss": 0.34,
+     "objects": 9,
+     "top_object": "RF_lamplit_strait_Solid_ledge-west",
+     "top_share": 0.167,
+     "plane_share": 0.25,
+     "thing_share": 0.167,
+     "one_plane": false,
+     "median_m": 53.62
+    },
+    "s-lamplit-strait": {
+     "miss": 0.16,
+     "objects": 8,
+     "top_object": "RF_lamplit_strait_Solid_landing",
+     "top_share": 0.333,
+     "plane_share": 0.403,
+     "thing_share": 0.167,
+     "one_plane": false,
+     "median_m": 18.85
+    }
+   }
+  },
+  "materials": {
+   "objects": 31,
+   "materials": 12,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.2
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/lord-of-the-sea/lamplit-strait.json",
+  "ops": 63,
+  "done": 63,
+  "failed": [],
+  "notes": [
+   "op 4: 120 objects that were not named share these meshes and change too: RF_Fix_StepA_1, RF_Fix_StepB_1, RF_Fix_StepB_10, RF_Fix_StepB_11 and 116 more",
+   "op 16: 1 objects that were not named share these meshes and change too: RF_lamplit_strait_Solid_cliff-stair-6",
+   "op 17: 4 objects that were not named share these meshes and change too: RF_Fix_QuayBase_1, RF_Fix_StairBase_1, RF_Fix_TopBlockFoot_1, RF_Fix_TopBlock_1",
+   "op 24: no surface to give a material (empties?), left alone: RF_Fix_CragA_1, RF_Fix_CragB_1, RF_Fix_CragB_10, RF_Fix_CragB_11 and 43 more",
+   "op 33: 1 objects that were not named share these meshes and change too: RF_Fix_Tower3_1",
+   "op 62: RF_Cam_Fix_StairTop films story frame 1, like RF_Cam_Story_03_insert, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_StairTop",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Wide",
+   "s-lamplit-strait"
+  ],
+  "seconds": 11.6
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 147296008,
+ "polyhaven": [
+  {
+   "id": "aerial_grass_rock",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/aerial_grass_rock",
+   "in_catalogue": false,
+   "files": [
+    "aerial_grass_rock_ao_2k.jpg",
+    "aerial_grass_rock_arm_2k.jpg",
+    "aerial_grass_rock_diff_2k.jpg",
+    "aerial_grass_rock_disp_2k.jpg",
+    "aerial_grass_rock_nor_gl_2k.jpg",
+    "aerial_grass_rock_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "castle_brick_07",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/castle_brick_07",
+   "in_catalogue": false,
+   "files": [
+    "castle_brick_07_ao_2k.jpg",
+    "castle_brick_07_arm_2k.jpg",
+    "castle_brick_07_diff_2k.jpg",
+    "castle_brick_07_disp_2k.jpg",
+    "castle_brick_07_nor_gl_2k.jpg",
+    "castle_brick_07_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "monastery_stone_floor",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/monastery_stone_floor",
+   "in_catalogue": false,
+   "files": [
+    "monastery_stone_floor_ao_2k.jpg",
+    "monastery_stone_floor_arm_2k.jpg",
+    "monastery_stone_floor_diff_2k.jpg",
+    "monastery_stone_floor_disp_2k.jpg",
+    "monastery_stone_floor_nor_gl_2k.jpg",
+    "monastery_stone_floor_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rock_07",
+   "type": "model",
+   "title": "Rock 07",
+   "authors": "Jenelle van Heerden",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_07",
+   "in_catalogue": true,
+   "files": [
+    "rock_07_1k.gltf"
+   ]
+  },
+  {
+   "id": "rock_face_03",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_face_03",
+   "in_catalogue": false,
+   "files": [
+    "rock_face_03_ao_2k.jpg",
+    "rock_face_03_arm_2k.jpg",
+    "rock_face_03_diff_2k.jpg",
+    "rock_face_03_disp_2k.jpg",
+    "rock_face_03_nor_gl_2k.jpg",
+    "rock_face_03_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "white_plaster_rough_01",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/white_plaster_rough_01",
+   "in_catalogue": false,
+   "files": [
+    "white_plaster_rough_01_ao_2k.jpg",
+    "white_plaster_rough_01_arm_2k.jpg",
+    "white_plaster_rough_01_diff_2k.jpg",
+    "white_plaster_rough_01_disp_2k.jpg",
+    "white_plaster_rough_01_nor_gl_2k.jpg",
+    "white_plaster_rough_01_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "behind-the-peephole/mooring-bollard",
+   "section": "esc_comfy",
+   "file": "mooring-bollard.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "crates_sacks",
+   "section": "scp_sets",
+   "file": "crates_sacks.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/dinghy",
+   "section": "esc_comfy",
+   "file": "dinghy.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/lighthouse-lamp",
+   "section": "esc_comfy",
+   "file": "lighthouse-lamp.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/lobster-pot",
+   "section": "esc_comfy",
+   "file": "lobster-pot.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "lord-of-the-sea/revenue-cutter",
+   "section": "esc_comfy",
+   "file": "revenue-cutter.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/rope-coil",
+   "section": "esc_comfy",
+   "file": "rope-coil.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "lord-of-the-sea/ship-lantern",
+   "section": "esc_comfy",
+   "file": "ship-lantern.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "lord-of-the-sea/tea-chest",
+   "section": "esc_comfy",
+   "file": "tea-chest.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "lord-of-the-sea/tideline-stone",
+   "section": "esc_comfy",
+   "file": "tideline-stone.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "rock_07",
+   "section": "polyhaven",
+   "file": "rock_07_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 2
+  },
+  {
+   "id": "wine_barrels",
+   "section": "scp_sets",
+   "file": "wine_barrels.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 40 objects, 2504 triangles, 1 cameras",
+  "0s esc lord-of-the-sea/lamplit-strait: exterior, 23 pieces, 4 props, 1 scenes, tier 3",
+  "52s prop RF_lamplit_strait_Prop_tideline-stone: 1 objects from tideline-stone.glb",
+  "54s prop RF_lamplit_strait_Prop_landing-lantern: 1 objects from ship-lantern.glb",
+  "55s prop RF_lamplit_strait_Prop_lighthouse-lamp: 1 objects from lighthouse-lamp.glb",
+  "56s props: 4 swapped, 0 without a usable model",
+  "74s interface: found 0 devices: ",
+  "74s storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "74s storycam: set 500.6 x 400.6 x 80.6 m, interior, floor -0.09; 0 doors, 1 entries, 10 lights, 4 lamps, 0 mirrors",
+  "78s storycam: placed 4 of 16 shots (46454 rays)",
+  "80s checks: 9 cameras looked through, 0 re-aimed, 0 left out",
+  "80s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "80s patch 0 duplicate 1 copies of RF_lamplit_strait_Solid_landing: RF_Fix_StepA_1",
+  "80s patch 1 scale RF_Fix_StepA_1 by [0.315, 0.35, 0.2]",
+  "80s patch 2 duplicate 60 copies of RF_Fix_StepA_1: RF_Fix_StepB_1, RF_Fix_StepB_2, RF_Fix_StepB_3, RF_Fix_StepB_4 and 56 more",
+  "80s patch 3 duplicate 59 copies of RF_Fix_StepA_1: RF_Fix_StepC_1, RF_Fix_StepC_2, RF_Fix_StepC_3, RF_Fix_StepC_4 and 55 more",
+  "80s ph_texture monastery_stone_floor: ao, arm, diff, disp, nor_gl, rough",
+  "80s patch 4 texture monastery_stone_floor, 2.5 m, on RF_lamplit_strait_Solid_landing, RF_lamplit_strait_Solid_ledge-west",
+  "81s patch 5 duplicate 1 copies of RF_lamplit_strait_Solid_cliff-stair-1: RF_Fix_QuayBase_1",
+  "81s patch 6 scale RF_Fix_QuayBase_1 by [3.266666666666667, 2.9, 0.76]",
+  "81s patch 7 duplicate 1 copies of RF_lamplit_strait_Solid_cliff-stair-1: RF_Fix_StairBase_1",
+  "81s patch 8 scale RF_Fix_StairBase_1 by [1.0333333333333334, 6.1, 0.72]",
+  "81s patch 9 scale RF_lamplit_strait_Solid_ledge-west by [1, 1, 3]",
+  "81s patch 10 move RF_lamplit_strait_Solid_ledge-west by [0, 0, -1]",
+  "81s patch 11 duplicate 1 copies of RF_lamplit_strait_Solid_cliff-stair-5: RF_Fix_TopBlock_1",
+  "81s patch 12 duplicate 1 copies of RF_lamplit_strait_Solid_cliff-stair-1: RF_Fix_TopBlockFoot_1",
+  "81s patch 13 duplicate 1 copies of RF_lamplit_strait_Solid_cliff-stair-6: RF_Fix_TurfW_1",
+  "81s patch 14 scale RF_Fix_TurfW_1 by [34.333, 79, 0.02]",
+  "81s patch 15 duplicate 1 copies of RF_Fix_TurfW_1: RF_Fix_TurfE_1",
+  "81s ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough",
+  "81s patch 16 texture aerial_grass_rock, 14 m, on RF_Fix_TurfW_1, RF_Fix_TurfE_1",
+  "81s ph_texture castle_brick_07: ao, arm, diff, disp, nor_gl, rough",
+  "81s patch 17 texture castle_brick_07, 3 m, on RF_lamplit_strait_Solid_cliff-stair-1, RF_lamplit_strait_Solid_cliff-stair-2, RF_lamplit_strait_Solid_cliff-stair-3, RF_lamplit_strait_Solid_cliff-stair-4 and 1 more",
+  "81s prop RF_Fix_CragA_1: 1 objects from rock_07_1k.gltf",
+  "81s patch 18 add_model 1 copies of prop rock_07, 11.73 x 15.68 x 6.28 m: RF_Fix_CragA_1",
+  "81s patch 19 scale RF_Fix_CragA_1 by [1, 1, 2.2]",
+  "81s patch 20 duplicate 15 copies of RF_Fix_CragA_1: RF_Fix_CragB_1, RF_Fix_CragB_2, RF_Fix_CragB_3, RF_Fix_CragB_4 and 11 more",
+  "81s patch 21 add_model 1 copies of prop rock_07, 2.87 x 3.39 x 1.35 m: RF_Fix_ShoreA_1",
+  "81s patch 22 duplicate 30 copies of RF_Fix_ShoreA_1: RF_Fix_ShoreB_1, RF_Fix_ShoreB_2, RF_Fix_ShoreB_3, RF_Fix_ShoreB_4 and 26 more",
+  "81s ph_texture rock_face_03: ao, arm, diff, disp, nor_gl, rough",
+  "81s patch 23 texture rock_face_03, 7 m, on RF_lamplit_strait_Solid_headland-east_0, RF_lamplit_strait_Solid_headland-east_1, RF_lamplit_strait_Solid_headland-east_2, RF_lamplit_strait_Solid_headland-west and 1 more",
+  "81s patch 24 texture rock_face_03, 7 m, on RF_lamplit_strait_Solid_headland-west-point, RF_Fix_CragA_1_rock_07, RF_Fix_CragB_10_RF_Fix_CragA_1_rock_07, RF_Fix_CragB_11_RF_Fix_CragA_1_rock_07 and 44 more",
+  "82s patch 25 duplicate 1 copies of RF_lamplit_strait_Solid_light-2-tower: RF_Fix_Tower3_1",
+  "82s patch 26 duplicate 1 copies of RF_lamplit_strait_Solid_light-3-tower: RF_Fix_IronA_1",
+  "82s patch 27 scale RF_Fix_IronA_1 by [1.143, 1.143, 0.0286]",
+  "82s patch 28 duplicate 24 copies of RF_Fix_IronA_1: RF_Fix_IronB_1, RF_Fix_IronB_2, RF_Fix_IronB_3, RF_Fix_IronB_4 and 20 more",
+  "82s patch 29 duplicate 1 copies of RF_lamplit_strait_Solid_light-3-tower: RF_Fix_PostA_1",
+  "82s patch 30 scale RF_Fix_PostA_1 by [0.035, 0.035, 0.187]",
+  "82s patch 31 duplicate 7 copies of RF_Fix_PostA_1: RF_Fix_PostB_1, RF_Fix_PostB_2, RF_Fix_PostB_3, RF_Fix_PostB_4 and 3 more",
+  "82s patch 32 duplicate 1 copies of bo-light-1-lantern: RF_Fix_Beacon_1",
+  "82s ph_texture white_plaster_rough_01: ao, arm, diff, disp, nor_gl, rough",
+  "82s patch 33 texture white_plaster_rough_01, 3 m, on RF_lamplit_strait_Solid_light-1-tower, RF_lamplit_strait_Solid_light-2-tower, RF_lamplit_strait_Solid_light-4-tower, RF_lamplit_strait_Solid_light-5-tower",
+  "82s patch 34 material_set bo-lamp-glass: emission, emission_strength",
+  "82s patch 35 move RF_lamplit_strait_PropFit_lamp-room-lantern by [0, 0, -0.2]",
+  "82s patch 36 light_set lt-s-lamplit-strait-light-5, lt-s-lamplit-strait-lamp-room, RF_lamplit_strait_Practical_lamp-room-lantern, RF_lamplit_strait_Practical_lighthouse-lamp",
+  "82s patch 37 duplicate 7 copies of RF_lamplit_strait_Lantern_Post: RF_Fix_LanternPost_1, RF_Fix_LanternPost_2, RF_Fix_LanternPost_3, RF_Fix_LanternPost_4 and 3 more",
+  "82s patch 38 duplicate 7 copies of RF_lamplit_strait_PropFit_landing-lantern: RF_Fix_Lantern_1, RF_Fix_Lantern_2, RF_Fix_Lantern_3, RF_Fix_Lantern_4 and 3 more",
+  "82s patch 39 light_add RF_Fix_Light_Lantern1 POINT 110",
+  "82s patch 40 light_add RF_Fix_Light_Lantern2 POINT 110",
+  "82s patch 41 light_add RF_Fix_Light_Lantern3 POINT 110",
+  "82s patch 42 light_add RF_Fix_Light_Lantern4 POINT 110",
+  "82s patch 43 light_add RF_Fix_Light_Lantern5 POINT 110",
+  "82s patch 44 light_add RF_Fix_Light_Lantern6 POINT 150",
+  "82s patch 45 light_add RF_Fix_Light_Lantern7 POINT 120",
+  "82s patch 46 light_add RF_Fix_Light_Dusk SUN 1.4",
+  "83s patch 47 light_add RF_Fix_Light_DuskEast SUN 1",
+  "83s prop RF_Fix_Goods_1: 1 objects from crates_sacks.glb",
+  "83s patch 48 add_model 1 copies of prop crates_sacks, 2.02 x 2.35 x 1.58 m: RF_Fix_Goods_1",
+  "84s prop RF_Fix_Barrels_1: 1 objects from wine_barrels.glb",
+  "84s patch 49 add_model 1 copies of prop wine_barrels, 1.60 x 2.21 x 2.10 m: RF_Fix_Barrels_1",
+  "86s prop RF_Fix_Chest_1: 1 objects from tea-chest.glb",
+  "87s patch 50 add_model 3 copies of prop lord-of-the-sea/tea-chest, 0.80 x 0.63 x 0.52 m: RF_Fix_Chest_1, RF_Fix_Chest_2, RF_Fix_Chest_3",
+  "87s prop RF_Fix_Pot_1: 1 objects from lobster-pot.glb",
+  "88s patch 51 add_model 3 copies of prop lord-of-the-sea/lobster-pot, 0.83 x 0.82 x 0.41 m: RF_Fix_Pot_1, RF_Fix_Pot_2, RF_Fix_Pot_3",
+  "88s prop RF_Fix_Rope_1: 1 objects from rope-coil.glb",
+  "89s patch 52 add_model 2 copies of prop lord-of-the-sea/rope-coil, 0.60 x 0.57 x 0.07 m: RF_Fix_Rope_1, RF_Fix_Rope_2",
+  "89s prop RF_Fix_Bollard_1: 1 objects from mooring-bollard.glb",
+  "90s patch 53 add_model 2 copies of prop behind-the-peephole/mooring-bollard, 0.73 x 0.73 x 0.60 m: RF_Fix_Bollard_1, RF_Fix_Bollard_2",
+  "90s prop RF_Fix_Dinghy_1: 1 objects from dinghy.glb",
+  "90s patch 54 add_model 1 copies of prop lord-of-the-sea/dinghy, 2.37 x 4.14 x 1.73 m: RF_Fix_Dinghy_1",
+  "91s prop RF_Fix_Cutter_1: 1 objects from revenue-cutter.glb",
+  "91s patch 55 add_model 1 copies of prop lord-of-the-sea/revenue-cutter, 9.00 x 17.65 x 14.70 m: RF_Fix_Cutter_1",
+  "91s patch 56 hide 2 objects with what hangs on them (2): RF_lamplit_strait_Solid_cliff-stair-6, RF_lamplit_strait_Solid_light-3-tower",
+  "91s patch 57 duplicate 1 copies of RF_lamplit_strait_Solid_headland-east_1: RF_Fix_CliffWest_1",
+  "91s patch 58 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "91s patch 59 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "91s patch 60 camera_pose s-lamplit-strait: position 1 of 3 accepted",
+  "92s patch 61 camera_pose RF_Cam_Story_04_low: position 1 of 3 accepted",
+  "92s patch 62 camera_add RF_Cam_Fix_StairTop: position 1 of 3 accepted",
+  "92s patch lamplit-strait.json: 63 of 63 ops done, 0 failed",
+  "93s saved refined.blend: 2504 -> 1329062 triangles, 46 objects added"
+ ]
+}
