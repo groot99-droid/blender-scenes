@@ -1,0 +1,322 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "lord-of-the-sea",
+ "scene": "lord-of-the-sea/the-unwritten",
+ "tag": "the_unwritten",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/lord-of-the-sea/the-unwritten/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 14:09:11",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 9.0,
+  "measure_after": 0.1,
+  "checks": 0.1,
+  "patch": 0.0,
+  "pack": 0.0,
+  "save": 0.7,
+  "total": 10.4
+ },
+ "tris_before": {
+  "objects": 18,
+  "tris": 10368,
+  "tris_with_instances": 10368
+ },
+ "script": "/workspace/job/refine/esc/lord_of_the_sea/refine_lord_of_the_sea.py",
+ "refine": {
+  "fits": {
+   "gullwife-boat": {
+    "model_dims_m": [
+     5.57,
+     12.0,
+     9.967
+    ],
+    "box_m": [
+     4.0,
+     12.0,
+     10.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0033,
+    "worst_side_ratio": 1.4
+   }
+  },
+  "changed": [
+   "sea -> open water, 485 x 514 lines, swell 0.50 m",
+   "sea -> family construction",
+   "rock-1 -> bevelled solid, rock",
+   "rock-1-surf -> bevelled solid, snow",
+   "rock-2 -> bevelled solid, rock",
+   "rock-2-surf -> bevelled solid, snow",
+   "rock-3 -> bevelled solid, rock",
+   "rock-3-surf -> bevelled solid, snow",
+   "rock-4 -> bevelled solid, rock",
+   "rock-4-surf -> bevelled solid, snow",
+   "rock-5 -> bevelled solid, rock",
+   "rock-5-surf -> bevelled solid, snow",
+   "rock-6 -> bevelled solid, rock",
+   "rock-6-surf -> bevelled solid, snow",
+   "fog-bank-1 -> family construction",
+   "fog-bank-2 -> family construction",
+   "fog-bank-3 -> family construction",
+   "fog-bank-4 -> family construction",
+   "12 shell solids roughened as rock/snow/thatch (84072 points)",
+   "prop gullwife-boat -> model gullwife-boat",
+   "gullwife-boat: let down 1.0 m into the water",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: black flecks lifted in 1 baked textures: Material_0 (normal map 3.4% steep: strength 1.0 -> 0.3)",
+   "story cameras: 2 placed from 5 beats"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     121.888,
+     286.892,
+     3.2
+    ],
+    "look_at": [
+     120.0,
+     300.0,
+     1.0
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s-unwritten",
+    "why": "the place from a little above head height",
+    "openness": 9.73
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     -300.0,
+     1.688
+    ],
+    "look_at": [
+     80,
+     250,
+     4
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s-unwritten",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 2.43
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     108.0,
+     291.0,
+     3.5
+    ],
+    "look_at": [
+     120.0,
+     300.0,
+     2.5
+    ],
+    "lens_mm": 40,
+    "lit_as_scene": "s-unwritten",
+    "why": "the Gullwife boat close to, from the water"
+   },
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Story_02_dutch"
+  ],
+  "lights": [
+   {
+    "scene": "s-unwritten",
+    "key": "cloud-break",
+    "type": "SPOT",
+    "energy": 60000,
+    "world_strength": 0.45,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "rock masses (cliffs and crags, not ground): rock-1, rock-2, rock-3, rock-4, rock-5, rock-6",
+   "1 water piece(s) as open water with swell and chop",
+   "prop 'gullwife-boat' moved -0.469 m to stand on what is under it",
+   "exposure: every scene +0.4 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 1 (establishing, place) not placed: too few things in frame x29, mostly sky x3",
+   "storycam: shot 2 (entrance, arrival) not placed: below eye height x3",
+   "storycam: shot 3 (reveal, boat) not placed: subject share 1.00 off x34, below eye height x17, mostly sky x15",
+   "storycam: shot 4 (silhouette, boat) not placed: no candidates",
+   "storycam: shot 5 (low, rocks) not placed: against or inside geometry x96, in the floor x96",
+   "storycam: shot 6 (leading, fog) not placed: no candidates",
+   "storycam: shot 7 (high, wide) not placed: not high x64"
+  ]
+ },
+ "added_objects": 25,
+ "cameras": {
+  "kept": [
+   "s-unwritten"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Story_02_dutch",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 18,
+  "tris": 753512,
+  "tris_with_instances": 753512
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 6,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.174,
+     "objects": 2,
+     "top_object": "RF_the_unwritten_Prop_gullwife-boat_gullwife-boat.001",
+     "top_share": 0.507,
+     "plane_share": 0.326,
+     "thing_share": 0.507,
+     "one_plane": false,
+     "median_m": 14.76
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.542,
+     "objects": 2,
+     "top_object": "RF_the_unwritten_Sea_sea",
+     "top_share": 0.444,
+     "plane_share": 0.431,
+     "thing_share": 0.444,
+     "one_plane": false,
+     "median_m": 11.54
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.285,
+     "objects": 2,
+     "top_object": "RF_the_unwritten_Sea_sea",
+     "top_share": 0.549,
+     "plane_share": 0.549,
+     "thing_share": 0.549,
+     "one_plane": false,
+     "median_m": 10.5
+    },
+    "RF_Cam_Story_01_low": {
+     "miss": 0.771,
+     "objects": 2,
+     "top_object": "RF_the_unwritten_Sea_sea",
+     "top_share": 0.222,
+     "plane_share": 0.222,
+     "thing_share": 0.222,
+     "one_plane": false,
+     "median_m": 6.87
+    },
+    "RF_Cam_Story_02_dutch": {
+     "miss": 0.444,
+     "objects": 3,
+     "top_object": "RF_the_unwritten_Sea_sea",
+     "top_share": 0.521,
+     "plane_share": 0.514,
+     "thing_share": 0.521,
+     "one_plane": false,
+     "median_m": 8.4
+    },
+    "s-unwritten": {
+     "miss": 0.556,
+     "objects": 2,
+     "top_object": "RF_the_unwritten_Sea_sea",
+     "top_share": 0.431,
+     "plane_share": 0.444,
+     "thing_share": 0.431,
+     "one_plane": true,
+     "median_m": 38.72
+    }
+   }
+  },
+  "materials": {
+   "objects": 18,
+   "materials": 5,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.1
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 17964002,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "lord-of-the-sea/gullwife-boat",
+   "section": "esc_comfy",
+   "file": "gullwife-boat.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 23 objects, 10368 triangles, 1 cameras",
+  "0s esc lord-of-the-sea/the-unwritten: exterior, 17 pieces, 1 props, 1 scenes, tier 3",
+  "7s prop RF_the_unwritten_Prop_gullwife-boat: 1 objects from gullwife-boat.glb",
+  "7s props: 1 swapped, 0 without a usable model",
+  "8s interface: found 0 devices: ",
+  "8s storycam: plan: 14 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "8s storycam: set 2000.6 x 2000.6 x 80.6 m, exterior, floor -0.19; 0 doors, 1 entries, 2 lights, 0 lamps, 0 mirrors",
+  "9s storycam: placed 2 of 14 shots (18467 rays)",
+  "10s checks: 6 cameras looked through, 0 re-aimed, 0 left out",
+  "10s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "10s saved refined.blend: 10368 -> 753512 triangles, 25 objects added"
+ ]
+}

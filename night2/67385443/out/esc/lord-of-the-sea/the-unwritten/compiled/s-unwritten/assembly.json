@@ -1,0 +1,91 @@
+{
+  "assets": [
+    {
+      "name": "gullwife-boat",
+      "glb": "models/gullwife-boat.glb",
+      "target_height_m": 10.0,
+      "location": [
+        120,
+        300,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        14,
+        200
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "sun-through-fog",
+      "type": "SUN",
+      "location": [
+        -200,
+        400,
+        300
+      ],
+      "energy": 1.8,
+      "size": 0.2,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "cloud-break",
+      "type": "SPOT",
+      "location": [
+        100,
+        250,
+        70
+      ],
+      "energy": 60000,
+      "size": 20,
+      "look_at": [
+        120,
+        300,
+        0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      0,
+      -312,
+      6
+    ],
+    "look_at": [
+      80,
+      250,
+      4
+    ],
+    "lens_mm": 28
+  },
+  "world": {
+    "color": [
+      0.4,
+      0.48,
+      0.44
+    ],
+    "strength": 0.45
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s-unwritten.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s-unwritten.blend",
+    "glb": "s-unwritten.glb",
+    "include_floor": false
+  }
+}
