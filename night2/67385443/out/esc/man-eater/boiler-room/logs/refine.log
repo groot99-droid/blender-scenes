@@ -1,0 +1,141 @@
+00:01.257  blend            | Read blend: "/workspace/job/out/esc/man-eater/boiler-room/built.blend"
+[rf    0s] built scene: 29 objects, 588 triangles, 1 cameras
+[rf    0s] esc man-eater/boiler-room: interior, 14 pieces, 7 props, 1 scenes, tier 3
+11:01:05 | INFO: Data are loaded, start creating Blender stuff
+11:01:05 | INFO: Blender create Mesh node boiler
+11:01:07 | INFO: glTF import finished in 1.69s
+[rf   14s] prop RF_boiler_room_Prop_boiler-a: 1 objects from boiler.glb
+11:01:07 | INFO: Data are loaded, start creating Blender stuff
+11:01:07 | INFO: Blender create Mesh node floor-drain
+11:01:08 | INFO: glTF import finished in 0.74s
+[rf   15s] prop RF_boiler_room_Prop_drain-1: 1 objects from floor-drain.glb
+[rf   15s] props: 7 swapped, 0 without a usable model
+[rf  101s] interface: found 0 devices: 
+[rf  101s] storycam: plan: 16 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)
+[rf  101s] storycam: set 12.6 x 8.6 x 5.6 m, interior, floor 0.00; 0 doors, 1 entries, 4 lights, 2 lamps, 0 mirrors
+[rf  106s] storycam: placed 8 of 16 shots (28995 rays)
+[rf  122s] checks: 12 cameras looked through, 0 re-aimed, 0 left out
+[rf  122s] checks: 0 images relinked, 0 missing, 8 objects given a fallback material, 0 black materials
+[rf  122s] patch 0 rotate RF_boiler_room_PropFit_boiler-a yaw 180
+[rf  122s] patch 1 rotate RF_boiler_room_PropFit_boiler-b yaw 180
+[rf  122s] patch 2 hide 6 objects with what hangs on them (6): RF_boiler_room_Fire_FireboxA_Embers, RF_boiler_room_Fire_FireboxA_Flame, RF_boiler_room_Fire_FireboxA_Logs, RF_boiler_room_Fire_FireboxB_Embers and 2 more
+[rf  122s] patch 3 hide 2 objects with what hangs on them (2): RF_boiler_room_Story_gauge-a, RF_boiler_room_Story_gauge-b
+[rf  122s] patch 4 hide 3 objects with what hangs on them (3): RF_boiler_room_Story_soot-a, RF_boiler_room_Story_soot-b, RF_boiler_room_Story_frost-wet
+[rf  122s] patch 5 hide 4 objects with what hangs on them (8): RF_boiler_room_Scraps_floor_0_0, RF_boiler_room_Scraps_floor_0_1, RF_boiler_room_Scraps_floor_1_0, RF_boiler_room_Scraps_floor_1_1
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf  123s] ph_texture concrete_floor_worn_001: ao, arm, diff, disp, nor_gl, rough
+[rf  123s] patch 6 texture concrete_floor_worn_001, 2.5 m, on RF_boiler_room_Solid_floor
+[rf  123s] ph_texture factory_brick: ao, arm, diff, disp, nor_gl, rough
+[rf  123s] patch 7 texture factory_brick, 2 m, on RF_boiler_room_WallCore_wall-south-left, RF_boiler_room_WallCore_wall-south-lintel, RF_boiler_room_WallCore_wall-south-right
+[rf  123s] patch 8 move RF_boiler_room_PropFit_drain-1, RF_boiler_room_PropFit_drain-2, RF_boiler_room_PropFit_drain-3, RF_boiler_room_PropFit_drain-4 and 1 more by [0, 0, -0.055]
+11:02:56 | INFO: Data are loaded, start creating Blender stuff
+11:02:56 | INFO: Blender create Mesh node two-handle-door
+11:02:57 | INFO: glTF import finished in 1.15s
+[rf  124s] prop RF_Fix_Door_1: 1 objects from two-handle-door.glb
+[rf  124s] patch 9 add_model 1 copies of prop man-eater/two-handle-door, 1.23 x 0.73 x 4.24 m: RF_Fix_Door_1
+[rf  124s] patch 10 duplicate 1 copies of RF_boiler_room_Wall_y408_-600_n_Skirt_Moulding: RF_Fix_SouthSkirt_1
+11:02:57 | INFO: Data are loaded, start creating Blender stuff
+11:02:57 | INFO: Blender create Mesh node heavy-wooden-desk
+11:02:58 | INFO: glTF import finished in 1.21s
+[rf  125s] prop RF_Fix_DutyDesk_1: 1 objects from heavy-wooden-desk.glb
+[rf  125s] patch 11 add_model 1 copies of prop man-eater/heavy-wooden-desk, 0.88 x 1.50 x 0.70 m: RF_Fix_DutyDesk_1
+11:02:58 | INFO: Data are loaded, start creating Blender stuff
+11:02:58 | INFO: Blender create Mesh node wooden-chair
+11:02:59 | INFO: glTF import finished in 0.75s
+[rf  126s] prop RF_Fix_DutyChair_1: 1 objects from wooden-chair.glb
+[rf  126s] patch 12 add_model 1 copies of prop man-eater/wooden-chair, 0.82 x 0.85 x 0.85 m: RF_Fix_DutyChair_1
+11:02:59 | INFO: Data are loaded, start creating Blender stuff
+11:02:59 | INFO: Blender create Mesh node green-desk-lamp
+11:02:59 | INFO: glTF import finished in 0.56s
+[rf  127s] prop RF_Fix_DeskLamp_1: 1 objects from green-desk-lamp.glb
+[rf  127s] patch 13 add_model 1 copies of prop man-eater/green-desk-lamp, 0.24 x 0.26 x 0.42 m: RF_Fix_DeskLamp_1
+11:03:00 | INFO: Data are loaded, start creating Blender stuff
+11:03:00 | INFO: Blender create Mesh node Cube.012
+11:03:00 | INFO: Blender create Mesh node Cylinder.015
+11:03:00 | INFO: Blender create Mesh node Cylinder.021
+11:03:00 | INFO: Blender create Mesh node Cylinder.003
+11:03:00 | INFO: Blender create Mesh node Cylinder.006
+11:03:00 | INFO: Blender create Mesh node Cube.013
+11:03:00 | INFO: glTF import finished in 0.12s
+[rf  127s] prop RF_Fix_Toolbox_1: 6 objects from metal_toolbox.glb
+[rf  127s] patch 14 add_model 1 copies of library ph/metal_toolbox, 0.40 x 0.50 x 0.39 m: RF_Fix_Toolbox_1
+11:03:00 | INFO: Data are loaded, start creating Blender stuff
+11:03:00 | INFO: Blender create Mesh node supply-crate
+11:03:01 | INFO: glTF import finished in 0.88s
+[rf  128s] prop RF_Fix_Crate_1: 1 objects from supply-crate.glb
+[rf  128s] patch 15 add_model 4 copies of prop man-eater/supply-crate, 0.96 x 0.47 x 0.41 m: RF_Fix_Crate_1, RF_Fix_Crate_2, RF_Fix_Crate_3, RF_Fix_Crate_4
+[rf  129s] patch 16 add_model 1 copies of prop man-eater/supply-crate, 0.85 x 0.50 x 0.34 m: RF_Fix_CrateTop_1
+11:03:02 | INFO: Data are loaded, start creating Blender stuff
+11:03:02 | INFO: Blender create Mesh node hand_truck
+11:03:02 | INFO: glTF import finished in 0.11s
+[rf  129s] prop RF_Fix_HandTruck_1: 1 objects from hand_truck.glb
+[rf  129s] patch 17 add_model 1 copies of library ph/hand_truck, 0.55 x 0.64 x 1.30 m: RF_Fix_HandTruck_1
+11:03:02 | INFO: Data are loaded, start creating Blender stuff
+11:03:02 | INFO: Blender create Mesh node 0
+11:03:15 | INFO: glTF import finished in 13.43s
+[rf  142s] prop RF_Fix_OilDrums_1: 1 objects from esc_oil_drums.glb
+[rf  145s] patch 18 add_model 1 copies of prop esc_oil_drums, 0.88 x 0.95 x 0.95 m: RF_Fix_OilDrums_1
+11:03:18 | INFO: Data are loaded, start creating Blender stuff
+11:03:18 | INFO: Blender create Mesh node small-generator
+11:03:18 | INFO: glTF import finished in 0.76s
+[rf  145s] prop RF_Fix_Generator_1: 1 objects from small-generator.glb
+[rf  146s] patch 19 add_model 1 copies of prop man-eater/small-generator, 0.64 x 0.90 x 0.72 m: RF_Fix_Generator_1
+11:03:19 | INFO: Data are loaded, start creating Blender stuff
+11:03:19 | INFO: Blender create Mesh node Cube.001
+11:03:19 | INFO: glTF import finished in 0.16s
+[rf  146s] prop RF_Fix_Cart_1: 1 objects from industrial_storage_cart.glb
+[rf  146s] patch 20 add_model 1 copies of library ph/industrial_storage_cart, 1.10 x 1.60 x 1.37 m: RF_Fix_Cart_1
+11:03:19 | INFO: Data are loaded, start creating Blender stuff
+11:03:19 | INFO: Blender create Mesh node Mesh_0
+11:03:19 | INFO: glTF import finished in 0.05s
+[rf  146s] prop RF_Fix_CoalSack_1: 1 objects from charcoal_sack.glb
+[rf  146s] patch 21 add_model 3 copies of library wdi_item/charcoal_sack, 0.63 x 0.60 x 0.65 m: RF_Fix_CoalSack_1, RF_Fix_CoalSack_2, RF_Fix_CoalSack_3
+11:03:19 | INFO: Data are loaded, start creating Blender stuff
+11:03:19 | INFO: Blender create Mesh node Plane.038
+11:03:19 | INFO: Blender create Mesh node Cube.011
+11:03:19 | INFO: Blender create Mesh node Cube.024
+11:03:19 | INFO: Blender create Mesh node Cube.040
+11:03:19 | INFO: glTF import finished in 0.21s
+[rf  146s] prop RF_Fix_Ladder_1: 4 objects from ladder_sectioned_01.glb
+[rf  146s] patch 22 add_model 1 copies of library ph/ladder_sectioned_01, 0.74 x 0.20 x 2.40 m: RF_Fix_Ladder_1
+11:03:19 | INFO: Data are loaded, start creating Blender stuff
+11:03:19 | INFO: Blender create Mesh node wall-clock
+11:03:20 | INFO: glTF import finished in 1.09s
+[rf  148s] prop RF_Fix_Clock_1: 1 objects from wall-clock.glb
+[rf  148s] patch 23 add_model 1 copies of prop man-eater/wall-clock, 0.40 x 0.06 x 0.40 m: RF_Fix_Clock_1
+11:03:21 | INFO: Data are loaded, start creating Blender stuff
+11:03:21 | INFO: Blender create Mesh node dented-bucket
+11:03:21 | INFO: glTF import finished in 0.54s
+[rf  148s] prop RF_Fix_Bucket_1: 1 objects from dented-bucket.glb
+[rf  148s] patch 24 add_model 2 copies of prop dr-tox-fall/dented-bucket, 0.45 x 0.43 x 0.32 m: RF_Fix_Bucket_1, RF_Fix_Bucket_2
+11:03:21 | INFO: Data are loaded, start creating Blender stuff
+11:03:21 | INFO: Blender create Mesh node Cylinder
+11:03:21 | INFO: glTF import finished in 0.08s
+[rf  148s] prop RF_Fix_HangingLamp_1: 1 objects from hanging_industrial_lamp_1k.gltf
+[rf  148s] patch 25 add_model 2 copies of prop hanging_industrial_lamp, 0.41 x 0.41 x 1.00 m: RF_Fix_HangingLamp_1, RF_Fix_HangingLamp_2
+[rf  148s] patch 26 light_set lt-d4_duty_boiler-firebox-a, lt-d4_duty_boiler-firebox-b
+[rf  148s] patch 27 light_add RF_Fix_Light_FireA POINT 15
+[rf  148s] patch 28 light_add RF_Fix_Light_FireB POINT 15
+[rf  148s] patch 29 light_add RF_Fix_Light_LampWest POINT 150
+[rf  149s] patch 30 light_add RF_Fix_Light_LampEast POINT 150
+[rf  149s] patch 31 light_add RF_Fix_Light_Desk POINT 5
+[rf  150s] patch 32 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf  152s] patch 33 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf  154s] patch 34 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted
+[rf  156s] patch 35 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted
+[rf  158s] patch 36 camera_pose RF_Cam_Story_03_insert: position 1 of 3 accepted
+[rf  160s] patch 37 camera_pose RF_Cam_Detail: position 1 of 3 accepted
+[rf  161s] patch 38 camera_pose RF_Cam_Story_05_low: position 1 of 3 accepted
+[rf  163s] patch 39 camera_pose RF_Cam_Story_06_high: position 1 of 3 accepted
+[rf  165s] patch 40 camera_pose RF_Cam_Story_08_ots: position 1 of 3 accepted
+[rf  166s] patch 41 camera_add RF_Cam_Fix_DutyDesk: position 1 of 3 accepted
+[rf  166s] patch 42 camera_skip d4_duty_boiler: same frame as RF_Cam_Entrance
+[rf  166s] patch boiler-room.json: 43 of 43 ops done, 0 failed
+Info: Packed 17 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  168s] saved refined.blend: 588 -> 1061716 triangles, 80 objects added
+[rf  168s] REFINE OK man-eater/boiler-room in 168s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
