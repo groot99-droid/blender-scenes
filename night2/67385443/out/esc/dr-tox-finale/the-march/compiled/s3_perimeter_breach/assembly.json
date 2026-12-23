@@ -1,0 +1,155 @@
+{
+  "assets": [
+    {
+      "name": "tower",
+      "glb": "models/water-tower.glb",
+      "target_height_m": 12.0,
+      "location": [
+        -100,
+        10,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "banner-2",
+      "glb": "models/banner-pole.glb",
+      "target_height_m": 3.6,
+      "location": [
+        78,
+        0,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        90
+      ],
+      "ground": true
+    },
+    {
+      "name": "cart-2",
+      "glb": "models/march-handcart.glb",
+      "target_height_m": 1.2,
+      "location": [
+        34,
+        -4,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        90
+      ],
+      "ground": true
+    },
+    {
+      "name": "mast-1",
+      "glb": "models/floodlight-mast.glb",
+      "target_height_m": 9.0,
+      "location": [
+        98,
+        -20,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "mast-2",
+      "glb": "models/floodlight-mast.glb",
+      "target_height_m": 9.0,
+      "location": [
+        98,
+        20,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "floods",
+      "type": "AREA",
+      "location": [
+        98,
+        0,
+        9
+      ],
+      "energy": 6000,
+      "size": 30,
+      "look_at": [
+        108,
+        0,
+        4
+      ]
+    },
+    {
+      "name": "hardlight",
+      "type": "AREA",
+      "location": [
+        113,
+        0,
+        10
+      ],
+      "energy": 2000,
+      "size": 12,
+      "look_at": [
+        100,
+        0,
+        6
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      100,
+      -6,
+      1.6
+    ],
+    "look_at": [
+      111,
+      0,
+      9
+    ],
+    "lens_mm": 28
+  },
+  "world": {
+    "color": [
+      0.1,
+      0.1,
+      0.12
+    ],
+    "strength": 0.3
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_perimeter_breach.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_perimeter_breach.blend",
+    "glb": "s3_perimeter_breach.glb",
+    "include_floor": false
+  }
+}
