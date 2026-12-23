@@ -1,0 +1,105 @@
+{
+ "scene": "dr-tox-altrulan/light-bringers-shrine",
+ "props": [
+  {
+   "id": "plate",
+   "type": "plaque",
+   "what": "The plate under the halos: it still reads RCC.",
+   "root": "RF_light_bringers_shrine_Lore_plate",
+   "at": [
+    -0.12,
+    -14.692,
+    1.45
+   ],
+   "scenes": null,
+   "tries": 2,
+   "support": "RF_light_bringers_shrine_Prop_door_plate-door",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 1.75,
+   "pen_in": "RF_light_bringers_shrine_Prop_door_plate-door",
+   "tested": 7
+  },
+  {
+   "id": "measure",
+   "type": "card",
+   "what": "The measure card by the basin.",
+   "root": "RF_light_bringers_shrine_Lore_measure",
+   "at": [
+    2.2,
+    1.2,
+    1.05
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_light_bringers_shrine_Prop_basin_altar-basin",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 6.1,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 8
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "halos",
+   "kind": [
+    "low",
+    "ots"
+   ],
+   "esc_scene": "s3_shrine_door",
+   "focus": "['prop:relief', 'prop:door']"
+  },
+  {
+   "id": "plate",
+   "kind": "insert",
+   "esc_scene": "s3_shrine_door",
+   "focus": "lore:plate"
+  },
+  {
+   "id": "scales",
+   "kind": [
+    "low",
+    "silhouette"
+   ],
+   "esc_scene": "s3_shrine_altar",
+   "focus": "['prop:scales', 'prop:altar']"
+  },
+  {
+   "id": "ring",
+   "kind": "leading",
+   "esc_scene": "s3_shrine_drum",
+   "focus": "['piece:scripture-ring']"
+  },
+  {
+   "id": "cushions",
+   "kind": "high",
+   "esc_scene": "s3_shrine_altar",
+   "focus": "['prop:cushion-2', 'prop:cushion-4']"
+  }
+ ],
+ "problems": [
+  "lore prop rubbing left out: surface under it steps 73 mm (an edge); surface under it steps 758 mm (an edge); surface under it steps 867 mm (an edge); surface under it steps 896 mm (an edge); the surface under it is too steep",
+  "lore prop book left out: no level support under (-2.44, 2.37); no level support under (-2.44, 2.53); no level support under (-2.44, 2.69); no level support under (-2.62, 2.18); no level support under (-2.62, 2.34); no level support under (-2.76, 2.45); no level support under (-2.81, 2.18); no level support under (-2.91, 2.4",
+  "beat book: none of lore:book is in the set",
+  "beat rubbing: none of lore:rubbing is in the set"
+ ],
+ "hidden": [
+  {
+   "token": "re:_(FloorFit|DressingFit)_(road-flare|supply-crate|water-drum|sandbag-pile|crt-monitor-cart|steel-shelving-rack|broken-barricade|salvaged-tools-bundle|dented-bucket)_\\d+$",
+   "objects": 39,
+   "why": "field crates, drums, buckets and flares break the shrine"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_low",
+  "RF_Cam_Story_02_low",
+  "RF_Cam_Story_03_silhouette",
+  "RF_Cam_Story_04_low"
+ ]
+}
