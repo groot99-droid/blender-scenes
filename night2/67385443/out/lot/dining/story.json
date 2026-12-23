@@ -1,0 +1,164 @@
+{
+ "scene": "dining",
+ "family": "hotel",
+ "title": "The dining room (floor 2)",
+ "fixes": [
+  {
+   "do": "retex",
+   "objs": [
+    "RF_Dining_Table_00",
+    "RF_Dining_Table_01",
+    "RF_Dining_Table_02",
+    "RF_Dining_Table_03",
+    "RF_Dining_Table_04",
+    "RF_Dining_Table_05"
+   ],
+   "slots": 6,
+   "mat": "marble"
+  }
+ ],
+ "added": [],
+ "props": [
+  {
+   "id": "meal",
+   "type": "meal",
+   "status": "placed",
+   "objects": [
+    "RF_dining_Story_meal"
+   ],
+   "mode": "on",
+   "at": [
+    -0.275,
+    1.302,
+    0.75
+   ],
+   "penetration_mm": 2.0,
+   "gap_mm": 0.2,
+   "tried": 3,
+   "what": "a plate with half a sandwich, a bite out of it",
+   "seconds": 2.1
+  },
+  {
+   "id": "mug",
+   "type": "mug",
+   "status": "placed",
+   "objects": [
+    "RF_dining_Story_mug"
+   ],
+   "mode": "on",
+   "at": [
+    0.062,
+    1.06,
+    0.75
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "a cup gone cold",
+   "seconds": 1.7
+  },
+  {
+   "id": "card",
+   "type": "card",
+   "status": "placed",
+   "objects": [
+    "RF_dining_Story_card"
+   ],
+   "mode": "on",
+   "at": [
+    -0.26,
+    1.953,
+    0.75
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a place card",
+   "seconds": 1.8
+  },
+  {
+   "id": "chair",
+   "type": "chair_toppled",
+   "status": "placed",
+   "objects": [
+    "RF_dining_Story_chair",
+    "RF_dining_Story_chair_ning_Chair_00_P_wood"
+   ],
+   "mode": "floor",
+   "at": [
+    1.323,
+    -0.673,
+    0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 2,
+   "what": "one of the room's own chairs on its back",
+   "seconds": 2.3
+  }
+ ],
+ "devices": [
+  {
+   "kind": "control",
+   "sub": "switch",
+   "obj": "Switch",
+   "made": 5,
+   "center": [
+    0.76,
+    -5.0,
+    1.21
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "laid",
+   "focus": [
+    "RF_Dining_Table_02",
+    "RF_Dining_Table_00",
+    "Table_2_Glasses"
+   ],
+   "resolved": "['RF_Dining_Table_02']"
+  },
+  {
+   "id": "meal",
+   "focus": [
+    "@prop:meal"
+   ],
+   "resolved": "['RF_dining_Story_meal']"
+  },
+  {
+   "id": "chair",
+   "focus": [
+    "@prop:chair"
+   ],
+   "resolved": "['RF_dining_Story_chair', 'RF_dining_Story_chair_ning_Chair_00_P_wood']"
+  },
+  {
+   "id": "card",
+   "focus": [
+    "@prop:card"
+   ],
+   "resolved": "['RF_dining_Story_card']"
+  },
+  {
+   "id": "tables",
+   "focus": [
+    "RF_Dining_Table_02",
+    "RF_Dining_Table_03",
+    "RF_Dining_Table_04"
+   ],
+   "resolved": "['RF_Dining_Table_02']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_reveal",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_low",
+  "RF_Cam_Story_06_insert",
+  "RF_Cam_Story_07_high"
+ ],
+ "seconds": 39.1
+}
