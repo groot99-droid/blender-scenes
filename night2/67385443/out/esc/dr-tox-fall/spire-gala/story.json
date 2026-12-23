@@ -1,0 +1,174 @@
+{
+ "scene": "dr-tox-fall/spire-gala",
+ "props": [
+  {
+   "id": "programme",
+   "type": "card",
+   "what": "The gala programme on a table.",
+   "root": "RF_spire_gala_Lore_programme",
+   "at": [
+    3.547,
+    -6.227,
+    1.382
+   ],
+   "scenes": null,
+   "tries": 24,
+   "support": "RF_spire_gala_Prop_table-1_gala-table.002",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 2.1,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  },
+  {
+   "id": "glass_1",
+   "type": "bottle",
+   "what": "A bottle on the table.",
+   "root": "RF_spire_gala_Lore_glass_1",
+   "at": [
+    4.219,
+    -5.912,
+    0.82
+   ],
+   "scenes": null,
+   "tries": 2,
+   "support": "RF_spire_gala_Prop_table-1_gala-table.002",
+   "gap_mm": 0.4,
+   "spread_mm": 0.55,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 2
+  },
+  {
+   "id": "place_card",
+   "type": "card",
+   "what": "A place card.",
+   "root": "RF_spire_gala_Lore_place_card",
+   "at": [
+    3.775,
+    -5.673,
+    1.382
+   ],
+   "scenes": null,
+   "tries": 8,
+   "support": "RF_spire_gala_Prop_table-1_gala-table.002",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 2.2,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  },
+  {
+   "id": "annex_note",
+   "type": "paper",
+   "what": "The internal note on the chair.",
+   "root": "RF_spire_gala_Lore_annex_note",
+   "at": [
+    -36.0,
+    -10.0,
+    1.749
+   ],
+   "scenes": [
+    "s3_gala_annex"
+   ],
+   "tries": 1,
+   "support": "RF_spire_gala_Prop_chair_calibration-chair",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 16.7,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  }
+ ],
+ "screens": [
+  {
+   "id": "annex_monitor",
+   "on": null,
+   "made": [
+    "RF_spire_gala_UI_Screen_01"
+   ],
+   "centre": [
+    -39.837,
+    -5.0,
+    1.7
+   ],
+   "png": "spire-gala__annex_monitor.png",
+   "layout": null,
+   "what": "The annex monitor: her file."
+  }
+ ],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "mirror",
+   "kind": [
+    "reflection",
+    "ots"
+   ],
+   "esc_scene": "s3_gala_annex",
+   "focus": "['prop:mirror', 'prop:chair']"
+  },
+  {
+   "id": "file",
+   "kind": "insert",
+   "esc_scene": "s3_gala_annex",
+   "focus": "screen:annex_monitor"
+  },
+  {
+   "id": "note",
+   "kind": "insert",
+   "esc_scene": "s3_gala_annex",
+   "focus": "lore:annex_note"
+  },
+  {
+   "id": "floor",
+   "kind": [
+    "low",
+    "establishing"
+   ],
+   "esc_scene": "s3_gala_floor",
+   "focus": "['prop:lectern', 'piece:dais']"
+  },
+  {
+   "id": "programme",
+   "kind": "insert",
+   "esc_scene": "s3_gala_floor",
+   "focus": "lore:programme"
+  },
+  {
+   "id": "plate",
+   "kind": "insert",
+   "esc_scene": "s3_gala_balcony",
+   "focus": "['lore:column_plate', 'prop:column-2']"
+  },
+  {
+   "id": "rail",
+   "kind": [
+    "ots",
+    "silhouette"
+   ],
+   "esc_scene": "s3_gala_balcony",
+   "focus": "['prop:rail']"
+  }
+ ],
+ "problems": [
+  "lore prop column_plate left out: not a wall (normal z 0.48); wall not flat under a corner"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_entrance",
+  "RF_Cam_Story_02_insert",
+  "RF_Cam_Story_03_establishing",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_dutch",
+  "RF_Cam_Story_07_high",
+  "RF_Cam_Story_08_low"
+ ]
+}
