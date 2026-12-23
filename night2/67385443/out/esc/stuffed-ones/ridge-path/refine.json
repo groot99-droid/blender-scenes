@@ -1,0 +1,353 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "stuffed-ones",
+ "scene": "stuffed-ones/ridge-path",
+ "tag": "ridge_path",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/stuffed-ones/ridge-path/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 03:18:11",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 97.6,
+  "measure_after": 0.1,
+  "checks": 4.7,
+  "pack": 0.0,
+  "save": 1.1,
+  "total": 104.1
+ },
+ "tris_before": {
+  "objects": 19,
+  "tris": 790,
+  "tris_with_instances": 790
+ },
+ "script": "/workspace/job/refine/esc/stuffed_ones/refine_stuffed_ones.py",
+ "refine": {
+  "fits": {
+   "tarp": {
+    "model_dims_m": [
+     2.0,
+     1.865,
+     0.739
+    ],
+    "box_m": [
+     2.0,
+     1.5,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.758,
+    "worst_side_ratio": 1.4
+   }
+  },
+  "changed": [
+   "crest-1 -> part of the ground sheet (soil)",
+   "slope-1 -> part of the ground sheet (soil)",
+   "crest-2 -> part of the ground sheet (soil)",
+   "slope-2 -> part of the ground sheet (soil)",
+   "crest-3 -> part of the ground sheet (soil)",
+   "slope-3 -> part of the ground sheet (soil)",
+   "crest-4 -> part of the ground sheet (soil)",
+   "slope-4 -> part of the ground sheet (soil)",
+   "lone-pine-trunk -> instanced pine",
+   "lone-pine-crown -> instanced pine",
+   "slope-pine-1 -> instanced pine",
+   "slope-pine-2 -> instanced pine",
+   "slope-pine-3 -> instanced pine",
+   "slope-pine-4 -> instanced pine",
+   "slope-pine-5 -> instanced pine",
+   "slope-pine-6 -> instanced pine",
+   "slope-pine-7 -> instanced pine",
+   "slope-pine-8 -> instanced pine",
+   "prop tarp -> model tarp",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 2 of 2 things the story leaves behind built and seated",
+   "story: black flecks lifted in 2 baked textures: Material_0 (metal flecks 5.3%), Material_0 (normal map 1.9% steep: strength 1.0 -> 0.3)",
+   "story cameras: 4 placed from 5 beats"
+  ],
+  "kept": [
+   "fog-forest: sky backdrop, as built",
+   "fog-bank: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -8.615,
+     -191.839,
+     11.35
+    ],
+    "look_at": [
+     4.5,
+     -190.0,
+     9.15
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "a4_silent_forest",
+    "why": "the place from a little above head height",
+    "openness": 9.62
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     3.539,
+     -194.805,
+     9.84
+    ],
+    "look_at": [
+     4.5,
+     -190.0,
+     8.37
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "a4_silent_forest",
+    "why": "close on 'tarp' (3 interactions)",
+    "openness": 7.06
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     3.5,
+     -195.0,
+     9.675
+    ],
+    "look_at": [
+     3.5,
+     -150,
+     9.95
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "a4_silent_forest",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 6.1
+   },
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_02_high",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_low"
+  ],
+  "lights": [
+   {
+    "scene": "a4_silent_forest",
+    "key": "overcast",
+    "type": "AREA",
+    "energy": 900,
+    "world_strength": 0.75,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "exposure: every scene +1.5 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 1 (establishing, place) not placed: too few things in frame x12, against or inside geometry x5, foreground covers 36% of the frame x2",
+   "storycam: shot 2 (entrance, arrival) not placed: foreground covers 36% of the frame x1, foreground covers 24% of the frame x1, foreground covers 27% of the frame x1",
+   "storycam: shot 5 (leading, crest) not placed: no candidates",
+   "storycam: shot 7 (silhouette, pine) not placed: no candidates",
+   "storycam: shot 8 (ots, back) not placed: subject share 1.00 off x90, subject share 0.41 off x12, below eye height x9",
+   "story contact: stone-1 seated on prop:tarp (slid no); uneven support (67 mm) (sunk 0.0 mm, gap 57.5 mm)",
+   "contact audit: stone-1 sunk 0.0 mm, gap 57.5 mm"
+  ]
+ },
+ "added_objects": 57,
+ "cameras": {
+  "kept": [
+   "a4_silent_forest"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_02_high",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 44,
+  "tris": 932802,
+  "tris_with_instances": 74833918
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 8,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_ridge_path_Ground",
+     "top_share": 0.806,
+     "plane_share": 0.917,
+     "thing_share": 0.118,
+     "one_plane": false,
+     "median_m": 5.37
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.278,
+     "objects": 8,
+     "top_object": "RF_ridge_path_Ground",
+     "top_share": 0.292,
+     "plane_share": 0.451,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 16.47
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.118,
+     "objects": 7,
+     "top_object": "RF_ridge_path_Ground",
+     "top_share": 0.444,
+     "plane_share": 0.5,
+     "thing_share": 0.111,
+     "one_plane": false,
+     "median_m": 15.77
+    },
+    "RF_Cam_Story_01_insert": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_ridge_path_Ground",
+     "top_share": 0.625,
+     "plane_share": 0.812,
+     "thing_share": 0.16,
+     "one_plane": false,
+     "median_m": 4.15
+    },
+    "RF_Cam_Story_02_high": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_ridge_path_Ground",
+     "top_share": 0.833,
+     "plane_share": 0.951,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 7.38,
+     "nearly_blank": "one flat surface (RF_ridge_path_Ground) fills 95% of the frame"
+    },
+    "RF_Cam_Story_03_low": {
+     "miss": 0.785,
+     "objects": 1,
+     "top_object": "RF_ridge_path_Pine_pine_3_piece",
+     "top_share": 0.215,
+     "plane_share": 0.076,
+     "thing_share": 0.215,
+     "one_plane": false,
+     "median_m": 4.29
+    },
+    "RF_Cam_Story_04_low": {
+     "miss": 0.062,
+     "objects": 8,
+     "top_object": "RF_ridge_path_Ground",
+     "top_share": 0.41,
+     "plane_share": 0.493,
+     "thing_share": 0.194,
+     "one_plane": false,
+     "median_m": 4.72
+    },
+    "a4_silent_forest": {
+     "miss": 0.285,
+     "objects": 7,
+     "top_object": "RF_ridge_path_Ground",
+     "top_share": 0.312,
+     "plane_share": 0.451,
+     "thing_share": 0.097,
+     "one_plane": false,
+     "median_m": 12.3
+    }
+   }
+  },
+  "materials": {
+   "objects": 48,
+   "materials": 11,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [
+   "1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_02_high"
+  ],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 4.7
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 30680621,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "stuffed-ones/tarp",
+   "section": "esc_comfy",
+   "file": "tarp.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [
+  "checks: 1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_02_high"
+ ],
+ "log": [
+  "1s built scene: 27 objects, 790 triangles, 1 cameras",
+  "1s esc stuffed-ones/ridge-path: exterior, 20 pieces, 1 props, 1 scenes, tier 3",
+  "10s ground: 153 x 1268 lines, 185411 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m",
+  "15s trees: 666 instances in 1 groups",
+  "16s prop RF_ridge_path_Prop_tarp: 1 objects from tarp.glb",
+  "17s props: 1 swapped, 0 without a usable model",
+  "58s interface: found 0 devices: ",
+  "58s storycam: plan: 15 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "58s storycam: set 15.6 x 400.6 x 20.6 m, exterior, floor 9.47; 0 doors, 1 entries, 1 lights, 0 lamps, 0 mirrors",
+  "98s storycam: placed 4 of 15 shots (35540 rays)",
+  "103s checks: 8 cameras looked through, 0 re-aimed, 0 left out",
+  "103s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "103s WARNING checks: 1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_02_high",
+  "104s saved refined.blend: 790 -> 932802 triangles, 57 objects added"
+ ]
+}
