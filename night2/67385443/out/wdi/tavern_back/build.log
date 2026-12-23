@@ -1,0 +1,160 @@
+wdi.sh: tavern_back (rooms) from /workspace/job/src/wdi/Who-Did-It-reland rev 0dd8afb6e7c6d5d26147f6f7e9888abdce22efc0, 16 threads, CUDA
++ /opt/blender/blender -b --factory-startup -t 16 --python-exit-code 1 -P tools/blender/meshy_room_build.py -- --scene tavern_back --out /workspace/job/out/wdi/tavern_back/build --no-bake
+ROOM source {"script": "tools/blender/meshy_room_build.py", "scriptMd5": "2bc27b19a54bc31f922f3251f041ccb7", "room": "tools/blender/meshy_rooms/tavern_back.json", "roomMd5": "de055eb341a13be1436baffae9be64bd", "roomBakeMd5": "fdfb2372e774300c2de35f2ebdf86388", "look": "tools/blender/meshy_looks/interior_fp.json", "lookMd5": "a7cf9838667302c7edcf6986b2528cf1", "lookBakeMd5": "3acc7a8b6eb250f8d62d5970117abec3", "lookRoomMd5": "27407cb2421e4d088c5a7b0f492705e4", "kit": "tools/blender/meshy_interior_build.py", "kitMd5": "8a7a0c0668084b48e9e4ec3a0c79126b", "loader": "tools/blender/meshy_room_file.py", "loaderMd5": "011a4a874ae7a3c174a0b55a00939dfc", "roomSchema": "v2", "layout": "default", "argv": ["--scene", "tavern_back", "--out", "build", "--no-bake"], "blender": "5.2.1 LTS"}
+ROOM tavern_back: room 10 x 8 x 2.7 m, openings door tk.door N 0.05..0.95
+/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_room_build.py:563: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+07:01:12 | INFO: Data are loaded, start creating Blender stuff
+07:01:12 | INFO: Blender create Mesh node bed.001
+07:01:12 | INFO: glTF import finished in 0.03s
+PH vintage_day_bed: 1 pieces, longest 1.97
+ROOM day bed tk.inn_bed: mattress probed: top 0.526 m, x -0.34..0.29, y -0.95..0.95 in the bed's frame (its head +y)
+ROOM pillow 1: {"grid_top": [35, 23], "grid_under": [48, 39], "lattice": [135, 90], "steep_thresholds": [0.011, 0.011], "verts": 2677, "faces": 5350, "passes": 4, "bedding_edge_samples": 33296, "air_over_1cm_share": 0.0184, "air_max": 0.0457, "air_median": 0.0025, "least_clearance": 0.00248, "thick_min": 0.018, "thick_max": 0.078, "top_max": 0.6287, "bedding": [0.529, 0.579]}
+ROOM piece tk.inn_bed stands 0.51 m from its reference point (-4.5, 3.5): moved, 0.5 m east (D4): from the north-west corner along the north wall; along the west wall it stood through the wardrobe at (1,2), a hide spot that does not move
+ROOM piece tk.inn_bed: vintage_day_bed box [-4.98, 3.13, 0.00, -3.01, 3.98, 1.13] size 1.97 x 0.85 x 1.13
+PLASTER: role plaster (worn_mossy_plasterwall) is locked but not cached; a warm flat plaster stands in (python tools/blender/materials/fetch.py --roles plaster --res 1k)
+07:01:14 | INFO: Data are loaded, start creating Blender stuff
+07:01:14 | INFO: Blender create Mesh node cabinet.002
+07:01:14 | INFO: Blender create Mesh node cabinet.001
+07:01:14 | INFO: Blender create Mesh node cabinet.003
+07:01:14 | INFO: glTF import finished in 0.02s
+PH painted_wooden_cabinet_02: 579 faces, 0.997, 0.722, 2.569 m
+ROOM scan T_painted_wooden_cabinet_02: contrast gamma 0.64
+ROOM piece tk.wardrobe: painted_wooden_cabinet_02 box [-4.98, 2.06, 0.00, -4.34, 2.94, 2.26] size 0.64 x 0.88 x 2.26
+07:01:14 | INFO: Data are loaded, start creating Blender stuff
+07:01:14 | INFO: Blender create Mesh node Cube.001
+07:01:14 | INFO: glTF import finished in 0.01s
+PH Shelf_01: 1 pieces, longest 2.08
+ROOM piece tk.store_shelf_0 stands 1.15 m from its reference point (-3.5, 4.5): moved, 0.96 m east along the north wall (D4): at its tile (x -3.5) it stood through the inn bed along the north wall
+ROOM piece tk.store_shelf_0: Shelf_01 box [-2.97, 3.76, 0.00, -2.11, 3.98, 1.77] size 0.85 x 0.22 x 1.77
+ROOM piece tk.store_shelf_b_0 stands 1.05 m from its reference point (-2.5, 4.5): moved, 0.84 m east along the north wall (D4), after the shelf beside it
+ROOM piece tk.store_shelf_b_0: Shelf_01 box [-2.09, 3.76, 0.00, -1.23, 3.98, 1.77] size 0.85 x 0.22 x 1.77
+ROOM piece tk.store_shelf_1: Shelf_01 box [2.07, 3.76, 0.00, 2.93, 3.98, 1.77] size 0.85 x 0.22 x 1.77
+ROOM piece tk.store_shelf_b_1: Shelf_01 box [3.07, 3.76, 0.00, 3.93, 3.98, 1.77] size 0.85 x 0.22 x 1.77
+07:01:15 | INFO: Data are loaded, start creating Blender stuff
+07:01:15 | INFO: Blender create Mesh node Cube.005
+07:01:15 | INFO: Blender create Mesh node Cube.020
+07:01:15 | INFO: Blender create Mesh node Cube.001
+07:01:15 | INFO: glTF import finished in 0.05s
+PH wooden_crate_01: 3288 faces, 0.825, 0.409, 0.350 m
+07:01:15 | INFO: Data are loaded, start creating Blender stuff
+07:01:15 | INFO: Blender create Mesh node Oilkanister_Body_low
+07:01:15 | INFO: Blender create Mesh node Oilkanister_Handle_low
+07:01:15 | INFO: glTF import finished in 0.03s
+PH oil_tin: 1416 faces, 0.114, 0.154, 0.205 m
+ROOM scan T_wooden_crate_01: contrast gamma 0.71
+ROOM scan T_oil_tin: contrast gamma 0.67
+ROOM piece tk.tin_crate: wooden_crate_01 box [4.09, 3.57, 0.00, 4.91, 3.98, 0.55] size 0.82 x 0.41 x 0.55
+07:01:16 | INFO: Data are loaded, start creating Blender stuff
+07:01:16 | INFO: Blender create Mesh node Cube.003
+07:01:16 | INFO: glTF import finished in 0.01s
+PH wooden_table_02: 1 pieces, longest 1.13
+07:01:16 | INFO: Data are loaded, start creating Blender stuff
+07:01:16 | INFO: Blender create Mesh node Mesh
+07:01:17 | INFO: glTF import finished in 1.12s
+PH wooden_candlestick: 1 pieces, longest 0.22
+07:01:34 | INFO: Data are loaded, start creating Blender stuff
+07:01:34 | INFO: Blender create Mesh node brass_goblet_01
+07:01:34 | INFO: Blender create Mesh node brass_goblet_02
+07:01:34 | INFO: Blender create Mesh node brass_goblet_03
+07:01:34 | INFO: glTF import finished in 0.25s
+PH brass_goblets: 3840 faces, 0.454, 0.298, 0.273 m
+ROOM scan T_wooden_table_02: contrast gamma 0.76
+ROOM piece tk.card_table: wooden_table_02 box [-1.07, 0.15, 0.00, 0.07, 0.85, 1.05] size 1.13 x 0.71 x 1.05
+07:01:39 | INFO: Data are loaded, start creating Blender stuff
+07:01:39 | INFO: Blender create Mesh node Slice.003
+07:01:40 | INFO: glTF import finished in 0.17s
+PH wooden_stool_01: 1 pieces, longest 0.44
+ROOM piece tk.stool_n: wooden_stool_01 box [-0.71, 1.06, 0.00, -0.29, 1.50, 0.44] size 0.43 x 0.44 x 0.44
+ROOM piece tk.stool_w: wooden_stool_01 box [-1.55, 0.29, 0.00, -1.11, 0.71, 0.44] size 0.44 x 0.43 x 0.44
+ROOM piece tk.stool_e: wooden_stool_01 box [0.11, 0.29, 0.00, 0.55, 0.71, 0.44] size 0.44 x 0.43 x 0.44
+ROOM piece tk.stool_s: wooden_stool_01 box [-0.71, -0.50, 0.00, -0.29, -0.06, 0.44] size 0.43 x 0.44 x 0.44
+07:01:41 | INFO: Data are loaded, start creating Blender stuff
+07:01:41 | INFO: Blender create Mesh node Plane.020
+07:01:42 | INFO: Blender create Mesh node Plane.002
+07:01:42 | INFO: Blender create Mesh node Plane.005
+07:01:42 | INFO: Blender create Mesh node Plane.006
+07:01:42 | INFO: Blender create Mesh node Plane.007
+07:01:43 | INFO: glTF import finished in 1.42s
+PH treasure_chest: 51664 faces, 0.959, 0.523, 0.619 m
+ROOM scan T_treasure_chest: contrast gamma 0.62
+ROOM piece tk.shop_black_market: treasure_chest box [4.46, 1.02, 0.00, 4.98, 1.98, 0.62] size 0.52 x 0.96 x 0.62
+07:01:48 | INFO: Data are loaded, start creating Blender stuff
+07:01:48 | INFO: Blender create Mesh node Circle.002
+07:01:48 | INFO: glTF import finished in 0.13s
+PH dartboard: 1 pieces, longest 0.45
+ROOM piece tk.dartboard: dartboard box [4.94, -0.53, 1.50, 4.98, -0.07, 1.95] size 0.04 x 0.45 x 0.45
+07:01:49 | INFO: Data are loaded, start creating Blender stuff
+07:01:49 | INFO: Blender create Mesh node DiameterSmall.012
+07:01:49 | INFO: Blender create Mesh node Cylinder.014
+07:01:49 | INFO: Blender create Mesh node Plane.006
+07:01:49 | INFO: Blender create Mesh node DiameterSmall.004
+07:01:49 | INFO: glTF import finished in 0.20s
+PH wine_barrel_01: 4328 faces, 0.742, 0.756, 0.870 m
+ROOM scan T_wine_barrel_01: contrast gamma 0.51
+ROOM piece tk.oil_barrel: wine_barrel_01 box [-4.98, -2.76, 0.00, -4.45, -2.24, 0.61] size 0.53 x 0.52 x 0.61
+ROOM piece tk.barrel_0: wine_barrel_01 box [-4.87, -3.98, 0.00, -4.13, -3.22, 0.87] size 0.74 x 0.76 x 0.87
+ROOM piece tk.barrel_1: wine_barrel_01 box [-3.87, -3.98, 0.00, -3.13, -3.22, 0.87] size 0.74 x 0.76 x 0.87
+ROOM piece tk.bottle_crate: wooden_crate_01 box [-2.93, -3.98, 0.00, -2.07, -3.52, 0.70] size 0.87 x 0.46 x 0.70
+ROOM piece tk.shaping_table stands 1.06 m from its reference point (-0.5, -4.5): moved, 0.6 m west along the south wall, so its 1.13 m top clears the flour sacks (x 0.0 to 1.0)
+ROOM piece tk.shaping_table: wooden_table_02 box [-1.67, -3.98, 0.00, -0.53, -3.27, 0.80] size 1.13 x 0.71 x 0.80
+07:01:51 | INFO: Data are loaded, start creating Blender stuff
+07:01:51 | INFO: Blender create Mesh node 0
+07:01:51 | INFO: glTF import finished in 0.10s
+ROOM piece tk.flour_sacks: flour_sacks box [0.02, -3.98, 0.00, 0.98, -3.62, 0.57] size 0.95 x 0.36 x 0.57
+07:01:53 | INFO: Data are loaded, start creating Blender stuff
+07:01:53 | INFO: Blender create Mesh node Cube.006
+07:01:53 | INFO: Blender create Mesh node Cube.008
+07:01:53 | INFO: glTF import finished in 0.09s
+PH wooden_crate_02: 2588 faces, 0.529, 1.166, 0.464 m
+ROOM scan T_wooden_crate_02: contrast gamma 0.61
+ROOM piece tk.crate_pile: wooden_crate_02 box [3.81, -3.92, 0.00, 4.98, -3.08, 0.81] size 1.17 x 0.84 x 0.81
+ROOM piece tk.beam_w: box box [-2.58, -3.99, 2.48, -2.42, 3.99, 2.70] size 0.16 x 7.98 x 0.22
+ROOM piece tk.beam_e: box box [2.42, -3.99, 2.48, 2.58, 3.99, 2.70] size 0.16 x 7.98 x 0.22
+ROOM lights [('tk.lt_lamp', 'candle', (-0.699999988079071, 0.5, 1.0647000074386597))], pools at [(-0.699999988079071, 0.5, 1.0647000074386597)], groups ['candle', 'fill'], moon toward (0.0, 0.0, 1.0)
+PH masters removed: 19
+ROOM material seams split: +8 vertices
+ROOM split tavern_back_tk_wardrobe: +3406 vertices (now 4154)
+ROOM bake targets 35, edges split adding 32181 vertices
+/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_room_build.py:5304: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w.use_nodes = True
+ROOM exposure {"E": 4.0, "E_pool": 2.54011, "E_cap": 84.32485, "pool_p90": 0.03082, "hot_p99": 0.09096, "hot_p99_display": 0.62863, "far_p2": 0.00046, "far_p10": 0.00057, "ink_D": 0.01102, "far_p2_over_ink": 0.16536, "far_p10_over_ink": 0.20847, "far_p10_display": 0.00523, "ink_display": 0.07903, "k": 0.63492, "wdi_exposure": 6.3, "ink_target_luma": 22.65, "below_ink_vertices": 166983, "total_vertices": 203074, "below_ink_share": 0.8223, "lilac_fixed_vertices": 0, "purple_guard_vertices": 0, "step_ratio": 2.5, "step_raised_vertices": 2499, "hot_eased_vertices": 6218, "share_at_floor": {"tavern_back_Door_tk_door": 1.0, "tavern_back_tk_barrel_0": 1.0, "tavern_back_Skirting": 0.987, "tavern_back_tk_wardrobe": 0.981, "tavern_back_tk_beam_e": 0.966, "tavern_back_tk_oil_barrel": 0.952, "tavern_back_tk_shop_black_market": 0.935, "tavern_back_tk_barrel_1": 0.931, "tavern_back_tk_bottle_crate": 0.904, "tavern_back_tk_shaping_table": 0.858, "tavern_back_tk_beam_w": 0.837, "tavern_back_tk_inn_bed_pillows": 0.723}, "corners": {"SW": {"vertices": 648, "raw_median_ink": 0.91, "raw_p5_ink": 0.17, "lifted_median_ink": 1.48, "lifted_p5_ink": 1.42, "display_median": 0.12}, "SE": {"vertices": 604, "raw_median_ink": 0.72, "raw_p5_ink": 0.63, "lifted_median_ink": 1.36, "lifted_p5_ink": 1.31, "display_median": 0.11}, "NW": {"vertices": 288, "raw_median_ink": 1.11, "raw_p5_ink": 0.93, "lifted_median_ink": 1.61, "lifted_p5_ink": 1.48, "display_median": 0.129}, "NE": {"vertices": 791, "raw_median_ink": 0.77, "raw_p5_ink": 0.16, "lifted_median_ink": 1.47, "lifted_p5_ink": 1.31, "display_median": 0.119}}, "bakeSeconds": 0.0, "samples": 0, "light": "back", "weights": {"candle": 1.3, "fill": 0.05}, "lightNumbers": {"far_wall": 31.3, "far_wall_is": "Wall_E", "dim_floor": 36.6}}
+ROOM collision tk.inn_bed: 54 boxes
+ROOM collision tk.wardrobe: 7 boxes
+ROOM collision tk.store_shelf_0: 1 boxes
+ROOM collision tk.store_shelf_b_0: 1 boxes
+ROOM collision tk.store_shelf_1: 1 boxes
+ROOM collision tk.store_shelf_b_1: 1 boxes
+ROOM collision tk.tin_crate: 19 boxes
+ROOM collision tk.card_table: 1 boxes
+ROOM collision tk.stool_n: 12 boxes
+ROOM collision tk.stool_w: 11 boxes
+ROOM collision tk.stool_e: 12 boxes
+ROOM collision tk.stool_s: 12 boxes
+ROOM collision tk.shop_black_market: 6 boxes
+ROOM collision tk.dartboard: 1 boxes
+ROOM collision tk.oil_barrel: 61 boxes
+ROOM collision tk.barrel_0: 78 boxes
+ROOM collision tk.barrel_1: 78 boxes
+ROOM collision tk.bottle_crate: 27 boxes
+ROOM collision tk.shaping_table: 1 boxes
+ROOM collision tk.flour_sacks: 55 boxes
+ROOM collision tk.crate_pile: 28 boxes
+ROOM collision tk.beam_w: 0 boxes
+ROOM collision tk.beam_e: 0 boxes
+ROOM spawn door: moved 0.350 m out of a slot (shortest eye-height run 0.50 -> 0.85 m)
+ROOM spawn door: the room file's arrival (1.20, 3.50) facing s (the rules had (0.50, 3.15) facing s)
+ROOM walk {"r0.30": {"spawnFree": true, "reachableShare": 0.716, "tilesReached": 67, "tilesNotReached": [[1, 1], [2, 1], [4, 8]], "portalNearestReachM": 0.31, "portalFires": true, "pieceNearestM": {"tk.inn_bed": 0.251, "tk.wardrobe": 0.264, "tk.store_shelf_0": 0.312, "tk.store_shelf_b_0": 0.312, "tk.store_shelf_1": 0.307, "tk.store_shelf_b_1": 0.312, "tk.tin_crate": 0.108, "tk.card_table": 0.308, "tk.stool_n": 0.118, "tk.stool_w": 0.105, "tk.stool_e": 0.11, "tk.stool_s": 0.103, "tk.shop_black_market": 0.269, "tk.dartboard": 0.309, "tk.oil_barrel": 0.164, "tk.barrel_0": 0.151, "tk.barrel_1": 0.151, "tk.bottle_crate": 0.261, "tk.shaping_table": 0.309, "tk.flour_sacks": 0.062, "tk.crate_pile": 0.125, "tk.beam_w": 0.0, "tk.beam_e": 0.0}, "byPortal": [0.31, 0.014]}, "r0.35": {"spawnFree": true, "reachableShare": 0.694, "tilesReached": 65, "tilesNotReached": [[1, 1], [2, 1], [1, 7], [4, 8], [5, 8]], "portalNearestReachM": 0.37, "portalFires": true, "pieceNearestM": {"tk.inn_bed": 0.275, "tk.wardrobe": 0.315, "tk.store_shelf_0": 0.372, "tk.store_shelf_b_0": 0.361, "tk.store_shelf_1": 0.357, "tk.store_shelf_b_1": 0.357, "tk.tin_crate": 0.161, "tk.card_table": 0.356, "tk.stool_n": 0.132, "tk.stool_w": 0.125, "tk.stool_e": 0.125, "tk.stool_s": 0.123, "tk.shop_black_market": 0.308, "tk.dartboard": 0.356, "tk.oil_barrel": 0.207, "tk.barrel_0": 0.211, "tk.barrel_1": 0.208, "tk.bottle_crate": 0.309, "tk.shaping_table": 0.358, "tk.flour_sacks": 0.075, "tk.crate_pile": 0.147, "tk.beam_w": 0.0, "tk.beam_e": 0.0}, "byPortal": [0.37, 0.014]}, "r0.40": {"spawnFree": true, "reachableShare": 0.672, "tilesReached": 65, "tilesNotReached": [[1, 1], [2, 1], [1, 7], [4, 8], [5, 8]], "portalNearestReachM": 0.41, "portalFires": true, "pieceNearestM": {"tk.inn_bed": 0.335, "tk.wardrobe": 0.361, "tk.store_shelf_0": 0.412, "tk.store_shelf_b_0": 0.412, "tk.store_shelf_1": 0.407, "tk.store_shelf_b_1": 0.412, "tk.tin_crate": 0.201, "tk.card_table": 0.407, "tk.stool_n": 0.159, "tk.stool_w": 0.139, "tk.stool_e": 0.15, "tk.stool_s": 0.141, "tk.shop_black_market": 0.337, "tk.dartboard": 0.41, "tk.oil_barrel": 0.248, "tk.barrel_0": 0.263, "tk.barrel_1": 0.25, "tk.bottle_crate": 0.369, "tk.shaping_table": 0.409, "tk.flour_sacks": 0.103, "tk.crate_pile": 0.168, "tk.beam_w": 0.0, "tk.beam_e": 0.0}, "byPortal": [0.41, 0.014]}}
+ROOM spots [{"id": "tk.wardrobe", "kind": "hide", "variant": "wardrobe", "tile": [1, 2], "tileCentre": [-4.5, 2.5], "piece": "tk.wardrobe", "centre": [-4.662, 2.5], "box": [-4.98, 2.061, 0.0, -4.344, 2.939, 2.26], "fromTileM": 0.162, "face": "E", "bodyNearestM": {"r0.30": 0.264, "r0.35": 0.315, "r0.40": 0.361}}, {"id": "tk.crate_pile", "kind": "body", "variant": "cratePile", "tile": [10, 8], "tileCentre": [4.5, -3.5], "piece": "tk.crate_pile", "centre": [4.397, -3.5], "box": [3.814, -3.918, 0.0, 4.98, -3.082, 0.814], "fromTileM": 0.103, "face": "W", "bodyNearestM": {"r0.30": 0.125, "r0.35": 0.147, "r0.40": 0.168}}]
+Info: Saved as "tavern_back.blend"
+ROOM saved /workspace/job/out/wdi/tavern_back/build/tavern_back.blend 34404340
+ROOM manifest /workspace/job/out/wdi/tavern_back/build/tavern_back.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
++ /opt/blender/blender -b /workspace/job/out/wdi/tavern_back/built.blend --python-exit-code 1 --python /workspace/job/refine/wdi/contract.py -- dump /workspace/job/out/wdi/tavern_back/contract_built.json
+00:01.836  blend            | Read blend: "/workspace/job/out/wdi/tavern_back/built.blend"
+CONTRACT /workspace/job/out/wdi/tavern_back/contract_built.json {'nodes': 6, 'openings': 3, 'models': 1, 'meshy_tris': 1}
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
