@@ -1,0 +1,293 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "itn",
+ "project_name": "The Intern",
+ "family": "pilots",
+ "scene": "S4H_Utility",
+ "tag": "S4H_Utility",
+ "tier": 2,
+ "built": "/workspace/job/out/itn/S4H_Utility/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 02:02:41",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 2.2,
+  "measure_after": 0.0,
+  "checks": 0.5,
+  "pack": 0.0,
+  "save": 0.1,
+  "total": 3.0
+ },
+ "tris_before": {
+  "objects": 6,
+  "tris": 288,
+  "tris_with_instances": 528
+ },
+ "script": "/workspace/job/refine/itn/pilots/refine_pilots.py",
+ "refine": {
+  "changed": [
+   "no people on a film set: UT_Figure_Inst to RF_replaced",
+   "closed the set's open side(s) n,s with walls (reverse shots need four walls)",
+   "no people on a film set: UT_Figure_Inst to RF_replaced",
+   "caged bulbs at 35 W each (one dead), the overheads at a quarter; damp in the air; puddles that hold the light",
+   "film look: AgX, Medium High Contrast, exposure +0.3",
+   "contact test of every prop against the static geometry (9 assemblies, 5 mm): 2 dropped onto what is under them, 1 still floating (hung or noted)",
+   "glass lets light through (no caustics): 1 glass parts split off, 0 glass objects cast no shadow",
+   "story cameras: 8 (RF_Cam_Story_01_entrance, RF_Cam_Story_02_establishing, RF_Cam_Story_03_leading, RF_Cam_Story_04_low, RF_Cam_Story_05_dutch, RF_Cam_Story_06_leading, RF_Cam_Story_07_silhouette, RF_Cam_Story_08_high)",
+   "hand-placed story cameras: RF_Cam_Story_70_corridor, RF_Cam_Story_71_coat, RF_Cam_Story_72_sign"
+  ],
+  "notes": [
+   "storycam: shot 4 (reveal, coat) not placed: outside the set x90, against or inside geometry x12, no near shape at the frame's side x8",
+   "storycam: shot 5 (insert, sign) not placed: outside the set x65, against or inside geometry x35, in the floor x25",
+   "story cameras dropped: RF_Cam_Story_06_leading (repeats another frame)"
+  ],
+  "contacts": {
+   "assemblies": 9,
+   "dropped": [
+    "RF_S4H_Utility_Janitorial @(0.98,8.93,-0.01) by 9 mm",
+    "RF_S4H_Utility_Janitorial @(0.20,5.20,0.02) by 17 mm"
+   ],
+   "floating": [
+    "RF_S4H_Utility_Coat @(1.28,9.60,0.82) gap none under it"
+   ],
+   "threshold_mm": 5.0
+  },
+  "cameras": [
+   "RF_Cam_Story_01_entrance",
+   "RF_Cam_Story_02_establishing",
+   "RF_Cam_Story_03_leading",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_dutch",
+   "RF_Cam_Story_06_leading",
+   "RF_Cam_Story_07_silhouette",
+   "RF_Cam_Story_08_high"
+  ],
+  "rf_objects_made": 15,
+  "kept": [],
+  "lights": []
+ },
+ "added_objects": 30,
+ "cameras": {
+  "kept": [
+   "UT_Cam"
+  ],
+  "added": [
+   "RF_Cam_Story_01_entrance",
+   "RF_Cam_Story_02_establishing",
+   "RF_Cam_Story_03_leading",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_dutch",
+   "RF_Cam_Story_07_silhouette",
+   "RF_Cam_Story_08_high",
+   "RF_Cam_Story_70_corridor",
+   "RF_Cam_Story_71_coat",
+   "RF_Cam_Story_72_sign"
+  ]
+ },
+ "tris_after": {
+  "objects": 19,
+  "tris": 7904,
+  "tris_with_instances": 7904
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 11,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Story_01_entrance": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "UT_Walls",
+     "top_share": 0.486,
+     "plane_share": 0.403,
+     "thing_share": 0.021,
+     "one_plane": false,
+     "median_m": 3.91
+    },
+    "RF_Cam_Story_02_establishing": {
+     "miss": 0.0,
+     "objects": 12,
+     "top_object": "UT_Walls",
+     "top_share": 0.368,
+     "plane_share": 0.521,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 3.12
+    },
+    "RF_Cam_Story_03_leading": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "UT_Walls",
+     "top_share": 0.438,
+     "plane_share": 0.347,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 4.11
+    },
+    "RF_Cam_Story_04_low": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "UT_Floor",
+     "top_share": 0.326,
+     "plane_share": 0.59,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 2.15
+    },
+    "RF_Cam_Story_05_dutch": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_S4H_Utility_Wall_n",
+     "top_share": 0.444,
+     "plane_share": 0.465,
+     "thing_share": 0.076,
+     "one_plane": false,
+     "median_m": 1.68
+    },
+    "RF_Cam_Story_07_silhouette": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "UT_Walls",
+     "top_share": 0.396,
+     "plane_share": 0.326,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 4.28
+    },
+    "RF_Cam_Story_08_high": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "UT_Walls",
+     "top_share": 0.431,
+     "plane_share": 0.347,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 3.46
+    },
+    "RF_Cam_Story_70_corridor": {
+     "miss": 0.0,
+     "objects": 11,
+     "top_object": "UT_Walls",
+     "top_share": 0.542,
+     "plane_share": 0.389,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 3.23
+    },
+    "RF_Cam_Story_71_coat": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_S4H_Utility_Wall_n",
+     "top_share": 0.444,
+     "plane_share": 0.472,
+     "thing_share": 0.09,
+     "one_plane": false,
+     "median_m": 2.35
+    },
+    "RF_Cam_Story_72_sign": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "UT_Floor",
+     "top_share": 0.424,
+     "plane_share": 0.514,
+     "thing_share": 0.125,
+     "one_plane": false,
+     "median_m": 2.6
+    },
+    "UT_Cam": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "UT_Walls",
+     "top_share": 0.472,
+     "plane_share": 0.375,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 3.76
+    }
+   }
+  },
+  "materials": {
+   "objects": 19,
+   "materials": 46,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.4
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 6963181,
+ "polyhaven": [
+  {
+   "id": "concrete_floor_02",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/concrete_floor_02",
+   "in_catalogue": true,
+   "files": [
+    "concrete_floor_02_ao_2k.jpg",
+    "concrete_floor_02_arm_2k.jpg",
+    "concrete_floor_02_diff_2k.jpg",
+    "concrete_floor_02_disp_2k.jpg",
+    "concrete_floor_02_nor_gl_2k.jpg",
+    "concrete_floor_02_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 13 objects, 288 triangles, 1 cameras",
+  "0s ph_texture concrete_floor_02: ao, arm, diff, disp, nor_gl, rough",
+  "1s ph_texture concrete_floor_02: ao, arm, diff, disp, nor_gl, rough",
+  "1s storycam: plan: 13 shots (0 cameras kept: none)",
+  "1s storycam: set 3.1 x 10.3 x 2.7 m, interior, floor 0.00; 4 doors, 0 entries, 6 lights, 0 lamps, 0 mirrors",
+  "2s storycam: placed 8 of 13 shots (14246 rays)",
+  "3s checks: 11 cameras looked through, 0 re-aimed, 0 left out",
+  "3s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "3s saved refined.blend: 288 -> 7904 triangles, 30 objects added"
+ ]
+}
