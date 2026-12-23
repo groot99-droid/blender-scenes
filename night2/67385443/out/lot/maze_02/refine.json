@@ -1,0 +1,330 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "hotel",
+ "scene": "maze_02",
+ "tag": "maze_02",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/maze_02/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 13:34:18",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 49.1,
+  "measure_after": 0.2,
+  "checks": 27.0,
+  "patch": 0.0,
+  "pack": 0.0,
+  "save": 0.2,
+  "total": 76.9
+ },
+ "tris_before": {
+  "objects": 268,
+  "tris": 18008,
+  "tris_with_instances": 18008
+ },
+ "script": "/workspace/job/refine/lot/hotel/refine_hotel.py",
+ "refine": {
+  "changed": [
+   "film light: evening. Daylight off, the street's sodium glow on; 0 ceiling cans at 60 %, the chandelier at 90 %, 0 wall and table lamps at 320 % and warmer, a white bounce under the ceiling; 49 ceiling panels left at their own power and colour",
+   "2 door-trim pieces at about 1 openings (casings with back-bands, jamb linings, metal thresholds)",
+   "ceiling services: 7 sprinkler heads, 2 smoke detectors, 0 air diffusers (the scene's own kinds kept)",
+   "16 switch and socket plates on the walls",
+   "surface life spliced into 7 of the scene's 11 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "4944 grains of grit and fluff along the foot of the walls, bunched in the corners",
+   "arrises rounded on 258 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 3 left: scaled, smooth or soft things)",
+   "dust laid on 0 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+   "tarnish in the hollows and fingerprints (greasy smudges in the roughness) on 1 brass and gilt materials",
+   "Panel_9: panel rebuilt (membrane4)",
+   "Panel_8: panel rebuilt (membrane4)",
+   "Panel_3: panel rebuilt (membrane4)",
+   "Panel_2: panel rebuilt (membrane4)",
+   "Panel_4: panel rebuilt (membrane4)",
+   "Panel_1: panel rebuilt (membrane4)",
+   "Panel_5: panel rebuilt (membrane4)",
+   "Panel_7: panel rebuilt (membrane4)",
+   "Panel_0: panel rebuilt (membrane4)",
+   "Panel_6: panel rebuilt (membrane4)",
+   "story: note note: a note on the floor"
+  ],
+  "kept": [
+   "camera 1_arrival",
+   "camera 2_wide",
+   "camera 3_detail",
+   "camera plan",
+   "door casings: the scene has its own",
+   "49 lights of the scene (its own light set, as saved)",
+   "25 colliders, every layout empty (Link_, Arrive_, Marker_, Spot_, DoorLeaf_), the Art, Doors, Layout and Export collections: unmoved"
+  ],
+  "cameras": [
+   "RF_Cam_Wide",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_high",
+   "RF_Cam_Story_01_leading",
+   "RF_Cam_Story_01_ots"
+  ],
+  "lights": [
+   {
+    "role": "fill: a white bounce under the ceiling, about a tenth of the key",
+    "kind": "AREA"
+   },
+   {
+    "role": "key: the wall lights and table lamps (the scene's own practicals)",
+    "kind": "POINT"
+   },
+   {
+    "name": "L_panel_0",
+    "kind": "AREA",
+    "role": "key (the scene's own)",
+    "watts": 70.0
+   }
+  ],
+  "notes": [
+   "scene read: 261 Art meshes, 11 materials, 25 colliders from COL_ objects (23 wall, 1 floor, 1 ceiling, 0 step, 0 furniture boxes), 6 layout points, 49 lights that render, 4 cameras",
+   "cameras not placed (no clear spot found): RF_Cam_Detail, RF_Cam_Group",
+   "camera 2_wide: no still (cutaway camera above the roof, and the roof is on)",
+   "no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)",
+   "left out, still to do for the film standard: glazing in the shop fronts, the newsstand's papers, a fire exit sign that works",
+   "storycam: shot 1 (establishing, place) not placed: a blank wall x53, against or inside geometry x30, closed frame x4",
+   "storycam: shot 2 (entrance, arrival) not placed: a blank wall x17, against or inside geometry x13",
+   "storycam: shot 3 (reveal, wrong) not placed: outside the set x76, against or inside geometry x19, subject blocked x13",
+   "storycam: shot 4 (low, wrong) not placed: outside the set x112, against or inside geometry x28, subject blocked x16"
+  ],
+  "checks": {
+   "story_prop_penetration_mm_max": 0.0
+  }
+ },
+ "added_objects": 91,
+ "cameras": {
+  "kept": [
+   "1_arrival",
+   "2_wide",
+   "3_detail",
+   "plan"
+  ],
+  "added": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_high",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_leading",
+   "RF_Cam_Story_05_ots",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 340,
+  "tris": 117608,
+  "tris_with_instances": 216488
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 10,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Entrance": {
+     "miss": 0.569,
+     "objects": 6,
+     "top_object": "Skin_Tile_Wall",
+     "top_share": 0.354,
+     "plane_share": 0.111,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 3.15
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.458,
+     "objects": 13,
+     "top_object": "Skin_Tile_Wall",
+     "top_share": 0.333,
+     "plane_share": 0.118,
+     "thing_share": 0.007,
+     "one_plane": false,
+     "median_m": 3.88
+    },
+    "1_arrival": {
+     "miss": 0.521,
+     "objects": 12,
+     "top_object": "Skin_Tile_Wall",
+     "top_share": 0.333,
+     "plane_share": 0.111,
+     "thing_share": 0.007,
+     "one_plane": false,
+     "median_m": 3.04
+    },
+    "2_wide": {
+     "note": "the family script leaves it out"
+    },
+    "3_detail": {
+     "miss": 0.736,
+     "objects": 6,
+     "top_object": "Skin_Tile_Wall",
+     "top_share": 0.201,
+     "plane_share": 0.104,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 1.7
+    },
+    "RF_Cam_Story_01_high": {
+     "miss": 0.701,
+     "objects": 6,
+     "top_object": "Skin_Tile_Floor_Pool",
+     "top_share": 0.16,
+     "plane_share": 0.257,
+     "thing_share": 0.021,
+     "one_plane": false,
+     "median_m": 2.89
+    },
+    "RF_Cam_Story_02_insert": {
+     "miss": 0.66,
+     "objects": 4,
+     "top_object": "Skin_Tile_Floor_Pool",
+     "top_share": 0.188,
+     "plane_share": 0.264,
+     "thing_share": 0.007,
+     "one_plane": false,
+     "median_m": 1.11
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.646,
+     "objects": 2,
+     "top_object": "Skin_Tile_Floor_Pool",
+     "top_share": 0.243,
+     "plane_share": 0.354,
+     "thing_share": 0.111,
+     "one_plane": true,
+     "median_m": 0.71
+    },
+    "RF_Cam_Story_04_leading": {
+     "miss": 0.438,
+     "objects": 14,
+     "top_object": "Skin_Tile_Wall",
+     "top_share": 0.354,
+     "plane_share": 0.139,
+     "thing_share": 0.007,
+     "one_plane": false,
+     "median_m": 3.69
+    },
+    "RF_Cam_Story_05_ots": {
+     "miss": 0.667,
+     "objects": 11,
+     "top_object": "Skin_Tile_Wall",
+     "top_share": 0.194,
+     "plane_share": 0.278,
+     "thing_share": 0.021,
+     "one_plane": false,
+     "median_m": 3.64
+    },
+    "plan": {
+     "miss": 0.611,
+     "objects": 22,
+     "top_object": "Skin_Tile_Floor_Pool",
+     "top_share": 0.167,
+     "plane_share": 0.222,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 26.99
+    }
+   }
+  },
+  "materials": {
+   "objects": 316,
+   "materials": 29,
+   "fallback_given": {
+    "count": 1,
+    "list": [
+     {
+      "object": "RF_Maze02_Grit",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.2,
+   "cameras": 26.9
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 2599777,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 368 objects, 18008 triangles, 4 cameras",
+  "0s note: scene read: 261 Art meshes, 11 materials, 25 colliders from COL_ objects (23 wall, 1 floor, 1 ceiling, 0 step, 0 furniture boxes), 6 layout points, 49 lights that render, 4 cameras",
+  "1s note: cameras not placed (no clear spot found): RF_Cam_Detail, RF_Cam_Group",
+  "1s changed: film light: evening. Daylight off, the street's sodium glow on; 0 ceiling cans at 60 %, the chandelier at 90 %, 0 wall and table lamps at 320 % and warmer, a white bounce under the ceiling; 49 ceiling panels left at their own power and colour",
+  "1s changed: 2 door-trim pieces at about 1 openings (casings with back-bands, jamb linings, metal thresholds)",
+  "1s changed: ceiling services: 7 sprinkler heads, 2 smoke detectors, 0 air diffusers (the scene's own kinds kept)",
+  "1s changed: 16 switch and socket plates on the walls",
+  "1s changed: surface life spliced into 7 of the scene's 11 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "1s changed: 4944 grains of grit and fluff along the foot of the walls, bunched in the corners",
+  "1s changed: arrises rounded on 258 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 3 left: scaled, smooth or soft things)",
+  "1s changed: dust laid on 0 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+  "2s changed: tarnish in the hollows and fingerprints (greasy smudges in the roughness) on 1 brass and gilt materials",
+  "2s note: camera 2_wide: no still (cutaway camera above the roof, and the roof is on)",
+  "2s note: no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)",
+  "2s note: left out, still to do for the film standard: glazing in the shop fronts, the newsstand's papers, a fire exit sign that works",
+  "7s interface: found 10 devices: control/panel, control/panel, control/panel, control/panel, control/panel, control/panel, control/panel, control/panel, control/panel, control/panel",
+  "7s interface: 0 screens rebuilt (0 live feeds)",
+  "8s interface: 10 controls rebuilt",
+  "14s storycam: plan: 9 shots (2 cameras kept: RF_Cam_Entrance, RF_Cam_Wide)",
+  "14s storycam: set 16.4 x 16.0 x 3.0 m, interior, floor 0.00; 5 doors, 8 entries, 50 lights, 60 lamps, 0 mirrors",
+  "16s storycam: placed 0 of 1 shots (3444 rays)",
+  "16s storycam: set 16.4 x 16.0 x 3.0 m, interior, floor 0.00; 5 doors, 8 entries, 50 lights, 60 lamps, 0 mirrors",
+  "16s storycam: placed 0 of 1 shots (829 rays)",
+  "17s storycam: set 16.4 x 16.0 x 3.0 m, interior, floor 0.00; 5 doors, 8 entries, 50 lights, 60 lamps, 0 mirrors",
+  "17s storycam: placed 0 of 1 shots (911 rays)",
+  "18s storycam: set 16.4 x 16.0 x 3.0 m, interior, floor 0.00; 5 doors, 8 entries, 50 lights, 60 lamps, 0 mirrors",
+  "18s storycam: placed 0 of 1 shots (1274 rays)",
+  "18s storycam: set 16.4 x 16.0 x 3.0 m, interior, floor 0.00; 5 doors, 8 entries, 50 lights, 60 lamps, 0 mirrors",
+  "19s storycam: placed 1 of 1 shots (1284 rays)",
+  "39s storycam: set 16.4 x 16.0 x 3.0 m, interior, floor 0.00; 5 doors, 8 entries, 50 lights, 60 lamps, 0 mirrors",
+  "40s storycam: placed 1 of 1 shots (3249 rays)",
+  "40s storycam: set 16.4 x 16.0 x 3.0 m, interior, floor 0.00; 5 doors, 8 entries, 50 lights, 60 lamps, 0 mirrors",
+  "41s storycam: placed 1 of 1 shots (2906 rays)",
+  "49s lotstory: story round 47s: 1 props, 10 devices, 5 cameras",
+  "77s checks: 10 cameras looked through, 0 re-aimed, 0 left out",
+  "77s checks: 0 images relinked, 0 missing, 1 objects given a fallback material, 0 black materials",
+  "77s saved refined.blend: 18008 -> 117608 triangles, 91 objects added"
+ ]
+}
