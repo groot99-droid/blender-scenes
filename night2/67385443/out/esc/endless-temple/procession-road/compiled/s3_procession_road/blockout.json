@@ -1,0 +1,434 @@
+{
+  "game": "endless-temple",
+  "location": "procession-road",
+  "scene": "s3_procession_road",
+  "materials": {
+    "grey-grass": {
+      "color": [
+        0.48,
+        0.48,
+        0.42
+      ],
+      "roughness": 0.95
+    },
+    "written-road": {
+      "color": [
+        0.86,
+        0.8,
+        0.62
+      ],
+      "roughness": 0.8
+    },
+    "sepia-wood": {
+      "color": [
+        0.42,
+        0.3,
+        0.18
+      ],
+      "roughness": 0.8
+    },
+    "canopy": {
+      "color": [
+        0.7,
+        0.55,
+        0.32
+      ],
+      "roughness": 0.9
+    },
+    "pale-cliff": {
+      "color": [
+        0.8,
+        0.78,
+        0.7
+      ],
+      "roughness": 0.95
+    },
+    "dusk-void": {
+      "color": [
+        0.55,
+        0.45,
+        0.38
+      ],
+      "roughness": 1.0,
+      "emission": 0.4
+    }
+  },
+  "pieces": [
+    {
+      "id": "grass-plain",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        470.0,
+        60.0,
+        1.0
+      ],
+      "location": [
+        -15.0,
+        0.0,
+        -0.5
+      ],
+      "material": "grey-grass"
+    },
+    {
+      "id": "road",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        466.0,
+        6.0,
+        0.04
+      ],
+      "location": [
+        -17.0,
+        0.0,
+        0.02
+      ],
+      "material": "written-road",
+      "collide": false
+    },
+    {
+      "id": "cliff-lip",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.6,
+        60.0,
+        0.1
+      ],
+      "location": [
+        219.7,
+        0.0,
+        0.05
+      ],
+      "material": "pale-cliff",
+      "collide": false
+    },
+    {
+      "id": "drop-below",
+      "shape": "plane",
+      "role": "sky",
+      "size_m": [
+        120.0,
+        160.0,
+        0.0
+      ],
+      "location": [
+        290.0,
+        0.0,
+        -40.0
+      ],
+      "material": "dusk-void",
+      "collide": false
+    },
+    {
+      "id": "far-headland",
+      "shape": "box",
+      "role": "sky",
+      "size_m": [
+        40.0,
+        30.0,
+        25.0
+      ],
+      "location": [
+        320.0,
+        -70.0,
+        -5.0
+      ],
+      "material": "pale-cliff",
+      "collide": false
+    },
+    {
+      "id": "wagon-body",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        3.2,
+        1.8,
+        1.2
+      ],
+      "location": [
+        150.0,
+        0.0,
+        1.1
+      ],
+      "material": "sepia-wood"
+    },
+    {
+      "id": "wagon-canopy",
+      "shape": "sphere",
+      "role": "structure",
+      "size_m": [
+        2.4,
+        1.9,
+        2.0
+      ],
+      "location": [
+        149.6,
+        0.0,
+        2.3
+      ],
+      "material": "canopy"
+    },
+    {
+      "id": "wagon-shaft-north",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        2.5,
+        0.1,
+        0.1
+      ],
+      "location": [
+        152.8,
+        0.5,
+        0.6
+      ],
+      "material": "sepia-wood"
+    },
+    {
+      "id": "wagon-shaft-south",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        2.5,
+        0.1,
+        0.1
+      ],
+      "location": [
+        152.8,
+        -0.5,
+        0.6
+      ],
+      "material": "sepia-wood"
+    },
+    {
+      "id": "wheel-rear-north",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        1.1,
+        1.1,
+        0.12
+      ],
+      "location": [
+        149.0,
+        0.95,
+        0.55
+      ],
+      "material": "sepia-wood",
+      "rotation_deg": [
+        90.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "wheel-rear-south",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        1.1,
+        1.1,
+        0.12
+      ],
+      "location": [
+        149.0,
+        -0.95,
+        0.55
+      ],
+      "material": "sepia-wood",
+      "rotation_deg": [
+        90.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "wheel-front-north",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        1.1,
+        1.1,
+        0.12
+      ],
+      "location": [
+        151.2,
+        0.95,
+        0.55
+      ],
+      "material": "sepia-wood",
+      "rotation_deg": [
+        90.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "wheel-front-south",
+      "shape": "cylinder",
+      "role": "structure",
+      "size_m": [
+        1.1,
+        1.1,
+        0.12
+      ],
+      "location": [
+        151.2,
+        -0.95,
+        0.55
+      ],
+      "material": "sepia-wood",
+      "rotation_deg": [
+        90.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "lantern-post-1",
+      "shape": "cylinder",
+      "role": "trim",
+      "size_m": [
+        0.12,
+        0.12,
+        3.0
+      ],
+      "location": [
+        -200.0,
+        5.0,
+        1.5
+      ],
+      "material": "sepia-wood"
+    },
+    {
+      "id": "lantern-post-2",
+      "shape": "cylinder",
+      "role": "trim",
+      "size_m": [
+        0.12,
+        0.12,
+        3.0
+      ],
+      "location": [
+        -140.0,
+        -5.0,
+        1.5
+      ],
+      "material": "sepia-wood"
+    },
+    {
+      "id": "lantern-post-3",
+      "shape": "cylinder",
+      "role": "trim",
+      "size_m": [
+        0.12,
+        0.12,
+        3.0
+      ],
+      "location": [
+        -80.0,
+        5.0,
+        1.5
+      ],
+      "material": "sepia-wood"
+    },
+    {
+      "id": "lantern-post-4",
+      "shape": "cylinder",
+      "role": "trim",
+      "size_m": [
+        0.12,
+        0.12,
+        3.0
+      ],
+      "location": [
+        -20.0,
+        -5.0,
+        1.5
+      ],
+      "material": "sepia-wood"
+    },
+    {
+      "id": "lantern-post-5",
+      "shape": "cylinder",
+      "role": "trim",
+      "size_m": [
+        0.12,
+        0.12,
+        3.0
+      ],
+      "location": [
+        40.0,
+        5.0,
+        1.5
+      ],
+      "material": "sepia-wood"
+    },
+    {
+      "id": "lantern-post-6",
+      "shape": "cylinder",
+      "role": "trim",
+      "size_m": [
+        0.12,
+        0.12,
+        3.0
+      ],
+      "location": [
+        100.0,
+        -5.0,
+        1.5
+      ],
+      "material": "sepia-wood"
+    },
+    {
+      "id": "lantern-post-7",
+      "shape": "cylinder",
+      "role": "trim",
+      "size_m": [
+        0.12,
+        0.12,
+        3.0
+      ],
+      "location": [
+        190.0,
+        5.0,
+        1.5
+      ],
+      "material": "sepia-wood"
+    }
+  ],
+  "light_colors": {
+    "dusk-sun": [
+      1.0,
+      0.55,
+      0.25
+    ],
+    "lantern-1": [
+      1.0,
+      0.6,
+      0.25
+    ],
+    "lantern-2": [
+      1.0,
+      0.6,
+      0.25
+    ]
+  },
+  "player_start": {
+    "location": [
+      -200.0,
+      0.0,
+      0.0
+    ],
+    "facing_deg": -90.0
+  },
+  "interactions": [
+    {
+      "prop": "lantern-wagon",
+      "verb": "Go up to the Scribe's wagon",
+      "leads_to": "s3_scribe_wagon"
+    }
+  ]
+}
