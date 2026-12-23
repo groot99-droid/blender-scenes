@@ -1,0 +1,77 @@
+00:02.581  blend            | Read blend: "/workspace/job/out/esc/stuffed-ones/ridge-path/built.blend"
+[rf    0s] built scene: 27 objects, 790 triangles, 1 cameras
+[rf    0s] esc stuffed-ones/ridge-path: exterior, 20 pieces, 1 props, 1 scenes, tier 3
+[rf    7s] ground: 153 x 1268 lines, 185411 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m
+[rf   12s] trees: 666 instances in 1 groups
+11:18:57 | INFO: Data are loaded, start creating Blender stuff
+11:18:57 | INFO: Blender create Mesh node tarp
+11:18:59 | INFO: glTF import finished in 2.00s
+[rf   14s] prop RF_ridge_path_Prop_tarp: 1 objects from tarp.glb
+[rf   15s] props: 1 swapped, 0 without a usable model
+[rf   51s] interface: found 0 devices: 
+[rf   51s] storycam: plan: 15 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)
+[rf   51s] storycam: set 15.6 x 400.6 x 20.6 m, exterior, floor 9.47; 0 doors, 1 entries, 1 lights, 0 lamps, 0 mirrors
+[rf  103s] storycam: placed 4 of 15 shots (35540 rays)
+[rf  107s] checks: 8 cameras looked through, 0 re-aimed, 0 left out
+[rf  107s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+[rf  107s] WARNING checks: 1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_02_high
+[rf  107s] patch 0 world strength 0.375 -> 2.62
+[rf  107s] patch 1 light_add RF_Fix_Light_CloudBreak AREA 95000
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf  107s] ph_texture brown_mud_leaves_01: ao, arm, diff, disp, nor_gl, rough
+[rf  107s] patch 2 texture brown_mud_leaves_01, 2.6 m, on RF_ridge_path_Ground
+[rf  107s] ph_texture forrest_ground_01: ao, arm, diff, disp, nor_gl, rough
+[rf  107s] patch 3 texture forrest_ground_01, 3.1 m, on RF_ridge_path_Ground_Apron
+[rf  108s] patch 4 material_set RF_ridge_path_Story_Print_prints_0: base_color
+[rf  108s] patch 5 material_set RF_ridge_path_Story_Print_prints_1: base_color
+[rf  108s] patch 6 material_set RF_ridge_path_Story_Print_prints_2: base_color
+[rf  108s] patch 7 material_set RF_ridge_path_Story_Print_prints_3: base_color
+[rf  108s] patch 8 move RF_ridge_path_Pine_pine_0, RF_ridge_path_Pine_pine_1, RF_ridge_path_Pine_pine_2, RF_ridge_path_Pine_pine_3 by [0, 0, -0.6]
+[rf  108s] patch 9 move RF_ridge_path_PropFit_tarp by [0, 0, -0.03]
+[rf  108s] patch 10 hide 1 objects with what hangs on them (1): RF_ridge_path_Story_stone-1
+11:20:33 | INFO: Data are loaded, start creating Blender stuff
+11:20:33 | INFO: Blender create Mesh node realCap_Model_3
+11:20:33 | INFO: glTF import finished in 0.18s
+[rf  108s] prop RF_Fix_TarpStone_1: 1 objects from rock_07_1k.gltf
+[rf  108s] patch 11 add_model 4 copies of prop rock_07, 0.23 x 0.30 x 0.12 m: RF_Fix_TarpStone_1, RF_Fix_TarpStone_2, RF_Fix_TarpStone_3, RF_Fix_TarpStone_4
+[rf  108s] patch 12 drop 4 of 4 objects stand: RF_Fix_TarpStone_1, RF_Fix_TarpStone_2, RF_Fix_TarpStone_3, RF_Fix_TarpStone_4
+[rf  108s] patch 13 add_model 4 copies of prop rock_07, 0.79 x 0.83 x 0.34 m: RF_Fix_Rock_1, RF_Fix_Rock_2, RF_Fix_Rock_3, RF_Fix_Rock_4
+11:20:33 | INFO: Data are loaded, start creating Blender stuff
+11:20:33 | INFO: Blender create Mesh node split-boulder
+11:20:34 | INFO: glTF import finished in 1.06s
+[rf  109s] prop RF_Fix_Boulder_1: 1 objects from split-boulder.glb
+[rf  109s] patch 14 add_model 1 copies of prop missing-campsites/split-boulder, 1.75 x 1.88 x 0.54 m: RF_Fix_Boulder_1
+11:20:35 | INFO: Data are loaded, start creating Blender stuff
+11:20:35 | INFO: Blender create Mesh node 0
+11:20:35 | INFO: glTF import finished in 0.40s
+[rf  110s] prop RF_Fix_Log_1: 1 objects from hollow_log.glb
+[rf  110s] patch 15 add_model 1 copies of prop hollow_log, 1.22 x 1.82 x 0.87 m: RF_Fix_Log_1
+11:20:35 | INFO: Data are loaded, start creating Blender stuff
+11:20:35 | INFO: Blender create Mesh node tt_01_rep.001
+11:20:36 | INFO: glTF import finished in 0.45s
+[rf  111s] prop RF_Fix_Stump_1: 1 objects from tree_stump_01_1k.gltf
+[rf  111s] patch 16 add_model 2 copies of prop tree_stump_01, 1.70 x 1.75 x 0.48 m: RF_Fix_Stump_1, RF_Fix_Stump_2
+11:20:36 | INFO: Data are loaded, start creating Blender stuff
+11:20:36 | INFO: Blender create Mesh node branches_b_dynamesh.001
+11:20:36 | INFO: Blender create Mesh node branches_b_dynamesh.002
+11:20:36 | INFO: Blender create Mesh node branches_b_dynamesh.003
+11:20:36 | INFO: glTF import finished in 0.22s
+[rf  111s] prop RF_Fix_Branches_1: 3 objects from dry_branches_medium_01_1k.gltf
+[rf  111s] patch 17 add_model 5 copies of prop dry_branches_medium_01, 1.56 x 1.59 x 0.37 m: RF_Fix_Branches_1, RF_Fix_Branches_2, RF_Fix_Branches_3, RF_Fix_Branches_4 and 1 more
+[rf  111s] prop RF_Fix_Fern_1: 4 objects from fern_02_1k.blend
+[rf  112s] patch 18 add_model 3 copies of prop fern_02, 2.02 x 2.31 x 0.50 m: RF_Fix_Fern_1, RF_Fix_Fern_2, RF_Fix_Fern_3
+[rf  112s] prop RF_Fix_Grass_1: 11 objects from grass_medium_02_1k.blend
+[rf  112s] patch 19 add_model 4 copies of prop grass_medium_02, 0.62 x 2.76 x 0.65 m: RF_Fix_Grass_1, RF_Fix_Grass_2, RF_Fix_Grass_3, RF_Fix_Grass_4
+[rf  112s] patch 20 drop 20 of 20 objects stand: RF_Fix_Boulder_1, RF_Fix_Branches_1, RF_Fix_Branches_2, RF_Fix_Branches_3 and 16 more
+[rf  113s] patch 21 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf  113s] patch 22 camera_add RF_Cam_Fix_PathBack: position 1 of 3 accepted
+[rf  113s] patch ridge-path.json: 23 of 23 ops done, 0 failed
+Info: Packed 17 file(s)
+[rf  113s] WARNING the file links 2 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/fern_02/fern_02_1k.blend; /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/grass_medium_02/grass_medium_02_1k.blend
+Info: Saved copy as "refined.tmp.blend"
+[rf  114s] saved refined.blend: 790 -> 932802 triangles, 57 objects added
+[rf  114s] REFINE OK stuffed-ones/ridge-path in 114s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
