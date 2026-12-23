@@ -1,0 +1,165 @@
+{
+ "scene": "corridors_b",
+ "family": "secret_ops",
+ "title": "Corridors B",
+ "fixes": [],
+ "added": [
+  {
+   "id": "reader",
+   "status": "added",
+   "objects": [
+    "RF_corridors_b_UI_Panel_01",
+    "RF_corridors_b_UI_Panel_01_Plate",
+    "RF_corridors_b_UI_Panel_01_Screws",
+    "RF_corridors_b_UI_Panel_01_Keys0",
+    "RF_corridors_b_UI_Panel_01_Keys1",
+    "RF_corridors_b_UI_Panel_01_Keys2"
+   ]
+  }
+ ],
+ "props": [
+  {
+   "id": "clip",
+   "type": "clipboard",
+   "status": "placed",
+   "objects": [
+    "RF_corridors_b_Story_clip"
+   ],
+   "mode": "on",
+   "at": [
+    -3.741,
+    1.956,
+    2.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 2,
+   "what": "a patrol sheet",
+   "seconds": 4.3
+  },
+  {
+   "id": "mug",
+   "type": "mug",
+   "status": "placed",
+   "objects": [
+    "RF_corridors_b_Story_mug"
+   ],
+   "mode": "on",
+   "at": [
+    -3.72,
+    1.044,
+    2.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "a mug on the cabinet",
+   "seconds": 2.3
+  }
+ ],
+ "devices": [
+  {
+   "kind": "screen",
+   "sub": "readout",
+   "obj": "decor_signs",
+   "made": 0,
+   "center": [
+    -9.8,
+    -10.37,
+    1.13
+   ]
+  },
+  {
+   "kind": "sign",
+   "sub": "sign",
+   "obj": "decor_signs",
+   "made": 0,
+   "center": [
+    10.25,
+    10.38,
+    2.76
+   ]
+  },
+  {
+   "kind": "sign",
+   "sub": "sign",
+   "obj": "decor_signs",
+   "made": 0,
+   "center": [
+    -10.25,
+    -10.38,
+    2.76
+   ]
+  },
+  {
+   "kind": "sign",
+   "sub": "sign",
+   "obj": "decor_signs",
+   "made": 0,
+   "center": [
+    -11.75,
+    10.38,
+    2.76
+   ]
+  },
+  {
+   "kind": "sign",
+   "sub": "sign",
+   "obj": "decor_signs",
+   "made": 0,
+   "center": [
+    22.0,
+    -8.45,
+    2.76
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "long",
+   "focus": [
+    "col:Floor_1",
+    "~^Floor"
+   ],
+   "resolved": "{'min': [-17.200000762939453, 10.600000381469727, -0.30000001192092896], 'max': [-14.799999237060547, 11.80000114440918, 0.0], 'label': 'collider Floor_1'}"
+  },
+  {
+   "id": "closet",
+   "focus": [
+    "col:Cabinet_1",
+    "~Cabinet"
+   ],
+   "resolved": "{'min': [-4.0, 0.5, 0.0], 'max': [-3.1999998092651367, 2.5, 2.0], 'label': 'collider Cabinet_1'}"
+  },
+  {
+   "id": "alcove",
+   "focus": [
+    "col:Wall_5",
+    "~^Wall"
+   ],
+   "resolved": null
+  },
+  {
+   "id": "clip",
+   "focus": [
+    "@prop:clip"
+   ],
+   "resolved": "['RF_corridors_b_Story_clip']"
+  },
+  {
+   "id": "reader",
+   "focus": [
+    "@control:reader|card",
+    "@added:reader"
+   ],
+   "resolved": "<Item control/reader RF_corridors_b_UI_Panel_01 0.075x0.150>"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_silhouette",
+  "RF_Cam_Story_02_low",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_insert"
+ ],
+ "seconds": 23.0
+}
