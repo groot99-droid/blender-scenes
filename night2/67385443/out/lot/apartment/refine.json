@@ -1,0 +1,293 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "city",
+ "scene": "apartment",
+ "tag": "apartment",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/apartment/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 06:12:00",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.5,
+  "refine": 15.7,
+  "measure_after": 0.0,
+  "checks": 1.5,
+  "patch": 0.0,
+  "pack": 0.0,
+  "save": 0.2,
+  "total": 18.2
+ },
+ "tris_before": {
+  "objects": 46,
+  "tris": 3122,
+  "tris_with_instances": 3122
+ },
+ "script": "/workspace/job/refine/lot/city/refine_city.py",
+ "refine": {
+  "changed": [
+   "plaster coving under the ceiling on 4 wall faces (above head height)",
+   "surface life spliced into 20 of the scene's 24 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "424 grains of grit and fluff along the foot of the walls, bunched in the corners",
+   "arrises rounded on 28 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 17 left: scaled, smooth or soft things)",
+   "walked paths worn into 2 floor materials (a mask image of the shortest ways from the arrival point to every door and spot)",
+   "Desk_Keyboard: keyboard rebuilt (keyboard)",
+   "added screen RF_apartment_UI_Screen_01 (apartment__quiz.png)",
+   "story: note list: shopping list on the fridge",
+   "story: letter reject: the rejection letter on the desk",
+   "story: meal meal: a plate with half a sandwich",
+   "story: mug mug: a mug of cold coffee"
+  ],
+  "kept": [
+   "skirting: the scene has its own",
+   "door casings: the scene has its own",
+   "2 lights of the scene (its own light set, as saved)",
+   "switches and sockets: the scene has its own",
+   "9 colliders, every marker, door spot and link, the Art, Standins and Export collections, the scene's sun, sky and lamps: unmoved",
+   "what the page draws itself is still left out: pedestrians, bins, the bus (its stand-in signs, lamps and shutters stay as the scene has them)"
+  ],
+  "cameras": [
+   "RF_Cam_Wide",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Detail",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_01_silhouette"
+  ],
+  "lights": [
+   {
+    "name": "Ceiling_Light",
+    "kind": "POINT",
+    "role": "key (the scene's own)",
+    "watts": 220.0
+   }
+  ],
+  "notes": [
+   "scene read: 45 Art meshes, 24 materials, 9 colliders from apartment.json (code-first scene) (0 building, 0 lamp post, 4 wall, 1 ground, 3 other boxes), 2 layout points, 2 lights that render, 0 cameras",
+   "Poly Haven textures used (credited by ctx.ph_texture): none (maps not found on the box)",
+   "storycam: shot 2 (entrance, arrival) not placed: closed frame x6, a blank wall x3",
+   "storycam: shot 4 (high, bed) not placed: subject blocked x43, outside the set x11, not high x10",
+   "storycam: shot 5 (reveal, bed) not placed: subject blocked x70, against or inside geometry x11, outside the set x10"
+  ],
+  "checks": {
+   "story_prop_penetration_mm_max": 0.0
+  }
+ },
+ "added_objects": 31,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_silhouette",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 61,
+  "tris": 27770,
+  "tris_with_instances": 36250
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 10,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 16,
+     "top_object": "Wall_N",
+     "top_share": 0.389,
+     "plane_share": 0.403,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 2.81
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 15,
+     "top_object": "Wall_N",
+     "top_share": 0.278,
+     "plane_share": 0.361,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 4.3
+    },
+    "RF_Cam_Group": {
+     "miss": 0.0,
+     "objects": 11,
+     "top_object": "Wall_W",
+     "top_share": 0.306,
+     "plane_share": 0.403,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 4.45
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 20,
+     "top_object": "Floor_Apartment",
+     "top_share": 0.257,
+     "plane_share": 0.354,
+     "thing_share": 0.076,
+     "one_plane": false,
+     "median_m": 4.31
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.556,
+     "objects": 3,
+     "top_object": "decor_backdrop",
+     "top_share": 0.215,
+     "plane_share": 0.257,
+     "thing_share": 0.215,
+     "one_plane": false,
+     "median_m": 8.58
+    },
+    "RF_Cam_Story_02_insert": {
+     "miss": 0.0,
+     "objects": 13,
+     "top_object": "Wall_N",
+     "top_share": 0.382,
+     "plane_share": 0.417,
+     "thing_share": 0.264,
+     "one_plane": false,
+     "median_m": 1.39
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 11,
+     "top_object": "RF_apartment_Story_list",
+     "top_share": 0.292,
+     "plane_share": 0.292,
+     "thing_share": 0.292,
+     "one_plane": false,
+     "median_m": 5.22
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "Desk_Body",
+     "top_share": 0.5,
+     "plane_share": 0.639,
+     "thing_share": 0.5,
+     "one_plane": false,
+     "median_m": 0.95
+    },
+    "RF_Cam_Story_05_silhouette": {
+     "miss": 0.167,
+     "objects": 8,
+     "top_object": "Wall_E",
+     "top_share": 0.583,
+     "plane_share": 0.729,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 4.75
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.0,
+     "objects": 12,
+     "top_object": "Desk_Body",
+     "top_share": 0.285,
+     "plane_share": 0.701,
+     "thing_share": 0.285,
+     "one_plane": false,
+     "median_m": 0.91
+    }
+   }
+  },
+  "materials": {
+   "objects": 62,
+   "materials": 42,
+   "fallback_given": {
+    "count": 1,
+    "list": [
+     {
+      "object": "RF_Apartment_Grit",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 1.5
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 3478051,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 73 objects, 3122 triangles, 0 cameras",
+  "1s note: scene read: 45 Art meshes, 24 materials, 9 colliders from apartment.json (code-first scene) (0 building, 0 lamp post, 4 wall, 1 ground, 3 other boxes), 2 layout points, 2 lights that render, 0 cameras",
+  "1s changed: plaster coving under the ceiling on 4 wall faces (above head height)",
+  "1s changed: surface life spliced into 20 of the scene's 24 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "1s changed: 424 grains of grit and fluff along the foot of the walls, bunched in the corners",
+  "1s changed: arrises rounded on 28 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 17 left: scaled, smooth or soft things)",
+  "1s changed: walked paths worn into 2 floor materials (a mask image of the shortest ways from the arrival point to every door and spot)",
+  "1s note: Poly Haven textures used (credited by ctx.ph_texture): none (maps not found on the box)",
+  "2s interface: found 3 devices: control/keyboard, screen/lcd, screen/lcd",
+  "2s interface: 0 screens rebuilt (0 live feeds)",
+  "3s interface: 1 controls rebuilt",
+  "4s storycam: plan: 9 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "4s storycam: set 15.2 x 40.0 x 16.0 m, exterior, floor -4.00; 3 doors, 0 entries, 2 lights, 4 lamps, 0 mirrors",
+  "4s storycam: placed 1 of 1 shots (1486 rays)",
+  "4s storycam: set 15.2 x 40.0 x 16.0 m, exterior, floor -4.00; 3 doors, 0 entries, 2 lights, 4 lamps, 0 mirrors",
+  "4s storycam: placed 0 of 1 shots (418 rays)",
+  "4s storycam: set 15.2 x 40.0 x 16.0 m, exterior, floor -4.00; 3 doors, 0 entries, 2 lights, 4 lamps, 0 mirrors",
+  "4s storycam: placed 0 of 1 shots (985 rays)",
+  "4s storycam: set 15.2 x 40.0 x 16.0 m, exterior, floor -4.00; 3 doors, 0 entries, 2 lights, 4 lamps, 0 mirrors",
+  "4s storycam: placed 0 of 1 shots (2764 rays)",
+  "6s storycam: set 15.2 x 40.0 x 16.0 m, exterior, floor -4.00; 3 doors, 0 entries, 2 lights, 4 lamps, 0 mirrors",
+  "6s storycam: placed 1 of 1 shots (1155 rays)",
+  "16s lotstory: story round 15s: 4 props, 3 devices, 6 cameras",
+  "18s checks: 10 cameras looked through, 0 re-aimed, 0 left out",
+  "18s checks: 0 images relinked, 0 missing, 1 objects given a fallback material, 0 black materials",
+  "18s saved refined.blend: 3122 -> 27770 triangles, 31 objects added"
+ ]
+}

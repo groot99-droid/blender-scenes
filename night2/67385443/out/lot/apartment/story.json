@@ -1,0 +1,191 @@
+{
+ "scene": "apartment",
+ "family": "city",
+ "title": "Your apartment, the one room",
+ "fixes": [],
+ "added": [
+  {
+   "id": "pc",
+   "status": "added",
+   "objects": [
+    "RF_apartment_UI_Screen_01",
+    "RF_apartment_UI_Screen_01_Bezel",
+    "RF_apartment_UI_Screen_01_Stand",
+    "RF_apartment_UI_Screen_01_Display",
+    "RF_apartment_UI_Screen_01_Glass",
+    "RF_apartment_UI_Screen_01_LED"
+   ]
+  }
+ ],
+ "props": [
+  {
+   "id": "list",
+   "type": "note",
+   "status": "placed",
+   "objects": [
+    "RF_apartment_Story_list"
+   ],
+   "mode": "wall",
+   "at": [
+    3.075,
+    -0.117,
+    1.49
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 1,
+   "what": "shopping list on the fridge",
+   "seconds": 0.1
+  },
+  {
+   "id": "reject",
+   "type": "letter",
+   "status": "placed",
+   "objects": [
+    "RF_apartment_Story_reject"
+   ],
+   "mode": "on",
+   "at": [
+    1.112,
+    1.812,
+    0.78
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "the rejection letter on the desk",
+   "seconds": 0.2
+  },
+  {
+   "id": "meal",
+   "type": "meal",
+   "status": "placed",
+   "objects": [
+    "RF_apartment_Story_meal"
+   ],
+   "mode": "on",
+   "at": [
+    2.201,
+    1.979,
+    0.78
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "a plate with half a sandwich",
+   "seconds": 0.2
+  },
+  {
+   "id": "mug",
+   "type": "mug",
+   "status": "placed",
+   "objects": [
+    "RF_apartment_Story_mug"
+   ],
+   "mode": "on",
+   "at": [
+    1.06,
+    2.106,
+    0.78
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "a mug of cold coffee",
+   "seconds": 0.2
+  }
+ ],
+ "devices": [
+  {
+   "kind": "control",
+   "sub": "keyboard",
+   "obj": "Desk_Keyboard",
+   "made": 4,
+   "center": [
+    1.87,
+    1.72,
+    0.81
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "standin_screen",
+   "made": 0,
+   "center": [
+    1.8,
+    2.16,
+    1.09
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Computer_Shell",
+   "made": 0,
+   "center": [
+    1.8,
+    2.24,
+    1.09
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "computer",
+   "focus": [
+    "@added:pc",
+    "@screen:"
+   ],
+   "resolved": "<Item screen/lcd added 0.480x0.300>"
+  },
+  {
+   "id": "bed",
+   "focus": [
+    "Bed",
+    "~^Bed($|[_.])",
+    "col:Bed"
+   ],
+   "resolved": "['Bed_Blanket', 'Bed_Frame', 'Bed_Mattress', 'Bed_Pillows']"
+  },
+  {
+   "id": "fridge",
+   "focus": [
+    "@prop:list",
+    "Fridge",
+    "col:Fridge"
+   ],
+   "resolved": "['RF_apartment_Story_list']"
+  },
+  {
+   "id": "letter",
+   "focus": [
+    "@prop:reject"
+   ],
+   "resolved": "['RF_apartment_Story_reject']"
+  },
+  {
+   "id": "window",
+   "focus": [
+    "~[Ww]indow|Glass"
+   ],
+   "resolved": "['RF_apartment_UI_Screen_01_Glass', 'Trim_WindowFrame', 'Window_Pane']"
+  },
+  {
+   "id": "meal",
+   "focus": [
+    "@prop:meal"
+   ],
+   "resolved": "['RF_apartment_Story_meal']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_insert",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_silhouette",
+  "RF_Cam_Story_06_insert"
+ ],
+ "seconds": 15.1
+}
