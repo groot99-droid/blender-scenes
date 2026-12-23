@@ -1,0 +1,472 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "caves",
+ "scene": "under_ice",
+ "tag": "under_ice",
+ "tier": 3,
+ "built": "/workspace/job/out/wdi/under_ice/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 13:02:03",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.1,
+  "import_script": 0.0,
+  "refine": 18.6,
+  "measure_after": 0.0,
+  "checks": 0.4,
+  "patch": 0.0,
+  "pack": 0.0,
+  "save": 0.3,
+  "total": 19.9
+ },
+ "tris_before": {
+  "objects": 24,
+  "tris": 127887,
+  "tris_with_instances": 127887
+ },
+ "script": "/workspace/job/refine/wdi/caves/refine_caves.py",
+ "refine": {
+  "changed": [
+   {
+    "replaced": [
+     "HM_Collision_under_ice"
+    ],
+    "why": "the walk collision mesh (no material); kept, hidden"
+   },
+   {
+    "what": "shell smoothed (Laplacian, 8 iterations): the stripes were the marching-cubes grid; 76% of the sampled shell vertices sat on its 0.125 m levels"
+   },
+   {
+    "what": "builder materials relit (unlit export tree -> Principled, same image and factor)",
+    "materials": 15
+   },
+   {
+    "what": "cave materials: palette albedo (_tint) on the scans' relief, wet gloss from _wet; iron and water fixed",
+    "tinted": 11,
+    "iron": 1,
+    "water": 0,
+    "ph_rock": 7,
+    "wall": "rock_surface",
+    "floor": "rock_ground"
+   },
+   {
+    "replaced": [
+     "um_ice_form_speleothem_ice"
+    ],
+    "why": "smooth builder cones and pillars -> rippled stalactites, rimmed stalagmites, columns (rebuilt in place); the rest of each object kept in an RF copy"
+   },
+   {
+    "what": "formations: 36 speleothems rebuilt (0 columns), 24 drops; the rest of 0 formation objects kept as built",
+    "objects": 3
+   },
+   {
+    "what": "rubble and scree at the wall foot: 108 stones, 0 fallen blocks (instanced)",
+    "objects": 8
+   },
+   {
+    "what": "tree roots through the roof near the mouth: 42 strands",
+    "objects": 1
+   },
+   {
+    "what": "dead grass and bracken at the wall foot in the mouth: 42 tufts",
+    "objects": 4
+   },
+   {
+    "what": "Lamp_0: an oil lamp on an iron crook (Spawn_undermere_ice)",
+    "objects": 2
+   },
+   {
+    "what": "Lamp_1: an oil lamp on an iron crook (Spawn_undermere_mouth_cutting)",
+    "objects": 2
+   },
+   {
+    "what": "the builder's light points as film lights: the gate lamp and 3 fill points (at most 10 W, a twentieth of a lamp)"
+   },
+   {
+    "what": "true rock displacement: 10 shell chunks near the cameras subdivided (simple, render level 1)"
+   },
+   {
+    "what": "story round: 0 lore props placed and contact-checked (<= 5 mm), 0 period devices, 3 story cameras",
+    "objects": 0
+   },
+   {
+    "what": "the night through the mouth: a cool moon spot from outside and a torn mist in the mouth",
+    "objects": 1
+   },
+   {
+    "what": "a thin damp haze through the section (depth)",
+    "objects": 1
+   }
+  ],
+  "kept": [
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     30.797,
+     136.439,
+     2.028
+    ],
+    "target": [
+     23.025,
+     134.546,
+     1.678
+    ],
+    "lens": 20.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     21.0,
+     130.5,
+     -1.2
+    ],
+    "target": [
+     17.0,
+     126.5,
+     -3.616
+    ],
+    "lens": 16.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     17.683,
+     127.774,
+     -2.744
+    ],
+    "target": [
+     20.281,
+     129.274,
+     -2.282
+    ],
+    "lens": 35.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     26.822,
+     135.613,
+     1.977
+    ],
+    "target": [
+     32.25,
+     136.5,
+     2.35
+    ],
+    "lens": 22.0
+   }
+  ],
+  "lights": [
+   {
+    "name": "RF_Underice_L_Moon_mouth",
+    "watts": 2600.0,
+    "note": "the night through the mouth"
+   },
+   {
+    "name": "RF_Underice_L_Lamp_Lamp_0",
+    "watts": 260.0,
+    "at": [
+     20.161,
+     129.482,
+     -2.074
+    ]
+   },
+   {
+    "name": "RF_Underice_L_Lamp_Lamp_1",
+    "watts": 260.0,
+    "at": [
+     25.653,
+     135.185,
+     1.629
+    ]
+   },
+   {
+    "name": "RF_Underice_L_Lamp_gate",
+    "watts": 90.0,
+    "at": [
+     31.75,
+     136.5,
+     2.5
+    ]
+   },
+   {
+    "name": "RF_Underice_L_Fill_0",
+    "watts": 0.6,
+    "at": [
+     11.0,
+     129.6,
+     3.1
+    ]
+   },
+   {
+    "name": "RF_Underice_L_Fill_1",
+    "watts": 1.5,
+    "at": [
+     22.009,
+     134.819,
+     -1.5
+    ]
+   },
+   {
+    "name": "RF_Underice_L_Fill_2",
+    "watts": 1.5,
+    "at": [
+     12.29,
+     126.376,
+     -3.5
+    ]
+   },
+   {
+    "name": "RF_Underice_L_Story_keyfill_StoryW_01_low",
+    "watts": 87.6,
+    "at": [
+     23.908,
+     131.754,
+     0.743
+    ]
+   }
+  ],
+  "notes": [
+   "straws: no calcite roof between 2.7 and 11 m over a walking floor",
+   "leftovers: no level floor at a wall clear of the walk nodes",
+   "camera Entrance: no view open for 7 m; the most open is 4.0 m",
+   "camera Wide: no view open for 10 m; the most open is 4.7 m",
+   "camera Group: no view open for 5 m; the most open is 3.7 m",
+   "storycam: shot 2 (entrance, arrival) not placed: a blank wall x9, subject blocked x8, outside the set x8",
+   "storycam: shot 3 (silhouette, grille) not placed: outside the set x14, against or inside geometry x4",
+   "storycam: shot 4 (high, pocket) not placed: outside the set x64",
+   "storycam: shot 5 (reveal, curtain) not placed: outside the set x106, against or inside geometry x4, subject blocked x2",
+   "story: not placed: sand_bucket (lost); grit (lost)",
+   "triangles in the project's meshes before: 117984",
+   "the section's walk GLB is the builder's own (light baked for the viewer); this file is for stills and film, lit by real lamps on the builder's lit-copy materials"
+  ]
+ },
+ "added_objects": 37,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_ots",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 37,
+  "tris": 167966,
+  "tris_with_instances": 221586
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 7,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "um_ice_chunk_11_16_3",
+     "top_share": 0.736,
+     "plane_share": 0.646,
+     "thing_share": 0.736,
+     "one_plane": false,
+     "median_m": 3.19
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "um_ice_chunk_12_16_4",
+     "top_share": 0.903,
+     "plane_share": 0.396,
+     "thing_share": 0.903,
+     "one_plane": false,
+     "median_m": 1.67
+    },
+    "RF_Cam_Group": {
+     "miss": 0.014,
+     "objects": 3,
+     "top_object": "um_ice_chunk_12_16_4",
+     "top_share": 0.951,
+     "plane_share": 0.431,
+     "thing_share": 0.951,
+     "one_plane": false,
+     "median_m": 1.93
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "um_ice_chunk_11_16_3",
+     "top_share": 0.826,
+     "plane_share": 0.465,
+     "thing_share": 0.826,
+     "one_plane": false,
+     "median_m": 1.58
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "um_ice_chunk_12_16_4",
+     "top_share": 0.924,
+     "plane_share": 0.41,
+     "thing_share": 0.924,
+     "one_plane": false,
+     "median_m": 1.52
+    },
+    "RF_Cam_Story_02_ots": {
+     "miss": 0.028,
+     "objects": 5,
+     "top_object": "um_ice_chunk_12_16_4",
+     "top_share": 0.882,
+     "plane_share": 0.486,
+     "thing_share": 0.882,
+     "one_plane": false,
+     "median_m": 2.47
+    },
+    "RF_Cam_Story_03_low": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "um_ice_chunk_11_16_3",
+     "top_share": 0.562,
+     "plane_share": 0.382,
+     "thing_share": 0.562,
+     "one_plane": false,
+     "median_m": 1.91
+    }
+   }
+  },
+  "materials": {
+   "objects": 44,
+   "materials": 30,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.3
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 47197605,
+ "polyhaven": [
+  {
+   "id": "rock_ground",
+   "type": "texture",
+   "title": "Rock Ground",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_ground",
+   "in_catalogue": true,
+   "files": [
+    "rock_ground_ao_2k.jpg",
+    "rock_ground_arm_2k.jpg",
+    "rock_ground_diff_2k.jpg",
+    "rock_ground_disp_2k.jpg",
+    "rock_ground_nor_gl_2k.jpg",
+    "rock_ground_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rock_surface",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_surface",
+   "in_catalogue": false,
+   "files": [
+    "rock_surface_ao_2k.jpg",
+    "rock_surface_arm_2k.jpg",
+    "rock_surface_diff_2k.jpg",
+    "rock_surface_disp_2k.jpg",
+    "rock_surface_nor_gl_2k.jpg",
+    "rock_surface_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 38 objects, 127887 triangles, 0 cameras",
+  "1s shell steps: 76% of the vertices of 6 chunks lie on a 0.125 m level in z (about 4 % would by chance)",
+  "3s step ok: smooth shell",
+  "4s section ice (ice): 13 shell chunks, 21 solid objects, 3 spawns, 2 portals, 3 traverse zones, 1 mouths",
+  "4s step ok: relight",
+  "4s ph_texture rock_surface: ao, arm, diff, disp, nor_gl, rough",
+  "4s ph_texture rock_ground: ao, arm, diff, disp, nor_gl, rough",
+  "9s step ok: cave materials",
+  "9s formation object um_ice_form_icicle_ice: 39 pieces",
+  "9s formation object um_ice_form_rock_ice: 4 pieces",
+  "9s formation object um_ice_form_speleothem_ice: 36 pieces",
+  "10s step ok: formations",
+  "10s step ok: rubble",
+  "10s note: straws: no calcite roof between 2.7 and 11 m over a walking floor",
+  "10s step ok: straws",
+  "10s step ok: drift timber",
+  "10s step ok: roots",
+  "10s step ok: mouth life",
+  "10s note: leftovers: no level floor at a wall clear of the walk nodes",
+  "10s step ok: leftovers",
+  "11s step ok: lamps",
+  "11s step ok: project lights",
+  "13s note: camera Entrance: no view open for 7 m; the most open is 4.0 m",
+  "13s note: camera Wide: no view open for 10 m; the most open is 4.7 m",
+  "13s note: camera Group: no view open for 5 m; the most open is 3.7 m",
+  "13s step ok: cameras",
+  "16s step ok: displacement",
+  "16s interface: found 0 devices: ",
+  "18s storycam: plan: 5 shots (7 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_low, RF_Cam_StoryW_02_ots, RF_Cam_StoryW_03_establishing, RF_Cam_Wide)",
+  "18s storycam: set 35.3 x 142.0 x 15.8 m, exterior, floor -8.85; 0 doors, 3 entries, 0 lights, 3 lamps, 0 mirrors",
+  "19s storycam: placed 0 of 4 shots (3529 rays)",
+  "19s note: story: not placed: sand_bucket (lost); grit (lost)",
+  "19s step ok: story",
+  "19s step ok: moon mouth",
+  "19s step ok: haze",
+  "20s checks: 7 cameras looked through, 0 re-aimed, 0 left out",
+  "20s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "20s saved refined.blend: 127887 -> 167966 triangles, 37 objects added"
+ ]
+}
