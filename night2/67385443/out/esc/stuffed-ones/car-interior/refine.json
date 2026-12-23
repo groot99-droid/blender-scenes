@@ -1,0 +1,499 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "stuffed-ones",
+ "scene": "stuffed-ones/car-interior",
+ "tag": "car_interior",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/stuffed-ones/car-interior/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 11:17:19",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 78.5,
+  "measure_after": 0.0,
+  "checks": 0.1,
+  "patch": 4.4,
+  "pack": 0.1,
+  "save": 0.6,
+  "total": 84.1
+ },
+ "tris_before": {
+  "objects": 20,
+  "tris": 240,
+  "tris_with_instances": 240
+ },
+ "script": "/workspace/job/refine/esc/stuffed_ones/refine_stuffed_ones.py",
+ "refine": {
+  "fits": {
+   "bag": {
+    "model_dims_m": [
+     0.6,
+     0.356,
+     0.459
+    ],
+    "box_m": [
+     0.6,
+     0.3,
+     0.3
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.8195,
+    "worst_side_ratio": 1.25
+   }
+  },
+  "changed": [
+   "door-left-lower -> bevelled solid, metal",
+   "door-right-lower -> bevelled solid, metal",
+   "floor -> floor as a dressed solid, fabric",
+   "roof -> ceiling body, fabric",
+   "pillar-left -> bevelled solid, fabric",
+   "pillar-right -> bevelled solid, fabric",
+   "dashboard -> bevelled solid, metal",
+   "front-seat-left -> bevelled solid, fabric",
+   "front-seat-right -> bevelled solid, fabric",
+   "front-back-left -> bevelled solid, fabric",
+   "front-back-right -> bevelled solid, fabric",
+   "console -> bevelled solid, metal",
+   "rear-bench -> bevelled solid, fabric",
+   "rear-back -> bevelled solid, fabric",
+   "mirror -> bevelled solid, metal",
+   "prop bag -> model jamies-bag",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 2 of 2 things the story leaves behind built and seated",
+   "story: black flecks lifted in 2 baked textures: Material_0 (metal flecks 0.7%), Material_0 (normal map 0.7% steep: strength 1.0 -> 0.3)",
+   "story cameras: 2 placed from 5 beats"
+  ],
+  "kept": [
+   "window-left: kept as built (emissive glass)",
+   "window-right: kept as built (emissive glass)",
+   "windshield: kept as built (emissive glass)",
+   "rear-window: kept as built (emissive glass)",
+   "ridgeway-road: sky backdrop, as built",
+   "pines-left: sky backdrop, as built",
+   "pines-right: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -0.0,
+     -0.332,
+     0.85
+    ],
+    "look_at": [
+     0.0,
+     0.175,
+     0.48
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "a1_car",
+    "why": "the whole room from its far corner",
+    "openness": -7.3
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -0.0,
+     -0.359,
+     0.64
+    ],
+    "look_at": [
+     0.0,
+     0.35,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "a1_car",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": -9.32
+   },
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_03_dutch"
+  ],
+  "lights": [
+   {
+    "scene": "a1_car",
+    "key": "sun-through-pines",
+    "type": "SUN",
+    "energy": 4.0,
+    "world_strength": 0.7,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "prop 'bag' moved +0.100 m to stand on what is under it",
+   "exposure: every scene +1.5 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "camera RF_Cam_Detail: no clear place found for it",
+   "still blockout primitives: window-left, window-right, windshield, rear-window",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 1 (establishing, place) not placed: mostly sky x16, straight up or down x16",
+   "storycam: shot 2 (entrance, arrival) not placed: below eye height x7, subject blocked x2",
+   "storycam: shot 4 (ots, road) not placed: subject blocked x84, outside the set x47, mostly sky x33",
+   "storycam: shot 6 (reflection, mirror) not placed: no candidates",
+   "storycam: shot 7 (high, mirror) not placed: outside the set x64",
+   "story: camera RF_Cam_Story_02_insert dropped (inside a closed mesh)",
+   "story contact: postcard seated on prop:bag (slid attempt 7); STILL CROSSES RF_car_interior_Prop_bag_jamies-bag; uneven support (80 mm) (sunk 0.0 mm, gap 0.0 mm)",
+   "contact audit: RF_car_interior_PropFit_bag sunk 0.0 mm, gap 0.0 mm crosses RF_car_interior_Solid_front-back-right, RF_car_interior_Story_postcard"
+  ]
+ },
+ "added_objects": 25,
+ "cameras": {
+  "kept": [
+   "a1_car"
+  ],
+  "added": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_03_dutch",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 23,
+  "tris": 82640,
+  "tris_with_instances": 82640
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 5,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_car_interior_Solid_roof",
+     "top_share": 0.431,
+     "plane_share": 0.5,
+     "thing_share": 0.25,
+     "one_plane": false,
+     "median_m": 0.64
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.014,
+     "objects": 10,
+     "top_object": "RF_car_interior_Solid_front-back-left",
+     "top_share": 0.326,
+     "plane_share": 0.611,
+     "thing_share": 0.326,
+     "one_plane": false,
+     "median_m": 0.45
+    },
+    "RF_Cam_Story_01_insert": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "RF_car_interior_Prop_bag_jamies-bag",
+     "top_share": 0.389,
+     "plane_share": 0.25,
+     "thing_share": 0.389,
+     "one_plane": false,
+     "median_m": 0.74
+    },
+    "RF_Cam_Story_03_dutch": {
+     "miss": 0.111,
+     "objects": 13,
+     "top_object": "bo-window-right",
+     "top_share": 0.292,
+     "plane_share": 0.618,
+     "thing_share": 0.292,
+     "one_plane": false,
+     "median_m": 1.72
+    },
+    "a1_car": {
+     "miss": 0.083,
+     "objects": 10,
+     "top_object": "RF_car_interior_Solid_roof",
+     "top_share": 0.278,
+     "plane_share": 0.375,
+     "thing_share": 0.25,
+     "one_plane": false,
+     "median_m": 0.81
+    }
+   }
+  },
+  "materials": {
+   "objects": 23,
+   "materials": 10,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.1
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/stuffed-ones/car-interior.json",
+  "ops": 57,
+  "done": 57,
+  "failed": [],
+  "notes": [
+   "op 4: 1 objects that were not named share these meshes and change too: RF_car_interior_Solid_front-seat-left",
+   "op 8: no surface to give a material (empties?), left alone: RF_Fix_PineA_1, RF_Fix_PineA_10, RF_Fix_PineA_2, RF_Fix_PineA_3 and 26 more",
+   "op 8: 1 objects that were not named share these meshes and change too: RF_car_interior_Solid_rear-bench",
+   "op 9: 1 objects that were not named share these meshes and change too: RF_car_interior_Solid_rear-bench",
+   "op 27: 14 objects that were not named share these meshes and change too: RF_Fix_ArmB_1, RF_Fix_Arm_1, RF_Fix_BarB_1, RF_Fix_BarB_2 and 10 more",
+   "op 55: RF_Cam_Fix_Map films story frame 1, like a1_car, the nearest camera",
+   "op 56: RF_Cam_Fix_Wheel films story frame 1, like RF_Cam_Fix_Map, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_Map",
+   "RF_Cam_Fix_Wheel",
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_03_dutch",
+   "RF_Cam_Wide",
+   "a1_car"
+  ],
+  "seconds": 4.4
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 87363584,
+ "polyhaven": [
+  {
+   "id": "brown_leather",
+   "type": "texture",
+   "title": "Brown Leather",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/brown_leather",
+   "in_catalogue": true,
+   "files": [
+    "brown_leather_ao_2k.jpg",
+    "brown_leather_arm_2k.jpg",
+    "brown_leather_diff_2k.jpg",
+    "brown_leather_disp_2k.jpg",
+    "brown_leather_nor_gl_2k.jpg",
+    "brown_leather_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "dirty_carpet",
+   "type": "texture",
+   "title": "Dirty Carpet",
+   "authors": "Rohit Seervi",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/dirty_carpet",
+   "in_catalogue": true,
+   "files": [
+    "dirty_carpet_ao_2k.jpg",
+    "dirty_carpet_arm_2k.jpg",
+    "dirty_carpet_diff_2k.jpg",
+    "dirty_carpet_disp_2k.jpg",
+    "dirty_carpet_nor_gl_2k.jpg",
+    "dirty_carpet_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "forest_floor",
+   "type": "texture",
+   "title": "Forest Floor",
+   "authors": "eye-candy.xyz",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/forest_floor",
+   "in_catalogue": true,
+   "files": [
+    "forest_floor_ao_2k.jpg",
+    "forest_floor_arm_2k.jpg",
+    "forest_floor_diff_2k.jpg",
+    "forest_floor_disp_2k.jpg",
+    "forest_floor_nor_gl_2k.jpg",
+    "forest_floor_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "gravel",
+   "type": "texture",
+   "title": "Gravel",
+   "authors": "Dimitrios Savva",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/gravel",
+   "in_catalogue": true,
+   "files": [
+    "gravel_diff_2k.jpg",
+    "gravel_disp_2k.jpg",
+    "gravel_nor_gl_2k.jpg",
+    "gravel_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "man-eater/cab-bench-seat",
+   "section": "esc_comfy",
+   "file": "cab-bench-seat.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "man-eater/dashboard",
+   "section": "esc_comfy",
+   "file": "dashboard.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/steering-wheel",
+   "section": "esc_comfy",
+   "file": "steering-wheel.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "pine_tall",
+   "section": "wdi_meshy",
+   "file": "pine_tall.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 30
+  },
+  {
+   "id": "stuffed-ones/jamies-bag",
+   "section": "esc_comfy",
+   "file": "jamies-bag.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/rucksack",
+   "section": "esc_comfy",
+   "file": "rucksack.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 28 objects, 240 triangles, 1 cameras",
+  "0s esc stuffed-ones/car-interior: interior, 22 pieces, 1 props, 1 scenes, tier 3",
+  "2s prop RF_car_interior_Prop_bag: 1 objects from jamies-bag.glb",
+  "2s props: 1 swapped, 0 without a usable model",
+  "76s interface: found 0 devices: ",
+  "76s storycam: plan: 14 shots (2 cameras kept: RF_Cam_Entrance, RF_Cam_Wide)",
+  "76s storycam: set 2.1 x 2.8 x 1.8 m, exterior, floor -0.00; 2 doors, 1 entries, 2 lights, 4 lamps, 0 mirrors",
+  "78s storycam: placed 3 of 14 shots (26920 rays)",
+  "79s checks: 5 cameras looked through, 0 re-aimed, 0 left out",
+  "79s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "79s patch 0 duplicate 1 copies of RF_car_interior_Solid_rear-bench: RF_Fix_Ground_1",
+  "79s patch 1 scale RF_Fix_Ground_1 by [100, 100, 0.22]",
+  "79s patch 2 duplicate 1 copies of RF_car_interior_Solid_front-seat-left: RF_Fix_Road_1",
+  "79s patch 3 scale RF_Fix_Road_1 by [7, 100, 0.25]",
+  "79s ph_texture gravel: diff, disp, nor_gl, rough",
+  "79s patch 4 texture gravel, 2 m, on RF_Fix_Road_1",
+  "80s prop RF_Fix_PineA_1: 1 objects from pine_tall.glb",
+  "80s patch 5 add_model 10 copies of prop pine_tall, 8.42 x 8.38 x 11.00 m: RF_Fix_PineA_1, RF_Fix_PineA_2, RF_Fix_PineA_3, RF_Fix_PineA_4 and 6 more",
+  "80s patch 6 add_model 12 copies of prop pine_tall, 3.96 x 4.29 x 7.50 m: RF_Fix_PineB_1, RF_Fix_PineB_2, RF_Fix_PineB_3, RF_Fix_PineB_4 and 8 more",
+  "80s patch 7 add_model 8 copies of prop pine_tall, 2.80 x 2.97 x 4.60 m: RF_Fix_PineC_1, RF_Fix_PineC_2, RF_Fix_PineC_3, RF_Fix_PineC_4 and 4 more",
+  "80s patch 8 material_new RF_Fix_PineGreen on RF_Fix_PineA_10_Mesh_0, RF_Fix_PineA_1_Mesh_0, RF_Fix_PineA_2_Mesh_0, RF_Fix_PineA_3_Mesh_0 and 27 more",
+  "80s ph_texture forest_floor: ao, arm, diff, disp, nor_gl, rough",
+  "80s patch 9 texture forest_floor, 3 m, on RF_Fix_Ground_1",
+  "80s patch 10 duplicate 1 copies of RF_car_interior_Solid_console: RF_Fix_MirrorCase_1",
+  "80s patch 11 scale RF_Fix_MirrorCase_1 by [1.32, 0.05, 0.29]",
+  "80s patch 12 duplicate 1 copies of RF_car_interior_Solid_console: RF_Fix_MirrorStem_1",
+  "80s patch 13 scale RF_Fix_MirrorStem_1 by [0.12, 0.05, 0.5]",
+  "80s patch 14 duplicate 1 copies of RF_car_interior_Solid_console: RF_Fix_Bar_1",
+  "80s patch 15 scale RF_Fix_Bar_1 by [0.5, 3.7, 0.16]",
+  "80s patch 16 duplicate 3 copies of RF_Fix_Bar_1: RF_Fix_BarB_1, RF_Fix_BarB_2, RF_Fix_BarB_3",
+  "80s patch 17 duplicate 1 copies of RF_car_interior_Solid_console: RF_Fix_Header_1",
+  "80s patch 18 scale RF_Fix_Header_1 by [7.6, 0.14, 0.25]",
+  "80s patch 19 duplicate 1 copies of RF_car_interior_Solid_console: RF_Fix_Post_1",
+  "80s patch 20 scale RF_Fix_Post_1 by [0.42, 0.2, 2.3]",
+  "80s patch 21 duplicate 3 copies of RF_Fix_Post_1: RF_Fix_PostB_1, RF_Fix_PostB_2, RF_Fix_PostB_3",
+  "80s patch 22 duplicate 1 copies of RF_car_interior_Solid_console: RF_Fix_Arm_1",
+  "80s patch 23 scale RF_Fix_Arm_1 by [0.4, 0.8, 0.2]",
+  "80s patch 24 duplicate 1 copies of RF_Fix_Arm_1: RF_Fix_ArmB_1",
+  "80s patch 25 duplicate 1 copies of RF_car_interior_Solid_console: RF_Fix_Firewall_1",
+  "80s patch 26 scale RF_Fix_Firewall_1 by [7.4, 0.1, 1.8]",
+  "80s patch 27 material_new RF_Fix_BlackVinyl on RF_car_interior_Solid_console",
+  "80s patch 28 material_new RF_Fix_MirrorGlass on RF_car_interior_Solid_mirror",
+  "80s ph_texture dirty_carpet: ao, arm, diff, disp, nor_gl, rough",
+  "80s patch 29 texture dirty_carpet, 0.8 m, on RF_car_interior_Solid_floor",
+  "80s ph_texture brown_leather: ao, arm, diff, disp, nor_gl, rough",
+  "80s patch 30 texture brown_leather, 0.8 m, on RF_car_interior_WallCore_door-left-lower, RF_car_interior_WallCore_door-right-lower",
+  "80s patch 31 hide 7 objects with what hangs on them (7): RF_car_interior_Solid_dashboard, RF_car_interior_Solid_front-seat-left, RF_car_interior_Solid_front-seat-right, RF_car_interior_Solid_front-back-left and 3 more",
+  "80s patch 32 hide 4 objects with what hangs on them (4): bo-windshield, bo-window-left, bo-window-right, bo-rear-window",
+  "80s patch 33 scale RF_car_interior_Solid_roof by [1, 0.84, 1]",
+  "80s patch 34 move RF_car_interior_Solid_roof to [0, -0.18, 1.3]",
+  "80s patch 35 scale RF_car_interior_Solid_pillar-left by [1, 1, 1.3]",
+  "80s patch 36 scale RF_car_interior_Solid_pillar-right by [1, 1, 1.3]",
+  "81s prop RF_Fix_Dash_1: 1 objects from dashboard.glb",
+  "81s patch 37 add_model 1 copies of prop man-eater/dashboard, 1.34 x 0.92 x 0.68 m: RF_Fix_Dash_1",
+  "81s patch 38 scale RF_Fix_Dash_1 by [1, 0.7, 1.02]",
+  "81s prop RF_Fix_Wheel_1: 1 objects from steering-wheel.glb",
+  "82s patch 39 add_model 1 copies of prop man-eater/steering-wheel, 0.40 x 0.30 x 0.23 m: RF_Fix_Wheel_1",
+  "82s patch 40 rotate RF_Fix_Wheel_1 euler [-25, 0, 180]",
+  "82s prop RF_Fix_FrontSeat_1: 1 objects from cab-bench-seat.glb",
+  "82s patch 41 add_model 2 copies of prop man-eater/cab-bench-seat, 0.62 x 0.53 x 0.55 m: RF_Fix_FrontSeat_1, RF_Fix_FrontSeat_2",
+  "82s patch 42 scale RF_Fix_FrontSeat_1 by [1, 1.32, 1.56]",
+  "82s patch 43 scale RF_Fix_FrontSeat_2 by [1, 1.32, 1.56]",
+  "82s patch 44 add_model 1 copies of prop man-eater/cab-bench-seat, 1.33 x 1.14 x 1.19 m: RF_Fix_RearSeat_1",
+  "82s patch 45 scale RF_Fix_RearSeat_1 by [1, 0.66, 0.74]",
+  "82s patch 46 move RF_car_interior_PropFit_bag, RF_car_interior_Story_postcard by [0.02, 0.062, 0.036]",
+  "82s patch 47 move RF_car_interior_Story_roadmap to [0.35, -0.56, 0.4465]",
+  "83s prop RF_Fix_Rucksack_1: 1 objects from rucksack.glb",
+  "83s patch 48 add_model 1 copies of prop stuffed-ones/rucksack, 0.40 x 0.35 x 0.42 m: RF_Fix_Rucksack_1",
+  "83s patch 49 light_set lt-a1_car-sky-fill",
+  "83s patch 50 light_set lt-a1_car-sun-through-pines",
+  "83s patch 51 camera_pose a1_car: position 1 of 3 accepted",
+  "83s patch 52 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "83s patch 53 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "83s patch 54 camera_pose RF_Cam_Story_03_dutch: position 1 of 3 accepted",
+  "83s patch 55 camera_add RF_Cam_Fix_Map: position 1 of 3 accepted",
+  "83s patch 56 camera_add RF_Cam_Fix_Wheel: position 1 of 3 accepted",
+  "83s patch car-interior.json: 57 of 57 ops done, 0 failed",
+  "84s saved refined.blend: 240 -> 82640 triangles, 25 objects added"
+ ]
+}
