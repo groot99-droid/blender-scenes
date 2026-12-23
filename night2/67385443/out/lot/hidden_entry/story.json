@@ -1,0 +1,135 @@
+{
+ "scene": "hidden_entry",
+ "family": "secret_ops",
+ "title": "The hidden entry",
+ "fixes": [],
+ "added": [],
+ "props": [
+  {
+   "id": "chalk",
+   "type": "note",
+   "status": "placed",
+   "objects": [
+    "RF_hidden_entry_Story_chalk"
+   ],
+   "mode": "wall",
+   "at": [
+    7.797,
+    -9.793,
+    1.391
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 1,
+   "what": "a note on the wall",
+   "seconds": 0.3
+  },
+  {
+   "id": "torch",
+   "type": "torch",
+   "status": "placed",
+   "objects": [
+    "RF_hidden_entry_Story_torch"
+   ],
+   "mode": "on",
+   "at": [
+    8.536,
+    -12.467,
+    1.195
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.7,
+   "tried": 1,
+   "what": "a torch on a crate",
+   "seconds": 1.5
+  },
+  {
+   "id": "map",
+   "type": "map",
+   "status": "placed",
+   "objects": [
+    "RF_hidden_entry_Story_map"
+   ],
+   "mode": "on",
+   "at": [
+    8.315,
+    -12.835,
+    1.195
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a hand-drawn map on a crate",
+   "seconds": 1.8
+  }
+ ],
+ "devices": [
+  {
+   "kind": "sign",
+   "sub": "sign",
+   "obj": "decor_signs",
+   "made": 0,
+   "center": [
+    -2.97,
+    -0.75,
+    2.66
+   ]
+  },
+  {
+   "kind": "sign",
+   "sub": "sign",
+   "obj": "decor_signs",
+   "made": 0,
+   "center": [
+    16.0,
+    -12.25,
+    2.66
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "passage",
+   "focus": [
+    "col:Floor_1",
+    "~^Floor"
+   ],
+   "resolved": "{'min': [-3.200000047683716, 1.1000001430511475, -0.30000001192092896], 'max': [3.200000047683716, 3.200000047683716, 0.0], 'label': 'collider Floor_1'}"
+  },
+  {
+   "id": "chalk",
+   "focus": [
+    "@prop:chalk"
+   ],
+   "resolved": "['RF_hidden_entry_Story_chalk']"
+  },
+  {
+   "id": "shelves",
+   "focus": [
+    "col:Shelf_1",
+    "~Shelf"
+   ],
+   "resolved": "{'min': [-2.5, 2.4000000953674316, 0.0], 'max': [2.5, 3.0, 2.0], 'label': 'collider Shelf_1'}"
+  },
+  {
+   "id": "torch",
+   "focus": [
+    "@prop:torch"
+   ],
+   "resolved": "['RF_hidden_entry_Story_torch']"
+  },
+  {
+   "id": "door",
+   "focus": [
+    "~DoorLeaf",
+    "col:Wall_1"
+   ],
+   "resolved": "['DoorLeaf_corridors_a']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_insert",
+  "RF_Cam_Story_02_ots"
+ ],
+ "seconds": 29.0
+}
