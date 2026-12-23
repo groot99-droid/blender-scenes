@@ -1,0 +1,164 @@
+{
+ "scene": "lobby",
+ "family": "hotel",
+ "title": "The hotel lobby, evening",
+ "fixes": [
+  {
+   "do": "retex",
+   "objs": [
+    "RF_Lobby_Table_00",
+    "RF_Lobby_Table_01",
+    "RF_Lobby_Table_02",
+    "RF_Lobby_Table_03",
+    "RF_Lobby_Table_04"
+   ],
+   "slots": 5,
+   "mat": "marble"
+  }
+ ],
+ "added": [],
+ "props": [
+  {
+   "id": "register",
+   "type": "letter",
+   "status": "placed",
+   "objects": [
+    "RF_lobby_Story_register"
+   ],
+   "mode": "on",
+   "at": [
+    -18.797,
+    25.483,
+    1.1
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 6,
+   "what": "the guest register, open",
+   "seconds": 4.1
+  },
+  {
+   "id": "bell",
+   "type": "bell",
+   "status": "placed",
+   "mode": "replace",
+   "objects": [
+    "RF_lobby_Story_bell"
+   ],
+   "penetration_mm": 0.0,
+   "what": "the reception bell, turned brass (the set's was faceted)"
+  },
+  {
+   "id": "prices",
+   "type": "card",
+   "status": "placed",
+   "objects": [
+    "RF_lobby_Story_prices"
+   ],
+   "mode": "on",
+   "at": [
+    -27.333,
+    16.384,
+    3.55
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "the dealers' price card on the loft table",
+   "seconds": 2.7
+  },
+  {
+   "id": "notice",
+   "type": "poster",
+   "status": "placed",
+   "objects": [
+    "RF_lobby_Story_notice"
+   ],
+   "mode": "wall",
+   "at": [
+    -12.097,
+    29.762,
+    1.459
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 1,
+   "what": "management notice by the stairs",
+   "seconds": 1.8
+  },
+  {
+   "id": "key",
+   "type": "keycard",
+   "status": "placed",
+   "objects": [
+    "RF_lobby_Story_key"
+   ],
+   "mode": "on",
+   "at": [
+    -11.288,
+    15.756,
+    0.38
+   ],
+   "penetration_mm": 0.3,
+   "gap_mm": 0.0,
+   "tried": 1,
+   "what": "a room key tag left on a sofa",
+   "seconds": 3.1
+  }
+ ],
+ "devices": [],
+ "beats": [
+  {
+   "id": "register",
+   "focus": [
+    "@prop:register"
+   ],
+   "resolved": "['RF_lobby_Story_register']"
+  },
+  {
+   "id": "keys",
+   "focus": [
+    "RF_Lobby_Keys_0",
+    "RF_Lobby_KeyBoard_0"
+   ],
+   "resolved": "['RF_Lobby_Keys_0']"
+  },
+  {
+   "id": "desk",
+   "focus": [
+    "@prop:bell"
+   ],
+   "resolved": "['RF_lobby_Story_bell']"
+  },
+  {
+   "id": "dealer",
+   "focus": [
+    "@prop:prices"
+   ],
+   "resolved": "['RF_lobby_Story_prices']"
+  },
+  {
+   "id": "notice",
+   "focus": [
+    "@prop:notice"
+   ],
+   "resolved": "['RF_lobby_Story_notice']"
+  },
+  {
+   "id": "clocks",
+   "focus": [
+    "Clock_Face_0",
+    "~Clock_Face"
+   ],
+   "resolved": "['Clock_Face_0']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_insert",
+  "RF_Cam_Story_02_reveal",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_insert"
+ ],
+ "seconds": 159.4
+}
