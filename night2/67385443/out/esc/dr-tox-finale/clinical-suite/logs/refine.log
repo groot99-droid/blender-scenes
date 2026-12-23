@@ -1,0 +1,161 @@
+00:02.031  blend            | Read blend: "/workspace/job/out/esc/dr-tox-finale/clinical-suite/built.blend"
+[rf    0s] built scene: 30 objects, 204 triangles, 2 cameras
+[rf    0s] esc dr-tox-finale/clinical-suite: interior, 8 pieces, 9 props, 2 scenes, tier 3
+09:31:41 | INFO: Data are loaded, start creating Blender stuff
+09:31:41 | INFO: Blender create Mesh node calibration-booth
+09:31:43 | INFO: glTF import finished in 1.65s
+[rf    8s] prop RF_clinical_suite_Prop_booth: 1 objects from calibration-booth.glb
+09:31:43 | INFO: Data are loaded, start creating Blender stuff
+09:31:43 | INFO: Blender create Mesh node printer-column
+09:31:45 | INFO: glTF import finished in 2.08s
+[rf   10s] prop RF_clinical_suite_Prop_column: 1 objects from printer-column.glb
+09:31:45 | INFO: Data are loaded, start creating Blender stuff
+09:31:45 | INFO: Blender create Mesh node treatment-chair
+09:31:46 | INFO: glTF import finished in 1.14s
+[rf   12s] prop RF_clinical_suite_Prop_chair-1: 1 objects from treatment-chair.glb
+09:31:47 | INFO: Data are loaded, start creating Blender stuff
+09:31:47 | INFO: Blender create Mesh node vial-rack
+09:31:47 | INFO: glTF import finished in 0.78s
+[rf   13s] prop RF_clinical_suite_Prop_rack: 1 objects from vial-rack.glb
+09:31:47 | INFO: Data are loaded, start creating Blender stuff
+09:31:47 | INFO: Blender create Mesh node iv-stand
+09:31:48 | INFO: glTF import finished in 0.61s
+[rf   13s] prop RF_clinical_suite_Prop_iv-1: 1 objects from iv-stand.glb
+[rf   13s] props: 9 swapped, 0 without a usable model
+[rf   14s] story: PROBLEM lore prop plaque42 left out: conform: the surface under it is too steep; ok; wall not flat under a corner
+[rf   14s] interface: found 0 devices: 
+[rf   14s] story: PROBLEM beat plaque: none of lore:plaque42 is in the set
+[rf   14s] storycam: plan: 17 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)
+[rf   15s] storycam: set 30.6 x 18.6 x 5.6 m, interior, floor -0.03; 1 doors, 2 entries, 2 lights, 2 lamps, 0 mirrors
+[rf   17s] storycam: placed 9 of 17 shots (10542 rays)
+[rf   17s] checks: 14 cameras looked through, 0 re-aimed, 0 left out
+[rf   17s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+[rf   17s] patch 0 duplicate 1 copies of RF_clinical_suite_WallCore_wall-w: RF_Fix_Spine_1
+[rf   17s] patch 1 duplicate 1 copies of RF_clinical_suite_Solid_duct-opening: RF_Fix_PierA_1
+[rf   17s] patch 2 scale RF_Fix_PierA_1 by [0.58, 0.58, 25]
+[rf   17s] patch 3 duplicate 9 copies of RF_Fix_PierA_1: RF_Fix_Pier_1, RF_Fix_Pier_2, RF_Fix_Pier_3, RF_Fix_Pier_4 and 5 more
+[rf   17s] patch 4 duplicate 1 copies of RF_clinical_suite_WallCore_wall-w: RF_Fix_BeamA_1
+[rf   17s] patch 5 scale RF_Fix_BeamA_1 by [1.2, 1, 0.09]
+[rf   17s] patch 6 duplicate 5 copies of RF_Fix_BeamA_1: RF_Fix_Beam_1, RF_Fix_Beam_2, RF_Fix_Beam_3, RF_Fix_Beam_4 and 1 more
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf   18s] ph_texture concrete_wall_008: ao, arm, diff, disp, nor_gl, rough
+[rf   18s] patch 7 texture concrete_wall_008, 3 m, on RF_clinical_suite_Wall_x-1515_-900_p_Plaster, RF_clinical_suite_Wall_x1515_-900_n_Plaster, RF_clinical_suite_Wall_y-915_-1500_p_Plaster, RF_clinical_suite_WallCore_wall-e and 21 more
+[rf   18s] patch 8 material_assign MAT_rf_dr_tox_finale_rf_mullion on RF_clinical_suite_Wall_x-1515_-900_p_Skirt_Moulding, RF_clinical_suite_Wall_x1515_-900_n_Skirt_Moulding, RF_clinical_suite_Wall_y-915_-1500_p_Skirt_Moulding
+[rf   18s] patch 9 duplicate 7 copies of RF_clinical_suite_Wall_x-1515_-900_p_Skirt_Moulding: RF_Fix_TraySpine_1, RF_Fix_TraySpine_2, RF_Fix_TraySpine_3, RF_Fix_TraySpine_4 and 3 more
+[rf   18s] patch 10 duplicate 1 copies of RF_clinical_suite_Solid_service-door: RF_Fix_BattenA_1
+[rf   18s] patch 11 scale RF_Fix_BattenA_1 by [12, 0.2, 0.0333]
+[rf   18s] patch 12 duplicate 11 copies of RF_Fix_BattenA_1: RF_Fix_Batten_1, RF_Fix_Batten_2, RF_Fix_Batten_3, RF_Fix_Batten_4 and 7 more
+[rf   18s] patch 13 material_new RF_Fix_BattenGlow on RF_Fix_BattenA_1, RF_Fix_Batten_1, RF_Fix_Batten_10, RF_Fix_Batten_11 and 8 more
+[rf   18s] patch 14 hide 1 objects with what hangs on them (1): RF_clinical_suite_Solid_service-door
+09:31:53 | INFO: Data are loaded, start creating Blender stuff
+09:31:53 | INFO: Blender create Mesh node service-door
+09:31:58 | INFO: glTF import finished in 4.78s
+[rf   23s] prop RF_Fix_Door_1: 1 objects from service-door.glb
+[rf   23s] patch 15 add_model 1 copies of prop dr-tox-fall/service-door, 0.26 x 1.34 x 2.30 m: RF_Fix_Door_1
+[rf   23s] patch 16 duplicate 5 copies of RF_clinical_suite_PropFit_chair-3: RF_Fix_Chair_1, RF_Fix_Chair_2, RF_Fix_Chair_3, RF_Fix_Chair_4 and 1 more
+[rf   23s] patch 17 duplicate 6 copies of RF_clinical_suite_PropFit_iv-1: RF_Fix_Drip_1, RF_Fix_Drip_2, RF_Fix_Drip_3, RF_Fix_Drip_4 and 2 more
+09:31:58 | INFO: Data are loaded, start creating Blender stuff
+09:31:58 | INFO: Blender create Mesh node bedside-patient-monitor
+09:32:01 | INFO: glTF import finished in 2.81s
+[rf   26s] prop RF_Fix_Monitor_1: 1 objects from bedside-patient-monitor.glb
+[rf   27s] patch 18 add_model 8 copies of prop dr-tox-finale/bedside-patient-monitor, 0.65 x 0.63 x 1.50 m: RF_Fix_Monitor_1, RF_Fix_Monitor_2, RF_Fix_Monitor_3, RF_Fix_Monitor_4 and 4 more
+09:32:02 | INFO: Data are loaded, start creating Blender stuff
+09:32:02 | INFO: Blender create Mesh node bench-rig
+09:32:05 | INFO: glTF import finished in 2.91s
+[rf   30s] prop RF_Fix_Rig_1: 1 objects from bench-rig.glb
+[rf   31s] patch 19 add_model 4 copies of prop dr-tox-rise/bench-rig, 1.24 x 0.69 x 1.35 m: RF_Fix_Rig_1, RF_Fix_Rig_2, RF_Fix_Rig_3, RF_Fix_Rig_4
+09:32:05 | INFO: Data are loaded, start creating Blender stuff
+09:32:05 | INFO: Blender create Mesh node clinic-table
+09:32:08 | INFO: glTF import finished in 3.00s
+[rf   34s] prop RF_Fix_Table_1: 1 objects from clinic-table.glb
+[rf   34s] patch 20 add_model 5 copies of prop dr-tox-fall/clinic-table, 1.20 x 0.80 x 1.04 m: RF_Fix_Table_1, RF_Fix_Table_2, RF_Fix_Table_3, RF_Fix_Table_4 and 1 more
+09:32:09 | INFO: Data are loaded, start creating Blender stuff
+09:32:09 | INFO: Blender create Mesh node bay-chair
+09:32:11 | INFO: glTF import finished in 2.26s
+[rf   37s] prop RF_Fix_Seat_1: 1 objects from bay-chair.glb
+[rf   37s] patch 21 add_model 5 copies of prop dr-tox-rise/bay-chair, 0.92 x 0.90 x 0.95 m: RF_Fix_Seat_1, RF_Fix_Seat_2, RF_Fix_Seat_3, RF_Fix_Seat_4 and 1 more
+09:32:12 | INFO: Data are loaded, start creating Blender stuff
+09:32:12 | INFO: Blender create Mesh node tube-light-bar
+09:32:14 | INFO: glTF import finished in 2.01s
+[rf   39s] prop RF_Fix_WallTube_1: 1 objects from tube-light-bar.glb
+[rf   39s] patch 22 add_model 4 copies of prop dr-tox-fall/tube-light-bar, 1.10 x 0.12 x 0.53 m: RF_Fix_WallTube_1, RF_Fix_WallTube_2, RF_Fix_WallTube_3, RF_Fix_WallTube_4
+09:32:14 | INFO: Data are loaded, start creating Blender stuff
+09:32:14 | INFO: Blender create Mesh node archive-cabinet
+09:32:17 | INFO: glTF import finished in 3.14s
+[rf   43s] prop RF_Fix_Files_1: 1 objects from archive-cabinet.glb
+[rf   43s] patch 23 add_model 6 copies of prop dr-tox-rise/archive-cabinet, 0.64 x 0.78 x 1.65 m: RF_Fix_Files_1, RF_Fix_Files_2, RF_Fix_Files_3, RF_Fix_Files_4 and 2 more
+09:32:18 | INFO: Data are loaded, start creating Blender stuff
+09:32:18 | INFO: Blender create Mesh node low.008
+09:32:19 | INFO: Blender create Mesh node Circle.001
+09:32:19 | INFO: Blender create Mesh node Circle
+09:32:19 | INFO: glTF import finished in 1.03s
+[rf   44s] prop RF_Fix_Plant_1: 3 objects from potted_plant_02.glb
+[rf   45s] patch 24 add_model 3 copies of library ph/potted_plant_02, 1.17 x 1.09 x 1.40 m: RF_Fix_Plant_1, RF_Fix_Plant_2, RF_Fix_Plant_3
+09:32:19 | INFO: Data are loaded, start creating Blender stuff
+09:32:19 | INFO: Blender create Mesh node switchboard-console
+09:32:22 | INFO: glTF import finished in 2.24s
+[rf   47s] prop RF_Fix_Switchboard_1: 1 objects from switchboard-console.glb
+[rf   48s] patch 25 add_model 4 copies of prop dr-tox-finale/switchboard-console, 0.82 x 1.15 x 2.00 m: RF_Fix_Switchboard_1, RF_Fix_Switchboard_2, RF_Fix_Switchboard_3, RF_Fix_Switchboard_4
+09:32:22 | INFO: Data are loaded, start creating Blender stuff
+09:32:22 | INFO: Blender create Mesh node lab-console
+09:32:24 | INFO: glTF import finished in 1.90s
+[rf   50s] prop RF_Fix_Console_1: 1 objects from lab-console.glb
+[rf   50s] patch 26 add_model 2 copies of prop lira-calyx/lab-console, 1.80 x 1.07 x 1.55 m: RF_Fix_Console_1, RF_Fix_Console_2
+09:32:24 | INFO: Data are loaded, start creating Blender stuff
+09:32:24 | INFO: Blender create Mesh node vat-unit
+09:32:26 | INFO: glTF import finished in 1.53s
+[rf   51s] prop RF_Fix_Vat_1: 1 objects from vat-unit.glb
+[rf   52s] patch 27 add_model 4 copies of prop dr-tox-rise/vat-unit, 0.79 x 0.67 x 1.70 m: RF_Fix_Vat_1, RF_Fix_Vat_2, RF_Fix_Vat_3, RF_Fix_Vat_4
+[rf   52s] patch 28 move RF_clinical_suite_PropFit_rack to [-3.0, -8.67, 0]
+[rf   52s] patch 29 duplicate 3 copies of RF_clinical_suite_PropFit_rack: RF_Fix_Rack_1, RF_Fix_Rack_2, RF_Fix_Rack_3
+09:32:26 | INFO: Data are loaded, start creating Blender stuff
+09:32:26 | INFO: Blender create Mesh node steel-shelving-rack
+09:32:28 | INFO: glTF import finished in 1.52s
+[rf   53s] prop RF_Fix_Shelving_1: 1 objects from steel-shelving-rack.glb
+[rf   53s] patch 30 add_model 2 copies of prop dr-tox-fall/steel-shelving-rack, 1.32 x 1.07 x 2.10 m: RF_Fix_Shelving_1, RF_Fix_Shelving_2
+09:32:28 | INFO: Data are loaded, start creating Blender stuff
+09:32:28 | INFO: Blender create Mesh node shielded-locker
+09:32:34 | INFO: glTF import finished in 5.73s
+[rf   59s] prop RF_Fix_Locker_1: 1 objects from shielded-locker.glb
+[rf   62s] patch 31 add_model 4 copies of prop dr-tox-finale/shielded-locker, 0.84 x 0.73 x 1.90 m: RF_Fix_Locker_1, RF_Fix_Locker_2, RF_Fix_Locker_3, RF_Fix_Locker_4
+09:32:36 | INFO: Data are loaded, start creating Blender stuff
+09:32:36 | INFO: Blender create Mesh node rcc-terminal
+09:32:42 | INFO: glTF import finished in 5.19s
+[rf   67s] prop RF_Fix_Terminal_1: 1 objects from rcc-terminal.glb
+[rf   68s] patch 32 add_model 2 copies of prop dr-tox-rise/rcc-terminal, 1.09 x 0.97 x 1.30 m: RF_Fix_Terminal_1, RF_Fix_Terminal_2
+[rf   68s] patch 33 light_set lt-s3_clinical_suite-window-day
+[rf   68s] patch 34 light_set lt-s3_clinical_suite-amber-room, lt-s3_suite_printer-amber-room
+[rf   68s] patch 35 light_add RF_Fix_Light_Day1 AREA 450
+[rf   68s] patch 36 light_add RF_Fix_Light_Day2 AREA 450
+[rf   68s] patch 37 light_add RF_Fix_Light_Gallery1 AREA 230
+[rf   68s] patch 38 light_add RF_Fix_Light_Gallery2 AREA 230
+[rf   68s] patch 39 light_add RF_Fix_Light_Lab1 AREA 260
+[rf   68s] patch 40 light_add RF_Fix_Light_Lab2 AREA 260
+[rf   68s] patch 41 light_add RF_Fix_Light_Lab3 AREA 260
+[rf   68s] patch 42 light_add RF_Fix_Light_Amber1 POINT 30
+[rf   69s] patch 43 light_add RF_Fix_Light_Amber2 POINT 30
+[rf   69s] patch 44 light_add RF_Fix_Light_Amber3 POINT 30
+[rf   69s] patch 45 light_add RF_Fix_Light_Amber4 POINT 30
+[rf   69s] patch 46 light_add RF_Fix_Light_BoothGlow AREA 110
+[rf   69s] patch 47 light_add RF_Fix_Light_ColumnBlue POINT 70
+[rf   69s] patch 48 exposure -1.20 -> -0.60
+[rf   74s] patch 49 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf   75s] patch 50 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf   75s] patch 51 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted
+[rf   76s] patch 52 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted
+[rf   77s] patch 53 camera_pose RF_Cam_Story_04_leading: position 1 of 3 accepted
+[rf   77s] patch 54 camera_pose RF_Cam_Story_05_insert: position 1 of 2 accepted
+[rf   78s] patch 55 camera_pose RF_Cam_Story_08_dutch: position 1 of 3 accepted
+[rf   78s] patch 56 camera_pose RF_Cam_Detail: position 1 of 3 accepted
+[rf   78s] patch 57 camera_pose s3_clinical_suite: position 1 of 3 accepted
+[rf   79s] patch 58 camera_pose s3_suite_printer: position 1 of 3 accepted
+[rf   79s] patch 59 camera_add RF_Cam_Fix_Booth: position 1 of 3 accepted
+[rf   79s] patch clinical-suite.json: 60 of 60 ops done, 0 failed
+Info: Packed 10 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   81s] saved refined.blend: 204 -> 1164798 triangles, 69 objects added
+[rf   81s] REFINE OK dr-tox-finale/clinical-suite in 81s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
