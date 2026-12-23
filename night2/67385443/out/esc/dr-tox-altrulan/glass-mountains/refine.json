@@ -1,0 +1,808 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "dr-tox-altrulan",
+ "scene": "dr-tox-altrulan/glass-mountains",
+ "tag": "glass_mountains",
+ "tier": 2,
+ "built": "/workspace/job/out/esc/dr-tox-altrulan/glass-mountains/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 07:17:56",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.1,
+  "refine": 1074.7,
+  "measure_after": 0.6,
+  "checks": 180.4,
+  "patch": 331.8,
+  "pack": 0.0,
+  "save": 2.0,
+  "total": 1590.2
+ },
+ "tris_before": {
+  "objects": 16,
+  "tris": 304,
+  "tris_with_instances": 304
+ },
+ "script": "/workspace/job/refine/esc/dr_tox_altrulan/refine_dr_tox_altrulan.py",
+ "refine": {
+  "fits": {
+   "mast-1": {
+    "model_dims_m": [
+     7.864,
+     5.833,
+     18.0
+    ],
+    "box_m": [
+     1.6,
+     1.6,
+     18.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.3822,
+    "worst_side_ratio": 2.62
+   },
+   "mast-2": {
+    "model_dims_m": [
+     7.864,
+     5.833,
+     18.0
+    ],
+    "box_m": [
+     1.6,
+     1.6,
+     18.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.3822,
+    "worst_side_ratio": 2.62
+   },
+   "mast-3": {
+    "model_dims_m": [
+     7.864,
+     5.833,
+     18.0
+    ],
+    "box_m": [
+     1.6,
+     1.6,
+     18.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.3822,
+    "worst_side_ratio": 2.62
+   },
+   "cart": {
+    "model_dims_m": [
+     2.0,
+     1.42,
+     1.492
+    ],
+    "box_m": [
+     2.0,
+     1.2,
+     1.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.8792,
+    "worst_side_ratio": 1.14
+   },
+   "stone": {
+    "model_dims_m": [
+     0.799,
+     0.766,
+     1.399
+    ],
+    "box_m": [
+     1.0,
+     0.6,
+     1.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0007,
+    "worst_side_ratio": 1.28
+   },
+   "bells": {
+    "model_dims_m": [
+     4.0,
+     1.68,
+     3.287
+    ],
+    "box_m": [
+     4.0,
+     4.0,
+     3.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.2953,
+    "worst_side_ratio": 1.84
+   },
+   "board": {
+    "model_dims_m": [
+     1.8,
+     0.741,
+     0.892
+    ],
+    "box_m": [
+     1.8,
+     0.6,
+     0.5
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.7683,
+    "worst_side_ratio": 1.37
+   }
+  },
+  "changed": [
+   "crown-floor -> poured slabs with saw cuts",
+   "plaza -> floor as a dressed solid, stone",
+   "plain -> part of the ground sheet (soil)",
+   "road -> part of the ground sheet (asphalt)",
+   "tower-1 -> family construction",
+   "tower-2 -> family construction",
+   "tower-3 -> family construction",
+   "vine-face -> bevelled solid, paint",
+   "crown-arch -> bevelled solid, glass",
+   "road markings: 14 painted dashes and lines",
+   "prop mast-1 -> model trellis-mast",
+   "prop mast-2 -> model trellis-mast",
+   "prop mast-3 -> model trellis-mast",
+   "prop cart -> model pilgrim-handcart",
+   "prop stone -> model way-stone",
+   "prop bells -> model bell-frame",
+   "prop board -> model morris-bench",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "dressing: 13 catalogue models set down in the cameras' views",
+   "film-set clutter: 202 pieces lying on the floors",
+   "story: 2 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 8 story cameras"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     13.508,
+     -29.161,
+     3.2
+    ],
+    "look_at": [
+     5.333,
+     -10.0,
+     1.0
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_mountains_foot",
+    "why": "the place from a little above head height",
+    "openness": 9.95
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     2.616,
+     -16.616,
+     1.88
+    ],
+    "look_at": [
+     0.0,
+     -14.0,
+     0.77
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_mountains_foot",
+    "why": "close on 'stone' (2 interactions)",
+    "openness": 6.67
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     -38.0,
+     1.6
+    ],
+    "look_at": [
+     0,
+     30,
+     40
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s3_mountains_foot",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 10.5
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     -1.883,
+     -24.748,
+     2.1
+    ],
+    "look_at": [
+     5.333,
+     -10.0,
+     0.5
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "s3_mountains_foot",
+    "why": "the largest group of props (3: mast-2, cart, stone)",
+    "openness": 9.36
+   },
+   "RF_Cam_Story_01_entrance",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_establishing",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_low",
+   "RF_Cam_Story_07_high",
+   "RF_Cam_Story_08_low"
+  ],
+  "lights": [
+   {
+    "scene": "s3_mountains_foot",
+    "key": "sun",
+    "type": "SUN",
+    "energy": 3.0,
+    "world_strength": 0.6,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s3_pilgrims_gather",
+    "key": "sun",
+    "type": "SUN",
+    "energy": 2.6,
+    "world_strength": 0.6,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s3_mountains_climb",
+    "key": "sun",
+    "type": "SUN",
+    "energy": 2.4,
+    "world_strength": 0.55,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s3_summit_night",
+    "key": "city-glow",
+    "type": "AREA",
+    "energy": 300,
+    "world_strength": 0.12,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s3_mountains_summit",
+    "key": "dawn",
+    "type": "SUN",
+    "energy": 3.2,
+    "world_strength": 0.5,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "prop 'cart' moved +0.084 m to stand on what is under it",
+   "prop 'stone' moved +0.105 m to stand on what is under it",
+   "exposure: every scene +1.2 stops on the project's rig value (the rig was matched to white proxies)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "story: lore prop waystone_words left out: conform: surface under it steps 800 mm (an edge); conform: the surface under it is too steep; ok; wall not flat under a corner",
+   "story: lore prop pack_cloth left out: surface under it steps 697 mm (an edge); the surface under it is too steep",
+   "storycam: shot 4 (silhouette, masts) not placed: no candidates",
+   "storycam: shot 7 (ots, cart) not placed: subject share 1.00 off x114, subject share 0.57 off x8, no near shape at the frame's side x8"
+  ]
+ },
+ "added_objects": 113,
+ "cameras": {
+  "kept": [
+   "s3_mountains_climb",
+   "s3_mountains_foot",
+   "s3_mountains_summit",
+   "s3_pilgrims_gather",
+   "s3_summit_night"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_entrance",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_establishing",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_low",
+   "RF_Cam_Story_07_high",
+   "RF_Cam_Story_08_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 51,
+  "tris": 2625180,
+  "tris_with_instances": 8658460
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 7,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_glass_mountains_Solid_plaza",
+     "top_share": 0.715,
+     "plane_share": 0.764,
+     "thing_share": 0.715,
+     "one_plane": false,
+     "median_m": 5.31
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.104,
+     "objects": 6,
+     "top_object": "RF_glass_mountains_Solid_vine-face",
+     "top_share": 0.403,
+     "plane_share": 0.431,
+     "thing_share": 0.403,
+     "one_plane": false,
+     "median_m": 85.59
+    },
+    "RF_Cam_Group": {
+     "miss": 0.042,
+     "objects": 11,
+     "top_object": "RF_glass_mountains_Ground",
+     "top_share": 0.444,
+     "plane_share": 0.653,
+     "thing_share": 0.194,
+     "one_plane": false,
+     "median_m": 20.63
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.111,
+     "objects": 10,
+     "top_object": "RF_glass_mountains_Ground",
+     "top_share": 0.479,
+     "plane_share": 0.604,
+     "thing_share": 0.181,
+     "one_plane": false,
+     "median_m": 20.08
+    },
+    "RF_Cam_Story_01_entrance": {
+     "miss": 0.035,
+     "objects": 8,
+     "top_object": "RF_glass_mountains_Solid_plaza",
+     "top_share": 0.347,
+     "plane_share": 0.479,
+     "thing_share": 0.347,
+     "one_plane": false,
+     "median_m": 19.03
+    },
+    "RF_Cam_Story_02_low": {
+     "miss": 0.444,
+     "objects": 7,
+     "top_object": "RF_glass_mountains_Tower_tower-2",
+     "top_share": 0.236,
+     "plane_share": 0.347,
+     "thing_share": 0.236,
+     "one_plane": false,
+     "median_m": 67.13
+    },
+    "RF_Cam_Story_03_establishing": {
+     "miss": 0.139,
+     "objects": 9,
+     "top_object": "RF_glass_mountains_Ground",
+     "top_share": 0.472,
+     "plane_share": 0.556,
+     "thing_share": 0.167,
+     "one_plane": false,
+     "median_m": 41.69
+    }
+   }
+  },
+  "materials": {
+   "objects": 59,
+   "materials": 33,
+   "fallback_given": {
+    "count": 8,
+    "list": [
+     {
+      "object": "RF_glass_mountains_Dust_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_glass_mountains_Dust_0_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_glass_mountains_Dust_1_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_glass_mountains_Dust_1_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_glass_mountains_Grit_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_glass_mountains_Grit_0_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_glass_mountains_Grit_1_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_glass_mountains_Grit_1_1",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [
+   "camera check stopped at its time limit: 7 of 17 cameras checked, the rest left as they are"
+  ],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 180.4
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/dr-tox-altrulan/glass-mountains.json",
+  "ops": 31,
+  "done": 31,
+  "failed": [],
+  "notes": [
+   "op 29: RF_Cam_Fix_Camp films story frame 2, like RF_Cam_Story_04_insert, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_Camp",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_entrance",
+   "RF_Cam_Story_03_establishing",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_low",
+   "RF_Cam_Story_07_high",
+   "RF_Cam_Story_08_low",
+   "RF_Cam_Wide",
+   "s3_mountains_climb",
+   "s3_mountains_summit",
+   "s3_pilgrims_gather",
+   "s3_summit_night"
+  ],
+  "seconds": 331.7
+ },
+ "unpacked_images": [],
+ "linked_libraries": [
+  "/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/fern_02/fern_02_1k.blend"
+ ],
+ "refined_bytes": 143080802,
+ "polyhaven": [
+  {
+   "id": "fern_02",
+   "type": "model",
+   "title": "Fern 02",
+   "authors": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/fern_02",
+   "in_catalogue": true,
+   "files": [
+    "fern_02_1k.blend"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "dr-tox-altrulan/bell-frame",
+   "section": "esc_comfy",
+   "file": "bell-frame.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-altrulan/morris-bench",
+   "section": "esc_comfy",
+   "file": "morris-bench.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-altrulan/pilgrim-handcart",
+   "section": "esc_comfy",
+   "file": "pilgrim-handcart.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-altrulan/sleeping-mat",
+   "section": "esc_comfy",
+   "file": "sleeping-mat.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "dr-tox-altrulan/trellis-mast",
+   "section": "esc_comfy",
+   "file": "trellis-mast.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "dr-tox-altrulan/way-stone",
+   "section": "esc_comfy",
+   "file": "way-stone.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-fall/dented-bucket",
+   "section": "esc_comfy",
+   "file": "dented-bucket.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "dr-tox-fall/market-stall",
+   "section": "esc_comfy",
+   "file": "market-stall.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "dr-tox-fall/sandbag-pile",
+   "section": "esc_comfy",
+   "file": "sandbag-pile.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "dr-tox-fall/water-drum",
+   "section": "esc_comfy",
+   "file": "water-drum.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "dr-tox-finale/long-wooden-bench",
+   "section": "esc_comfy",
+   "file": "long-wooden-bench.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-finale/march-handcart",
+   "section": "esc_comfy",
+   "file": "march-handcart.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-finale/tarp-tent",
+   "section": "esc_comfy",
+   "file": "tarp-tent.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 8
+  },
+  {
+   "id": "dr-tox-rise/road-flare",
+   "section": "esc_comfy",
+   "file": "road-flare.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-rise/supply-crate",
+   "section": "esc_comfy",
+   "file": "supply-crate.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 9
+  },
+  {
+   "id": "dr-tox-rise/water-drum",
+   "section": "esc_comfy",
+   "file": "water-drum.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "endless-temple/campfire-ring",
+   "section": "esc_comfy",
+   "file": "campfire-ring.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "fern_02",
+   "section": "polyhaven",
+   "file": "fern_02_1k.blend",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 8
+  },
+  {
+   "id": "heartstream/river-boulder",
+   "section": "esc_comfy",
+   "file": "river-boulder.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 6
+  },
+  {
+   "id": "ph/tree_small_02",
+   "section": "library",
+   "file": "tree_small_02.glb",
+   "source": "Khronos glTF Blender I/O v4.4.56",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 8
+  },
+  {
+   "id": "wdi_ext/storm_lantern",
+   "section": "library",
+   "file": "storm_lantern.glb",
+   "source": "Khronos glTF Blender I/O v5.2.40",
+   "licence": "owner's own (Meshy, owner's account); CREDITS row needed",
+   "count": 1
+  }
+ ],
+ "warnings": [
+  "checks: camera check stopped at its time limit: 7 of 17 cameras checked, the rest left as they are",
+  "the file links 1 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/fern_02/fern_02_1k.blend"
+ ],
+ "log": [
+  "1s built scene: 39 objects, 304 triangles, 5 cameras",
+  "1s esc dr-tox-altrulan/glass-mountains: exterior, 9 pieces, 7 props, 5 scenes, tier 2",
+  "25s ground: 595 x 796 lines, 470842 quads, fine 0.12 m within 8 m of the cameras, coarse 0.44 m",
+  "28s prop RF_glass_mountains_Prop_mast-1: 1 objects from trellis-mast.glb",
+  "31s prop RF_glass_mountains_Prop_cart: 1 objects from pilgrim-handcart.glb",
+  "32s prop RF_glass_mountains_Prop_stone: 1 objects from way-stone.glb",
+  "34s prop RF_glass_mountains_Prop_bells: 1 objects from bell-frame.glb",
+  "36s prop RF_glass_mountains_Prop_board: 1 objects from morris-bench.glb",
+  "36s props: 7 swapped, 0 without a usable model",
+  "38s prop RF_glass_mountains_Floor_sandbag-pile_0: 1 objects from sandbag-pile.glb",
+  "41s prop RF_glass_mountains_Floor_supply-crate_0: 1 objects from supply-crate.glb",
+  "42s prop RF_glass_mountains_Floor_water-drum_0: 1 objects from water-drum.glb",
+  "46s prop RF_glass_mountains_Floor_dented-bucket_0: 1 objects from dented-bucket.glb",
+  "49s prop RF_glass_mountains_Floor_road-flare_0: 1 objects from road-flare.glb",
+  "934s story: PROBLEM lore prop waystone_words left out: conform: surface under it steps 800 mm (an edge); conform: the surface under it is too steep; ok; wall not flat under a corner",
+  "1071s story: PROBLEM lore prop pack_cloth left out: surface under it steps 697 mm (an edge); the surface under it is too steep",
+  "1072s interface: found 0 devices: ",
+  "1072s storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "1072s storycam: set 160.6 x 120.6 x 110.6 m, exterior, floor 0.01; 0 doors, 5 entries, 1 lights, 0 lamps, 0 mirrors",
+  "1075s storycam: placed 8 of 16 shots (6148 rays)",
+  "1256s checks: 7 cameras looked through, 0 re-aimed, 0 left out",
+  "1256s checks: 0 images relinked, 0 missing, 8 objects given a fallback material, 0 black materials",
+  "1256s WARNING checks: camera check stopped at its time limit: 7 of 17 cameras checked, the rest left as they are",
+  "1256s patch 0 hide 1 objects with what hangs on them (1): RF_glass_mountains_Haze",
+  "1256s patch 1 hide 1 objects with what hangs on them (1): RF_glass_mountains_Solid_vine-face",
+  "1257s patch 2 hide 5 objects with what hangs on them (5): RF_glass_mountains_Litter0, RF_glass_mountains_Litter1, RF_glass_mountains_Litter2, RF_glass_mountains_Litter3 and 1 more",
+  "1257s patch 3 hide 2 objects with what hangs on them (6): RF_glass_mountains_FloorFit_road-flare_0, RF_glass_mountains_FloorFit_road-flare_1",
+  "1257s patch 4 duplicate 28 copies of RF_glass_mountains_PropFit_mast-1: RF_Fix_VineMid_1, RF_Fix_VineMid_2, RF_Fix_VineMid_3, RF_Fix_VineMid_4 and 24 more",
+  "1257s patch 5 duplicate 16 copies of RF_glass_mountains_PropFit_mast-1: RF_Fix_VineWest_1, RF_Fix_VineWest_2, RF_Fix_VineWest_3, RF_Fix_VineWest_4 and 12 more",
+  "1257s patch 6 duplicate 18 copies of RF_glass_mountains_PropFit_mast-1: RF_Fix_VineEast_1, RF_Fix_VineEast_2, RF_Fix_VineEast_3, RF_Fix_VineEast_4 and 14 more",
+  "1270s patch 7 duplicate 4 copies of RF_glass_mountains_PropFit_mast-1: RF_Fix_Avenue_1, RF_Fix_Avenue_2, RF_Fix_Avenue_3, RF_Fix_Avenue_4",
+  "1270s patch 8 duplicate 9 copies of RF_glass_mountains_PropFit_mast-1: RF_Fix_CrownVine_1, RF_Fix_CrownVine_2, RF_Fix_CrownVine_3, RF_Fix_CrownVine_4 and 5 more",
+  "1272s prop RF_Fix_Tent_1: 1 objects from tarp-tent.glb",
+  "1283s patch 9 add_model 6 copies of prop dr-tox-finale/tarp-tent, 5.38 x 5.36 x 3.20 m: RF_Fix_Tent_1, RF_Fix_Tent_2, RF_Fix_Tent_3, RF_Fix_Tent_4 and 2 more",
+  "1284s prop RF_Fix_Stall_1: 1 objects from market-stall.glb",
+  "1287s patch 10 add_model 3 copies of prop dr-tox-fall/market-stall, 2.74 x 1.71 x 2.50 m: RF_Fix_Stall_1, RF_Fix_Stall_2, RF_Fix_Stall_3",
+  "1289s prop RF_Fix_Cart_1: 1 objects from march-handcart.glb",
+  "1293s patch 11 add_model 2 copies of prop dr-tox-finale/march-handcart, 1.91 x 2.19 x 1.40 m: RF_Fix_Cart_1, RF_Fix_Cart_2",
+  "1294s prop RF_Fix_Fire_1: 1 objects from campfire-ring.glb",
+  "1296s patch 12 add_model 1 copies of prop endless-temple/campfire-ring, 1.39 x 1.40 x 0.38 m: RF_Fix_Fire_1",
+  "1300s prop RF_Fix_Bench_1: 1 objects from long-wooden-bench.glb",
+  "1305s patch 13 add_model 2 copies of prop dr-tox-finale/long-wooden-bench, 2.00 x 0.69 x 0.93 m: RF_Fix_Bench_1, RF_Fix_Bench_2",
+  "1320s patch 14 add_model 5 copies of prop dr-tox-rise/supply-crate, 1.28 x 1.04 x 0.71 m: RF_Fix_Crate_1, RF_Fix_Crate_2, RF_Fix_Crate_3, RF_Fix_Crate_4 and 1 more",
+  "1323s prop RF_Fix_Drum_1: 1 objects from water-drum.glb",
+  "1326s patch 15 add_model 3 copies of prop dr-tox-fall/water-drum, 0.57 x 0.45 x 0.90 m: RF_Fix_Drum_1, RF_Fix_Drum_2, RF_Fix_Drum_3",
+  "1328s prop RF_Fix_Tree_1: 1 objects from tree_small_02.glb",
+  "1330s patch 16 add_model 8 copies of library ph/tree_small_02, 5.68 x 8.43 x 9.00 m: RF_Fix_Tree_1, RF_Fix_Tree_2, RF_Fix_Tree_3, RF_Fix_Tree_4 and 4 more",
+  "1332s prop RF_Fix_Boulder_1: 1 objects from river-boulder.glb",
+  "1341s patch 17 add_model 6 copies of prop heartstream/river-boulder, 2.20 x 2.19 x 2.01 m: RF_Fix_Boulder_1, RF_Fix_Boulder_2, RF_Fix_Boulder_3, RF_Fix_Boulder_4 and 2 more",
+  "1341s prop RF_Fix_Fern_1: 4 objects from fern_02_1k.blend",
+  "1349s patch 18 add_model 8 copies of prop fern_02, 3.69 x 3.22 x 0.80 m: RF_Fix_Fern_1, RF_Fix_Fern_2, RF_Fix_Fern_3, RF_Fix_Fern_4 and 4 more",
+  "1350s patch 19 add_model 2 copies of prop dr-tox-finale/tarp-tent, 4.76 x 4.68 x 2.90 m: RF_Fix_CrownTent_1, RF_Fix_CrownTent_2",
+  "1351s prop RF_Fix_Mat_1: 1 objects from sleeping-mat.glb",
+  "1356s patch 20 add_model 3 copies of prop dr-tox-altrulan/sleeping-mat, 2.17 x 1.71 x 0.39 m: RF_Fix_Mat_1, RF_Fix_Mat_2, RF_Fix_Mat_3",
+  "1357s patch 21 add_model 2 copies of prop dr-tox-rise/supply-crate, 1.13 x 0.88 x 0.64 m: RF_Fix_CrownCrate_1, RF_Fix_CrownCrate_2",
+  "1357s prop RF_Fix_CrownLantern_1: 1 objects from storm_lantern.glb",
+  "1358s patch 22 add_model 1 copies of library wdi_ext/storm_lantern, 0.22 x 0.20 x 0.45 m: RF_Fix_CrownLantern_1",
+  "1358s patch 23 light_add RF_Fix_Light_CrownLamp POINT 70",
+  "1400s patch 24 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "1445s patch 25 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "1479s patch 26 camera_pose RF_Cam_Story_03_establishing: position 1 of 3 accepted",
+  "1523s patch 27 camera_pose s3_mountains_climb: position 1 of 2 accepted",
+  "1559s patch 28 camera_pose RF_Cam_Story_04_insert: position 1 of 3 accepted",
+  "1588s patch 29 camera_add RF_Cam_Fix_Camp: position 1 of 3 accepted",
+  "1588s patch 30 camera_skip RF_Cam_Story_02_low, s3_mountains_foot: only tower tops, or the same frame as the entrance view",
+  "1588s patch glass-mountains.json: 31 of 31 ops done, 0 failed",
+  "1588s WARNING the file links 1 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/fern_02/fern_02_1k.blend",
+  "1590s saved refined.blend: 304 -> 2625180 triangles, 113 objects added"
+ ]
+}
