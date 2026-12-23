@@ -1,0 +1,501 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "man-eater",
+ "scene": "man-eater/room-below",
+ "tag": "room_below",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/man-eater/room-below/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 04:17:50",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 72.0,
+  "measure_after": 0.1,
+  "checks": 2.6,
+  "pack": 0.0,
+  "save": 0.5,
+  "total": 75.4
+ },
+ "tris_before": {
+  "objects": 15,
+  "tris": 180,
+  "tris_with_instances": 180
+ },
+ "script": "/workspace/job/refine/esc/man_eater/refine_man_eater.py",
+ "refine": {
+  "fits": {
+   "door": {
+    "model_dims_m": [
+     2.323,
+     0.529,
+     2.2
+    ],
+    "box_m": [
+     1.1,
+     0.1,
+     2.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.0,
+    "fit_mode": "height"
+   },
+   "cot": {
+    "model_dims_m": [
+     1.575,
+     2.0,
+     1.181
+    ],
+    "box_m": [
+     0.9,
+     2.0,
+     0.6
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6621,
+    "worst_side_ratio": 1.51
+   },
+   "pump": {
+    "model_dims_m": [
+     0.3,
+     0.295,
+     0.706
+    ],
+    "box_m": [
+     0.3,
+     0.3,
+     0.3
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.7558,
+    "worst_side_ratio": 1.78,
+    "fit_mode": "mean"
+   },
+   "sheet-table": {
+    "model_dims_m": [
+     0.916,
+     2.0,
+     1.024
+    ],
+    "box_m": [
+     0.8,
+     2.0,
+     0.9
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9154,
+    "worst_side_ratio": 1.09
+   },
+   "drip-stand": {
+    "model_dims_m": [
+     0.725,
+     0.606,
+     1.9
+    ],
+    "box_m": [
+     0.5,
+     0.5,
+     1.9
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.45
+   }
+  },
+  "changed": [
+   "door -> catalogue model heavy-door-square-window (x1.00)",
+   "door-window -> catalogue model heavy-door-square-window (x1.00)",
+   "cot -> catalogue model empty-cot (x0.66)",
+   "pump -> catalogue model small-steel-pump (x0.76)",
+   "wall-west -> bevelled solid, ceramic",
+   "wall-east -> bevelled solid, ceramic",
+   "wall-south -> bevelled solid, ceramic",
+   "wall-north-left -> bevelled solid, ceramic",
+   "wall-north-lintel -> bevelled solid, ceramic",
+   "wall-north-right -> bevelled solid, ceramic",
+   "floor -> floor as a dressed solid, ceramic",
+   "ceiling -> ceiling body, ceramic",
+   "light-panel -> bevelled solid, glow",
+   "prop sheet-table -> model sheet-covered-table",
+   "prop drip-stand -> model tube-stand",
+   "film dressing: grit on 2 floor patch(es)",
+   "film dressing: scraps on 2 floor patch(es)",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: 1 of 1 things the story leaves behind built and seated",
+   "story: black flecks lifted in 7 baked textures: Material_0.001 (metal flecks 1.0%), Material_0.001 (normal map 0.2% steep: strength 1.0 -> 0.3), Material_0 (normal map 0.5% steep: strength 1.0 -> 0.3), Material_0 (unwelded bake: inside shown in its own colour), Material_0.004 (normal map 1.1% steep: strength 1.0 -> 0.3), Material_0.003 (normal map 0.5% steep: strength 1.0 -> 0.3)",
+   "story cameras: 5 placed from 5 beats",
+   "contact fix: RF_room_below_PropFit_sheet-table lifted 1 mm out of RF_room_below_Solid_floor"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     1.7,
+     1.604,
+     1.775
+    ],
+    "look_at": [
+     -0.175,
+     -0.15,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "e_zoo_wake",
+    "why": "the whole room from its far corner",
+    "openness": 4.55
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     0.15,
+     1.075,
+     2.145
+    ],
+    "look_at": [
+     1.2,
+     -0.6,
+     1.045
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "e_zoo_wake",
+    "why": "close on 'drip-stand' (0 interactions)",
+    "openness": 3.77
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     1.0,
+     1.663,
+     1.59
+    ],
+    "look_at": [
+     -0.35,
+     -0.3,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "e_zoo_wake",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": -1.55
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_high"
+  ],
+  "lights": [
+   {
+    "scene": "e_zoo_wake",
+    "key": "surgical",
+    "type": "AREA",
+    "energy": 600,
+    "world_strength": 0.6,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "exposure: every scene +0.6 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 4 (insert, drip) not placed: subject not met by the centre ray x96, against or inside geometry x7, outside the set x2",
+   "storycam: shot 7 (insert, chart) not placed: subject cut by the frame edge x37, against or inside geometry x16, something in front of the clue x8"
+  ]
+ },
+ "added_objects": 51,
+ "cameras": {
+  "kept": [
+   "e_zoo_wake"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 25,
+  "tris": 403051,
+  "tris_with_instances": 561611
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 9,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.014,
+     "objects": 6,
+     "top_object": "RF_room_below_Solid_floor",
+     "top_share": 0.264,
+     "plane_share": 0.333,
+     "thing_share": 0.16,
+     "one_plane": false,
+     "median_m": 3.72
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_room_below_WallCore_wall-south",
+     "top_share": 0.396,
+     "plane_share": 0.403,
+     "thing_share": 0.097,
+     "one_plane": false,
+     "median_m": 4.15
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 11,
+     "top_object": "RF_room_below_WallCore_wall-south",
+     "top_share": 0.299,
+     "plane_share": 0.319,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 4.23
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.0,
+     "objects": 13,
+     "top_object": "RF_room_below_Solid_floor",
+     "top_share": 0.389,
+     "plane_share": 0.417,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 3.93
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.007,
+     "objects": 10,
+     "top_object": "RF_room_below_Solid_floor",
+     "top_share": 0.299,
+     "plane_share": 0.326,
+     "thing_share": 0.062,
+     "one_plane": false,
+     "median_m": 3.97
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 1,
+     "top_object": "RF_room_below_Model_door_heavy-door-square-window",
+     "top_share": 1.0,
+     "plane_share": 0.771,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 0.64,
+     "blank": "one object (RF_room_below_Model_door_heavy-door-square-window) fills 100% of the frame"
+    },
+    "RF_Cam_Story_04_low": {
+     "miss": 0.007,
+     "objects": 11,
+     "top_object": "RF_room_below_WallCore_wall-east",
+     "top_share": 0.542,
+     "plane_share": 0.562,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 3.75
+    },
+    "RF_Cam_Story_05_high": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "RF_room_below_Solid_floor",
+     "top_share": 0.361,
+     "plane_share": 0.389,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 3.61
+    },
+    "e_zoo_wake": {
+     "miss": 0.0,
+     "objects": 14,
+     "top_object": "RF_room_below_WallCore_wall-east",
+     "top_share": 0.243,
+     "plane_share": 0.514,
+     "thing_share": 0.097,
+     "one_plane": false,
+     "median_m": 4.36
+    }
+   }
+  },
+  "materials": {
+   "objects": 33,
+   "materials": 15,
+   "fallback_given": {
+    "count": 8,
+    "list": [
+     {
+      "object": "RF_room_below_Grit_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_room_below_Grit_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_room_below_Grit_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_room_below_Grit_floor_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_room_below_Scraps_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_room_below_Scraps_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_room_below_Scraps_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_room_below_Scraps_floor_1_1",
+      "kind": "ground"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [
+   "1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_03_insert"
+  ],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 2.6
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 28823270,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "man-eater/empty-cot",
+   "section": "esc_comfy",
+   "file": "empty-cot.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/heavy-door-square-window",
+   "section": "esc_comfy",
+   "file": "heavy-door-square-window.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/sheet-covered-table",
+   "section": "esc_comfy",
+   "file": "sheet-covered-table.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/small-steel-pump",
+   "section": "esc_comfy",
+   "file": "small-steel-pump.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/tube-stand",
+   "section": "esc_comfy",
+   "file": "tube-stand.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [
+  "checks: 1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_03_insert"
+ ],
+ "log": [
+  "0s built scene: 18 objects, 180 triangles, 1 cameras",
+  "0s esc man-eater/room-below: interior, 13 pieces, 2 props, 1 scenes, tier 3",
+  "1s prop RF_room_below_Model_door: 1 objects from heavy-door-square-window.glb",
+  "3s prop RF_room_below_Model_cot: 1 objects from empty-cot.glb",
+  "4s prop RF_room_below_Model_pump: 1 objects from small-steel-pump.glb",
+  "7s prop RF_room_below_Prop_sheet-table: 1 objects from sheet-covered-table.glb",
+  "8s prop RF_room_below_Prop_drip-stand: 1 objects from tube-stand.glb",
+  "8s props: 2 swapped, 0 without a usable model",
+  "68s interface: found 0 devices: ",
+  "68s storycam: plan: 14 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "68s storycam: set 5.6 x 5.6 x 3.6 m, interior, floor 0.00; 1 doors, 1 entries, 1 lights, 2 lamps, 0 mirrors",
+  "70s storycam: placed 5 of 14 shots (19971 rays)",
+  "75s checks: 9 cameras looked through, 0 re-aimed, 0 left out",
+  "75s checks: 0 images relinked, 0 missing, 8 objects given a fallback material, 0 black materials",
+  "75s WARNING checks: 1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_03_insert",
+  "75s saved refined.blend: 180 -> 403051 triangles, 51 objects added"
+ ]
+}
