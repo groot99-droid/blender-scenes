@@ -1,0 +1,576 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "store_levels",
+ "scene": "store_itn_street",
+ "tag": "store_itn_street",
+ "tier": 2,
+ "built": "/workspace/job/out/lot/store_itn_street/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 09:43:56",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 309.5,
+  "measure_after": 0.0,
+  "checks": 0.8,
+  "patch": 57.7,
+  "pack": 0.1,
+  "save": 1.8,
+  "total": 370.4
+ },
+ "tris_before": {
+  "objects": 52,
+  "tris": 424528,
+  "tris_with_instances": 424528
+ },
+ "script": "/workspace/job/refine/lot/store_levels/refine_store_levels.py",
+ "refine": {
+  "changed": [
+   "beyond the set: open ground to the horizon, 60 town blocks in the distance, a few windows lit (the set no longer floats in the void)",
+   "6 story cameras (storycam: establishing, entrance, the beats street, lights, gate, news, extras)",
+   "4 more cameras of our own: the story subjects storycam could not frame, then eye-level views down the longest sightlines (RF_Cam_Beat_street, RF_Cam_Beat_lights, RF_Cam_Beat_gate, RF_Cam_Set_00)",
+   "6 unlit LowPolyProp materials (flat emission) now lit surfaces: painted metal and plastic with shading and a fine bump",
+   "7 parked cars are Meshy models now (hatchbacks, saloons, estates, a pickup, vans) at the game's own footprints; 9 low-poly car objects to RF_replaced",
+   "the flat near-black SR_Road sheet (coplanar with the textured City_asphalt, the two flickering into a black void) to RF_replaced: the road is the textured tarmac now",
+   "2 tarmac/paving materials wet after rain: darker (x0.5), with mirror-wet streaks and damp patches instead of one sheen",
+   "4 tarmac/paving materials wet after rain: darker (x0.55), with mirror-wet streaks and damp patches instead of one sheen",
+   "28 puddles standing on the asphalt and paving (mirror-still water, ragged edges)",
+   "260 pieces of litter (cans, cups, wrappers, cigarette ends, receipts) on the ground",
+   "120 wet leaves stuck to the ground",
+   "9 bin bags heaped by the bins",
+   "surface life spliced into 28 of the scene's 37 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "world: a dusk sky gradient at strength 0.75 (the game's world kept as World)",
+   "film light: the sun (RF_StoreItnStreet_Light_Sun) lowered to 6 degrees, warm, three-quarters against the main view for rim light and long shadows, 1.4 strength; the sky's fill cut to 100%",
+   "5 lamps lit inside the glowing fittings (street lamps, porch lights): they light the ground round them",
+   "1 dark window glass material(s) made glossy: the panes mirror the sky and the street",
+   "neon, lit windows and glowing signs brighter (4 shader nodes x2.2): the evening shows them",
+   "the street's lit windows dimmed to a third (2 shader nodes): they were all the same blown-out white",
+   "1 more cameras of our own: the story subjects storycam could not frame, then eye-level views down the longest sightlines (RF_Cam_Beat_gate)"
+  ],
+  "kept": [
+   "every project object (the levels' art, doors, colliders, zones, the CCTV housings): none deleted or renamed; the replaced cars are in RF_replaced"
+  ],
+  "cameras": [
+   "RF_Cam_Story_01_entrance",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_silhouette",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_dutch",
+   "RF_Cam_Story_06_reveal",
+   "RF_Cam_Beat_street",
+   "RF_Cam_Beat_lights",
+   "RF_Cam_Set_00"
+  ],
+  "lights": [
+   {
+    "name": "RF_StoreItnStreet_Light_Sun",
+    "kind": "SUN",
+    "role": "key (film: low, warm, against the view)",
+    "watts": 1.4
+   }
+  ],
+  "notes": [
+   "scene read: 52 meshes, 37 materials, 3 colliders from COL_ objects (0 wall, 0 floor, 0 ceiling, 0 step, 3 furniture boxes), 0 layout points",
+   "set cameras: 196 grid points (step 3.0 m, z 9.00), 196 on a floor, 43 pass the floor/ceiling test, 42 clear, 42 with a view over 6 m; 6 RF cameras already",
+   "cameras looked through and removed: RF_Cam_Beat_gate (inside a mesh)",
+   "set cameras: 196 grid points (step 3.0 m, z 9.00), 192 on a floor, 40 pass the floor/ceiling test, 39 clear, 39 with a view over 6 m; 9 RF cameras already",
+   "cameras looked through and removed: RF_Cam_Beat_gate (inside a mesh)",
+   "cameras after the look-through: RF_Cam_Beat_lights, RF_Cam_Beat_street, RF_Cam_Set_00, RF_Cam_Story_01_entrance, RF_Cam_Story_02_insert, RF_Cam_Story_03_silhouette, RF_Cam_Story_04_low, RF_Cam_Story_05_dutch, RF_Cam_Story_06_reveal",
+   "time of day: dusk after rain, the sky's last light, neon and lit windows carrying the street",
+   "no Meshy call made; models used are the Meshy catalogue already on the box (lot_*.glb)"
+  ]
+ },
+ "added_objects": 309,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Beat_lights",
+   "RF_Cam_Beat_street",
+   "RF_Cam_Set_00",
+   "RF_Cam_Story_01_entrance",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_silhouette",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_dutch",
+   "RF_Cam_Story_06_reveal"
+  ]
+ },
+ "tris_after": {
+  "objects": 325,
+  "tris": 795676,
+  "tris_with_instances": 796396
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 9,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Beat_lights": {
+     "miss": 0.0,
+     "objects": 13,
+     "top_object": "City_brick",
+     "top_share": 0.479,
+     "plane_share": 0.66,
+     "thing_share": 0.076,
+     "one_plane": false,
+     "median_m": 16.46
+    },
+    "RF_Cam_Beat_street": {
+     "miss": 0.0,
+     "objects": 16,
+     "top_object": "City_walk",
+     "top_share": 0.243,
+     "plane_share": 0.368,
+     "thing_share": 0.243,
+     "one_plane": false,
+     "median_m": 7.77
+    },
+    "RF_Cam_Set_00": {
+     "miss": 0.0,
+     "objects": 20,
+     "top_object": "City_asphalt",
+     "top_share": 0.181,
+     "plane_share": 0.354,
+     "thing_share": 0.181,
+     "one_plane": false,
+     "median_m": 13.99
+    },
+    "RF_Cam_Story_01_entrance": {
+     "miss": 0.0,
+     "objects": 15,
+     "top_object": "RF_StoreItnStreet_Car_02_part00",
+     "top_share": 0.312,
+     "plane_share": 0.368,
+     "thing_share": 0.312,
+     "one_plane": false,
+     "median_m": 4.44
+    },
+    "RF_Cam_Story_02_insert": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "City_walk",
+     "top_share": 0.375,
+     "plane_share": 0.382,
+     "thing_share": 0.375,
+     "one_plane": false,
+     "median_m": 2.22
+    },
+    "RF_Cam_Story_03_silhouette": {
+     "miss": 0.0,
+     "objects": 14,
+     "top_object": "City_brick",
+     "top_share": 0.208,
+     "plane_share": 0.333,
+     "thing_share": 0.181,
+     "one_plane": false,
+     "median_m": 17.77
+    },
+    "RF_Cam_Story_04_low": {
+     "miss": 0.0,
+     "objects": 16,
+     "top_object": "SR_NewsBox",
+     "top_share": 0.271,
+     "plane_share": 0.278,
+     "thing_share": 0.271,
+     "one_plane": false,
+     "median_m": 2.65
+    },
+    "RF_Cam_Story_05_dutch": {
+     "miss": 0.0,
+     "objects": 21,
+     "top_object": "City_brick",
+     "top_share": 0.188,
+     "plane_share": 0.271,
+     "thing_share": 0.16,
+     "one_plane": false,
+     "median_m": 13.17
+    },
+    "RF_Cam_Story_06_reveal": {
+     "miss": 0.0,
+     "objects": 14,
+     "top_object": "SR_BuildingL",
+     "top_share": 0.208,
+     "plane_share": 0.444,
+     "thing_share": 0.208,
+     "one_plane": false,
+     "median_m": 8.46
+    }
+   }
+  },
+  "materials": {
+   "objects": 329,
+   "materials": 58,
+   "fallback_given": {
+    "count": 4,
+    "list": [
+     {
+      "object": "RF_StoreItnStreet_Flakes_Leaf_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_StoreItnStreet_Flakes_Leaf_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_StoreItnStreet_Flakes_Leaf_2",
+      "kind": "default"
+     },
+     {
+      "object": "RF_StoreItnStreet_Flakes_Leaf_3",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 0.8
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/lot/store_itn_street.json",
+  "ops": 67,
+  "done": 67,
+  "failed": [],
+  "notes": [
+   "op 14: 2 objects that were not named share these meshes and change too: RF_Fix_FrontA_2, SR_BuildingL",
+   "op 15: 2 objects that were not named share these meshes and change too: RF_Fix_FrontA_1, SR_BuildingL",
+   "op 16: 2 objects that were not named share these meshes and change too: RF_Fix_FrontB_2, SR_BuildingR",
+   "op 17: 2 objects that were not named share these meshes and change too: RF_Fix_FrontB_1, SR_BuildingR",
+   "op 18: 2 objects that were not named share these meshes and change too: RF_Fix_FrontC_2, SR_Tower",
+   "op 19: 2 objects that were not named share these meshes and change too: RF_Fix_FrontC_1, SR_Tower"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Beat_lights",
+   "RF_Cam_Beat_street",
+   "RF_Cam_Set_00",
+   "RF_Cam_Story_01_entrance",
+   "RF_Cam_Story_03_silhouette",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_dutch",
+   "RF_Cam_Story_06_reveal"
+  ],
+  "seconds": 57.7
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 212323966,
+ "polyhaven": [
+  {
+   "id": "brown_brick_02",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/brown_brick_02",
+   "in_catalogue": false,
+   "files": [
+    "brown_brick_02_ao_2k.jpg",
+    "brown_brick_02_arm_2k.jpg",
+    "brown_brick_02_diff_2k.jpg",
+    "brown_brick_02_disp_2k.jpg",
+    "brown_brick_02_nor_gl_2k.jpg",
+    "brown_brick_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "concrete_pavement",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/concrete_pavement",
+   "in_catalogue": false,
+   "files": [
+    "concrete_pavement_ao_2k.jpg",
+    "concrete_pavement_arm_2k.jpg",
+    "concrete_pavement_diff_2k.jpg",
+    "concrete_pavement_disp_2k.jpg",
+    "concrete_pavement_nor_gl_2k.jpg",
+    "concrete_pavement_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "concrete_wall_008",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/concrete_wall_008",
+   "in_catalogue": false,
+   "files": [
+    "concrete_wall_008_ao_2k.jpg",
+    "concrete_wall_008_arm_2k.jpg",
+    "concrete_wall_008_diff_2k.jpg",
+    "concrete_wall_008_disp_2k.jpg",
+    "concrete_wall_008_nor_gl_2k.jpg",
+    "concrete_wall_008_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "red_brick_03",
+   "type": "texture",
+   "title": "Red Brick 03",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/red_brick_03",
+   "in_catalogue": true,
+   "files": [
+    "red_brick_03_ao_2k.jpg",
+    "red_brick_03_arm_2k.jpg",
+    "red_brick_03_diff_2k.jpg",
+    "red_brick_03_disp_2k.jpg",
+    "red_brick_03_nor_gl_2k.jpg",
+    "red_brick_03_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "dr-tox-finale/long-wooden-bench",
+   "section": "esc_comfy",
+   "file": "long-wooden-bench.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "dr-tox-finale/water-kiosk",
+   "section": "esc_comfy",
+   "file": "water-kiosk.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lot_builders_skip",
+   "section": "scp_sets",
+   "file": "lot_builders_skip.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lot_phone_kiosk",
+   "section": "scp_sets",
+   "file": "lot_phone_kiosk.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "lot_pillar_postbox",
+   "section": "scp_sets",
+   "file": "lot_pillar_postbox.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "ph/Television_01",
+   "section": "library",
+   "file": "Television_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 12
+  },
+  {
+   "id": "ph/boombox",
+   "section": "library",
+   "file": "boombox.glb",
+   "source": "Khronos glTF Blender I/O v3.6.27",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 11
+  },
+  {
+   "id": "ph/potted_plant_01",
+   "section": "library",
+   "file": "potted_plant_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 12
+  },
+  {
+   "id": "ph/street_lamp_01",
+   "section": "library",
+   "file": "street_lamp_01.glb",
+   "source": "Khronos glTF Blender I/O v4.0.44",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 9
+  },
+  {
+   "id": "ph/tree_small_02",
+   "section": "library",
+   "file": "tree_small_02.glb",
+   "source": "Khronos glTF Blender I/O v4.4.56",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 6
+  },
+  {
+   "id": "ph/wooden_display_shelves_01",
+   "section": "library",
+   "file": "wooden_display_shelves_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 11
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 56 objects, 424528 triangles, 0 cameras",
+  "0s note: scene read: 52 meshes, 37 materials, 3 colliders from COL_ objects (0 wall, 0 floor, 0 ceiling, 0 step, 3 furniture boxes), 0 layout points",
+  "0s changed: beyond the set: open ground to the horizon, 60 town blocks in the distance, a few windows lit (the set no longer floats in the void)",
+  "0s storycam: plan: 14 shots (0 cameras kept: none)",
+  "1s storycam: set 32.0 x 78.0 x 45.0 m, interior, floor 9.58; 3 doors, 0 entries, 0 lights, 3 lamps, 0 mirrors",
+  "8s storycam: placed 6 of 14 shots (40150 rays)",
+  "8s changed: 6 story cameras (storycam: establishing, entrance, the beats street, lights, gate, news, extras)",
+  "8s note: set cameras: 196 grid points (step 3.0 m, z 9.00), 196 on a floor, 43 pass the floor/ceiling test, 42 clear, 42 with a view over 6 m; 6 RF cameras already",
+  "8s changed: 4 more cameras of our own: the story subjects storycam could not frame, then eye-level views down the longest sightlines (RF_Cam_Beat_street, RF_Cam_Beat_lights, RF_Cam_Beat_gate, RF_Cam_Set_00)",
+  "8s changed: 6 unlit LowPolyProp materials (flat emission) now lit surfaces: painted metal and plastic with shading and a fine bump",
+  "307s changed: 7 parked cars are Meshy models now (hatchbacks, saloons, estates, a pickup, vans) at the game's own footprints; 9 low-poly car objects to RF_replaced",
+  "307s changed: the flat near-black SR_Road sheet (coplanar with the textured City_asphalt, the two flickering into a black void) to RF_replaced: the road is the textured tarmac now",
+  "307s changed: 2 tarmac/paving materials wet after rain: darker (x0.5), with mirror-wet streaks and damp patches instead of one sheen",
+  "307s changed: 4 tarmac/paving materials wet after rain: darker (x0.55), with mirror-wet streaks and damp patches instead of one sheen",
+  "307s changed: 28 puddles standing on the asphalt and paving (mirror-still water, ragged edges)",
+  "307s changed: 260 pieces of litter (cans, cups, wrappers, cigarette ends, receipts) on the ground",
+  "307s changed: 120 wet leaves stuck to the ground",
+  "309s changed: 9 bin bags heaped by the bins",
+  "309s changed: surface life spliced into 28 of the scene's 37 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "309s changed: world: a dusk sky gradient at strength 0.75 (the game's world kept as World)",
+  "309s changed: film light: the sun (RF_StoreItnStreet_Light_Sun) lowered to 6 degrees, warm, three-quarters against the main view for rim light and long shadows, 1.4 strength; the sky's fill cut to 100%",
+  "309s changed: 5 lamps lit inside the glowing fittings (street lamps, porch lights): they light the ground round them",
+  "309s changed: 1 dark window glass material(s) made glossy: the panes mirror the sky and the street",
+  "309s changed: neon, lit windows and glowing signs brighter (4 shader nodes x2.2): the evening shows them",
+  "309s changed: the street's lit windows dimmed to a third (2 shader nodes): they were all the same blown-out white",
+  "309s note: cameras looked through and removed: RF_Cam_Beat_gate (inside a mesh)",
+  "310s note: set cameras: 196 grid points (step 3.0 m, z 9.00), 192 on a floor, 40 pass the floor/ceiling test, 39 clear, 39 with a view over 6 m; 9 RF cameras already",
+  "310s changed: 1 more cameras of our own: the story subjects storycam could not frame, then eye-level views down the longest sightlines (RF_Cam_Beat_gate)",
+  "310s note: cameras looked through and removed: RF_Cam_Beat_gate (inside a mesh)",
+  "310s note: cameras after the look-through: RF_Cam_Beat_lights, RF_Cam_Beat_street, RF_Cam_Set_00, RF_Cam_Story_01_entrance, RF_Cam_Story_02_insert, RF_Cam_Story_03_silhouette, RF_Cam_Story_04_low, RF_Cam_Story_05_dutch, RF_Cam_Story_06_reveal",
+  "310s note: time of day: dusk after rain, the sky's last light, neon and lit windows carrying the street",
+  "310s note: no Meshy call made; models used are the Meshy catalogue already on the box (lot_*.glb)",
+  "311s checks: 9 cameras looked through, 0 re-aimed, 0 left out",
+  "311s checks: 0 images relinked, 0 missing, 4 objects given a fallback material, 0 black materials",
+  "311s patch 0 material_new RF_Fix_facade_glass_lit on DoorLeaf_Gate_ITN",
+  "311s patch 1 material_new RF_Fix_facade_glass_lit_2 on DoorLeaf_Gate_ITN",
+  "311s patch 2 material_new RF_Fix_facade_glass_lit_3 on DoorLeaf_Gate_ITN",
+  "311s ph_texture red_brick_03: ao, arm, diff, disp, nor_gl, rough",
+  "311s patch 3 texture red_brick_03, 2 m, on City_brick, City_brick2",
+  "311s ph_texture concrete_pavement: ao, arm, diff, disp, nor_gl, rough",
+  "311s patch 4 texture concrete_pavement, 2.5 m, on City_walk, City_stone",
+  "311s patch 5 duplicate 2 copies of SR_BuildingL: RF_Fix_FrontA_1, RF_Fix_FrontA_2",
+  "311s patch 6 scale RF_Fix_FrontA_1 by [0.9722, 1.0077, 0.75]",
+  "311s patch 7 scale RF_Fix_FrontA_2 by [0.9722, 0.8808, 1.0857]",
+  "311s patch 8 duplicate 2 copies of SR_BuildingR: RF_Fix_FrontB_1, RF_Fix_FrontB_2",
+  "311s patch 9 scale RF_Fix_FrontB_1 by [0.9722, 1.0071, 0.7812]",
+  "311s patch 10 scale RF_Fix_FrontB_2 by [0.9722, 0.8857, 1.1375]",
+  "311s patch 11 duplicate 2 copies of SR_Tower: RF_Fix_FrontC_1, RF_Fix_FrontC_2",
+  "311s patch 12 scale RF_Fix_FrontC_1 by [4.6571, 0.148, 0.8089]",
+  "311s patch 13 scale RF_Fix_FrontC_2 by [1.0571, 1.0533, 1.0089]",
+  "311s patch 14 facade RF_Fix_Facade_RF_Fix_FrontA_1, wall red_brick_03",
+  "311s patch 15 facade RF_Fix_Facade_RF_Fix_FrontA_2, wall red_brick_03",
+  "311s ph_texture brown_brick_02: ao, arm, diff, disp, nor_gl, rough",
+  "311s patch 16 facade RF_Fix_Facade_RF_Fix_FrontB_1, wall brown_brick_02",
+  "312s patch 17 facade RF_Fix_Facade_RF_Fix_FrontB_2, wall brown_brick_02",
+  "312s ph_texture concrete_wall_008: ao, arm, diff, disp, nor_gl, rough",
+  "312s patch 18 facade RF_Fix_Facade_RF_Fix_FrontC_1, wall concrete_wall_008",
+  "312s patch 19 facade RF_Fix_Facade_RF_Fix_FrontC_2, wall concrete_wall_008",
+  "312s patch 20 material_new RF_Fix_ShopPaint on Gate_ITN_lit",
+  "312s patch 21 scale Gate_ITN_lit by [20.0, 5.15385, 0.22414]",
+  "312s patch 22 duplicate 6 copies of Gate_ITN_lit: RF_Fix_Fascia_1, RF_Fix_Fascia_2, RF_Fix_Fascia_3, RF_Fix_Fascia_4 and 2 more",
+  "312s patch 23 scale Gate_ITN_lit by [0.9375, 0.20149, 0.76923]",
+  "312s patch 24 duplicate 21 copies of Gate_ITN_lit: RF_Fix_Stall_1, RF_Fix_Stall_2, RF_Fix_Stall_3, RF_Fix_Stall_4 and 17 more",
+  "312s patch 25 scale Gate_ITN_lit by [0.13333, 0.03704, 5.1]",
+  "312s patch 26 duplicate 60 copies of Gate_ITN_lit: RF_Fix_Bar_1, RF_Fix_Bar_2, RF_Fix_Bar_3, RF_Fix_Bar_4 and 56 more",
+  "312s patch 27 scale Gate_ITN_lit by [0.8, 26.0, 0.03137]",
+  "312s patch 28 duplicate 21 copies of Gate_ITN_lit: RF_Fix_Transom_1, RF_Fix_Transom_2, RF_Fix_Transom_3, RF_Fix_Transom_4 and 17 more",
+  "312s patch 29 duplicate 2 copies of City_neon_b: RF_Fix_Neon_b_1, RF_Fix_Neon_b_2",
+  "312s patch 30 duplicate 2 copies of City_neon_g: RF_Fix_Neon_g_1, RF_Fix_Neon_g_2",
+  "312s patch 31 duplicate 2 copies of City_neon_r: RF_Fix_Neon_r_1, RF_Fix_Neon_r_2",
+  "312s patch 32 material_new RF_Fix_Canvas on SR_Road",
+  "312s patch 33 scale SR_Road by [0.15, 0.069, 0.8]",
+  "312s patch 34 rotate SR_Road euler [0, 20, 0]",
+  "312s patch 35 duplicate 8 copies of SR_Road: RF_Fix_Awning_1, RF_Fix_Awning_2, RF_Fix_Awning_3, RF_Fix_Awning_4 and 4 more",
+  "312s patch 36 duplicate 2 copies of RF_StoreItnStreet_Car_00: RF_Fix_CarPickup_1, RF_Fix_CarPickup_2",
+  "312s patch 37 duplicate 2 copies of RF_StoreItnStreet_Car_01: RF_Fix_CarYellow_1, RF_Fix_CarYellow_2",
+  "312s patch 38 duplicate 2 copies of RF_StoreItnStreet_Car_03: RF_Fix_CarRed_1, RF_Fix_CarRed_2",
+  "313s patch 39 duplicate 1 copies of RF_StoreItnStreet_Car_06: RF_Fix_CarHatch_1",
+  "313s patch 40 hide 45 objects with what hangs on them (54): Gate_ITN_wall, Gate_ITN_lit, DoorLeaf_Gate_ITN, SR_NewsBox and 41 more",
+  "313s patch 41 move City_white by [0, 0, -0.017]",
+  "313s patch 42 move RF_StoreItnStreet_BinBag_03 by [-0.12, 0.2, 0]",
+  "313s patch 43 move RF_StoreItnStreet_BinBag_06, RF_StoreItnStreet_BinBag_08 by [-0.16, 0, 0]",
+  "313s prop RF_Fix_Lamp_1: 1 objects from street_lamp_01.glb",
+  "315s patch 44 add_model 9 copies of library ph/street_lamp_01, 0.95 x 0.52 x 5.20 m: RF_Fix_Lamp_1, RF_Fix_Lamp_2, RF_Fix_Lamp_3, RF_Fix_Lamp_4 and 5 more",
+  "319s prop RF_Fix_Tree_1: 1 objects from tree_small_02.glb",
+  "320s patch 45 add_model 6 copies of library ph/tree_small_02, 4.57 x 5.48 x 5.00 m: RF_Fix_Tree_1, RF_Fix_Tree_2, RF_Fix_Tree_3, RF_Fix_Tree_4 and 2 more",
+  "321s prop RF_Fix_Bench_1: 1 objects from long-wooden-bench.glb",
+  "321s patch 46 add_model 3 copies of prop dr-tox-finale/long-wooden-bench, 0.62 x 1.80 x 0.84 m: RF_Fix_Bench_1, RF_Fix_Bench_2, RF_Fix_Bench_3",
+  "323s prop RF_Fix_Phone_1: 1 objects from lot_phone_kiosk.glb",
+  "323s patch 47 add_model 2 copies of prop lot_phone_kiosk, 0.82 x 0.96 x 2.40 m: RF_Fix_Phone_1, RF_Fix_Phone_2",
+  "326s prop RF_Fix_Postbox_1: 1 objects from lot_pillar_postbox.glb",
+  "326s patch 48 add_model 1 copies of prop lot_pillar_postbox, 0.67 x 0.67 x 1.60 m: RF_Fix_Postbox_1",
+  "330s prop RF_Fix_Vendor_1: 1 objects from water-kiosk.glb",
+  "330s patch 49 add_model 1 copies of prop dr-tox-finale/water-kiosk, 1.57 x 1.53 x 2.30 m: RF_Fix_Vendor_1",
+  "338s prop RF_Fix_Skip_1: 1 objects from lot_builders_skip.glb",
+  "338s patch 50 add_model 1 copies of prop lot_builders_skip, 3.60 x 2.25 x 2.21 m: RF_Fix_Skip_1",
+  "338s prop RF_Fix_TV_1: 1 objects from Television_01.glb",
+  "343s patch 51 add_model 12 copies of library ph/Television_01, 0.46 x 0.59 x 0.45 m: RF_Fix_TV_1, RF_Fix_TV_2, RF_Fix_TV_3, RF_Fix_TV_4 and 8 more",
+  "345s prop RF_Fix_Plant_1: 4 objects from potted_plant_01.glb",
+  "349s patch 52 add_model 12 copies of library ph/potted_plant_01, 0.37 x 0.40 x 0.85 m: RF_Fix_Plant_1, RF_Fix_Plant_2, RF_Fix_Plant_3, RF_Fix_Plant_4 and 8 more",
+  "349s prop RF_Fix_ShopShelf_1: 4 objects from wooden_display_shelves_01.glb",
+  "354s patch 53 add_model 11 copies of library ph/wooden_display_shelves_01, 0.42 x 1.21 x 1.75 m: RF_Fix_ShopShelf_1, RF_Fix_ShopShelf_2, RF_Fix_ShopShelf_3, RF_Fix_ShopShelf_4 and 7 more",
+  "354s prop RF_Fix_ShopRadio_1: 1 objects from boombox.glb",
+  "357s patch 54 add_model 11 copies of library ph/boombox, 0.13 x 0.50 x 0.32 m: RF_Fix_ShopRadio_1, RF_Fix_ShopRadio_2, RF_Fix_ShopRadio_3, RF_Fix_ShopRadio_4 and 7 more",
+  "357s patch 55 light_add RF_Fix_Light_LampE0 POINT 170",
+  "357s patch 56 light_add RF_Fix_Light_LampE1 POINT 170",
+  "357s patch 57 light_add RF_Fix_Light_LampE2 POINT 170",
+  "357s patch 58 camera_skip RF_Cam_Story_02_insert: close-up of the box that is gone",
+  "359s patch 59 camera_pose RF_Cam_Set_00: position 1 of 3 accepted",
+  "361s patch 60 camera_pose RF_Cam_Story_01_entrance: position 1 of 3 accepted",
+  "363s patch 61 camera_pose RF_Cam_Beat_street: position 1 of 3 accepted",
+  "364s patch 62 camera_pose RF_Cam_Beat_lights: position 1 of 3 accepted",
+  "365s patch 63 camera_pose RF_Cam_Story_06_reveal: position 1 of 3 accepted",
+  "366s patch 64 camera_pose RF_Cam_Story_03_silhouette: position 1 of 3 accepted",
+  "367s patch 65 camera_pose RF_Cam_Story_04_low: position 1 of 3 accepted",
+  "368s patch 66 camera_pose RF_Cam_Story_05_dutch: position 1 of 3 accepted",
+  "368s patch store_itn_street.json: 67 of 67 ops done, 0 failed",
+  "370s saved refined.blend: 424528 -> 795676 triangles, 309 objects added"
+ ]
+}
