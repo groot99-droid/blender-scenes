@@ -1,0 +1,182 @@
+{
+  "assets": [
+    {
+      "name": "split-tree",
+      "glb": "models/split-tree.glb",
+      "target_height_m": 14.0,
+      "location": [
+        0,
+        -4,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "boulder-path",
+      "glb": "models/mossy-boulder.glb",
+      "target_height_m": 1.2,
+      "location": [
+        -5,
+        -20,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        30
+      ],
+      "ground": true
+    },
+    {
+      "name": "boulder-grey",
+      "glb": "models/mossy-boulder.glb",
+      "target_height_m": 1.2,
+      "location": [
+        8,
+        -1,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        -15
+      ],
+      "ground": true
+    },
+    {
+      "name": "boulder-roots",
+      "glb": "models/mossy-boulder.glb",
+      "target_height_m": 1.2,
+      "location": [
+        4,
+        26,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        60
+      ],
+      "ground": true
+    },
+    {
+      "name": "crystal-elder",
+      "glb": "models/memory-crystal.glb",
+      "target_height_m": 1.3,
+      "location": [
+        -6,
+        24,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "moon",
+      "type": "SUN",
+      "location": [
+        30,
+        -20,
+        40
+      ],
+      "energy": 0.5,
+      "size": 1,
+      "rotation_deg": [
+        55,
+        0,
+        30
+      ]
+    },
+    {
+      "name": "vine-breath",
+      "type": "AREA",
+      "location": [
+        0,
+        27,
+        10
+      ],
+      "energy": 3000,
+      "size": 14,
+      "look_at": [
+        0,
+        15,
+        0
+      ]
+    },
+    {
+      "name": "crystal-glow",
+      "type": "POINT",
+      "location": [
+        -6,
+        24,
+        1.5
+      ],
+      "energy": 120,
+      "size": 0.4
+    },
+    {
+      "name": "rim",
+      "type": "SUN",
+      "location": [
+        0,
+        40,
+        30
+      ],
+      "energy": 0.3,
+      "size": 1,
+      "rotation_deg": [
+        -50,
+        0,
+        180
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      0.0,
+      7.5,
+      3.5
+    ],
+    "look_at": [
+      0.0,
+      18.0,
+      1.2
+    ],
+    "lens_mm": 31
+  },
+  "world": {
+    "color": [
+      0.039,
+      0.055,
+      0.078
+    ],
+    "strength": 0.1
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s_elder_tree.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s_elder_tree.blend",
+    "glb": "s_elder_tree.glb",
+    "include_floor": false
+  }
+}
