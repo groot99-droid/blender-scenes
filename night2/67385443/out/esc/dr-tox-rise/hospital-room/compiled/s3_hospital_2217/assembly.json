@@ -1,0 +1,155 @@
+{
+  "assets": [
+    {
+      "name": "bed",
+      "glb": "models/isolation-bed.glb",
+      "target_height_m": 2.1,
+      "location": [
+        -2.2,
+        0.8,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "bench",
+      "glb": "models/bench-rig.glb",
+      "target_height_m": 1.5,
+      "location": [
+        2.4,
+        2.4,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        180
+      ],
+      "ground": true
+    },
+    {
+      "name": "vial",
+      "glb": "models/amber-vial.glb",
+      "target_height_m": 0.12,
+      "location": [
+        2.2,
+        2.35,
+        0.95
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "syringe",
+      "glb": "models/lead-shielded-syringe.glb",
+      "target_height_m": 0.06,
+      "location": [
+        2.6,
+        2.3,
+        0.95
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        90
+      ],
+      "ground": true
+    },
+    {
+      "name": "iv",
+      "glb": "models/iv-pole.glb",
+      "target_height_m": 2.0,
+      "location": [
+        -1.0,
+        1.8,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "fluoro",
+      "type": "AREA",
+      "location": [
+        0,
+        0,
+        3.1
+      ],
+      "energy": 400,
+      "size": 3,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "vial-glow",
+      "type": "POINT",
+      "location": [
+        2.2,
+        2.2,
+        1.1
+      ],
+      "energy": 8,
+      "size": 0.1,
+      "look_at": [
+        2.2,
+        2.35,
+        0.95
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      0,
+      -2.6,
+      1.6
+    ],
+    "look_at": [
+      2.4,
+      2.4,
+      1.0
+    ],
+    "lens_mm": 85
+  },
+  "world": {
+    "color": [
+      0.82,
+      0.86,
+      0.86
+    ],
+    "strength": 0.6
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_hospital_2217.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_hospital_2217.blend",
+    "glb": "s3_hospital_2217.glb",
+    "include_floor": false
+  }
+}

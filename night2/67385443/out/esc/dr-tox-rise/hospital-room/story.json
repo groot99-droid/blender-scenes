@@ -1,0 +1,243 @@
+{
+ "scene": "dr-tox-rise/hospital-room",
+ "props": [
+  {
+   "id": "batch_book",
+   "type": "note",
+   "what": "His batch notebook, dropped open by the bench.",
+   "root": "RF_hospital_room_Lore_batch_book",
+   "at": [
+    1.758,
+    1.758,
+    0.98
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_hospital_room_FloorTiles0_floor",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 3,
+   "spread_mm": 2.4,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 6
+  },
+  {
+   "id": "door_placard",
+   "type": "plaque",
+   "what": "The placard by the door.",
+   "root": "RF_hospital_room_Lore_door_placard",
+   "at": [
+    3.0,
+    2.949,
+    1.85
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_hospital_room_Solid_door",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  },
+  {
+   "id": "tally",
+   "type": "decal",
+   "what": "Days scratched beside the bed.",
+   "root": "RF_hospital_room_Lore_tally",
+   "at": [
+    -3.989,
+    2.2,
+    1.3
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_hospital_room_Wall_x-415_-300_p_Plaster",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 0
+  },
+  {
+   "id": "folded_tent",
+   "type": "cloth",
+   "what": "The breath tent, folded on the last morning.",
+   "root": "RF_hospital_room_Lore_folded_tent",
+   "at": [
+    -2.2,
+    -0.879,
+    0.999
+   ],
+   "scenes": [
+    "s3_hospital_walkout"
+   ],
+   "tries": 1,
+   "support": "RF_hospital_room_FloorTiles1_floor",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 2,
+   "spread_mm": 0.5,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 7
+  },
+  {
+   "id": "spare_vial",
+   "type": "vial",
+   "what": "A spare amber vial.",
+   "root": "RF_hospital_room_Lore_spare_vial",
+   "at": [
+    2.703,
+    2.479,
+    1.19
+   ],
+   "scenes": null,
+   "tries": 15,
+   "support": "RF_hospital_room_Prop_bench_bench-rig",
+   "gap_mm": 0.4,
+   "spread_mm": 5.01,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  },
+  {
+   "id": "lead_syringe",
+   "type": "syringe",
+   "what": "The lead-shielded syringe, loaded amber, on the bench.",
+   "root": "RF_hospital_room_Lore_lead_syringe",
+   "at": [
+    2.328,
+    2.412,
+    0.764
+   ],
+   "scenes": null,
+   "tries": 2,
+   "support": "RF_hospital_room_Prop_bench_bench-rig",
+   "gap_mm": 0.4,
+   "spread_mm": 0.02,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  },
+  {
+   "id": "dose_vial",
+   "type": "vial",
+   "what": "The amber vial of the first batch, standing.",
+   "root": "RF_hospital_room_Lore_dose_vial",
+   "at": [
+    2.428,
+    2.339,
+    0.759
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_hospital_room_Prop_bench_bench-rig",
+   "gap_mm": 0.4,
+   "spread_mm": 0.04,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  }
+ ],
+ "screens": [
+  {
+   "id": "monitor",
+   "on": null,
+   "made": [
+    "RF_hospital_room_UI_Screen_01"
+   ],
+   "centre": [
+    -3.986,
+    -0.9,
+    1.55
+   ],
+   "png": "hospital-room__monitor.png",
+   "layout": null,
+   "what": "The bedside monitor: the line goes from green to amber."
+  }
+ ],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "bench",
+   "kind": [
+    "low"
+   ],
+   "esc_scene": "s3_hospital_2217",
+   "focus": "['prop:bench']"
+  },
+  {
+   "id": "syringe",
+   "kind": "insert",
+   "esc_scene": "s3_injection_first",
+   "focus": "['lore:lead_syringe', 'lore:dose_vial']"
+  },
+  {
+   "id": "monitor",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "screen:monitor"
+  },
+  {
+   "id": "book",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "lore:batch_book"
+  },
+  {
+   "id": "tent",
+   "kind": [
+    "high",
+    "silhouette"
+   ],
+   "esc_scene": "s3_hospital_2217",
+   "focus": "['prop:bed']"
+  },
+  {
+   "id": "placard",
+   "kind": "insert",
+   "esc_scene": "s3_hospital_walkout",
+   "focus": "lore:door_placard"
+  },
+  {
+   "id": "door",
+   "kind": [
+    "ots",
+    "reveal"
+   ],
+   "esc_scene": "s3_hospital_walkout",
+   "focus": "['piece:door', 'lore:door_placard']"
+  }
+ ],
+ "problems": [],
+ "hidden": [
+  {
+   "token": "re:_(FloorFit|DressingFit)_(road-flare|supply-crate|water-drum)_\\d+$",
+   "objects": 24,
+   "why": "road flares stood on end and field crates do not belong in a sealed ward"
+  },
+  {
+   "token": "prop:syringe",
+   "objects": 5,
+   "why": "replaced by lore prop lead_syringe"
+  },
+  {
+   "token": "prop:vial",
+   "objects": 5,
+   "why": "replaced by lore prop lead_syringe"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_low",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_insert",
+  "RF_Cam_Story_07_high",
+  "RF_Cam_Story_08_insert"
+ ]
+}

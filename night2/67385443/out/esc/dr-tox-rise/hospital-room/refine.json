@@ -1,0 +1,641 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "dr-tox-rise",
+ "scene": "dr-tox-rise/hospital-room",
+ "tag": "hospital_room",
+ "tier": 2,
+ "built": "/workspace/job/out/esc/dr-tox-rise/hospital-room/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 05:12:54",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 123.1,
+  "measure_after": 0.2,
+  "checks": 69.1,
+  "pack": 0.0,
+  "save": 0.8,
+  "total": 193.6
+ },
+ "tris_before": {
+  "objects": 14,
+  "tris": 168,
+  "tris_with_instances": 168
+ },
+ "script": "/workspace/job/refine/esc/dr_tox_rise/refine_dr_tox_rise.py",
+ "refine": {
+  "fits": {
+   "bed": {
+    "model_dims_m": [
+     0.995,
+     2.2,
+     1.561
+    ],
+    "box_m": [
+     1.1,
+     2.2,
+     2.1
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.3449,
+    "worst_side_ratio": 1.34
+   },
+   "bench": {
+    "model_dims_m": [
+     1.38,
+     0.762,
+     1.5
+    ],
+    "box_m": [
+     1.4,
+     0.6,
+     1.5
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.27
+   },
+   "iv": {
+    "model_dims_m": [
+     1.01,
+     0.989,
+     2.0
+    ],
+    "box_m": [
+     0.5,
+     0.5,
+     2.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.02
+   },
+   "syringe": {
+    "model_dims_m": [
+     0.114,
+     0.3,
+     0.05
+    ],
+    "box_m": [
+     0.06,
+     0.3,
+     0.06
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.8551,
+    "worst_side_ratio": 1.63
+   },
+   "vial": {
+    "model_dims_m": [
+     0.057,
+     0.057,
+     0.12
+    ],
+    "box_m": [
+     0.05,
+     0.05,
+     0.12
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.14
+   }
+  },
+  "changed": [
+   "wall-west -> wall core under plaster",
+   "wall-east -> wall core under plaster",
+   "wall-south -> wall core under plaster",
+   "wall-north -> wall core under plaster",
+   "floor -> tiles",
+   "ceiling -> ceiling body, plaster",
+   "ceiling: sagging lath-and-plaster skin under it",
+   "observation-glass -> family construction",
+   "fluoro-1 -> bevelled solid, plaster",
+   "door -> bevelled solid, metal",
+   "prop bed -> model isolation-bed",
+   "prop bench -> model bench-rig",
+   "prop iv -> model iv-pole",
+   "prop syringe -> model lead-shielded-syringe",
+   "prop vial -> model amber-vial",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "dressing: 7 catalogue models stood along the walls",
+   "dressing: 4 catalogue models set down in the cameras' views",
+   "film-set clutter: 90 pieces lying on the floors",
+   "added screen RF_hospital_room_UI_Screen_01 (hospital-room__monitor.png)",
+   "story: 7 lore props laid with contact (worst 0.0 mm into anything), 1 screens, 0 panels, 8 story cameras"
+  ],
+  "kept": [
+   "wall run Run_x-415_-300: 1 boxes kept as dressed cores behind the new faces",
+   "wall run Run_x415_-300: 1 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y-315_-400: 1 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y315_-400: 1 boxes kept as dressed cores behind the new faces",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -3.19,
+     -2.19,
+     1.749
+    ],
+    "look_at": [
+     0.4,
+     0.965,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "s3_injection_first",
+    "why": "the whole room from its far corner",
+    "openness": 5.44
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     0.06,
+     -0.72,
+     1.995
+    ],
+    "look_at": [
+     2.4,
+     2.4,
+     0.825
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_injection_first",
+    "why": "close on 'bench' (2 interactions)",
+    "openness": 5.11
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     -1.5,
+     1.6
+    ],
+    "look_at": [
+     0.8,
+     1.93,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_injection_first",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 2.1
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     -0.053,
+     1.715,
+     2.083
+    ],
+    "look_at": [
+     2.4,
+     2.35,
+     1.133
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "s3_injection_first",
+    "why": "the largest group of props (3: bench, vial, syringe)",
+    "openness": 3.89
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_high",
+   "RF_Cam_Story_08_insert"
+  ],
+  "lights": [
+   {
+    "scene": "s3_hospital_2217",
+    "key": "fluoro",
+    "type": "AREA",
+    "energy": 400,
+    "world_strength": 0.6,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s3_injection_first",
+    "key": "fluoro",
+    "type": "AREA",
+    "energy": 400,
+    "world_strength": 0.6,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s3_hospital_walkout",
+    "key": "fluoro",
+    "type": "AREA",
+    "energy": 300,
+    "world_strength": 0.7,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": [
+     "corridor"
+    ]
+   }
+  ],
+  "notes": [
+   "prop 'bench' moved -0.020 m to stand on what is under it",
+   "prop 'syringe' moved -0.037 m to stand on what is under it",
+   "prop 'vial' moved -0.192 m to stand on what is under it",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 8 (silhouette, tent) not placed: outside the set x12",
+   "storycam: shot 10 (ots, door) not placed: outside the set x134, against or inside geometry x35, below eye height x13"
+  ]
+ },
+ "added_objects": 114,
+ "cameras": {
+  "kept": [
+   "s3_hospital_2217",
+   "s3_hospital_walkout",
+   "s3_injection_first"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_high",
+   "RF_Cam_Story_08_insert",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 47,
+  "tris": 763341,
+  "tris_with_instances": 2559341
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 15,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "RF_hospital_room_Wall_y315_-400_n_Plaster",
+     "top_share": 0.396,
+     "plane_share": 0.549,
+     "thing_share": 0.146,
+     "one_plane": false,
+     "median_m": 4.43
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 12,
+     "top_object": "RF_hospital_room_Wall_y315_-400_n_Plaster",
+     "top_share": 0.549,
+     "plane_share": 0.639,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 4.66
+    },
+    "RF_Cam_Group": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_hospital_room_Wall_x415_-300_n_Plaster",
+     "top_share": 0.326,
+     "plane_share": 0.431,
+     "thing_share": 0.132,
+     "one_plane": false,
+     "median_m": 3.6
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 13,
+     "top_object": "RF_hospital_room_Prop_bed_isolation-bed",
+     "top_share": 0.236,
+     "plane_share": 0.257,
+     "thing_share": 0.236,
+     "one_plane": false,
+     "median_m": 5.17
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.0,
+     "objects": 16,
+     "top_object": "RF_hospital_room_FloorTiles0_floor",
+     "top_share": 0.299,
+     "plane_share": 0.632,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 4.32
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.0,
+     "objects": 11,
+     "top_object": "RF_hospital_room_Wall_y315_-400_n_Plaster",
+     "top_share": 0.444,
+     "plane_share": 0.597,
+     "thing_share": 0.139,
+     "one_plane": false,
+     "median_m": 2.43
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_hospital_room_Prop_bench_bench-rig",
+     "top_share": 0.931,
+     "plane_share": 0.562,
+     "thing_share": 0.931,
+     "one_plane": false,
+     "median_m": 0.38,
+     "nearly_blank": "one object (RF_hospital_room_Prop_bench_bench-rig) fills 93% of the frame"
+    },
+    "RF_Cam_Story_05_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_hospital_room_Wall_x-415_-300_p_Plaster",
+     "top_share": 0.917,
+     "plane_share": 1.0,
+     "thing_share": 0.083,
+     "one_plane": true,
+     "median_m": 0.87,
+     "blank": "one flat surface (RF_hospital_room_Wall_x-415_-300_p_Plaster) fills 100% of the frame"
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_hospital_room_FloorTiles0_floor",
+     "top_share": 0.486,
+     "plane_share": 1.0,
+     "thing_share": 0.194,
+     "one_plane": true,
+     "median_m": 0.57
+    },
+    "s3_injection_first": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_hospital_room_Prop_bench_bench-rig",
+     "top_share": 0.507,
+     "plane_share": 0.493,
+     "thing_share": 0.507,
+     "one_plane": false,
+     "median_m": 1.94
+    },
+    "RF_Cam_Story_03_low": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "RF_hospital_room_Wall_y315_-400_n_Plaster",
+     "top_share": 0.389,
+     "plane_share": 0.438,
+     "thing_share": 0.069,
+     "one_plane": false,
+     "median_m": 3.23
+    },
+    "RF_Cam_Story_07_high": {
+     "miss": 0.0,
+     "objects": 13,
+     "top_object": "RF_hospital_room_Wall_y315_-400_n_Plaster",
+     "top_share": 0.25,
+     "plane_share": 0.292,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 5.66
+    },
+    "s3_hospital_2217": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_hospital_room_Wall_y315_-400_n_Plaster",
+     "top_share": 0.549,
+     "plane_share": 0.736,
+     "thing_share": 0.201,
+     "one_plane": false,
+     "median_m": 5.99
+    },
+    "RF_Cam_Story_08_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_hospital_room_Solid_door",
+     "top_share": 0.583,
+     "plane_share": 1.0,
+     "thing_share": 0.0,
+     "one_plane": true,
+     "median_m": 0.71,
+     "blank": "one flat surface (RF_hospital_room_Solid_door) fills 100% of the frame"
+    },
+    "s3_hospital_walkout": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "RF_hospital_room_Wall_y315_-400_n_Plaster",
+     "top_share": 0.486,
+     "plane_share": 0.618,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 6.64
+    }
+   }
+  },
+  "materials": {
+   "objects": 52,
+   "materials": 40,
+   "fallback_given": {
+    "count": 4,
+    "list": [
+     {
+      "object": "RF_hospital_room_Dust_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_hospital_room_Dust_0_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_hospital_room_Grit_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_hospital_room_Grit_0_1",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [
+   "2 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_05_insert, RF_Cam_Story_08_insert"
+  ],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 69.1
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 69518267,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "dr-tox-fall/dented-bucket",
+   "section": "esc_comfy",
+   "file": "dented-bucket.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/amber-vial",
+   "section": "esc_comfy",
+   "file": "amber-vial.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/bench-rig",
+   "section": "esc_comfy",
+   "file": "bench-rig.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/isolation-bed",
+   "section": "esc_comfy",
+   "file": "isolation-bed.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/iv-pole",
+   "section": "esc_comfy",
+   "file": "iv-pole.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/lead-shielded-syringe",
+   "section": "esc_comfy",
+   "file": "lead-shielded-syringe.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/road-flare",
+   "section": "esc_comfy",
+   "file": "road-flare.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-rise/salvaged-tools-bundle",
+   "section": "esc_comfy",
+   "file": "salvaged-tools-bundle.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-rise/supply-crate",
+   "section": "esc_comfy",
+   "file": "supply-crate.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "dr-tox-rise/water-drum",
+   "section": "esc_comfy",
+   "file": "water-drum.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  }
+ ],
+ "warnings": [
+  "checks: 2 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_05_insert, RF_Cam_Story_08_insert"
+ ],
+ "log": [
+  "0s built scene: 33 objects, 168 triangles, 3 cameras",
+  "0s esc dr-tox-rise/hospital-room: interior, 9 pieces, 5 props, 3 scenes, tier 2",
+  "3s prop RF_hospital_room_Prop_bed: 1 objects from isolation-bed.glb",
+  "4s prop RF_hospital_room_Prop_bench: 1 objects from bench-rig.glb",
+  "5s prop RF_hospital_room_Prop_iv: 1 objects from iv-pole.glb",
+  "7s prop RF_hospital_room_Prop_syringe: 1 objects from lead-shielded-syringe.glb",
+  "8s prop RF_hospital_room_Prop_vial: 1 objects from amber-vial.glb",
+  "8s props: 5 swapped, 0 without a usable model",
+  "10s prop RF_hospital_room_Dressing_supply-crate_0: 1 objects from supply-crate.glb",
+  "12s prop RF_hospital_room_Dressing_water-drum_0: 1 objects from water-drum.glb",
+  "13s prop RF_hospital_room_Dressing_salvaged-tools-bundle_0: 1 objects from salvaged-tools-bundle.glb",
+  "15s prop RF_hospital_room_Floor_dented-bucket_0: 1 objects from dented-bucket.glb",
+  "16s prop RF_hospital_room_Floor_road-flare_0: 1 objects from road-flare.glb",
+  "121s interface: found 0 devices: ",
+  "121s storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "121s storycam: set 8.6 x 6.6 x 3.8 m, interior, floor -0.02; 2 doors, 3 entries, 2 lights, 2 lamps, 0 mirrors",
+  "123s storycam: placed 8 of 16 shots (8598 rays)",
+  "193s checks: 15 cameras looked through, 0 re-aimed, 0 left out",
+  "193s checks: 0 images relinked, 0 missing, 4 objects given a fallback material, 0 black materials",
+  "193s WARNING checks: 2 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_05_insert, RF_Cam_Story_08_insert",
+  "194s saved refined.blend: 168 -> 763341 triangles, 114 objects added"
+ ]
+}
