@@ -1,0 +1,706 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "wrymwretch",
+ "scene": "wrymwretch/sky-above-realms",
+ "tag": "sky_above_realms",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/wrymwretch/sky-above-realms/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 15:35:07",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 1537.9,
+  "measure_after": 0.6,
+  "checks": 176.9,
+  "patch": 316.8,
+  "pack": 0.0,
+  "save": 2.9,
+  "total": 2035.5
+ },
+ "tris_before": {
+  "objects": 14,
+  "tris": 330,
+  "tris_with_instances": 330
+ },
+ "script": "/workspace/job/refine/esc/wrymwretch/refine_wrymwretch.py",
+ "refine": {
+  "fits": {
+   "platform-viewpoint": {
+    "model_dims_m": [
+     8.0,
+     7.918,
+     9.098
+    ],
+    "box_m": [
+     8.0,
+     8.0,
+     4.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.763,
+    "worst_side_ratio": 1.74
+   },
+   "platform-drift": {
+    "model_dims_m": [
+     8.0,
+     7.918,
+     9.098
+    ],
+    "box_m": [
+     8.0,
+     8.0,
+     4.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.763,
+    "worst_side_ratio": 1.74
+   }
+  },
+  "changed": [
+   "map-base -> part of the ground sheet (void)",
+   "realm-below -> part of the ground sheet (paint)",
+   "realm-west -> part of the ground sheet (paint)",
+   "realm-north -> part of the ground sheet (paint)",
+   "realm-south -> part of the ground sheet (paint)",
+   "realm-east -> water surface over a lowered bed",
+   "peaks-north -> bevelled solid, rock",
+   "peak-above -> bevelled solid, rock",
+   "cloud-border-1 -> bevelled solid, bone",
+   "cloud-border-2 -> bevelled solid, bone",
+   "cloud-border-3 -> bevelled solid, bone",
+   "cloud-border-south -> bevelled solid, bone",
+   "cloud-border-north -> bevelled solid, bone",
+   "7 shell solids roughened as bone/crystal/glow/rock/void (450487 points)",
+   "prop platform-viewpoint -> model memory-platform",
+   "prop platform-drift -> model memory-platform",
+   "film dressing: boneshards on 4 floor patch(es)",
+   "film dressing: ash on 4 floor patch(es)",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: black flecks lifted in 2 baked textures: Material_0 (metal flecks 9.7%), Material_0 (normal map 2.5% steep: strength 1.0 -> 0.3)",
+   "story cameras: 1 placed from 5 beats"
+  ],
+  "kept": [
+   "first-light-orb: sky backdrop, as built",
+   "star-field: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     66.416,
+     27.251,
+     153.2
+    ],
+    "look_at": [
+     70.0,
+     40.0,
+     151.0
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s_first_light",
+    "why": "the place from a little above head height",
+    "openness": 10.5,
+    "lifted": true
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     80.0,
+     28.0,
+     154.5
+    ],
+    "look_at": [
+     70.0,
+     40.0,
+     150.3
+    ],
+    "lens_mm": 40,
+    "lit_as_scene": "s_end_dormant",
+    "why": "the drifting platform, level with its top"
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     62.0,
+     29.0,
+     156.5
+    ],
+    "look_at": [
+     70.0,
+     40.0,
+     150.6
+    ],
+    "lens_mm": 40,
+    "lit_as_scene": "s_end_dormant",
+    "why": "the drifting platform from above"
+   },
+   "RF_Cam_Story_01_establishing"
+  ],
+  "lights": [
+   {
+    "scene": "s_first_light",
+    "key": "first-light",
+    "type": "POINT",
+    "energy": 4000000.0,
+    "world_strength": 0.05,
+    "lights": 4,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s_end_dormant",
+    "key": "daylight",
+    "type": "SUN",
+    "energy": 3.5,
+    "world_strength": 0.9,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": [
+     "rim"
+    ]
+   },
+   {
+    "scene": "s_end_architect",
+    "key": "unknown-star",
+    "type": "POINT",
+    "energy": 1500000.0,
+    "world_strength": 0.08,
+    "lights": 3,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "rock masses (cliffs and crags, not ground): peaks-north, peak-above",
+   "bone, rock, crystal and void pieces roughened; glows keep the build file's emission",
+   "exposure: every scene +0.0 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 2 (entrance, arrival) not placed: against or inside geometry x3",
+   "storycam: shot 3 (silhouette, light) not placed: no candidates",
+   "storycam: shot 4 (reveal, light) not placed: straight up or down x120",
+   "storycam: shot 5 (high, realms) not placed: not high x48, outside the set x15, in the floor x1",
+   "storycam: shot 6 (low, stars) not placed: outside the set x60, subject blocked x34, straight up or down x32",
+   "storycam: shot 7 (leading, border) not placed: subject blocked x16, against or inside geometry x2"
+  ]
+ },
+ "added_objects": 52,
+ "cameras": {
+  "kept": [
+   "s_end_architect",
+   "s_end_dormant",
+   "s_first_light"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 27,
+  "tris": 2287585,
+  "tris_with_instances": 6760225
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 7,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Wide": {
+     "miss": 0.847,
+     "objects": 2,
+     "top_object": "RF_sky_above_realms_Prop_platform-viewpoint_memory-platform.001",
+     "top_share": 0.104,
+     "plane_share": 0.049,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 12.92
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.431,
+     "objects": 5,
+     "top_object": "RF_sky_above_realms_Ground",
+     "top_share": 0.361,
+     "plane_share": 0.451,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 29.14
+    },
+    "s_first_light": {
+     "miss": 0.993,
+     "objects": 1,
+     "top_object": "RF_sky_above_realms_Prop_platform-viewpoint_memory-platform.001",
+     "top_share": 0.007,
+     "plane_share": 0.007,
+     "thing_share": 0.007,
+     "one_plane": true,
+     "median_m": 123.73
+    },
+    "RF_Cam_Detail": {
+     "miss": 0.507,
+     "objects": 2,
+     "top_object": "RF_sky_above_realms_Prop_platform-viewpoint_memory-platform.001",
+     "top_share": 0.25,
+     "plane_share": 0.243,
+     "thing_share": 0.25,
+     "one_plane": false,
+     "median_m": 16.05
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.653,
+     "objects": 3,
+     "top_object": "RF_sky_above_realms_Prop_platform-viewpoint_memory-platform.001",
+     "top_share": 0.188,
+     "plane_share": 0.16,
+     "thing_share": 0.188,
+     "one_plane": false,
+     "median_m": 15.87
+    },
+    "s_end_dormant": {
+     "miss": 0.125,
+     "objects": 10,
+     "top_object": "RF_sky_above_realms_Ground",
+     "top_share": 0.424,
+     "plane_share": 0.854,
+     "thing_share": 0.111,
+     "one_plane": false,
+     "median_m": 249.36
+    },
+    "s_end_architect": {
+     "miss": 1.0,
+     "objects": 0,
+     "top_object": null,
+     "top_share": 0.0,
+     "plane_share": 0.0,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": null
+    }
+   }
+  },
+  "materials": {
+   "objects": 44,
+   "materials": 15,
+   "fallback_given": {
+    "count": 16,
+    "list": [
+     {
+      "object": "RF_sky_above_realms_Ash_land_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_sky_above_realms_Ash_land_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_sky_above_realms_Ash_land_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_sky_above_realms_Ash_land_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_sky_above_realms_Ash_land_2_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_sky_above_realms_Ash_land_2_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_sky_above_realms_Ash_land_3_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_sky_above_realms_Ash_land_3_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_sky_above_realms_BoneShards_land_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_sky_above_realms_BoneShards_land_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_sky_above_realms_BoneShards_land_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_sky_above_realms_BoneShards_land_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_sky_above_realms_BoneShards_land_2_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_sky_above_realms_BoneShards_land_2_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_sky_above_realms_BoneShards_land_3_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_sky_above_realms_BoneShards_land_3_1",
+      "kind": "ground"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 176.9
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/wrymwretch/sky-above-realms.json",
+  "ops": 55,
+  "done": 55,
+  "failed": [],
+  "notes": [
+   "op 43: 1 Background nodes are driven by other nodes and left alone",
+   "op 51: RF_Cam_Fix_WyrmIsle films story frame 3, like s_end_architect, the nearest camera",
+   "op 52: RF_Cam_Fix_ForestIsle films story frame 2, like s_end_dormant, the nearest camera",
+   "op 53: RF_Cam_Fix_TideShrine films story frame 3, like RF_Cam_Fix_WyrmIsle, the nearest camera",
+   "op 54: RF_Cam_Fix_ThroneIsle films story frame 3, like s_end_architect, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_ForestIsle",
+   "RF_Cam_Fix_ThroneIsle",
+   "RF_Cam_Fix_TideShrine",
+   "RF_Cam_Fix_WyrmIsle",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Wide",
+   "s_end_architect",
+   "s_end_dormant",
+   "s_first_light"
+  ],
+  "seconds": 316.8
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 255936649,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "dr-tox-altrulan/altar-stone",
+   "section": "esc_comfy",
+   "file": "altar-stone.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-altrulan/bell-frame",
+   "section": "esc_comfy",
+   "file": "bell-frame.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/giant-bone",
+   "section": "esc_comfy",
+   "file": "giant-bone.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "endless-temple/stone-cairn",
+   "section": "esc_comfy",
+   "file": "stone-cairn.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "esc_king_statue",
+   "section": "scp_sets",
+   "file": "esc_king_statue.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "esc_queen_statue",
+   "section": "scp_sets",
+   "file": "esc_queen_statue.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "esc_wrymwretch_lantern_crystal",
+   "section": "trellis",
+   "file": "esc_wrymwretch_lantern_crystal.glb",
+   "source": "ComfyUI TRELLIS.2",
+   "licence": "owner's own",
+   "count": 7
+  },
+  {
+   "id": "esc_wyrm_skull",
+   "section": "scp_sets",
+   "file": "esc_wyrm_skull.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lira-calyx/crystal-cluster",
+   "section": "esc_comfy",
+   "file": "crystal-cluster.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 5
+  },
+  {
+   "id": "people-of-the-bark/watchtower",
+   "section": "esc_comfy",
+   "file": "watchtower.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "ph/tree_small_02",
+   "section": "library",
+   "file": "tree_small_02.glb",
+   "source": "Khronos glTF Blender I/O v4.4.56",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 5
+  },
+  {
+   "id": "pine_tall",
+   "section": "wdi_meshy",
+   "file": "pine_tall.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 22
+  },
+  {
+   "id": "wrymwretch/crystalline-tree",
+   "section": "esc_comfy",
+   "file": "crystalline-tree.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "wrymwretch/log-bench",
+   "section": "esc_comfy",
+   "file": "log-bench.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "wrymwretch/memory-platform",
+   "section": "esc_comfy",
+   "file": "memory-platform.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "wrymwretch/moot-fire",
+   "section": "esc_comfy",
+   "file": "moot-fire.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "wrymwretch/sky-watch-telescope",
+   "section": "esc_comfy",
+   "file": "sky-watch-telescope.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "wrymwretch/storm-crystal-pillar",
+   "section": "esc_comfy",
+   "file": "storm-crystal-pillar.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 5
+  },
+  {
+   "id": "wrymwretch/tide-shrine-stone",
+   "section": "esc_comfy",
+   "file": "tide-shrine-stone.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 5
+  },
+  {
+   "id": "wrymwretch/tribe-banner",
+   "section": "esc_comfy",
+   "file": "tribe-banner.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "wrymwretch/witness-tent",
+   "section": "esc_comfy",
+   "file": "witness-tent.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "wrymwretch/wyrm-rib",
+   "section": "esc_comfy",
+   "file": "wyrm-rib.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 6
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 30 objects, 330 triangles, 3 cameras",
+  "0s esc wrymwretch/sky-above-realms: exterior, 15 pieces, 2 props, 3 scenes, tier 3",
+  "24s ground: 699 x 897 lines, 623815 quads, fine 0.10 m within 9 m of the cameras, coarse 0.80 m",
+  "196s prop RF_sky_above_realms_Prop_platform-viewpoint: 1 objects from memory-platform.glb",
+  "196s props: 2 swapped, 0 without a usable model",
+  "332s interface: found 0 devices: ",
+  "332s storycam: plan: 14 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "334s storycam: set 400.6 x 400.6 x 200.6 m, exterior, floor 1.15; 0 doors, 1 entries, 4 lights, 0 lamps, 0 mirrors",
+  "1534s storycam: placed 1 of 14 shots (4963 rays)",
+  "1716s checks: 7 cameras looked through, 0 re-aimed, 0 left out",
+  "1716s checks: 0 images relinked, 0 missing, 16 objects given a fallback material, 0 black materials",
+  "1716s patch 0 hide 26 objects with what hangs on them (42): RF_sky_above_realms_Ground, RF_sky_above_realms_Ground_Apron, RF_sky_above_realms_Solid_cloud-border-1, RF_sky_above_realms_Solid_cloud-border-2 and 22 more",
+  "1716s patch 1 hide 1 objects with what hangs on them (3): RF_sky_above_realms_PropFit_platform-viewpoint",
+  "1716s patch 2 duplicate 15 copies of RF_sky_above_realms_PropFit_platform-drift: RF_Fix_Isle_1, RF_Fix_Isle_2, RF_Fix_Isle_3, RF_Fix_Isle_4 and 11 more",
+  "1717s prop RF_Fix_Rib_1: 1 objects from wyrm-rib.glb",
+  "1717s patch 3 add_model 6 copies of prop wrymwretch/wyrm-rib, 6.33 x 4.00 x 8.00 m: RF_Fix_Rib_1, RF_Fix_Rib_2, RF_Fix_Rib_3, RF_Fix_Rib_4 and 2 more",
+  "1721s prop RF_Fix_Skull_1: 1 objects from esc_wyrm_skull.glb",
+  "1721s patch 4 add_model 1 copies of prop esc_wyrm_skull, 5.04 x 7.57 x 5.32 m: RF_Fix_Skull_1",
+  "1722s prop RF_Fix_Tent_1: 1 objects from witness-tent.glb",
+  "1722s patch 5 add_model 3 copies of prop wrymwretch/witness-tent, 5.59 x 5.65 x 3.69 m: RF_Fix_Tent_1, RF_Fix_Tent_2, RF_Fix_Tent_3",
+  "1723s prop RF_Fix_Fire_1: 1 objects from moot-fire.glb",
+  "1723s patch 6 add_model 2 copies of prop wrymwretch/moot-fire, 2.40 x 2.40 x 2.05 m: RF_Fix_Fire_1, RF_Fix_Fire_2",
+  "1724s prop RF_Fix_Bench_1: 1 objects from log-bench.glb",
+  "1724s patch 7 add_model 4 copies of prop wrymwretch/log-bench, 2.60 x 0.80 x 0.56 m: RF_Fix_Bench_1, RF_Fix_Bench_2, RF_Fix_Bench_3, RF_Fix_Bench_4",
+  "1725s prop RF_Fix_Banner_1: 1 objects from tribe-banner.glb",
+  "1725s patch 8 add_model 4 copies of prop wrymwretch/tribe-banner, 2.56 x 0.52 x 5.00 m: RF_Fix_Banner_1, RF_Fix_Banner_2, RF_Fix_Banner_3, RF_Fix_Banner_4",
+  "1726s prop RF_Fix_Bone_1: 1 objects from giant-bone.glb",
+  "1726s patch 9 add_model 2 copies of prop endless-temple/giant-bone, 5.35 x 5.27 x 1.24 m: RF_Fix_Bone_1, RF_Fix_Bone_2",
+  "1727s prop RF_Fix_PineA_1: 1 objects from pine_tall.glb",
+  "1728s patch 10 add_model 10 copies of prop pine_tall, 9.19 x 8.83 x 13.00 m: RF_Fix_PineA_1, RF_Fix_PineA_2, RF_Fix_PineA_3, RF_Fix_PineA_4 and 6 more",
+  "1728s patch 11 add_model 12 copies of prop pine_tall, 6.83 x 6.88 x 9.00 m: RF_Fix_PineB_1, RF_Fix_PineB_2, RF_Fix_PineB_3, RF_Fix_PineB_4 and 8 more",
+  "1730s prop RF_Fix_Watchtower_1: 1 objects from watchtower.glb",
+  "1730s patch 12 add_model 1 copies of prop people-of-the-bark/watchtower, 4.93 x 4.93 x 9.00 m: RF_Fix_Watchtower_1",
+  "1731s prop RF_Fix_CrystalPillar_1: 1 objects from storm-crystal-pillar.glb",
+  "1732s patch 13 add_model 5 copies of prop wrymwretch/storm-crystal-pillar, 3.43 x 3.43 x 7.00 m: RF_Fix_CrystalPillar_1, RF_Fix_CrystalPillar_2, RF_Fix_CrystalPillar_3, RF_Fix_CrystalPillar_4 and 1 more",
+  "1735s prop RF_Fix_Queen_1: 1 objects from esc_queen_statue.glb",
+  "1735s patch 14 add_model 1 copies of prop esc_queen_statue, 1.59 x 1.59 x 6.00 m: RF_Fix_Queen_1",
+  "1736s prop RF_Fix_SilverTree_1: 1 objects from crystalline-tree.glb",
+  "1736s patch 15 add_model 2 copies of prop wrymwretch/crystalline-tree, 4.46 x 4.53 x 4.50 m: RF_Fix_SilverTree_1, RF_Fix_SilverTree_2",
+  "1738s prop RF_Fix_Telescope_1: 1 objects from sky-watch-telescope.glb",
+  "1738s patch 16 add_model 2 copies of prop wrymwretch/sky-watch-telescope, 2.82 x 2.76 x 2.60 m: RF_Fix_Telescope_1, RF_Fix_Telescope_2",
+  "1738s patch 17 add_model 2 copies of prop wrymwretch/sky-watch-telescope, 1.84 x 1.81 x 1.70 m: RF_Fix_TelescopeSmall_1, RF_Fix_TelescopeSmall_2",
+  "1739s prop RF_Fix_Cluster_1: 1 objects from crystal-cluster.glb",
+  "1740s patch 18 add_model 5 copies of prop lira-calyx/crystal-cluster, 1.82 x 1.50 x 1.80 m: RF_Fix_Cluster_1, RF_Fix_Cluster_2, RF_Fix_Cluster_3, RF_Fix_Cluster_4 and 1 more",
+  "1741s prop RF_Fix_TideStone_1: 1 objects from tide-shrine-stone.glb",
+  "1742s patch 19 add_model 5 copies of prop wrymwretch/tide-shrine-stone, 2.64 x 2.85 x 3.80 m: RF_Fix_TideStone_1, RF_Fix_TideStone_2, RF_Fix_TideStone_3, RF_Fix_TideStone_4 and 1 more",
+  "1744s prop RF_Fix_Altar_1: 1 objects from altar-stone.glb",
+  "1744s patch 20 add_model 1 copies of prop dr-tox-altrulan/altar-stone, 3.13 x 2.30 x 1.92 m: RF_Fix_Altar_1",
+  "1745s prop RF_Fix_Cairn_1: 1 objects from stone-cairn.glb",
+  "1745s patch 21 add_model 3 copies of prop endless-temple/stone-cairn, 1.73 x 1.71 x 1.60 m: RF_Fix_Cairn_1, RF_Fix_Cairn_2, RF_Fix_Cairn_3",
+  "1749s prop RF_Fix_King_1: 1 objects from esc_king_statue.glb",
+  "1749s patch 22 add_model 1 copies of prop esc_king_statue, 2.28 x 2.22 x 7.00 m: RF_Fix_King_1",
+  "1751s prop RF_Fix_BellFrame_1: 1 objects from bell-frame.glb",
+  "1751s patch 23 add_model 1 copies of prop dr-tox-altrulan/bell-frame, 4.84 x 3.89 x 3.70 m: RF_Fix_BellFrame_1",
+  "1753s prop RF_Fix_Tree_1: 1 objects from tree_small_02.glb",
+  "1753s patch 24 add_model 5 copies of library ph/tree_small_02, 3.79 x 5.62 x 6.00 m: RF_Fix_Tree_1, RF_Fix_Tree_2, RF_Fix_Tree_3, RF_Fix_Tree_4 and 1 more",
+  "1754s prop RF_Fix_Lantern_1: 1 objects from esc_wrymwretch_lantern_crystal.glb",
+  "1754s patch 25 add_model 7 copies of trellis esc_wrymwretch_lantern_crystal, 0.55 x 0.55 x 0.90 m: RF_Fix_Lantern_1, RF_Fix_Lantern_2, RF_Fix_Lantern_3, RF_Fix_Lantern_4 and 3 more",
+  "1754s patch 26 light_add RF_Fix_Light_FireM POINT 70",
+  "1754s patch 27 light_add RF_Fix_Light_FireF POINT 70",
+  "1754s patch 28 light_add RF_Fix_Light_Ribs1 POINT 45",
+  "1754s patch 29 light_add RF_Fix_Light_Ribs2 POINT 45",
+  "1754s patch 30 light_add RF_Fix_Light_Tide POINT 50",
+  "1754s patch 31 light_add RF_Fix_Light_Priory POINT 90",
+  "1754s patch 32 light_add RF_Fix_Light_Throne POINT 90",
+  "1754s patch 33 light_set lt-s_first_light-first-light",
+  "1754s patch 34 light_set lt-s_first_light-sun-flare",
+  "1754s patch 35 light_set lt-s_first_light-moon-tear",
+  "1754s patch 36 light_set lt-s_first_light-rim",
+  "1754s patch 37 light_set lt-s_end_architect-unknown-star",
+  "1754s patch 38 light_set lt-s_end_architect-realm-glow",
+  "1754s patch 39 light_set lt-s_end_architect-new-stars",
+  "1754s patch 40 light_set lt-s_end_dormant-daylight",
+  "1754s patch 41 light_set lt-s_end_dormant-rim",
+  "1754s patch 42 light_add RF_Fix_Light_NightKey SUN 0.065",
+  "1754s patch 43 world strength 0.05 -> 0.15",
+  "1775s patch 44 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted",
+  "1806s patch 45 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "1853s patch 46 camera_pose s_first_light: position 1 of 3 accepted",
+  "1891s patch 47 camera_pose s_end_dormant: position 1 of 3 accepted",
+  "1919s patch 48 camera_pose s_end_architect: position 1 of 3 accepted",
+  "1943s patch 49 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "1957s patch 50 camera_pose RF_Cam_Detail: position 1 of 3 accepted",
+  "1972s patch 51 camera_add RF_Cam_Fix_WyrmIsle: position 1 of 3 accepted",
+  "1986s patch 52 camera_add RF_Cam_Fix_ForestIsle: position 1 of 3 accepted",
+  "2012s patch 53 camera_add RF_Cam_Fix_TideShrine: position 1 of 3 accepted",
+  "2033s patch 54 camera_add RF_Cam_Fix_ThroneIsle: position 1 of 3 accepted",
+  "2033s patch sky-above-realms.json: 55 of 55 ops done, 0 failed",
+  "2035s saved refined.blend: 330 -> 2287585 triangles, 52 objects added"
+ ]
+}
