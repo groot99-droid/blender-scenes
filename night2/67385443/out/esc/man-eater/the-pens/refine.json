@@ -1,0 +1,641 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "man-eater",
+ "scene": "man-eater/the-pens",
+ "tag": "the_pens",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/man-eater/the-pens/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 07:53:24",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 78.7,
+  "measure_after": 0.1,
+  "checks": 4.0,
+  "patch": 38.6,
+  "pack": 0.0,
+  "save": 1.6,
+  "total": 123.3
+ },
+ "tris_before": {
+  "objects": 29,
+  "tris": 460,
+  "tris_with_instances": 460
+ },
+ "script": "/workspace/job/refine/esc/man_eater/refine_man_eater.py",
+ "refine": {
+  "fits": {
+   "pump-end": {
+    "model_dims_m": [
+     0.725,
+     0.606,
+     1.9
+    ],
+    "box_m": [
+     0.5,
+     0.5,
+     1.9
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.45
+   },
+   "stand-first": {
+    "model_dims_m": [
+     0.725,
+     0.606,
+     1.9
+    ],
+    "box_m": [
+     0.5,
+     0.5,
+     1.9
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.45
+   }
+  },
+  "changed": [
+   "wall-west-south -> bevelled solid, concrete",
+   "wall-west-lintel -> bevelled solid, concrete",
+   "wall-west-north -> bevelled solid, concrete",
+   "wall-east -> bevelled solid, concrete",
+   "wall-south -> bevelled solid, concrete",
+   "glass-head -> bevelled solid, concrete",
+   "wall-north -> bevelled solid, concrete",
+   "floor -> floor as a dressed solid, concrete",
+   "ceiling -> ceiling body, concrete",
+   "frost-floor -> bevelled solid, snow",
+   "light-rail -> bevelled solid, metal",
+   "tube-line -> bevelled solid, paint",
+   "list-scratched -> bevelled solid, paint",
+   "pier-1 -> bevelled solid, concrete",
+   "pier-2 -> bevelled solid, concrete",
+   "pier-3 -> bevelled solid, concrete",
+   "pier-4 -> bevelled solid, concrete",
+   "pier-5 -> bevelled solid, concrete",
+   "pier-6 -> bevelled solid, concrete",
+   "pier-7 -> bevelled solid, concrete",
+   "pier-8 -> bevelled solid, concrete",
+   "pier-9 -> bevelled solid, concrete",
+   "pier-10 -> bevelled solid, concrete",
+   "pier-11 -> bevelled solid, concrete",
+   "pier-12 -> bevelled solid, concrete",
+   "pier-13 -> bevelled solid, concrete",
+   "1 shell solids roughened as rock/snow (92326 points)",
+   "prop pump-end -> model tube-stand",
+   "prop stand-first -> model tube-stand",
+   "film dressing: grit on 2 floor patch(es)",
+   "film dressing: scraps on 2 floor patch(es)",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "set dressing: 2 of 2 pieces placed",
+   "story: 4 of 4 things the story leaves behind built and seated",
+   "story: black flecks lifted in 1 baked textures: Material_0 (normal map 1.1% steep: strength 1.0 -> 0.3)",
+   "story cameras: 4 placed from 7 beats",
+   "contact fix: RF_the_pens_PropFit_stand-first lifted 1 mm out of RF_the_pens_Solid_frost-floor"
+  ],
+  "kept": [
+   "glass-front: kept as built (emissive glass)",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     9.45,
+     -1.9,
+     1.5
+    ],
+    "look_at": [
+     0.525,
+     -0.325,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "n6_pens",
+    "why": "the whole room from its far corner",
+    "openness": 4.55
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     13.9,
+     -1.763,
+     2.455
+    ],
+    "look_at": [
+     18.6,
+     -1.8,
+     1.045
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "n6_pens",
+    "why": "close on 'pump-end' (1 interactions)",
+    "openness": 5.97
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -19.428,
+     -1.5,
+     1.6
+    ],
+    "look_at": [
+     1.05,
+     -0.65,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "n6_pens",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 5.89
+   },
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_dutch"
+  ],
+  "lights": [
+   {
+    "scene": "n6_pens",
+    "key": "work-1",
+    "type": "SPOT",
+    "energy": 300,
+    "world_strength": 0.15,
+    "lights": 4,
+    "fills_above_a_tenth_of_the_key": [
+     "work-2",
+     "work-3",
+     "work-4"
+    ]
+   }
+  ],
+  "notes": [
+   "prop 'pump-end' moved +0.059 m to stand on what is under it",
+   "prop 'stand-first' moved +0.039 m to stand on what is under it",
+   "exposure: every scene +0.6 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "still blockout primitives: glass-front",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 1 (establishing, place) not placed: against or inside geometry x46, a blank wall x4, closed frame x4",
+   "storycam: shot 2 (entrance, arrival) not placed: the subject is not in the arrival frame x12",
+   "storycam: shot 3 (insert, list) not placed: subject not met by the centre ray x30, a dark frame x8",
+   "storycam: shot 4 (leading, pens) not placed: outside the set x9, foreground covers 29% of the frame x7, subject blocked x2",
+   "storycam: shot 8 (silhouette, pump) not placed: outside the set x18"
+  ]
+ },
+ "added_objects": 65,
+ "cameras": {
+  "kept": [
+   "n6_pens"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_dutch",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 43,
+  "tris": 508814,
+  "tris_with_instances": 801134
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 8,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.007,
+     "objects": 5,
+     "top_object": "RF_the_pens_WallCore_wall-east",
+     "top_share": 0.583,
+     "plane_share": 0.59,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 6.17
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.007,
+     "objects": 12,
+     "top_object": "RF_the_pens_WallCore_wall-south",
+     "top_share": 0.361,
+     "plane_share": 0.382,
+     "thing_share": 0.264,
+     "one_plane": false,
+     "median_m": 5.16
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_the_pens_WallCore_wall-south",
+     "top_share": 0.333,
+     "plane_share": 0.403,
+     "thing_share": 0.299,
+     "one_plane": false,
+     "median_m": 4.03
+    },
+    "RF_Cam_Story_01_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_the_pens_WallCore_wall-south",
+     "top_share": 0.674,
+     "plane_share": 1.0,
+     "thing_share": 0.326,
+     "one_plane": true,
+     "median_m": 0.72
+    },
+    "RF_Cam_Story_02_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_the_pens_Dress_00_supplycrate_supply-crate",
+     "top_share": 0.583,
+     "plane_share": 0.993,
+     "thing_share": 0.583,
+     "one_plane": true,
+     "median_m": 0.55
+    },
+    "RF_Cam_Story_03_low": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "bo-glass-front",
+     "top_share": 0.819,
+     "plane_share": 1.0,
+     "thing_share": 0.819,
+     "one_plane": true,
+     "median_m": 2.85
+    },
+    "RF_Cam_Story_04_dutch": {
+     "miss": 0.007,
+     "objects": 15,
+     "top_object": "bo-glass-front",
+     "top_share": 0.431,
+     "plane_share": 0.604,
+     "thing_share": 0.431,
+     "one_plane": false,
+     "median_m": 3.43
+    },
+    "n6_pens": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "bo-glass-front",
+     "top_share": 0.493,
+     "plane_share": 0.549,
+     "thing_share": 0.493,
+     "one_plane": false,
+     "median_m": 5.71
+    }
+   }
+  },
+  "materials": {
+   "objects": 51,
+   "materials": 17,
+   "fallback_given": {
+    "count": 8,
+    "list": [
+     {
+      "object": "RF_the_pens_Grit_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_the_pens_Grit_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_the_pens_Grit_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_the_pens_Grit_floor_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_the_pens_Scraps_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_the_pens_Scraps_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_the_pens_Scraps_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_the_pens_Scraps_floor_1_1",
+      "kind": "ground"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 4.0
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/man-eater/the-pens.json",
+  "ops": 54,
+  "done": 54,
+  "failed": [],
+  "notes": [
+   "op 52: RF_Cam_Fix_TentBed films story frame 1, like RF_Cam_Story_02_insert, the nearest camera",
+   "op 53: RF_Cam_Fix_Belongings films story frame 1, like RF_Cam_Story_02_insert, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_Belongings",
+   "RF_Cam_Fix_TentBed",
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_dutch",
+   "RF_Cam_Wide",
+   "n6_pens"
+  ],
+  "seconds": 38.6
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 93745995,
+ "polyhaven": [
+  {
+   "id": "hanging_industrial_lamp",
+   "type": "model",
+   "title": "Hanging Industrial Lamp",
+   "authors": "Kuutti Siitonen",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/hanging_industrial_lamp",
+   "in_catalogue": true,
+   "files": [
+    "hanging_industrial_lamp_1k.gltf"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "dr-tox-fall/clinic-table",
+   "section": "esc_comfy",
+   "file": "clinic-table.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-fall/tube-light-bar",
+   "section": "esc_comfy",
+   "file": "tube-light-bar.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 11
+  },
+  {
+   "id": "dr-tox-finale/shielded-locker",
+   "section": "esc_comfy",
+   "file": "shielded-locker.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 5
+  },
+  {
+   "id": "dr-tox-rise/isolation-bed",
+   "section": "esc_comfy",
+   "file": "isolation-bed.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 8
+  },
+  {
+   "id": "dr-tox-rise/vat-unit",
+   "section": "esc_comfy",
+   "file": "vat-unit.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "hanging_industrial_lamp",
+   "section": "polyhaven",
+   "file": "hanging_industrial_lamp_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 7
+  },
+  {
+   "id": "man-eater/bunk-bed",
+   "section": "esc_comfy",
+   "file": "bunk-bed.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 8
+  },
+  {
+   "id": "man-eater/heavy-door-square-window",
+   "section": "esc_comfy",
+   "file": "heavy-door-square-window.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "man-eater/kit-bag",
+   "section": "esc_comfy",
+   "file": "kit-bag.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 6
+  },
+  {
+   "id": "man-eater/laced-boots",
+   "section": "esc_comfy",
+   "file": "laced-boots.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 6
+  },
+  {
+   "id": "man-eater/painted-steel-radiator",
+   "section": "esc_comfy",
+   "file": "painted-steel-radiator.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "man-eater/sheet-covered-table",
+   "section": "esc_comfy",
+   "file": "sheet-covered-table.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "man-eater/small-steel-pump",
+   "section": "esc_comfy",
+   "file": "small-steel-pump.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/supply-crate",
+   "section": "esc_comfy",
+   "file": "supply-crate.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 11
+  },
+  {
+   "id": "man-eater/tube-stand",
+   "section": "esc_comfy",
+   "file": "tube-stand.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "man-eater/two-handle-door",
+   "section": "esc_comfy",
+   "file": "two-handle-door.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 37 objects, 460 triangles, 1 cameras",
+  "0s esc man-eater/the-pens: interior, 27 pieces, 2 props, 1 scenes, tier 3",
+  "18s prop RF_the_pens_Prop_pump-end: 1 objects from tube-stand.glb",
+  "18s props: 2 swapped, 0 without a usable model",
+  "19s prop RF_the_pens_Dress_00_supplycrate: 1 objects from supply-crate.glb",
+  "63s interface: found 0 devices: ",
+  "63s storycam: plan: 15 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "63s storycam: set 40.6 x 6.6 x 6.6 m, interior, floor 0.00; 0 doors, 1 entries, 4 lights, 0 lamps, 0 mirrors",
+  "71s storycam: placed 4 of 15 shots (31181 rays)",
+  "83s checks: 8 cameras looked through, 0 re-aimed, 0 left out",
+  "83s checks: 0 images relinked, 0 missing, 8 objects given a fallback material, 0 black materials",
+  "83s patch 0 move RF_the_pens_Solid_light-rail by [0, 0, 0.05]",
+  "83s patch 1 duplicate 1 copies of RF_the_pens_Solid_light-rail: RF_Fix_PenRail_1",
+  "83s patch 2 scale bo-glass-front by [1, 1, 0.4565]",
+  "83s patch 3 move bo-glass-front to [0, 1.0, 3.77]",
+  "83s patch 4 material_new RF_Fix_FrostGlass on bo-glass-front",
+  "83s patch 5 duplicate 1 copies of RF_the_pens_Solid_light-rail: RF_Fix_MullionA_1",
+  "83s patch 6 scale RF_Fix_MullionA_1 by [0.0575, 0.6, 0.6]",
+  "83s patch 7 rotate RF_Fix_MullionA_1 euler [0, 90, 0]",
+  "83s patch 8 duplicate 23 copies of RF_Fix_MullionA_1: RF_Fix_Mullion_1, RF_Fix_Mullion_2, RF_Fix_Mullion_3, RF_Fix_Mullion_4 and 19 more",
+  "83s patch 9 duplicate 1 copies of RF_the_pens_Solid_light-rail: RF_Fix_MidRail_1",
+  "84s prop RF_Fix_Bunk_1: 1 objects from bunk-bed.glb",
+  "84s patch 10 add_model 8 copies of prop man-eater/bunk-bed, 0.71 x 1.85 x 0.79 m: RF_Fix_Bunk_1, RF_Fix_Bunk_2, RF_Fix_Bunk_3, RF_Fix_Bunk_4 and 4 more",
+  "85s prop RF_Fix_TentBed_1: 1 objects from isolation-bed.glb",
+  "85s patch 11 add_model 8 copies of prop dr-tox-rise/isolation-bed, 0.84 x 1.85 x 1.31 m: RF_Fix_TentBed_1, RF_Fix_TentBed_2, RF_Fix_TentBed_3, RF_Fix_TentBed_4 and 4 more",
+  "86s prop RF_Fix_SheetTable_1: 1 objects from sheet-covered-table.glb",
+  "87s patch 12 add_model 2 copies of prop man-eater/sheet-covered-table, 0.85 x 1.85 x 0.95 m: RF_Fix_SheetTable_1, RF_Fix_SheetTable_2",
+  "87s patch 13 duplicate 11 copies of RF_the_pens_PropFit_stand-first: RF_Fix_Stand_1, RF_Fix_Stand_2, RF_Fix_Stand_3, RF_Fix_Stand_4 and 7 more",
+  "88s prop RF_Fix_PenDoor_1: 1 objects from heavy-door-square-window.glb",
+  "89s patch 14 add_model 3 copies of prop man-eater/heavy-door-square-window, 2.69 x 0.61 x 2.55 m: RF_Fix_PenDoor_1, RF_Fix_PenDoor_2, RF_Fix_PenDoor_3",
+  "90s prop RF_Fix_Tube_1: 1 objects from tube-light-bar.glb",
+  "90s patch 15 add_model 11 copies of prop dr-tox-fall/tube-light-bar, 1.30 x 0.14 x 0.62 m: RF_Fix_Tube_1, RF_Fix_Tube_2, RF_Fix_Tube_3, RF_Fix_Tube_4 and 7 more",
+  "92s patch 16 add_model 9 copies of prop man-eater/supply-crate, 0.97 x 0.48 x 0.41 m: RF_Fix_Crate_1, RF_Fix_Crate_2, RF_Fix_Crate_3, RF_Fix_Crate_4 and 5 more",
+  "93s prop RF_Fix_KitBag_1: 1 objects from kit-bag.glb",
+  "95s patch 17 add_model 6 copies of prop man-eater/kit-bag, 0.60 x 0.63 x 0.75 m: RF_Fix_KitBag_1, RF_Fix_KitBag_2, RF_Fix_KitBag_3, RF_Fix_KitBag_4 and 2 more",
+  "96s prop RF_Fix_Boots_1: 1 objects from laced-boots.glb",
+  "97s patch 18 add_model 6 copies of prop man-eater/laced-boots, 0.29 x 0.34 x 0.30 m: RF_Fix_Boots_1, RF_Fix_Boots_2, RF_Fix_Boots_3, RF_Fix_Boots_4 and 2 more",
+  "99s prop RF_Fix_Locker_1: 1 objects from shielded-locker.glb",
+  "99s patch 19 add_model 5 copies of prop dr-tox-finale/shielded-locker, 0.84 x 0.73 x 1.90 m: RF_Fix_Locker_1, RF_Fix_Locker_2, RF_Fix_Locker_3, RF_Fix_Locker_4 and 1 more",
+  "100s prop RF_Fix_Table_1: 1 objects from clinic-table.glb",
+  "101s patch 20 add_model 1 copies of prop dr-tox-fall/clinic-table, 1.70 x 1.14 x 1.48 m: RF_Fix_Table_1",
+  "101s prop RF_Fix_Radiator_1: 1 objects from painted-steel-radiator.glb",
+  "102s patch 21 add_model 2 copies of prop man-eater/painted-steel-radiator, 1.05 x 0.27 x 0.70 m: RF_Fix_Radiator_1, RF_Fix_Radiator_2",
+  "102s prop RF_Fix_Lamp_1: 1 objects from hanging_industrial_lamp_1k.gltf",
+  "104s patch 22 add_model 7 copies of prop hanging_industrial_lamp, 0.49 x 0.49 x 1.20 m: RF_Fix_Lamp_1, RF_Fix_Lamp_2, RF_Fix_Lamp_3, RF_Fix_Lamp_4 and 3 more",
+  "109s prop RF_Fix_PumpVessel_1: 1 objects from vat-unit.glb",
+  "110s patch 23 add_model 1 copies of prop dr-tox-rise/vat-unit, 0.95 x 1.12 x 2.40 m: RF_Fix_PumpVessel_1",
+  "112s prop RF_Fix_Compressor_1: 1 objects from small-steel-pump.glb",
+  "112s patch 24 add_model 1 copies of prop man-eater/small-steel-pump, 0.63 x 0.64 x 1.50 m: RF_Fix_Compressor_1",
+  "114s prop RF_Fix_WestDoor_1: 1 objects from two-handle-door.glb",
+  "114s patch 25 add_model 1 copies of prop man-eater/two-handle-door, 0.73 x 1.21 x 4.20 m: RF_Fix_WestDoor_1",
+  "114s patch 26 light_add RF_Fix_Light_Pen01 AREA 130",
+  "115s patch 27 light_add RF_Fix_Light_Pen02 AREA 130",
+  "115s patch 28 light_add RF_Fix_Light_Pen03 AREA 90",
+  "115s patch 29 light_add RF_Fix_Light_Pen04 AREA 130",
+  "115s patch 30 light_add RF_Fix_Light_Pen05 AREA 120",
+  "115s patch 31 light_add RF_Fix_Light_Pen06 AREA 60",
+  "115s patch 32 light_add RF_Fix_Light_Pen07 AREA 140",
+  "115s patch 33 light_add RF_Fix_Light_Pen08 AREA 110",
+  "115s patch 34 light_add RF_Fix_Light_Pen09 AREA 60",
+  "115s patch 35 light_add RF_Fix_Light_Pen10 AREA 130",
+  "115s patch 36 light_add RF_Fix_Light_Pen11 AREA 80",
+  "115s patch 37 light_add RF_Fix_Light_Pen12 AREA 130",
+  "115s patch 38 light_add RF_Fix_Light_Hall1 AREA 350",
+  "115s patch 39 light_add RF_Fix_Light_Hall2 AREA 350",
+  "115s patch 40 light_add RF_Fix_Light_Hall3 AREA 350",
+  "115s patch 41 light_add RF_Fix_Light_Hall4 AREA 350",
+  "115s patch 42 light_add RF_Fix_Light_Pump POINT 60",
+  "115s patch 43 exposure -2.49 -> -1.89",
+  "116s patch 44 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "117s patch 45 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "117s patch 46 camera_pose n6_pens: position 1 of 4 accepted",
+  "118s patch 47 camera_pose RF_Cam_Detail: position 1 of 3 accepted",
+  "119s patch 48 camera_pose RF_Cam_Story_01_insert: position 1 of 3 accepted",
+  "119s patch 49 camera_pose RF_Cam_Story_02_insert: position 1 of 3 accepted",
+  "120s patch 50 camera_pose RF_Cam_Story_03_low: position 1 of 3 accepted",
+  "120s patch 51 camera_pose RF_Cam_Story_04_dutch: position 1 of 3 accepted",
+  "121s patch 52 camera_add RF_Cam_Fix_TentBed: position 1 of 3 accepted",
+  "122s patch 53 camera_add RF_Cam_Fix_Belongings: position 1 of 3 accepted",
+  "122s patch the-pens.json: 54 of 54 ops done, 0 failed",
+  "123s saved refined.blend: 460 -> 508814 triangles, 65 objects added"
+ ]
+}
