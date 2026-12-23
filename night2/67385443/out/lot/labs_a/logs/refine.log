@@ -1,0 +1,70 @@
+00:05.201  blend            | Read blend: "/workspace/job/out/lot/labs_a/built.blend"
+[rf    0s] built scene: 294 objects, 11460 triangles, 5 cameras
+[rf    0s] note: scene read: 31 Art meshes, 23 materials, 66 colliders from COL_ objects (26 wall, 1 floor, 5 ceiling, 0 step, 34 furniture boxes), 16 layout points, 77 lights that render, 5 cameras
+[rf    2s] note: floor finishes seen by rays: Floor_Lab 70%, Bench_Top 30%; ceiling: Lamp_Emit 66%, Lamp_Housing 34%
+[rf    2s] note: Poly Haven on the box matching ('plaster', 'paint', 'tile', 'terrazzo', 'block', 'ceiling')...: beam_wall_01, beige_wall_001, beige_wall_002, blue_floor_tiles_01, blue_metal_plate, blue_painted_planks, box_profile_metal_sheet, brick_wall_001, brick_wall_003, brick_wall_005, brick_wall_006, brick_wall_02, brick_wall_04, brick_wall_09, cast_iron_painted, ceiling_pressed_tin, ceiling_tile, clay_roof_tiles_02, concrete_brick_wall_001, concrete_floor_painted, concrete_wall_001, concrete_wall_003, concrete_wall_004, concrete_wall_006, concrete_wall_007, concrete_wall_008, coral_fort_wall_01, coral_fort_wall_02, damaged_plaster, floor_encaustic_tile, floor_tiles, floor_tiles_02, floor_tiles_04, floor_tiles_06, floor_tiles_08, floor_tiles_09, floor_vinyl, glazed_brick_white, granite_tile, green_metal_rust, grey_plaster, grey_plaster_02, grey_plaster_03, grey_roof_01, grey_roof_tiles, grey_roof_tiles_02, ground_grey, interior_tiles, large_floor_tiles_02, large_grey_tiles, large_sandstone_blocks_01, leather_white, long_white_tiles, marble012, marble_01, marble_bust_01, marble_rock_03, medieval_blocks_03, medieval_blocks_05, medieval_blocks_06, medieval_wall_01, metal_grate_rusty, metal_jug, metal_plate, metal_plate_02, paint_green, paint_grime, painted_concrete, painted_concrete_02, painted_metal_shutter, painted_plaster_wall, painted_wooden_bench, painted_wooden_cabinet, painted_wooden_cabinet_02, painted_wooden_nightstand, painted_wooden_table, paintedplaster017, patio_tiles, plaster_aged, plaster_brick_01, plaster_brick_pattern, plaster_grey_04, plaster_smoke_stained, plastered_stone_wall, plastered_wall, plastered_wall_02, plastered_wall_03, plastered_wall_04, plastered_wall_05, quarry_wall_02, red_brick_plaster_patch_02, red_plaster_weathered, red_slate_roof_tiles_01, rock_tile_floor, rock_wall_02, rock_wall_04, rock_wall_08, roof_tiles_14, rough_block_wall, rough_plaster_03, rough_plaster_brick, rough_plaster_brick_04, rough_plaster_broken, rough_plasterbrick_05, rubber_tiles, rustic_stone_wall_02, rusty_metal, rusty_metal_02, rusty_metal_03, rusty_metal_04, rusty_metal_grid, rusty_metal_sheet, sandstone_blocks_04, sandstone_blocks_05, sandstone_blocks_08, seaworn_stone_tiles, slab_tiles, stone_brick_wall_001, stone_tile_wall, stone_tiles, stone_tiles_02, stone_wall_04, terrazzo_tiles, tiled_floor_001, victorian_wall_tile_cream, victorian_wall_tile_green, wall_bricks_plaster, wall_paint, white_plaster_02, white_plaster_rough_01, white_plaster_rough_02, white_rough_plaster, white_sandstone_blocks_02, white_sandstone_bricks, white_sandstone_bricks_03, white_stucco, whitewash_flaking, wood_peeling_paint_weathered, wood_planks_grey, worn_metal_rack, yellow_plaster
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf    2s] ph_texture white_plaster_02: ao, arm, diff, disp, nor_gl, rough
+[rf    5s] changed: walls rebuilt in geometry: 12 finish objects (about 365 coursed units: blocks, tiles or panels with real joints), stopping at every door, window, sign and fitting
+[rf    5s] ph_texture ceiling_tile: diff
+[rf   28s] changed: suspended ceiling rebuilt: 41 lay-in tiles on real main and cross tees, 1 missing (the plenum, a duct and hangers show above), the scene's own lamps and vents left in their cells; the flat ceiling plane in RF_replaced
+[rf   28s] changed: Poly Haven CC0 textures used for the rebuilt surfaces: ceiling_tile, white_plaster_02
+[rf   30s] changed: 29 runs of surface conduit on the walls above head height (tube, saddles, couplings, junction boxes)
+[rf   31s] changed: 1660 grains of grit along the foot of the walls, bunched in the corners, none on a panel the page moves
+[rf   31s] changed: 11 cups, trays, napkins, cans and papers left on the tables and counters
+[rf   31s] changed: 4 clusters of cartons, bin bags, crates and pallets against the walls
+[rf   31s] changed: 6 cans, cups, wrappers and newspaper pages dropped on the open floor
+[rf   31s] changed: 7 printed notices pinned to the walls (real typefaces)
+06:10:59 | INFO: Data are loaded, start creating Blender stuff
+06:10:59 | INFO: Blender create Mesh node 0
+06:11:02 | INFO: glTF import finished in 3.50s
+06:11:12 | INFO: Data are loaded, start creating Blender stuff
+06:11:12 | INFO: Blender create Mesh node 0
+06:11:18 | INFO: glTF import finished in 5.89s
+[rf   64s] changed: 6 models placed: 2 x code:microscope, 2 x lot_centrifuge.glb, 2 x lot_glassware_rack.glb
+[rf   64s] changed: 40 practical glows: an area light before each lit fitting face ((screen|monitor|specimen|liquid)), the motivated key of its corner
+[rf   64s] changed: film light: the scene's 92 lights x0.45 (every other one x0.15: half the bank off), 1 glows, the world x0.3: motivated contrast, not the game's flat fill
+[rf   65s] changed: ceiling services: 18 sprinkler heads, 6 smoke detectors, 3 air diffusers
+[rf   65s] changed: 33 switch and socket plates on the walls
+[rf   65s] changed: surface life spliced into 19 of the scene's 23 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)
+[rf   65s] changed: arrises rounded on 12 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 19 left: scaled, smooth or soft things)
+[rf   65s] changed: heel and trolley scuffs on 1 floor material(s): Bench_Top, Floor_Lab
+[rf   65s] changed: a film of dust on the upward faces of 18 materials
+[rf   65s] note: FILM SET (REFINE.md 4a): no collider contract; the layout check and contract sweep were not run
+[rf   65s] note: no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)
+[rf   66s] interface: found 2 devices: screen/readout, sign/sign
+[rf   66s] interface: 0 screens rebuilt (0 live feeds)
+[rf   66s] interface: 0 controls rebuilt
+[rf   68s] storycam: plan: 9 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf   68s] storycam: set 32.4 x 21.1 x 3.0 m, interior, floor 0.00; 3 doors, 3 entries, 117 lights, 4 lamps, 0 mirrors
+[rf   69s] storycam: placed 0 of 1 shots (3855 rays)
+[rf   69s] storycam: set 32.4 x 21.1 x 3.0 m, interior, floor 0.00; 3 doors, 3 entries, 117 lights, 4 lamps, 0 mirrors
+[rf   69s] storycam: placed 0 of 1 shots (1009 rays)
+[rf   69s] storycam: set 32.4 x 21.1 x 3.0 m, interior, floor 0.00; 3 doors, 3 entries, 117 lights, 4 lamps, 0 mirrors
+[rf   70s] storycam: placed 1 of 1 shots (7083 rays)
+[rf   70s] storycam: set 32.4 x 21.1 x 3.0 m, interior, floor 0.00; 3 doors, 3 entries, 117 lights, 4 lamps, 0 mirrors
+[rf   72s] storycam: placed 1 of 1 shots (11207 rays)
+[rf   77s] storycam: set 32.4 x 21.1 x 3.0 m, interior, floor 0.00; 3 doors, 3 entries, 117 lights, 4 lamps, 0 mirrors
+[rf   78s] storycam: placed 1 of 1 shots (2329 rays)
+[rf   79s] storycam: set 32.4 x 21.1 x 3.0 m, interior, floor 0.00; 3 doors, 3 entries, 117 lights, 4 lamps, 0 mirrors
+[rf   79s] storycam: placed 0 of 1 shots (29 rays)
+[rf   94s] storycam: set 32.4 x 21.1 x 3.0 m, interior, floor 0.00; 3 doors, 3 entries, 117 lights, 4 lamps, 0 mirrors
+[rf   94s] storycam: placed 1 of 1 shots (2665 rays)
+01:44.474  render           | Saved: '/tmp/lotstory_dark_147760.png'
+01:47.274  render           | Saved: '/tmp/lotstory_dark_147760.png'
+01:51.374  render           | Saved: '/tmp/lotstory_dark_147760.png'
+01:55.111  render           | Saved: '/tmp/lotstory_dark_147760.png'
+01:58.155  render           | Saved: '/tmp/lotstory_dark_147760.png'
+02:01.236  render           | Saved: '/tmp/lotstory_dark_147760.png'
+[rf  115s] lotstory: story round 50s: 3 props, 2 devices, 6 cameras
+[rf  134s] checks: 15 cameras looked through, 0 re-aimed, 0 left out
+[rf  134s] checks: 0 images relinked, 0 missing, 1 objects given a fallback material, 1 black materials
+[rf  134s] WARNING checks: 1 materials can only render black, first: Emergency_Emit
+Info: Packed 11 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  135s] saved refined.blend: 11460 -> 384778 triangles, 157 objects added
+[rf  135s] REFINE OK labs_a in 135s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
