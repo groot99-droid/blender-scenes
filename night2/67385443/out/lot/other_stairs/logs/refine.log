@@ -1,0 +1,117 @@
+00:02.240  blend            | Read blend: "/workspace/job/out/lot/other_stairs/built.blend"
+[rf    0s] built scene: 296 objects, 14148 triangles, 4 cameras
+[rf    1s] note: scene read: 175 Art meshes, 14 materials, 73 colliders from COL_ objects (2 wall, 6 floor, 0 ceiling, 59 step, 6 furniture boxes), 9 layout points, 5 lights that render, 4 cameras
+[rf    1s] note: cameras not placed (no clear spot found): RF_Cam_Detail, RF_Cam_Group
+[rf    1s] changed: film light: evening. Daylight off, the street's sodium glow on; 0 ceiling cans at 60 %, the chandelier at 90 %, 5 wall and table lamps at 320 % and warmer, a warm bounce under the ceiling
+[rf    1s] note: no wall faces found from the colliders: shell mouldings left out
+[rf    1s] changed: surface life spliced into 10 of the scene's 14 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)
+[rf    1s] changed: arrises rounded on 114 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 61 left: scaled, smooth or soft things)
+[rf    1s] changed: dust laid on 0 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier
+[rf    1s] changed: tarnish in the hollows and fingerprints (greasy smudges in the roughness) on 1 brass and gilt materials
+[rf    2s] note: no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)
+[rf    2s] note: left out, still to do for the film standard: glazing in the shop fronts, the newsstand's papers, a fire exit sign that works
+[rf    2s] interface: found 0 devices: 
+[rf    2s] interface: 0 screens rebuilt (0 live feeds)
+[rf    2s] interface: 0 controls rebuilt
+[rf    4s] storycam: plan: 8 shots (2 cameras kept: RF_Cam_Entrance, RF_Cam_Wide)
+[rf    4s] storycam: set 5.2 x 6.2 x 15.2 m, interior, floor 0.00; 40 doors, 5 entries, 5 lights, 9 lamps, 0 mirrors
+[rf    4s] storycam: placed 1 of 1 shots (2276 rays)
+[rf    5s] storycam: set 5.2 x 6.2 x 15.2 m, interior, floor 0.00; 40 doors, 5 entries, 5 lights, 9 lamps, 0 mirrors
+[rf    5s] storycam: placed 1 of 1 shots (417 rays)
+[rf    5s] storycam: set 5.2 x 6.2 x 15.2 m, interior, floor 0.00; 40 doors, 5 entries, 5 lights, 9 lamps, 0 mirrors
+[rf    5s] storycam: placed 0 of 1 shots (319 rays)
+[rf    5s] storycam: set 5.2 x 6.2 x 15.2 m, interior, floor 0.00; 40 doors, 5 entries, 5 lights, 9 lamps, 0 mirrors
+[rf    6s] storycam: placed 1 of 1 shots (1789 rays)
+[rf    7s] storycam: set 5.2 x 6.2 x 15.2 m, interior, floor 0.00; 40 doors, 5 entries, 5 lights, 9 lamps, 0 mirrors
+[rf    7s] storycam: placed 0 of 1 shots (52 rays)
+00:11.887  render           | Saved: '/tmp/lotstory_dark_386570.png'
+00:12.492  render           | Saved: '/tmp/lotstory_dark_386570.png'
+00:13.216  render           | Saved: '/tmp/lotstory_dark_386570.png'
+00:14.053  render           | Saved: '/tmp/lotstory_dark_386570.png'
+00:14.681  render           | Saved: '/tmp/lotstory_dark_386570.png'
+00:15.308  render           | Saved: '/tmp/lotstory_dark_386570.png'
+[rf   12s] lotstory: story round 11s: 2 props, 0 devices, 5 cameras
+[rf   15s] checks: 11 cameras looked through, 0 re-aimed, 0 left out
+[rf   15s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+[rf   15s] patch 0 material_assign Stair_Floor on Flight_st_0_a_00, Flight_st_0_a_01, Flight_st_0_a_02, Flight_st_0_a_03 and 9 more
+[rf   15s] patch 1 duplicate 1 copies of Cage_land_0_Base: RF_Fix_CageLeftBase_1
+[rf   15s] patch 2 duplicate 1 copies of Cage_land_0_Glass: RF_Fix_CageLeftGlass_1
+[rf   15s] patch 3 duplicate 1 copies of Cage_land_0_Wire: RF_Fix_CageLeftWire_1
+[rf   15s] patch 4 light_add RF_Fix_Light_CageLeft POINT 120
+[rf   16s] patch 5 duplicate 1 copies of Cage_half_0_Base: RF_Fix_CageUnderBase_1
+[rf   16s] patch 6 duplicate 1 copies of Cage_half_0_Glass: RF_Fix_CageUnderGlass_1
+[rf   16s] patch 7 duplicate 1 copies of Cage_half_0_Wire: RF_Fix_CageUnderWire_1
+[rf   16s] patch 8 light_add RF_Fix_Light_CageUnder POINT 60
+[rf   16s] patch 9 light_set L_cage_land_0
+[rf   16s] patch 10 light_set L_cage_land_4
+16:28:35 | INFO: Data are loaded, start creating Blender stuff
+16:28:35 | INFO: Blender create Mesh node luggage-trolley
+16:28:37 | INFO: glTF import finished in 2.74s
+[rf   19s] prop RF_Fix_BellCart_1: 1 objects from luggage-trolley.glb
+[rf   20s] patch 11 add_model 1 copies of prop behind-the-peephole/luggage-trolley, 0.57 x 1.09 x 1.60 m: RF_Fix_BellCart_1
+16:28:38 | INFO: Data are loaded, start creating Blender stuff
+16:28:38 | INFO: Blender create Mesh node laundry-cart
+16:28:39 | INFO: glTF import finished in 0.83s
+[rf   21s] prop RF_Fix_LaundryCart_1: 1 objects from laundry-cart.glb
+[rf   21s] patch 12 add_model 1 copies of prop behind-the-peephole/laundry-cart, 0.84 x 1.10 x 0.88 m: RF_Fix_LaundryCart_1
+16:28:39 | INFO: Data are loaded, start creating Blender stuff
+16:28:39 | INFO: Blender create Mesh node 0
+16:28:42 | INFO: glTF import finished in 3.39s
+[rf   24s] prop RF_Fix_JanitorCart_1: 1 objects from lot_janitor_cart.glb
+[rf   25s] patch 13 add_model 1 copies of prop lot_janitor_cart, 0.82 x 0.41 x 1.10 m: RF_Fix_JanitorCart_1
+16:28:43 | INFO: Data are loaded, start creating Blender stuff
+16:28:43 | INFO: Blender create Mesh node hand_truck
+16:28:43 | INFO: glTF import finished in 0.12s
+[rf   25s] prop RF_Fix_HandTruck_1: 1 objects from hand_truck.glb
+[rf   25s] patch 14 add_model 1 copies of library ph/hand_truck, 0.62 x 0.53 x 1.25 m: RF_Fix_HandTruck_1
+16:28:43 | INFO: Data are loaded, start creating Blender stuff
+16:28:43 | INFO: Blender create Mesh node cardboard_box_01
+16:28:44 | INFO: glTF import finished in 0.09s
+[rf   25s] prop RF_Fix_BoxUnder_1: 1 objects from cardboard_box_01.glb
+[rf   26s] patch 15 add_model 2 copies of library ph/cardboard_box_01, 0.42 x 0.53 x 0.33 m: RF_Fix_BoxUnder_1, RF_Fix_BoxUnder_2
+16:28:44 | INFO: Data are loaded, start creating Blender stuff
+16:28:44 | INFO: Blender create Mesh node Plane.006
+16:28:44 | INFO: glTF import finished in 0.03s
+[rf   26s] prop RF_Fix_Bag_1: 1 objects from trashbag.glb
+[rf   26s] patch 16 add_model 1 copies of library ph/trashbag, 0.72 x 0.69 x 0.60 m: RF_Fix_Bag_1
+16:28:44 | INFO: Data are loaded, start creating Blender stuff
+16:28:44 | INFO: Blender create Mesh node 02_low
+16:28:44 | INFO: glTF import finished in 0.08s
+[rf   26s] prop RF_Fix_Extinguisher_1: 1 objects from korean_fire_extinguisher_01.glb
+[rf   26s] patch 17 add_model 1 copies of library ph/korean_fire_extinguisher_01, 0.33 x 0.25 x 0.60 m: RF_Fix_Extinguisher_1
+[rf   26s] patch 18 add_model 3 copies of library ph/cardboard_box_01, 0.42 x 0.53 x 0.33 m: RF_Fix_BoxHalf_1, RF_Fix_BoxHalf_2, RF_Fix_BoxHalf_3
+16:28:44 | INFO: Data are loaded, start creating Blender stuff
+16:28:44 | INFO: Blender create Mesh node Mesh
+16:28:44 | INFO: glTF import finished in 0.04s
+[rf   26s] prop RF_Fix_Chair_1: 1 objects from SchoolChair_01.glb
+[rf   26s] patch 19 add_model 2 copies of library ph/SchoolChair_01, 0.78 x 0.74 x 0.90 m: RF_Fix_Chair_1, RF_Fix_Chair_2
+16:28:45 | INFO: Data are loaded, start creating Blender stuff
+16:28:45 | INFO: Blender create Mesh node wicker-laundry-basket
+16:28:45 | INFO: glTF import finished in 0.91s
+[rf   27s] prop RF_Fix_Basket_1: 1 objects from wicker-laundry-basket.glb
+[rf   27s] patch 20 add_model 1 copies of prop man-eater/wicker-laundry-basket, 0.73 x 0.74 x 0.50 m: RF_Fix_Basket_1
+16:28:46 | INFO: Data are loaded, start creating Blender stuff
+16:28:46 | INFO: Blender create Mesh node Mesh
+16:28:46 | INFO: glTF import finished in 0.01s
+[rf   27s] prop RF_Fix_WetSign_1: 1 objects from WetFloorSign_01.glb
+[rf   27s] patch 21 add_model 1 copies of library ph/WetFloorSign_01, 0.42 x 0.44 x 0.60 m: RF_Fix_WetSign_1
+[rf   27s] patch 22 move RF_other_stairs_Story_note to [0.5, 3.0, 3.5]
+[rf   27s] patch 23 move RF_other_stairs_Story_torch to [-0.6, 2.45, 2.0]
+[rf   27s] patch 24 rotate RF_other_stairs_Story_torch yaw -62
+[rf   27s] patch 25 light_add RF_Fix_Light_TorchBeam SPOT 50
+[rf   28s] patch 26 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf   28s] patch 27 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf   28s] patch 28 camera_pose 1_arrival: position 1 of 3 accepted
+[rf   28s] patch 29 camera_pose 2_wide: position 1 of 3 accepted
+[rf   28s] patch 30 camera_pose 3_detail: position 1 of 3 accepted
+[rf   28s] patch 31 camera_pose RF_Cam_Story_04_insert: position 1 of 3 accepted
+[rf   28s] patch 32 camera_add RF_Cam_Fix_HalfLanding: position 1 of 3 accepted
+[rf   28s] patch 33 camera_skip plan: technical top view through the roof, shows the void round the set
+[rf   28s] patch other_stairs.json: 34 of 34 ops done, 0 failed
+Info: No new files have been packed
+Info: Saved copy as "refined.tmp.blend"
+[rf   29s] saved refined.blend: 14148 -> 39956 triangles, 9 objects added
+[rf   29s] REFINE OK other_stairs in 29s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
