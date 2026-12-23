@@ -1,0 +1,713 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "missing-campsites",
+ "scene": "missing-campsites/other-entrance",
+ "tag": "other_entrance",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/missing-campsites/other-entrance/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 11:15:27",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 46.4,
+  "measure_after": 0.0,
+  "checks": 0.4,
+  "patch": 30.8,
+  "pack": 0.4,
+  "save": 1.3,
+  "total": 79.4
+ },
+ "tris_before": {
+  "objects": 29,
+  "tris": 1580,
+  "tris_with_instances": 1580
+ },
+ "script": "/workspace/job/refine/esc/missing_campsites/refine_missing_campsites.py",
+ "refine": {
+  "fits": {
+   "post-24": {
+    "model_dims_m": [
+     0.296,
+     0.285,
+     1.2
+    ],
+    "box_m": [
+     0.15,
+     0.15,
+     1.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.97
+   }
+  },
+  "changed": [
+   "booth-west -> wall core under boards",
+   "booth-east -> wall core under boards",
+   "booth-front-lower -> wall core under boards",
+   "booth-front-upper -> wall core under boards",
+   "booth-back -> wall core under boards",
+   "road-near -> floor as a dressed solid, gravel",
+   "booth-floor -> nailed boards",
+   "booth-roof -> ceiling body, wood",
+   "ground -> bevelled solid, grass",
+   "road-far -> bevelled solid, gravel",
+   "map-rack -> bevelled solid, paint",
+   "car -> bevelled solid, metal",
+   "bare-1 -> bevelled solid, bark",
+   "bare-2 -> bevelled solid, bark",
+   "bare-3 -> bevelled solid, bark",
+   "bare-4 -> bevelled solid, bark",
+   "bare-5 -> bevelled solid, bark",
+   "bare-6 -> bevelled solid, bark",
+   "bare-7 -> bevelled solid, bark",
+   "bare-8 -> bevelled solid, bark",
+   "bare-9 -> bevelled solid, bark",
+   "bare-10 -> bevelled solid, bark",
+   "bare-11 -> bevelled solid, bark",
+   "prop post-24 -> model site-post",
+   "prop heron-panel -> own geometry",
+   "prop map-2 -> bevelled stand-in",
+   "prop map-1 -> bevelled stand-in",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "lettering: real numerals and words on 1 props",
+   "air: a thin haze, so beams and distance show",
+   "story: 1 of 1 things the story leaves behind built and seated",
+   "story: black flecks lifted in 1 baked textures: Material_0 (normal map 0.7% steep: strength 1.0 -> 0.3)",
+   "story cameras: 4 placed from 6 beats"
+  ],
+  "kept": [
+   "wall run Run_x240_-490: 1 boxes kept as dressed cores behind the new faces",
+   "wall run Run_x460_-490: 1 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y-490_240: 2 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y-310_240: 1 boxes kept as dressed cores behind the new faces",
+   "booth-window: kept as built (it lights the scene)",
+   "window-flap: kept as built (emissive glass)",
+   "pearl-sky: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -7.45,
+     -19.45,
+     1.75
+    ],
+    "look_at": [
+     -0.933,
+     -7.446,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "other_entrance",
+    "why": "the whole room from its far corner",
+    "openness": 8.59
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     2.488,
+     -6.353,
+     1.916
+    ],
+    "look_at": [
+     2.28,
+     -4.5,
+     1.248
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "other_entrance",
+    "why": "close on 'map-1' (2 interactions)",
+    "openness": 4.44
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     3.5,
+     -3.984,
+     1.661
+    ],
+    "look_at": [
+     2.135,
+     -5.893,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "other_entrance",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": -11.87
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     -0.869,
+     -4.57,
+     2.4
+    ],
+    "look_at": [
+     2.68,
+     -4.523,
+     1.45
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "other_entrance",
+    "why": "the largest group of props (3: heron-panel, map-1, map-2)",
+    "openness": 6.44
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_silhouette",
+   "RF_Cam_Story_04_low"
+  ],
+  "lights": [
+   {
+    "scene": "other_entrance",
+    "key": "pearl-dome",
+    "type": "AREA",
+    "energy": 5000,
+    "world_strength": 0.9,
+    "lights": 3,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "past_the_window",
+    "key": "pearl-dome",
+    "type": "AREA",
+    "energy": 5000,
+    "world_strength": 0.9,
+    "lights": 4,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "the other side: no undergrowth, and every tree the same tree, by design",
+   "exposure: every scene +2.0 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "still blockout primitives: window-flap",
+   "no model: heron-panel (heron-sign): model skipped: its model shows a heron (the project keeps creatures out of renders); map-2 (paper-map): model rejected by the fit: proportions: a side is off by x3.3 after the best fit; map-1 (paper-map): model rejected by the fit: proportions: a side is off by x3.3 after the best fit",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 3 (insert, rack) not placed: against or inside geometry x89, subject not met by the centre ray x50, in the floor x1",
+   "storycam: shot 4 (reveal, window) not placed: subject blocked x59, below eye height x11, no near shape at the frame's side x8",
+   "storycam: shot 6 (ots, car) not placed: subject share 1.00 off x70, against or inside geometry x48, in the floor x28",
+   "storycam: shot 8 (high, trees) not placed: not high x56, outside the set x8"
+  ]
+ },
+ "added_objects": 48,
+ "cameras": {
+  "kept": [
+   "other_entrance",
+   "past_the_window"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_silhouette",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 40,
+  "tris": 204805,
+  "tris_with_instances": 204805
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 10,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_other_entrance_Solid_ground",
+     "top_share": 0.389,
+     "plane_share": 0.438,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 3.26
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.167,
+     "objects": 6,
+     "top_object": "RF_other_entrance_Wall_x240_-490_p_Boards0_Boards",
+     "top_share": 0.333,
+     "plane_share": 0.382,
+     "thing_share": 0.153,
+     "one_plane": false,
+     "median_m": 1.11
+    },
+    "RF_Cam_Group": {
+     "miss": 0.083,
+     "objects": 11,
+     "top_object": "RF_other_entrance_WallCore_booth-west",
+     "top_share": 0.472,
+     "plane_share": 0.521,
+     "thing_share": 0.021,
+     "one_plane": false,
+     "median_m": 3.58
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.472,
+     "objects": 6,
+     "top_object": "RF_other_entrance_Solid_road-near",
+     "top_share": 0.34,
+     "plane_share": 0.514,
+     "thing_share": 0.007,
+     "one_plane": false,
+     "median_m": 6.16
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.451,
+     "objects": 5,
+     "top_object": "RF_other_entrance_Solid_ground",
+     "top_share": 0.354,
+     "plane_share": 0.486,
+     "thing_share": 0.062,
+     "one_plane": false,
+     "median_m": 14.59
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.514,
+     "objects": 10,
+     "top_object": "RF_other_entrance_Solid_ground",
+     "top_share": 0.167,
+     "plane_share": 0.333,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 9.69
+    },
+    "other_entrance": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_other_entrance_Wall_y-310_240_n_Boards0_Boards",
+     "top_share": 0.875,
+     "plane_share": 0.875,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 0.51,
+     "nearly_blank": "one object (RF_other_entrance_Wall_y-310_240_n_Boards0_Boards) fills 88% of the frame"
+    },
+    "RF_Cam_Story_03_silhouette": {
+     "miss": 0.236,
+     "objects": 12,
+     "top_object": "RF_other_entrance_WallCore_booth-east",
+     "top_share": 0.167,
+     "plane_share": 0.299,
+     "thing_share": 0.076,
+     "one_plane": false,
+     "median_m": 3.8
+    },
+    "RF_Cam_Story_04_low": {
+     "miss": 0.597,
+     "objects": 14,
+     "top_object": "RF_other_entrance_Solid_ground",
+     "top_share": 0.104,
+     "plane_share": 0.201,
+     "thing_share": 0.097,
+     "one_plane": false,
+     "median_m": 4.08
+    },
+    "past_the_window": {
+     "miss": 0.549,
+     "objects": 4,
+     "top_object": "RF_other_entrance_Solid_road-near",
+     "top_share": 0.299,
+     "plane_share": 0.444,
+     "thing_share": 0.007,
+     "one_plane": true,
+     "median_m": 9.47
+    }
+   }
+  },
+  "materials": {
+   "objects": 40,
+   "materials": 18,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [
+   "1 story or project views are nearly blank and still rendered, look at them: other_entrance"
+  ],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.3
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/missing-campsites/other-entrance.json",
+  "ops": 45,
+  "done": 45,
+  "failed": [],
+  "notes": [
+   "op 10: 1 objects that were not named share these meshes and change too: RF_Fix_RoadOn_1",
+   "op 17: 1 objects that were not named share these meshes and change too: RF_Fix_Plinth_1"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_silhouette",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Wide",
+   "other_entrance",
+   "past_the_window"
+  ],
+  "seconds": 30.8
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 151897260,
+ "polyhaven": [
+  {
+   "id": "brown_planks_05",
+   "type": "texture",
+   "title": "Brown Planks 05",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/brown_planks_05",
+   "in_catalogue": true,
+   "files": [
+    "brown_planks_05_ao_2k.jpg",
+    "brown_planks_05_arm_2k.jpg",
+    "brown_planks_05_diff_2k.jpg",
+    "brown_planks_05_disp_2k.jpg",
+    "brown_planks_05_nor_gl_2k.jpg",
+    "brown_planks_05_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "forrest_ground_01",
+   "type": "texture",
+   "title": "Forest Ground 01",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/forrest_ground_01",
+   "in_catalogue": true,
+   "files": [
+    "forrest_ground_01_ao_2k.jpg",
+    "forrest_ground_01_arm_2k.jpg",
+    "forrest_ground_01_diff_2k.jpg",
+    "forrest_ground_01_disp_2k.jpg",
+    "forrest_ground_01_nor_gl_2k.jpg",
+    "forrest_ground_01_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "gravel_floor_02",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/gravel_floor_02",
+   "in_catalogue": false,
+   "files": [
+    "gravel_floor_02_ao_2k.jpg",
+    "gravel_floor_02_arm_2k.jpg",
+    "gravel_floor_02_diff_2k.jpg",
+    "gravel_floor_02_disp_2k.jpg",
+    "gravel_floor_02_nor_gl_2k.jpg",
+    "gravel_floor_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "green_rough_planks",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/green_rough_planks",
+   "in_catalogue": false,
+   "files": [
+    "green_rough_planks_ao_2k.jpg",
+    "green_rough_planks_arm_2k.jpg",
+    "green_rough_planks_diff_2k.jpg",
+    "green_rough_planks_disp_2k.jpg",
+    "green_rough_planks_nor_gl_2k.jpg",
+    "green_rough_planks_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rock_07",
+   "type": "model",
+   "title": "Rock 07",
+   "authors": "Jenelle van Heerden",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_07",
+   "in_catalogue": true,
+   "files": [
+    "rock_07_1k.gltf"
+   ]
+  },
+  {
+   "id": "weathered_brown_planks",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/weathered_brown_planks",
+   "in_catalogue": false,
+   "files": [
+    "weathered_brown_planks_ao_2k.jpg",
+    "weathered_brown_planks_arm_2k.jpg",
+    "weathered_brown_planks_diff_2k.jpg",
+    "weathered_brown_planks_disp_2k.jpg",
+    "weathered_brown_planks_nor_gl_2k.jpg",
+    "weathered_brown_planks_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "wood_planks_grey",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wood_planks_grey",
+   "in_catalogue": false,
+   "files": [
+    "wood_planks_grey_ao_2k.jpg",
+    "wood_planks_grey_arm_2k.jpg",
+    "wood_planks_grey_diff_2k.jpg",
+    "wood_planks_grey_disp_2k.jpg",
+    "wood_planks_grey_nor_gl_2k.jpg",
+    "wood_planks_grey_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "esc_sedan_1990s_flat",
+   "section": "scp_sets",
+   "file": "esc_sedan_1990s_flat.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/booth-radio",
+   "section": "esc_comfy",
+   "file": "booth-radio.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/firewood-bundle",
+   "section": "esc_comfy",
+   "file": "firewood-bundle.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "missing-campsites/master-map",
+   "section": "esc_comfy",
+   "file": "master-map.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/paper-map",
+   "section": "esc_comfy",
+   "file": "paper-map.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "missing-campsites/payphone",
+   "section": "esc_comfy",
+   "file": "payphone.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/picnic-table",
+   "section": "esc_comfy",
+   "file": "picnic-table.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/site-post",
+   "section": "esc_comfy",
+   "file": "site-post.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/split-boulder",
+   "section": "esc_comfy",
+   "file": "split-boulder.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "ph/drawer_cabinet",
+   "section": "library",
+   "file": "drawer_cabinet.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "pine_tall",
+   "section": "wdi_meshy",
+   "file": "pine_tall.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 127
+  },
+  {
+   "id": "rock_07",
+   "section": "polyhaven",
+   "file": "rock_07_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 8
+  },
+  {
+   "id": "split_rail_fence",
+   "section": "wdi_meshy",
+   "file": "split_rail_fence.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 4
+  }
+ ],
+ "warnings": [
+  "checks: 1 story or project views are nearly blank and still rendered, look at them: other_entrance"
+ ],
+ "log": [
+  "0s built scene: 46 objects, 1580 triangles, 2 cameras",
+  "0s esc missing-campsites/other-entrance: interior, 26 pieces, 4 props, 2 scenes, tier 3",
+  "3s prop RF_other_entrance_Prop_post-24: 1 objects from site-post.glb",
+  "4s prop RF_other_entrance_Prop_map-2: 1 objects from paper-map.glb",
+  "5s prop RF_other_entrance_Prop_map-1: 1 objects from paper-map.glb",
+  "5s props: 1 swapped, 3 without a usable model",
+  "43s interface: found 0 devices: ",
+  "43s storycam: plan: 15 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "43s storycam: set 60.6 x 40.6 x 8.6 m, exterior, floor 0.00; 23 doors, 45 entries, 3 lights, 0 lamps, 0 mirrors",
+  "45s storycam: placed 4 of 15 shots (57 rays)",
+  "47s checks: 10 cameras looked through, 0 re-aimed, 0 left out",
+  "47s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "47s WARNING checks: 1 story or project views are nearly blank and still rendered, look at them: other_entrance",
+  "47s patch 0 hide 11 objects with what hangs on them (11): RF_other_entrance_Solid_bare-1, RF_other_entrance_Solid_bare-10, RF_other_entrance_Solid_bare-11, RF_other_entrance_Solid_bare-2 and 7 more",
+  "47s patch 1 hide 1 objects with what hangs on them (1): RF_other_entrance_Solid_car",
+  "47s patch 2 hide 5 objects with what hangs on them (5): bo-window-flap, bo-booth-window, RF_other_entrance_Floor_booth-floor_Floor_dirt, RF_other_entrance_PropSolid_map-1 and 1 more",
+  "47s patch 3 scale RF_other_entrance_Solid_ground by [2.6, 3.5, 1.0]",
+  "47s ph_texture forrest_ground_01: ao, arm, diff, disp, nor_gl, rough",
+  "47s patch 4 texture forrest_ground_01, 3 m, on RF_other_entrance_Solid_ground",
+  "47s patch 5 scale RF_other_entrance_Solid_road-near by [1, 2, 1]",
+  "47s patch 6 move RF_other_entrance_Solid_road-near to [-4, -20, -0.012]",
+  "47s patch 7 rotate RF_other_entrance_Solid_road-far yaw 12",
+  "47s patch 8 move RF_other_entrance_Solid_road-far to [-8.65, 10.04, -0.018]",
+  "47s patch 9 duplicate 1 copies of RF_other_entrance_Solid_road-far: RF_Fix_RoadOn_1",
+  "47s ph_texture gravel_floor_02: ao, arm, diff, disp, nor_gl, rough",
+  "47s patch 10 texture gravel_floor_02, 2 m, on RF_other_entrance_Solid_road-far, RF_other_entrance_Solid_road-near",
+  "48s prop RF_Fix_PineA_1: 1 objects from pine_tall.glb",
+  "51s patch 11 add_model 60 copies of prop pine_tall, 7.77 x 8.45 x 15.00 m: RF_Fix_PineA_1, RF_Fix_PineA_2, RF_Fix_PineA_3, RF_Fix_PineA_4 and 56 more",
+  "56s patch 12 add_model 60 copies of prop pine_tall, 8.45 x 7.77 x 15.00 m: RF_Fix_PineB_1, RF_Fix_PineB_2, RF_Fix_PineB_3, RF_Fix_PineB_4 and 56 more",
+  "57s patch 13 add_model 7 copies of prop pine_tall, 8.45 x 7.77 x 15.00 m: RF_Fix_PineC_1, RF_Fix_PineC_2, RF_Fix_PineC_3, RF_Fix_PineC_4 and 3 more",
+  "62s prop RF_Fix_Car_1: 1 objects from esc_sedan_1990s_flat.glb",
+  "62s patch 14 add_model 1 copies of prop esc_sedan_1990s_flat, 4.80 x 5.50 x 1.46 m: RF_Fix_Car_1",
+  "62s patch 15 duplicate 1 copies of RF_other_entrance_WallCore_booth-front-lower: RF_Fix_Plinth_1",
+  "62s patch 16 scale RF_Fix_Plinth_1 by [1.16, 21.5, 0.1275]",
+  "62s ph_texture weathered_brown_planks: ao, arm, diff, disp, nor_gl, rough",
+  "62s patch 17 texture weathered_brown_planks, 1.6 m, on RF_other_entrance_WallCore_booth-back, RF_other_entrance_WallCore_booth-east, RF_other_entrance_WallCore_booth-front-lower, RF_other_entrance_WallCore_booth-front-upper and 1 more",
+  "62s ph_texture wood_planks_grey: ao, arm, diff, disp, nor_gl, rough",
+  "62s patch 18 texture wood_planks_grey, 1.4 m, on RF_other_entrance_Solid_booth-roof",
+  "62s ph_texture green_rough_planks: ao, arm, diff, disp, nor_gl, rough",
+  "62s patch 19 texture green_rough_planks, 1.2 m, on RF_other_entrance_Sign_heron-panel, RF_other_entrance_Run_y-490_240_Open0_Frame",
+  "62s patch 20 move RF_other_entrance_Solid_map-rack by [0, 0, 0.35]",
+  "62s ph_texture brown_planks_05: ao, arm, diff, disp, nor_gl, rough",
+  "62s patch 21 texture brown_planks_05, 0.9 m, on RF_other_entrance_Solid_map-rack",
+  "63s patch 22 move RF_other_entrance_Story_map-face to [2.279, -4.445, 1.45]",
+  "63s patch 23 duplicate 3 copies of RF_other_entrance_Story_map-face: RF_Fix_MapSheet_1, RF_Fix_MapSheet_2, RF_Fix_MapSheet_3",
+  "63s prop RF_Fix_Cabinet_1: 5 objects from drawer_cabinet.glb",
+  "63s patch 24 add_model 1 copies of library ph/drawer_cabinet, 1.09 x 0.47 x 1.80 m: RF_Fix_Cabinet_1",
+  "65s prop RF_Fix_Radio_1: 1 objects from booth-radio.glb",
+  "65s patch 25 add_model 1 copies of prop missing-campsites/booth-radio, 0.32 x 0.14 x 0.30 m: RF_Fix_Radio_1",
+  "67s prop RF_Fix_MasterMap_1: 1 objects from master-map.glb",
+  "67s patch 26 add_model 1 copies of prop missing-campsites/master-map, 0.78 x 0.06 x 0.59 m: RF_Fix_MasterMap_1",
+  "67s patch 27 light_set lt-past_the_window-window-glow",
+  "67s patch 28 light_add RF_Fix_Light_BoothLamp POINT 55",
+  "69s prop RF_Fix_Payphone_1: 1 objects from payphone.glb",
+  "70s patch 29 add_model 1 copies of prop missing-campsites/payphone, 1.01 x 0.65 x 1.95 m: RF_Fix_Payphone_1",
+  "71s prop RF_Fix_Firewood_1: 1 objects from firewood-bundle.glb",
+  "71s patch 30 add_model 3 copies of prop missing-campsites/firewood-bundle, 0.50 x 0.39 x 0.27 m: RF_Fix_Firewood_1, RF_Fix_Firewood_2, RF_Fix_Firewood_3",
+  "73s prop RF_Fix_Table_1: 1 objects from picnic-table.glb",
+  "73s patch 31 add_model 1 copies of prop missing-campsites/picnic-table, 2.26 x 2.04 x 0.81 m: RF_Fix_Table_1",
+  "73s prop RF_Fix_Fence_1: 1 objects from split_rail_fence.glb",
+  "73s patch 32 add_model 4 copies of prop split_rail_fence, 1.96 x 7.75 x 1.21 m: RF_Fix_Fence_1, RF_Fix_Fence_2, RF_Fix_Fence_3, RF_Fix_Fence_4",
+  "74s prop RF_Fix_Boulder_1: 1 objects from split-boulder.glb",
+  "74s patch 33 add_model 3 copies of prop missing-campsites/split-boulder, 2.88 x 2.69 x 0.82 m: RF_Fix_Boulder_1, RF_Fix_Boulder_2, RF_Fix_Boulder_3",
+  "74s prop RF_Fix_Stone_1: 1 objects from rock_07_1k.gltf",
+  "75s patch 34 add_model 8 copies of prop rock_07, 0.42 x 0.56 x 0.22 m: RF_Fix_Stone_1, RF_Fix_Stone_2, RF_Fix_Stone_3, RF_Fix_Stone_4 and 4 more",
+  "75s patch 35 exposure -0.60 -> -0.25",
+  "75s patch 36 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "75s patch 37 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "75s patch 38 camera_pose RF_Cam_Group: position 1 of 3 accepted",
+  "75s patch 39 camera_pose RF_Cam_Detail: position 1 of 3 accepted",
+  "76s patch 40 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted",
+  "77s patch 41 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted",
+  "77s patch 42 camera_pose RF_Cam_Story_03_silhouette: position 1 of 3 accepted",
+  "77s patch 43 camera_pose RF_Cam_Story_04_low: position 1 of 3 accepted",
+  "78s patch 44 camera_pose other_entrance: position 1 of 3 accepted",
+  "78s patch other-entrance.json: 45 of 45 ops done, 0 failed",
+  "79s saved refined.blend: 1580 -> 204805 triangles, 48 objects added"
+ ]
+}

@@ -1,0 +1,132 @@
+00:01.875  blend            | Read blend: "/workspace/job/out/esc/missing-campsites/other-entrance/built.blend"
+[rf    0s] built scene: 46 objects, 1580 triangles, 2 cameras
+[rf    0s] esc missing-campsites/other-entrance: interior, 26 pieces, 4 props, 2 scenes, tier 3
+11:15:29 | INFO: Data are loaded, start creating Blender stuff
+11:15:29 | INFO: Blender create Mesh node site-post
+11:15:30 | INFO: glTF import finished in 0.98s
+[rf    3s] prop RF_other_entrance_Prop_post-24: 1 objects from site-post.glb
+11:15:30 | INFO: Data are loaded, start creating Blender stuff
+11:15:30 | INFO: Blender create Mesh node paper-map
+11:15:31 | INFO: glTF import finished in 0.97s
+[rf    4s] prop RF_other_entrance_Prop_map-2: 1 objects from paper-map.glb
+11:15:31 | INFO: Data are loaded, start creating Blender stuff
+11:15:31 | INFO: Blender create Mesh node paper-map
+11:15:32 | INFO: glTF import finished in 0.96s
+[rf    5s] prop RF_other_entrance_Prop_map-1: 1 objects from paper-map.glb
+[rf    5s] props: 1 swapped, 3 without a usable model
+[rf   43s] interface: found 0 devices: 
+[rf   43s] storycam: plan: 15 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf   43s] storycam: set 60.6 x 40.6 x 8.6 m, exterior, floor 0.00; 23 doors, 45 entries, 3 lights, 0 lamps, 0 mirrors
+[rf   45s] storycam: placed 4 of 15 shots (57 rays)
+[rf   47s] checks: 10 cameras looked through, 0 re-aimed, 0 left out
+[rf   47s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+[rf   47s] WARNING checks: 1 story or project views are nearly blank and still rendered, look at them: other_entrance
+[rf   47s] patch 0 hide 11 objects with what hangs on them (11): RF_other_entrance_Solid_bare-1, RF_other_entrance_Solid_bare-10, RF_other_entrance_Solid_bare-11, RF_other_entrance_Solid_bare-2 and 7 more
+[rf   47s] patch 1 hide 1 objects with what hangs on them (1): RF_other_entrance_Solid_car
+[rf   47s] patch 2 hide 5 objects with what hangs on them (5): bo-window-flap, bo-booth-window, RF_other_entrance_Floor_booth-floor_Floor_dirt, RF_other_entrance_PropSolid_map-1 and 1 more
+[rf   47s] patch 3 scale RF_other_entrance_Solid_ground by [2.6, 3.5, 1.0]
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf   47s] ph_texture forrest_ground_01: ao, arm, diff, disp, nor_gl, rough
+[rf   47s] patch 4 texture forrest_ground_01, 3 m, on RF_other_entrance_Solid_ground
+[rf   47s] patch 5 scale RF_other_entrance_Solid_road-near by [1, 2, 1]
+[rf   47s] patch 6 move RF_other_entrance_Solid_road-near to [-4, -20, -0.012]
+[rf   47s] patch 7 rotate RF_other_entrance_Solid_road-far yaw 12
+[rf   47s] patch 8 move RF_other_entrance_Solid_road-far to [-8.65, 10.04, -0.018]
+[rf   47s] patch 9 duplicate 1 copies of RF_other_entrance_Solid_road-far: RF_Fix_RoadOn_1
+[rf   47s] ph_texture gravel_floor_02: ao, arm, diff, disp, nor_gl, rough
+[rf   47s] patch 10 texture gravel_floor_02, 2 m, on RF_other_entrance_Solid_road-far, RF_other_entrance_Solid_road-near
+11:16:14 | INFO: Data are loaded, start creating Blender stuff
+11:16:14 | INFO: Blender create Mesh node 0
+11:16:15 | INFO: glTF import finished in 0.63s
+[rf   48s] prop RF_Fix_PineA_1: 1 objects from pine_tall.glb
+[rf   51s] patch 11 add_model 60 copies of prop pine_tall, 7.77 x 8.45 x 15.00 m: RF_Fix_PineA_1, RF_Fix_PineA_2, RF_Fix_PineA_3, RF_Fix_PineA_4 and 56 more
+[rf   56s] patch 12 add_model 60 copies of prop pine_tall, 8.45 x 7.77 x 15.00 m: RF_Fix_PineB_1, RF_Fix_PineB_2, RF_Fix_PineB_3, RF_Fix_PineB_4 and 56 more
+[rf   57s] patch 13 add_model 7 copies of prop pine_tall, 8.45 x 7.77 x 15.00 m: RF_Fix_PineC_1, RF_Fix_PineC_2, RF_Fix_PineC_3, RF_Fix_PineC_4 and 3 more
+11:16:24 | INFO: Data are loaded, start creating Blender stuff
+11:16:24 | INFO: Blender create Mesh node 0
+11:16:29 | INFO: glTF import finished in 4.79s
+[rf   62s] prop RF_Fix_Car_1: 1 objects from esc_sedan_1990s_flat.glb
+[rf   62s] patch 14 add_model 1 copies of prop esc_sedan_1990s_flat, 4.80 x 5.50 x 1.46 m: RF_Fix_Car_1
+[rf   62s] patch 15 duplicate 1 copies of RF_other_entrance_WallCore_booth-front-lower: RF_Fix_Plinth_1
+[rf   62s] patch 16 scale RF_Fix_Plinth_1 by [1.16, 21.5, 0.1275]
+[rf   62s] ph_texture weathered_brown_planks: ao, arm, diff, disp, nor_gl, rough
+[rf   62s] patch 17 texture weathered_brown_planks, 1.6 m, on RF_other_entrance_WallCore_booth-back, RF_other_entrance_WallCore_booth-east, RF_other_entrance_WallCore_booth-front-lower, RF_other_entrance_WallCore_booth-front-upper and 1 more
+[rf   62s] ph_texture wood_planks_grey: ao, arm, diff, disp, nor_gl, rough
+[rf   62s] patch 18 texture wood_planks_grey, 1.4 m, on RF_other_entrance_Solid_booth-roof
+[rf   62s] ph_texture green_rough_planks: ao, arm, diff, disp, nor_gl, rough
+[rf   62s] patch 19 texture green_rough_planks, 1.2 m, on RF_other_entrance_Sign_heron-panel, RF_other_entrance_Run_y-490_240_Open0_Frame
+[rf   62s] patch 20 move RF_other_entrance_Solid_map-rack by [0, 0, 0.35]
+[rf   62s] ph_texture brown_planks_05: ao, arm, diff, disp, nor_gl, rough
+[rf   62s] patch 21 texture brown_planks_05, 0.9 m, on RF_other_entrance_Solid_map-rack
+[rf   63s] patch 22 move RF_other_entrance_Story_map-face to [2.279, -4.445, 1.45]
+[rf   63s] patch 23 duplicate 3 copies of RF_other_entrance_Story_map-face: RF_Fix_MapSheet_1, RF_Fix_MapSheet_2, RF_Fix_MapSheet_3
+11:16:29 | INFO: Data are loaded, start creating Blender stuff
+11:16:29 | INFO: Blender create Mesh node Cube.001
+11:16:30 | INFO: Blender create Mesh node Cube.007
+11:16:30 | INFO: Blender create Mesh node Cube.008
+11:16:30 | INFO: Blender create Mesh node Cube.009
+11:16:30 | INFO: Blender create Mesh node Cube.010
+11:16:30 | INFO: glTF import finished in 0.41s
+[rf   63s] prop RF_Fix_Cabinet_1: 5 objects from drawer_cabinet.glb
+[rf   63s] patch 24 add_model 1 copies of library ph/drawer_cabinet, 1.09 x 0.47 x 1.80 m: RF_Fix_Cabinet_1
+11:16:30 | INFO: Data are loaded, start creating Blender stuff
+11:16:30 | INFO: Blender create Mesh node booth-radio
+11:16:31 | INFO: glTF import finished in 1.36s
+[rf   65s] prop RF_Fix_Radio_1: 1 objects from booth-radio.glb
+[rf   65s] patch 25 add_model 1 copies of prop missing-campsites/booth-radio, 0.32 x 0.14 x 0.30 m: RF_Fix_Radio_1
+11:16:32 | INFO: Data are loaded, start creating Blender stuff
+11:16:32 | INFO: Blender create Mesh node master-map
+11:16:34 | INFO: glTF import finished in 2.16s
+[rf   67s] prop RF_Fix_MasterMap_1: 1 objects from master-map.glb
+[rf   67s] patch 26 add_model 1 copies of prop missing-campsites/master-map, 0.78 x 0.06 x 0.59 m: RF_Fix_MasterMap_1
+[rf   67s] patch 27 light_set lt-past_the_window-window-glow
+[rf   67s] patch 28 light_add RF_Fix_Light_BoothLamp POINT 55
+11:16:34 | INFO: Data are loaded, start creating Blender stuff
+11:16:34 | INFO: Blender create Mesh node payphone
+11:16:36 | INFO: glTF import finished in 1.92s
+[rf   69s] prop RF_Fix_Payphone_1: 1 objects from payphone.glb
+[rf   70s] patch 29 add_model 1 copies of prop missing-campsites/payphone, 1.01 x 0.65 x 1.95 m: RF_Fix_Payphone_1
+11:16:36 | INFO: Data are loaded, start creating Blender stuff
+11:16:36 | INFO: Blender create Mesh node firewood-bundle
+11:16:38 | INFO: glTF import finished in 1.27s
+[rf   71s] prop RF_Fix_Firewood_1: 1 objects from firewood-bundle.glb
+[rf   71s] patch 30 add_model 3 copies of prop missing-campsites/firewood-bundle, 0.50 x 0.39 x 0.27 m: RF_Fix_Firewood_1, RF_Fix_Firewood_2, RF_Fix_Firewood_3
+11:16:38 | INFO: Data are loaded, start creating Blender stuff
+11:16:38 | INFO: Blender create Mesh node picnic-table
+11:16:39 | INFO: glTF import finished in 1.23s
+[rf   73s] prop RF_Fix_Table_1: 1 objects from picnic-table.glb
+[rf   73s] patch 31 add_model 1 copies of prop missing-campsites/picnic-table, 2.26 x 2.04 x 0.81 m: RF_Fix_Table_1
+11:16:40 | INFO: Data are loaded, start creating Blender stuff
+11:16:40 | INFO: Blender create Mesh node 0
+11:16:40 | INFO: glTF import finished in 0.19s
+[rf   73s] prop RF_Fix_Fence_1: 1 objects from split_rail_fence.glb
+[rf   73s] patch 32 add_model 4 copies of prop split_rail_fence, 1.96 x 7.75 x 1.21 m: RF_Fix_Fence_1, RF_Fix_Fence_2, RF_Fix_Fence_3, RF_Fix_Fence_4
+11:16:40 | INFO: Data are loaded, start creating Blender stuff
+11:16:40 | INFO: Blender create Mesh node split-boulder
+11:16:41 | INFO: glTF import finished in 0.59s
+[rf   74s] prop RF_Fix_Boulder_1: 1 objects from split-boulder.glb
+[rf   74s] patch 33 add_model 3 copies of prop missing-campsites/split-boulder, 2.88 x 2.69 x 0.82 m: RF_Fix_Boulder_1, RF_Fix_Boulder_2, RF_Fix_Boulder_3
+11:16:41 | INFO: Data are loaded, start creating Blender stuff
+11:16:41 | INFO: Blender create Mesh node realCap_Model_3
+11:16:41 | INFO: glTF import finished in 0.10s
+[rf   74s] prop RF_Fix_Stone_1: 1 objects from rock_07_1k.gltf
+[rf   75s] patch 34 add_model 8 copies of prop rock_07, 0.42 x 0.56 x 0.22 m: RF_Fix_Stone_1, RF_Fix_Stone_2, RF_Fix_Stone_3, RF_Fix_Stone_4 and 4 more
+[rf   75s] patch 35 exposure -0.60 -> -0.25
+[rf   75s] patch 36 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf   75s] patch 37 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf   75s] patch 38 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf   75s] patch 39 camera_pose RF_Cam_Detail: position 1 of 3 accepted
+[rf   76s] patch 40 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted
+[rf   77s] patch 41 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted
+[rf   77s] patch 42 camera_pose RF_Cam_Story_03_silhouette: position 1 of 3 accepted
+[rf   77s] patch 43 camera_pose RF_Cam_Story_04_low: position 1 of 3 accepted
+[rf   78s] patch 44 camera_pose other_entrance: position 1 of 3 accepted
+[rf   78s] patch other-entrance.json: 45 of 45 ops done, 0 failed
+Info: Packed 32 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   79s] saved refined.blend: 1580 -> 204805 triangles, 48 objects added
+[rf   79s] REFINE OK missing-campsites/other-entrance in 79s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
