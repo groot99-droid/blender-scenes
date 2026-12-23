@@ -1,0 +1,182 @@
+{
+ "scene": "b2_entry",
+ "family": "secret_ops",
+ "title": "B2: the entry behind the lab",
+ "fixes": [],
+ "added": [
+  {
+   "id": "scan",
+   "status": "added",
+   "objects": [
+    "RF_b2_entry_UI_Screen_01",
+    "RF_b2_entry_UI_Screen_01_Bezel",
+    "RF_b2_entry_UI_Screen_01_Stand",
+    "RF_b2_entry_UI_Screen_01_Display",
+    "RF_b2_entry_UI_Screen_01_Glass",
+    "RF_b2_entry_UI_Screen_01_LED"
+   ]
+  }
+ ],
+ "props": [
+  {
+   "id": "log",
+   "type": "clipboard",
+   "status": "placed",
+   "objects": [
+    "RF_b2_entry_Story_log"
+   ],
+   "mode": "on",
+   "at": [
+    25.22,
+    11.572,
+    1.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "the intake log",
+   "seconds": 1.4
+  },
+  {
+   "id": "keycard",
+   "type": "keycard",
+   "status": "placed",
+   "objects": [
+    "RF_b2_entry_Story_keycard"
+   ],
+   "mode": "on",
+   "at": [
+    -2.532,
+    8.626,
+    0.45
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 2,
+   "what": "a keycard on a bench",
+   "seconds": 1.6
+  },
+  {
+   "id": "tape",
+   "type": "label",
+   "status": "placed",
+   "objects": [
+    "RF_b2_entry_Story_tape"
+   ],
+   "mode": "wall",
+   "at": [
+    -5.394,
+    11.239,
+    1.5
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 1,
+   "what": "a locker name tape",
+   "seconds": 0.5
+  }
+ ],
+ "devices": [
+  {
+   "kind": "sign",
+   "sub": "sign",
+   "obj": "decor_signs",
+   "made": 0,
+   "center": [
+    0.75,
+    0.03,
+    2.66
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Desk_01",
+   "made": 0,
+   "center": [
+    23.8,
+    11.62,
+    1.28
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Desk_01",
+   "made": 0,
+   "center": [
+    24.7,
+    11.62,
+    1.28
+   ]
+  },
+  {
+   "kind": "sign",
+   "sub": "sign",
+   "obj": "decor_signs",
+   "made": 0,
+   "center": [
+    28.0,
+    8.55,
+    2.76
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "lockers",
+   "focus": [
+    "col:Lockers_1",
+    "~Locker"
+   ],
+   "resolved": "{'min': [-6.0, 4.0, 0.0], 'max': [-5.399999618530273, 13.0, 2.0], 'label': 'collider Lockers_1'}"
+  },
+  {
+   "id": "scan",
+   "focus": [
+    "col:Barrier",
+    "~Barrier"
+   ],
+   "resolved": "{'min': [24.0, 5.59999942779541, 0.0], 'max': [25.200000762939453, 6.199999809265137, 1.100000023841858], 'label': 'collider Barrier'}"
+  },
+  {
+   "id": "log",
+   "focus": [
+    "@prop:log"
+   ],
+   "resolved": "['RF_b2_entry_Story_log']"
+  },
+  {
+   "id": "keycard",
+   "focus": [
+    "@prop:keycard"
+   ],
+   "resolved": "['RF_b2_entry_Story_keycard']"
+  },
+  {
+   "id": "filed",
+   "focus": [
+    "Spot_filed_1",
+    "~Spot_filed"
+   ],
+   "resolved": "['Spot_filed_1']"
+  },
+  {
+   "id": "desk",
+   "focus": [
+    "@screen:",
+    "@added:scan"
+   ],
+   "resolved": "<Item screen/lcd added 0.420x0.260>"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_reveal",
+  "RF_Cam_Story_02_low",
+  "RF_Cam_Story_03_ots",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_insert"
+ ],
+ "seconds": 40.8
+}
