@@ -1,0 +1,847 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "heartstream",
+ "scene": "heartstream/pulse-wall-chamber",
+ "tag": "pulse_wall_chamber",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/heartstream/pulse-wall-chamber/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 16:52:37",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 947.2,
+  "measure_after": 0.3,
+  "checks": 58.7,
+  "patch": 66.6,
+  "pack": 0.0,
+  "save": 1.6,
+  "total": 1074.7
+ },
+ "tris_before": {
+  "objects": 19,
+  "tris": 340,
+  "tris_with_instances": 340
+ },
+ "script": "/workspace/job/refine/esc/heartstream/refine_heartstream.py",
+ "refine": {
+  "fits": {
+   "lamp-left": {
+    "model_dims_m": [
+     0.562,
+     0.709,
+     0.9
+    ],
+    "box_m": [
+     0.533,
+     0.533,
+     1.6
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.7778,
+    "worst_side_ratio": 2.36
+   },
+   "lamp-back": {
+    "model_dims_m": [
+     0.562,
+     0.709,
+     0.9
+    ],
+    "box_m": [
+     0.3,
+     0.3,
+     0.9
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.36
+   },
+   "lamp-right": {
+    "model_dims_m": [
+     0.562,
+     0.709,
+     0.9
+    ],
+    "box_m": [
+     0.3,
+     0.3,
+     0.9
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.36
+   },
+   "bowl-side": {
+    "model_dims_m": [
+     0.22,
+     0.221,
+     0.106
+    ],
+    "box_m": [
+     0.22,
+     0.22,
+     0.1
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.98,
+    "worst_side_ratio": 1.03
+   },
+   "bowl-wall": {
+    "model_dims_m": [
+     0.22,
+     0.221,
+     0.106
+    ],
+    "box_m": [
+     0.22,
+     0.22,
+     0.1
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.98,
+    "worst_side_ratio": 1.03
+   }
+  },
+  "changed": [
+   "wall-west -> bevelled solid, flesh",
+   "wall-east -> bevelled solid, flesh",
+   "wall-south-left -> bevelled solid, flesh",
+   "wall-south-lintel -> bevelled solid, flesh",
+   "wall-south-right -> bevelled solid, flesh",
+   "wall-north-left -> bevelled solid, flesh",
+   "wall-north-above -> bevelled solid, flesh",
+   "wall-north-below -> bevelled solid, flesh",
+   "wall-north-right -> bevelled solid, flesh",
+   "floor -> floor as a dressed solid, bone",
+   "ceiling -> ceiling body, flesh",
+   "pulse-wall -> family construction",
+   "vault-west -> bevelled solid, flesh",
+   "vault-east -> bevelled solid, flesh",
+   "14 shell solids roughened as bone/flesh/glow/liquid/membrane (212816 points)",
+   "prop lamp-left -> model marrow-lamp",
+   "prop lamp-back -> model marrow-lamp",
+   "prop lamp-right -> model marrow-lamp",
+   "prop bowl-side -> model bone-bowl",
+   "prop bowl-wall -> model bone-bowl",
+   "film light: 3 practical(s) in lamp/lantern/glow props",
+   "film dressing: flakes on 4 floor patch(es), lying on the folded surface",
+   "film dressing: bonechips on 4 floor patch(es), lying on the folded surface",
+   "film dressing: bonepieces_chips on 4 floor patch(es), lying on the folded surface",
+   "story: 1 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 7 story cameras"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     5.129,
+     -3.926,
+     1.744
+    ],
+    "look_at": [
+     -0.16,
+     0.81,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "s3_marrow_pulse",
+    "why": "the whole room from its far corner",
+    "openness": 8.35
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -4.065,
+     1.279,
+     1.305
+    ],
+    "look_at": [
+     -5.6,
+     3.5,
+     0.495
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_marrow_pulse",
+    "why": "close on 'lamp-back' (0 interactions)",
+    "openness": 3.46
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     4.846,
+     3.307,
+     1.45
+    ],
+    "look_at": [
+     4.4,
+     1.35,
+     0.5
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "s3_marrow_pulse",
+    "why": "the largest group of props (2: lamp-right, bowl-side)",
+    "openness": 4.08
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     -2.0,
+     1.6
+    ],
+    "look_at": [
+     -0.32,
+     1.62,
+     0.8
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_marrow_pulse",
+    "why": "from where the player first stands, at eye height"
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_dutch",
+   "RF_Cam_Story_06_leading",
+   "RF_Cam_Story_07_high"
+  ],
+  "lights": [
+   {
+    "scene": "s3_marrow_pulse",
+    "key": "behind-wall",
+    "type": "AREA",
+    "energy": 400,
+    "world_strength": 0.3,
+    "lights": 3,
+    "fills_above_a_tenth_of_the_key": [
+     "blue"
+    ]
+   },
+   {
+    "scene": "s3_wall_at_night",
+    "key": "behind-wall",
+    "type": "AREA",
+    "energy": 260,
+    "world_strength": 0.3,
+    "lights": 3,
+    "fills_above_a_tenth_of_the_key": [
+     "blue"
+    ]
+   }
+  ],
+  "notes": [
+   "glow of 13 liquid, membrane and tissue pieces cut to {'liquid': 0.15, 'membrane': 0.7, 'flesh': 0.25} of the build's",
+   "prop 'lamp-back' moved -0.038 m to stand on what is under it",
+   "prop 'bowl-side' moved +0.022 m to stand on what is under it",
+   "exposure: every scene +0.5 stops on the project's rig value, and s3_marrow_pulse +0.6, s3_wall_at_night +0.6 (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "camera RF_Cam_Entrance: no clear place found for it",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "story: lore prop four_signs left out: conform: the surface under it is too steep; ok",
+   "story: lore prop knee_worn left out: the surface under it is too steep",
+   "story: beat signs: none of lore:four_signs is in the set",
+   "storycam: shot 4 (silhouette, wall) not placed: outside the set x14, against or inside geometry x2, not backlit x2",
+   "storycam: shot 6 (reveal, lamps) not placed: outside the set x89, no near shape at the frame's side x8, against or inside geometry x6",
+   "storycam: shot 7 (high, vault) not placed: outside the set x47, not high x17"
+  ]
+ },
+ "added_objects": 93,
+ "cameras": {
+  "kept": [
+   "s3_marrow_pulse",
+   "s3_wall_at_night"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_dutch",
+   "RF_Cam_Story_06_leading",
+   "RF_Cam_Story_07_high",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 44,
+  "tris": 827536,
+  "tris_with_instances": 1586736
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 13,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_pulse_wall_chamber_WallCore_wall-west",
+     "top_share": 0.562,
+     "plane_share": 0.535,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 2.91
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 13,
+     "top_object": "RF_pulse_wall_chamber_Solid_floor",
+     "top_share": 0.368,
+     "plane_share": 0.431,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 7.22
+    },
+    "RF_Cam_Group": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_pulse_wall_chamber_Solid_floor",
+     "top_share": 0.812,
+     "plane_share": 0.868,
+     "thing_share": 0.111,
+     "one_plane": false,
+     "median_m": 3.39
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 13,
+     "top_object": "RF_pulse_wall_chamber_Solid_floor",
+     "top_share": 0.382,
+     "plane_share": 0.458,
+     "thing_share": 0.007,
+     "one_plane": false,
+     "median_m": 9.16
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.042,
+     "objects": 9,
+     "top_object": "RF_pulse_wall_chamber_Solid_floor",
+     "top_share": 0.514,
+     "plane_share": 0.611,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 7.93
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_pulse_wall_chamber_Solid_pulse-wall",
+     "top_share": 0.562,
+     "plane_share": 0.611,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 6.02
+    },
+    "RF_Cam_Story_03_low": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "RF_pulse_wall_chamber_WallCore_wall-north-left",
+     "top_share": 0.312,
+     "plane_share": 0.472,
+     "thing_share": 0.007,
+     "one_plane": false,
+     "median_m": 7.62
+    },
+    "RF_Cam_Story_06_leading": {
+     "miss": 0.035,
+     "objects": 12,
+     "top_object": "RF_pulse_wall_chamber_Solid_floor",
+     "top_share": 0.25,
+     "plane_share": 0.444,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 9.12
+    },
+    "s3_marrow_pulse": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_pulse_wall_chamber_Solid_pulse-wall",
+     "top_share": 0.354,
+     "plane_share": 0.556,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 10.19
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_pulse_wall_chamber_Solid_floor",
+     "top_share": 0.771,
+     "plane_share": 0.792,
+     "thing_share": 0.111,
+     "one_plane": false,
+     "median_m": 1.2
+    },
+    "RF_Cam_Story_05_dutch": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_pulse_wall_chamber_Solid_floor",
+     "top_share": 0.66,
+     "plane_share": 0.736,
+     "thing_share": 0.007,
+     "one_plane": false,
+     "median_m": 2.54
+    },
+    "RF_Cam_Story_07_high": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_pulse_wall_chamber_Solid_floor",
+     "top_share": 0.66,
+     "plane_share": 0.708,
+     "thing_share": 0.007,
+     "one_plane": false,
+     "median_m": 3.08
+    },
+    "s3_wall_at_night": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_pulse_wall_chamber_Solid_pulse-wall",
+     "top_share": 0.354,
+     "plane_share": 0.556,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 10.19
+    }
+   }
+  },
+  "materials": {
+   "objects": 68,
+   "materials": 21,
+   "fallback_given": {
+    "count": 24,
+    "list": [
+     {
+      "object": "RF_pulse_wall_chamber_BoneChips_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_pulse_wall_chamber_BoneChips_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_pulse_wall_chamber_BoneChips_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_pulse_wall_chamber_BoneChips_floor_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_pulse_wall_chamber_BoneChips_floor_2_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_pulse_wall_chamber_BoneChips_floor_2_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_pulse_wall_chamber_BoneChips_floor_3_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_pulse_wall_chamber_BoneChips_floor_3_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_pulse_wall_chamber_BonePieces_Chips_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_pulse_wall_chamber_BonePieces_Chips_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_pulse_wall_chamber_BonePieces_Chips_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_pulse_wall_chamber_BonePieces_Chips_floor_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_pulse_wall_chamber_BonePieces_Chips_floor_2_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_pulse_wall_chamber_BonePieces_Chips_floor_2_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_pulse_wall_chamber_BonePieces_Chips_floor_3_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_pulse_wall_chamber_BonePieces_Chips_floor_3_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_pulse_wall_chamber_Flakes_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_pulse_wall_chamber_Flakes_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_pulse_wall_chamber_Flakes_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_pulse_wall_chamber_Flakes_floor_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_pulse_wall_chamber_Flakes_floor_2_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_pulse_wall_chamber_Flakes_floor_2_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_pulse_wall_chamber_Flakes_floor_3_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_pulse_wall_chamber_Flakes_floor_3_1",
+      "kind": "ground"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 58.7
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/heartstream/pulse-wall-chamber.json",
+  "ops": 55,
+  "done": 55,
+  "failed": [],
+  "notes": [
+   "op 9: no surface to give a material (empties?), left alone: RF_Fix_ArteryLow_1, RF_Fix_ArteryLow_2, RF_Fix_ArteryMain_1, RF_Fix_ArteryWall_1 and 5 more",
+   "op 54: RF_Cam_Fix_Table films story frame 1, like RF_Cam_Story_03_low, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_Table",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_dutch",
+   "RF_Cam_Story_06_leading",
+   "RF_Cam_Story_07_high",
+   "RF_Cam_Wide",
+   "s3_marrow_pulse",
+   "s3_wall_at_night"
+  ],
+  "seconds": 66.5
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 111948405,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "dead_tree",
+   "section": "scp_sets",
+   "file": "dead_tree.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "endless-temple/giant-bone",
+   "section": "esc_comfy",
+   "file": "giant-bone.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "esc_heartstream_bone_shard",
+   "section": "trellis",
+   "file": "esc_heartstream_bone_shard.glb",
+   "source": "ComfyUI TRELLIS.2",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "heartstream/bone-bowl",
+   "section": "esc_comfy",
+   "file": "bone-bowl.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "heartstream/carving-slab",
+   "section": "esc_comfy",
+   "file": "carving-slab.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "heartstream/counter-board",
+   "section": "esc_comfy",
+   "file": "counter-board.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "heartstream/counter-piece",
+   "section": "esc_comfy",
+   "file": "counter-piece.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "heartstream/elders-bench",
+   "section": "esc_comfy",
+   "file": "elders-bench.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "heartstream/flake-pile",
+   "section": "esc_comfy",
+   "file": "flake-pile.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "heartstream/gathering-basket",
+   "section": "esc_comfy",
+   "file": "gathering-basket.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "heartstream/gift-flute",
+   "section": "esc_comfy",
+   "file": "gift-flute.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "heartstream/gift-scraper",
+   "section": "esc_comfy",
+   "file": "gift-scraper.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "heartstream/mark-stone",
+   "section": "esc_comfy",
+   "file": "mark-stone.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "heartstream/marrow-lamp",
+   "section": "esc_comfy",
+   "file": "marrow-lamp.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 5
+  },
+  {
+   "id": "heartstream/membrane-pillar",
+   "section": "esc_comfy",
+   "file": "membrane-pillar.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "heartstream/resonant-growth",
+   "section": "esc_comfy",
+   "file": "resonant-growth.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 5
+  },
+  {
+   "id": "heartstream/river-boulder",
+   "section": "esc_comfy",
+   "file": "river-boulder.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 6
+  },
+  {
+   "id": "wrymwretch/wyrm-rib",
+   "section": "esc_comfy",
+   "file": "wyrm-rib.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 31 objects, 340 triangles, 2 cameras",
+  "0s esc heartstream/pulse-wall-chamber: interior, 14 pieces, 5 props, 2 scenes, tier 3",
+  "57s prop RF_pulse_wall_chamber_Prop_lamp-left: 1 objects from marrow-lamp.glb",
+  "58s prop RF_pulse_wall_chamber_Prop_bowl-side: 1 objects from bone-bowl.glb",
+  "58s props: 5 swapped, 0 without a usable model",
+  "70s story: PROBLEM lore prop four_signs left out: conform: the surface under it is too steep; ok",
+  "148s story: PROBLEM lore prop knee_worn left out: the surface under it is too steep",
+  "148s interface: found 0 devices: ",
+  "148s story: PROBLEM beat signs: none of lore:four_signs is in the set",
+  "148s storycam: plan: 14 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "149s storycam: set 12.6 x 10.6 x 8.6 m, interior, floor 0.00; 0 doors, 2 entries, 6 lights, 0 lamps, 0 mirrors",
+  "941s storycam: placed 7 of 14 shots (1512 rays)",
+  "1007s checks: 13 cameras looked through, 0 re-aimed, 0 left out",
+  "1007s checks: 0 images relinked, 0 missing, 24 objects given a fallback material, 0 black materials",
+  "1007s patch 0 light_set lt-s3_marrow_pulse-behind-wall, lt-s3_wall_at_night-behind-wall",
+  "1007s patch 1 material_new RF_Fix_PulseSkin on RF_pulse_wall_chamber_Solid_pulse-wall",
+  "1008s prop RF_Fix_ArteryMain_1: 1 objects from dead_tree.glb",
+  "1008s patch 2 add_model 1 copies of prop dead_tree, 7.21 x 5.02 x 7.20 m: RF_Fix_ArteryMain_1",
+  "1008s patch 3 scale RF_Fix_ArteryMain_1 by [1, 0.12, 1]",
+  "1008s patch 4 rotate RF_Fix_ArteryMain_1 euler [180, 0, 0]",
+  "1008s patch 5 add_model 2 copies of prop dead_tree, 3.50 x 2.44 x 3.50 m: RF_Fix_ArteryLow_1, RF_Fix_ArteryLow_2",
+  "1008s patch 6 scale RF_Fix_ArteryLow_1 by [1, 0.12, 1]",
+  "1008s patch 7 scale RF_Fix_ArteryLow_2 by [1, 0.12, 1]",
+  "1008s patch 8 duplicate 6 copies of RF_Fix_ArteryMain_1: RF_Fix_ArteryWall_1, RF_Fix_ArteryWall_2, RF_Fix_ArteryWall_3, RF_Fix_ArteryWall_4 and 2 more",
+  "1008s patch 9 material_new RF_Fix_Artery on RF_Fix_ArteryLow_1_Mesh_0, RF_Fix_ArteryLow_2_Mesh_0, RF_Fix_ArteryMain_1_Mesh_0, RF_Fix_ArteryWall_1_RF_Fix_ArteryMain_1_Mesh_0 and 6 more",
+  "1010s prop RF_Fix_Pillar_1: 1 objects from membrane-pillar.glb",
+  "1010s patch 10 add_model 2 copies of prop heartstream/membrane-pillar, 2.80 x 2.74 x 3.20 m: RF_Fix_Pillar_1, RF_Fix_Pillar_2",
+  "1010s patch 11 scale RF_Fix_Pillar_1 by [1, 1, 1.75]",
+  "1010s patch 12 scale RF_Fix_Pillar_2 by [1, 1, 1.75]",
+  "1012s prop RF_Fix_Rib_1: 1 objects from wyrm-rib.glb",
+  "1012s patch 13 add_model 2 copies of prop wrymwretch/wyrm-rib, 4.74 x 3.00 x 6.00 m: RF_Fix_Rib_1, RF_Fix_Rib_2",
+  "1012s patch 14 duplicate 2 copies of RF_pulse_wall_chamber_WallCore_wall-west: RF_Fix_PassWall_1, RF_Fix_PassWall_2",
+  "1012s patch 15 duplicate 1 copies of RF_pulse_wall_chamber_Solid_floor: RF_Fix_PassFloor_1",
+  "1012s patch 16 duplicate 1 copies of RF_pulse_wall_chamber_Solid_ceiling: RF_Fix_PassCeiling_1",
+  "1012s patch 17 duplicate 1 copies of RF_pulse_wall_chamber_WallCore_wall-north-right: RF_Fix_PassEnd_1",
+  "1015s prop RF_Fix_PassGrowth_1: 1 objects from resonant-growth.glb",
+  "1015s patch 18 add_model 1 copies of prop heartstream/resonant-growth, 1.58 x 1.58 x 1.70 m: RF_Fix_PassGrowth_1",
+  "1015s patch 19 add_model 1 copies of prop heartstream/resonant-growth, 1.30 x 1.31 x 1.50 m: RF_Fix_GrowthWall_1",
+  "1016s patch 20 add_model 1 copies of prop heartstream/resonant-growth, 1.16 x 1.16 x 1.25 m: RF_Fix_GrowthWallB_1",
+  "1017s patch 21 add_model 2 copies of prop heartstream/resonant-growth, 1.72 x 1.72 x 1.80 m: RF_Fix_GrowthCorner_1, RF_Fix_GrowthCorner_2",
+  "1017s patch 22 hide 1 objects with what hangs on them (2): RF_pulse_wall_chamber_Lore_tool",
+  "1019s prop RF_Fix_KeeperTool_1: 1 objects from gift-scraper.glb",
+  "1019s patch 23 add_model 1 copies of prop heartstream/gift-scraper, 0.26 x 0.21 x 0.04 m: RF_Fix_KeeperTool_1",
+  "1022s prop RF_Fix_KeeperBoard_1: 1 objects from counter-board.glb",
+  "1023s patch 24 add_model 1 copies of prop heartstream/counter-board, 0.63 x 0.34 x 0.06 m: RF_Fix_KeeperBoard_1",
+  "1024s prop RF_Fix_Bead_1: 1 objects from counter-piece.glb",
+  "1026s patch 25 add_model 4 copies of prop heartstream/counter-piece, 0.08 x 0.08 x 0.03 m: RF_Fix_Bead_1, RF_Fix_Bead_2, RF_Fix_Bead_3, RF_Fix_Bead_4",
+  "1027s patch 26 add_model 1 copies of prop heartstream/marrow-lamp, 0.56 x 0.62 x 0.65 m: RF_Fix_WallLamp_1",
+  "1029s prop RF_Fix_Bench_1: 1 objects from elders-bench.glb",
+  "1030s patch 27 add_model 2 copies of prop heartstream/elders-bench, 2.28 x 1.04 x 0.84 m: RF_Fix_Bench_1, RF_Fix_Bench_2",
+  "1032s prop RF_Fix_Table_1: 1 objects from carving-slab.glb",
+  "1033s patch 28 add_model 1 copies of prop heartstream/carving-slab, 1.44 x 1.29 x 0.62 m: RF_Fix_Table_1",
+  "1034s patch 29 add_model 1 copies of prop heartstream/marrow-lamp, 0.49 x 0.50 x 0.50 m: RF_Fix_TableLamp_1",
+  "1034s patch 30 add_model 1 copies of prop heartstream/bone-bowl, 0.32 x 0.32 x 0.12 m: RF_Fix_TableBowl_1",
+  "1036s prop RF_Fix_TableFlute_1: 1 objects from gift-flute.glb",
+  "1037s patch 31 add_model 1 copies of prop heartstream/gift-flute, 0.26 x 0.13 x 0.05 m: RF_Fix_TableFlute_1",
+  "1039s prop RF_Fix_Basket_1: 1 objects from gathering-basket.glb",
+  "1040s patch 32 add_model 2 copies of prop heartstream/gathering-basket, 0.62 x 0.62 x 0.42 m: RF_Fix_Basket_1, RF_Fix_Basket_2",
+  "1042s prop RF_Fix_MarkStone_1: 1 objects from mark-stone.glb",
+  "1043s patch 33 add_model 1 copies of prop heartstream/mark-stone, 0.85 x 0.86 x 1.20 m: RF_Fix_MarkStone_1",
+  "1044s prop RF_Fix_OldBone_1: 1 objects from giant-bone.glb",
+  "1044s patch 34 add_model 1 copies of prop endless-temple/giant-bone, 1.90 x 1.88 x 0.43 m: RF_Fix_OldBone_1",
+  "1046s prop RF_Fix_Clot_1: 1 objects from river-boulder.glb",
+  "1047s patch 35 add_model 3 copies of prop heartstream/river-boulder, 1.22 x 1.22 x 0.87 m: RF_Fix_Clot_1, RF_Fix_Clot_2, RF_Fix_Clot_3",
+  "1047s patch 36 add_model 1 copies of prop heartstream/river-boulder, 0.57 x 0.57 x 0.38 m: RF_Fix_ClotSill_1",
+  "1047s patch 37 add_model 2 copies of prop heartstream/river-boulder, 0.64 x 0.64 x 0.46 m: RF_Fix_ClotSmall_1, RF_Fix_ClotSmall_2",
+  "1049s prop RF_Fix_Flakes_1: 1 objects from flake-pile.glb",
+  "1050s patch 38 add_model 3 copies of prop heartstream/flake-pile, 1.01 x 1.02 x 0.33 m: RF_Fix_Flakes_1, RF_Fix_Flakes_2, RF_Fix_Flakes_3",
+  "1051s prop RF_Fix_Shard_1: 1 objects from esc_heartstream_bone_shard.glb",
+  "1051s patch 39 add_model 4 copies of trellis esc_heartstream_bone_shard, 0.47 x 0.47 x 0.23 m: RF_Fix_Shard_1, RF_Fix_Shard_2, RF_Fix_Shard_3, RF_Fix_Shard_4",
+  "1051s patch 40 light_set RF_pulse_wall_chamber_Practical_lamp-back, RF_pulse_wall_chamber_Practical_lamp-left, RF_pulse_wall_chamber_Practical_lamp-right",
+  "1051s patch 41 light_set lt-s3_marrow_pulse-blue, lt-s3_wall_at_night-blue",
+  "1051s patch 42 light_add RF_Fix_Light_HeartHigh POINT 100",
+  "1051s patch 43 light_add RF_Fix_Light_HeartLow POINT 55",
+  "1051s patch 44 light_add RF_Fix_Light_WallLamp POINT 22",
+  "1051s patch 45 light_add RF_Fix_Light_Table POINT 45",
+  "1051s patch 46 light_add RF_Fix_Light_Passage POINT 80",
+  "1053s patch 47 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "1055s patch 48 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "1058s patch 49 camera_pose RF_Cam_Group: position 1 of 3 accepted",
+  "1061s patch 50 camera_pose RF_Cam_Detail: position 1 of 3 accepted",
+  "1064s patch 51 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted",
+  "1067s patch 52 camera_pose RF_Cam_Story_03_low: position 1 of 3 accepted",
+  "1070s patch 53 camera_pose RF_Cam_Story_06_leading: position 1 of 3 accepted",
+  "1073s patch 54 camera_add RF_Cam_Fix_Table: position 1 of 3 accepted",
+  "1073s patch pulse-wall-chamber.json: 55 of 55 ops done, 0 failed",
+  "1075s saved refined.blend: 340 -> 827536 triangles, 93 objects added"
+ ]
+}
