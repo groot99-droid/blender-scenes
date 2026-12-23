@@ -1,0 +1,249 @@
+{
+  "game": "man-eater",
+  "location": "bunk-room",
+  "scene": "n1_bunk_call",
+  "materials": {
+    "wall-green": {
+      "color": [
+        0.37,
+        0.45,
+        0.39
+      ],
+      "roughness": 0.9
+    },
+    "wall-cream": {
+      "color": [
+        0.85,
+        0.82,
+        0.75
+      ],
+      "roughness": 0.9
+    },
+    "concrete": {
+      "color": [
+        0.45,
+        0.45,
+        0.44
+      ],
+      "roughness": 0.95
+    },
+    "steel": {
+      "color": [
+        0.54,
+        0.56,
+        0.58
+      ],
+      "roughness": 0.5,
+      "metallic": 0.8
+    },
+    "window-glass": {
+      "color": [
+        0.75,
+        0.82,
+        0.88
+      ],
+      "roughness": 0.1,
+      "emission": 0.6
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        4.0,
+        5.0,
+        0.1
+      ],
+      "location": [
+        0,
+        0,
+        -0.05
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        4.0,
+        5.0,
+        0.1
+      ],
+      "location": [
+        0,
+        0,
+        4.62
+      ],
+      "material": "wall-cream"
+    },
+    {
+      "id": "wall-north-lower",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        4.0,
+        0.15,
+        1.5
+      ],
+      "location": [
+        0,
+        2.575,
+        0.75
+      ],
+      "material": "wall-green"
+    },
+    {
+      "id": "wall-north-upper",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        4.0,
+        0.15,
+        3.0700000000000003
+      ],
+      "location": [
+        0,
+        2.575,
+        3.035
+      ],
+      "material": "wall-cream"
+    },
+    {
+      "id": "window-high",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        1.2,
+        0.05,
+        0.6
+      ],
+      "location": [
+        0,
+        2.5,
+        3.5
+      ],
+      "material": "window-glass",
+      "collide": false
+    },
+    {
+      "id": "wall-south-left",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1.45,
+        0.15,
+        4.57
+      ],
+      "location": [
+        -1.275,
+        -2.575,
+        2.285
+      ],
+      "material": "wall-green"
+    },
+    {
+      "id": "wall-south-right",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1.45,
+        0.15,
+        4.57
+      ],
+      "location": [
+        1.275,
+        -2.575,
+        2.285
+      ],
+      "material": "wall-green"
+    },
+    {
+      "id": "wall-south-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        1.1,
+        0.15,
+        0.3700000000000001
+      ],
+      "location": [
+        0,
+        -2.575,
+        4.385
+      ],
+      "material": "wall-cream"
+    },
+    {
+      "id": "wall-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        5.0,
+        4.57
+      ],
+      "location": [
+        2.075,
+        0,
+        2.285
+      ],
+      "material": "wall-green"
+    },
+    {
+      "id": "wall-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.15,
+        5.0,
+        4.57
+      ],
+      "location": [
+        -2.075,
+        0,
+        2.285
+      ],
+      "material": "wall-green"
+    },
+    {
+      "id": "dado-rail",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        4.0,
+        0.04,
+        0.04
+      ],
+      "location": [
+        0,
+        2.48,
+        1.5
+      ],
+      "material": "steel"
+    }
+  ],
+  "light_colors": {
+    "moon": [
+      0.6,
+      0.7,
+      1.0
+    ],
+    "clock-face": [
+      0.9,
+      0.95,
+      0.8
+    ]
+  },
+  "player_start": {
+    "location": [
+      -1.4,
+      0.9,
+      0
+    ],
+    "facing_deg": 180
+  },
+  "interactions": []
+}
