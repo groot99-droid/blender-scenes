@@ -1,0 +1,125 @@
+{
+ "scene": "dr-tox-finale/snakehead-overrun",
+ "props": [
+  {
+   "id": "tract_floor",
+   "type": "tract",
+   "what": "A tract dropped in the empty hall.",
+   "root": "RF_snakehead_overrun_Lore_tract_floor",
+   "at": [
+    1.009,
+    6.539,
+    1.2
+   ],
+   "scenes": [
+    "s3_overrun_after"
+   ],
+   "tries": 3,
+   "support": "RF_snakehead_overrun_FloorSlabs_floor",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 0.0,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 9
+  },
+  {
+   "id": "padlock_tag",
+   "type": "label",
+   "what": "The cult's tag on the locker padlock.",
+   "root": "RF_snakehead_overrun_Lore_padlock_tag",
+   "at": [
+    -21.751,
+    -6.0,
+    1.2
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_snakehead_overrun_Prop_locker_shielded-locker",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  },
+  {
+   "id": "jar_label",
+   "type": "label",
+   "what": "A rite jar's label.",
+   "root": "RF_snakehead_overrun_Lore_jar_label",
+   "at": [
+    -22.671,
+    -11.52,
+    0.9
+   ],
+   "scenes": null,
+   "tries": 9,
+   "support": "RF_snakehead_overrun_Prop_jars_rite-jar-rack",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "lines",
+   "kind": "leading",
+   "esc_scene": "s3_overrun_hall",
+   "focus": "['piece:painted-lines-w', 'piece:corridor-floor']"
+  },
+  {
+   "id": "hall",
+   "kind": [
+    "low",
+    "reveal"
+   ],
+   "esc_scene": "s3_overrun_hall",
+   "focus": "['prop:icon', 'prop:lectern']"
+  },
+  {
+   "id": "padlock",
+   "kind": "insert",
+   "esc_scene": "s3_overrun_hall",
+   "focus": "['prop:locker', 'lore:padlock_tag']"
+  },
+  {
+   "id": "bench",
+   "kind": [
+    "silhouette",
+    "insert"
+   ],
+   "esc_scene": "s3_snakehead_bench",
+   "focus": "['prop:bench', 'prop:jars']"
+  },
+  {
+   "id": "breach",
+   "kind": "ots",
+   "esc_scene": "s3_overrun_after",
+   "focus": "['piece:breach-stair']"
+  }
+ ],
+ "problems": [
+  "lore prop tract_lectern left out: the surface under it is too steep",
+  "lore prop blanket_o left out: surface under it steps 505 mm (an edge); surface under it steps 509 mm (an edge); surface under it steps 510 mm (an edge); surface under it steps 580 mm (an edge); the surface under it is too steep",
+  "screen crt: no face met from (-17.5, -8.0, 1.28)",
+  "beat tract: none of lore:tract_lectern is in the set",
+  "beat crt: none of screen:crt is in the set"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_low",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_dutch",
+  "RF_Cam_Story_07_silhouette",
+  "RF_Cam_Story_08_low",
+  "RF_Cam_Story_09_reveal"
+ ]
+}
