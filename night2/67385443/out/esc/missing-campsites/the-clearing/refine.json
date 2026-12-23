@@ -1,0 +1,456 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "missing-campsites",
+ "scene": "missing-campsites/the-clearing",
+ "tag": "the_clearing",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/missing-campsites/the-clearing/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 11:30:20",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 80.7,
+  "measure_after": 0.1,
+  "checks": 1.5,
+  "patch": 7.2,
+  "pack": 0.2,
+  "save": 0.3,
+  "total": 90.5
+ },
+ "tris_before": {
+  "objects": 20,
+  "tris": 1808,
+  "tris_with_instances": 1808
+ },
+ "script": "/workspace/job/refine/esc/missing_campsites/refine_missing_campsites.py",
+ "refine": {
+  "fits": {
+   "register-box": {
+    "model_dims_m": [
+     0.548,
+     0.518,
+     1.4
+    ],
+    "box_m": [
+     0.4,
+     0.3,
+     1.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.73
+   }
+  },
+  "changed": [
+   "lawn -> part of the ground sheet (grass)",
+   "creek-ring -> water surface over a lowered bed",
+   "inner-lawn -> part of the ground sheet (grass)",
+   "tree-1 -> instanced pine",
+   "tree-2 -> instanced pine",
+   "tree-3 -> instanced pine",
+   "tree-4 -> instanced pine",
+   "tree-5 -> instanced pine",
+   "tree-6 -> instanced pine",
+   "tree-7 -> instanced pine",
+   "tree-8 -> instanced pine",
+   "tree-9 -> instanced pine",
+   "tree-10 -> instanced pine",
+   "tree-11 -> instanced pine",
+   "tree-12 -> instanced pine",
+   "saplings-1 -> bevelled solid, foliage",
+   "saplings-2 -> bevelled solid, foliage",
+   "saplings-3 -> bevelled solid, foliage",
+   "saplings-4 -> bevelled solid, foliage",
+   "prop register-box -> model register-box",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 1 of 1 things the story leaves behind built and seated",
+   "story: black flecks lifted in 2 baked textures: Material_0 (metal flecks 1.8%), Material_0 (normal map 0.4% steep: strength 1.0 -> 0.3)",
+   "story cameras: 4 placed from 5 beats",
+   "contact fix: RF_the_clearing_PropFit_register-box lifted 20 mm"
+  ],
+  "kept": [
+   "pearl-sky: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     4.375,
+     -12.5,
+     3.25
+    ],
+    "look_at": [
+     0.0,
+     0.0,
+     1.05
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "the_clearing",
+    "why": "the place from a little above head height",
+    "openness": 9.65
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     3.7,
+     -0.0,
+     1.93
+    ],
+    "look_at": [
+     0.0,
+     0.0,
+     0.82
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "the_clearing",
+    "why": "close on 'register-box' (2 interactions)",
+    "openness": 4.99
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -0.412,
+     -15.728,
+     1.64
+    ],
+    "look_at": [
+     0,
+     0,
+     0.5
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "the_clearing",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 8.86
+   },
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_high"
+  ],
+  "lights": [
+   {
+    "scene": "the_clearing",
+    "key": "pearl-dome",
+    "type": "AREA",
+    "energy": 5000,
+    "world_strength": 1.2,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": [
+     "pearl-side"
+    ]
+   }
+  ],
+  "notes": [
+   "the other side: no undergrowth, and every tree the same tree, by design",
+   "prop 'register-box' moved -0.020 m to stand on what is under it",
+   "exposure: every scene +2.0 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 6 (reveal, water) not placed: outside the set x72, subject blocked x31, subject share 0.68 off x7",
+   "storycam: shot 7 (ots, out) not placed: straight up or down x118, subject blocked x98, below eye height x5",
+   "story: camera RF_Cam_Story_01_establishing dropped (inside a closed mesh)"
+  ]
+ },
+ "added_objects": 21,
+ "cameras": {
+  "kept": [
+   "the_clearing"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 11,
+  "tris": 391076,
+  "tris_with_instances": 104914616
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 8,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_the_clearing_Ground",
+     "top_share": 0.465,
+     "plane_share": 0.507,
+     "thing_share": 0.465,
+     "one_plane": false,
+     "median_m": 4.3
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.104,
+     "objects": 6,
+     "top_object": "RF_the_clearing_Ground",
+     "top_share": 0.347,
+     "plane_share": 0.632,
+     "thing_share": 0.347,
+     "one_plane": false,
+     "median_m": 14.9
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.042,
+     "objects": 8,
+     "top_object": "RF_the_clearing_Ground",
+     "top_share": 0.438,
+     "plane_share": 0.625,
+     "thing_share": 0.403,
+     "one_plane": false,
+     "median_m": 14.58
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.139,
+     "objects": 5,
+     "top_object": "RF_the_clearing_Pine_cleantrunk_0_piece",
+     "top_share": 0.389,
+     "plane_share": 0.528,
+     "thing_share": 0.389,
+     "one_plane": false,
+     "median_m": 14.18
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_the_clearing_Prop_register-box_register-box.001",
+     "top_share": 0.382,
+     "plane_share": 0.431,
+     "thing_share": 0.382,
+     "one_plane": false,
+     "median_m": 0.78
+    },
+    "RF_Cam_Story_04_low": {
+     "miss": 0.132,
+     "objects": 6,
+     "top_object": "RF_the_clearing_Pine_cleantrunk_0_piece",
+     "top_share": 0.576,
+     "plane_share": 0.118,
+     "thing_share": 0.576,
+     "one_plane": false,
+     "median_m": 2.11
+    },
+    "RF_Cam_Story_05_high": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "RF_the_clearing_Ground",
+     "top_share": 0.639,
+     "plane_share": 0.819,
+     "thing_share": 0.201,
+     "one_plane": false,
+     "median_m": 9.69
+    },
+    "the_clearing": {
+     "miss": 0.069,
+     "objects": 4,
+     "top_object": "RF_the_clearing_Pine_cleantrunk_0_piece",
+     "top_share": 0.771,
+     "plane_share": 0.306,
+     "thing_share": 0.771,
+     "one_plane": false,
+     "median_m": 0.16
+    }
+   }
+  },
+  "materials": {
+   "objects": 12,
+   "materials": 9,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 1.5
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/missing-campsites/the-clearing.json",
+  "ops": 18,
+  "done": 18,
+  "failed": [],
+  "notes": [
+   "op 16: RF_Cam_Fix_Creek films story frame 1, like RF_Cam_Wide, the nearest camera",
+   "op 17: RF_Cam_Fix_FarSide films story frame 1, like RF_Cam_Detail, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_Creek",
+   "RF_Cam_Fix_FarSide",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Wide",
+   "the_clearing"
+  ],
+  "seconds": 7.2
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 51618310,
+ "polyhaven": [
+  {
+   "id": "forest_floor",
+   "type": "texture",
+   "title": "Forest Floor",
+   "authors": "eye-candy.xyz",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/forest_floor",
+   "in_catalogue": true,
+   "files": [
+    "forest_floor_ao_2k.jpg",
+    "forest_floor_arm_2k.jpg",
+    "forest_floor_diff_2k.jpg",
+    "forest_floor_disp_2k.jpg",
+    "forest_floor_nor_gl_2k.jpg",
+    "forest_floor_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "gravel",
+   "type": "texture",
+   "title": "Gravel",
+   "authors": "Dimitrios Savva",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/gravel",
+   "in_catalogue": true,
+   "files": [
+    "gravel_diff_2k.jpg",
+    "gravel_disp_2k.jpg",
+    "gravel_nor_gl_2k.jpg",
+    "gravel_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rock_07",
+   "type": "model",
+   "title": "Rock 07",
+   "authors": "Jenelle van Heerden",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_07",
+   "in_catalogue": true,
+   "files": [
+    "rock_07_1k.gltf"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "missing-campsites/hiking-pack",
+   "section": "esc_comfy",
+   "file": "hiking-pack.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/register-box",
+   "section": "esc_comfy",
+   "file": "register-box.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "rock_07",
+   "section": "polyhaven",
+   "file": "rock_07_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 23
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 27 objects, 1808 triangles, 1 cameras",
+  "0s esc missing-campsites/the-clearing: exterior, 20 pieces, 1 props, 1 scenes, tier 3",
+  "2s ph_texture forest_floor: ao, arm, diff, disp, nor_gl, rough",
+  "2s ph_texture gravel: diff, disp, nor_gl, rough",
+  "3s ground: 289 x 231 lines, 65723 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m",
+  "5s trees: 638 instances in 1 groups",
+  "6s prop RF_the_clearing_Prop_register-box: 1 objects from register-box.glb",
+  "7s props: 1 swapped, 0 without a usable model",
+  "61s interface: found 0 devices: ",
+  "61s storycam: plan: 14 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "61s storycam: set 40.6 x 40.6 x 20.6 m, exterior, floor -0.02; 0 doors, 1 entries, 2 lights, 0 lamps, 0 mirrors",
+  "79s storycam: placed 5 of 14 shots (23648 rays)",
+  "83s checks: 8 cameras looked through, 0 re-aimed, 0 left out",
+  "83s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "83s patch 0 hide 4 objects with what hangs on them (4): RF_the_clearing_Solid_saplings-1, RF_the_clearing_Solid_saplings-2, RF_the_clearing_Solid_saplings-3, RF_the_clearing_Solid_saplings-4",
+  "83s patch 1 duplicate 46 copies of RF_the_clearing_Pine_cleantrunk_0_piece: RF_Fix_Sapling_1, RF_Fix_Sapling_2, RF_Fix_Sapling_3, RF_Fix_Sapling_4 and 42 more",
+  "83s patch 2 duplicate 22 copies of RF_the_clearing_Pine_cleantrunk_0_piece: RF_Fix_LineSapling_1, RF_Fix_LineSapling_2, RF_Fix_LineSapling_3, RF_Fix_LineSapling_4 and 18 more",
+  "84s patch 3 drop 68 of 68 objects stand: RF_Fix_LineSapling_1, RF_Fix_LineSapling_10, RF_Fix_LineSapling_11, RF_Fix_LineSapling_12 and 64 more",
+  "84s patch 4 scale RF_the_clearing_Water_creek-ring by [1.03, 1.03, 1.0]",
+  "84s patch 5 move RF_the_clearing_Water_creek-ring by [0, 0, -0.05]",
+  "84s prop RF_Fix_BankRock_1: 1 objects from rock_07_1k.gltf",
+  "84s patch 6 add_model 8 copies of prop rock_07, 0.45 x 0.85 x 0.38 m: RF_Fix_BankRock_1, RF_Fix_BankRock_2, RF_Fix_BankRock_3, RF_Fix_BankRock_4 and 4 more",
+  "85s patch 7 add_model 15 copies of prop rock_07, 0.32 x 0.43 x 0.17 m: RF_Fix_BankStone_1, RF_Fix_BankStone_2, RF_Fix_BankStone_3, RF_Fix_BankStone_4 and 11 more",
+  "85s patch 8 drop 8 of 8 objects stand: RF_Fix_BankRock_1, RF_Fix_BankRock_2, RF_Fix_BankRock_3, RF_Fix_BankRock_4 and 4 more",
+  "85s patch 9 drop 15 of 15 objects stand: RF_Fix_BankStone_1, RF_Fix_BankStone_10, RF_Fix_BankStone_11, RF_Fix_BankStone_12 and 11 more",
+  "86s prop RF_Fix_AbelPack_1: 1 objects from hiking-pack.glb",
+  "86s patch 10 add_model 1 copies of prop missing-campsites/hiking-pack, 0.63 x 0.64 x 0.62 m: RF_Fix_AbelPack_1",
+  "86s patch 11 move RF_the_clearing_Story_reg-sheet by [0.03, -0.054, 0.65]",
+  "86s patch 12 exposure -0.70 -> -0.35",
+  "86s patch 13 camera_pose the_clearing: position 1 of 4 accepted",
+  "87s patch 14 camera_pose RF_Cam_Entrance: position 1 of 4 accepted",
+  "88s patch 15 camera_pose RF_Cam_Story_03_insert: position 3 of 3 accepted",
+  "89s patch 16 camera_add RF_Cam_Fix_Creek: position 1 of 3 accepted",
+  "90s patch 17 camera_add RF_Cam_Fix_FarSide: position 1 of 3 accepted",
+  "90s patch the-clearing.json: 18 of 18 ops done, 0 failed",
+  "91s saved refined.blend: 1808 -> 391076 triangles, 21 objects added"
+ ]
+}

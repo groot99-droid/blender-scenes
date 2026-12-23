@@ -1,0 +1,54 @@
+00:01.929  blend            | Read blend: "/workspace/job/out/esc/missing-campsites/the-clearing/built.blend"
+[rf    0s] built scene: 27 objects, 1808 triangles, 1 cameras
+[rf    0s] esc missing-campsites/the-clearing: exterior, 20 pieces, 1 props, 1 scenes, tier 3
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf    2s] ph_texture forest_floor: ao, arm, diff, disp, nor_gl, rough
+[rf    2s] ph_texture gravel: diff, disp, nor_gl, rough
+[rf    3s] ground: 289 x 231 lines, 65723 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m
+[rf    5s] trees: 638 instances in 1 groups
+11:30:25 | INFO: Data are loaded, start creating Blender stuff
+11:30:25 | INFO: Blender create Mesh node register-box
+11:30:26 | INFO: glTF import finished in 1.14s
+[rf    6s] prop RF_the_clearing_Prop_register-box: 1 objects from register-box.glb
+[rf    7s] props: 1 swapped, 0 without a usable model
+[rf   61s] interface: found 0 devices: 
+[rf   61s] storycam: plan: 14 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)
+[rf   61s] storycam: set 40.6 x 40.6 x 20.6 m, exterior, floor -0.02; 0 doors, 1 entries, 2 lights, 0 lamps, 0 mirrors
+[rf   79s] storycam: placed 5 of 14 shots (23648 rays)
+[rf   83s] checks: 8 cameras looked through, 0 re-aimed, 0 left out
+[rf   83s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+[rf   83s] patch 0 hide 4 objects with what hangs on them (4): RF_the_clearing_Solid_saplings-1, RF_the_clearing_Solid_saplings-2, RF_the_clearing_Solid_saplings-3, RF_the_clearing_Solid_saplings-4
+[rf   83s] patch 1 duplicate 46 copies of RF_the_clearing_Pine_cleantrunk_0_piece: RF_Fix_Sapling_1, RF_Fix_Sapling_2, RF_Fix_Sapling_3, RF_Fix_Sapling_4 and 42 more
+[rf   83s] patch 2 duplicate 22 copies of RF_the_clearing_Pine_cleantrunk_0_piece: RF_Fix_LineSapling_1, RF_Fix_LineSapling_2, RF_Fix_LineSapling_3, RF_Fix_LineSapling_4 and 18 more
+[rf   84s] patch 3 drop 68 of 68 objects stand: RF_Fix_LineSapling_1, RF_Fix_LineSapling_10, RF_Fix_LineSapling_11, RF_Fix_LineSapling_12 and 64 more
+[rf   84s] patch 4 scale RF_the_clearing_Water_creek-ring by [1.03, 1.03, 1.0]
+[rf   84s] patch 5 move RF_the_clearing_Water_creek-ring by [0, 0, -0.05]
+11:31:44 | INFO: Data are loaded, start creating Blender stuff
+11:31:44 | INFO: Blender create Mesh node realCap_Model_3
+11:31:44 | INFO: glTF import finished in 0.10s
+[rf   84s] prop RF_Fix_BankRock_1: 1 objects from rock_07_1k.gltf
+[rf   84s] patch 6 add_model 8 copies of prop rock_07, 0.45 x 0.85 x 0.38 m: RF_Fix_BankRock_1, RF_Fix_BankRock_2, RF_Fix_BankRock_3, RF_Fix_BankRock_4 and 4 more
+[rf   85s] patch 7 add_model 15 copies of prop rock_07, 0.32 x 0.43 x 0.17 m: RF_Fix_BankStone_1, RF_Fix_BankStone_2, RF_Fix_BankStone_3, RF_Fix_BankStone_4 and 11 more
+[rf   85s] patch 8 drop 8 of 8 objects stand: RF_Fix_BankRock_1, RF_Fix_BankRock_2, RF_Fix_BankRock_3, RF_Fix_BankRock_4 and 4 more
+[rf   85s] patch 9 drop 15 of 15 objects stand: RF_Fix_BankStone_1, RF_Fix_BankStone_10, RF_Fix_BankStone_11, RF_Fix_BankStone_12 and 11 more
+11:31:45 | INFO: Data are loaded, start creating Blender stuff
+11:31:45 | INFO: Blender create Mesh node hiking-pack
+11:31:46 | INFO: glTF import finished in 0.69s
+[rf   86s] prop RF_Fix_AbelPack_1: 1 objects from hiking-pack.glb
+[rf   86s] patch 10 add_model 1 copies of prop missing-campsites/hiking-pack, 0.63 x 0.64 x 0.62 m: RF_Fix_AbelPack_1
+[rf   86s] patch 11 move RF_the_clearing_Story_reg-sheet by [0.03, -0.054, 0.65]
+[rf   86s] patch 12 exposure -0.70 -> -0.35
+[rf   86s] patch 13 camera_pose the_clearing: position 1 of 4 accepted
+[rf   87s] patch 14 camera_pose RF_Cam_Entrance: position 1 of 4 accepted
+[rf   88s] patch 15 camera_pose RF_Cam_Story_03_insert: position 3 of 3 accepted
+[rf   89s] patch 16 camera_add RF_Cam_Fix_Creek: position 1 of 3 accepted
+[rf   90s] patch 17 camera_add RF_Cam_Fix_FarSide: position 1 of 3 accepted
+[rf   90s] patch the-clearing.json: 18 of 18 ops done, 0 failed
+Info: Packed 8 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   91s] saved refined.blend: 1808 -> 391076 triangles, 21 objects added
+[rf   91s] REFINE OK missing-campsites/the-clearing in 91s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
