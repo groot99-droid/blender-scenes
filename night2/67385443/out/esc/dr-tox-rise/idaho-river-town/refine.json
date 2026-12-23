@@ -1,0 +1,1045 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "dr-tox-rise",
+ "scene": "dr-tox-rise/idaho-river-town",
+ "tag": "idaho_river_town",
+ "tier": 2,
+ "built": "/workspace/job/out/esc/dr-tox-rise/idaho-river-town/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 11:31:03",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 76.4,
+  "measure_after": 0.6,
+  "checks": 0.6,
+  "patch": 135.7,
+  "pack": 0.2,
+  "save": 6.4,
+  "total": 220.2
+ },
+ "tris_before": {
+  "objects": 15,
+  "tris": 180,
+  "tris_with_instances": 180
+ },
+ "script": "/workspace/job/refine/esc/dr_tox_rise/refine_dr_tox_rise.py",
+ "refine": {
+  "fits": {
+   "sawhorse-bank": {
+    "model_dims_m": [
+     1.8,
+     0.865,
+     1.359
+    ],
+    "box_m": [
+     1.8,
+     0.6,
+     1.1
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.8249,
+    "worst_side_ratio": 1.21
+   },
+   "sawhorse-store": {
+    "model_dims_m": [
+     1.8,
+     0.865,
+     1.359
+    ],
+    "box_m": [
+     1.8,
+     0.6,
+     1.1
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.8249,
+    "worst_side_ratio": 1.21
+   },
+   "bike-dale": {
+    "model_dims_m": [
+     0.924,
+     1.4,
+     0.963
+    ],
+    "box_m": [
+     0.5,
+     1.4,
+     0.8
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.7661,
+    "worst_side_ratio": 1.42
+   },
+   "bike-two": {
+    "model_dims_m": [
+     0.924,
+     1.4,
+     0.963
+    ],
+    "box_m": [
+     0.5,
+     1.4,
+     0.8
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.7661,
+    "worst_side_ratio": 1.42
+   },
+   "notice-post": {
+    "model_dims_m": [
+     0.577,
+     0.564,
+     2.0
+    ],
+    "box_m": [
+     0.6,
+     0.3,
+     2.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.88
+   },
+   "pipe": {
+    "model_dims_m": [
+     6.673,
+     6.0,
+     6.198
+    ],
+    "box_m": [
+     2.2,
+     6.0,
+     2.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.4891,
+    "worst_side_ratio": 2.04
+   }
+  },
+  "changed": [
+   "bank -> part of the ground sheet (grass)",
+   "street -> part of the ground sheet (asphalt)",
+   "river -> water surface over a lowered bed",
+   "far-bank -> part of the ground sheet (soil)",
+   "headwall -> bevelled solid, stone",
+   "storefronts-west -> bevelled solid, paint",
+   "storefronts-east -> bevelled solid, paint",
+   "water-tower -> bevelled solid, metal",
+   "fence -> family construction",
+   "road markings: 32 painted dashes and lines",
+   "prop sawhorse-bank -> model quarantine-sawhorse",
+   "prop sawhorse-store -> model quarantine-sawhorse",
+   "prop bike-dale -> model child-bicycle",
+   "prop bike-two -> model child-bicycle",
+   "prop notice-post -> model town-notice-post",
+   "prop pipe -> model outflow-pipe",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "set dressing: 2 of 2 pieces placed",
+   "air: a thin haze, so beams and distance show",
+   "dressing: 13 catalogue models set down in the cameras' views",
+   "film-set clutter: 90 pieces lying on the floors",
+   "story: 3 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 8 story cameras"
+  ],
+  "kept": [
+   "sky: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     4.926,
+     -17.793,
+     3.2
+    ],
+    "look_at": [
+     -4.75,
+     -8.75,
+     1.0
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_river_town",
+    "why": "the place from a little above head height",
+    "openness": 9.65
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -3.948,
+     -11.079,
+     1.55
+    ],
+    "look_at": [
+     -6.0,
+     -8.0,
+     0.44
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_river_town",
+    "why": "close on 'bike-dale' (1 interactions)",
+    "openness": 6.66
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -2.0,
+     -12.0,
+     1.6
+    ],
+    "look_at": [
+     0,
+     10,
+     0.8
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s3_river_town",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 9.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     -5.014,
+     -15.505,
+     2.1
+    ],
+    "look_at": [
+     -4.75,
+     -8.75,
+     0.5
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "s3_river_town",
+    "why": "the largest group of props (2: bike-dale, bike-two)",
+    "openness": 8.68
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_low",
+   "RF_Cam_Story_08_dutch"
+  ],
+  "lights": [
+   {
+    "scene": "s3_river_town",
+    "key": "bleached-sun",
+    "type": "SUN",
+    "energy": 4.5,
+    "world_strength": 0.9,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s3_river_night",
+    "key": "red-flare",
+    "type": "POINT",
+    "energy": 400,
+    "world_strength": 0.2,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": [
+     "porch"
+    ]
+   }
+  ],
+  "notes": [
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "story: lore prop notice_q left out: no wall in that direction; wall not flat under a corner",
+   "story: lore prop notice_water left out: no wall in that direction; not a wall (normal z 0.41); wall not flat under a corner",
+   "story: lore prop sludge left out: the surface under it is too steep",
+   "storycam: shot 7 (reveal, doors) not placed: a blank wall x34, against or inside geometry x20, no near shape at the frame's side x8",
+   "storycam: shot 8 (silhouette, pipe) not placed: subject blocked x4, outside the set x2",
+   "storycam: shot 10 (ots, bank) not placed: subject share 1.00 off x89, no near shape at the frame's side x8, subject share 0.67 off x6"
+  ]
+ },
+ "added_objects": 98,
+ "cameras": {
+  "kept": [
+   "s3_river_night",
+   "s3_river_town"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_low",
+   "RF_Cam_Story_08_dutch",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 41,
+  "tris": 3260092,
+  "tris_with_instances": 3260092
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 14,
+   "reaimed": [
+    {
+     "camera": "RF_Cam_Detail",
+     "why": "one object (RF_idaho_river_town_Ground) fills 89% of the frame",
+     "old_rot": [
+      1.27935,
+      0.0,
+      0.58785
+     ],
+     "new_rot": [
+      0.94696,
+      0.0,
+      -0.27646
+     ],
+     "target": [
+      -3.5,
+      -9.5,
+      0.369
+     ],
+     "view": {
+      "miss": 0.0,
+      "objects": 2,
+      "top_object": "RF_idaho_river_town_Ground",
+      "top_share": 0.785,
+      "plane_share": 0.792,
+      "thing_share": 0.215,
+      "one_plane": false,
+      "median_m": 2.55
+     }
+    }
+   ],
+   "skipped": [
+    {
+     "camera": "RF_Cam_Story_08_dutch",
+     "why": "one flat surface (RF_idaho_river_town_Ground) fills 98% of the frame",
+     "aims_tried": 0
+    }
+   ],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_idaho_river_town_Ground",
+     "top_share": 0.889,
+     "plane_share": 0.931,
+     "thing_share": 0.069,
+     "one_plane": false,
+     "median_m": 5.42,
+     "blank": "one object (RF_idaho_river_town_Ground) fills 89% of the frame"
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.431,
+     "objects": 8,
+     "top_object": "RF_idaho_river_town_Ground",
+     "top_share": 0.479,
+     "plane_share": 0.507,
+     "thing_share": 0.021,
+     "one_plane": false,
+     "median_m": 8.23
+    },
+    "RF_Cam_Group": {
+     "miss": 0.09,
+     "objects": 9,
+     "top_object": "RF_idaho_river_town_Ground",
+     "top_share": 0.826,
+     "plane_share": 0.861,
+     "thing_share": 0.021,
+     "one_plane": false,
+     "median_m": 7.91
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.333,
+     "objects": 4,
+     "top_object": "RF_idaho_river_town_Ground",
+     "top_share": 0.632,
+     "plane_share": 0.667,
+     "thing_share": 0.014,
+     "one_plane": true,
+     "median_m": 12.5
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.368,
+     "objects": 10,
+     "top_object": "RF_idaho_river_town_Ground",
+     "top_share": 0.368,
+     "plane_share": 0.438,
+     "thing_share": 0.069,
+     "one_plane": false,
+     "median_m": 17.04
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.264,
+     "objects": 4,
+     "top_object": "RF_idaho_river_town_Ground",
+     "top_share": 0.535,
+     "plane_share": 0.632,
+     "thing_share": 0.125,
+     "one_plane": false,
+     "median_m": 10.46
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_idaho_river_town_Ground",
+     "top_share": 0.938,
+     "plane_share": 0.951,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 4.58,
+     "nearly_blank": "one object (RF_idaho_river_town_Ground) fills 94% of the frame"
+    },
+    "RF_Cam_Story_04_low": {
+     "miss": 0.229,
+     "objects": 6,
+     "top_object": "RF_idaho_river_town_Ground",
+     "top_share": 0.507,
+     "plane_share": 0.514,
+     "thing_share": 0.125,
+     "one_plane": false,
+     "median_m": 3.54
+    },
+    "RF_Cam_Story_05_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_idaho_river_town_Ground",
+     "top_share": 0.729,
+     "plane_share": 1.0,
+     "thing_share": 0.271,
+     "one_plane": true,
+     "median_m": 1.77
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.042,
+     "objects": 4,
+     "top_object": "RF_idaho_river_town_Prop_notice-post_town-notice-post",
+     "top_share": 0.562,
+     "plane_share": 0.465,
+     "thing_share": 0.562,
+     "one_plane": false,
+     "median_m": 0.88
+    },
+    "RF_Cam_Story_08_dutch": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_idaho_river_town_Ground",
+     "top_share": 0.944,
+     "plane_share": 0.979,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 3.03,
+     "blank": "one flat surface (RF_idaho_river_town_Ground) fills 98% of the frame"
+    },
+    "s3_river_town": {
+     "miss": 0.417,
+     "objects": 11,
+     "top_object": "RF_idaho_river_town_Ground",
+     "top_share": 0.458,
+     "plane_share": 0.5,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 7.61
+    },
+    "RF_Cam_Story_07_low": {
+     "miss": 0.299,
+     "objects": 3,
+     "top_object": "RF_idaho_river_town_Ground",
+     "top_share": 0.361,
+     "plane_share": 0.438,
+     "thing_share": 0.181,
+     "one_plane": false,
+     "median_m": 6.84
+    },
+    "s3_river_night": {
+     "miss": 0.417,
+     "objects": 10,
+     "top_object": "RF_idaho_river_town_Ground",
+     "top_share": 0.361,
+     "plane_share": 0.396,
+     "thing_share": 0.118,
+     "one_plane": false,
+     "median_m": 6.5
+    }
+   }
+  },
+  "materials": {
+   "objects": 41,
+   "materials": 28,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.6
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/dr-tox-rise/idaho-river-town.json",
+  "ops": 63,
+  "done": 63,
+  "failed": [],
+  "notes": [
+   "op 45: grass_medium_02: 1 helper part(s) of the model file kept out of the render (RF_Fix_Grass_1_grass_medium_02_geometry_nodes)",
+   "op 56: RF_Cam_Fix_RiverTown films story frame 1, like RF_Cam_Story_01_establishing, the nearest camera",
+   "op 62: RF_Cam_Fix_MainStreet films story frame 1, like RF_Cam_Story_06_insert, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_MainStreet",
+   "RF_Cam_Fix_RiverTown",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_low",
+   "RF_Cam_Wide",
+   "s3_river_night",
+   "s3_river_town"
+  ],
+  "seconds": 135.7
+ },
+ "unpacked_images": [],
+ "linked_libraries": [
+  "/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/grass_medium_02/grass_medium_02_1k.blend",
+  "/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/shrub_02/shrub_02_1k.blend"
+ ],
+ "refined_bytes": 567742427,
+ "polyhaven": [
+  {
+   "id": "concrete_brick_wall_001",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/concrete_brick_wall_001",
+   "in_catalogue": false,
+   "files": [
+    "concrete_brick_wall_001_ao_2k.jpg",
+    "concrete_brick_wall_001_arm_2k.jpg",
+    "concrete_brick_wall_001_diff_2k.jpg",
+    "concrete_brick_wall_001_disp_2k.jpg",
+    "concrete_brick_wall_001_nor_gl_2k.jpg",
+    "concrete_brick_wall_001_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "concrete_pavement",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/concrete_pavement",
+   "in_catalogue": false,
+   "files": [
+    "concrete_pavement_ao_2k.jpg",
+    "concrete_pavement_arm_2k.jpg",
+    "concrete_pavement_diff_2k.jpg",
+    "concrete_pavement_disp_2k.jpg",
+    "concrete_pavement_nor_gl_2k.jpg",
+    "concrete_pavement_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "grass_medium_02",
+   "type": "model",
+   "title": "Grass Medium 02",
+   "authors": "Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/grass_medium_02",
+   "in_catalogue": true,
+   "files": [
+    "grass_medium_02_1k.blend"
+   ]
+  },
+  {
+   "id": "red_brick_03",
+   "type": "texture",
+   "title": "Red Brick 03",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/red_brick_03",
+   "in_catalogue": true,
+   "files": [
+    "red_brick_03_ao_2k.jpg",
+    "red_brick_03_arm_2k.jpg",
+    "red_brick_03_diff_2k.jpg",
+    "red_brick_03_disp_2k.jpg",
+    "red_brick_03_nor_gl_2k.jpg",
+    "red_brick_03_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rock_07",
+   "type": "model",
+   "title": "Rock 07",
+   "authors": "Jenelle van Heerden",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_07",
+   "in_catalogue": true,
+   "files": [
+    "rock_07_1k.gltf"
+   ]
+  },
+  {
+   "id": "shrub_02",
+   "type": "model",
+   "title": "Shrub 02",
+   "authors": "Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/shrub_02",
+   "in_catalogue": true,
+   "files": [
+    "shrub_02_1k.blend"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "Frontier_Bakery",
+   "section": "wdi_meshy",
+   "file": "Frontier_Bakery.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "Frontier_Post_Office",
+   "section": "wdi_meshy",
+   "file": "Frontier_Post_Office.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "Frosted_Hearth_Cabin",
+   "section": "wdi_meshy",
+   "file": "Frosted_Hearth_Cabin.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "Hale_Barn",
+   "section": "wdi_meshy",
+   "file": "Hale_Barn.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dead_tree",
+   "section": "scp_sets",
+   "file": "dead_tree.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 12
+  },
+  {
+   "id": "dr-tox-fall/dented-bucket",
+   "section": "esc_comfy",
+   "file": "dented-bucket.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "dr-tox-fall/generator-cart",
+   "section": "esc_comfy",
+   "file": "generator-cart.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-fall/sandbag-pile",
+   "section": "esc_comfy",
+   "file": "sandbag-pile.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "dr-tox-fall/service-truck",
+   "section": "esc_comfy",
+   "file": "service-truck.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-finale/tarp-tent",
+   "section": "esc_comfy",
+   "file": "tarp-tent.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-finale/water-tower",
+   "section": "esc_comfy",
+   "file": "water-tower.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/child-bicycle",
+   "section": "esc_comfy",
+   "file": "child-bicycle.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-rise/outflow-pipe",
+   "section": "esc_comfy",
+   "file": "outflow-pipe.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/quarantine-sawhorse",
+   "section": "esc_comfy",
+   "file": "quarantine-sawhorse.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-rise/road-flare",
+   "section": "esc_comfy",
+   "file": "road-flare.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-rise/supply-crate",
+   "section": "esc_comfy",
+   "file": "supply-crate.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-rise/town-notice-post",
+   "section": "esc_comfy",
+   "file": "town-notice-post.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/water-drum",
+   "section": "esc_comfy",
+   "file": "water-drum.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "esc_pickup_1960s_rusted",
+   "section": "scp_sets",
+   "file": "esc_pickup_1960s_rusted.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "esc_sedan_1990s_flat",
+   "section": "scp_sets",
+   "file": "esc_sedan_1990s_flat.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "esc_wagon_woodpanel",
+   "section": "scp_sets",
+   "file": "esc_wagon_woodpanel.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "grass_medium_02",
+   "section": "polyhaven",
+   "file": "grass_medium_02_1k.blend",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 44
+  },
+  {
+   "id": "lot_estate_roofrack",
+   "section": "scp_sets",
+   "file": "lot_estate_roofrack.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lot_pickup_rusty",
+   "section": "scp_sets",
+   "file": "lot_pickup_rusty.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lot_saloon_1970s",
+   "section": "scp_sets",
+   "file": "lot_saloon_1970s.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/payphone",
+   "section": "esc_comfy",
+   "file": "payphone.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "ph/covered_car",
+   "section": "library",
+   "file": "covered_car.glb",
+   "source": "Khronos glTF Blender I/O v3.6.27",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 2
+  },
+  {
+   "id": "ph/metal_trash_can",
+   "section": "library",
+   "file": "metal_trash_can.glb",
+   "source": "Khronos glTF Blender I/O v3.6.27",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 2
+  },
+  {
+   "id": "ph/street_lamp_01",
+   "section": "library",
+   "file": "street_lamp_01.glb",
+   "source": "Khronos glTF Blender I/O v4.0.44",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 6
+  },
+  {
+   "id": "ph/tree_small_02",
+   "section": "library",
+   "file": "tree_small_02.glb",
+   "source": "Khronos glTF Blender I/O v4.4.56",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 30
+  },
+  {
+   "id": "rock_07",
+   "section": "polyhaven",
+   "file": "rock_07_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 5
+  },
+  {
+   "id": "shrub_02",
+   "section": "polyhaven",
+   "file": "shrub_02_1k.blend",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 10
+  }
+ ],
+ "warnings": [
+  "the file links 2 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/grass_medium_02/grass_medium_02_1k.blend; /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/shrub_02/shrub_02_1k.blend"
+ ],
+ "log": [
+  "0s built scene: 27 objects, 180 triangles, 2 cameras",
+  "0s esc dr-tox-rise/idaho-river-town: exterior, 10 pieces, 6 props, 2 scenes, tier 2",
+  "8s ground: 531 x 608 lines, 320574 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m",
+  "10s prop RF_idaho_river_town_Prop_sawhorse-bank: 1 objects from quarantine-sawhorse.glb",
+  "13s prop RF_idaho_river_town_Prop_bike-dale: 1 objects from child-bicycle.glb",
+  "16s prop RF_idaho_river_town_Prop_notice-post: 1 objects from town-notice-post.glb",
+  "17s prop RF_idaho_river_town_Prop_pipe: 1 objects from outflow-pipe.glb",
+  "18s props: 6 swapped, 0 without a usable model",
+  "24s prop RF_idaho_river_town_Dress_00_escpickup1960srust: 1 objects from esc_pickup_1960s_rusted.glb",
+  "32s prop RF_idaho_river_town_Dress_01_escsedan1990sflat: 1 objects from esc_sedan_1990s_flat.glb",
+  "36s prop RF_idaho_river_town_Floor_sandbag-pile_0: 1 objects from sandbag-pile.glb",
+  "40s prop RF_idaho_river_town_Floor_supply-crate_0: 1 objects from supply-crate.glb",
+  "42s prop RF_idaho_river_town_Floor_water-drum_0: 1 objects from water-drum.glb",
+  "45s prop RF_idaho_river_town_Floor_dented-bucket_0: 1 objects from dented-bucket.glb",
+  "46s prop RF_idaho_river_town_Floor_road-flare_0: 1 objects from road-flare.glb",
+  "47s story: PROBLEM lore prop notice_q left out: no wall in that direction; wall not flat under a corner",
+  "48s story: PROBLEM lore prop notice_water left out: no wall in that direction; not a wall (normal z 0.41); wall not flat under a corner",
+  "70s story: PROBLEM lore prop sludge left out: the surface under it is too steep",
+  "70s interface: found 0 devices: ",
+  "70s storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "70s storycam: set 120.6 x 80.6 x 20.6 m, exterior, floor 0.00; 1 doors, 2 entries, 1 lights, 0 lamps, 0 mirrors",
+  "77s storycam: placed 8 of 16 shots (12102 rays)",
+  "78s checks: 14 cameras looked through, 1 re-aimed, 1 left out",
+  "78s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "78s ph_texture red_brick_03: ao, arm, diff, disp, nor_gl, rough",
+  "78s patch 0 texture red_brick_03, 2 m, on RF_idaho_river_town_Solid_storefronts-west",
+  "78s ph_texture concrete_brick_wall_001: ao, arm, diff, disp, nor_gl, rough",
+  "78s patch 1 texture concrete_brick_wall_001, 2 m, on RF_idaho_river_town_Solid_storefronts-east",
+  "78s patch 2 duplicate 3 copies of RF_idaho_river_town_Solid_storefronts-west: RF_Fix_BlockRed_1, RF_Fix_BlockRed_2, RF_Fix_BlockRed_3",
+  "78s patch 3 duplicate 1 copies of RF_idaho_river_town_Solid_storefronts-east: RF_Fix_BlockGrey_1",
+  "78s patch 4 scale RF_Fix_BlockRed_1 by [0.22, 1.0, 0.9375]",
+  "78s patch 5 scale RF_idaho_river_town_Solid_storefronts-west by [0.32, 1.0, 1.0]",
+  "78s patch 6 move RF_idaho_river_town_Solid_storefronts-west to [-25.6, -40, 4.0]",
+  "78s patch 7 scale RF_Fix_BlockGrey_1 by [0.208, 1.0, 0.625]",
+  "78s patch 8 scale RF_idaho_river_town_Solid_storefronts-east by [0.28, 1.0, 0.875]",
+  "78s patch 9 move RF_idaho_river_town_Solid_storefronts-east to [20.2, -40, 3.5]",
+  "78s patch 10 scale RF_Fix_BlockRed_2 by [0.2, 1.0, 0.65]",
+  "78s patch 11 scale RF_Fix_BlockRed_3 by [0.2, 1.0, 0.8125]",
+  "78s patch 12 facade RF_Fix_Facade_RF_Fix_BlockRed_1",
+  "78s patch 13 facade RF_Fix_Facade_RF_idaho_river_town_Solid_storefronts-west",
+  "78s patch 14 facade RF_Fix_Facade_RF_Fix_BlockGrey_1",
+  "78s patch 15 facade RF_Fix_Facade_RF_idaho_river_town_Solid_storefronts-east",
+  "78s patch 16 facade RF_Fix_Facade_RF_Fix_BlockRed_2",
+  "78s patch 17 facade RF_Fix_Facade_RF_Fix_BlockRed_3",
+  "80s prop RF_Fix_WaterTower_1: 1 objects from water-tower.glb",
+  "81s patch 18 add_model 1 copies of prop dr-tox-finale/water-tower, 9.82 x 9.16 x 18.00 m: RF_Fix_WaterTower_1",
+  "81s ph_texture concrete_pavement: ao, arm, diff, disp, nor_gl, rough",
+  "81s patch 19 texture concrete_pavement, 2.4 m, on RF_idaho_river_town_Solid_water-tower",
+  "81s patch 20 duplicate 1 copies of RF_idaho_river_town_Solid_water-tower: RF_Fix_WalkEast_1",
+  "81s patch 21 scale RF_Fix_WalkEast_1 by [8.58, 0.4, 0.01]",
+  "81s patch 22 scale RF_idaho_river_town_Solid_water-tower by [6.48, 0.4, 0.01]",
+  "81s patch 23 move RF_idaho_river_town_Solid_water-tower to [-26.05, -33.8, 0.07]",
+  "81s patch 24 move RF_idaho_river_town_PropFit_sawhorse-store by [0, 0, 0.16]",
+  "81s patch 25 move RF_idaho_river_town_Lore_sheet_door by [0, 0.17, 0.12]",
+  "82s prop RF_Fix_PostOffice_1: 1 objects from Frontier_Post_Office.glb",
+  "82s patch 26 add_model 1 copies of prop Frontier_Post_Office, 7.40 x 9.50 x 6.56 m: RF_Fix_PostOffice_1",
+  "83s prop RF_Fix_Bakery_1: 1 objects from Frontier_Bakery.glb",
+  "83s patch 27 add_model 1 copies of prop Frontier_Bakery, 7.47 x 11.25 x 6.48 m: RF_Fix_Bakery_1",
+  "84s prop RF_Fix_Barn_1: 1 objects from Hale_Barn.glb",
+  "84s patch 28 add_model 1 copies of prop Hale_Barn, 10.80 x 12.75 x 11.63 m: RF_Fix_Barn_1",
+  "86s prop RF_Fix_Cabin_1: 1 objects from Frosted_Hearth_Cabin.glb",
+  "86s patch 29 add_model 4 copies of prop Frosted_Hearth_Cabin, 10.50 x 8.88 x 7.37 m: RF_Fix_Cabin_1, RF_Fix_Cabin_2, RF_Fix_Cabin_3, RF_Fix_Cabin_4",
+  "88s prop RF_Fix_Tree_1: 1 objects from tree_small_02.glb",
+  "93s patch 30 add_model 30 copies of library ph/tree_small_02, 8.95 x 11.22 x 10.50 m: RF_Fix_Tree_1, RF_Fix_Tree_2, RF_Fix_Tree_3, RF_Fix_Tree_4 and 26 more",
+  "94s prop RF_Fix_DeadTree_1: 1 objects from dead_tree.glb",
+  "95s patch 31 add_model 12 copies of prop dead_tree, 8.97 x 10.22 x 8.50 m: RF_Fix_DeadTree_1, RF_Fix_DeadTree_2, RF_Fix_DeadTree_3, RF_Fix_DeadTree_4 and 8 more",
+  "117s prop RF_Fix_Wagon_1: 1 objects from esc_wagon_woodpanel.glb",
+  "120s patch 32 add_model 1 copies of prop esc_wagon_woodpanel, 3.31 x 5.64 x 1.63 m: RF_Fix_Wagon_1",
+  "133s prop RF_Fix_OldPickup_1: 1 objects from lot_pickup_rusty.glb",
+  "137s patch 33 add_model 1 copies of prop lot_pickup_rusty, 3.30 x 5.46 x 2.03 m: RF_Fix_OldPickup_1",
+  "137s prop RF_Fix_CoveredCar_1: 5 objects from covered_car.glb",
+  "138s patch 34 add_model 2 copies of library ph/covered_car, 2.39 x 4.61 x 1.42 m: RF_Fix_CoveredCar_1, RF_Fix_CoveredCar_2",
+  "139s prop RF_Fix_ReliefTruck_1: 1 objects from service-truck.glb",
+  "139s patch 35 add_model 1 copies of prop dr-tox-fall/service-truck, 7.51 x 5.14 x 3.67 m: RF_Fix_ReliefTruck_1",
+  "141s prop RF_Fix_Tent_1: 1 objects from tarp-tent.glb",
+  "141s patch 36 add_model 1 copies of prop dr-tox-finale/tarp-tent, 4.29 x 4.17 x 2.77 m: RF_Fix_Tent_1",
+  "143s prop RF_Fix_Generator_1: 1 objects from generator-cart.glb",
+  "143s patch 37 add_model 2 copies of prop dr-tox-fall/generator-cart, 1.23 x 1.23 x 1.20 m: RF_Fix_Generator_1, RF_Fix_Generator_2",
+  "143s patch 38 duplicate 6 copies of RF_idaho_river_town_FloorFit_water-drum_1: RF_Fix_Drum_1, RF_Fix_Drum_2, RF_Fix_Drum_3, RF_Fix_Drum_4 and 2 more",
+  "143s patch 39 duplicate 3 copies of RF_idaho_river_town_FloorFit_supply-crate_1: RF_Fix_Crate_1, RF_Fix_Crate_2, RF_Fix_Crate_3",
+  "143s patch 40 duplicate 4 copies of RF_idaho_river_town_PropFit_sawhorse-store: RF_Fix_Sawhorse_1, RF_Fix_Sawhorse_2, RF_Fix_Sawhorse_3, RF_Fix_Sawhorse_4",
+  "144s prop RF_Fix_Lamp_1: 1 objects from street_lamp_01.glb",
+  "145s patch 41 add_model 6 copies of library ph/street_lamp_01, 0.87 x 0.48 x 4.80 m: RF_Fix_Lamp_1, RF_Fix_Lamp_2, RF_Fix_Lamp_3, RF_Fix_Lamp_4 and 2 more",
+  "146s prop RF_Fix_Payphone_1: 1 objects from payphone.glb",
+  "146s patch 42 add_model 1 copies of prop missing-campsites/payphone, 0.67 x 1.03 x 2.00 m: RF_Fix_Payphone_1",
+  "146s prop RF_Fix_Bins_1: 8 objects from metal_trash_can.glb",
+  "147s patch 43 add_model 2 copies of library ph/metal_trash_can, 1.64 x 0.74 x 0.79 m: RF_Fix_Bins_1, RF_Fix_Bins_2",
+  "147s patch 44 duplicate 1 copies of RF_idaho_river_town_Lore_sheet_door: RF_Fix_Notice_1",
+  "147s prop RF_Fix_Grass_1: 11 objects from grass_medium_02_1k.blend",
+  "157s patch 45 add_model 44 copies of prop grass_medium_02, 1.57 x 3.08 x 0.74 m: RF_Fix_Grass_1, RF_Fix_Grass_2, RF_Fix_Grass_3, RF_Fix_Grass_4 and 40 more",
+  "158s prop RF_Fix_Shrub_1: 12 objects from shrub_02_1k.blend",
+  "163s patch 46 add_model 10 copies of prop shrub_02, 2.33 x 0.87 x 0.90 m: RF_Fix_Shrub_1, RF_Fix_Shrub_2, RF_Fix_Shrub_3, RF_Fix_Shrub_4 and 6 more",
+  "164s patch 47 drop 10 of 10 objects stand: RF_Fix_Shrub_1, RF_Fix_Shrub_10, RF_Fix_Shrub_2, RF_Fix_Shrub_3 and 6 more",
+  "164s patch 48 hide 1 objects with what hangs on them (1): RF_idaho_river_town_Solid_headwall",
+  "164s patch 49 move RF_idaho_river_town_PropFit_pipe by [0, -0.5, -1.3]",
+  "164s prop RF_Fix_Riprap_1: 1 objects from rock_07_1k.gltf",
+  "167s patch 50 add_model 5 copies of prop rock_07, 1.09 x 1.46 x 0.58 m: RF_Fix_Riprap_1, RF_Fix_Riprap_2, RF_Fix_Riprap_3, RF_Fix_Riprap_4 and 1 more",
+  "167s patch 51 light_set lt-s3_river_night-red-flare",
+  "168s patch 52 light_add RF_Fix_Light_CartLamp POINT 70",
+  "168s patch 53 exposure -1.50 -> -1.20",
+  "184s prop RF_Fix_VergeSaloon_1: 1 objects from lot_saloon_1970s.glb",
+  "188s patch 54 add_model 1 copies of prop lot_saloon_1970s, 4.28 x 2.57 x 1.80 m: RF_Fix_VergeSaloon_1",
+  "195s prop RF_Fix_StreetEstate_1: 1 objects from lot_estate_roofrack.glb",
+  "201s patch 55 add_model 1 copies of prop lot_estate_roofrack, 5.07 x 2.37 x 1.71 m: RF_Fix_StreetEstate_1",
+  "204s patch 56 camera_add RF_Cam_Fix_RiverTown: position 1 of 3 accepted",
+  "206s patch 57 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted",
+  "207s patch 58 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted",
+  "209s patch 59 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "210s patch 60 camera_pose RF_Cam_Story_06_insert: position 1 of 3 accepted",
+  "212s patch 61 camera_pose RF_Cam_Story_07_low: position 1 of 3 accepted",
+  "214s patch 62 camera_add RF_Cam_Fix_MainStreet: position 1 of 3 accepted",
+  "214s patch idaho-river-town.json: 63 of 63 ops done, 0 failed",
+  "214s WARNING the file links 2 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/grass_medium_02/grass_medium_02_1k.blend; /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/shrub_02/shrub_02_1k.blend",
+  "220s saved refined.blend: 180 -> 3260092 triangles, 98 objects added"
+ ]
+}
