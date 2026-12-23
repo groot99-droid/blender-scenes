@@ -1,0 +1,226 @@
+00:02.238  blend            | Read blend: "/workspace/job/out/lot/gbi_B1_2/built.blend"
+[rf    0s] built scene: 380 objects, 9194 triangles, 5 cameras
+[rf    1s] changed: 1 sign atlas(es) re-lettered in real typefaces, same layout and boards (sign_exit): 1 texture slots swapped
+[rf    1s] note: scene read: 8 Art meshes, 7 materials, 52 colliders from COL_ objects (14 wall, 2 floor, 2 ceiling, 0 step, 34 furniture boxes), 24 layout points, 146 lights that render, 5 cameras
+[rf   12s] changed: 4 ceiling tiles lying where they fell (some broken), 4 dark gaps in the ceiling above them with cables hanging out
+[rf   13s] changed: 3 door-trim pieces at about 2 openings (casings with back-bands, jamb linings, metal thresholds)
+[rf   20s] changed: ceiling services: 70 sprinkler heads, 23 smoke detectors, 13 air diffusers
+[rf   20s] changed: surface life spliced into 2 of the scene's 7 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)
+[rf   20s] changed: arrises rounded on 7 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 1 left: scaled, smooth or soft things)
+[rf   20s] note: Hazard_tide_1: the resting tide slab is not seen by any ray, the clear pool water just under it is what shows
+[rf   20s] changed: the pools' water is clear, refracting water now (it read as a painted sheet): tinted, mirror-still, faint ripples
+[rf   20s] changed: 10 leaflets and sheets of paper against the foot of the walls
+[rf   21s] changed: 423 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets), drifted against the walls
+[rf   25s] changed: 1 faceted round objects of the scene (lamp bases, vases, bowls) shaded smooth
+[rf   25s] changed: film light: 53 glowing faces of the dead fittings switched to a dead grey diffuser, so the dark bays read as dark
+[rf   25s] changed: film light: 53 of the scene's 146 lamps dead and the rest 1.20 x, so the room falls into pools of light and shadow; the world's fill cut to 30%
+[rf   27s] changed: story: a ceiling fitting and a 140 W area light under kit_B1_SH_Ceiling (the safe house: shop, stash, save, respawn pad)
+[rf   27s] interface: found 2 devices: sign/exit, control/knob
+[rf   27s] note: story devices found: sign/exit:Exit_Signs, control/knob:kit_B1_decor_SH_Desk_Knobs
+[rf   28s] changed: story prop lnf (poster) on Skin_M_D_wall_B1: The Lost and Found notice: gear back free, not ammo, consumables or perks. [0.0 mm into anything, 1 tries]
+[rf   28s] changed: story prop haz (poster) on Skin_M_D_wall_B1: A danger notice by the tide hazard. [0.0 mm into anything, 1 tries]
+17:10:36 | INFO: Data are loaded, start creating Blender stuff
+17:10:36 | INFO: Blender create Mesh node geometry_0
+17:10:36 | INFO: glTF import finished in 0.03s
+[rf   28s] prop RF_gbi_B1_2_Story_ammo_Root: 1 objects from ammo_pack.glb
+[rf   28s] changed: story prop ammo (lib) on Skin_M_D_floor_B1: A pack of three rounds for the Error Deletion Ray (the game's own ammo pack model). [0.0 mm into anything, 1 tries]
+[rf   29s] note: story prop missing (chalk) left out: no surface near Spot_object_1 took it without touching something
+[rf   29s] changed: story prop fuse (fuse) on Skin_M_D_floor_B1: A cartridge fuse to carry to the fuse box (the floor's three-fuse puzzle). [0.0 mm into anything, 1 tries]
+[rf   29s] changed: story prop trace (drag) on Skin_M_D_floor_B1: What Sinew of the Abyss leaves where it waits. (invented) [0.0 mm into anything, 1 tries]
+[rf   30s] story: camera try hazard/reveal: 120 candidates, none, 0.3s
+[rf   30s] story: camera try hazard/high: 64 candidates, none, 0.0s
+[rf   32s] story: camera try hazard/low: 192 candidates, placed, 2.4s
+[rf   37s] story: camera try hazsign/insert: 105 candidates, placed, 4.6s
+[rf   40s] story: camera try locker/insert: 105 candidates, placed, 3.0s
+[rf   41s] story: camera try puzzle/insert: 105 candidates, placed, 0.7s
+[rf   41s] story: camera try monster/insert: 105 candidates, placed, 0.6s
+[rf   42s] story: camera try safe/reveal: 120 candidates, none, 0.5s
+[rf   42s] story: camera try safe/high: 64 candidates, placed, 0.3s
+[rf   43s] story: camera try way/reveal: 120 candidates, none, 0.7s
+[rf   43s] story: camera try way/high: 64 candidates, none, 0.1s
+[rf   44s] story: camera try way/low: 192 candidates, placed, 1.0s
+[rf   45s] story: camera try loot/insert: 105 candidates, placed, 1.1s
+[rf   45s] story: camera try monster/high: 64 candidates, placed, 0.6s
+[rf   46s] story: camera try way/leading: 0 candidates, none, 0.0s
+[rf   46s] story: cameras: 9 story shots placed (budget 10, 4 kept)
+[rf   46s] changed: story round: 5 lore props, 0 devices, 9 story cameras (13 RF_Cam_* in all) from 8 beats of going_back_in/story/gbi_B1_2.json
+[rf   46s] note: check: tools/blender/check_layout.py must be run with --floor <the chamber's storey height> (B1 -3, L1 0, L2 3.2, L3 6.4, L4 9.6); refine/lot/rf_check.py does not pass it yet
+[rf   46s] note: no Poly Haven asset was added by this script
+[rf   46s] note: left out: stains and water on the floor, overturned furniture (it would need a collider), the night set's look
+[rf   49s] checks: 18 cameras looked through, 0 re-aimed, 0 left out
+[rf   49s] checks: 0 images relinked, 0 missing, 3 objects given a fallback material, 0 black materials
+[rf   50s] patch 0 duplicate 1 copies of kit_B1_SH_Locker: RF_Fix_Pier_1
+[rf   50s] patch 1 scale RF_Fix_Pier_1 by [1, 1, 1.5]
+[rf   50s] patch 2 duplicate 8 copies of RF_Fix_Pier_1: RF_Fix_PierMore_1, RF_Fix_PierMore_2, RF_Fix_PierMore_3, RF_Fix_PierMore_4 and 4 more
+[rf   50s] patch 3 duplicate 1 copies of kit_B1_SH_Locker: RF_Fix_Seat_1
+[rf   50s] patch 4 scale RF_Fix_Seat_1 by [3, 3, 0.21]
+[rf   50s] patch 5 duplicate 6 copies of RF_Fix_Seat_1: RF_Fix_SeatMore_1, RF_Fix_SeatMore_2, RF_Fix_SeatMore_3, RF_Fix_SeatMore_4 and 2 more
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf   50s] ph_texture long_white_tiles: ao, arm, diff, disp, nor_gl, rough
+[rf   50s] patch 6 texture long_white_tiles, 1.2 m, on RF_Fix_PierMore_1, RF_Fix_PierMore_2, RF_Fix_PierMore_3, RF_Fix_PierMore_4 and 12 more
+[rf   50s] patch 7 hide 3 objects with what hangs on them (3): kit_B1_SH_Locker, kit_B1_decor_SH_Locker_Doors, kit_B1_decor_SH_Locker_Vents
+17:10:58 | INFO: Data are loaded, start creating Blender stuff
+17:10:58 | INFO: Blender create Mesh node Plane.070
+17:10:58 | INFO: Blender create Mesh node Circle.008
+17:10:59 | INFO: Blender create Mesh node Circle.002
+17:10:59 | INFO: Blender create Mesh node potted_plant_01_base_low
+17:10:59 | INFO: glTF import finished in 0.61s
+[rf   51s] prop RF_Fix_PlantSeat_1: 4 objects from potted_plant_01.glb
+[rf   54s] patch 8 add_model 9 copies of library ph/potted_plant_01, 0.48 x 0.52 x 1.10 m: RF_Fix_PlantSeat_1, RF_Fix_PlantSeat_2, RF_Fix_PlantSeat_3, RF_Fix_PlantSeat_4 and 5 more
+17:11:02 | INFO: Data are loaded, start creating Blender stuff
+17:11:02 | INFO: Blender create Mesh node low.008
+17:11:02 | INFO: Blender create Mesh node Circle.001
+17:11:02 | INFO: Blender create Mesh node Circle
+17:11:02 | INFO: glTF import finished in 0.69s
+[rf   55s] prop RF_Fix_PlantFloor_1: 3 objects from potted_plant_02.glb
+[rf   58s] patch 9 add_model 9 copies of library ph/potted_plant_02, 1.27 x 1.24 x 1.15 m: RF_Fix_PlantFloor_1, RF_Fix_PlantFloor_2, RF_Fix_PlantFloor_3, RF_Fix_PlantFloor_4 and 5 more
+17:11:06 | INFO: Data are loaded, start creating Blender stuff
+17:11:06 | INFO: Blender create Mesh node round-table
+17:11:07 | INFO: glTF import finished in 1.43s
+[rf   59s] prop RF_Fix_Table_1: 1 objects from round-table.glb
+[rf   60s] patch 10 add_model 3 copies of prop man-eater/round-table, 1.02 x 1.02 x 0.74 m: RF_Fix_Table_1, RF_Fix_Table_2, RF_Fix_Table_3
+17:11:08 | INFO: Data are loaded, start creating Blender stuff
+17:11:08 | INFO: Blender create Mesh node Plane.002
+17:11:08 | INFO: glTF import finished in 0.06s
+[rf   60s] prop RF_Fix_Chair_1: 1 objects from plastic_monobloc_chair_01.glb
+[rf   66s] patch 11 add_model 16 copies of library ph/plastic_monobloc_chair_01, 0.73 x 0.74 x 0.90 m: RF_Fix_Chair_1, RF_Fix_Chair_2, RF_Fix_Chair_3, RF_Fix_Chair_4 and 12 more
+[rf   67s] patch 12 add_model 4 copies of library ph/plastic_monobloc_chair_01, 0.84 x 0.83 x 0.90 m: RF_Fix_ChairWet_1, RF_Fix_ChairWet_2, RF_Fix_ChairWet_3, RF_Fix_ChairWet_4
+17:11:15 | INFO: Data are loaded, start creating Blender stuff
+17:11:15 | INFO: Blender create Mesh node camp-chair
+17:11:16 | INFO: glTF import finished in 1.20s
+[rf   68s] prop RF_Fix_DeckChair_1: 1 objects from camp-chair.glb
+[rf   71s] patch 13 add_model 6 copies of prop missing-campsites/camp-chair, 0.91 x 0.88 x 0.88 m: RF_Fix_DeckChair_1, RF_Fix_DeckChair_2, RF_Fix_DeckChair_3, RF_Fix_DeckChair_4 and 2 more
+17:11:19 | INFO: Data are loaded, start creating Blender stuff
+17:11:19 | INFO: Blender create Mesh node Cube.011
+17:11:19 | INFO: glTF import finished in 0.09s
+[rf   71s] prop RF_Fix_SideTable_1: 1 objects from side_table_01.glb
+[rf   71s] patch 14 add_model 3 copies of library ph/side_table_01, 0.53 x 0.45 x 0.50 m: RF_Fix_SideTable_1, RF_Fix_SideTable_2, RF_Fix_SideTable_3
+17:11:19 | INFO: Data are loaded, start creating Blender stuff
+17:11:19 | INFO: Blender create Mesh node folding-cot
+17:11:21 | INFO: glTF import finished in 1.08s
+[rf   73s] prop RF_Fix_Lounger_1: 1 objects from folding-cot.glb
+[rf   75s] patch 15 add_model 6 copies of prop dr-tox-fall/folding-cot, 0.72 x 1.90 x 0.75 m: RF_Fix_Lounger_1, RF_Fix_Lounger_2, RF_Fix_Lounger_3, RF_Fix_Lounger_4 and 2 more
+17:11:23 | INFO: Data are loaded, start creating Blender stuff
+17:11:23 | INFO: Blender create Mesh node coffee-mug
+17:11:24 | INFO: glTF import finished in 0.97s
+[rf   76s] prop RF_Fix_Mug_1: 1 objects from coffee-mug.glb
+[rf   77s] patch 16 add_model 3 copies of prop stuffed-ones/coffee-mug, 0.16 x 0.16 x 0.10 m: RF_Fix_Mug_1, RF_Fix_Mug_2, RF_Fix_Mug_3
+17:11:25 | INFO: Data are loaded, start creating Blender stuff
+17:11:25 | INFO: Blender create Mesh node shielded-locker
+17:11:28 | INFO: glTF import finished in 2.17s
+[rf   80s] prop RF_Fix_Locker_1: 1 objects from shielded-locker.glb
+[rf   84s] patch 17 add_model 10 copies of prop dr-tox-finale/shielded-locker, 0.84 x 0.73 x 1.90 m: RF_Fix_Locker_1, RF_Fix_Locker_2, RF_Fix_Locker_3, RF_Fix_Locker_4 and 6 more
+17:11:32 | INFO: Data are loaded, start creating Blender stuff
+17:11:32 | INFO: Blender create Mesh node long-wooden-bench
+17:11:35 | INFO: glTF import finished in 3.04s
+[rf   87s] prop RF_Fix_Bench_1: 1 objects from long-wooden-bench.glb
+[rf   89s] patch 18 add_model 5 copies of prop dr-tox-finale/long-wooden-bench, 1.90 x 0.66 x 0.88 m: RF_Fix_Bench_1, RF_Fix_Bench_2, RF_Fix_Bench_3, RF_Fix_Bench_4 and 1 more
+17:11:37 | INFO: Data are loaded, start creating Blender stuff
+17:11:37 | INFO: Blender create Mesh node low-wooden-bench
+17:11:38 | INFO: glTF import finished in 1.10s
+[rf   90s] prop RF_Fix_LowBench_1: 1 objects from low-wooden-bench.glb
+[rf   91s] patch 19 add_model 3 copies of prop endless-temple/low-wooden-bench, 1.80 x 0.58 x 0.47 m: RF_Fix_LowBench_1, RF_Fix_LowBench_2, RF_Fix_LowBench_3
+17:11:39 | INFO: Data are loaded, start creating Blender stuff
+17:11:39 | INFO: Blender create Mesh node jamies-bag
+17:11:40 | INFO: glTF import finished in 1.17s
+[rf   92s] prop RF_Fix_Bag_1: 1 objects from jamies-bag.glb
+[rf   94s] patch 20 add_model 3 copies of prop stuffed-ones/jamies-bag, 0.57 x 0.45 x 0.38 m: RF_Fix_Bag_1, RF_Fix_Bag_2, RF_Fix_Bag_3
+17:11:42 | INFO: Data are loaded, start creating Blender stuff
+17:11:42 | INFO: Blender create Mesh node wicker-laundry-basket
+17:11:43 | INFO: glTF import finished in 1.55s
+[rf   96s] prop RF_Fix_Basket_1: 1 objects from wicker-laundry-basket.glb
+[rf   96s] patch 21 add_model 2 copies of prop man-eater/wicker-laundry-basket, 0.70 x 0.70 x 0.55 m: RF_Fix_Basket_1, RF_Fix_Basket_2
+17:11:44 | INFO: Data are loaded, start creating Blender stuff
+17:11:44 | INFO: Blender create Mesh node maids-trolley
+17:11:46 | INFO: glTF import finished in 1.23s
+[rf   98s] prop RF_Fix_TowelTrolley_1: 1 objects from maids-trolley.glb
+[rf   98s] patch 22 add_model 2 copies of prop behind-the-peephole/maids-trolley, 1.31 x 0.92 x 1.05 m: RF_Fix_TowelTrolley_1, RF_Fix_TowelTrolley_2
+17:11:46 | INFO: Data are loaded, start creating Blender stuff
+17:11:46 | INFO: Blender create Mesh node laundry-cart
+17:11:48 | INFO: glTF import finished in 1.26s
+[rf  100s] prop RF_Fix_TowelCart_1: 1 objects from laundry-cart.glb
+[rf  100s] patch 23 add_model 2 copies of prop behind-the-peephole/laundry-cart, 1.19 x 1.03 x 0.88 m: RF_Fix_TowelCart_1, RF_Fix_TowelCart_2
+17:11:49 | INFO: Data are loaded, start creating Blender stuff
+17:11:49 | INFO: Blender create Mesh node 0
+17:11:52 | INFO: glTF import finished in 3.56s
+[rf  104s] prop RF_Fix_JanitorCart_1: 1 objects from lot_janitor_cart.glb
+[rf  104s] patch 24 add_model 1 copies of prop lot_janitor_cart, 1.16 x 0.98 x 1.40 m: RF_Fix_JanitorCart_1
+17:11:52 | INFO: Data are loaded, start creating Blender stuff
+17:11:52 | INFO: Blender create Mesh node Mesh
+17:11:52 | INFO: glTF import finished in 0.02s
+[rf  104s] prop RF_Fix_WetSign_1: 1 objects from WetFloorSign_01.glb
+[rf  105s] patch 25 add_model 5 copies of library ph/WetFloorSign_01, 0.42 x 0.45 x 0.65 m: RF_Fix_WetSign_1, RF_Fix_WetSign_2, RF_Fix_WetSign_3, RF_Fix_WetSign_4 and 1 more
+17:11:53 | INFO: Data are loaded, start creating Blender stuff
+17:11:53 | INFO: Blender create Mesh node Cube.002
+17:11:53 | INFO: glTF import finished in 0.05s
+[rf  106s] prop RF_Fix_Crate_1: 1 objects from plastic_crate_02.glb
+[rf  106s] patch 26 add_model 2 copies of library ph/plastic_crate_02, 0.85 x 0.77 x 0.35 m: RF_Fix_Crate_1, RF_Fix_Crate_2
+17:11:54 | INFO: Data are loaded, start creating Blender stuff
+17:11:54 | INFO: Blender create Mesh node cooler
+17:11:54 | INFO: glTF import finished in 0.66s
+[rf  107s] prop RF_Fix_Cooler_1: 1 objects from cooler.glb
+[rf  107s] patch 27 add_model 2 copies of prop missing-campsites/cooler, 0.72 x 0.58 x 0.42 m: RF_Fix_Cooler_1, RF_Fix_Cooler_2
+17:11:55 | INFO: Data are loaded, start creating Blender stuff
+17:11:55 | INFO: Blender create Mesh node lost-property-cabinet
+17:11:56 | INFO: glTF import finished in 1.05s
+[rf  108s] prop RF_Fix_LostProperty_1: 1 objects from lost-property-cabinet.glb
+[rf  108s] patch 28 add_model 1 copies of prop behind-the-peephole/lost-property-cabinet, 0.98 x 0.48 x 1.85 m: RF_Fix_LostProperty_1
+17:11:56 | INFO: Data are loaded, start creating Blender stuff
+17:11:56 | INFO: Blender create Mesh node painted-steel-radiator
+17:11:57 | INFO: glTF import finished in 0.61s
+[rf  109s] prop RF_Fix_Radiator_1: 1 objects from painted-steel-radiator.glb
+[rf  109s] patch 29 add_model 3 copies of prop man-eater/painted-steel-radiator, 1.25 x 0.33 x 0.84 m: RF_Fix_Radiator_1, RF_Fix_Radiator_2, RF_Fix_Radiator_3
+17:11:57 | INFO: Data are loaded, start creating Blender stuff
+17:11:57 | INFO: Blender create Mesh node Torus.001
+17:11:57 | INFO: glTF import finished in 0.06s
+[rf  110s] prop RF_Fix_Lifebuoy_1: 1 objects from lifebuoy.glb
+[rf  112s] patch 30 add_model 11 copies of library ph/lifebuoy, 0.67 x 0.13 x 0.72 m: RF_Fix_Lifebuoy_1, RF_Fix_Lifebuoy_2, RF_Fix_Lifebuoy_3, RF_Fix_Lifebuoy_4 and 7 more
+17:12:00 | INFO: Data are loaded, start creating Blender stuff
+17:12:00 | INFO: Blender create Mesh node life_jacket
+17:12:00 | INFO: glTF import finished in 0.06s
+[rf  112s] prop RF_Fix_LifeJacket_1: 1 objects from life_jacket.glb
+[rf  112s] patch 31 add_model 3 copies of library ph/life_jacket, 0.13 x 0.49 x 0.70 m: RF_Fix_LifeJacket_1, RF_Fix_LifeJacket_2, RF_Fix_LifeJacket_3
+17:12:00 | INFO: Data are loaded, start creating Blender stuff
+17:12:00 | INFO: Blender create Mesh node frame.001
+17:12:00 | INFO: Blender create Mesh node hours.001
+17:12:00 | INFO: Blender create Mesh node minutes.001
+17:12:00 | INFO: Blender create Mesh node hub.001
+17:12:00 | INFO: glTF import finished in 0.05s
+[rf  113s] prop RF_Fix_Clock_1: 4 objects from wall_clock.glb
+[rf  113s] patch 32 add_model 2 copies of library ph/wall_clock, 0.45 x 0.07 x 0.45 m: RF_Fix_Clock_1, RF_Fix_Clock_2
+[rf  113s] patch 33 add_model 1 copies of prop behind-the-peephole/maids-trolley, 0.83 x 1.30 x 1.05 m: RF_Fix_WideTrolley_1
+[rf  113s] patch 34 add_model 1 copies of prop dr-tox-finale/long-wooden-bench, 1.90 x 0.66 x 0.88 m: RF_Fix_WideBench_1
+[rf  114s] patch 35 add_model 3 copies of prop dr-tox-fall/folding-cot, 1.90 x 0.72 x 0.75 m: RF_Fix_WestLounger_1, RF_Fix_WestLounger_2, RF_Fix_WestLounger_3
+[rf  114s] patch 36 add_model 2 copies of library ph/plastic_monobloc_chair_01, 0.88 x 0.89 x 0.90 m: RF_Fix_WestChair_1, RF_Fix_WestChair_2
+[rf  115s] patch 37 duplicate 1 copies of RF_gbi_B1_2_Story_haz: RF_Fix_Notice_1
+[rf  115s] patch 38 duplicate 1 copies of RF_gbi_B1_2_Story_haz_Tape: RF_Fix_NoticeTape_1
+17:12:03 | INFO: Data are loaded, start creating Blender stuff
+17:12:03 | INFO: Blender create Mesh node rubberduck
+17:12:03 | INFO: glTF import finished in 0.03s
+[rf  115s] prop RF_Fix_Duck_1: 1 objects from rubber_duck_toy.glb
+[rf  116s] patch 39 add_model 5 copies of library ph/rubber_duck_toy, 0.36 x 0.33 x 0.28 m: RF_Fix_Duck_1, RF_Fix_Duck_2, RF_Fix_Duck_3, RF_Fix_Duck_4 and 1 more
+[rf  116s] patch 40 add_model 1 copies of library ph/lifebuoy, 0.67 x 0.13 x 0.72 m: RF_Fix_Afloat_1
+[rf  116s] patch 41 rotate RF_Fix_Afloat_1 euler [90, 0, 25]
+[rf  117s] patch 42 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf  117s] patch 43 camera_pose 1_arrival: position 1 of 3 accepted
+[rf  119s] patch 44 camera_pose 2_wide: position 1 of 3 accepted
+[rf  119s] patch 45 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf  120s] patch 46 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf  120s] patch 47 camera_pose 3_detail: position 1 of 3 accepted
+[rf  121s] patch 48 camera_pose RF_Cam_Detail: position 1 of 3 accepted
+[rf  121s] patch 49 camera_add FAILED: no clear view: position 1: RF_Fix_ChairWet_3_plastic_monobloc_chair_01 in the way at 9.30 of 12.34 m; position 2: RF_Fix_ChairWet_3_plastic_monobloc_chair_01 in the way at 8.62 of 11.67 m; position 3: RF_Fix_ChairWet_3_plastic_monobloc_chair_01 in the way at 9.97 of 13.01 m
+[rf  122s] patch 50 camera_add RF_Cam_Fix_Loungers: position 1 of 3 accepted
+[rf  122s] patch 51 camera_skip 4_night: same frame as 1_arrival was
+[rf  122s] patch 52 camera_skip RF_Cam_Story_05_insert, RF_Cam_Story_09_high: bare floor with drag marks
+[rf  122s] patch 53 camera_skip RF_Cam_Story_06_high: plain box counter with blank boxes
+[rf  122s] patch 54 camera_skip plan: map view from above the ceiling
+[rf  122s] patch gbi_B1_2.json: 54 of 55 ops done, 1 failed
+[rf  122s] WARNING patch: op 49 (camera_add): no clear view: position 1: RF_Fix_ChairWet_3_plastic_monobloc_chair_01 in the way at 9.30 of 12.34 m; position 2: RF_Fix_ChairWet_3_plastic_monobloc_chair_01 in the way at 8.62 of 11.67 m; position 3: RF_Fix_ChairWet_3_plastic_monobloc_chair_01 in the way at 9.97 of 13.01 m
+Info: Packed 4 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  123s] saved refined.blend: 9194 -> 163410 triangles, 465 objects added
+[rf  123s] REFINE OK gbi_B1_2 in 123s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
