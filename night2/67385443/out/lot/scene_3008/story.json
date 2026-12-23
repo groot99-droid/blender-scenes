@@ -1,0 +1,107 @@
+{
+ "scene": "scene_3008",
+ "family": "mall",
+ "title": "The escalator well",
+ "fixes": [],
+ "added": [
+  {
+   "id": "kiosk",
+   "status": "not added: the set has one (kiosk|info|screen)"
+  }
+ ],
+ "props": [
+  {
+   "id": "map",
+   "type": "map",
+   "status": "placed",
+   "objects": [
+    "RF_scene_3008_Story_map"
+   ],
+   "mode": "on",
+   "at": [
+    -5.209,
+    11.372,
+    4.95
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a mall map left on the gallery bench",
+   "seconds": 0.5
+  }
+ ],
+ "devices": [
+  {
+   "kind": "screen",
+   "sub": "kiosk",
+   "obj": "Info_Kiosk_Top",
+   "made": 5,
+   "center": [
+    0.0,
+    0.2,
+    1.15
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "kiosk",
+   "obj": "Info_Kiosk_Post",
+   "made": 5,
+   "center": [
+    0.0,
+    0.16,
+    1.87
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "sky",
+   "focus": [
+    "~[Ss]ky|Ceiling",
+    "col:Well_Ceiling"
+   ],
+   "resolved": "['Casing_sky_hall_02_Head', 'DoorLeaf_sky_hall_02', 'Casing_sky_hall_02_L', 'Casing_sky_hall_02_R']"
+  },
+  {
+   "id": "main",
+   "focus": [
+    "Info_Kiosk",
+    "~^Info_Kiosk($|[_.])",
+    "col:Info_Kiosk"
+   ],
+   "resolved": "['Info_Kiosk']"
+  },
+  {
+   "id": "prop",
+   "focus": [
+    "@prop:map"
+   ],
+   "resolved": "['RF_scene_3008_Story_map']"
+  },
+  {
+   "id": "mannequin",
+   "focus": [
+    "Spot_mannequin_1",
+    "~Spot_mannequin"
+   ],
+   "resolved": "['Spot_mannequin_1']"
+  },
+  {
+   "id": "kiosk",
+   "focus": [
+    "@screen:",
+    "@added:kiosk",
+    "col:Info_Kiosk"
+   ],
+   "resolved": "<Item screen/kiosk Info_Kiosk_Top#0 2.263x2.263>"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_entrance",
+  "RF_Cam_Story_02_reveal",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_insert"
+ ],
+ "seconds": 39.2
+}
