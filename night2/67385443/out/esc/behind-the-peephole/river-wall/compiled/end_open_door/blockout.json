@@ -1,0 +1,411 @@
+{
+  "game": "behind-the-peephole",
+  "location": "river-wall",
+  "scene": "end_open_door",
+  "materials": {
+    "flagstone": {
+      "color": [
+        0.431,
+        0.416,
+        0.392
+      ],
+      "roughness": 0.6
+    },
+    "granite": {
+      "color": [
+        0.369,
+        0.361,
+        0.345
+      ],
+      "roughness": 0.8
+    },
+    "wet-cobbles": {
+      "color": [
+        0.18,
+        0.165,
+        0.157
+      ],
+      "roughness": 0.25
+    },
+    "brick": {
+      "color": [
+        0.353,
+        0.204,
+        0.149
+      ],
+      "roughness": 0.9
+    },
+    "bulb-yellow": {
+      "color": [
+        0.949,
+        0.776,
+        0.42
+      ],
+      "roughness": 0.5,
+      "emission": 1.0
+    },
+    "dark-window": {
+      "color": [
+        0.102,
+        0.11,
+        0.118
+      ],
+      "roughness": 0.1
+    },
+    "river-grey": {
+      "color": [
+        0.498,
+        0.541,
+        0.565
+      ],
+      "roughness": 0.2
+    },
+    "fog-grey": {
+      "color": [
+        0.604,
+        0.639,
+        0.651
+      ],
+      "roughness": 1.0
+    },
+    "iron": {
+      "color": [
+        0.118,
+        0.118,
+        0.118
+      ],
+      "roughness": 0.5,
+      "metallic": 0.7
+    }
+  },
+  "pieces": [
+    {
+      "id": "walkway",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        40.0,
+        2.5,
+        0.15
+      ],
+      "location": [
+        0,
+        -2.25,
+        0.075
+      ],
+      "material": "flagstone"
+    },
+    {
+      "id": "kerb",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        40.0,
+        0.15,
+        0.17
+      ],
+      "location": [
+        0,
+        -1.0,
+        0.085
+      ],
+      "material": "granite"
+    },
+    {
+      "id": "roadway",
+      "shape": "box",
+      "role": "terrain",
+      "size_m": [
+        40.0,
+        5.0,
+        0.1
+      ],
+      "location": [
+        0,
+        1.5,
+        -0.05
+      ],
+      "material": "wet-cobbles"
+    },
+    {
+      "id": "parapet",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        40.0,
+        0.5,
+        1.0
+      ],
+      "location": [
+        0,
+        -3.75,
+        0.5
+      ],
+      "material": "granite"
+    },
+    {
+      "id": "parapet-cap",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        40.0,
+        0.6,
+        0.1
+      ],
+      "location": [
+        0,
+        -3.75,
+        1.05
+      ],
+      "material": "granite"
+    },
+    {
+      "id": "facade-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        30.0,
+        0.6,
+        6.0
+      ],
+      "location": [
+        -5.0,
+        4.3,
+        3.0
+      ],
+      "material": "brick"
+    },
+    {
+      "id": "facade-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        6.0,
+        0.6,
+        6.0
+      ],
+      "location": [
+        17.0,
+        4.3,
+        3.0
+      ],
+      "material": "brick"
+    },
+    {
+      "id": "alley-arch",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        4.0,
+        0.6,
+        2.5
+      ],
+      "location": [
+        12.0,
+        4.3,
+        4.75
+      ],
+      "material": "brick"
+    },
+    {
+      "id": "alley-floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        4.0,
+        1.0,
+        0.1
+      ],
+      "location": [
+        12.0,
+        4.3,
+        -0.05
+      ],
+      "material": "wet-cobbles"
+    },
+    {
+      "id": "arch-lamp",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.3,
+        0.1,
+        0.3
+      ],
+      "location": [
+        13.6,
+        3.95,
+        2.8
+      ],
+      "material": "bulb-yellow",
+      "collide": false
+    },
+    {
+      "id": "ground-arches",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        28.0,
+        0.05,
+        2.6
+      ],
+      "location": [
+        -5.0,
+        3.98,
+        1.6
+      ],
+      "material": "dark-window",
+      "collide": false
+    },
+    {
+      "id": "facade-upper",
+      "shape": "box",
+      "role": "sky",
+      "size_m": [
+        40.0,
+        0.6,
+        18.0
+      ],
+      "location": [
+        0,
+        4.3,
+        15.0
+      ],
+      "material": "brick",
+      "collide": false
+    },
+    {
+      "id": "fourth-floor-dark-window",
+      "shape": "box",
+      "role": "sky",
+      "size_m": [
+        1.0,
+        0.05,
+        1.8
+      ],
+      "location": [
+        12.0,
+        3.98,
+        16.5
+      ],
+      "material": "dark-window",
+      "collide": false
+    },
+    {
+      "id": "river",
+      "shape": "plane",
+      "role": "sky",
+      "size_m": [
+        400.0,
+        120.0,
+        0.0
+      ],
+      "location": [
+        0,
+        -64.0,
+        -1.5
+      ],
+      "material": "river-grey",
+      "collide": false
+    },
+    {
+      "id": "far-bank",
+      "shape": "box",
+      "role": "sky",
+      "size_m": [
+        300.0,
+        20.0,
+        8.0
+      ],
+      "location": [
+        0,
+        -140.0,
+        2.0
+      ],
+      "material": "fog-grey",
+      "collide": false
+    },
+    {
+      "id": "bridge",
+      "shape": "box",
+      "role": "sky",
+      "size_m": [
+        120.0,
+        6.0,
+        1.5
+      ],
+      "location": [
+        -20.0,
+        -90.0,
+        8.0
+      ],
+      "material": "iron",
+      "collide": false
+    },
+    {
+      "id": "crane-1",
+      "shape": "box",
+      "role": "sky",
+      "size_m": [
+        2.0,
+        2.0,
+        30.0
+      ],
+      "location": [
+        -40.0,
+        -125.0,
+        15.0
+      ],
+      "material": "iron",
+      "collide": false
+    },
+    {
+      "id": "crane-2",
+      "shape": "box",
+      "role": "sky",
+      "size_m": [
+        2.0,
+        2.0,
+        26.0
+      ],
+      "location": [
+        -30.0,
+        -128.0,
+        13.0
+      ],
+      "material": "iron",
+      "collide": false
+    }
+  ],
+  "light_colors": {
+    "grey-dawn": [
+      0.74,
+      0.79,
+      0.84
+    ],
+    "lamp-1": [
+      1.0,
+      0.85,
+      0.6
+    ],
+    "lamp-2": [
+      1.0,
+      0.85,
+      0.6
+    ],
+    "alley-arch-lamp": [
+      1.0,
+      0.8,
+      0.45
+    ]
+  },
+  "player_start": {
+    "location": [
+      12.0,
+      2.5,
+      0
+    ],
+    "facing_deg": 180
+  },
+  "interactions": []
+}
