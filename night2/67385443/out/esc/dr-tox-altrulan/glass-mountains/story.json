@@ -1,0 +1,106 @@
+{
+ "scene": "dr-tox-altrulan/glass-mountains",
+ "props": [
+  {
+   "id": "child_picture",
+   "type": "note",
+   "what": "The child's picture, asked for at the foot.",
+   "root": "RF_glass_mountains_Lore_child_picture",
+   "at": [
+    3.688,
+    -9.468,
+    1.646
+   ],
+   "scenes": null,
+   "tries": 32,
+   "support": "RF_glass_mountains_Solid_plaza",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 0.0,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 10
+  },
+  {
+   "id": "morris_pieces",
+   "type": "jar",
+   "what": "A morris piece left on the board.",
+   "root": "RF_glass_mountains_Lore_morris_pieces",
+   "at": [
+    5.886,
+    36.0,
+    101.256
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_glass_mountains_Prop_board_morris-bench",
+   "gap_mm": 0.4,
+   "spread_mm": 0.5,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "foot",
+   "kind": [
+    "low",
+    "establishing"
+   ],
+   "esc_scene": "s3_mountains_foot",
+   "focus": "['piece:tower-1', 'piece:vine-face']"
+  },
+  {
+   "id": "masts",
+   "kind": "silhouette",
+   "esc_scene": "s3_mountains_foot",
+   "focus": "['prop:mast-1', 'prop:mast-2']"
+  },
+  {
+   "id": "stone",
+   "kind": "insert",
+   "esc_scene": "s3_pilgrims_gather",
+   "focus": "['prop:stone', 'lore:waystone_words']"
+  },
+  {
+   "id": "cart",
+   "kind": [
+    "insert",
+    "ots"
+   ],
+   "esc_scene": "s3_pilgrims_gather",
+   "focus": "['prop:cart', 'lore:child_picture']"
+  },
+  {
+   "id": "bells",
+   "kind": "low",
+   "esc_scene": "s3_mountains_summit",
+   "focus": "['prop:bells']"
+  },
+  {
+   "id": "board",
+   "kind": "high",
+   "esc_scene": "s3_summit_night",
+   "focus": "['prop:board']"
+  }
+ ],
+ "problems": [
+  "lore prop waystone_words left out: conform: surface under it steps 800 mm (an edge); conform: the surface under it is too steep; ok; wall not flat under a corner",
+  "lore prop pack_cloth left out: surface under it steps 697 mm (an edge); the surface under it is too steep"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_entrance",
+  "RF_Cam_Story_02_low",
+  "RF_Cam_Story_03_establishing",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_low",
+  "RF_Cam_Story_07_high",
+  "RF_Cam_Story_08_low"
+ ]
+}
