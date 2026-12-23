@@ -1,0 +1,152 @@
+00:02.841  blend            | Read blend: "/workspace/job/out/esc/lord-of-the-sea/counting-house/built.blend"
+[rf    0s] built scene: 53 objects, 432 triangles, 2 cameras
+[rf    0s] esc lord-of-the-sea/counting-house: interior, 25 pieces, 11 props, 2 scenes, tier 3
+10:59:28 | INFO: Data are loaded, start creating Blender stuff
+10:59:28 | INFO: Blender create Mesh node tea-chest
+10:59:30 | INFO: glTF import finished in 1.96s
+[rf   10s] prop RF_counting_house_Prop_tea-chest-1: 1 objects from tea-chest.glb
+10:59:31 | INFO: Data are loaded, start creating Blender stuff
+10:59:31 | INFO: Blender create Mesh node tea-board
+10:59:32 | INFO: glTF import finished in 1.40s
+[rf   12s] prop RF_counting_house_Prop_tea-board: 1 objects from tea-board.glb
+10:59:32 | INFO: Data are loaded, start creating Blender stuff
+10:59:32 | INFO: Blender create Mesh node ship-lantern
+10:59:34 | INFO: glTF import finished in 1.27s
+[rf   13s] prop RF_counting_house_Prop_lamp-desk-east: 1 objects from ship-lantern.glb
+[rf   14s] props: 7 swapped, 4 without a usable model
+[rf   99s] interface: found 0 devices: 
+[rf   99s] storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf   99s] storycam: set 40.6 x 18.6 x 9.6 m, interior, floor -0.00; 0 doors, 2 entries, 8 lights, 2 lamps, 0 mirrors
+[rf  195s] storycam: placed 8 of 16 shots (6965 rays)
+[rf  237s] checks: 14 cameras looked through, 0 re-aimed, 0 left out
+[rf  237s] checks: 0 images relinked, 0 missing, 16 objects given a fallback material, 0 black materials
+[rf  237s] patch 0 hide 3 objects with what hangs on them (3): RF_counting_house_Solid_shelves-east, RF_counting_house_Solid_shelves-north, RF_counting_house_Solid_shelves-west
+[rf  237s] patch 1 hide 4 objects with what hangs on them (4): RF_counting_house_Solid_counter-east, RF_counting_house_Solid_counter-west, RF_counting_house_Solid_lords-desk, RF_counting_house_Solid_game-table
+[rf  237s] patch 2 hide 4 objects with what hangs on them (4): RF_counting_house_PropSolid_ledger-desk, RF_counting_house_PropSolid_ledger-east-1, RF_counting_house_PropSolid_ledger-west-1, RF_counting_house_PropSolid_ledger-west-2
+[rf  237s] patch 3 hide 16 objects with what hangs on them (32): RF_counting_house_Grit_floor_0_0, RF_counting_house_Grit_floor_0_1, RF_counting_house_Grit_floor_1_0, RF_counting_house_Grit_floor_1_1 and 12 more
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf  238s] ph_texture old_wood_floor: ao, arm, diff, disp, nor_gl, rough
+[rf  238s] patch 4 texture old_wood_floor, 3 m, on RF_counting_house_Solid_floor
+[rf  238s] ph_texture dark_wooden_planks: ao, arm, diff, disp, nor_gl, rough
+[rf  238s] patch 5 texture dark_wooden_planks, 3 m, on RF_counting_house_Solid_ceiling
+[rf  238s] patch 6 move RF_counting_house_Solid_ceiling by [0, 0, -0.04]
+11:03:18 | INFO: Data are loaded, start creating Blender stuff
+11:03:18 | INFO: Blender create Mesh node bookshelf
+11:03:19 | INFO: glTF import finished in 0.74s
+[rf  238s] prop RF_Fix_Shelf_1: 1 objects from bookshelf.glb
+[rf  243s] patch 7 add_model 25 copies of prop endless-temple/bookshelf, 2.32 x 0.93 x 3.20 m: RF_Fix_Shelf_1, RF_Fix_Shelf_2, RF_Fix_Shelf_3, RF_Fix_Shelf_4 and 21 more
+[rf  251s] patch 8 add_model 25 copies of prop endless-temple/bookshelf, 2.32 x 0.93 x 3.20 m: RF_Fix_ShelfUp_1, RF_Fix_ShelfUp_2, RF_Fix_ShelfUp_3, RF_Fix_ShelfUp_4 and 21 more
+11:03:32 | INFO: Data are loaded, start creating Blender stuff
+11:03:32 | INFO: Blender create Mesh node heavy-wooden-desk
+11:03:33 | INFO: glTF import finished in 1.11s
+[rf  252s] prop RF_Fix_LordDesk_1: 1 objects from heavy-wooden-desk.glb
+[rf  253s] patch 9 add_model 2 copies of prop man-eater/heavy-wooden-desk, 1.70 x 1.00 x 0.79 m: RF_Fix_LordDesk_1, RF_Fix_LordDesk_2
+11:03:33 | INFO: Data are loaded, start creating Blender stuff
+11:03:33 | INFO: Blender create Mesh node clerks-chair
+11:03:34 | INFO: glTF import finished in 0.60s
+[rf  254s] prop RF_Fix_LordChair_1: 1 objects from clerks-chair.glb
+[rf  254s] patch 10 add_model 1 copies of prop endless-temple/clerks-chair, 0.77 x 0.69 x 1.50 m: RF_Fix_LordChair_1
+11:03:34 | INFO: Data are loaded, start creating Blender stuff
+11:03:34 | INFO: Blender create Mesh node Cylinder
+11:03:34 | INFO: Blender create Mesh node Cylinder.007
+11:03:34 | INFO: glTF import finished in 0.06s
+[rf  254s] prop RF_Fix_GameTable_1: 2 objects from round_wooden_table_01_1k.gltf
+[rf  254s] patch 11 add_model 1 copies of prop round_wooden_table_01, 1.40 x 1.40 x 1.01 m: RF_Fix_GameTable_1
+[rf  254s] patch 12 scale RF_Fix_GameTable_1 by [1, 1, 0.743]
+[rf  254s] patch 13 drop 1 of 1 objects stand: RF_Fix_GameTable_1
+[rf  255s] patch 14 drop 3 of 3 objects stand: RF_counting_house_PropFit_tea-board, RF_counting_house_Story_cup-a, RF_counting_house_Story_cup-b
+[rf  255s] patch 15 drop 1 of 1 objects stand: RF_counting_house_Story_chit-8
+11:03:35 | INFO: Data are loaded, start creating Blender stuff
+11:03:35 | INFO: Blender create Mesh node desk
+11:03:36 | INFO: glTF import finished in 1.33s
+[rf  256s] prop RF_Fix_ClerkDesk_1: 1 objects from desk.glb
+[rf  262s] patch 16 add_model 10 copies of prop behind-the-peephole/desk, 0.95 x 1.41 x 0.90 m: RF_Fix_ClerkDesk_1, RF_Fix_ClerkDesk_2, RF_Fix_ClerkDesk_3, RF_Fix_ClerkDesk_4 and 6 more
+11:03:42 | INFO: Data are loaded, start creating Blender stuff
+11:03:42 | INFO: Blender create Mesh node ladder-back-chair
+11:03:42 | INFO: glTF import finished in 0.59s
+[rf  262s] prop RF_Fix_ClerkChair_1: 1 objects from ladder-back-chair.glb
+[rf  264s] patch 17 add_model 10 copies of prop stuffed-ones/ladder-back-chair, 0.44 x 0.52 x 1.00 m: RF_Fix_ClerkChair_1, RF_Fix_ClerkChair_2, RF_Fix_ClerkChair_3, RF_Fix_ClerkChair_4 and 6 more
+11:03:44 | INFO: Data are loaded, start creating Blender stuff
+11:03:44 | INFO: Blender create Mesh node harbour-book
+11:03:45 | INFO: glTF import finished in 0.57s
+[rf  264s] prop RF_Fix_Ledger_1: 1 objects from harbour-book.glb
+[rf  266s] patch 18 add_model 5 copies of prop lord-of-the-sea/harbour-book, 0.47 x 0.53 x 0.16 m: RF_Fix_Ledger_1, RF_Fix_Ledger_2, RF_Fix_Ledger_3, RF_Fix_Ledger_4 and 1 more
+11:03:47 | INFO: Data are loaded, start creating Blender stuff
+11:03:47 | INFO: Blender create Mesh node logbook
+11:03:47 | INFO: glTF import finished in 0.63s
+[rf  267s] prop RF_Fix_Daybook_1: 1 objects from logbook.glb
+[rf  269s] patch 19 add_model 8 copies of prop behind-the-peephole/logbook, 0.42 x 0.35 x 0.06 m: RF_Fix_Daybook_1, RF_Fix_Daybook_2, RF_Fix_Daybook_3, RF_Fix_Daybook_4 and 4 more
+[rf  269s] patch 20 move RF_counting_house_PropFit_lamp-desk-east by [-0.12, 0.2, 0]
+[rf  270s] patch 21 drop 4 of 4 objects stand: RF_counting_house_PropFit_lamp-desk-east, RF_counting_house_PropFit_lamp-desk-west, RF_counting_house_PropFit_lamp-counter-east, RF_counting_house_Story_wreck-page
+[rf  270s] patch 22 move RF_counting_house_PropFit_lamp-hanging to [-14.1, 6.0, 1.05]
+[rf  270s] patch 23 drop 1 of 1 objects stand: RF_counting_house_PropFit_lamp-hanging
+[rf  271s] patch 24 add_model 2 copies of prop lord-of-the-sea/ship-lantern, 0.21 x 0.22 x 0.40 m: RF_Fix_DeskLamp_1, RF_Fix_DeskLamp_2
+11:03:51 | INFO: Data are loaded, start creating Blender stuff
+11:03:51 | INFO: Blender create Mesh node balance-scale
+11:03:52 | INFO: glTF import finished in 0.63s
+[rf  271s] prop RF_Fix_Scale_1: 1 objects from balance-scale.glb
+[rf  272s] patch 25 add_model 1 copies of prop dr-tox-finale/balance-scale, 0.60 x 0.41 x 0.52 m: RF_Fix_Scale_1
+11:03:52 | INFO: Data are loaded, start creating Blender stuff
+11:03:52 | INFO: Blender create Mesh node pay-table
+11:03:53 | INFO: glTF import finished in 0.59s
+[rf  273s] prop RF_Fix_PayTable_1: 1 objects from pay-table.glb
+[rf  273s] patch 26 add_model 2 copies of prop lord-of-the-sea/pay-table, 0.71 x 1.80 x 1.12 m: RF_Fix_PayTable_1, RF_Fix_PayTable_2
+11:03:53 | INFO: Data are loaded, start creating Blender stuff
+11:03:53 | INFO: Blender create Mesh node MO-11_rug
+11:03:53 | INFO: glTF import finished in 0.02s
+[rf  273s] prop RF_Fix_Rug_1: 1 objects from MO-11_Morpheus_Rug.glb
+[rf  273s] patch 27 add_model 1 copies of library rdwe/MO-11_Morpheus_Rug, 4.50 x 2.91 x 0.02 m: RF_Fix_Rug_1
+11:03:53 | INFO: Data are loaded, start creating Blender stuff
+11:03:53 | INFO: Blender create Mesh node chart-table
+11:03:54 | INFO: glTF import finished in 0.75s
+[rf  274s] prop RF_Fix_ChartTable_1: 1 objects from chart-table.glb
+[rf  274s] patch 28 add_model 2 copies of prop lord-of-the-sea/chart-table, 1.40 x 0.94 x 1.37 m: RF_Fix_ChartTable_1, RF_Fix_ChartTable_2
+11:03:55 | INFO: Data are loaded, start creating Blender stuff
+11:03:55 | INFO: Blender create Mesh node safe
+11:03:56 | INFO: glTF import finished in 1.13s
+[rf  275s] prop RF_Fix_Safe_1: 1 objects from safe.glb
+[rf  276s] patch 29 add_model 1 copies of prop behind-the-peephole/safe, 0.91 x 0.95 x 1.30 m: RF_Fix_Safe_1
+[rf  276s] prop RF_Fix_Clock_1: 8 objects from vintage_grandfather_clock_01_1k.blend
+[rf  276s] patch 30 add_model 1 copies of prop vintage_grandfather_clock_01, 1.09 x 1.62 x 2.40 m: RF_Fix_Clock_1
+[rf  276s] patch 31 move RF_counting_house_PropFit_tea-chest-2 by [-0.45, 0, 0]
+[rf  277s] patch 32 add_model 9 copies of prop lord-of-the-sea/tea-chest, 0.87 x 0.64 x 0.60 m: RF_Fix_Chest_1, RF_Fix_Chest_2, RF_Fix_Chest_3, RF_Fix_Chest_4 and 5 more
+[rf  278s] patch 33 add_model 2 copies of prop lord-of-the-sea/tea-chest, 0.91 x 0.71 x 0.60 m: RF_Fix_ChestTop_1, RF_Fix_ChestTop_2
+11:03:58 | INFO: Data are loaded, start creating Blender stuff
+11:03:58 | INFO: Blender create Mesh node strongbox
+11:03:59 | INFO: glTF import finished in 0.62s
+[rf  279s] prop RF_Fix_Strongbox_1: 1 objects from strongbox.glb
+[rf  279s] patch 34 add_model 3 copies of prop lord-of-the-sea/strongbox, 0.77 x 0.77 x 0.48 m: RF_Fix_Strongbox_1, RF_Fix_Strongbox_2, RF_Fix_Strongbox_3
+11:04:00 | INFO: Data are loaded, start creating Blender stuff
+11:04:00 | INFO: Blender create Mesh node rope-coil
+11:04:00 | INFO: glTF import finished in 0.68s
+[rf  280s] prop RF_Fix_Rope_1: 1 objects from rope-coil.glb
+[rf  280s] patch 35 add_model 2 copies of prop lord-of-the-sea/rope-coil, 0.70 x 0.66 x 0.08 m: RF_Fix_Rope_1, RF_Fix_Rope_2
+11:04:01 | INFO: Data are loaded, start creating Blender stuff
+11:04:01 | INFO: Blender create Mesh node chandelier
+11:04:02 | INFO: glTF import finished in 1.63s
+[rf  282s] prop RF_Fix_Chandelier_1: 1 objects from chandelier.glb
+[rf  282s] patch 36 add_model 3 copies of prop behind-the-peephole/chandelier, 2.31 x 2.30 x 2.46 m: RF_Fix_Chandelier_1, RF_Fix_Chandelier_2, RF_Fix_Chandelier_3
+[rf  282s] patch 37 light_add RF_Fix_Light_ChandelierWest POINT 500
+[rf  283s] patch 38 light_add RF_Fix_Light_ChandelierMid POINT 500
+[rf  283s] patch 39 light_add RF_Fix_Light_ChandelierEast POINT 500
+[rf  283s] patch 40 light_add RF_Fix_Light_LampW1 POINT 20
+[rf  283s] patch 41 light_add RF_Fix_Light_LampW2 POINT 20
+[rf  283s] patch 42 light_add RF_Fix_Light_LampE POINT 20
+[rf  283s] patch 43 light_set lt-s-counting-house-desk-lamp-east, lt-s-counting-house-desk-lamp-west, lt-s-the-cup-desk-lamp-east, lt-s-the-cup-desk-lamp-west
+[rf  283s] patch 44 light_set RF_counting_house_Practical_lamp-counter-east, RF_counting_house_Practical_lamp-desk-east, RF_counting_house_Practical_lamp-desk-west
+[rf  283s] patch 45 light_set RF_counting_house_Practical_lamp-hanging
+[rf  287s] patch 46 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf  292s] patch 47 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf  295s] patch 48 camera_pose RF_Cam_Story_06_silhouette: position 1 of 3 accepted
+[rf  299s] patch 49 camera_pose RF_Cam_Story_07_leading: position 1 of 3 accepted
+[rf  308s] patch 50 camera_add RF_Cam_Fix_ClerksEast: position 1 of 3 accepted
+[rf  308s] patch counting-house.json: 51 of 51 ops done, 0 failed
+Info: Packed 15 file(s)
+[rf  308s] WARNING the file links 1 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/vintage_grandfather_clock_01/vintage_grandfather_clock_01_1k.blend
+Info: Saved copy as "refined.tmp.blend"
+[rf  310s] saved refined.blend: 432 -> 1363562 triangles, 113 objects added
+[rf  310s] REFINE OK lord-of-the-sea/counting-house in 310s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
