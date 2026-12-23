@@ -1,0 +1,632 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "endless-temple",
+ "scene": "endless-temple/elaris-room",
+ "tag": "elaris_room",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/endless-temple/elaris-room/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 10:49:05",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 11.6,
+  "measure_after": 0.1,
+  "checks": 0.4,
+  "patch": 31.6,
+  "pack": 0.0,
+  "save": 1.2,
+  "total": 45.2
+ },
+ "tris_before": {
+  "objects": 19,
+  "tris": 228,
+  "tris_with_instances": 228
+ },
+ "script": "/workspace/job/refine/esc/endless_temple/refine_endless_temple.py",
+ "refine": {
+  "fits": {
+   "bookshelf": {
+    "model_dims_m": [
+     2.323,
+     0.929,
+     3.2
+    ],
+    "box_m": [
+     1.5,
+     0.375,
+     2.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.75,
+    "worst_side_ratio": 1.86
+   }
+  },
+  "changed": [
+   "wall-west-front -> wall core under plaster",
+   "wall-west-lintel -> wall core under plaster",
+   "wall-west-back -> wall core under plaster",
+   "wall-east-front -> wall core under plaster",
+   "wall-east-head -> wall core under plaster",
+   "wall-east-sill -> wall core under plaster",
+   "wall-east-back -> wall core under plaster",
+   "wall-south -> wall core under plaster",
+   "wall-north -> wall core under plaster",
+   "floor -> nailed boards",
+   "ceiling -> ceiling body, wood",
+   "door-leaf -> bevelled solid, wood",
+   "bed-frame -> bevelled solid, wood",
+   "bed-headboard -> bevelled solid, wood",
+   "bed-footboard -> bevelled solid, wood",
+   "blanket -> bevelled solid, paint",
+   "robe-hook -> bevelled solid, wood",
+   "prop bookshelf -> model bookshelf",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 3 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 10 story cameras"
+  ],
+  "kept": [
+   "wall run Run_x-308_-250: 3 boxes kept as dressed cores behind the new faces",
+   "wall run Run_x308_-250: 4 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y-258_-300: 1 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y258_-300: 1 boxes kept as dressed cores behind the new faces",
+   "window-arch: kept as built (it lights the scene)",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     2.19,
+     -1.691,
+     1.749
+    ],
+    "look_at": [
+     -0.7,
+     1.075,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "s3_room_morning",
+    "why": "the whole room from its far corner",
+    "openness": 5.11
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -2.5,
+     -1.2,
+     1.6
+    ],
+    "look_at": [
+     -1.4,
+     2.15,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_room_morning",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 4.22
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_leading",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_insert",
+   "RF_Cam_Story_08_ots",
+   "RF_Cam_Story_09_leading",
+   "RF_Cam_Story_10_high"
+  ],
+  "lights": [
+   {
+    "scene": "s3_room_morning",
+    "key": "sunbeam",
+    "type": "SPOT",
+    "energy": 1600,
+    "world_strength": 0.35,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "prop 'bookshelf': its model is deeper than its box and was moved out of the wall behind it",
+   "exposure: every scene +0.8 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "camera RF_Cam_Detail: no clear place found for it",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 3 (silhouette, beam) not placed: outside the set x6, not backlit x4, foreground covers 22% of the frame x2"
+  ]
+ },
+ "added_objects": 51,
+ "cameras": {
+  "kept": [
+   "s3_room_morning"
+  ],
+  "added": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_leading",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_insert",
+   "RF_Cam_Story_08_ots",
+   "RF_Cam_Story_09_leading",
+   "RF_Cam_Story_10_high",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 35,
+  "tris": 330393,
+  "tris_with_instances": 330393
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 13,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "RF_elaris_room_Prop_bookshelf_bookshelf.001",
+     "top_share": 0.312,
+     "plane_share": 0.333,
+     "thing_share": 0.312,
+     "one_plane": false,
+     "median_m": 3.55
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.125,
+     "objects": 10,
+     "top_object": "RF_elaris_room_Wall_y258_-300_n_Plaster",
+     "top_share": 0.278,
+     "plane_share": 0.299,
+     "thing_share": 0.069,
+     "one_plane": false,
+     "median_m": 4.34
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.049,
+     "objects": 13,
+     "top_object": "RF_elaris_room_Floor_floor_Floor_boards",
+     "top_share": 0.34,
+     "plane_share": 0.368,
+     "thing_share": 0.062,
+     "one_plane": false,
+     "median_m": 3.56
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "RF_elaris_room_Wall_x308_-250_n_Plaster",
+     "top_share": 0.549,
+     "plane_share": 0.667,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 4.92
+    },
+    "RF_Cam_Story_03_leading": {
+     "miss": 0.125,
+     "objects": 10,
+     "top_object": "RF_elaris_room_Wall_x-308_-250_p_Plaster",
+     "top_share": 0.285,
+     "plane_share": 0.354,
+     "thing_share": 0.132,
+     "one_plane": false,
+     "median_m": 5.08
+    },
+    "RF_Cam_Story_04_high": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "RF_elaris_room_Floor_floor_Floor_boards",
+     "top_share": 0.375,
+     "plane_share": 0.389,
+     "thing_share": 0.125,
+     "one_plane": false,
+     "median_m": 3.59
+    },
+    "RF_Cam_Story_05_low": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "RF_elaris_room_Floor_floor_Floor_boards",
+     "top_share": 0.333,
+     "plane_share": 0.368,
+     "thing_share": 0.125,
+     "one_plane": false,
+     "median_m": 3.18
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_elaris_room_Wall_y258_-300_n_Plaster",
+     "top_share": 0.833,
+     "plane_share": 0.861,
+     "thing_share": 0.167,
+     "one_plane": false,
+     "median_m": 0.69
+    },
+    "RF_Cam_Story_07_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_elaris_room_Prop_bookshelf_bookshelf.001",
+     "top_share": 0.986,
+     "plane_share": 0.903,
+     "thing_share": 0.986,
+     "one_plane": false,
+     "median_m": 0.94,
+     "blank": "one object (RF_elaris_room_Prop_bookshelf_bookshelf.001) fills 99% of the frame"
+    },
+    "RF_Cam_Story_08_ots": {
+     "miss": 0.062,
+     "objects": 4,
+     "top_object": "RF_elaris_room_Wall_y-258_-300_p_Plaster",
+     "top_share": 0.562,
+     "plane_share": 0.688,
+     "thing_share": 0.062,
+     "one_plane": false,
+     "median_m": 1.5
+    },
+    "RF_Cam_Story_09_leading": {
+     "miss": 0.153,
+     "objects": 7,
+     "top_object": "RF_elaris_room_Wall_y-258_-300_p_Plaster",
+     "top_share": 0.347,
+     "plane_share": 0.472,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 3.99
+    },
+    "RF_Cam_Story_10_high": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_elaris_room_Wall_y258_-300_n_Plaster",
+     "top_share": 0.306,
+     "plane_share": 0.306,
+     "thing_share": 0.278,
+     "one_plane": false,
+     "median_m": 2.37
+    },
+    "s3_room_morning": {
+     "miss": 0.056,
+     "objects": 9,
+     "top_object": "RF_elaris_room_Floor_floor_Floor_boards",
+     "top_share": 0.507,
+     "plane_share": 0.549,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 3.77
+    }
+   }
+  },
+  "materials": {
+   "objects": 35,
+   "materials": 21,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [
+   "1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_07_insert"
+  ],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.4
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/endless-temple/elaris-room.json",
+  "ops": 54,
+  "done": 54,
+  "failed": [],
+  "notes": [
+   "op 12: 1 objects that were not named share these meshes and change too: RF_elaris_room_WallCore_wall-south",
+   "op 53: RF_Cam_Fix_Desk films story frame 1, like RF_Cam_Story_05_low, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_Desk",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_leading",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_insert",
+   "RF_Cam_Story_09_leading",
+   "RF_Cam_Wide",
+   "s3_room_morning"
+  ],
+  "seconds": 31.6
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 213968274,
+ "polyhaven": [
+  {
+   "id": "ClassicNightstand_01",
+   "type": "model",
+   "title": "Classic Nightstand 01",
+   "authors": "Kirill Sannikov",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/ClassicNightstand_01",
+   "in_catalogue": true,
+   "files": [
+    "ClassicNightstand_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "GothicBed_01",
+   "type": "model",
+   "title": "Gothic Bed 01",
+   "authors": "Kirill Sannikov",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/GothicBed_01",
+   "in_catalogue": true,
+   "files": [
+    "GothicBed_01_1k.gltf"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "ClassicNightstand_01",
+   "section": "polyhaven",
+   "file": "ClassicNightstand_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "GothicBed_01",
+   "section": "polyhaven",
+   "file": "GothicBed_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/black-book",
+   "section": "esc_comfy",
+   "file": "black-book.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/bookshelf",
+   "section": "esc_comfy",
+   "file": "bookshelf.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/candlestick",
+   "section": "esc_comfy",
+   "file": "candlestick.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "endless-temple/clerks-chair",
+   "section": "esc_comfy",
+   "file": "clerks-chair.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/cuckoo-clock",
+   "section": "esc_comfy",
+   "file": "cuckoo-clock.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/hut-mirror",
+   "section": "esc_comfy",
+   "file": "hut-mirror.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/pilgrim-lantern",
+   "section": "esc_comfy",
+   "file": "pilgrim-lantern.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/reading-chair",
+   "section": "esc_comfy",
+   "file": "reading-chair.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/scribe-scroll",
+   "section": "esc_comfy",
+   "file": "scribe-scroll.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/yesterdays-book",
+   "section": "esc_comfy",
+   "file": "yesterdays-book.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "esc_rag_rug",
+   "section": "scp_sets",
+   "file": "esc_rag_rug.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/tea-chest",
+   "section": "esc_comfy",
+   "file": "tea-chest.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/heavy-wooden-desk",
+   "section": "esc_comfy",
+   "file": "heavy-wooden-desk.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "washstand",
+   "section": "scp_sets",
+   "file": "washstand.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [
+  "checks: 1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_07_insert"
+ ],
+ "log": [
+  "0s built scene: 23 objects, 228 triangles, 1 cameras",
+  "0s esc endless-temple/elaris-room: interior, 18 pieces, 1 props, 1 scenes, tier 3",
+  "9s prop RF_elaris_room_Prop_bookshelf: 1 objects from bookshelf.glb",
+  "9s props: 1 swapped, 0 without a usable model",
+  "10s interface: found 0 devices: ",
+  "10s storycam: plan: 16 shots (2 cameras kept: RF_Cam_Entrance, RF_Cam_Wide)",
+  "10s storycam: set 6.6 x 5.6 x 4.6 m, interior, floor -0.01; 1 doors, 1 entries, 2 lights, 1 lamps, 0 mirrors",
+  "12s storycam: placed 10 of 16 shots (25212 rays)",
+  "12s checks: 13 cameras looked through, 0 re-aimed, 0 left out",
+  "12s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "12s WARNING checks: 1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_07_insert",
+  "12s patch 0 duplicate 3 copies of RF_elaris_room_Solid_door-leaf: RF_Fix_DoorStile_1, RF_Fix_DoorStile_2, RF_Fix_DoorStile_3",
+  "12s patch 1 scale RF_Fix_DoorStile_1 by [0.114, 0.375, 0.998]",
+  "12s patch 2 scale RF_Fix_DoorStile_2 by [0.114, 0.375, 0.998]",
+  "12s patch 3 scale RF_Fix_DoorStile_3 by [0.114, 0.375, 0.998]",
+  "12s patch 4 duplicate 3 copies of RF_elaris_room_Solid_bed-frame: RF_Fix_DoorRail_1, RF_Fix_DoorRail_2, RF_Fix_DoorRail_3",
+  "12s patch 5 scale RF_Fix_DoorRail_1 by [0.571, 0.0273, 0.618]",
+  "12s patch 6 scale RF_Fix_DoorRail_2 by [0.571, 0.0273, 0.4]",
+  "12s patch 7 scale RF_Fix_DoorRail_3 by [0.571, 0.0273, 0.509]",
+  "12s patch 8 duplicate 3 copies of RF_elaris_room_WallCore_wall-south: RF_Fix_DoorIron_1, RF_Fix_DoorIron_2, RF_Fix_DoorIron_3",
+  "12s patch 9 scale RF_Fix_DoorIron_1 by [0.01, 0.267, 0.1]",
+  "12s patch 10 scale RF_Fix_DoorIron_2 by [0.142, 0.08, 0.0175]",
+  "12s patch 11 scale RF_Fix_DoorIron_3 by [0.142, 0.08, 0.0175]",
+  "12s patch 12 material_new RF_Fix_Iron on RF_Fix_DoorIron_1, RF_Fix_DoorIron_2, RF_Fix_DoorIron_3",
+  "12s patch 13 hide 5 objects with what hangs on them (6): RF_elaris_room_Solid_bed-frame, RF_elaris_room_Solid_bed-headboard, RF_elaris_room_Solid_bed-footboard, RF_elaris_room_Solid_blanket and 1 more",
+  "12s patch 14 hide 1 objects with what hangs on them (1): bo-window-arch",
+  "12s patch 15 duplicate 1 copies of RF_elaris_room_Wall_y258_-300_n_Plaster: RF_Fix_HallWall_1",
+  "12s patch 16 duplicate 1 copies of RF_elaris_room_Wall_y258_-300_n_Skirt_Moulding: RF_Fix_HallSkirt_1",
+  "12s patch 17 duplicate 1 copies of RF_elaris_room_Floor_floor_Floor_boards: RF_Fix_HallFloor_1",
+  "12s patch 18 duplicate 1 copies of RF_elaris_room_Floor_floor_Floor_dirt: RF_Fix_HallUnderfloor_1",
+  "12s patch 19 duplicate 1 copies of RF_elaris_room_Solid_ceiling: RF_Fix_HallCeiling_1",
+  "12s patch 20 duplicate 2 copies of RF_elaris_room_PropFit_bookshelf: RF_Fix_Bookcase_1, RF_Fix_Bookcase_2",
+  "13s prop RF_Fix_Bed_1: 1 objects from GothicBed_01_1k.gltf",
+  "13s patch 21 add_model 1 copies of prop GothicBed_01, 2.20 x 1.61 x 1.65 m: RF_Fix_Bed_1",
+  "13s prop RF_Fix_Nightstand_1: 1 objects from ClassicNightstand_01_1k.gltf",
+  "13s patch 22 add_model 1 copies of prop ClassicNightstand_01, 0.61 x 0.45 x 0.75 m: RF_Fix_Nightstand_1",
+  "15s prop RF_Fix_Desk_1: 1 objects from heavy-wooden-desk.glb",
+  "15s patch 23 add_model 1 copies of prop man-eater/heavy-wooden-desk, 1.70 x 1.00 x 0.79 m: RF_Fix_Desk_1",
+  "16s prop RF_Fix_DeskChair_1: 1 objects from clerks-chair.glb",
+  "17s patch 24 add_model 1 copies of prop endless-temple/clerks-chair, 0.85 x 0.80 x 1.40 m: RF_Fix_DeskChair_1",
+  "18s prop RF_Fix_ReadingChair_1: 1 objects from reading-chair.glb",
+  "18s patch 25 add_model 1 copies of prop endless-temple/reading-chair, 1.23 x 1.27 x 1.40 m: RF_Fix_ReadingChair_1",
+  "19s prop RF_Fix_Washstand_1: 1 objects from washstand.glb",
+  "19s patch 26 add_model 1 copies of prop washstand, 0.51 x 0.83 x 1.15 m: RF_Fix_Washstand_1",
+  "21s prop RF_Fix_Chest_1: 1 objects from tea-chest.glb",
+  "21s patch 27 add_model 1 copies of prop lord-of-the-sea/tea-chest, 0.80 x 0.53 x 0.60 m: RF_Fix_Chest_1",
+  "36s prop RF_Fix_Rug_1: 1 objects from esc_rag_rug.glb",
+  "36s patch 28 add_model 1 copies of prop esc_rag_rug, 1.70 x 1.70 x 0.10 m: RF_Fix_Rug_1",
+  "37s prop RF_Fix_Mirror_1: 1 objects from hut-mirror.glb",
+  "37s patch 29 add_model 1 copies of prop endless-temple/hut-mirror, 0.11 x 0.50 x 0.60 m: RF_Fix_Mirror_1",
+  "38s prop RF_Fix_Clock_1: 1 objects from cuckoo-clock.glb",
+  "38s patch 30 add_model 1 copies of prop endless-temple/cuckoo-clock, 0.49 x 0.41 x 0.90 m: RF_Fix_Clock_1",
+  "39s prop RF_Fix_Lantern_1: 1 objects from pilgrim-lantern.glb",
+  "39s patch 31 add_model 1 copies of prop endless-temple/pilgrim-lantern, 0.21 x 0.18 x 0.50 m: RF_Fix_Lantern_1",
+  "39s prop RF_Fix_Candle_1: 1 objects from candlestick.glb",
+  "39s patch 32 add_model 2 copies of prop endless-temple/candlestick, 0.34 x 0.36 x 0.24 m: RF_Fix_Candle_1, RF_Fix_Candle_2",
+  "40s prop RF_Fix_YesterdaysBook_1: 1 objects from yesterdays-book.glb",
+  "40s patch 33 add_model 1 copies of prop endless-temple/yesterdays-book, 0.44 x 0.33 x 0.09 m: RF_Fix_YesterdaysBook_1",
+  "41s prop RF_Fix_Scroll_1: 1 objects from scribe-scroll.glb",
+  "41s patch 34 add_model 1 copies of prop endless-temple/scribe-scroll, 0.54 x 0.43 x 0.07 m: RF_Fix_Scroll_1",
+  "42s prop RF_Fix_BlackBook_1: 1 objects from black-book.glb",
+  "42s patch 35 add_model 1 copies of prop endless-temple/black-book, 0.45 x 0.39 x 0.11 m: RF_Fix_BlackBook_1",
+  "42s patch 36 move RF_elaris_room_Lore_bed_cup to [2.42, 2.08, 0.79]",
+  "42s patch 37 drop 1 of 1 objects stand: RF_elaris_room_Lore_bed_cup",
+  "42s patch 38 light_set lt-s3_room_morning-bounce",
+  "42s patch 39 light_add RF_Fix_Light_HallLamp POINT 90",
+  "42s patch 40 light_add RF_Fix_Light_LanternGlow POINT 6",
+  "42s patch 41 light_add RF_Fix_Light_NightCandle POINT 6",
+  "42s patch 42 light_add RF_Fix_Light_DeskCandle POINT 14",
+  "42s patch 43 camera_skip RF_Cam_Story_08_ots, RF_Cam_Story_10_high: bare wall and door edge; top of the bookcase",
+  "44s patch 44 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "44s patch 45 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "44s patch 46 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted",
+  "44s patch 47 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted",
+  "44s patch 48 camera_pose RF_Cam_Story_03_leading: position 1 of 3 accepted",
+  "44s patch 49 camera_pose RF_Cam_Story_05_low: position 1 of 3 accepted",
+  "44s patch 50 camera_pose RF_Cam_Story_06_insert: position 1 of 3 accepted",
+  "44s patch 51 camera_pose RF_Cam_Story_07_insert: position 1 of 3 accepted",
+  "44s patch 52 camera_pose RF_Cam_Story_09_leading: position 1 of 3 accepted",
+  "44s patch 53 camera_add RF_Cam_Fix_Desk: position 1 of 3 accepted",
+  "44s patch elaris-room.json: 54 of 54 ops done, 0 failed",
+  "45s saved refined.blend: 228 -> 330393 triangles, 51 objects added"
+ ]
+}
