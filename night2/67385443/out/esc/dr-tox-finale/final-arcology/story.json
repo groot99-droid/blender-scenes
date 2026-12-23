@@ -1,0 +1,141 @@
+{
+ "scene": "dr-tox-finale/final-arcology",
+ "props": [
+  {
+   "id": "shards",
+   "type": "shards",
+   "what": "Glass from the crack on the clean stone.",
+   "root": "RF_final_arcology_Lore_shards",
+   "at": [
+    1.2,
+    1.6,
+    1.2
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_final_arcology_FloorSlabs_atrium-floor",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 0.0,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 7
+  },
+  {
+   "id": "water_sign",
+   "type": "paper",
+   "what": "A sign on the first shanty.",
+   "root": "RF_final_arcology_Lore_water_sign",
+   "at": [
+    -26.0,
+    -0.251,
+    1.5
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_final_arcology_WallCore_glass-wall",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  },
+  {
+   "id": "cistern_tag",
+   "type": "plaque",
+   "what": "The cistern's tag.",
+   "root": "RF_final_arcology_Lore_cistern_tag",
+   "at": [
+    -12.36,
+    -15.399,
+    1.2
+   ],
+   "scenes": null,
+   "tries": 6,
+   "support": "RF_final_arcology_Prop_cistern_cistern-tank",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 4.08,
+   "pen_in": "RF_final_arcology_Prop_cistern_cistern-tank",
+   "tested": 1
+  }
+ ],
+ "screens": [],
+ "panels": [
+  {
+   "id": "channel",
+   "on": "prop:emitter-2",
+   "made": [
+    "RF_final_arcology_UI_Panel_01"
+   ],
+   "centre": [
+    6.027,
+    4.119,
+    1.08
+   ],
+   "png": null,
+   "layout": "intercom",
+   "what": "The channel on the emitter: the woman's voice."
+  }
+ ],
+ "found": [],
+ "beats": [
+  {
+   "id": "crack",
+   "kind": [
+    "low",
+    "silhouette"
+   ],
+   "esc_scene": "s3_atrium_inside",
+   "focus": "['prop:panel']"
+  },
+  {
+   "id": "shards",
+   "kind": "insert",
+   "esc_scene": "s3_atrium_inside",
+   "focus": "['lore:shards', 'lore:dust_in']"
+  },
+  {
+   "id": "emitters",
+   "kind": "ots",
+   "esc_scene": "s3_atrium_inside",
+   "focus": "['prop:emitter-1', 'prop:emitter-2']"
+  },
+  {
+   "id": "channel",
+   "kind": "insert",
+   "esc_scene": "s3_atrium_after",
+   "focus": "panel:channel"
+  },
+  {
+   "id": "shanties",
+   "kind": [
+    "establishing",
+    "low"
+   ],
+   "esc_scene": "s3_arcology_plinth",
+   "focus": "['prop:shanty-1', 'prop:vent']"
+  },
+  {
+   "id": "cistern",
+   "kind": "insert",
+   "esc_scene": "s3_arcology_plinth",
+   "focus": "['prop:cistern', 'lore:cistern_tag']"
+  }
+ ],
+ "problems": [
+  "lore prop dust_in left out: the surface under it is too steep"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_entrance",
+  "RF_Cam_Story_02_low",
+  "RF_Cam_Story_03_silhouette",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_establishing",
+  "RF_Cam_Story_07_low",
+  "RF_Cam_Story_08_insert",
+  "RF_Cam_Story_09_dutch"
+ ]
+}

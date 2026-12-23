@@ -1,0 +1,139 @@
+{
+  "assets": [
+    {
+      "name": "panel",
+      "glb": "models/atrium-glass-panel.glb",
+      "target_height_m": 10.0,
+      "location": [
+        0,
+        0.6,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "emitter-1",
+      "glb": "models/hardlight-emitter.glb",
+      "target_height_m": 1.8,
+      "location": [
+        -6,
+        4,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "emitter-2",
+      "glb": "models/hardlight-emitter.glb",
+      "target_height_m": 1.8,
+      "location": [
+        6,
+        4,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    },
+    {
+      "name": "vent",
+      "glb": "models/exhaust-vent.glb",
+      "target_height_m": 4.0,
+      "location": [
+        -20,
+        -3.5,
+        8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": false
+    },
+    {
+      "name": "cistern",
+      "glb": "models/cistern-tank.glb",
+      "target_height_m": 1.6,
+      "location": [
+        -12,
+        -14,
+        0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "atrium",
+      "type": "AREA",
+      "location": [
+        0,
+        18,
+        28
+      ],
+      "energy": 5000,
+      "size": 40,
+      "look_at": [
+        0,
+        15,
+        0
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      8,
+      12,
+      2.0
+    ],
+    "look_at": [
+      0,
+      4,
+      1
+    ],
+    "lens_mm": 35
+  },
+  "world": {
+    "color": [
+      0.8,
+      0.8,
+      0.78
+    ],
+    "strength": 0.7
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_atrium_after.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_atrium_after.blend",
+    "glb": "s3_atrium_after.glb",
+    "include_floor": false
+  }
+}
