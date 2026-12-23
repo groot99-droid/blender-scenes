@@ -1,0 +1,130 @@
+00:03.839  blend            | Read blend: "/workspace/job/out/esc/dr-tox-rise/printer-room/built.blend"
+[rf    0s] built scene: 29 objects, 216 triangles, 2 cameras
+[rf    0s] esc dr-tox-rise/printer-room: interior, 8 pieces, 10 props, 2 scenes, tier 3
+07:16:50 | INFO: Data are loaded, start creating Blender stuff
+07:16:50 | INFO: Blender create Mesh node printer-column
+07:16:52 | INFO: glTF import finished in 2.26s
+[rf    3s] prop RF_printer_room_Prop_column: 1 objects from printer-column.glb
+07:16:52 | INFO: Data are loaded, start creating Blender stuff
+07:16:52 | INFO: Blender create Mesh node vat-unit
+07:16:56 | INFO: glTF import finished in 3.55s
+[rf    7s] prop RF_printer_room_Prop_vat-0: 1 objects from vat-unit.glb
+07:16:57 | INFO: Data are loaded, start creating Blender stuff
+07:16:57 | INFO: Blender create Mesh node rcc-terminal
+07:17:00 | INFO: glTF import finished in 3.35s
+[rf   11s] prop RF_printer_room_Prop_terminal: 1 objects from rcc-terminal.glb
+[rf   12s] props: 10 swapped, 0 without a usable model
+[rf   13s] story: PROBLEM lore prop plaque left out: wall not flat under a corner
+[rf   13s] story: PROBLEM lore prop tag_e1 left out: wall not flat under a corner
+[rf   15s] interface: found 0 devices: 
+[rf   15s] story: PROBLEM beat plaque: none of lore:plaque is in the set
+[rf   15s] storycam: plan: 17 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)
+[rf   15s] storycam: set 14.6 x 12.6 x 7.6 m, interior, floor -0.08; 1 doors, 2 entries, 2 lights, 2 lamps, 0 mirrors
+[rf   24s] storycam: placed 9 of 17 shots (3915 rays)
+[rf   24s] checks: 14 cameras looked through, 0 re-aimed, 0 left out
+[rf   24s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+[rf   24s] patch 0 scale RF_printer_room_Solid_vapour by [1, 1, 0.07]
+[rf   24s] patch 1 move RF_printer_room_Solid_vapour to [0, 0, 0.0105]
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf   25s] ph_texture metal_plate: ao, arm, diff, disp, nor_gl, rough
+[rf   25s] patch 2 texture metal_plate, 1.5 m, on RF_printer_room_Solid_vapour
+[rf   25s] patch 3 move RF_printer_room_Lore_torn_sheet_Sheet by [0, 0, -0.278]
+[rf   25s] patch 4 scale RF_printer_room_PropFit_column by [1, 1, 1.0765]
+[rf   25s] patch 5 move RF_printer_room_PropFit_vat-3 by [0, -0.35, 0]
+[rf   25s] patch 6 hide 1 objects with what hangs on them (1): RF_printer_room_Solid_door
+07:17:14 | INFO: Data are loaded, start creating Blender stuff
+07:17:14 | INFO: Blender create Mesh node hub-door
+07:17:15 | INFO: glTF import finished in 1.32s
+[rf   26s] prop RF_Fix_VaultDoor_1: 1 objects from hub-door.glb
+[rf   26s] patch 7 add_model 1 copies of prop dr-tox-finale/hub-door, 1.91 x 0.79 x 2.60 m: RF_Fix_VaultDoor_1
+07:17:15 | INFO: Data are loaded, start creating Blender stuff
+07:17:15 | INFO: Blender create Mesh node air-handler
+07:17:16 | INFO: glTF import finished in 0.79s
+[rf   27s] prop RF_Fix_AirHandler_1: 1 objects from air-handler.glb
+[rf   27s] patch 8 add_model 1 copies of prop dr-tox-finale/air-handler, 2.67 x 1.86 x 2.50 m: RF_Fix_AirHandler_1
+07:17:16 | INFO: Data are loaded, start creating Blender stuff
+07:17:16 | INFO: Blender create Mesh node vial-rack
+07:17:17 | INFO: glTF import finished in 0.80s
+[rf   28s] prop RF_Fix_VialRack_1: 1 objects from vial-rack.glb
+[rf   28s] patch 9 add_model 1 copies of prop dr-tox-finale/vial-rack, 1.41 x 0.65 x 1.90 m: RF_Fix_VialRack_1
+07:17:17 | INFO: Data are loaded, start creating Blender stuff
+07:17:17 | INFO: Blender create Mesh node clean-water-tank
+07:17:18 | INFO: glTF import finished in 1.50s
+[rf   29s] prop RF_Fix_FeedTank_1: 1 objects from clean-water-tank.glb
+[rf   29s] patch 10 add_model 1 copies of prop dr-tox-rise/clean-water-tank, 1.88 x 0.85 x 2.00 m: RF_Fix_FeedTank_1
+07:17:18 | INFO: Data are loaded, start creating Blender stuff
+07:17:18 | INFO: Blender create Mesh node switchboard-console
+07:17:20 | INFO: glTF import finished in 1.52s
+[rf   31s] prop RF_Fix_Switchboard_1: 1 objects from switchboard-console.glb
+[rf   31s] patch 11 add_model 1 copies of prop dr-tox-finale/switchboard-console, 1.43 x 1.02 x 2.50 m: RF_Fix_Switchboard_1
+07:17:20 | INFO: Data are loaded, start creating Blender stuff
+07:17:20 | INFO: Blender create Mesh node archive-cabinet
+07:17:22 | INFO: glTF import finished in 2.25s
+[rf   33s] prop RF_Fix_Records_1: 1 objects from archive-cabinet.glb
+[rf   33s] patch 12 add_model 3 copies of prop dr-tox-rise/archive-cabinet, 0.95 x 0.78 x 2.00 m: RF_Fix_Records_1, RF_Fix_Records_2, RF_Fix_Records_3
+07:17:22 | INFO: Data are loaded, start creating Blender stuff
+07:17:22 | INFO: Blender create Mesh node clean-air-column
+07:17:23 | INFO: glTF import finished in 1.18s
+[rf   35s] prop RF_Fix_AirColumn_1: 1 objects from clean-air-column.glb
+[rf   35s] patch 13 add_model 2 copies of prop dr-tox-fall/clean-air-column, 1.16 x 1.12 x 2.40 m: RF_Fix_AirColumn_1, RF_Fix_AirColumn_2
+07:17:24 | INFO: Data are loaded, start creating Blender stuff
+07:17:24 | INFO: Blender create Mesh node shielded-locker
+07:17:24 | INFO: glTF import finished in 0.71s
+[rf   35s] prop RF_Fix_Locker_1: 1 objects from shielded-locker.glb
+[rf   35s] patch 14 add_model 1 copies of prop dr-tox-rise/shielded-locker, 1.60 x 1.22 x 1.70 m: RF_Fix_Locker_1
+07:17:24 | INFO: Data are loaded, start creating Blender stuff
+07:17:24 | INFO: Blender create Mesh node treatment-chair
+07:17:25 | INFO: glTF import finished in 0.66s
+[rf   36s] prop RF_Fix_Chair_1: 1 objects from treatment-chair.glb
+[rf   36s] patch 15 add_model 1 copies of prop dr-tox-finale/treatment-chair, 1.70 x 1.81 x 1.70 m: RF_Fix_Chair_1
+07:17:25 | INFO: Data are loaded, start creating Blender stuff
+07:17:25 | INFO: Blender create Mesh node bench-rig
+07:17:26 | INFO: glTF import finished in 0.82s
+[rf   37s] prop RF_Fix_BenchRig_1: 1 objects from bench-rig.glb
+[rf   37s] patch 16 add_model 1 copies of prop dr-tox-rise/bench-rig, 1.87 x 1.43 x 1.80 m: RF_Fix_BenchRig_1
+07:17:26 | INFO: Data are loaded, start creating Blender stuff
+07:17:26 | INFO: Blender create Mesh node iv-stand
+07:17:26 | INFO: glTF import finished in 0.62s
+[rf   37s] prop RF_Fix_IVStand_1: 1 objects from iv-stand.glb
+[rf   37s] patch 17 add_model 1 copies of prop dr-tox-finale/iv-stand, 0.96 x 1.00 x 1.90 m: RF_Fix_IVStand_1
+07:17:26 | INFO: Data are loaded, start creating Blender stuff
+07:17:26 | INFO: Blender create Mesh node supply-crate
+07:17:28 | INFO: glTF import finished in 1.08s
+[rf   39s] prop RF_Fix_Crate_1: 1 objects from supply-crate.glb
+[rf   39s] patch 18 add_model 2 copies of prop dr-tox-rise/supply-crate, 0.60 x 0.93 x 0.60 m: RF_Fix_Crate_1, RF_Fix_Crate_2
+07:17:28 | INFO: Data are loaded, start creating Blender stuff
+07:17:28 | INFO: Blender create Mesh node Cylinder.010
+07:17:28 | INFO: glTF import finished in 0.05s
+[rf   39s] prop RF_Fix_Stool_1: 1 objects from metal_stool_01.glb
+[rf   39s] patch 19 add_model 1 copies of library ph/metal_stool_01, 0.29 x 0.29 x 0.60 m: RF_Fix_Stool_1
+07:17:28 | INFO: Data are loaded, start creating Blender stuff
+07:17:28 | INFO: Blender create Mesh node Cylinder
+07:17:28 | INFO: glTF import finished in 0.08s
+[rf   39s] prop RF_Fix_Pendant_1: 1 objects from hanging_industrial_lamp_1k.gltf
+[rf   39s] patch 20 add_model 4 copies of prop hanging_industrial_lamp, 0.36 x 0.36 x 0.90 m: RF_Fix_Pendant_1, RF_Fix_Pendant_2, RF_Fix_Pendant_3, RF_Fix_Pendant_4
+[rf   39s] patch 21 light_add RF_Fix_Light_ColumnKey AREA 550
+[rf   39s] patch 22 light_add RF_Fix_Light_EastWash AREA 350
+[rf   39s] patch 23 light_add RF_Fix_Light_NorthWash AREA 350
+[rf   39s] patch 24 light_add RF_Fix_Light_Switchboard POINT 60
+[rf   39s] patch 25 light_add RF_Fix_Light_Door POINT 70
+[rf   39s] patch 26 light_add RF_Fix_Light_Chair POINT 70
+[rf   39s] patch 27 light_add RF_Fix_Light_VatsW POINT 45
+[rf   39s] patch 28 light_add RF_Fix_Light_VatsE POINT 45
+[rf   40s] patch 29 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf   40s] patch 30 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf   40s] patch 31 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted
+[rf   41s] patch 32 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted
+[rf   41s] patch 33 camera_pose RF_Cam_Story_09_leading: position 1 of 3 accepted
+[rf   41s] patch 34 camera_pose RF_Cam_Detail: position 1 of 3 accepted
+[rf   41s] patch 35 camera_pose s3_printer_room: position 1 of 3 accepted
+[rf   41s] patch 36 camera_add RF_Cam_Fix_Records: position 1 of 3 accepted
+[rf   41s] patch 37 camera_add RF_Cam_Fix_Plant: position 1 of 3 accepted
+[rf   41s] patch printer-room.json: 38 of 38 ops done, 0 failed
+Info: Packed 10 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   43s] saved refined.blend: 216 -> 803904 triangles, 68 objects added
+[rf   43s] REFINE OK dr-tox-rise/printer-room in 43s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
