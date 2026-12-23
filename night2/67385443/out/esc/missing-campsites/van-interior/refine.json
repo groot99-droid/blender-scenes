@@ -1,0 +1,405 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "missing-campsites",
+ "scene": "missing-campsites/van-interior",
+ "tag": "van_interior",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/missing-campsites/van-interior/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 02:25:29",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 42.4,
+  "measure_after": 0.0,
+  "checks": 0.1,
+  "pack": 0.0,
+  "save": 0.2,
+  "total": 42.9
+ },
+ "tris_before": {
+  "objects": 20,
+  "tris": 352,
+  "tris_with_instances": 352
+ },
+ "script": "/workspace/job/refine/esc/missing_campsites/refine_missing_campsites.py",
+ "refine": {
+  "fits": {
+   "van-keys": {
+    "model_dims_m": [
+     0.175,
+     0.162,
+     0.12
+    ],
+    "box_m": [
+     0.08,
+     0.02,
+     0.12
+    ],
+    "fit_rotation_deg": [
+     90,
+     0,
+     0
+    ],
+    "scale": 0.3841,
+    "worst_side_ratio": 2.3
+   },
+   "notebook": {
+    "model_dims_m": [
+     0.997,
+     0.715,
+     0.21
+    ],
+    "box_m": [
+     0.15,
+     0.02,
+     0.21
+    ],
+    "fit_rotation_deg": [
+     90,
+     0,
+     0
+    ],
+    "scale": 0.2102,
+    "worst_side_ratio": 1.49
+   }
+  },
+  "changed": [
+   "side-left-high -> bevelled solid, metal",
+   "side-left-low -> bevelled solid, metal",
+   "side-right-high -> bevelled solid, metal",
+   "side-right-low -> bevelled solid, metal",
+   "rear-door -> bevelled solid, metal",
+   "floor -> floor as a dressed solid, metal",
+   "roof -> ceiling body, fabric",
+   "dashboard -> bevelled solid, metal",
+   "radio -> bevelled solid, metal",
+   "steering-wheel -> bevelled solid, metal",
+   "seat-driver -> bevelled solid, fabric",
+   "seat-passenger -> bevelled solid, fabric",
+   "rear-bench -> bevelled solid, fabric",
+   "rear-bench-back -> bevelled solid, fabric",
+   "mirror -> bevelled solid, metal",
+   "prop van-keys -> model van-keys",
+   "prop notebook -> model notebook",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 3 of 3 things the story leaves behind built and seated",
+   "story: black flecks lifted in 4 baked textures: Material_0.001 (metal flecks 1.8%), Material_0.001 (normal map 0.7% steep: strength 1.0 -> 0.3), Material_0.001 (0.4% black), Material_0 (normal map 0.8% steep: strength 1.0 -> 0.3)",
+   "added screen RF_van_interior_UI_Screen_01 (radio_date.png)",
+   "story cameras: 4 placed from 5 beats"
+  ],
+  "kept": [
+   "window-left: kept as built (emissive glass)",
+   "window-right: kept as built (emissive glass)",
+   "windscreen: kept as built (emissive glass)",
+   "highway: sky backdrop, as built",
+   "treeline-left: sky backdrop, as built",
+   "treeline-right: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -0.285,
+     -1.009,
+     1.244
+    ],
+    "look_at": [
+     0.038,
+     0.938,
+     0.76
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "drive_home",
+    "why": "the whole room from its far corner",
+    "openness": 2.79
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -0.0,
+     0.813,
+     1.174
+    ],
+    "look_at": [
+     0.4,
+     2.0,
+     1.196
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "drive_home",
+    "why": "close on 'notebook' (1 interactions)",
+    "openness": -1.86
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     -1.009,
+     1.1
+    ],
+    "look_at": [
+     0.075,
+     1.875,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "drive_home",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": -0.05
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     0.138,
+     -0.084,
+     1.1
+    ],
+    "look_at": [
+     0.075,
+     1.875,
+     1.44
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "drive_home",
+    "why": "the largest group of props (2: notebook, van-keys)",
+    "openness": -6.8
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert"
+  ],
+  "lights": [
+   {
+    "scene": "drive_home",
+    "key": "sun-ahead",
+    "type": "SUN",
+    "energy": 4.0,
+    "world_strength": 0.7,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "exposure: every scene +2.0 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "still blockout primitives: window-left, window-right, windscreen",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 4 (ots, seat) not placed: outside the set x131, below eye height x28, against or inside geometry x21",
+   "storycam: shot 5 (reveal, seat) not placed: outside the set x87, against or inside geometry x13, no near shape at the frame's side x8",
+   "storycam: shot 7 (reflection, road) not placed: no candidates",
+   "story: hid piece:seat-driver (1 meshes): the story's own stands in its place",
+   "story: hid piece:seat-passenger (1 meshes): the story's own stands in its place",
+   "story: screen radio moved 70 mm across, 1.5 mm out, clear of RF_van_interior_Solid_radio",
+   "contact audit: RF_van_interior_PropFit_notebook sunk 0.0 mm, gap 0.0 mm crosses bo-windscreen"
+  ]
+ },
+ "added_objects": 39,
+ "cameras": {
+  "kept": [
+   "drive_home"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 27,
+  "tris": 164464,
+  "tris_with_instances": 164464
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 9,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.028,
+     "objects": 3,
+     "top_object": "bo-windscreen",
+     "top_share": 0.681,
+     "plane_share": 0.694,
+     "thing_share": 0.681,
+     "one_plane": false,
+     "median_m": 1.32
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.069,
+     "objects": 15,
+     "top_object": "RF_van_interior_Solid_roof",
+     "top_share": 0.132,
+     "plane_share": 0.312,
+     "thing_share": 0.118,
+     "one_plane": false,
+     "median_m": 2.23
+    },
+    "RF_Cam_Group": {
+     "miss": 0.146,
+     "objects": 9,
+     "top_object": "bo-windscreen",
+     "top_share": 0.333,
+     "plane_share": 0.333,
+     "thing_share": 0.333,
+     "one_plane": false,
+     "median_m": 2.18
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.042,
+     "objects": 15,
+     "top_object": "RF_van_interior_WallCore_side-right-low",
+     "top_share": 0.16,
+     "plane_share": 0.312,
+     "thing_share": 0.139,
+     "one_plane": false,
+     "median_m": 2.03
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.0,
+     "objects": 11,
+     "top_object": "RF_van_interior_WallCore_side-left-low",
+     "top_share": 0.139,
+     "plane_share": 0.292,
+     "thing_share": 0.132,
+     "one_plane": false,
+     "median_m": 1.74
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.042,
+     "objects": 14,
+     "top_object": "RF_van_interior_WallCore_side-left-low",
+     "top_share": 0.208,
+     "plane_share": 0.41,
+     "thing_share": 0.188,
+     "one_plane": false,
+     "median_m": 2.45
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_van_interior_Solid_dashboard",
+     "top_share": 0.444,
+     "plane_share": 0.597,
+     "thing_share": 0.444,
+     "one_plane": false,
+     "median_m": 0.55
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.028,
+     "objects": 4,
+     "top_object": "RF_van_interior_Solid_radio",
+     "top_share": 0.403,
+     "plane_share": 0.583,
+     "thing_share": 0.403,
+     "one_plane": false,
+     "median_m": 0.31
+    },
+    "drive_home": {
+     "miss": 0.111,
+     "objects": 13,
+     "top_object": "RF_van_interior_Solid_roof",
+     "top_share": 0.153,
+     "plane_share": 0.264,
+     "thing_share": 0.118,
+     "one_plane": false,
+     "median_m": 2.23
+    }
+   }
+  },
+  "materials": {
+   "objects": 27,
+   "materials": 17,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.1
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 10674393,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "missing-campsites/notebook",
+   "section": "esc_comfy",
+   "file": "notebook.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/van-keys",
+   "section": "esc_comfy",
+   "file": "van-keys.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 28 objects, 352 triangles, 1 cameras",
+  "0s esc missing-campsites/van-interior: interior, 21 pieces, 2 props, 1 scenes, tier 3",
+  "1s prop RF_van_interior_Prop_van-keys: 1 objects from van-keys.glb",
+  "1s prop RF_van_interior_Prop_notebook: 1 objects from notebook.glb",
+  "1s props: 2 swapped, 0 without a usable model",
+  "38s interface: found 0 devices: ",
+  "38s storycam: plan: 14 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "38s storycam: set 2.8 x 5.1 x 2.5 m, interior, floor 0.00; 1 doors, 1 entries, 2 lights, 4 lamps, 1 mirrors",
+  "41s storycam: placed 4 of 14 shots (15241 rays)",
+  "43s checks: 9 cameras looked through, 0 re-aimed, 0 left out",
+  "43s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "43s saved refined.blend: 352 -> 164464 triangles, 39 objects added"
+ ]
+}
