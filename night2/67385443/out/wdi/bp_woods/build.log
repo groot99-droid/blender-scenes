@@ -1,0 +1,17 @@
+wdi.sh: bp_woods (blackpine) from /workspace/job/src/wdi/Who-Did-It-reland rev 0dd8afb6e7c6d5d26147f6f7e9888abdce22efc0, 16 threads, CUDA
++ /opt/blender/blender -b -t 16 --python-exit-code 1 --python /workspace/job/refine/wdi/blackpine/build_bp.py -- --scene bp_woods --data /workspace/job/src/wdi/Who-Did-It-reland/packages/content/data --save /workspace/job/out/wdi/bp_woods/build/bp_woods_base.blend
+/workspace/job/refine/wdi/blackpine/build_bp.py:44: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+/workspace/job/refine/wdi/blackpine/build_bp.py:196: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w.use_nodes = True
+Info: Saved as "bp_woods_base.blend"
+build_bp: bp_woods saved /workspace/job/out/wdi/bp_woods/build/bp_woods_base.blend: 49 objects
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
++ /opt/blender/blender -b /workspace/job/out/wdi/bp_woods/built.blend --python-exit-code 1 --python /workspace/job/refine/wdi/contract.py -- dump /workspace/job/out/wdi/bp_woods/contract_built.json
+00:03.412  blend            | Read blend: "/workspace/job/out/wdi/bp_woods/built.blend"
+CONTRACT /workspace/job/out/wdi/bp_woods/contract_built.json {'nodes': 8, 'openings': 0, 'models': 0, 'meshy_tris': 0}
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
