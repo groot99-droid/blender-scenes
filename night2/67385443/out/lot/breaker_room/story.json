@@ -1,0 +1,128 @@
+{
+ "scene": "breaker_room",
+ "family": "secret_ops",
+ "title": "The breaker room",
+ "fixes": [],
+ "added": [],
+ "props": [
+  {
+   "id": "tag",
+   "type": "label",
+   "status": "placed",
+   "objects": [
+    "RF_breaker_room_Story_tag"
+   ],
+   "mode": "wall",
+   "at": [
+    -4.787,
+    2.884,
+    1.3
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 1,
+   "what": "a lockout tag on circuit B",
+   "seconds": 0.4
+  },
+  {
+   "id": "diagram",
+   "type": "poster",
+   "status": "placed",
+   "objects": [
+    "RF_breaker_room_Story_diagram"
+   ],
+   "mode": "wall",
+   "at": [
+    0.44,
+    5.566,
+    1.45
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 3,
+   "what": "the wiring diagram",
+   "seconds": 0.5
+  },
+  {
+   "id": "torch",
+   "type": "torch",
+   "status": "placed",
+   "objects": [
+    "RF_breaker_room_Story_torch"
+   ],
+   "mode": "floor",
+   "at": [
+    -2.684,
+    0.164,
+    0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.7,
+   "tried": 1,
+   "what": "a torch on the floor",
+   "seconds": 1.6
+  }
+ ],
+ "devices": [
+  {
+   "kind": "screen",
+   "sub": "readout",
+   "obj": "decor_signs",
+   "made": 0,
+   "center": [
+    0.75,
+    -9.97,
+    1.13
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "breakers",
+   "focus": [
+    "@control:Breaker|lever|switch",
+    "col:Breaker_1",
+    "~Breaker"
+   ],
+   "resolved": "{'min': [-7.0, 5.600000381469727, 0.0], 'max': [-5.0, 6.0, 2.0], 'label': 'collider Breaker_1'}"
+  },
+  {
+   "id": "tag",
+   "focus": [
+    "@prop:tag"
+   ],
+   "resolved": "['RF_breaker_room_Story_tag']"
+  },
+  {
+   "id": "trafo",
+   "focus": [
+    "col:Trafo_1",
+    "~Trafo"
+   ],
+   "resolved": "{'min': [-5.0, 1.0, 0.0], 'max': [-2.5, 3.0, 2.0], 'label': 'collider Trafo_1'}"
+  },
+  {
+   "id": "diagram",
+   "focus": [
+    "@prop:diagram"
+   ],
+   "resolved": "['RF_breaker_room_Story_diagram']"
+  },
+  {
+   "id": "door",
+   "focus": [
+    "~DoorLeaf",
+    "col:Barrier"
+   ],
+   "resolved": "['DoorLeaf_corridors_a']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_low",
+  "RF_Cam_Story_03_silhouette",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_ots"
+ ],
+ "seconds": 24.5
+}
