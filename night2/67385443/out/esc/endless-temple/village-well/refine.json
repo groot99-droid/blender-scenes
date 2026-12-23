@@ -1,0 +1,565 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "endless-temple",
+ "scene": "endless-temple/village-well",
+ "tag": "village_well",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/endless-temple/village-well/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 12:18:07",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 9.7,
+  "measure_after": 0.1,
+  "checks": 0.4,
+  "patch": 0.0,
+  "pack": 0.0,
+  "save": 0.3,
+  "total": 10.8
+ },
+ "tris_before": {
+  "objects": 15,
+  "tris": 566,
+  "tris_with_instances": 566
+ },
+ "script": "/workspace/job/refine/esc/endless_temple/refine_endless_temple.py",
+ "refine": {
+  "fits": {
+   "fathers-waterskin": {
+    "model_dims_m": [
+     0.34,
+     0.161,
+     0.4
+    ],
+    "box_m": [
+     0.25,
+     0.12,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.36
+   }
+  },
+  "changed": [
+   "store-roof -> ceiling body, fabric",
+   "sand-floor -> part of the ground sheet (soil)",
+   "well-ring -> bevelled solid, stone",
+   "well-post -> family construction",
+   "well-post-bar -> bevelled solid, wood",
+   "store-wall -> bevelled solid, plaster",
+   "store-door -> bevelled solid, wood",
+   "roof-gap -> bevelled solid, paint",
+   "hut-west -> bevelled solid, plaster",
+   "hut-west-roof -> bevelled solid, fabric",
+   "hut-east -> bevelled solid, plaster",
+   "hut-east-roof -> bevelled solid, fabric",
+   "hut-far -> bevelled solid, plaster",
+   "lamp-niche -> bevelled solid, paint",
+   "prop fathers-waterskin -> model waterskin",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "set dressing: 10 of 10 pieces placed",
+   "air: a thin haze, so beams and distance show",
+   "story: 1 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 8 story cameras"
+  ],
+  "kept": [
+   "moon: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     14.62,
+     9.374,
+     3.2
+    ],
+    "look_at": [
+     4.2,
+     1.2,
+     1.0
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_well_post",
+    "why": "the place from a little above head height",
+    "openness": 9.25
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     2.591,
+     0.651,
+     1.0
+    ],
+    "look_at": [
+     4.2,
+     1.2,
+     0.22
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_well_post",
+    "why": "close on 'fathers-waterskin' (1 interactions)",
+    "openness": 3.13
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -4.6,
+     -1.8,
+     1.7
+    ],
+    "look_at": [
+     4.0,
+     2.6,
+     2.9
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s3_well_post",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 9.67
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_reveal",
+   "RF_Cam_Story_06_leading",
+   "RF_Cam_Story_07_low",
+   "RF_Cam_Story_08_reveal"
+  ],
+  "lights": [
+   {
+    "scene": "s3_well_post",
+    "key": "full-moon",
+    "type": "SUN",
+    "energy": 0.9,
+    "world_strength": 0.35,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "fathers-waterskin moved out of the store's wall to (4.2, 1.2)",
+   "exposure: every scene +0.8 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "story: lore prop rule_tablet left out: ok; sits 26.2 mm in RF_village_well_Solid_store-wall; wall not flat under a corner",
+   "story: beat tablet: none of lore:rule_tablet is in the set",
+   "storycam: shot 4 (silhouette, post) not placed: mostly sky x4, outside the set x4, subject share 0.67 off x2",
+   "storycam: shot 5 (ots, gap) not placed: subject blocked x153, against or inside geometry x87"
+  ]
+ },
+ "added_objects": 66,
+ "cameras": {
+  "kept": [
+   "s3_well_post"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_reveal",
+   "RF_Cam_Story_06_leading",
+   "RF_Cam_Story_07_low",
+   "RF_Cam_Story_08_reveal",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 32,
+  "tris": 340443,
+  "tris_with_instances": 340443
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 12,
+   "reaimed": [
+    {
+     "camera": "RF_Cam_Detail",
+     "why": "one object (RF_village_well_Ground) fills 88% of the frame",
+     "old_rot": [
+      1.14065,
+      0.0,
+      -1.24198
+     ],
+     "new_rot": [
+      0.88082,
+      0.0,
+      1.10401
+     ],
+     "target": [
+      1.7,
+      1.1,
+      0.177
+     ],
+     "view": {
+      "miss": 0.0,
+      "objects": 4,
+      "top_object": "RF_village_well_Dress_00_ceramicpot_ceramic_pot",
+      "top_share": 0.472,
+      "plane_share": 0.396,
+      "thing_share": 0.472,
+      "one_plane": false,
+      "median_m": 1.17
+     }
+    }
+   ],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_village_well_Ground",
+     "top_share": 0.875,
+     "plane_share": 0.965,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 2.38,
+     "blank": "one object (RF_village_well_Ground) fills 88% of the frame"
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.507,
+     "objects": 8,
+     "top_object": "RF_village_well_Solid_store-wall",
+     "top_share": 0.201,
+     "plane_share": 0.174,
+     "thing_share": 0.097,
+     "one_plane": false,
+     "median_m": 8.06
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.312,
+     "objects": 7,
+     "top_object": "RF_village_well_Ground_Apron",
+     "top_share": 0.389,
+     "plane_share": 0.472,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 10.22
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.201,
+     "objects": 13,
+     "top_object": "RF_village_well_Ground",
+     "top_share": 0.424,
+     "plane_share": 0.576,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 11.12
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.438,
+     "objects": 6,
+     "top_object": "RF_village_well_Ground",
+     "top_share": 0.285,
+     "plane_share": 0.458,
+     "thing_share": 0.069,
+     "one_plane": false,
+     "median_m": 8.54
+    },
+    "RF_Cam_Story_03_low": {
+     "miss": 0.681,
+     "objects": 9,
+     "top_object": "RF_village_well_Solid_hut-west",
+     "top_share": 0.104,
+     "plane_share": 0.139,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 10.99
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_village_well_Ground",
+     "top_share": 0.417,
+     "plane_share": 0.514,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 1.94
+    },
+    "RF_Cam_Story_05_reveal": {
+     "miss": 0.104,
+     "objects": 6,
+     "top_object": "RF_village_well_Solid_hut-east",
+     "top_share": 0.688,
+     "plane_share": 0.688,
+     "thing_share": 0.688,
+     "one_plane": false,
+     "median_m": 4.97
+    },
+    "RF_Cam_Story_06_leading": {
+     "miss": 0.507,
+     "objects": 6,
+     "top_object": "RF_village_well_Ground",
+     "top_share": 0.243,
+     "plane_share": 0.319,
+     "thing_share": 0.111,
+     "one_plane": false,
+     "median_m": 4.88
+    },
+    "RF_Cam_Story_07_low": {
+     "miss": 0.236,
+     "objects": 5,
+     "top_object": "RF_village_well_Solid_hut-east",
+     "top_share": 0.535,
+     "plane_share": 0.556,
+     "thing_share": 0.535,
+     "one_plane": false,
+     "median_m": 0.86
+    },
+    "RF_Cam_Story_08_reveal": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_village_well_Ground",
+     "top_share": 0.396,
+     "plane_share": 0.507,
+     "thing_share": 0.201,
+     "one_plane": false,
+     "median_m": 4.15
+    },
+    "s3_well_post": {
+     "miss": 0.458,
+     "objects": 5,
+     "top_object": "RF_village_well_Solid_store-wall",
+     "top_share": 0.278,
+     "plane_share": 0.181,
+     "thing_share": 0.167,
+     "one_plane": false,
+     "median_m": 7.95
+    }
+   }
+  },
+  "materials": {
+   "objects": 32,
+   "materials": 19,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.3
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 38541993,
+ "polyhaven": [
+  {
+   "id": "ceramic_pot",
+   "type": "model",
+   "title": "Ceramic Pot",
+   "authors": "Aron \u0141yczek",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/ceramic_pot",
+   "in_catalogue": true,
+   "files": [
+    "ceramic_pot_1k.gltf"
+   ]
+  },
+  {
+   "id": "dry_branches_medium_01",
+   "type": "model",
+   "title": "Dry Branches Medium 01",
+   "authors": "Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/dry_branches_medium_01",
+   "in_catalogue": true,
+   "files": [
+    "dry_branches_medium_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "jug_01",
+   "type": "model",
+   "title": "Jug 01",
+   "authors": "Kuutti Siitonen",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/jug_01",
+   "in_catalogue": true,
+   "files": [
+    "jug_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "rock_07",
+   "type": "model",
+   "title": "Rock 07",
+   "authors": "Jenelle van Heerden",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_07",
+   "in_catalogue": true,
+   "files": [
+    "rock_07_1k.gltf"
+   ]
+  },
+  {
+   "id": "wicker_basket_01",
+   "type": "model",
+   "title": "Wicker Basket 01",
+   "authors": "Kuutti Siitonen",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wicker_basket_01",
+   "in_catalogue": true,
+   "files": [
+    "wicker_basket_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "wooden_bucket_01",
+   "type": "model",
+   "title": "Wooden Bucket 01",
+   "authors": "James Ray Cock",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wooden_bucket_01",
+   "in_catalogue": true,
+   "files": [
+    "wooden_bucket_01_1k.gltf"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "ceramic_pot",
+   "section": "polyhaven",
+   "file": "ceramic_pot_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 2
+  },
+  {
+   "id": "dry_branches_medium_01",
+   "section": "polyhaven",
+   "file": "dry_branches_medium_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/low-wooden-bench",
+   "section": "esc_comfy",
+   "file": "low-wooden-bench.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/waterskin",
+   "section": "esc_comfy",
+   "file": "waterskin.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "hay_cart",
+   "section": "scp_sets",
+   "file": "hay_cart.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "jug_01",
+   "section": "polyhaven",
+   "file": "jug_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "rock_07",
+   "section": "polyhaven",
+   "file": "rock_07_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "wicker_basket_01",
+   "section": "polyhaven",
+   "file": "wicker_basket_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "wooden_bucket_01",
+   "section": "polyhaven",
+   "file": "wooden_bucket_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 2
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 21 objects, 566 triangles, 1 cameras",
+  "0s esc endless-temple/village-well: interior, 15 pieces, 1 props, 1 scenes, tier 3",
+  "1s ground: 169 x 141 lines, 23213 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m",
+  "3s prop RF_village_well_Prop_fathers-waterskin: 1 objects from waterskin.glb",
+  "3s props: 1 swapped, 0 without a usable model",
+  "3s prop RF_village_well_Dress_00_ceramicpot: 1 objects from ceramic_pot_1k.gltf",
+  "3s prop RF_village_well_Dress_01_jug01: 1 objects from jug_01_1k.gltf",
+  "3s prop RF_village_well_Dress_02_wickerbasket01: 1 objects from wicker_basket_01_1k.gltf",
+  "4s prop RF_village_well_Dress_03_woodenbucket01: 2 objects from wooden_bucket_01_1k.gltf",
+  "5s prop RF_village_well_Dress_05_lowwoodenbench: 1 objects from low-wooden-bench.glb",
+  "6s prop RF_village_well_Dress_06_haycart: 1 objects from hay_cart.glb",
+  "6s prop RF_village_well_Dress_08_drybranchesmedium0: 3 objects from dry_branches_medium_01_1k.gltf",
+  "6s prop RF_village_well_Dress_09_rock07: 1 objects from rock_07_1k.gltf",
+  "6s story: PROBLEM lore prop rule_tablet left out: ok; sits 26.2 mm in RF_village_well_Solid_store-wall; wall not flat under a corner",
+  "7s interface: found 0 devices: ",
+  "7s story: PROBLEM beat tablet: none of lore:rule_tablet is in the set",
+  "7s storycam: plan: 14 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "7s storycam: set 18.6 x 14.6 x 6.6 m, exterior, floor -0.03; 2 doors, 1 entries, 2 lights, 1 lamps, 0 mirrors",
+  "10s storycam: placed 8 of 14 shots (42057 rays)",
+  "10s checks: 12 cameras looked through, 1 re-aimed, 0 left out",
+  "10s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "11s saved refined.blend: 566 -> 340443 triangles, 66 objects added"
+ ]
+}
