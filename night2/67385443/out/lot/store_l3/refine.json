@@ -1,0 +1,619 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "store_levels",
+ "scene": "store_l3",
+ "tag": "store_l3",
+ "tier": 2,
+ "built": "/workspace/job/out/lot/store_l3/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 09:47:02",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 38.6,
+  "measure_after": 0.1,
+  "checks": 4.8,
+  "patch": 455.2,
+  "pack": 0.0,
+  "save": 1.9,
+  "total": 501.0
+ },
+ "tris_before": {
+  "objects": 31,
+  "tris": 20648,
+  "tris_with_instances": 20648
+ },
+ "script": "/workspace/job/refine/lot/store_levels/refine_store_levels.py",
+ "refine": {
+  "changed": [
+   "1 sign atlas(es) re-lettered in real typefaces, same layout and boards (sign_exit): 1 texture slots swapped",
+   "1 story cameras (storycam: establishing, entrance, the beats room, up, extras)",
+   "8 more cameras of our own: the story subjects storycam could not frame, then eye-level views down the longest sightlines (RF_Cam_Beat_room, RF_Cam_Beat_up, RF_Cam_Set_00, RF_Cam_Set_01, RF_Cam_Set_02, RF_Cam_Set_03, RF_Cam_Set_04, RF_Cam_Set_05)",
+   "walls rebuilt as joinery and paper: 0 m of frame-and-fielded-panel wainscot (stiles, rails, raised fields, stuck ovolos), 0 m of moulded skirting, the dado cap, 0 m2 of printed damask paper in 0.53 m drops (seams, lifting edges, fading, damp), 0 m2 of plaster, picture rails and 0 m of plaster cornice; 0 of the game's wall-dressing meshes to RF_replaced",
+   "film light: 105 area lamps under the store's own fluorescent fittings (the key; shadows from a real source), 14 fittings dead so the floor falls into pools of light and dark; the tubes' own glow cut to 45% (1 shader nodes)",
+   "1 broad warm bounce lights under the ceiling (about 1.2 W/m2, a tenth of the key; unseen by the camera and in reflections)",
+   "ceiling services: 71 sprinkler heads, 23 smoke detectors, 0 air diffusers (the scene's own kinds kept)",
+   "35 switch and socket plates on the walls",
+   "surface life spliced into 15 of the scene's 18 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "4761 grains of grit and fluff along the foot of the walls, bunched in the corners",
+   "arrises rounded on 26 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 5 left: scaled, smooth or soft things)",
+   "24 leaflets and sheets of paper against the foot of the walls",
+   "11 cardboard cartons left behind against the walls (open or taped, some stacked, some on pallets)",
+   "418 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets)",
+   "world: a interior sky gradient at strength 0.08 (the game's world kept as World)"
+  ],
+  "kept": [
+   "106 lights of the scene (its own light set, as saved)",
+   "every project object (the levels' art, doors, colliders, zones, the CCTV housings): none deleted or renamed; the replaced cars are in RF_replaced"
+  ],
+  "cameras": [
+   "RF_Cam_Wide",
+   "RF_Cam_Story_01_low"
+  ],
+  "lights": [
+   {
+    "name": "RF_StoreL3_Tube_*",
+    "kind": "AREA",
+    "role": "key (practical: under each fluorescent fitting)",
+    "count": 105
+   },
+   {
+    "name": "RF_StoreL3_Bounce_00",
+    "kind": "AREA",
+    "role": "key (the scene's own)",
+    "watts": 3135.9
+   }
+  ],
+  "notes": [
+   "scene read: 31 meshes, 18 materials, 11 colliders from COL_ objects (6 wall, 1 floor, 1 ceiling, 3 step, 0 furniture boxes), 0 layout points",
+   "cameras not placed (no clear spot found): RF_Cam_Entrance, RF_Cam_Detail, RF_Cam_Group",
+   "story beat power left out: none of ['Set_power_box'] is in the scene",
+   "set cameras: 81 grid points (step 5.8 m, z 6.40), 81 on a floor, 81 pass the floor/ceiling test, 69 clear, 69 with a view over 6 m; 2 RF cameras already",
+   "cameras removed because no fitting glows near them (they would render black): RF_Cam_Beat_room, RF_Cam_Beat_up, RF_Cam_Set_00, RF_Cam_Set_01, RF_Cam_Set_02, RF_Cam_Set_03, RF_Cam_Set_04, RF_Cam_Set_05",
+   "wall survey: 28 runs on 8 faces; -/- band None holes 0 blocks 0 (49.7 m, z 6.40-9.40); -/- band None holes 0 blocks 0 (5.3 m, z 6.40-9.40); -/- band None holes 0 blocks 0 (1.8 m, z 6.40-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 6.67-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 6.93-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 7.20-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 7.47-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 7.73-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 8.27-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 8.53-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 8.80-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 9.07-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 6.40-9.40); -/- band None holes 0 blocks 0 (1.8 m, z 6.40-9.40)",
+   "walked-path wear left out: the scene has too few layout points to tell where people walk",
+   "cameras after the look-through: RF_Cam_Story_01_low, RF_Cam_Wide",
+   "time of day: none (no windows); closing time with a fifth of the strips dead. Cool tint in the pools, warm-white office tubes above",
+   "no Meshy call made; models used are the Meshy catalogue already on the box (lot_*.glb)"
+  ]
+ },
+ "added_objects": 582,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 501,
+  "tris": 189097,
+  "tris_with_instances": 288925
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 2,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "Floor_L3_L2_Loop",
+     "top_share": 0.438,
+     "plane_share": 0.535,
+     "thing_share": 0.021,
+     "one_plane": false,
+     "median_m": 5.48
+    },
+    "RF_Cam_Story_01_low": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "Wall_L3_Room_stairE",
+     "top_share": 0.278,
+     "plane_share": 0.368,
+     "thing_share": 0.181,
+     "one_plane": false,
+     "median_m": 2.4
+    }
+   }
+  },
+  "materials": {
+   "objects": 505,
+   "materials": 40,
+   "fallback_given": {
+    "count": 4,
+    "list": [
+     {
+      "object": "RF_StoreL3_Flakes_Paper_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_StoreL3_Flakes_Paper_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_StoreL3_Flakes_Paper_2",
+      "kind": "default"
+     },
+     {
+      "object": "RF_StoreL3_Grit",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.2,
+   "cameras": 4.6
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/lot/store_l3.json",
+  "ops": 57,
+  "done": 57,
+  "failed": [],
+  "notes": [],
+  "cameras_rendering": [
+   "RF_Cam_Fix_Beds",
+   "RF_Cam_Fix_GoodsIn",
+   "RF_Cam_Fix_LoadingBay",
+   "RF_Cam_Fix_PickingAisle",
+   "RF_Cam_Fix_RackAisle",
+   "RF_Cam_Fix_Reverse",
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Wide"
+  ],
+  "seconds": 455.2
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 191006262,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "dr-tox-fall/steel-shelving-rack",
+   "section": "esc_comfy",
+   "file": "steel-shelving-rack.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 177
+  },
+  {
+   "id": "lira-calyx/plain-crate",
+   "section": "esc_comfy",
+   "file": "plain-crate.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 7
+  },
+  {
+   "id": "lot_forklift",
+   "section": "scp_sets",
+   "file": "lot_forklift.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lot_pallet_jack",
+   "section": "scp_sets",
+   "file": "lot_pallet_jack.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "man-eater/office-chair",
+   "section": "esc_comfy",
+   "file": "office-chair.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "ph/Ottoman_01",
+   "section": "library",
+   "file": "Ottoman_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 3
+  },
+  {
+   "id": "ph/Television_01",
+   "section": "library",
+   "file": "Television_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 4
+  },
+  {
+   "id": "ph/cardboard_box_01",
+   "section": "library",
+   "file": "cardboard_box_01.glb",
+   "source": "Khronos glTF Blender I/O v3.3.32",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 372
+  },
+  {
+   "id": "ph/classic_laptop",
+   "section": "library",
+   "file": "classic_laptop.glb",
+   "source": "Khronos glTF Blender I/O v5.1.20",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/desk_lamp_arm_01",
+   "section": "library",
+   "file": "desk_lamp_arm_01.glb",
+   "source": "Khronos glTF Blender I/O v3.2.40",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/dining_chair_02",
+   "section": "library",
+   "file": "dining_chair_02.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 30
+  },
+  {
+   "id": "ph/dining_table",
+   "section": "library",
+   "file": "dining_table.glb",
+   "source": "Khronos glTF Blender I/O v5.1.20",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 3
+  },
+  {
+   "id": "ph/drawer_cabinet",
+   "section": "library",
+   "file": "drawer_cabinet.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 3
+  },
+  {
+   "id": "ph/hand_truck",
+   "section": "library",
+   "file": "hand_truck.glb",
+   "source": "Khronos glTF Blender I/O v5.1.18",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 3
+  },
+  {
+   "id": "ph/industrial_storage_cart",
+   "section": "library",
+   "file": "industrial_storage_cart.glb",
+   "source": "Khronos glTF Blender I/O v5.1.19",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 3
+  },
+  {
+   "id": "ph/korean_fire_extinguisher_01",
+   "section": "library",
+   "file": "korean_fire_extinguisher_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 5
+  },
+  {
+   "id": "ph/metal_office_desk",
+   "section": "library",
+   "file": "metal_office_desk.glb",
+   "source": "Khronos glTF Blender I/O v5.1.18",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/metal_toolbox",
+   "section": "library",
+   "file": "metal_toolbox.glb",
+   "source": "Khronos glTF Blender I/O v5.1.19",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/mid_century_lounge_chair",
+   "section": "library",
+   "file": "mid_century_lounge_chair.glb",
+   "source": "Khronos glTF Blender I/O v4.4.56",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 6
+  },
+  {
+   "id": "ph/modern_arm_chair_01",
+   "section": "library",
+   "file": "modern_arm_chair_01.glb",
+   "source": "Khronos glTF Blender I/O v3.3.32",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 9
+  },
+  {
+   "id": "ph/modern_coffee_table_01",
+   "section": "library",
+   "file": "modern_coffee_table_01.glb",
+   "source": "Khronos glTF Blender I/O v1.7.33",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 3
+  },
+  {
+   "id": "ph/modern_wooden_cabinet",
+   "section": "library",
+   "file": "modern_wooden_cabinet.glb",
+   "source": "Khronos glTF Blender I/O v3.5.30",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 3
+  },
+  {
+   "id": "ph/plastic_crate_02",
+   "section": "library",
+   "file": "plastic_crate_02.glb",
+   "source": "Khronos glTF Blender I/O v5.1.20",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 35
+  },
+  {
+   "id": "ph/potted_plant_02",
+   "section": "library",
+   "file": "potted_plant_02.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 4
+  },
+  {
+   "id": "ph/side_table_01",
+   "section": "library",
+   "file": "side_table_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.8",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 9
+  },
+  {
+   "id": "ph/sofa_03",
+   "section": "library",
+   "file": "sofa_03.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 6
+  },
+  {
+   "id": "ph/steel_frame_shelves_01",
+   "section": "library",
+   "file": "steel_frame_shelves_01.glb",
+   "source": "Khronos glTF Blender I/O v1.7.33",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 36
+  },
+  {
+   "id": "ph/wall_clock",
+   "section": "library",
+   "file": "wall_clock.glb",
+   "source": "Khronos glTF Blender I/O v5.1.20",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/wooden_display_shelves_01",
+   "section": "library",
+   "file": "wooden_display_shelves_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 3
+  },
+  {
+   "id": "ph/wooden_ladder",
+   "section": "library",
+   "file": "wooden_ladder.glb",
+   "source": "Khronos glTF Blender I/O v5.1.20",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 3
+  },
+  {
+   "id": "rdwe/HY-04_Hypnos_Tall_Cabinet",
+   "section": "library",
+   "file": "HY-04_Hypnos_Tall_Cabinet.glb",
+   "source": "Khronos glTF Blender I/O v5.2.40",
+   "licence": "owner's own (Higgsfield 3D, owner's account)",
+   "count": 3
+  },
+  {
+   "id": "rdwe/HY-05_Hypnos_Bed",
+   "section": "library",
+   "file": "HY-05_Hypnos_Bed.glb",
+   "source": "Khronos glTF Blender I/O v5.2.40",
+   "licence": "owner's own (Higgsfield 3D, owner's account)",
+   "count": 2
+  },
+  {
+   "id": "rdwe/MO-04_Morpheus_Tall_Cabinet",
+   "section": "library",
+   "file": "MO-04_Morpheus_Tall_Cabinet.glb",
+   "source": "Khronos glTF Blender I/O v5.2.40",
+   "licence": "owner's own (Higgsfield 3D, owner's account)",
+   "count": 2
+  },
+  {
+   "id": "rdwe/SE-04_Selene_Tall_Cabinet",
+   "section": "library",
+   "file": "SE-04_Selene_Tall_Cabinet.glb",
+   "source": "Khronos glTF Blender I/O v5.2.40",
+   "licence": "owner's own (Higgsfield 3D, owner's account)",
+   "count": 2
+  },
+  {
+   "id": "stuffed-ones/couch",
+   "section": "esc_comfy",
+   "file": "couch.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 50 objects, 20648 triangles, 0 cameras",
+  "1s changed: 1 sign atlas(es) re-lettered in real typefaces, same layout and boards (sign_exit): 1 texture slots swapped",
+  "1s note: scene read: 31 meshes, 18 materials, 11 colliders from COL_ objects (6 wall, 1 floor, 1 ceiling, 3 step, 0 furniture boxes), 0 layout points",
+  "1s note: cameras not placed (no clear spot found): RF_Cam_Entrance, RF_Cam_Detail, RF_Cam_Group",
+  "1s note: story beat power left out: none of ['Set_power_box'] is in the scene",
+  "1s storycam: plan: 12 shots (1 cameras kept: RF_Cam_Wide)",
+  "1s storycam: set 52.6 x 49.7 x 6.4 m, interior, floor 6.40; 2 doors, 0 entries, 0 lights, 1 lamps, 0 mirrors",
+  "4s storycam: placed 1 of 12 shots (26663 rays)",
+  "4s changed: 1 story cameras (storycam: establishing, entrance, the beats room, up, extras)",
+  "4s note: set cameras: 81 grid points (step 5.8 m, z 6.40), 81 on a floor, 81 pass the floor/ceiling test, 69 clear, 69 with a view over 6 m; 2 RF cameras already",
+  "4s changed: 8 more cameras of our own: the story subjects storycam could not frame, then eye-level views down the longest sightlines (RF_Cam_Beat_room, RF_Cam_Beat_up, RF_Cam_Set_00, RF_Cam_Set_01, RF_Cam_Set_02, RF_Cam_Set_03, RF_Cam_Set_04, RF_Cam_Set_05)",
+  "4s note: cameras removed because no fitting glows near them (they would render black): RF_Cam_Beat_room, RF_Cam_Beat_up, RF_Cam_Set_00, RF_Cam_Set_01, RF_Cam_Set_02, RF_Cam_Set_03, RF_Cam_Set_04, RF_Cam_Set_05",
+  "23s note: wall survey: 28 runs on 8 faces; -/- band None holes 0 blocks 0 (49.7 m, z 6.40-9.40); -/- band None holes 0 blocks 0 (5.3 m, z 6.40-9.40); -/- band None holes 0 blocks 0 (1.8 m, z 6.40-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 6.67-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 6.93-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 7.20-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 7.47-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 7.73-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 8.27-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 8.53-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 8.80-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 9.07-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 6.40-9.40); -/- band None holes 0 blocks 0 (1.8 m, z 6.40-9.40)",
+  "27s changed: walls rebuilt as joinery and paper: 0 m of frame-and-fielded-panel wainscot (stiles, rails, raised fields, stuck ovolos), 0 m of moulded skirting, the dado cap, 0 m2 of printed damask paper in 0.53 m drops (seams, lifting edges, fading, damp), 0 m2 of plaster, picture rails and 0 m of plaster cornice; 0 of the game's wall-dressing meshes to RF_replaced",
+  "27s changed: film light: 105 area lamps under the store's own fluorescent fittings (the key; shadows from a real source), 14 fittings dead so the floor falls into pools of light and dark; the tubes' own glow cut to 45% (1 shader nodes)",
+  "27s changed: 1 broad warm bounce lights under the ceiling (about 1.2 W/m2, a tenth of the key; unseen by the camera and in reflections)",
+  "28s changed: ceiling services: 71 sprinkler heads, 23 smoke detectors, 0 air diffusers (the scene's own kinds kept)",
+  "28s changed: 35 switch and socket plates on the walls",
+  "28s changed: surface life spliced into 15 of the scene's 18 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "29s changed: 4761 grains of grit and fluff along the foot of the walls, bunched in the corners",
+  "29s changed: arrises rounded on 26 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 5 left: scaled, smooth or soft things)",
+  "29s changed: 24 leaflets and sheets of paper against the foot of the walls",
+  "29s changed: 11 cardboard cartons left behind against the walls (open or taped, some stacked, some on pallets)",
+  "29s changed: 418 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets)",
+  "29s note: walked-path wear left out: the scene has too few layout points to tell where people walk",
+  "39s note: cameras after the look-through: RF_Cam_Story_01_low, RF_Cam_Wide",
+  "39s changed: world: a interior sky gradient at strength 0.08 (the game's world kept as World)",
+  "39s note: time of day: none (no windows); closing time with a fifth of the strips dead. Cool tint in the pools, warm-white office tubes above",
+  "39s note: no Meshy call made; models used are the Meshy catalogue already on the box (lot_*.glb)",
+  "44s checks: 2 cameras looked through, 0 re-aimed, 0 left out",
+  "44s checks: 0 images relinked, 0 missing, 4 objects given a fallback material, 0 black materials",
+  "44s patch 0 duplicate 1 copies of Wall_L3_Room_stairW: RF_Fix_Column_1",
+  "44s patch 1 scale RF_Fix_Column_1 by [2.5, 0.0943, 1]",
+  "44s patch 2 duplicate 23 copies of RF_Fix_Column_1: RF_Fix_Columns_1, RF_Fix_Columns_2, RF_Fix_Columns_3, RF_Fix_Columns_4 and 19 more",
+  "45s patch 3 hide 6 objects with what hangs on them (6): RF_StoreL3_Litter_048, RF_StoreL3_Litter_210, RF_StoreL3_Litter_336, RF_StoreL3_Litter_332 and 2 more",
+  "47s prop RF_Fix_Rack1_1: 1 objects from steel-shelving-rack.glb",
+  "82s patch 4 add_model 60 copies of prop dr-tox-fall/steel-shelving-rack, 1.07 x 1.32 x 2.10 m: RF_Fix_Rack1_1, RF_Fix_Rack1_2, RF_Fix_Rack1_3, RF_Fix_Rack1_4 and 56 more",
+  "126s patch 5 add_model 60 copies of prop dr-tox-fall/steel-shelving-rack, 1.07 x 1.32 x 2.10 m: RF_Fix_Rack2_1, RF_Fix_Rack2_2, RF_Fix_Rack2_3, RF_Fix_Rack2_4 and 56 more",
+  "162s patch 6 add_model 57 copies of prop dr-tox-fall/steel-shelving-rack, 1.07 x 1.32 x 2.10 m: RF_Fix_Rack3_1, RF_Fix_Rack3_2, RF_Fix_Rack3_3, RF_Fix_Rack3_4 and 53 more",
+  "162s prop RF_Fix_Shelf_1: 1 objects from steel_frame_shelves_01.glb",
+  "176s patch 7 add_model 36 copies of library ph/steel_frame_shelves_01, 0.50 x 1.10 x 2.14 m: RF_Fix_Shelf_1, RF_Fix_Shelf_2, RF_Fix_Shelf_3, RF_Fix_Shelf_4 and 32 more",
+  "177s prop RF_Fix_ShelfBox1_1: 1 objects from cardboard_box_01.glb",
+  "205s patch 8 add_model 60 copies of library ph/cardboard_box_01, 0.38 x 0.50 x 0.33 m: RF_Fix_ShelfBox1_1, RF_Fix_ShelfBox1_2, RF_Fix_ShelfBox1_3, RF_Fix_ShelfBox1_4 and 56 more",
+  "237s patch 9 add_model 60 copies of library ph/cardboard_box_01, 0.40 x 0.52 x 0.33 m: RF_Fix_ShelfBox2_1, RF_Fix_ShelfBox2_2, RF_Fix_ShelfBox2_3, RF_Fix_ShelfBox2_4 and 56 more",
+  "270s patch 10 add_model 60 copies of library ph/cardboard_box_01, 0.39 x 0.51 x 0.33 m: RF_Fix_ShelfBox3_1, RF_Fix_ShelfBox3_2, RF_Fix_ShelfBox3_3, RF_Fix_ShelfBox3_4 and 56 more",
+  "287s patch 11 add_model 60 copies of library ph/cardboard_box_01, 0.40 x 0.52 x 0.33 m: RF_Fix_ShelfBox4_1, RF_Fix_ShelfBox4_2, RF_Fix_ShelfBox4_3, RF_Fix_ShelfBox4_4 and 56 more",
+  "301s patch 12 add_model 44 copies of library ph/cardboard_box_01, 0.39 x 0.51 x 0.33 m: RF_Fix_ShelfBox5_1, RF_Fix_ShelfBox5_2, RF_Fix_ShelfBox5_3, RF_Fix_ShelfBox5_4 and 40 more",
+  "301s prop RF_Fix_ShelfCrate_1: 1 objects from plastic_crate_02.glb",
+  "312s patch 13 add_model 35 copies of library ph/plastic_crate_02, 0.40 x 0.50 x 0.25 m: RF_Fix_ShelfCrate_1, RF_Fix_ShelfCrate_2, RF_Fix_ShelfCrate_3, RF_Fix_ShelfCrate_4 and 31 more",
+  "331s patch 14 add_model 60 copies of library ph/cardboard_box_01, 0.39 x 0.51 x 0.33 m: RF_Fix_StackBox1_1, RF_Fix_StackBox1_2, RF_Fix_StackBox1_3, RF_Fix_StackBox1_4 and 56 more",
+  "341s patch 15 add_model 28 copies of library ph/cardboard_box_01, 0.40 x 0.52 x 0.33 m: RF_Fix_StackBox2_1, RF_Fix_StackBox2_2, RF_Fix_StackBox2_3, RF_Fix_StackBox2_4 and 24 more",
+  "341s prop RF_Fix_Sofa_1: 1 objects from sofa_03.glb",
+  "344s patch 16 add_model 6 copies of library ph/sofa_03, 2.02 x 0.74 x 0.82 m: RF_Fix_Sofa_1, RF_Fix_Sofa_2, RF_Fix_Sofa_3, RF_Fix_Sofa_4 and 2 more",
+  "345s prop RF_Fix_DiningChair_1: 1 objects from dining_chair_02.glb",
+  "354s patch 17 add_model 24 copies of library ph/dining_chair_02, 0.45 x 0.58 x 0.95 m: RF_Fix_DiningChair_1, RF_Fix_DiningChair_2, RF_Fix_DiningChair_3, RF_Fix_DiningChair_4 and 20 more",
+  "355s prop RF_Fix_Sideboard_1: 5 objects from modern_wooden_cabinet.glb",
+  "357s patch 18 add_model 3 copies of library ph/modern_wooden_cabinet, 2.44 x 0.52 x 0.68 m: RF_Fix_Sideboard_1, RF_Fix_Sideboard_2, RF_Fix_Sideboard_3",
+  "357s prop RF_Fix_TV_1: 1 objects from Television_01.glb",
+  "359s patch 19 add_model 4 copies of library ph/Television_01, 0.77 x 0.64 x 0.55 m: RF_Fix_TV_1, RF_Fix_TV_2, RF_Fix_TV_3, RF_Fix_TV_4",
+  "360s prop RF_Fix_ArmChair_1: 1 objects from modern_arm_chair_01.glb",
+  "363s patch 20 add_model 9 copies of library ph/modern_arm_chair_01, 0.84 x 0.99 x 0.98 m: RF_Fix_ArmChair_1, RF_Fix_ArmChair_2, RF_Fix_ArmChair_3, RF_Fix_ArmChair_4 and 5 more",
+  "364s prop RF_Fix_Table_1: 2 objects from dining_table.glb",
+  "365s patch 21 add_model 3 copies of library ph/dining_table, 2.00 x 1.23 x 0.78 m: RF_Fix_Table_1, RF_Fix_Table_2, RF_Fix_Table_3",
+  "368s patch 22 add_model 6 copies of library ph/dining_chair_02, 0.45 x 0.58 x 0.95 m: RF_Fix_SetChair_1, RF_Fix_SetChair_2, RF_Fix_SetChair_3, RF_Fix_SetChair_4 and 2 more",
+  "368s prop RF_Fix_CabA_1: 1 objects from HY-04_Hypnos_Tall_Cabinet.glb",
+  "375s patch 23 add_model 3 copies of library rdwe/HY-04_Hypnos_Tall_Cabinet, 1.00 x 0.73 x 2.00 m: RF_Fix_CabA_1, RF_Fix_CabA_2, RF_Fix_CabA_3",
+  "376s prop RF_Fix_CabB_1: 1 objects from SE-04_Selene_Tall_Cabinet.glb",
+  "379s patch 24 add_model 2 copies of library rdwe/SE-04_Selene_Tall_Cabinet, 0.74 x 0.51 x 2.00 m: RF_Fix_CabB_1, RF_Fix_CabB_2",
+  "379s prop RF_Fix_CabC_1: 1 objects from MO-04_Morpheus_Tall_Cabinet.glb",
+  "382s patch 25 add_model 2 copies of library rdwe/MO-04_Morpheus_Tall_Cabinet, 0.95 x 0.63 x 2.00 m: RF_Fix_CabC_1, RF_Fix_CabC_2",
+  "395s prop RF_Fix_Forklift_1: 1 objects from lot_forklift.glb",
+  "399s patch 26 add_model 1 copies of prop lot_forklift, 2.28 x 2.86 x 1.70 m: RF_Fix_Forklift_1",
+  "403s prop RF_Fix_Crate_1: 1 objects from plain-crate.glb",
+  "412s patch 27 add_model 7 copies of prop lira-calyx/plain-crate, 0.86 x 0.89 x 0.59 m: RF_Fix_Crate_1, RF_Fix_Crate_2, RF_Fix_Crate_3, RF_Fix_Crate_4 and 3 more",
+  "419s prop RF_Fix_PalletJack_1: 1 objects from lot_pallet_jack.glb",
+  "423s patch 28 add_model 2 copies of prop lot_pallet_jack, 1.60 x 0.95 x 0.92 m: RF_Fix_PalletJack_1, RF_Fix_PalletJack_2",
+  "423s prop RF_Fix_Lounge_1: 1 objects from mid_century_lounge_chair.glb",
+  "426s patch 29 add_model 6 copies of library ph/mid_century_lounge_chair, 0.91 x 1.04 x 0.93 m: RF_Fix_Lounge_1, RF_Fix_Lounge_2, RF_Fix_Lounge_3, RF_Fix_Lounge_4 and 2 more",
+  "427s prop RF_Fix_Bed_1: 1 objects from HY-05_Hypnos_Bed.glb",
+  "428s patch 30 add_model 2 copies of library rdwe/HY-05_Hypnos_Bed, 1.80 x 2.05 x 1.48 m: RF_Fix_Bed_1, RF_Fix_Bed_2",
+  "428s prop RF_Fix_Display_1: 4 objects from wooden_display_shelves_01.glb",
+  "430s patch 31 add_model 3 copies of library ph/wooden_display_shelves_01, 1.25 x 0.43 x 1.80 m: RF_Fix_Display_1, RF_Fix_Display_2, RF_Fix_Display_3",
+  "430s prop RF_Fix_Plant_1: 3 objects from potted_plant_02.glb",
+  "433s patch 32 add_model 4 copies of library ph/potted_plant_02, 0.83 x 0.78 x 1.00 m: RF_Fix_Plant_1, RF_Fix_Plant_2, RF_Fix_Plant_3, RF_Fix_Plant_4",
+  "434s prop RF_Fix_Couch_1: 1 objects from couch.glb",
+  "435s patch 33 add_model 2 copies of prop stuffed-ones/couch, 2.00 x 1.06 x 1.06 m: RF_Fix_Couch_1, RF_Fix_Couch_2",
+  "435s prop RF_Fix_CoffeeTable_1: 1 objects from modern_coffee_table_01.glb",
+  "437s patch 34 add_model 3 copies of library ph/modern_coffee_table_01, 1.10 x 0.55 x 0.36 m: RF_Fix_CoffeeTable_1, RF_Fix_CoffeeTable_2, RF_Fix_CoffeeTable_3",
+  "437s prop RF_Fix_Drawers_1: 5 objects from drawer_cabinet.glb",
+  "439s patch 35 add_model 3 copies of library ph/drawer_cabinet, 0.91 x 0.39 x 1.50 m: RF_Fix_Drawers_1, RF_Fix_Drawers_2, RF_Fix_Drawers_3",
+  "439s prop RF_Fix_Ottoman_1: 1 objects from Ottoman_01.glb",
+  "441s patch 36 add_model 3 copies of library ph/Ottoman_01, 0.70 x 0.49 x 0.49 m: RF_Fix_Ottoman_1, RF_Fix_Ottoman_2, RF_Fix_Ottoman_3",
+  "441s prop RF_Fix_SideTable_1: 1 objects from side_table_01.glb",
+  "446s patch 37 add_model 9 copies of library ph/side_table_01, 0.60 x 0.49 x 0.60 m: RF_Fix_SideTable_1, RF_Fix_SideTable_2, RF_Fix_SideTable_3, RF_Fix_SideTable_4 and 5 more",
+  "446s prop RF_Fix_HandTruck_1: 1 objects from hand_truck.glb",
+  "448s patch 38 add_model 3 copies of library ph/hand_truck, 0.77 x 0.80 x 1.25 m: RF_Fix_HandTruck_1, RF_Fix_HandTruck_2, RF_Fix_HandTruck_3",
+  "449s prop RF_Fix_Cart_1: 1 objects from industrial_storage_cart.glb",
+  "454s patch 39 add_model 3 copies of library ph/industrial_storage_cart, 0.80 x 1.16 x 1.00 m: RF_Fix_Cart_1, RF_Fix_Cart_2, RF_Fix_Cart_3",
+  "454s prop RF_Fix_Steps_1: 2 objects from wooden_ladder.glb",
+  "458s patch 40 add_model 3 copies of library ph/wooden_ladder, 0.54 x 1.04 x 1.45 m: RF_Fix_Steps_1, RF_Fix_Steps_2, RF_Fix_Steps_3",
+  "458s prop RF_Fix_Extinguisher_1: 1 objects from korean_fire_extinguisher_01.glb",
+  "464s patch 41 add_model 5 copies of library ph/korean_fire_extinguisher_01, 0.25 x 0.33 x 0.60 m: RF_Fix_Extinguisher_1, RF_Fix_Extinguisher_2, RF_Fix_Extinguisher_3, RF_Fix_Extinguisher_4 and 1 more",
+  "465s prop RF_Fix_Desk_1: 9 objects from metal_office_desk.glb",
+  "467s patch 42 add_model 1 copies of library ph/metal_office_desk, 0.85 x 1.80 x 0.71 m: RF_Fix_Desk_1",
+  "470s prop RF_Fix_OfficeChair_1: 1 objects from office-chair.glb",
+  "474s patch 43 add_model 1 copies of prop man-eater/office-chair, 0.88 x 0.83 x 1.00 m: RF_Fix_OfficeChair_1",
+  "475s prop RF_Fix_Laptop_1: 3 objects from classic_laptop.glb",
+  "477s patch 44 add_model 1 copies of library ph/classic_laptop, 0.27 x 0.36 x 0.30 m: RF_Fix_Laptop_1",
+  "478s prop RF_Fix_DeskLamp_1: 1 objects from desk_lamp_arm_01.glb",
+  "479s patch 45 add_model 1 copies of library ph/desk_lamp_arm_01, 0.39 x 0.30 x 0.55 m: RF_Fix_DeskLamp_1",
+  "480s prop RF_Fix_Toolbox_1: 6 objects from metal_toolbox.glb",
+  "482s patch 46 add_model 1 copies of library ph/metal_toolbox, 0.40 x 0.50 x 0.39 m: RF_Fix_Toolbox_1",
+  "483s prop RF_Fix_Clock_1: 4 objects from wall_clock.glb",
+  "483s patch 47 add_model 1 copies of library ph/wall_clock, 0.06 x 0.38 x 0.38 m: RF_Fix_Clock_1",
+  "483s patch 48 light_add RF_Fix_Light_Desk POINT 12",
+  "485s patch 49 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "487s patch 50 camera_pose RF_Cam_Story_01_low: position 1 of 3 accepted",
+  "489s patch 51 camera_add RF_Cam_Fix_PickingAisle: position 1 of 3 accepted",
+  "491s patch 52 camera_add RF_Cam_Fix_Reverse: position 1 of 3 accepted",
+  "493s patch 53 camera_add RF_Cam_Fix_LoadingBay: position 1 of 3 accepted",
+  "495s patch 54 camera_add RF_Cam_Fix_RackAisle: position 1 of 3 accepted",
+  "497s patch 55 camera_add RF_Cam_Fix_GoodsIn: position 1 of 3 accepted",
+  "499s patch 56 camera_add RF_Cam_Fix_Beds: position 1 of 3 accepted",
+  "499s patch store_l3.json: 57 of 57 ops done, 0 failed",
+  "501s saved refined.blend: 20648 -> 189097 triangles, 582 objects added"
+ ]
+}
