@@ -1,0 +1,139 @@
+00:01.987  blend            | Read blend: "/workspace/job/out/wdi/under_bottom/built.blend"
+[rf    0s] built scene: 58 objects, 481737 triangles, 0 cameras
+[rf    0s] shell steps: 69% of the vertices of 6 chunks lie on a 0.125 m level in z (about 4 % would by chance)
+[rf    8s] step ok: smooth shell
+[rf   13s] section bottom (flooded): 21 shell chunks, 25 solid objects, 3 spawns, 2 portals, 4 traverse zones, 0 mouths
+[rf   13s] step ok: relight
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf   14s] ph_texture seaside_rock: ao, arm, diff, disp, nor_gl, rough
+[rf   14s] ph_texture brown_mud_02: ao, arm, diff, disp, nor_gl, rough
+[rf   21s] step ok: cave materials
+[rf   21s] formation object um_bottom_form_rock_flooded: 191 pieces
+[rf   21s] um_bottom_form_rock_flooded: 528 vertices of flat pools turned to still water
+[rf   22s] formation object um_bottom_form_speleothem_flowstone: 411 pieces
+[rf   30s] step ok: formations
+[rf   30s] step ok: rubble
+[rf   30s] note: straws: no calcite roof between 2.7 and 11 m over a walking floor
+[rf   30s] step ok: straws
+[rf   30s] step ok: drift timber
+[rf   30s] note: leftovers: a natural section away from the gates and the mine: none (the story puts nobody here)
+[rf   30s] step ok: leftovers
+[rf   31s] step ok: lamps
+[rf   31s] step ok: project lights
+[rf   39s] step ok: cameras
+[rf   45s] step ok: displacement
+[rf   45s] interface: found 0 devices: 
+[rf   48s] storycam: plan: 5 shots (6 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_low, RF_Cam_StoryW_02_establishing, RF_Cam_Wide)
+[rf   48s] storycam: set 132.2 x 61.5 x 43.4 m, exterior, floor -42.92; 0 doors, 3 entries, 0 lights, 5 lamps, 0 mirrors
+[rf   50s] storycam: placed 1 of 4 shots (2640 rays)
+[rf   50s] note: story: not placed: wedge_a (lost); wedge_b (lost); pipe (lost)
+[rf   50s] step ok: story
+[rf   50s] step ok: haze
+[rf   51s] checks: 7 cameras looked through, 1 re-aimed, 0 left out
+[rf   51s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+[rf   51s] patch 0 hide 4 objects with what hangs on them (5): RF_Underbottom_Speleothems, RF_Underbottom_Drops, RF_Underbottom_Kept_0, RF_Underbottom_Kept_1
+[rf   51s] patch 1 hide 1 objects with what hangs on them (1): um_bottom_kerbs
+[rf   51s] ph_texture weathered_planks: ao, arm, diff, disp, nor_gl, rough
+[rf   51s] patch 2 texture weathered_planks, 1.2 m, on um_bottom_timber
+[rf   51s] patch 3 light_set RF_Underbottom_L_Lamp_Lamp_0, RF_Underbottom_L_Lamp_Lamp_1, RF_Underbottom_L_Lamp_Lamp_2, RF_Underbottom_L_Lamp_Lamp_3 and 1 more
+[rf   51s] patch 4 light_set RF_Underbottom_L_Story_keyfill_StoryW_01_low
+[rf   51s] patch 5 light_add RF_Fix_Light_BankNW POINT 330
+[rf   51s] patch 6 light_add RF_Fix_Light_BankNE POINT 380
+[rf   51s] patch 7 light_add RF_Fix_Light_BankSW POINT 330
+[rf   51s] patch 8 light_add RF_Fix_Light_BankSE POINT 330
+[rf   51s] patch 9 light_add RF_Fix_Light_BankE POINT 200
+[rf   51s] patch 10 light_add RF_Fix_Light_Throat POINT 70
+[rf   51s] patch 11 light_add RF_Fix_Light_PlugPassage POINT 45
+[rf   51s] patch 12 light_add RF_Fix_Light_Drainway POINT 50
+17:01:02 | INFO: Data are loaded, start creating Blender stuff
+17:01:02 | INFO: Blender create Mesh node realCap_Model_3
+17:01:03 | INFO: glTF import finished in 0.09s
+[rf   51s] prop RF_Fix_BlockA_1: 1 objects from rock_07_1k.gltf
+[rf   51s] patch 13 add_model 4 copies of prop rock_07, 3.14 x 3.31 x 1.35 m: RF_Fix_BlockA_1, RF_Fix_BlockA_2, RF_Fix_BlockA_3, RF_Fix_BlockA_4
+[rf   51s] patch 14 rotate RF_Fix_BlockA_2 euler [10, 6, 85]
+[rf   51s] patch 15 rotate RF_Fix_BlockA_4 euler [10, 6, 100]
+[rf   51s] patch 16 add_model 9 copies of prop rock_07, 1.90 x 1.42 x 0.76 m: RF_Fix_BlockB_1, RF_Fix_BlockB_2, RF_Fix_BlockB_3, RF_Fix_BlockB_4 and 5 more
+[rf   52s] patch 17 add_model 11 copies of prop rock_07, 0.95 x 0.71 x 0.38 m: RF_Fix_BlockC_1, RF_Fix_BlockC_2, RF_Fix_BlockC_3, RF_Fix_BlockC_4 and 7 more
+[rf   52s] ph_texture seaside_rock: ao, arm, diff, disp, nor_gl, rough
+[rf   52s] patch 18 texture seaside_rock, 1.4 m, on RF_Underbottom_Blocks_0_piece, RF_Underbottom_Blocks_1_piece, RF_Underbottom_Blocks_2_piece, RF_Underbottom_Rubble_0_piece and 27 more
+[rf   52s] patch 19 drop 1 of 1 objects stand: RF_Fix_BlockA_2
+[rf   52s] patch 20 drop 1 of 1 objects stand: RF_Fix_BlockA_4
+[rf   52s] patch 21 drop 22 of 22 objects stand: RF_Fix_BlockA_1, RF_Fix_BlockA_3, RF_Fix_BlockB_1, RF_Fix_BlockB_2 and 18 more
+17:01:04 | INFO: Data are loaded, start creating Blender stuff
+17:01:04 | INFO: Blender create Mesh node 0
+17:01:04 | INFO: glTF import finished in 0.43s
+[rf   53s] prop RF_Fix_Tub_1: 1 objects from ore_cart.glb
+[rf   53s] patch 22 add_model 2 copies of prop ore_cart, 2.20 x 1.04 x 1.39 m: RF_Fix_Tub_1, RF_Fix_Tub_2
+17:01:04 | INFO: Data are loaded, start creating Blender stuff
+17:01:04 | INFO: Blender create Mesh node 0
+17:01:05 | INFO: glTF import finished in 0.35s
+[rf   53s] prop RF_Fix_Crib_1: 1 objects from timber_crib.glb
+[rf   53s] patch 23 add_model 1 copies of prop timber_crib, 1.87 x 1.94 x 2.10 m: RF_Fix_Crib_1
+17:01:05 | INFO: Data are loaded, start creating Blender stuff
+17:01:05 | INFO: Blender create Mesh node 0
+17:01:05 | INFO: glTF import finished in 0.28s
+[rf   54s] prop RF_Fix_StoreMain_1: 1 objects from crates_barrels.glb
+[rf   54s] patch 24 add_model 2 copies of prop crates_barrels, 1.90 x 1.42 x 1.30 m: RF_Fix_StoreMain_1, RF_Fix_StoreMain_2
+17:01:05 | INFO: Data are loaded, start creating Blender stuff
+17:01:05 | INFO: Blender create Mesh node 0
+17:01:05 | INFO: glTF import finished in 0.19s
+[rf   54s] prop RF_Fix_StoreKegs_1: 1 objects from powder_kegs.glb
+[rf   54s] patch 25 add_model 2 copies of prop powder_kegs, 1.70 x 0.85 x 1.08 m: RF_Fix_StoreKegs_1, RF_Fix_StoreKegs_2
+17:01:06 | INFO: Data are loaded, start creating Blender stuff
+17:01:06 | INFO: Blender create Mesh node 0
+17:01:06 | INFO: glTF import finished in 0.30s
+[rf   54s] prop RF_Fix_StoreSacks_1: 1 objects from crates_sacks.glb
+[rf   55s] patch 26 add_model 2 copies of prop crates_sacks, 1.70 x 1.42 x 1.22 m: RF_Fix_StoreSacks_1, RF_Fix_StoreSacks_2
+17:01:06 | INFO: Data are loaded, start creating Blender stuff
+17:01:06 | INFO: Blender create Mesh node DiameterSmall.012
+17:01:06 | INFO: Blender create Mesh node Cylinder.014
+17:01:06 | INFO: Blender create Mesh node Plane.006
+17:01:06 | INFO: Blender create Mesh node DiameterSmall.004
+17:01:06 | INFO: glTF import finished in 0.09s
+[rf   55s] prop RF_Fix_StoreBarrel_1: 4 objects from wine_barrel_01_1k.gltf
+[rf   55s] patch 27 add_model 3 copies of prop wine_barrel_01, 1.04 x 1.04 x 0.95 m: RF_Fix_StoreBarrel_1, RF_Fix_StoreBarrel_2, RF_Fix_StoreBarrel_3
+17:01:06 | INFO: Data are loaded, start creating Blender stuff
+17:01:06 | INFO: Blender create Mesh node Cube.006
+17:01:06 | INFO: Blender create Mesh node Cube.008
+17:01:06 | INFO: glTF import finished in 0.05s
+[rf   55s] prop RF_Fix_StoreCrate_1: 2 objects from wooden_crate_02_1k.gltf
+[rf   55s] patch 28 add_model 3 copies of prop wooden_crate_02, 1.25 x 0.80 x 0.46 m: RF_Fix_StoreCrate_1, RF_Fix_StoreCrate_2, RF_Fix_StoreCrate_3
+17:01:06 | INFO: Data are loaded, start creating Blender stuff
+17:01:06 | INFO: Blender create Mesh node rope-coil
+17:01:07 | INFO: glTF import finished in 0.81s
+[rf   56s] prop RF_Fix_StoreRope_1: 1 objects from rope-coil.glb
+[rf   56s] patch 29 add_model 2 copies of prop lord-of-the-sea/rope-coil, 0.65 x 0.62 x 0.07 m: RF_Fix_StoreRope_1, RF_Fix_StoreRope_2
+17:01:07 | INFO: Data are loaded, start creating Blender stuff
+17:01:07 | INFO: Blender create Mesh node Mesh_0.001
+17:01:07 | INFO: glTF import finished in 0.04s
+[rf   56s] prop RF_Fix_StoreLantern_1: 1 objects from storm_lantern.glb
+[rf   56s] patch 30 add_model 2 copies of library wdi_ext/storm_lantern, 0.27 x 0.26 x 0.42 m: RF_Fix_StoreLantern_1, RF_Fix_StoreLantern_2
+[rf   56s] patch 31 light_add RF_Fix_Light_LanternN POINT 25
+[rf   56s] patch 32 light_add RF_Fix_Light_LanternE POINT 25
+17:01:08 | INFO: Data are loaded, start creating Blender stuff
+17:01:08 | INFO: Blender create Mesh node dinghy
+17:01:08 | INFO: glTF import finished in 0.64s
+[rf   57s] prop RF_Fix_Boat_1: 1 objects from dinghy.glb
+[rf   57s] patch 33 add_model 1 copies of prop lord-of-the-sea/dinghy, 4.03 x 3.61 x 1.55 m: RF_Fix_Boat_1
+17:01:08 | INFO: Data are loaded, start creating Blender stuff
+17:01:08 | INFO: Blender create Mesh node ladder
+17:01:09 | INFO: glTF import finished in 0.53s
+[rf   58s] prop RF_Fix_LakeLadder_1: 1 objects from ladder.glb
+[rf   58s] patch 34 add_model 1 copies of prop man-eater/ladder, 0.68 x 0.31 x 3.50 m: RF_Fix_LakeLadder_1
+[rf   58s] patch 35 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf   59s] patch 36 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf   59s] patch 37 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf   60s] patch 38 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted
+[rf   60s] patch 39 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted
+[rf   60s] patch 40 camera_pose RF_Cam_Story_03_low: position 1 of 3 accepted
+[rf   60s] patch 41 camera_pose RF_Cam_Detail: position 1 of 3 accepted
+[rf   61s] patch 42 camera_add RF_Cam_Fix_EastStores: position 1 of 3 accepted
+[rf   61s] patch under_bottom.json: 43 of 43 ops done, 0 failed
+Info: Packed 14 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   62s] saved refined.blend: 481737 -> 788462 triangles, 62 objects added
+[rf   62s] REFINE OK under_bottom in 62s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
