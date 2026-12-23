@@ -1,0 +1,510 @@
+{
+  "game": "heartstream",
+  "location": "shedding-gallery",
+  "scene": "s3_gallery",
+  "materials": {
+    "ivory": {
+      "color": [
+        0.91,
+        0.863,
+        0.769
+      ],
+      "roughness": 0.85
+    },
+    "ivory-chalk": {
+      "color": [
+        0.93,
+        0.9,
+        0.84
+      ],
+      "roughness": 0.95
+    },
+    "seam-light": {
+      "color": [
+        0.92,
+        0.95,
+        1.0
+      ],
+      "roughness": 0.5,
+      "emission": 1.2
+    }
+  },
+  "pieces": [
+    {
+      "id": "floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        35,
+        25,
+        0.1
+      ],
+      "location": [
+        0,
+        0,
+        -0.05
+      ],
+      "material": "ivory-chalk"
+    },
+    {
+      "id": "ceiling",
+      "shape": "box",
+      "role": "ceiling",
+      "size_m": [
+        35,
+        25,
+        0.4
+      ],
+      "location": [
+        0,
+        0,
+        14.2
+      ],
+      "material": "ivory"
+    },
+    {
+      "id": "wall-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.6,
+        25,
+        14
+      ],
+      "location": [
+        -17.8,
+        0,
+        7.0
+      ],
+      "material": "ivory"
+    },
+    {
+      "id": "wall-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.6,
+        25,
+        14
+      ],
+      "location": [
+        17.8,
+        0,
+        7.0
+      ],
+      "material": "ivory"
+    },
+    {
+      "id": "wall-north-left",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        16.5,
+        0.6,
+        14
+      ],
+      "location": [
+        -9.25,
+        12.8,
+        7.0
+      ],
+      "material": "ivory"
+    },
+    {
+      "id": "wall-north-right",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        16.5,
+        0.6,
+        14
+      ],
+      "location": [
+        9.25,
+        12.8,
+        7.0
+      ],
+      "material": "ivory"
+    },
+    {
+      "id": "wall-north-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        2,
+        0.6,
+        8
+      ],
+      "location": [
+        0,
+        12.8,
+        10
+      ],
+      "material": "ivory"
+    },
+    {
+      "id": "passage-light",
+      "shape": "box",
+      "role": "opening",
+      "size_m": [
+        2,
+        0.1,
+        6
+      ],
+      "location": [
+        0,
+        13.0,
+        3
+      ],
+      "material": "seam-light",
+      "collide": false
+    },
+    {
+      "id": "wall-south-left",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        15.5,
+        0.6,
+        14
+      ],
+      "location": [
+        -9.75,
+        -12.8,
+        7.0
+      ],
+      "material": "ivory"
+    },
+    {
+      "id": "wall-south-right",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        15.5,
+        0.6,
+        14
+      ],
+      "location": [
+        9.75,
+        -12.8,
+        7.0
+      ],
+      "material": "ivory"
+    },
+    {
+      "id": "wall-south-lintel",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        4,
+        0.6,
+        10
+      ],
+      "location": [
+        0,
+        -12.8,
+        9
+      ],
+      "material": "ivory"
+    },
+    {
+      "id": "seam-1",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.5,
+        23,
+        0.2
+      ],
+      "location": [
+        -8,
+        0,
+        13.9
+      ],
+      "material": "seam-light",
+      "collide": false
+    },
+    {
+      "id": "seam-2",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.5,
+        23,
+        0.2
+      ],
+      "location": [
+        0,
+        0,
+        13.9
+      ],
+      "material": "seam-light",
+      "collide": false
+    },
+    {
+      "id": "seam-3",
+      "shape": "box",
+      "role": "trim",
+      "size_m": [
+        0.5,
+        23,
+        0.2
+      ],
+      "location": [
+        8,
+        0,
+        13.9
+      ],
+      "material": "seam-light",
+      "collide": false
+    },
+    {
+      "id": "ledge1-west",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        3.0,
+        25,
+        3.5
+      ],
+      "location": [
+        -16.0,
+        0,
+        1.75
+      ],
+      "material": "ivory"
+    },
+    {
+      "id": "ledge1-east",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        3.0,
+        25,
+        3.5
+      ],
+      "location": [
+        16.0,
+        0,
+        1.75
+      ],
+      "material": "ivory"
+    },
+    {
+      "id": "ledge1-north-left",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        13.5,
+        3.0,
+        3.5
+      ],
+      "location": [
+        -7.75,
+        11.0,
+        1.75
+      ],
+      "material": "ivory"
+    },
+    {
+      "id": "ledge1-north-right",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        13.5,
+        3.0,
+        3.5
+      ],
+      "location": [
+        7.75,
+        11.0,
+        1.75
+      ],
+      "material": "ivory"
+    },
+    {
+      "id": "ledge2-west",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        2.0,
+        25,
+        3.5
+      ],
+      "location": [
+        -16.5,
+        0,
+        5.25
+      ],
+      "material": "ivory"
+    },
+    {
+      "id": "ledge2-east",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        2.0,
+        25,
+        3.5
+      ],
+      "location": [
+        16.5,
+        0,
+        5.25
+      ],
+      "material": "ivory"
+    },
+    {
+      "id": "ledge2-north-left",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        13.5,
+        2.0,
+        3.5
+      ],
+      "location": [
+        -7.75,
+        11.5,
+        5.25
+      ],
+      "material": "ivory"
+    },
+    {
+      "id": "ledge2-north-right",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        13.5,
+        2.0,
+        3.5
+      ],
+      "location": [
+        7.75,
+        11.5,
+        5.25
+      ],
+      "material": "ivory"
+    },
+    {
+      "id": "hold-1",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.6,
+        1.0,
+        0.4
+      ],
+      "location": [
+        -14.3,
+        -6,
+        1.1
+      ],
+      "material": "ivory-chalk"
+    },
+    {
+      "id": "hold-2",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.6,
+        1.0,
+        0.4
+      ],
+      "location": [
+        -14.3,
+        -4.5,
+        2.3
+      ],
+      "material": "ivory-chalk"
+    },
+    {
+      "id": "hold-3",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.6,
+        1.0,
+        0.4
+      ],
+      "location": [
+        14.3,
+        4,
+        1.1
+      ],
+      "material": "ivory-chalk"
+    },
+    {
+      "id": "hold-4",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        0.6,
+        1.0,
+        0.4
+      ],
+      "location": [
+        14.3,
+        5.5,
+        2.3
+      ],
+      "material": "ivory-chalk"
+    }
+  ],
+  "light_colors": {
+    "seams": [
+      0.92,
+      0.95,
+      1.0
+    ],
+    "seam-west": [
+      0.88,
+      0.92,
+      1.0
+    ],
+    "seam-east": [
+      0.88,
+      0.92,
+      1.0
+    ],
+    "passage": [
+      0.5,
+      0.7,
+      0.88
+    ]
+  },
+  "player_start": {
+    "location": [
+      0,
+      -6,
+      0
+    ],
+    "facing_deg": 0
+  },
+  "interactions": [
+    {
+      "prop": "blank-9",
+      "verb": "Take the blank",
+      "leads_to": "s1_carve_gift"
+    },
+    {
+      "prop": "blank-4",
+      "verb": "Take the blank",
+      "leads_to": "s1_carve_gift"
+    },
+    {
+      "prop": "blank-1",
+      "verb": "Take the blank",
+      "leads_to": "s1_carve_gift"
+    },
+    {
+      "prop": "basket-1",
+      "verb": "Gather"
+    },
+    {
+      "prop": "gift-hook",
+      "verb": "Give",
+      "leads_to": "s3_hollow"
+    }
+  ]
+}

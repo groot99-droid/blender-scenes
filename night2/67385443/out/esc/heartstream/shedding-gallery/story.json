@@ -1,0 +1,151 @@
+{
+ "scene": "heartstream/shedding-gallery",
+ "props": [
+  {
+   "id": "slab_mark",
+   "type": "decal",
+   "what": "A mark cut into the slab's edge by an old carver.",
+   "root": "RF_shedding_gallery_Lore_slab_mark",
+   "at": [
+    -0.321,
+    -8.0,
+    0.778
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_shedding_gallery_Prop_carving-slab_carving-slab.001",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 0.2,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 0
+  },
+  {
+   "id": "shavings",
+   "type": "curls",
+   "what": "Bone shavings curled off the blank, on the slab.",
+   "root": "RF_shedding_gallery_Lore_shavings",
+   "at": [
+    0.29,
+    -8.066,
+    0.503
+   ],
+   "scenes": null,
+   "tries": 11,
+   "support": "RF_shedding_gallery_Prop_carving-slab_carving-slab.001",
+   "gap_mm": 0.4,
+   "spread_mm": 0.14,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 2
+  },
+  {
+   "id": "half_blank",
+   "type": "pencil",
+   "what": "A blank half carved.",
+   "root": "RF_shedding_gallery_Lore_half_blank",
+   "at": [
+    0.329,
+    -7.782,
+    0.504
+   ],
+   "scenes": null,
+   "tries": 3,
+   "support": "RF_shedding_gallery_Prop_carving-slab_carving-slab.001",
+   "gap_mm": 0.4,
+   "spread_mm": 1.39,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  },
+  {
+   "id": "piece_carved",
+   "type": "jar",
+   "what": "A counter piece, carved in chapter 1.",
+   "root": "RF_shedding_gallery_Lore_piece_carved",
+   "at": [
+    -0.374,
+    -7.731,
+    0.51
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_shedding_gallery_Prop_carving-slab_carving-slab.001",
+   "gap_mm": 0.4,
+   "spread_mm": 5.19,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "slab",
+   "kind": [
+    "insert",
+    "reveal"
+   ],
+   "esc_scene": null,
+   "focus": "['prop:carving-slab', 'prop:gift-comb']"
+  },
+  {
+   "id": "chisel",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "['prop:chisel-1', 'lore:shavings']"
+  },
+  {
+   "id": "ledges",
+   "kind": [
+    "low",
+    "leading"
+   ],
+   "esc_scene": null,
+   "focus": "['piece:ledge1-west', 'piece:ledge2-west']"
+  },
+  {
+   "id": "blank",
+   "kind": [
+    "insert",
+    "low"
+   ],
+   "esc_scene": null,
+   "focus": "['prop:blank-9']"
+  },
+  {
+   "id": "flakes",
+   "kind": "high",
+   "esc_scene": null,
+   "focus": "['prop:flakes-1']"
+  },
+  {
+   "id": "basket",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "['prop:basket-1']"
+  },
+  {
+   "id": "mark",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "lore:slab_mark"
+  }
+ ],
+ "problems": [],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_low",
+  "RF_Cam_Story_06_leading",
+  "RF_Cam_Story_07_insert",
+  "RF_Cam_Story_08_low",
+  "RF_Cam_Story_09_high"
+ ]
+}
