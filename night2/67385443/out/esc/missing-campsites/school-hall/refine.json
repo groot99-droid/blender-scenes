@@ -1,0 +1,664 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "missing-campsites",
+ "scene": "missing-campsites/school-hall",
+ "tag": "school_hall",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/missing-campsites/school-hall/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 07:53:24",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 40.4,
+  "measure_after": 0.2,
+  "checks": 1.2,
+  "patch": 102.5,
+  "pack": 0.1,
+  "save": 1.2,
+  "total": 146.1
+ },
+ "tris_before": {
+  "objects": 23,
+  "tris": 276,
+  "tris_with_instances": 276
+ },
+ "script": "/workspace/job/refine/esc/missing_campsites/refine_missing_campsites.py",
+ "refine": {
+  "fits": {
+   "upright-piano": {
+    "model_dims_m": [
+     1.5,
+     0.712,
+     1.325
+    ],
+    "box_m": [
+     1.5,
+     0.6,
+     1.25
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9434,
+    "worst_side_ratio": 1.12
+   }
+  },
+  "changed": [
+   "wall-west -> bevelled solid, plaster",
+   "wall-east -> wall core under plaster",
+   "wall-back -> wall core under plaster",
+   "wall-stage -> wall core under plaster",
+   "floor -> floor as a dressed solid, wood",
+   "ceiling -> ceiling body, plaster",
+   "ceiling: sagging lath-and-plaster skin under it",
+   "stage -> bevelled solid, wood",
+   "proscenium-left -> bevelled solid, paint",
+   "proscenium-right -> bevelled solid, paint",
+   "proscenium-top -> bevelled solid, paint",
+   "curtain-left -> bevelled solid, fabric",
+   "curtain-right -> bevelled solid, fabric",
+   "screen -> bevelled solid, paint",
+   "door-west -> bevelled solid, paint",
+   "door-east -> bevelled solid, paint",
+   "seats-left -> family construction",
+   "seats-right -> family construction",
+   "seats-far-left -> family construction",
+   "seats-far-right -> family construction",
+   "prop programme -> bevelled stand-in",
+   "prop upright-piano -> model upright-piano",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 2 of 2 things the story leaves behind built and seated",
+   "story: black flecks lifted in 3 baked textures: Material_0.002 (metal flecks 1.1%), Material_0.002 (normal map 0.2% steep: strength 1.0 -> 0.3), Material_0.002 (unwelded bake: inside shown in its own colour)",
+   "story cameras: 5 placed from 5 beats",
+   "contact fix: RF_school_hall_PropFit_upright-piano lifted 1 mm out of RF_school_hall_Solid_stage"
+  ],
+  "kept": [
+   "wall run Run_x1500_-1000: 1 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y-1000_-1500: 1 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y1000_-1500: 1 boxes kept as dressed cores behind the new faces",
+   "window-wl: kept as built (emissive glass)",
+   "window-wr: kept as built (emissive glass)",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -14.101,
+     -9.092,
+     1.75
+    ],
+    "look_at": [
+     0.5,
+     2.475,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "recital",
+    "why": "the whole room from its far corner",
+    "openness": 8.59
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     3.708,
+     6.993,
+     2.857
+    ],
+    "look_at": [
+     0.0,
+     8.2,
+     1.688
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "recital",
+    "why": "close on 'upright-piano' (0 interactions)",
+    "openness": 5.66
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     1.4,
+     1.6,
+     1.6
+    ],
+    "look_at": [
+     1.0,
+     4.95,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "recital",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 6.1
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_ots",
+   "RF_Cam_Story_05_high"
+  ],
+  "lights": [
+   {
+    "scene": "recital",
+    "key": "stage-key",
+    "type": "SPOT",
+    "energy": 900,
+    "world_strength": 0.1,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "exposure: every scene +2.0 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "still blockout primitives: window-wl, window-wr",
+   "no model: programme (programme): model rejected by the fit: proportions: a side is off by x7.8 after the best fit",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 5 (silhouette, piano) not placed: outside the set x8, against or inside geometry x4",
+   "story: camera RF_Cam_Story_06_low dropped (staring at one surface (RF_school_hall_Solid_stage))",
+   "story contact: notebook seated on piece:seats-right (slid attempt 25) (sunk 0.0 mm, gap 5.3 mm)",
+   "contact audit: notebook sunk 0.0 mm, gap 5.3 mm"
+  ]
+ },
+ "added_objects": 955,
+ "cameras": {
+  "kept": [
+   "recital"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_ots",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 335,
+  "tris": 24964955,
+  "tris_with_instances": 24964955
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 9,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_school_hall_Solid_stage",
+     "top_share": 0.396,
+     "plane_share": 0.444,
+     "thing_share": 0.396,
+     "one_plane": false,
+     "median_m": 4.5
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_school_hall_Solid_stage",
+     "top_share": 0.431,
+     "plane_share": 0.333,
+     "thing_share": 0.431,
+     "one_plane": false,
+     "median_m": 4.55
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 34,
+     "top_object": "RF_school_hall_Solid_floor",
+     "top_share": 0.229,
+     "plane_share": 0.319,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 13.18
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.0,
+     "objects": 37,
+     "top_object": "RF_school_hall_Solid_floor",
+     "top_share": 0.271,
+     "plane_share": 0.403,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 15.29
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.0,
+     "objects": 28,
+     "top_object": "RF_school_hall_Solid_floor",
+     "top_share": 0.194,
+     "plane_share": 0.257,
+     "thing_share": 0.118,
+     "one_plane": false,
+     "median_m": 15.76
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_school_hall_Solid_floor",
+     "top_share": 0.806,
+     "plane_share": 1.0,
+     "thing_share": 0.194,
+     "one_plane": true,
+     "median_m": 1.25
+    },
+    "RF_Cam_Story_04_ots": {
+     "miss": 0.0,
+     "objects": 19,
+     "top_object": "RF_school_hall_Solid_stage",
+     "top_share": 0.375,
+     "plane_share": 0.458,
+     "thing_share": 0.375,
+     "one_plane": false,
+     "median_m": 7.62
+    },
+    "RF_Cam_Story_05_high": {
+     "miss": 0.0,
+     "objects": 44,
+     "top_object": "RF_school_hall_Solid_floor",
+     "top_share": 0.424,
+     "plane_share": 0.583,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 8.88
+    },
+    "recital": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_school_hall_Solid_screen",
+     "top_share": 0.382,
+     "plane_share": 0.382,
+     "thing_share": 0.382,
+     "one_plane": false,
+     "median_m": 7.72
+    }
+   }
+  },
+  "materials": {
+   "objects": 335,
+   "materials": 22,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.2,
+   "cameras": 1.0
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/missing-campsites/school-hall.json",
+  "ops": 60,
+  "done": 60,
+  "failed": [],
+  "notes": [],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_ots",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Wide",
+   "recital"
+  ],
+  "seconds": 102.5
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 124524349,
+ "polyhaven": [
+  {
+   "id": "dark_wood",
+   "type": "texture",
+   "title": "Dark Wood",
+   "authors": "Dario Barresi, Dimitrios Savva, Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/dark_wood",
+   "in_catalogue": true,
+   "files": [
+    "dark_wood_ao_2k.jpg",
+    "dark_wood_arm_2k.jpg",
+    "dark_wood_diff_2k.jpg",
+    "dark_wood_disp_2k.jpg",
+    "dark_wood_nor_gl_2k.jpg",
+    "dark_wood_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "diagonal_parquet",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/diagonal_parquet",
+   "in_catalogue": false,
+   "files": [
+    "diagonal_parquet_ao_2k.jpg",
+    "diagonal_parquet_arm_2k.jpg",
+    "diagonal_parquet_diff_2k.jpg",
+    "diagonal_parquet_disp_2k.jpg",
+    "diagonal_parquet_nor_gl_2k.jpg",
+    "diagonal_parquet_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rosewood_veneer1",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rosewood_veneer1",
+   "in_catalogue": false,
+   "files": [
+    "rosewood_veneer1_ao_2k.jpg",
+    "rosewood_veneer1_arm_2k.jpg",
+    "rosewood_veneer1_diff_2k.jpg",
+    "rosewood_veneer1_disp_2k.jpg",
+    "rosewood_veneer1_nor_gl_2k.jpg",
+    "rosewood_veneer1_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "white_plaster_rough_02",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/white_plaster_rough_02",
+   "in_catalogue": false,
+   "files": [
+    "white_plaster_rough_02_ao_2k.jpg",
+    "white_plaster_rough_02_arm_2k.jpg",
+    "white_plaster_rough_02_diff_2k.jpg",
+    "white_plaster_rough_02_disp_2k.jpg",
+    "white_plaster_rough_02_nor_gl_2k.jpg",
+    "white_plaster_rough_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "wood_floor",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wood_floor",
+   "in_catalogue": false,
+   "files": [
+    "wood_floor_ao_2k.jpg",
+    "wood_floor_arm_2k.jpg",
+    "wood_floor_diff_2k.jpg",
+    "wood_floor_disp_2k.jpg",
+    "wood_floor_nor_gl_2k.jpg",
+    "wood_floor_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "wooden_stool_01",
+   "type": "model",
+   "title": "Wooden Stool 01",
+   "authors": "Kuutti Siitonen",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wooden_stool_01",
+   "in_catalogue": true,
+   "files": [
+    "wooden_stool_01_1k.gltf"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "behind-the-peephole/noticeboard",
+   "section": "esc_comfy",
+   "file": "noticeboard.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "behind-the-peephole/staff-door",
+   "section": "esc_comfy",
+   "file": "staff-door.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-rise/wall-speaker",
+   "section": "esc_comfy",
+   "file": "wall-speaker.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "man-eater/painted-steel-radiator",
+   "section": "esc_comfy",
+   "file": "painted-steel-radiator.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 6
+  },
+  {
+   "id": "missing-campsites/folding-chair-black",
+   "section": "esc_comfy",
+   "file": "folding-chair-black.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 306
+  },
+  {
+   "id": "missing-campsites/programme",
+   "section": "esc_comfy",
+   "file": "programme.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/upright-piano",
+   "section": "esc_comfy",
+   "file": "upright-piano.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "ph/SchoolChair_01",
+   "section": "library",
+   "file": "SchoolChair_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 228
+  },
+  {
+   "id": "ph/korean_fire_extinguisher_01",
+   "section": "library",
+   "file": "korean_fire_extinguisher_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 2
+  },
+  {
+   "id": "ph/modern_ceiling_lamp_01",
+   "section": "library",
+   "file": "modern_ceiling_lamp_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 6
+  },
+  {
+   "id": "ph/potted_plant_02",
+   "section": "library",
+   "file": "potted_plant_02.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 4
+  },
+  {
+   "id": "ph/wall_clock",
+   "section": "library",
+   "file": "wall_clock.glb",
+   "source": "Khronos glTF Blender I/O v5.1.20",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/lectern",
+   "section": "esc_comfy",
+   "file": "lectern.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wooden_stool_01",
+   "section": "polyhaven",
+   "file": "wooden_stool_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 28 objects, 276 triangles, 1 cameras",
+  "0s esc missing-campsites/school-hall: interior, 21 pieces, 2 props, 1 scenes, tier 3",
+  "5s prop RF_school_hall_Row_seats-left_0_0: 1 objects from folding-chair-black.glb",
+  "9s prop RF_school_hall_Prop_programme: 1 objects from programme.glb",
+  "11s prop RF_school_hall_Prop_upright-piano: 1 objects from upright-piano.glb",
+  "11s props: 1 swapped, 1 without a usable model",
+  "30s interface: found 0 devices: ",
+  "30s storycam: plan: 14 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "30s storycam: set 30.6 x 20.6 x 7.6 m, interior, floor 0.00; 2 doors, 1 entries, 2 lights, 1 lamps, 0 mirrors",
+  "39s storycam: placed 6 of 14 shots (19520 rays)",
+  "42s checks: 9 cameras looked through, 0 re-aimed, 0 left out",
+  "42s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "43s ph_texture white_plaster_rough_02: ao, arm, diff, disp, nor_gl, rough",
+  "43s patch 0 texture white_plaster_rough_02, 2 m, on RF_school_hall_Wall_x1500_-1000_n_Plaster, RF_school_hall_Wall_y-1000_-1500_p_Plaster, RF_school_hall_Wall_y1000_-1500_n_Plaster, RF_school_hall_WallCore_wall-back and 4 more",
+  "43s ph_texture diagonal_parquet: ao, arm, diff, disp, nor_gl, rough",
+  "43s patch 1 texture diagonal_parquet, 2 m, on RF_school_hall_Solid_floor",
+  "43s ph_texture wood_floor: ao, arm, diff, disp, nor_gl, rough",
+  "43s patch 2 texture wood_floor, 2 m, on RF_school_hall_Solid_stage",
+  "43s ph_texture dark_wood: ao, arm, diff, disp, nor_gl, rough",
+  "43s patch 3 texture dark_wood, 1.5 m, on RF_school_hall_Solid_proscenium-left, RF_school_hall_Solid_proscenium-right, RF_school_hall_Solid_proscenium-top",
+  "43s patch 4 material_new RF_Fix_StageVelvet on RF_school_hall_Solid_curtain-left, RF_school_hall_Solid_curtain-right",
+  "43s patch 5 scale RF_school_hall_Solid_curtain-left by [0.072, 0.4, 1.24]",
+  "43s patch 6 rotate RF_school_hall_Solid_curtain-left yaw 38",
+  "43s patch 7 move RF_school_hall_Solid_curtain-left to [-7.95, 8.85, 3.98]",
+  "43s patch 8 duplicate 56 copies of RF_school_hall_Solid_curtain-left: RF_Fix_BackDrape_1, RF_Fix_BackDrape_2, RF_Fix_BackDrape_3, RF_Fix_BackDrape_4 and 52 more",
+  "43s patch 9 scale RF_school_hall_Solid_curtain-right by [0.06, 0.35, 1.0]",
+  "43s patch 10 rotate RF_school_hall_Solid_curtain-right yaw 38",
+  "43s patch 11 duplicate 12 copies of RF_school_hall_Solid_curtain-right: RF_Fix_FrontDrape_1, RF_Fix_FrontDrape_2, RF_Fix_FrontDrape_3, RF_Fix_FrontDrape_4 and 8 more",
+  "43s patch 12 scale RF_school_hall_Solid_curtain-right by [1.25, 1, 0.22]",
+  "43s patch 13 move RF_school_hall_Solid_curtain-right to [-8.58, 5.35, 5.4]",
+  "43s patch 14 duplicate 58 copies of RF_school_hall_Solid_curtain-right: RF_Fix_Valance_1, RF_Fix_Valance_2, RF_Fix_Valance_3, RF_Fix_Valance_4 and 54 more",
+  "43s ph_texture rosewood_veneer1: ao, arm, diff, disp, nor_gl, rough",
+  "43s patch 15 texture rosewood_veneer1, 1.5 m, on RF_school_hall_Solid_screen",
+  "43s patch 16 scale RF_school_hall_Solid_screen by [0.25, 0.5, 0.395]",
+  "43s patch 17 move RF_school_hall_Solid_screen to [-13.95, -9.885, 0.9]",
+  "44s patch 18 duplicate 44 copies of RF_school_hall_Solid_screen: RF_Fix_Dado_1, RF_Fix_Dado_2, RF_Fix_Dado_3, RF_Fix_Dado_4 and 40 more",
+  "44s patch 19 duplicate 19 copies of RF_school_hall_Solid_screen: RF_Fix_StageFront_1, RF_Fix_StageFront_2, RF_Fix_StageFront_3, RF_Fix_StageFront_4 and 15 more",
+  "44s patch 20 duplicate 3 copies of RF_school_hall_Wall_x1500_-1000_n_Skirt_Moulding: RF_Fix_SideRail_1, RF_Fix_SideRail_2, RF_Fix_SideRail_3",
+  "44s patch 21 duplicate 1 copies of RF_school_hall_Wall_y-1000_-1500_p_Skirt_Moulding: RF_Fix_BackRail_1",
+  "44s patch 22 duplicate 4 copies of RF_school_hall_Solid_proscenium-top: RF_Fix_Beam_1, RF_Fix_Beam_2, RF_Fix_Beam_3, RF_Fix_Beam_4",
+  "44s patch 23 scale bo-window-wl by [1, 12, 2]",
+  "44s patch 24 move bo-window-wl to [-14.88, -3.6, 4.35]",
+  "44s patch 25 facade RF_Fix_Facade_bo-window-wl, wall white_plaster_rough_02",
+  "44s patch 26 scale bo-window-wr by [1, 12, 2]",
+  "44s patch 27 move bo-window-wr to [14.88, -3.6, 4.35]",
+  "44s patch 28 facade RF_Fix_Facade_bo-window-wr, wall white_plaster_rough_02",
+  "46s prop RF_Fix_Door_1: 1 objects from staff-door.glb",
+  "46s patch 29 add_model 2 copies of prop behind-the-peephole/staff-door, 0.32 x 1.32 x 2.20 m: RF_Fix_Door_1, RF_Fix_Door_2",
+  "47s patch 30 hide 309 objects with what hangs on them (921): RF_school_hall_Row_seats-far-left_0_0_fit, RF_school_hall_Row_seats-far-left_0_1_fit, RF_school_hall_Row_seats-far-left_0_2_fit, RF_school_hall_Row_seats-far-left_0_3_fit and 305 more",
+  "47s prop RF_Fix_SeatsA_1: 1 objects from SchoolChair_01.glb",
+  "59s patch 31 add_model 56 copies of library ph/SchoolChair_01, 0.54 x 0.65 x 0.95 m: RF_Fix_SeatsA_1, RF_Fix_SeatsA_2, RF_Fix_SeatsA_3, RF_Fix_SeatsA_4 and 52 more",
+  "75s patch 32 add_model 56 copies of library ph/SchoolChair_01, 0.57 x 0.67 x 0.95 m: RF_Fix_SeatsB_1, RF_Fix_SeatsB_2, RF_Fix_SeatsB_3, RF_Fix_SeatsB_4 and 52 more",
+  "98s patch 33 add_model 56 copies of library ph/SchoolChair_01, 0.56 x 0.66 x 0.95 m: RF_Fix_SeatsC_1, RF_Fix_SeatsC_2, RF_Fix_SeatsC_3, RF_Fix_SeatsC_4 and 52 more",
+  "126s patch 34 add_model 56 copies of library ph/SchoolChair_01, 0.58 x 0.67 x 0.95 m: RF_Fix_SeatsD_1, RF_Fix_SeatsD_2, RF_Fix_SeatsD_3, RF_Fix_SeatsD_4 and 52 more",
+  "126s patch 35 move RF_school_hall_Story_notebook to [4.76, -1.46, 0.75]",
+  "126s patch 36 drop 1 of 1 objects stand: RF_school_hall_Story_notebook",
+  "127s patch 37 move RF_school_hall_PropFit_upright-piano to [1.3, 7.3, 1.001]",
+  "127s patch 38 rotate RF_school_hall_PropFit_upright-piano yaw 135",
+  "127s prop RF_Fix_PianoStool_1: 1 objects from wooden_stool_01_1k.gltf",
+  "127s patch 39 add_model 1 copies of prop wooden_stool_01, 0.70 x 0.70 x 0.50 m: RF_Fix_PianoStool_1",
+  "128s patch 40 add_model 4 copies of library ph/SchoolChair_01, 0.66 x 0.73 x 0.95 m: RF_Fix_StageSeats_1, RF_Fix_StageSeats_2, RF_Fix_StageSeats_3, RF_Fix_StageSeats_4",
+  "129s prop RF_Fix_Lectern_1: 1 objects from lectern.glb",
+  "130s patch 41 add_model 1 copies of prop stuffed-ones/lectern, 0.63 x 0.63 x 1.20 m: RF_Fix_Lectern_1",
+  "130s prop RF_Fix_Plants_1: 3 objects from potted_plant_02.glb",
+  "132s patch 42 add_model 4 copies of library ph/potted_plant_02, 1.04 x 1.00 x 1.00 m: RF_Fix_Plants_1, RF_Fix_Plants_2, RF_Fix_Plants_3, RF_Fix_Plants_4",
+  "133s prop RF_Fix_Board_1: 1 objects from noticeboard.glb",
+  "134s patch 43 add_model 4 copies of prop behind-the-peephole/noticeboard, 0.20 x 1.50 x 1.33 m: RF_Fix_Board_1, RF_Fix_Board_2, RF_Fix_Board_3, RF_Fix_Board_4",
+  "135s prop RF_Fix_Radiator_1: 1 objects from painted-steel-radiator.glb",
+  "137s patch 44 add_model 6 copies of prop man-eater/painted-steel-radiator, 0.34 x 1.30 x 0.87 m: RF_Fix_Radiator_1, RF_Fix_Radiator_2, RF_Fix_Radiator_3, RF_Fix_Radiator_4 and 2 more",
+  "137s prop RF_Fix_Clock_1: 4 objects from wall_clock.glb",
+  "137s patch 45 add_model 1 copies of library ph/wall_clock, 0.55 x 0.08 x 0.55 m: RF_Fix_Clock_1",
+  "138s prop RF_Fix_Speaker_1: 1 objects from wall-speaker.glb",
+  "139s patch 46 add_model 2 copies of prop dr-tox-rise/wall-speaker, 0.44 x 0.27 x 0.60 m: RF_Fix_Speaker_1, RF_Fix_Speaker_2",
+  "139s prop RF_Fix_Extinguisher_1: 1 objects from korean_fire_extinguisher_01.glb",
+  "140s patch 47 add_model 2 copies of library ph/korean_fire_extinguisher_01, 0.33 x 0.25 x 0.60 m: RF_Fix_Extinguisher_1, RF_Fix_Extinguisher_2",
+  "140s prop RF_Fix_Pendant_1: 1 objects from modern_ceiling_lamp_01.glb",
+  "142s patch 48 add_model 6 copies of library ph/modern_ceiling_lamp_01, 0.52 x 0.52 x 1.15 m: RF_Fix_Pendant_1, RF_Fix_Pendant_2, RF_Fix_Pendant_3, RF_Fix_Pendant_4 and 2 more",
+  "142s patch 49 light_add RF_Fix_Light_House1 POINT 200",
+  "142s patch 50 light_add RF_Fix_Light_House2 POINT 200",
+  "142s patch 51 light_add RF_Fix_Light_House3 POINT 200",
+  "142s patch 52 light_add RF_Fix_Light_House4 POINT 200",
+  "142s patch 53 light_add RF_Fix_Light_House5 POINT 200",
+  "142s patch 54 light_add RF_Fix_Light_House6 POINT 200",
+  "142s patch 55 light_add RF_Fix_Light_StageBorder AREA 220",
+  "143s patch 56 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "143s patch 57 camera_pose recital: position 1 of 3 accepted",
+  "144s patch 58 camera_pose RF_Cam_Detail: position 1 of 3 accepted",
+  "145s patch 59 camera_pose RF_Cam_Story_04_ots: position 1 of 3 accepted",
+  "145s patch school-hall.json: 60 of 60 ops done, 0 failed",
+  "146s saved refined.blend: 276 -> 24964955 triangles, 955 objects added"
+ ]
+}
