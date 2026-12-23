@@ -1,0 +1,132 @@
+{
+ "scene": "dr-tox-rise/sky-room",
+ "props": [
+  {
+   "id": "tape_reese",
+   "type": "label",
+   "what": "A name tape on a bunk.",
+   "root": "RF_sky_room_Lore_tape_reese",
+   "at": [
+    -2.5,
+    6.924,
+    0.9
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_sky_room_Solid_field-band-north",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  },
+  {
+   "id": "tape_cally",
+   "type": "label",
+   "what": "Cally's bunk.",
+   "root": "RF_sky_room_Lore_tape_cally",
+   "at": [
+    0.0,
+    6.924,
+    0.9
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_sky_room_Solid_field-band-north",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  },
+  {
+   "id": "chart",
+   "type": "paper",
+   "what": "The cohort chart by the door.",
+   "root": "RF_sky_room_Lore_chart",
+   "at": [
+    -8.99,
+    -2.0,
+    1.6
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_sky_room_Wall_x-915_-700_p_Plaster",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  }
+ ],
+ "screens": [],
+ "panels": [
+  {
+   "id": "lights",
+   "on": null,
+   "made": [
+    "RF_sky_room_UI_Panel_01"
+   ],
+   "centre": [
+    1.2,
+    -6.986,
+    1.4
+   ],
+   "png": null,
+   "layout": "switches3",
+   "what": "The light switches by the door."
+  }
+ ],
+ "found": [],
+ "beats": [
+  {
+   "id": "mat",
+   "kind": [
+    "high",
+    "reveal"
+   ],
+   "esc_scene": "s3_skyroom_small",
+   "focus": "['prop:mat']"
+  },
+  {
+   "id": "crate",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "['prop:crate', 'lore:string']"
+  },
+  {
+   "id": "speaker",
+   "kind": "low",
+   "esc_scene": null,
+   "focus": "['prop:speaker']"
+  },
+  {
+   "id": "bunks",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "['lore:tape_reese', 'lore:tape_cally']"
+  },
+  {
+   "id": "wall",
+   "kind": "ots",
+   "esc_scene": "s3_skyroom_evening",
+   "focus": "['piece:field-band-north']"
+  }
+ ],
+ "problems": [
+  "lore prop drawing left out: wall not flat under a corner",
+  "lore prop string left out: the surface under it is too steep",
+  "beat drawing: none of lore:drawing is in the set"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_high",
+  "RF_Cam_Story_04_reveal",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_leading",
+  "RF_Cam_Story_07_silhouette",
+  "RF_Cam_Story_08_low",
+  "RF_Cam_Story_09_insert"
+ ]
+}
