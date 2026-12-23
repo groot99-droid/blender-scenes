@@ -1,0 +1,147 @@
+{
+ "scene": "labs_a",
+ "family": "secret_ops",
+ "title": "Labs A",
+ "fixes": [],
+ "added": [],
+ "props": [
+  {
+   "id": "label",
+   "type": "label",
+   "status": "placed",
+   "objects": [
+    "RF_labs_a_Story_label"
+   ],
+   "mode": "wall",
+   "at": [
+    -3.19,
+    -4.018,
+    1.2
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 1,
+   "what": "a tank label",
+   "seconds": 1.3
+  },
+  {
+   "id": "clip",
+   "type": "clipboard",
+   "status": "placed",
+   "objects": [
+    "RF_labs_a_Story_clip"
+   ],
+   "mode": "on",
+   "at": [
+    -12.89,
+    4.669,
+    0.95
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 3,
+   "what": "a results sheet",
+   "seconds": 3.4
+  },
+  {
+   "id": "mug",
+   "type": "mug",
+   "status": "placed",
+   "objects": [
+    "RF_labs_a_Story_mug"
+   ],
+   "mode": "on",
+   "at": [
+    -12.515,
+    4.775,
+    0.95
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "a mug among the glassware",
+   "seconds": 2.7
+  }
+ ],
+ "devices": [
+  {
+   "kind": "screen",
+   "sub": "readout",
+   "obj": "decor_signs",
+   "made": 0,
+   "center": [
+    1.2,
+    10.57,
+    1.13
+   ]
+  },
+  {
+   "kind": "sign",
+   "sub": "sign",
+   "obj": "decor_signs",
+   "made": 0,
+   "center": [
+    -0.75,
+    10.57,
+    2.76
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "tanks",
+   "focus": [
+    "col:Tank_1",
+    "~Tank"
+   ],
+   "resolved": "{'min': [-3.5999999046325684, -4.800000190734863, 0.0], 'max': [-2.799999713897705, -4.0, 2.4000000953674316], 'label': 'collider Tank_1'}"
+  },
+  {
+   "id": "label",
+   "focus": [
+    "@prop:label"
+   ],
+   "resolved": "['RF_labs_a_Story_label']"
+  },
+  {
+   "id": "hoods",
+   "focus": [
+    "col:Hood_1",
+    "~Hood"
+   ],
+   "resolved": "{'min': [-16.0, 3.0, 0.0], 'max': [-15.200000762939453, 6.0, 2.200000047683716], 'label': 'collider Hood_1'}"
+  },
+  {
+   "id": "spine",
+   "focus": [
+    "col:Glass_1",
+    "~Glass"
+   ],
+   "resolved": "{'min': [-1.3999998569488525, 2.0, 1.0], 'max': [-1.2000000476837158, 6.0, 2.4000000953674316], 'label': 'collider Glass_1'}"
+  },
+  {
+   "id": "clip",
+   "focus": [
+    "@prop:clip"
+   ],
+   "resolved": "['RF_labs_a_Story_clip']"
+  },
+  {
+   "id": "bench",
+   "focus": [
+    "col:Bench_1",
+    "~^Bench"
+   ],
+   "resolved": "{'min': [-14.0, 4.100000381469727, 0.0], 'max': [-11.0, 5.0, 0.949999988079071], 'label': 'collider Bench_1'}"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_low",
+  "RF_Cam_Story_02_silhouette",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_reveal",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_leading"
+ ],
+ "seconds": 56.3
+}
