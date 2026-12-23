@@ -1,0 +1,227 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "store_levels",
+ "scene": "store_l3",
+ "tag": "store_l3",
+ "tier": 2,
+ "built": "/workspace/job/out/lot/store_l3/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 07:07:23",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.1,
+  "refine": 32.1,
+  "measure_after": 0.1,
+  "checks": 2.7,
+  "patch": 0.0,
+  "pack": 0.0,
+  "save": 0.3,
+  "total": 36.2
+ },
+ "tris_before": {
+  "objects": 31,
+  "tris": 20648,
+  "tris_with_instances": 20648
+ },
+ "script": "/workspace/job/refine/lot/store_levels/refine_store_levels.py",
+ "refine": {
+  "changed": [
+   "1 sign atlas(es) re-lettered in real typefaces, same layout and boards (sign_exit): 1 texture slots swapped",
+   "1 story cameras (storycam: establishing, entrance, the beats room, up, extras)",
+   "8 more cameras of our own: the story subjects storycam could not frame, then eye-level views down the longest sightlines (RF_Cam_Beat_room, RF_Cam_Beat_up, RF_Cam_Set_00, RF_Cam_Set_01, RF_Cam_Set_02, RF_Cam_Set_03, RF_Cam_Set_04, RF_Cam_Set_05)",
+   "walls rebuilt as joinery and paper: 0 m of frame-and-fielded-panel wainscot (stiles, rails, raised fields, stuck ovolos), 0 m of moulded skirting, the dado cap, 0 m2 of printed damask paper in 0.53 m drops (seams, lifting edges, fading, damp), 0 m2 of plaster, picture rails and 0 m of plaster cornice; 0 of the game's wall-dressing meshes to RF_replaced",
+   "film light: 105 area lamps under the store's own fluorescent fittings (the key; shadows from a real source), 14 fittings dead so the floor falls into pools of light and dark; the tubes' own glow cut to 45% (1 shader nodes)",
+   "1 broad warm bounce lights under the ceiling (about 1.2 W/m2, a tenth of the key; unseen by the camera and in reflections)",
+   "ceiling services: 71 sprinkler heads, 23 smoke detectors, 0 air diffusers (the scene's own kinds kept)",
+   "35 switch and socket plates on the walls",
+   "surface life spliced into 15 of the scene's 18 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "4761 grains of grit and fluff along the foot of the walls, bunched in the corners",
+   "arrises rounded on 26 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 5 left: scaled, smooth or soft things)",
+   "24 leaflets and sheets of paper against the foot of the walls",
+   "11 cardboard cartons left behind against the walls (open or taped, some stacked, some on pallets)",
+   "418 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets)",
+   "world: a interior sky gradient at strength 0.08 (the game's world kept as World)"
+  ],
+  "kept": [
+   "106 lights of the scene (its own light set, as saved)",
+   "every project object (the levels' art, doors, colliders, zones, the CCTV housings): none deleted or renamed; the replaced cars are in RF_replaced"
+  ],
+  "cameras": [
+   "RF_Cam_Wide",
+   "RF_Cam_Story_01_low"
+  ],
+  "lights": [
+   {
+    "name": "RF_StoreL3_Tube_*",
+    "kind": "AREA",
+    "role": "key (practical: under each fluorescent fitting)",
+    "count": 105
+   },
+   {
+    "name": "RF_StoreL3_Bounce_00",
+    "kind": "AREA",
+    "role": "key (the scene's own)",
+    "watts": 3135.9
+   }
+  ],
+  "notes": [
+   "scene read: 31 meshes, 18 materials, 11 colliders from COL_ objects (6 wall, 1 floor, 1 ceiling, 3 step, 0 furniture boxes), 0 layout points",
+   "cameras not placed (no clear spot found): RF_Cam_Entrance, RF_Cam_Detail, RF_Cam_Group",
+   "story beat power left out: none of ['Set_power_box'] is in the scene",
+   "set cameras: 81 grid points (step 5.8 m, z 6.40), 81 on a floor, 81 pass the floor/ceiling test, 69 clear, 69 with a view over 6 m; 2 RF cameras already",
+   "cameras removed because no fitting glows near them (they would render black): RF_Cam_Beat_room, RF_Cam_Beat_up, RF_Cam_Set_00, RF_Cam_Set_01, RF_Cam_Set_02, RF_Cam_Set_03, RF_Cam_Set_04, RF_Cam_Set_05",
+   "wall survey: 28 runs on 8 faces; -/- band None holes 0 blocks 0 (49.7 m, z 6.40-9.40); -/- band None holes 0 blocks 0 (5.3 m, z 6.40-9.40); -/- band None holes 0 blocks 0 (1.8 m, z 6.40-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 6.67-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 6.93-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 7.20-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 7.47-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 7.73-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 8.27-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 8.53-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 8.80-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 9.07-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 6.40-9.40); -/- band None holes 0 blocks 0 (1.8 m, z 6.40-9.40)",
+   "walked-path wear left out: the scene has too few layout points to tell where people walk",
+   "cameras after the look-through: RF_Cam_Story_01_low, RF_Cam_Wide",
+   "time of day: none (no windows); closing time with a fifth of the strips dead. Cool tint in the pools, warm-white office tubes above",
+   "no Meshy call made; models used are the Meshy catalogue already on the box (lot_*.glb)"
+  ]
+ },
+ "added_objects": 582,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 501,
+  "tris": 189097,
+  "tris_with_instances": 288925
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 2,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "Floor_L3_L2_Loop",
+     "top_share": 0.438,
+     "plane_share": 0.535,
+     "thing_share": 0.021,
+     "one_plane": false,
+     "median_m": 5.48
+    },
+    "RF_Cam_Story_01_low": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "Wall_L3_Room_stairE",
+     "top_share": 0.278,
+     "plane_share": 0.368,
+     "thing_share": 0.181,
+     "one_plane": false,
+     "median_m": 2.4
+    }
+   }
+  },
+  "materials": {
+   "objects": 505,
+   "materials": 40,
+   "fallback_given": {
+    "count": 4,
+    "list": [
+     {
+      "object": "RF_StoreL3_Flakes_Paper_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_StoreL3_Flakes_Paper_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_StoreL3_Flakes_Paper_2",
+      "kind": "default"
+     },
+     {
+      "object": "RF_StoreL3_Grit",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 2.6
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 30229898,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "1s built scene: 50 objects, 20648 triangles, 0 cameras",
+  "2s changed: 1 sign atlas(es) re-lettered in real typefaces, same layout and boards (sign_exit): 1 texture slots swapped",
+  "2s note: scene read: 31 meshes, 18 materials, 11 colliders from COL_ objects (6 wall, 1 floor, 1 ceiling, 3 step, 0 furniture boxes), 0 layout points",
+  "2s note: cameras not placed (no clear spot found): RF_Cam_Entrance, RF_Cam_Detail, RF_Cam_Group",
+  "2s note: story beat power left out: none of ['Set_power_box'] is in the scene",
+  "2s storycam: plan: 12 shots (1 cameras kept: RF_Cam_Wide)",
+  "2s storycam: set 52.6 x 49.7 x 6.4 m, interior, floor 6.40; 2 doors, 0 entries, 0 lights, 1 lamps, 0 mirrors",
+  "3s storycam: placed 1 of 12 shots (26663 rays)",
+  "3s changed: 1 story cameras (storycam: establishing, entrance, the beats room, up, extras)",
+  "4s note: set cameras: 81 grid points (step 5.8 m, z 6.40), 81 on a floor, 81 pass the floor/ceiling test, 69 clear, 69 with a view over 6 m; 2 RF cameras already",
+  "4s changed: 8 more cameras of our own: the story subjects storycam could not frame, then eye-level views down the longest sightlines (RF_Cam_Beat_room, RF_Cam_Beat_up, RF_Cam_Set_00, RF_Cam_Set_01, RF_Cam_Set_02, RF_Cam_Set_03, RF_Cam_Set_04, RF_Cam_Set_05)",
+  "4s note: cameras removed because no fitting glows near them (they would render black): RF_Cam_Beat_room, RF_Cam_Beat_up, RF_Cam_Set_00, RF_Cam_Set_01, RF_Cam_Set_02, RF_Cam_Set_03, RF_Cam_Set_04, RF_Cam_Set_05",
+  "24s note: wall survey: 28 runs on 8 faces; -/- band None holes 0 blocks 0 (49.7 m, z 6.40-9.40); -/- band None holes 0 blocks 0 (5.3 m, z 6.40-9.40); -/- band None holes 0 blocks 0 (1.8 m, z 6.40-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 6.67-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 6.93-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 7.20-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 7.47-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 7.73-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 8.27-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 8.53-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 8.80-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 9.07-9.40); -/- band None holes 0 blocks 0 (0.3 m, z 6.40-9.40); -/- band None holes 0 blocks 0 (1.8 m, z 6.40-9.40)",
+  "25s changed: walls rebuilt as joinery and paper: 0 m of frame-and-fielded-panel wainscot (stiles, rails, raised fields, stuck ovolos), 0 m of moulded skirting, the dado cap, 0 m2 of printed damask paper in 0.53 m drops (seams, lifting edges, fading, damp), 0 m2 of plaster, picture rails and 0 m of plaster cornice; 0 of the game's wall-dressing meshes to RF_replaced",
+  "25s changed: film light: 105 area lamps under the store's own fluorescent fittings (the key; shadows from a real source), 14 fittings dead so the floor falls into pools of light and dark; the tubes' own glow cut to 45% (1 shader nodes)",
+  "25s changed: 1 broad warm bounce lights under the ceiling (about 1.2 W/m2, a tenth of the key; unseen by the camera and in reflections)",
+  "25s changed: ceiling services: 71 sprinkler heads, 23 smoke detectors, 0 air diffusers (the scene's own kinds kept)",
+  "25s changed: 35 switch and socket plates on the walls",
+  "26s changed: surface life spliced into 15 of the scene's 18 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "26s changed: 4761 grains of grit and fluff along the foot of the walls, bunched in the corners",
+  "26s changed: arrises rounded on 26 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 5 left: scaled, smooth or soft things)",
+  "26s changed: 24 leaflets and sheets of paper against the foot of the walls",
+  "26s changed: 11 cardboard cartons left behind against the walls (open or taped, some stacked, some on pallets)",
+  "26s changed: 418 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets)",
+  "26s note: walked-path wear left out: the scene has too few layout points to tell where people walk",
+  "33s note: cameras after the look-through: RF_Cam_Story_01_low, RF_Cam_Wide",
+  "33s changed: world: a interior sky gradient at strength 0.08 (the game's world kept as World)",
+  "33s note: time of day: none (no windows); closing time with a fifth of the strips dead. Cool tint in the pools, warm-white office tubes above",
+  "33s note: no Meshy call made; models used are the Meshy catalogue already on the box (lot_*.glb)",
+  "36s checks: 2 cameras looked through, 0 re-aimed, 0 left out",
+  "36s checks: 0 images relinked, 0 missing, 4 objects given a fallback material, 0 black materials",
+  "36s saved refined.blend: 20648 -> 189097 triangles, 582 objects added"
+ ]
+}
