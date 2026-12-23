@@ -1,0 +1,665 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "dr-tox-rise",
+ "scene": "dr-tox-rise/idaho-river-town",
+ "tag": "idaho_river_town",
+ "tier": 2,
+ "built": "/workspace/job/out/esc/dr-tox-rise/idaho-river-town/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 04:11:41",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 95.7,
+  "measure_after": 0.9,
+  "checks": 0.8,
+  "pack": 0.0,
+  "save": 1.5,
+  "total": 99.0
+ },
+ "tris_before": {
+  "objects": 15,
+  "tris": 180,
+  "tris_with_instances": 180
+ },
+ "script": "/workspace/job/refine/esc/dr_tox_rise/refine_dr_tox_rise.py",
+ "refine": {
+  "fits": {
+   "sawhorse-bank": {
+    "model_dims_m": [
+     1.8,
+     0.865,
+     1.359
+    ],
+    "box_m": [
+     1.8,
+     0.6,
+     1.1
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.8249,
+    "worst_side_ratio": 1.21
+   },
+   "sawhorse-store": {
+    "model_dims_m": [
+     1.8,
+     0.865,
+     1.359
+    ],
+    "box_m": [
+     1.8,
+     0.6,
+     1.1
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.8249,
+    "worst_side_ratio": 1.21
+   },
+   "bike-dale": {
+    "model_dims_m": [
+     0.924,
+     1.4,
+     0.963
+    ],
+    "box_m": [
+     0.5,
+     1.4,
+     0.8
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.7661,
+    "worst_side_ratio": 1.42
+   },
+   "bike-two": {
+    "model_dims_m": [
+     0.924,
+     1.4,
+     0.963
+    ],
+    "box_m": [
+     0.5,
+     1.4,
+     0.8
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.7661,
+    "worst_side_ratio": 1.42
+   },
+   "notice-post": {
+    "model_dims_m": [
+     0.577,
+     0.564,
+     2.0
+    ],
+    "box_m": [
+     0.6,
+     0.3,
+     2.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.88
+   },
+   "pipe": {
+    "model_dims_m": [
+     6.673,
+     6.0,
+     6.198
+    ],
+    "box_m": [
+     2.2,
+     6.0,
+     2.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.4891,
+    "worst_side_ratio": 2.04
+   }
+  },
+  "changed": [
+   "bank -> part of the ground sheet (grass)",
+   "street -> part of the ground sheet (asphalt)",
+   "river -> water surface over a lowered bed",
+   "far-bank -> part of the ground sheet (soil)",
+   "headwall -> bevelled solid, stone",
+   "storefronts-west -> bevelled solid, paint",
+   "storefronts-east -> bevelled solid, paint",
+   "water-tower -> bevelled solid, metal",
+   "fence -> family construction",
+   "road markings: 32 painted dashes and lines",
+   "prop sawhorse-bank -> model quarantine-sawhorse",
+   "prop sawhorse-store -> model quarantine-sawhorse",
+   "prop bike-dale -> model child-bicycle",
+   "prop bike-two -> model child-bicycle",
+   "prop notice-post -> model town-notice-post",
+   "prop pipe -> model outflow-pipe",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "set dressing: 2 of 2 pieces placed",
+   "air: a thin haze, so beams and distance show",
+   "dressing: 13 catalogue models set down in the cameras' views",
+   "film-set clutter: 90 pieces lying on the floors",
+   "story: 3 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 8 story cameras"
+  ],
+  "kept": [
+   "sky: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     4.926,
+     -17.793,
+     3.2
+    ],
+    "look_at": [
+     -4.75,
+     -8.75,
+     1.0
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_river_town",
+    "why": "the place from a little above head height",
+    "openness": 9.65
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -3.948,
+     -11.079,
+     1.55
+    ],
+    "look_at": [
+     -6.0,
+     -8.0,
+     0.44
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_river_town",
+    "why": "close on 'bike-dale' (1 interactions)",
+    "openness": 6.66
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -2.0,
+     -12.0,
+     1.6
+    ],
+    "look_at": [
+     0,
+     10,
+     0.8
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s3_river_town",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 9.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     -5.014,
+     -15.505,
+     2.1
+    ],
+    "look_at": [
+     -4.75,
+     -8.75,
+     0.5
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "s3_river_town",
+    "why": "the largest group of props (2: bike-dale, bike-two)",
+    "openness": 8.68
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_low",
+   "RF_Cam_Story_08_dutch"
+  ],
+  "lights": [
+   {
+    "scene": "s3_river_town",
+    "key": "bleached-sun",
+    "type": "SUN",
+    "energy": 4.5,
+    "world_strength": 0.9,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s3_river_night",
+    "key": "red-flare",
+    "type": "POINT",
+    "energy": 400,
+    "world_strength": 0.2,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": [
+     "porch"
+    ]
+   }
+  ],
+  "notes": [
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "story: lore prop notice_q left out: no wall in that direction; wall not flat under a corner",
+   "story: lore prop notice_water left out: no wall in that direction; not a wall (normal z 0.41); wall not flat under a corner",
+   "story: lore prop sludge left out: the surface under it is too steep",
+   "storycam: shot 7 (reveal, doors) not placed: a blank wall x34, against or inside geometry x20, no near shape at the frame's side x8",
+   "storycam: shot 8 (silhouette, pipe) not placed: subject blocked x4, outside the set x2",
+   "storycam: shot 10 (ots, bank) not placed: subject share 1.00 off x89, no near shape at the frame's side x8, subject share 0.67 off x6"
+  ]
+ },
+ "added_objects": 98,
+ "cameras": {
+  "kept": [
+   "s3_river_night",
+   "s3_river_town"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_low",
+   "RF_Cam_Story_08_dutch",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 41,
+  "tris": 3260092,
+  "tris_with_instances": 3260092
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 14,
+   "reaimed": [
+    {
+     "camera": "RF_Cam_Detail",
+     "why": "one object (RF_idaho_river_town_Ground) fills 89% of the frame",
+     "old_rot": [
+      1.27935,
+      0.0,
+      0.58785
+     ],
+     "new_rot": [
+      0.94696,
+      0.0,
+      -0.27646
+     ],
+     "target": [
+      -3.5,
+      -9.5,
+      0.369
+     ],
+     "view": {
+      "miss": 0.0,
+      "objects": 2,
+      "top_object": "RF_idaho_river_town_Ground",
+      "top_share": 0.785,
+      "plane_share": 0.792,
+      "thing_share": 0.215,
+      "one_plane": false,
+      "median_m": 2.55
+     }
+    }
+   ],
+   "skipped": [
+    {
+     "camera": "RF_Cam_Story_08_dutch",
+     "why": "one flat surface (RF_idaho_river_town_Ground) fills 98% of the frame",
+     "aims_tried": 0
+    }
+   ],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_idaho_river_town_Ground",
+     "top_share": 0.889,
+     "plane_share": 0.931,
+     "thing_share": 0.069,
+     "one_plane": false,
+     "median_m": 5.42,
+     "blank": "one object (RF_idaho_river_town_Ground) fills 89% of the frame"
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.431,
+     "objects": 8,
+     "top_object": "RF_idaho_river_town_Ground",
+     "top_share": 0.479,
+     "plane_share": 0.507,
+     "thing_share": 0.021,
+     "one_plane": false,
+     "median_m": 8.23
+    },
+    "RF_Cam_Group": {
+     "miss": 0.09,
+     "objects": 9,
+     "top_object": "RF_idaho_river_town_Ground",
+     "top_share": 0.826,
+     "plane_share": 0.861,
+     "thing_share": 0.021,
+     "one_plane": false,
+     "median_m": 7.91
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.333,
+     "objects": 4,
+     "top_object": "RF_idaho_river_town_Ground",
+     "top_share": 0.632,
+     "plane_share": 0.667,
+     "thing_share": 0.014,
+     "one_plane": true,
+     "median_m": 12.5
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.368,
+     "objects": 10,
+     "top_object": "RF_idaho_river_town_Ground",
+     "top_share": 0.368,
+     "plane_share": 0.438,
+     "thing_share": 0.069,
+     "one_plane": false,
+     "median_m": 17.04
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.264,
+     "objects": 4,
+     "top_object": "RF_idaho_river_town_Ground",
+     "top_share": 0.535,
+     "plane_share": 0.632,
+     "thing_share": 0.125,
+     "one_plane": false,
+     "median_m": 10.46
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_idaho_river_town_Ground",
+     "top_share": 0.938,
+     "plane_share": 0.951,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 4.58,
+     "nearly_blank": "one object (RF_idaho_river_town_Ground) fills 94% of the frame"
+    },
+    "RF_Cam_Story_04_low": {
+     "miss": 0.229,
+     "objects": 6,
+     "top_object": "RF_idaho_river_town_Ground",
+     "top_share": 0.507,
+     "plane_share": 0.514,
+     "thing_share": 0.125,
+     "one_plane": false,
+     "median_m": 3.54
+    },
+    "RF_Cam_Story_05_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_idaho_river_town_Ground",
+     "top_share": 0.729,
+     "plane_share": 1.0,
+     "thing_share": 0.271,
+     "one_plane": true,
+     "median_m": 1.77
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.042,
+     "objects": 4,
+     "top_object": "RF_idaho_river_town_Prop_notice-post_town-notice-post",
+     "top_share": 0.562,
+     "plane_share": 0.465,
+     "thing_share": 0.562,
+     "one_plane": false,
+     "median_m": 0.88
+    },
+    "RF_Cam_Story_08_dutch": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_idaho_river_town_Ground",
+     "top_share": 0.944,
+     "plane_share": 0.979,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 3.03,
+     "blank": "one flat surface (RF_idaho_river_town_Ground) fills 98% of the frame"
+    },
+    "s3_river_town": {
+     "miss": 0.417,
+     "objects": 11,
+     "top_object": "RF_idaho_river_town_Ground",
+     "top_share": 0.458,
+     "plane_share": 0.5,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 7.61
+    },
+    "RF_Cam_Story_07_low": {
+     "miss": 0.299,
+     "objects": 3,
+     "top_object": "RF_idaho_river_town_Ground",
+     "top_share": 0.361,
+     "plane_share": 0.438,
+     "thing_share": 0.181,
+     "one_plane": false,
+     "median_m": 6.84
+    },
+    "s3_river_night": {
+     "miss": 0.417,
+     "objects": 10,
+     "top_object": "RF_idaho_river_town_Ground",
+     "top_share": 0.361,
+     "plane_share": 0.396,
+     "thing_share": 0.118,
+     "one_plane": false,
+     "median_m": 6.5
+    }
+   }
+  },
+  "materials": {
+   "objects": 41,
+   "materials": 28,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.7
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 133037046,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "dr-tox-fall/dented-bucket",
+   "section": "esc_comfy",
+   "file": "dented-bucket.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "dr-tox-fall/sandbag-pile",
+   "section": "esc_comfy",
+   "file": "sandbag-pile.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "dr-tox-rise/child-bicycle",
+   "section": "esc_comfy",
+   "file": "child-bicycle.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-rise/outflow-pipe",
+   "section": "esc_comfy",
+   "file": "outflow-pipe.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/quarantine-sawhorse",
+   "section": "esc_comfy",
+   "file": "quarantine-sawhorse.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-rise/road-flare",
+   "section": "esc_comfy",
+   "file": "road-flare.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-rise/supply-crate",
+   "section": "esc_comfy",
+   "file": "supply-crate.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-rise/town-notice-post",
+   "section": "esc_comfy",
+   "file": "town-notice-post.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/water-drum",
+   "section": "esc_comfy",
+   "file": "water-drum.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "esc_pickup_1960s_rusted",
+   "section": "scp_sets",
+   "file": "esc_pickup_1960s_rusted.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "esc_sedan_1990s_flat",
+   "section": "scp_sets",
+   "file": "esc_sedan_1990s_flat.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 27 objects, 180 triangles, 2 cameras",
+  "0s esc dr-tox-rise/idaho-river-town: exterior, 10 pieces, 6 props, 2 scenes, tier 2",
+  "6s ground: 531 x 608 lines, 320574 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m",
+  "9s prop RF_idaho_river_town_Prop_sawhorse-bank: 1 objects from quarantine-sawhorse.glb",
+  "11s prop RF_idaho_river_town_Prop_bike-dale: 1 objects from child-bicycle.glb",
+  "12s prop RF_idaho_river_town_Prop_notice-post: 1 objects from town-notice-post.glb",
+  "12s prop RF_idaho_river_town_Prop_pipe: 1 objects from outflow-pipe.glb",
+  "13s props: 6 swapped, 0 without a usable model",
+  "21s prop RF_idaho_river_town_Dress_00_escpickup1960srust: 1 objects from esc_pickup_1960s_rusted.glb",
+  "29s prop RF_idaho_river_town_Dress_01_escsedan1990sflat: 1 objects from esc_sedan_1990s_flat.glb",
+  "33s prop RF_idaho_river_town_Floor_sandbag-pile_0: 1 objects from sandbag-pile.glb",
+  "36s prop RF_idaho_river_town_Floor_supply-crate_0: 1 objects from supply-crate.glb",
+  "38s prop RF_idaho_river_town_Floor_water-drum_0: 1 objects from water-drum.glb",
+  "40s prop RF_idaho_river_town_Floor_dented-bucket_0: 1 objects from dented-bucket.glb",
+  "42s prop RF_idaho_river_town_Floor_road-flare_0: 1 objects from road-flare.glb",
+  "46s story: PROBLEM lore prop notice_q left out: no wall in that direction; wall not flat under a corner",
+  "46s story: PROBLEM lore prop notice_water left out: no wall in that direction; not a wall (normal z 0.41); wall not flat under a corner",
+  "87s story: PROBLEM lore prop sludge left out: the surface under it is too steep",
+  "87s interface: found 0 devices: ",
+  "87s storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "88s storycam: set 120.6 x 80.6 x 20.6 m, exterior, floor 0.00; 1 doors, 2 entries, 1 lights, 0 lamps, 0 mirrors",
+  "96s storycam: placed 8 of 16 shots (12102 rays)",
+  "97s checks: 14 cameras looked through, 1 re-aimed, 1 left out",
+  "97s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "99s saved refined.blend: 180 -> 3260092 triangles, 98 objects added"
+ ]
+}
