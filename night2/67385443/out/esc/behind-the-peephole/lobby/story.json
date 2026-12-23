@@ -1,0 +1,149 @@
+{
+ "scene": "behind-the-peephole/lobby",
+ "props": [
+  {
+   "id": "watercolours",
+   "type": "slab",
+   "what": "Mara's folder of watercolours.",
+   "root": "RF_lobby_Lore_watercolours",
+   "at": [
+    2.275,
+    4.321,
+    1.194
+   ],
+   "scenes": [
+    "end_sitter"
+   ],
+   "tries": 9,
+   "support": "RF_lobby_Prop_reception-desk_reception-desk.001",
+   "gap_mm": 0.4,
+   "spread_mm": 0.3,
+   "pen_mm": 0.68,
+   "pen_in": "RF_lobby_Prop_reception-desk_reception-desk.001",
+   "tested": 1
+  },
+  {
+   "id": "carbons",
+   "type": "paper",
+   "what": "A bundle of blue carbons: her hand copy of Drost's ledger, all of night five.",
+   "root": "RF_lobby_Lore_carbons",
+   "at": [
+    2.483,
+    3.96,
+    1.524
+   ],
+   "scenes": [
+    "end_sitter"
+   ],
+   "tries": 24,
+   "support": "RF_lobby_FloorTiles2_marble-floor",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 3,
+   "spread_mm": 24.9,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 8
+  },
+  {
+   "id": "courant",
+   "type": "newspaper",
+   "what": "The Evening Courant left on an armchair.",
+   "root": "RF_lobby_Lore_courant",
+   "at": [
+    -8.557,
+    2.0,
+    1.199
+   ],
+   "scenes": null,
+   "tries": 23,
+   "support": "RF_lobby_Prop_armchair-1_lobby-armchair",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 50.2,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 0
+  },
+  {
+   "id": "luggage_tag",
+   "type": "card",
+   "what": "A luggage tag: room 401, leaving.",
+   "root": "RF_lobby_Lore_luggage_tag",
+   "at": [
+    -5.0,
+    5.207,
+    2.05
+   ],
+   "scenes": null,
+   "tries": 25,
+   "support": "RF_lobby_Prop_luggage-trolley_luggage-trolley.001",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 5.2,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 0
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "desk",
+   "kind": [
+    "reveal",
+    "high"
+   ],
+   "esc_scene": "end_sitter",
+   "focus": "['lore:the_case', 'lore:watercolours', 'lore:carbons']"
+  },
+  {
+   "id": "carbons",
+   "kind": "insert",
+   "esc_scene": "end_sitter",
+   "focus": "lore:carbons"
+  },
+  {
+   "id": "door",
+   "kind": [
+    "ots",
+    "silhouette"
+   ],
+   "esc_scene": "end_wrong_picture",
+   "focus": "['piece:revolving-door']"
+  },
+  {
+   "id": "rail",
+   "kind": "low",
+   "esc_scene": "dawn_lobby",
+   "focus": "['piece:rail-north', 'piece:mezzanine-north']"
+  },
+  {
+   "id": "chandelier",
+   "kind": "low",
+   "esc_scene": "dawn_lobby",
+   "focus": "['prop:chandelier']"
+  }
+ ],
+ "problems": [
+  "lore prop the_case left out: no level support under (1.44, 4.16); no level support under (1.52, 3.96); sloped top not planar: 398.0 mm; sloped top not planar: 398.2 mm; sloped top not planar: 398.4 mm; sloped top not planar: 398.5 mm; sloped top not planar: 398.6 mm; sloped top not planar: 398.7 mm; sloped top not planar: 398.8",
+  "lore prop top_watercolour left out: the surface under it is too steep",
+  "lore prop register left out: no level support under (0.87, 4.28); no level support under (1.02, 4.34); no level support under (1.50, 4.51); no level support under (1.52, 3.96); no level support under (2.16, 4.32); no level support under (2.18, 4.28); no level support under (2.19, 4.24); no level support under (2.29, 4.36); no l",
+  "beat picture: none of lore:top_watercolour is in the set",
+  "beat register: none of lore:register is in the set"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_high",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_low",
+  "RF_Cam_Story_06_low",
+  "RF_Cam_Story_07_leading",
+  "RF_Cam_Story_08_dutch"
+ ]
+}
