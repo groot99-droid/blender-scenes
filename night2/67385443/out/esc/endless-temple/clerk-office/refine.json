@@ -1,0 +1,826 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "endless-temple",
+ "scene": "endless-temple/clerk-office",
+ "tag": "clerk_office",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/endless-temple/clerk-office/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 16:50:01",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 19.6,
+  "measure_after": 0.1,
+  "checks": 1.6,
+  "patch": 67.1,
+  "pack": 0.1,
+  "save": 2.4,
+  "total": 91.2
+ },
+ "tris_before": {
+  "objects": 33,
+  "tris": 396,
+  "tris_with_instances": 396
+ },
+ "script": "/workspace/job/refine/esc/endless_temple/refine_endless_temple.py",
+ "refine": {
+  "fits": {
+   "clerks-chair": {
+    "model_dims_m": [
+     0.769,
+     0.694,
+     1.5
+    ],
+    "box_m": [
+     0.7,
+     0.7,
+     1.5
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.1
+   },
+   "chair-loft": {
+    "model_dims_m": [
+     0.769,
+     0.694,
+     1.5
+    ],
+    "box_m": [
+     0.7,
+     0.7,
+     1.5
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.1
+   },
+   "loft-bell": {
+    "model_dims_m": [
+     0.941,
+     0.73,
+     1.1
+    ],
+    "box_m": [
+     0.9,
+     0.9,
+     1.1
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.23
+   }
+  },
+  "changed": [
+   "wall-west-front -> wall core under plaster",
+   "wall-west-high -> wall core under plaster",
+   "wall-west-low -> wall core under plaster",
+   "wall-west-back -> wall core under plaster",
+   "wall-east-low -> bevelled solid, stone",
+   "wall-east-up-front -> bevelled solid, plaster",
+   "wall-east-head -> bevelled solid, plaster",
+   "wall-east-sill -> bevelled solid, plaster",
+   "wall-east-up-back -> bevelled solid, plaster",
+   "wall-south-west -> bevelled solid, stone",
+   "wall-south-lintel -> bevelled solid, plaster",
+   "wall-south-east -> bevelled solid, stone",
+   "wall-north -> bevelled solid, stone",
+   "floor -> nailed boards",
+   "loft-floor -> nailed boards",
+   "roof -> ceiling body, wood",
+   "loft-slats -> family construction",
+   "loft-rail -> bevelled solid, wood",
+   "lectern -> family construction",
+   "charter -> bevelled solid, stone",
+   "stair-1 -> family construction",
+   "stair-2 -> family construction",
+   "stair-3 -> family construction",
+   "stair-4 -> family construction",
+   "stair-5 -> family construction",
+   "stair-6 -> family construction",
+   "stair-7 -> family construction",
+   "stair-8 -> family construction",
+   "prop clerks-chair -> model clerks-chair",
+   "prop day-book -> bevelled stand-in",
+   "prop quill -> bevelled stand-in",
+   "prop chair-loft -> model clerks-chair",
+   "prop day-book-loft -> bevelled stand-in",
+   "prop loft-bell -> model loft-bell",
+   "the office candle stands on a turned stand under its own light",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 1 lore props laid with contact (worst 2.1 mm into anything), 0 screens, 0 panels, 8 story cameras"
+  ],
+  "kept": [
+   "wall run Run_x-408_-300: 4 boxes kept as dressed cores behind the new faces",
+   "rain-window: kept as built (it lights the scene)",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -3.19,
+     -2.2,
+     1.749
+    ],
+    "look_at": [
+     0.171,
+     0.55,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "s3_clerk_office",
+    "why": "the whole room from its far corner",
+    "openness": 5.85
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -1.144,
+     0.25,
+     2.1
+    ],
+    "look_at": [
+     -1.6,
+     2.3,
+     1.155
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_clerk_office",
+    "why": "close on 'day-book' (2 interactions)",
+    "openness": 3.55
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -2.0,
+     -2.5,
+     1.6
+    ],
+    "look_at": [
+     0.342,
+     1.1,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_clerk_office",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 3.04
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     1.702,
+     2.088,
+     2.183
+    ],
+    "look_at": [
+     -1.25,
+     1.933,
+     1.233
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "s3_clerk_office",
+    "why": "the largest group of props (3: day-book, quill, clerks-chair)",
+    "openness": 4.53
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_low",
+   "RF_Cam_Story_07_silhouette",
+   "RF_Cam_Story_08_leading"
+  ],
+  "lights": [
+   {
+    "scene": "s3_clerk_office",
+    "key": "rain-window",
+    "type": "AREA",
+    "energy": 60,
+    "world_strength": 0.25,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s3_hollin_choice",
+    "key": "lightning",
+    "type": "AREA",
+    "energy": 3000,
+    "world_strength": 0.2,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "exposure: every scene +0.8 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "no model: day-book (day-book): no model: prop 'endless-temple/day-book' is not in props.json; quill (quill-pen): model rejected by the fit: proportions: a side is off by x3.0 after the best fit; day-book-loft (day-book): no model: prop 'endless-temple/day-book' is not in props.json",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "story: lore prop charter_words left out: conform: the surface under it is too steep; ok; wall not flat under a corner",
+   "story: lore prop storm_page left out: surface under it steps 72 mm (an edge); surface under it steps 73 mm (an edge); surface under it steps 75 mm (an edge); surface under it steps 79 mm (an edge)",
+   "storycam: shot 5 (reveal, chair) not placed: outside the set x41, against or inside geometry x20, no near shape at the frame's side x8",
+   "storycam: shot 7 (silhouette, rain) not placed: outside the set x6"
+  ]
+ },
+ "added_objects": 78,
+ "cameras": {
+  "kept": [
+   "s3_clerk_office",
+   "s3_hollin_choice"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_low",
+   "RF_Cam_Story_07_silhouette",
+   "RF_Cam_Story_08_leading",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 55,
+  "tris": 479941,
+  "tris_with_instances": 479941
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 14,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "RF_clerk_office_WallCore_wall-north",
+     "top_share": 0.729,
+     "plane_share": 0.757,
+     "thing_share": 0.16,
+     "one_plane": false,
+     "median_m": 2.95
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_clerk_office_WallCore_wall-north",
+     "top_share": 0.319,
+     "plane_share": 0.41,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 5.63
+    },
+    "RF_Cam_Group": {
+     "miss": 0.0,
+     "objects": 11,
+     "top_object": "RF_clerk_office_Wall_x-408_-300_p_Plaster",
+     "top_share": 0.278,
+     "plane_share": 0.368,
+     "thing_share": 0.153,
+     "one_plane": false,
+     "median_m": 4.14
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.007,
+     "objects": 15,
+     "top_object": "RF_clerk_office_Floor_floor_Floor_boards",
+     "top_share": 0.326,
+     "plane_share": 0.354,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 5.36
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.049,
+     "objects": 18,
+     "top_object": "RF_clerk_office_Floor_floor_Floor_boards",
+     "top_share": 0.396,
+     "plane_share": 0.424,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 5.37
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_clerk_office_WallCore_wall-north",
+     "top_share": 0.403,
+     "plane_share": 0.507,
+     "thing_share": 0.139,
+     "one_plane": false,
+     "median_m": 3.94
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.007,
+     "objects": 7,
+     "top_object": "RF_clerk_office_Lectern_lectern",
+     "top_share": 0.59,
+     "plane_share": 0.597,
+     "thing_share": 0.59,
+     "one_plane": false,
+     "median_m": 1.28
+    },
+    "RF_Cam_Story_04_low": {
+     "miss": 0.0,
+     "objects": 18,
+     "top_object": "RF_clerk_office_Lectern_lectern",
+     "top_share": 0.167,
+     "plane_share": 0.181,
+     "thing_share": 0.167,
+     "one_plane": false,
+     "median_m": 5.69
+    },
+    "RF_Cam_Story_05_insert": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_clerk_office_WallCore_wall-north",
+     "top_share": 0.722,
+     "plane_share": 0.972,
+     "thing_share": 0.243,
+     "one_plane": false,
+     "median_m": 4.69
+    },
+    "RF_Cam_Story_08_leading": {
+     "miss": 0.021,
+     "objects": 14,
+     "top_object": "RF_clerk_office_WallCore_wall-south-east",
+     "top_share": 0.236,
+     "plane_share": 0.333,
+     "thing_share": 0.167,
+     "one_plane": false,
+     "median_m": 4.9
+    },
+    "s3_clerk_office": {
+     "miss": 0.007,
+     "objects": 8,
+     "top_object": "RF_clerk_office_WallCore_wall-north",
+     "top_share": 0.646,
+     "plane_share": 0.743,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 5.65
+    },
+    "RF_Cam_Story_06_low": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_clerk_office_Solid_roof",
+     "top_share": 0.514,
+     "plane_share": 0.528,
+     "thing_share": 0.076,
+     "one_plane": false,
+     "median_m": 3.89
+    },
+    "RF_Cam_Story_07_silhouette": {
+     "miss": 0.083,
+     "objects": 7,
+     "top_object": "RF_clerk_office_WallCore_wall-east-up-back",
+     "top_share": 0.312,
+     "plane_share": 0.771,
+     "thing_share": 0.167,
+     "one_plane": false,
+     "median_m": 3.51
+    },
+    "s3_hollin_choice": {
+     "miss": 0.111,
+     "objects": 9,
+     "top_object": "RF_clerk_office_Floor_loft-floor_Floor_boards",
+     "top_share": 0.312,
+     "plane_share": 0.347,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 5.14
+    }
+   }
+  },
+  "materials": {
+   "objects": 58,
+   "materials": 26,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 1.5
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/endless-temple/clerk-office.json",
+  "ops": 51,
+  "done": 51,
+  "failed": [],
+  "notes": [
+   "op 49: RF_Cam_Fix_Desk films story frame 1, like RF_Cam_Story_02_entrance, the nearest camera",
+   "op 50: RF_Cam_Fix_RainWindow films story frame 1, like RF_Cam_Story_02_entrance, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_Desk",
+   "RF_Cam_Fix_RainWindow",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_low",
+   "RF_Cam_Story_07_silhouette",
+   "RF_Cam_Story_08_leading",
+   "RF_Cam_Wide",
+   "s3_clerk_office",
+   "s3_hollin_choice"
+  ],
+  "seconds": 67.1
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 251315927,
+ "polyhaven": [
+  {
+   "id": "fancy_picture_frame_02",
+   "type": "model",
+   "title": "Fancy Picture Frame 02",
+   "authors": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/fancy_picture_frame_02",
+   "in_catalogue": true,
+   "files": [
+    "fancy_picture_frame_02_1k.gltf"
+   ]
+  },
+  {
+   "id": "wooden_stool_01",
+   "type": "model",
+   "title": "Wooden Stool 01",
+   "authors": "Kuutti Siitonen",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wooden_stool_01",
+   "in_catalogue": true,
+   "files": [
+    "wooden_stool_01_1k.gltf"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "behind-the-peephole/coat-stand",
+   "section": "esc_comfy",
+   "file": "coat-stand.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "behind-the-peephole/lost-property-cabinet",
+   "section": "esc_comfy",
+   "file": "lost-property-cabinet.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-fall/names-board",
+   "section": "esc_comfy",
+   "file": "names-board.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "endless-temple/bookshelf",
+   "section": "esc_comfy",
+   "file": "bookshelf.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "endless-temple/candlestick",
+   "section": "esc_comfy",
+   "file": "candlestick.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "endless-temple/clerk-umbrella",
+   "section": "esc_comfy",
+   "file": "clerk-umbrella.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/clerks-chair",
+   "section": "esc_comfy",
+   "file": "clerks-chair.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "endless-temple/cuckoo-clock",
+   "section": "esc_comfy",
+   "file": "cuckoo-clock.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/loft-bell",
+   "section": "esc_comfy",
+   "file": "loft-bell.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/low-wooden-bench",
+   "section": "esc_comfy",
+   "file": "low-wooden-bench.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "endless-temple/pilgrim-lantern",
+   "section": "esc_comfy",
+   "file": "pilgrim-lantern.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/quill-pen",
+   "section": "esc_comfy",
+   "file": "quill-pen.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "endless-temple/reading-chair",
+   "section": "esc_comfy",
+   "file": "reading-chair.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/scribe-scroll",
+   "section": "esc_comfy",
+   "file": "scribe-scroll.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/teacup",
+   "section": "esc_comfy",
+   "file": "teacup.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "esc_rag_rug",
+   "section": "scp_sets",
+   "file": "esc_rag_rug.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "fancy_picture_frame_02",
+   "section": "polyhaven",
+   "file": "fancy_picture_frame_02_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/chart-table",
+   "section": "esc_comfy",
+   "file": "chart-table.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/harbour-book",
+   "section": "esc_comfy",
+   "file": "harbour-book.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/rope-coil",
+   "section": "esc_comfy",
+   "file": "rope-coil.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/tea-chest",
+   "section": "esc_comfy",
+   "file": "tea-chest.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "man-eater/heavy-wooden-desk",
+   "section": "esc_comfy",
+   "file": "heavy-wooden-desk.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/master-map",
+   "section": "esc_comfy",
+   "file": "master-map.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "people-of-the-bark/scroll-frame",
+   "section": "esc_comfy",
+   "file": "scroll-frame.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/guestbook",
+   "section": "esc_comfy",
+   "file": "guestbook.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wooden_stool_01",
+   "section": "polyhaven",
+   "file": "wooden_stool_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 49 objects, 396 triangles, 2 cameras",
+  "0s esc endless-temple/clerk-office: interior, 29 pieces, 6 props, 2 scenes, tier 3",
+  "7s prop RF_clerk_office_Prop_clerks-chair: 1 objects from clerks-chair.glb",
+  "8s prop RF_clerk_office_Prop_quill: 1 objects from quill-pen.glb",
+  "10s prop RF_clerk_office_Prop_loft-bell: 1 objects from loft-bell.glb",
+  "10s props: 3 swapped, 3 without a usable model",
+  "11s prop RF_clerk_office_Office_Candle: 1 objects from candlestick.glb",
+  "12s story: PROBLEM lore prop charter_words left out: conform: the surface under it is too steep; ok; wall not flat under a corner",
+  "17s story: PROBLEM lore prop storm_page left out: surface under it steps 72 mm (an edge); surface under it steps 73 mm (an edge); surface under it steps 75 mm (an edge); surface under it steps 79 mm (an edge)",
+  "17s interface: found 0 devices: ",
+  "17s storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "17s storycam: set 8.6 x 6.6 x 8.6 m, interior, floor -0.01; 0 doors, 2 entries, 2 lights, 0 lamps, 0 mirrors",
+  "20s storycam: placed 8 of 16 shots (1241 rays)",
+  "22s checks: 14 cameras looked through, 0 re-aimed, 0 left out",
+  "22s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "22s patch 0 hide 1 objects with what hangs on them (1): RF_clerk_office_PropSolid_quill",
+  "23s prop RF_Fix_Quill_1: 1 objects from quill-pen.glb",
+  "23s patch 1 add_model 1 copies of prop endless-temple/quill-pen, 0.16 x 0.18 x 0.17 m: RF_Fix_Quill_1",
+  "23s patch 2 rotate RF_Fix_Quill_1 euler [-47.9, 0.4, -0.2]",
+  "23s patch 3 drop 1 of 1 objects stand: RF_Fix_Quill_1",
+  "23s patch 4 duplicate 7 copies of RF_clerk_office_Wall_x-408_-300_p_Skirt_Moulding: RF_Fix_Skirt_1, RF_Fix_Skirt_2, RF_Fix_Skirt_3, RF_Fix_Skirt_4 and 3 more",
+  "23s patch 5 move bo-rain-window by [-0.05, 0, 0]",
+  "26s prop RF_Fix_DayBoard_1: 1 objects from names-board.glb",
+  "26s patch 6 add_model 2 copies of prop dr-tox-fall/names-board, 1.42 x 0.09 x 1.05 m: RF_Fix_DayBoard_1, RF_Fix_DayBoard_2",
+  "28s prop RF_Fix_ShelfW_1: 1 objects from bookshelf.glb",
+  "28s patch 7 add_model 1 copies of prop endless-temple/bookshelf, 1.89 x 0.75 x 2.60 m: RF_Fix_ShelfW_1",
+  "28s patch 8 add_model 2 copies of prop endless-temple/bookshelf, 1.96 x 0.78 x 2.70 m: RF_Fix_ShelfNE_1, RF_Fix_ShelfNE_2",
+  "32s prop RF_Fix_Cabinet_1: 1 objects from lost-property-cabinet.glb",
+  "33s patch 9 add_model 1 copies of prop behind-the-peephole/lost-property-cabinet, 0.52 x 1.06 x 2.00 m: RF_Fix_Cabinet_1",
+  "36s prop RF_Fix_Map_1: 1 objects from master-map.glb",
+  "36s patch 10 add_model 1 copies of prop missing-campsites/master-map, 0.10 x 1.30 x 0.99 m: RF_Fix_Map_1",
+  "40s prop RF_Fix_Chest_1: 1 objects from tea-chest.glb",
+  "40s patch 11 add_model 1 copies of prop lord-of-the-sea/tea-chest, 0.53 x 0.80 x 0.60 m: RF_Fix_Chest_1",
+  "43s prop RF_Fix_ChartTable_1: 1 objects from chart-table.glb",
+  "43s patch 12 add_model 1 copies of prop lord-of-the-sea/chart-table, 0.86 x 1.27 x 1.25 m: RF_Fix_ChartTable_1",
+  "43s prop RF_Fix_Stool_1: 1 objects from wooden_stool_01_1k.gltf",
+  "43s patch 13 add_model 1 copies of prop wooden_stool_01, 0.69 x 0.71 x 0.55 m: RF_Fix_Stool_1",
+  "44s prop RF_Fix_Bench_1: 1 objects from low-wooden-bench.glb",
+  "44s patch 14 add_model 1 copies of prop endless-temple/low-wooden-bench, 0.42 x 1.30 x 0.34 m: RF_Fix_Bench_1",
+  "47s prop RF_Fix_Desk_1: 1 objects from heavy-wooden-desk.glb",
+  "47s patch 15 add_model 1 copies of prop man-eater/heavy-wooden-desk, 1.70 x 1.00 x 0.79 m: RF_Fix_Desk_1",
+  "48s prop RF_Fix_DeskChair_1: 1 objects from reading-chair.glb",
+  "48s patch 16 add_model 1 copies of prop endless-temple/reading-chair, 0.88 x 1.02 x 1.35 m: RF_Fix_DeskChair_1",
+  "50s prop RF_Fix_Recorder_1: 1 objects from scroll-frame.glb",
+  "50s patch 17 add_model 1 copies of prop people-of-the-bark/scroll-frame, 0.57 x 0.44 x 0.44 m: RF_Fix_Recorder_1",
+  "51s prop RF_Fix_Ledger_1: 1 objects from harbour-book.glb",
+  "51s patch 18 add_model 1 copies of prop lord-of-the-sea/harbour-book, 0.41 x 0.45 x 0.13 m: RF_Fix_Ledger_1",
+  "53s prop RF_Fix_Ledger2_1: 1 objects from guestbook.glb",
+  "53s patch 19 add_model 1 copies of prop stuffed-ones/guestbook, 0.36 x 0.29 x 0.07 m: RF_Fix_Ledger2_1",
+  "54s prop RF_Fix_Scroll_1: 1 objects from scribe-scroll.glb",
+  "54s patch 20 add_model 1 copies of prop endless-temple/scribe-scroll, 0.53 x 0.42 x 0.07 m: RF_Fix_Scroll_1",
+  "55s patch 21 add_model 1 copies of prop endless-temple/candlestick, 0.36 x 0.37 x 0.24 m: RF_Fix_DeskCandle_1",
+  "56s prop RF_Fix_Cup_1: 1 objects from teacup.glb",
+  "56s patch 22 add_model 1 copies of prop endless-temple/teacup, 0.15 x 0.15 x 0.08 m: RF_Fix_Cup_1",
+  "72s prop RF_Fix_Rug_1: 1 objects from esc_rag_rug.glb",
+  "72s patch 23 add_model 1 copies of prop esc_rag_rug, 1.80 x 1.80 x 0.11 m: RF_Fix_Rug_1",
+  "74s prop RF_Fix_CoatStand_1: 1 objects from coat-stand.glb",
+  "75s patch 24 add_model 1 copies of prop behind-the-peephole/coat-stand, 0.67 x 0.67 x 1.80 m: RF_Fix_CoatStand_1",
+  "77s prop RF_Fix_Umbrella_1: 1 objects from clerk-umbrella.glb",
+  "77s patch 25 add_model 1 copies of prop endless-temple/clerk-umbrella, 0.89 x 0.95 x 0.92 m: RF_Fix_Umbrella_1",
+  "77s patch 26 rotate RF_Fix_Umbrella_1 euler [35, -12.5, -4]",
+  "81s patch 27 drop 1 of 1 objects stand: RF_Fix_Umbrella_1",
+  "83s prop RF_Fix_Clock_1: 1 objects from cuckoo-clock.glb",
+  "83s patch 28 add_model 1 copies of prop endless-temple/cuckoo-clock, 0.39 x 0.33 x 0.72 m: RF_Fix_Clock_1",
+  "84s prop RF_Fix_Picture_1: 2 objects from fancy_picture_frame_02_1k.gltf",
+  "84s patch 29 add_model 1 copies of prop fancy_picture_frame_02, 0.69 x 0.09 x 0.80 m: RF_Fix_Picture_1",
+  "84s patch 30 duplicate 1 copies of RF_clerk_office_Solid_loft-rail: RF_Fix_BellBeam_1",
+  "84s patch 31 scale RF_Fix_BellBeam_1 by [2.5, 1.21, 0.24]",
+  "84s patch 32 add_model 1 copies of prop endless-temple/bookshelf, 1.38 x 0.55 x 1.90 m: RF_Fix_LoftShelf_1",
+  "84s patch 33 add_model 2 copies of prop lord-of-the-sea/tea-chest, 0.70 x 0.47 x 0.52 m: RF_Fix_LoftChest_1, RF_Fix_LoftChest_2",
+  "84s patch 34 move RF_clerk_office_Book_day-book-loft_Boards, RF_clerk_office_Book_day-book-loft_Pages by [0, 0, 0.518]",
+  "84s patch 35 add_model 1 copies of prop missing-campsites/master-map, 1.30 x 0.10 x 0.99 m: RF_Fix_LoftMap_1",
+  "86s prop RF_Fix_LoftLantern_1: 1 objects from pilgrim-lantern.glb",
+  "86s patch 36 add_model 1 copies of prop endless-temple/pilgrim-lantern, 0.18 x 0.17 x 0.36 m: RF_Fix_LoftLantern_1",
+  "86s patch 37 add_model 1 copies of prop endless-temple/low-wooden-bench, 0.48 x 1.50 x 0.39 m: RF_Fix_LoftBench_1",
+  "87s prop RF_Fix_Rope_1: 1 objects from rope-coil.glb",
+  "88s patch 38 add_model 1 copies of prop lord-of-the-sea/rope-coil, 0.80 x 0.79 x 0.07 m: RF_Fix_Rope_1",
+  "88s patch 39 light_set lt-s3_clerk_office-candle",
+  "88s patch 40 light_add RF_Fix_Light_WindowFill AREA 35",
+  "88s patch 41 light_add RF_Fix_Light_RoomFill AREA 110",
+  "88s patch 42 light_add RF_Fix_Light_DeskGlow POINT 14",
+  "88s patch 43 light_add RF_Fix_Light_LoftGlow POINT 18",
+  "88s patch 44 light_add RF_Fix_Light_LoftFill AREA 70",
+  "88s patch 45 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted",
+  "88s patch 46 camera_pose RF_Cam_Story_04_low: position 1 of 3 accepted",
+  "88s patch 47 camera_pose RF_Cam_Group: position 1 of 3 accepted",
+  "88s patch 48 camera_pose RF_Cam_Story_08_leading: position 1 of 3 accepted",
+  "89s patch 49 camera_add RF_Cam_Fix_Desk: position 1 of 3 accepted",
+  "89s patch 50 camera_add RF_Cam_Fix_RainWindow: position 1 of 3 accepted",
+  "89s patch clerk-office.json: 51 of 51 ops done, 0 failed",
+  "91s saved refined.blend: 396 -> 479941 triangles, 78 objects added"
+ ]
+}
