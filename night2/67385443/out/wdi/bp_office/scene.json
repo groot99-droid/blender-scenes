@@ -1,0 +1,117 @@
+{
+  "id": "bp_office",
+  "prefix": "bo",
+  "name": "Company Office",
+  "zoneId": "bp_office",
+  "profile": "medium",
+  "kind": "interior",
+  "biome": "house",
+  "dark": false,
+  "size": { "w": 18, "h": 11 },
+  "notes": "Two rooms split by a wall. Company store: counter with a hiding spot behind it, empty shelves. Manager's office: payroll ledger open at a torn page, the safe, the map table, the dead telephone, a wardrobe, the strongroom door (body spot). Door south. Round 8 (8K): the store shelves and the telephone stand in front of their walls; wall shelves, a barrel and crates in the store, a bench and a lamp table for the queue; a chair behind the desk, a cupboard, a window and a coat rack in the office.",
+  "worldRef": "4.10",
+  "portals": [
+    {
+      "id": "bo.door",
+      "from": "bp_office",
+      "x": 8,
+      "y": 10,
+      "kind": "door",
+      "to": "bp_camp",
+      "toSpawn": "office",
+      "oneWay": false,
+      "lock": null,
+      "window": null,
+      "noise": "door",
+      "elevationDelta": 0,
+      "minProfile": "medium",
+      "ships": "V1"
+    }
+  ],
+  "spawns": [{ "id": "door", "x": 8, "y": 9, "z": 0, "facing": "n" }],
+  "spots": [
+    {
+      "id": "bo.behind_counter",
+      "kind": "hide",
+      "variant": "behindCounter",
+      "x": 7,
+      "y": 4,
+      "childOnly": false
+    },
+    {
+      "id": "bo.wardrobe",
+      "kind": "hide",
+      "variant": "wardrobe",
+      "x": 16,
+      "y": 8,
+      "childOnly": false
+    },
+    {
+      "id": "bo.strongroom",
+      "kind": "body",
+      "variant": "strongroom",
+      "x": 12,
+      "y": 1,
+      "childOnly": false
+    }
+  ],
+  "props": [
+    { "id": "bo.shelves", "kind": "decor", "x": 2, "y": 1 },
+    { "id": "bo.ledger_desk", "kind": "decor", "x": 13, "y": 3 },
+    { "id": "bo.safe", "kind": "decor", "x": 16, "y": 1 },
+    {
+      "id": "bo.map_table",
+      "kind": "decor",
+      "x": 11,
+      "y": 6,
+      "footprint": { "x": 11, "y": 6, "w": 2, "h": 2 }
+    },
+    { "id": "bo.telephone", "kind": "decor", "x": 10, "y": 1 },
+    { "id": "bo.wall_shelf_0", "kind": "dressing", "x": 4, "y": 1 },
+    { "id": "bo.wall_shelf_1", "kind": "dressing", "x": 6, "y": 1 },
+    { "id": "bo.barrel", "kind": "dressing", "x": 8, "y": 1 },
+    { "id": "bo.side_table", "kind": "dressing", "x": 1, "y": 5 },
+    { "id": "bo.bench", "kind": "dressing", "x": 1, "y": 8 },
+    { "id": "bo.crates", "kind": "dressing", "x": 3, "y": 9 },
+    { "id": "bo.sacks", "kind": "dressing", "x": 6, "y": 9 },
+    { "id": "bo.chair", "kind": "dressing", "x": 14, "y": 3 },
+    { "id": "bo.cupboard", "kind": "dressing", "x": 14, "y": 1 },
+    { "id": "bo.window", "kind": "dressing", "x": 15, "y": 1 },
+    { "id": "bo.coat_rack", "kind": "dressing", "x": 16, "y": 5 },
+    { "id": "bo.bank_counter", "kind": "bank", "x": 9, "y": 5 },
+    { "id": "bo.hq_office", "kind": "hq", "x": 9, "y": 6 },
+    { "id": "bo.bed", "kind": "bed", "x": 1, "y": 1 }
+  ],
+  "gates": [],
+  "paths": [],
+  "lights": [
+    { "id": "bo.lt_desk_lamp", "kind": "lamp", "x": 13, "y": 3, "radiusTiles": 2 },
+    { "id": "bo.lt_store_lamp", "kind": "lamp", "x": 1, "y": 5, "radiusTiles": 2.5 }
+  ],
+  "grid": [
+    "##################",
+    "#.#.#.#.###.B.####",
+    "#........#.......#",
+    "#........#...##..#",
+    "#.#####H.#.......#",
+    "##.......#......##",
+    "#........#.##....#",
+    "#..........##....#",
+    "##..............H#",
+    "#..#..#.S........#",
+    "########D#########"
+  ],
+  "material": [
+    "WWWWWWWWWWWWWWWWWW",
+    "WwPwPwPwPWPwWwPPPW",
+    "WwwwwwwwwWwwwwwwwW",
+    "WwwwwwwwwWwwwPPwwW",
+    "WwKKKKKKwWwwwwwwwW",
+    "WPwwwwwwwPwwwwwwPW",
+    "WwwwwwwwwPwPPwwwwW",
+    "WwwwwwwwwwwPPwwwwW",
+    "WPwwwwwwwwwwwwwwWW",
+    "WwwPwwPdddwwwwwwwW",
+    "WWWWWWWWWWWWWWWWWW"
+  ]
+}
