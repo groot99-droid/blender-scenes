@@ -1,0 +1,118 @@
+{
+  "assets": [
+    {
+      "name": "platform-drift",
+      "glb": "models/memory-platform.glb",
+      "target_height_m": 4.0,
+      "location": [
+        70,
+        40,
+        150
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        20
+      ],
+      "ground": false
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "first-light",
+      "type": "POINT",
+      "location": [
+        0,
+        60,
+        188
+      ],
+      "energy": 4000000.0,
+      "size": 4
+    },
+    {
+      "name": "sun-flare",
+      "type": "SUN",
+      "location": [
+        -60,
+        60,
+        180
+      ],
+      "energy": 2.5,
+      "size": 1,
+      "rotation_deg": [
+        40,
+        0,
+        -30
+      ]
+    },
+    {
+      "name": "moon-tear",
+      "type": "SUN",
+      "location": [
+        60,
+        60,
+        180
+      ],
+      "energy": 1.2,
+      "size": 1,
+      "rotation_deg": [
+        40,
+        0,
+        30
+      ]
+    },
+    {
+      "name": "rim",
+      "type": "SUN",
+      "location": [
+        0,
+        200,
+        150
+      ],
+      "energy": 0.6,
+      "size": 1,
+      "rotation_deg": [
+        -60,
+        0,
+        180
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      0,
+      -60,
+      121.5
+    ],
+    "look_at": [
+      0,
+      60,
+      185
+    ],
+    "lens_mm": 24
+  },
+  "world": {
+    "color": [
+      0.051,
+      0.055,
+      0.078
+    ],
+    "strength": 0.05
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s_first_light.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s_first_light.blend",
+    "glb": "s_first_light.glb",
+    "include_floor": false
+  }
+}
