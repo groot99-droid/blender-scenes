@@ -1,0 +1,159 @@
+{
+ "scene": "second_floor",
+ "family": "grocery",
+ "title": "The grocery's mezzanine",
+ "fixes": [],
+ "added": [],
+ "props": [
+  {
+   "id": "cup",
+   "type": "mug",
+   "status": "placed",
+   "objects": [
+    "RF_second_floor_Story_cup"
+   ],
+   "mode": "on",
+   "at": [
+    -21.34,
+    19.086,
+    0.785
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "a cup on a caf\u00e9 table",
+   "seconds": 7.4
+  },
+  {
+   "id": "receipt",
+   "type": "receipt",
+   "status": "placed",
+   "objects": [
+    "RF_second_floor_Story_receipt"
+   ],
+   "mode": "on",
+   "at": [
+    -21.688,
+    18.965,
+    0.785
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "a caf\u00e9 receipt",
+   "seconds": 4.6
+  },
+  {
+   "id": "closed",
+   "type": "poster",
+   "status": "placed",
+   "objects": [
+    "RF_second_floor_Story_closed"
+   ],
+   "mode": "wall",
+   "at": [
+    -20.971,
+    24.403,
+    2.6
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 1,
+   "what": "a CLOSED card on the caf\u00e9 shutter",
+   "seconds": 1.7
+  }
+ ],
+ "devices": [
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Display_Table_2_Goods",
+   "made": 0,
+   "center": [
+    -7.8,
+    33.68,
+    0.88
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Display_Table_2_Top",
+   "made": 0,
+   "center": [
+    -7.6,
+    34.0,
+    0.75
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Display_Table_1_Goods",
+   "made": 0,
+   "center": [
+    -7.3,
+    39.8,
+    1.19
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "lcd",
+   "obj": "Display_Table_1_Top",
+   "made": 0,
+   "center": [
+    -7.6,
+    40.0,
+    0.75
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "glass",
+   "focus": [
+    "col:Front_Glass_1",
+    "~Front_Glass"
+   ],
+   "resolved": "{'min': [-4.199999809265137, 23.799999237060547, 1.1000001430511475], 'max': [-4.0, 44.20000076293945, 3.200000047683716], 'label': 'collider Front_Glass_1'}"
+  },
+  {
+   "id": "cafe",
+   "focus": [
+    "col:Cafe_Shutter",
+    "~Cafe_Shutter"
+   ],
+   "resolved": "{'min': [-23.39999771118164, 22.799999237060547, 1.0999999046325684], 'max': [-17.799999237060547, 23.0, 2.5999999046325684], 'label': 'collider Cafe_Shutter'}"
+  },
+  {
+   "id": "cup",
+   "focus": [
+    "@prop:cup"
+   ],
+   "resolved": "['RF_second_floor_Story_cup']"
+  },
+  {
+   "id": "homeware",
+   "focus": [
+    "col:Homeware_Gondola_1",
+    "~Homeware"
+   ],
+   "resolved": "{'min': [-21.600000381469727, 31.0, 0.0], 'max': [-20.399999618530273, 42.0, 1.5], 'label': 'collider Homeware_Gondola_1'}"
+  },
+  {
+   "id": "lookout",
+   "focus": [
+    "Spot_lookout_1",
+    "~Spot_lookout"
+   ],
+   "resolved": "['Spot_lookout_1']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_entrance",
+  "RF_Cam_Story_02_reveal",
+  "RF_Cam_Story_03_insert"
+ ],
+ "seconds": 101.1
+}
