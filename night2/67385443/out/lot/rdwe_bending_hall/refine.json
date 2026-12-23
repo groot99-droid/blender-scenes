@@ -1,0 +1,806 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "rdwe",
+ "scene": "rdwe_bending_hall",
+ "tag": "rdwe_bending_hall",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/rdwe_bending_hall/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 15:36:16",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 7.2,
+  "measure_after": 0.0,
+  "checks": 20.1,
+  "patch": 50.2,
+  "pack": 0.0,
+  "save": 0.9,
+  "total": 78.6
+ },
+ "tris_before": {
+  "objects": 35,
+  "tris": 7404,
+  "tris_with_instances": 7404
+ },
+ "script": "/workspace/job/refine/lot/rdwe/refine_rdwe.py",
+ "refine": {
+  "changed": [
+   "116 faces in 13 of the scene's own meshes set back by 0.4 mm or a little more where two boxes of one prop shared a plane (such patches render black); RF_RDWE_SPLIT=0 leaves them",
+   "cameras turned away from a near wall or a single flat surface: RF_Cam_Group",
+   "90 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets), drifted against the walls",
+   "3 switch and socket plates on the walls",
+   "surface life spliced into 13 of the scene's 14 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "1489 grains of grit and fluff along the foot of the walls, bunched in the corners",
+   "arrises rounded on 8 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 20 left: scaled, smooth or soft things)",
+   "dust laid on 2 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+   "13 cardboard cartons against the walls (open or taped, some stacked)",
+   "walked paths worn into 1 floor materials (a mask image of the shortest ways from the arrival point to every door and spot)",
+   "4 faceted round objects of the scene (lamp bases, vases, bowls) shaded smooth",
+   "film light: the world's fill cut to 35% so the scene's own lamps model the room",
+   "story round: 0 lore props, 0 devices, 4 story cameras (8 RF_Cam_* in all) from 5 beats of rdwe/story/rdwe_bending_hall.json",
+   "4 potted plants made of balls swapped for ph/potted_plant_01 (Poly Haven, CC0; the originals are in RF_replaced)"
+  ],
+  "kept": [
+   "camera 1_arrival",
+   "camera 2_wide",
+   "camera 3_detail",
+   "camera plan",
+   "16 lights of the scene (its own light set, as saved)",
+   "every door, DoorLeaf_, Link_ and Arrive_ (no true exit: the exits stay fixed), the rooms' angles and distortions, the Art, Doors and Layout collections"
+  ],
+  "cameras": [
+   "RF_Cam_Wide",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Detail"
+  ],
+  "lights": [
+   {
+    "name": "Fill_0",
+    "kind": "AREA",
+    "role": "key (the scene's own)",
+    "watts": 40.0
+   }
+  ],
+  "notes": [
+   "scene read: 28 Art meshes, 14 materials, 25 colliders from COL_ objects (10 wall, 1 floor, 1 ceiling, 13 furniture boxes), 6 layout points, 16 lights that render, 4 cameras",
+   "a room that is wrong on purpose: no joinery added along its walls, its angles and proportions left exactly as built",
+   "story devices found: ",
+   "story prop tally (chalk) left out: no surface near decor_Trick_Lap_Plaque took it without touching something",
+   "story beat tally: its focus @prop:tally is not in the file (a prop left out?)",
+   "story beat place (establishing) has no shot: establishing: closed frame x24, a blank wall x24, against or inside geometry x20",
+   "story beat core (dutch) has no shot: dutch: focus not in the file; reveal: focus not in the file; low: focus not in the file",
+   "left out: replacing the rest of the rooms' furniture with catalogue models, soft furnishings, lettering (none of the rooms checked uses a pixel font)"
+  ],
+  "checks": {
+   "story_props": {
+    "tally": "not placed"
+   },
+   "story": {
+    "beats": 5,
+    "props": 0,
+    "cameras": [
+     "RF_Cam_Story_01_insert",
+     "RF_Cam_Story_02_leading",
+     "RF_Cam_Story_03_high",
+     "RF_Cam_Story_04_reveal"
+    ],
+    "rf_cameras": 8,
+    "hazards": []
+   }
+  }
+ },
+ "added_objects": 136,
+ "cameras": {
+  "kept": [
+   "1_arrival",
+   "2_wide",
+   "3_detail",
+   "plan"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_02_leading",
+   "RF_Cam_Story_03_high",
+   "RF_Cam_Story_04_reveal",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 154,
+  "tris": 288508,
+  "tris_with_instances": 318288
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 12,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.493,
+     "objects": 9,
+     "top_object": "decor_Trick_Lap_Cover",
+     "top_share": 0.188,
+     "plane_share": 0.278,
+     "thing_share": 0.188,
+     "one_plane": false,
+     "median_m": 2.59
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.458,
+     "objects": 13,
+     "top_object": "Ceil_Plaster",
+     "top_share": 0.09,
+     "plane_share": 0.16,
+     "thing_share": 0.069,
+     "one_plane": false,
+     "median_m": 4.52
+    },
+    "RF_Cam_Group": {
+     "miss": 0.549,
+     "objects": 12,
+     "top_object": "Wall_Violet",
+     "top_share": 0.174,
+     "plane_share": 0.188,
+     "thing_share": 0.076,
+     "one_plane": false,
+     "median_m": 5.0
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.653,
+     "objects": 9,
+     "top_object": "Wall_Violet",
+     "top_share": 0.125,
+     "plane_share": 0.125,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 3.84
+    },
+    "1_arrival": {
+     "miss": 0.639,
+     "objects": 13,
+     "top_object": "Wall_Lilac",
+     "top_share": 0.076,
+     "plane_share": 0.16,
+     "thing_share": 0.062,
+     "one_plane": false,
+     "median_m": 3.69
+    },
+    "2_wide": {
+     "miss": 0.576,
+     "objects": 13,
+     "top_object": "Ceil_Plaster",
+     "top_share": 0.104,
+     "plane_share": 0.111,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 4.37
+    },
+    "3_detail": {
+     "miss": 0.562,
+     "objects": 9,
+     "top_object": "Wall_Lilac",
+     "top_share": 0.139,
+     "plane_share": 0.167,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 3.93
+    },
+    "RF_Cam_Story_01_insert": {
+     "miss": 0.41,
+     "objects": 2,
+     "top_object": "decor_Trick_Lap_Plaque",
+     "top_share": 0.347,
+     "plane_share": 0.59,
+     "thing_share": 0.347,
+     "one_plane": true,
+     "median_m": 1.26
+    },
+    "RF_Cam_Story_02_leading": {
+     "miss": 0.639,
+     "objects": 13,
+     "top_object": "decor_Runner_N",
+     "top_share": 0.083,
+     "plane_share": 0.16,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 5.31
+    },
+    "RF_Cam_Story_03_high": {
+     "miss": 0.646,
+     "objects": 8,
+     "top_object": "DoorLeaf_start",
+     "top_share": 0.167,
+     "plane_share": 0.278,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 2.76
+    },
+    "RF_Cam_Story_04_reveal": {
+     "miss": 0.5,
+     "objects": 11,
+     "top_object": "Wall_Lilac",
+     "top_share": 0.208,
+     "plane_share": 0.243,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 5.2
+    },
+    "plan": {
+     "miss": 0.701,
+     "objects": 9,
+     "top_object": "Ceil_Plaster",
+     "top_share": 0.069,
+     "plane_share": 0.215,
+     "thing_share": 0.062,
+     "one_plane": false,
+     "median_m": 39.96
+    }
+   }
+  },
+  "materials": {
+   "objects": 155,
+   "materials": 38,
+   "fallback_given": {
+    "count": 1,
+    "list": [
+     {
+      "object": "RF_RdweBendingHall_Grit",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 1,
+    "list": [
+     {
+      "material": "Void",
+      "why": "base colour is black, no texture, no emission",
+      "objects": 1,
+      "for_example": [
+       "Void"
+      ]
+     }
+    ]
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [
+   "1 materials can only render black, first: Void"
+  ],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 20.1
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/lot/rdwe_bending_hall.json",
+  "ops": 46,
+  "done": 46,
+  "failed": [],
+  "notes": [
+   "op 10: RF_Fix_ClubChair_1: nothing below it within 20 m, not moved",
+   "op 18: RF_Fix_LongClock_1: nothing below it within 20 m, not moved",
+   "op 23: RF_Fix_MaidsTrolley_1: nothing below it within 20 m, not moved"
+  ],
+  "cameras_rendering": [
+   "1_arrival",
+   "2_wide",
+   "3_detail",
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_SouthHall",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_02_leading",
+   "RF_Cam_Story_04_reveal",
+   "RF_Cam_Wide"
+  ],
+  "seconds": 50.1
+ },
+ "unpacked_images": [],
+ "linked_libraries": [
+  "/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/vintage_grandfather_clock_01/vintage_grandfather_clock_01_1k.blend"
+ ],
+ "refined_bytes": 68038557,
+ "polyhaven": [
+  {
+   "id": "antique_ceramic_vase_01",
+   "type": "model",
+   "title": "Antique Ceramic Vase 01",
+   "authors": "James Ray Cock",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/antique_ceramic_vase_01",
+   "in_catalogue": true,
+   "files": [
+    "antique_ceramic_vase_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "brass_vase_01",
+   "type": "model",
+   "title": "Brass Vase 01",
+   "authors": "Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/brass_vase_01",
+   "in_catalogue": true,
+   "files": [
+    "brass_vase_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "ClassicConsole_01",
+   "type": "model",
+   "title": "Classic Console 01",
+   "authors": "Kirill Sannikov",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/ClassicConsole_01",
+   "in_catalogue": true,
+   "files": [
+    "ClassicConsole_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "fancy_picture_frame_02",
+   "type": "model",
+   "title": "Fancy Picture Frame 02",
+   "authors": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/fancy_picture_frame_02",
+   "in_catalogue": true,
+   "files": [
+    "fancy_picture_frame_02_1k.gltf"
+   ]
+  },
+  {
+   "id": "GothicCabinet_01",
+   "type": "model",
+   "title": "Gothic Cabinet 01",
+   "authors": "Kirill Sannikov",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/GothicCabinet_01",
+   "in_catalogue": true,
+   "files": [
+    "GothicCabinet_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "GothicCommode_01",
+   "type": "model",
+   "title": "Gothic Commode 01",
+   "authors": "Kirill Sannikov",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/GothicCommode_01",
+   "in_catalogue": true,
+   "files": [
+    "GothicCommode_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "GreenChair_01",
+   "type": "model",
+   "title": "Green Chair 01",
+   "authors": "Kirill Sannikov",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/GreenChair_01",
+   "in_catalogue": true,
+   "files": [
+    "GreenChair_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "hanging_picture_frame_03",
+   "type": "model",
+   "title": "Hanging Picture Frame 03",
+   "authors": "James Ray Cock",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/hanging_picture_frame_03",
+   "in_catalogue": true,
+   "files": [
+    "hanging_picture_frame_03_1k.gltf"
+   ]
+  },
+  {
+   "id": "mantel_clock_01",
+   "type": "model",
+   "title": "Mantel Clock 01",
+   "authors": "Yann Kervran, Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/mantel_clock_01",
+   "in_catalogue": true,
+   "files": [
+    "mantel_clock_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "marble_bust_01",
+   "type": "model",
+   "title": "Marble Bust 01",
+   "authors": "Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/marble_bust_01",
+   "in_catalogue": true,
+   "files": [
+    "marble_bust_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "ornate_mirror_01",
+   "type": "model",
+   "title": "Ornate Mirror 01",
+   "authors": "James Ray Cock",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/ornate_mirror_01",
+   "in_catalogue": true,
+   "files": [
+    "ornate_mirror_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "side_table_tall_01",
+   "type": "model",
+   "title": "Side Table Tall 01",
+   "authors": "James Ray Cock",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/side_table_tall_01",
+   "in_catalogue": true,
+   "files": [
+    "side_table_tall_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "vintage_grandfather_clock_01",
+   "type": "model",
+   "title": "Vintage Grandfather Clock 01",
+   "authors": "Yann Kervran, James Ray Cock",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/vintage_grandfather_clock_01",
+   "in_catalogue": true,
+   "files": [
+    "vintage_grandfather_clock_01_1k.blend"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "ClassicConsole_01",
+   "section": "polyhaven",
+   "file": "ClassicConsole_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 2
+  },
+  {
+   "id": "GothicCabinet_01",
+   "section": "polyhaven",
+   "file": "GothicCabinet_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "GothicCommode_01",
+   "section": "polyhaven",
+   "file": "GothicCommode_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 2
+  },
+  {
+   "id": "GreenChair_01",
+   "section": "polyhaven",
+   "file": "GreenChair_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 8
+  },
+  {
+   "id": "antique_ceramic_vase_01",
+   "section": "polyhaven",
+   "file": "antique_ceramic_vase_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 6
+  },
+  {
+   "id": "behind-the-peephole/chandelier",
+   "section": "esc_comfy",
+   "file": "chandelier.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 8
+  },
+  {
+   "id": "behind-the-peephole/lobby-armchair",
+   "section": "esc_comfy",
+   "file": "lobby-armchair.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "behind-the-peephole/luggage-trolley",
+   "section": "esc_comfy",
+   "file": "luggage-trolley.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "behind-the-peephole/maids-trolley",
+   "section": "esc_comfy",
+   "file": "maids-trolley.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "behind-the-peephole/telephone",
+   "section": "esc_comfy",
+   "file": "telephone.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "behind-the-peephole/valet-door",
+   "section": "esc_comfy",
+   "file": "valet-door.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 18
+  },
+  {
+   "id": "brass_vase_01",
+   "section": "polyhaven",
+   "file": "brass_vase_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 4
+  },
+  {
+   "id": "fancy_picture_frame_02",
+   "section": "polyhaven",
+   "file": "fancy_picture_frame_02_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 12
+  },
+  {
+   "id": "hanging_picture_frame_03",
+   "section": "polyhaven",
+   "file": "hanging_picture_frame_03_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 12
+  },
+  {
+   "id": "mantel_clock_01",
+   "section": "polyhaven",
+   "file": "mantel_clock_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "marble_bust_01",
+   "section": "polyhaven",
+   "file": "marble_bust_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "ornate_mirror_01",
+   "section": "polyhaven",
+   "file": "ornate_mirror_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 3
+  },
+  {
+   "id": "ph/potted_plant_01",
+   "section": "library",
+   "file": "potted_plant_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 4
+  },
+  {
+   "id": "ph/potted_plant_02",
+   "section": "library",
+   "file": "potted_plant_02.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 3
+  },
+  {
+   "id": "ph/sofa_03",
+   "section": "library",
+   "file": "sofa_03.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 2
+  },
+  {
+   "id": "side_table_tall_01",
+   "section": "polyhaven",
+   "file": "side_table_tall_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 7
+  },
+  {
+   "id": "vintage_grandfather_clock_01",
+   "section": "polyhaven",
+   "file": "vintage_grandfather_clock_01_1k.blend",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "wdi_item/field_bag",
+   "section": "library",
+   "file": "field_bag.glb",
+   "source": "props_new/assets.json",
+   "licence": "owner's own (Meshy, owner's account); CREDITS row needed",
+   "count": 1
+  },
+  {
+   "id": "wdi_item/medical_bag",
+   "section": "library",
+   "file": "medical_bag.glb",
+   "source": "props_new/assets.json",
+   "licence": "owner's own (Meshy, owner's account); CREDITS row needed",
+   "count": 1
+  }
+ ],
+ "warnings": [
+  "checks: 1 materials can only render black, first: Void",
+  "the file links 1 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/vintage_grandfather_clock_01/vintage_grandfather_clock_01_1k.blend"
+ ],
+ "log": [
+  "0s built scene: 116 objects, 7404 triangles, 4 cameras",
+  "0s note: scene read: 28 Art meshes, 14 materials, 25 colliders from COL_ objects (10 wall, 1 floor, 1 ceiling, 13 furniture boxes), 6 layout points, 16 lights that render, 4 cameras",
+  "0s note: a room that is wrong on purpose: no joinery added along its walls, its angles and proportions left exactly as built",
+  "0s changed: 116 faces in 13 of the scene's own meshes set back by 0.4 mm or a little more where two boxes of one prop shared a plane (such patches render black); RF_RDWE_SPLIT=0 leaves them",
+  "1s changed: cameras turned away from a near wall or a single flat surface: RF_Cam_Group",
+  "1s changed: 90 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets), drifted against the walls",
+  "1s changed: 3 switch and socket plates on the walls",
+  "1s changed: surface life spliced into 13 of the scene's 14 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "1s changed: 1489 grains of grit and fluff along the foot of the walls, bunched in the corners",
+  "1s changed: arrises rounded on 8 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 20 left: scaled, smooth or soft things)",
+  "1s changed: dust laid on 2 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+  "1s changed: 13 cardboard cartons against the walls (open or taped, some stacked)",
+  "2s changed: walked paths worn into 1 floor materials (a mask image of the shortest ways from the arrival point to every door and spot)",
+  "2s changed: 4 faceted round objects of the scene (lamp bases, vases, bowls) shaded smooth",
+  "2s changed: film light: the world's fill cut to 35% so the scene's own lamps model the room",
+  "2s interface: found 0 devices: ",
+  "2s note: story devices found: ",
+  "3s note: story prop tally (chalk) left out: no surface near decor_Trick_Lap_Plaque took it without touching something",
+  "3s note: story beat tally: its focus @prop:tally is not in the file (a prop left out?)",
+  "4s story: camera try place/establishing: 96 candidates, none, 0.5s",
+  "4s note: story beat place (establishing) has no shot: establishing: closed frame x24, a blank wall x24, against or inside geometry x20",
+  "5s story: camera try plaque/insert: 105 candidates, placed, 0.6s",
+  "5s story: camera try corridor/leading: 60 candidates, placed, 0.4s",
+  "5s note: story beat core (dutch) has no shot: dutch: focus not in the file; reveal: focus not in the file; low: focus not in the file",
+  "5s story: camera try start/reveal: 120 candidates, none, 0.3s",
+  "6s story: camera try start/high: 64 candidates, placed, 0.1s",
+  "6s story: camera try corridor/reveal: 120 candidates, placed, 0.4s",
+  "6s story: cameras: 4 story shots placed (budget 10, 4 kept)",
+  "6s changed: story round: 0 lore props, 0 devices, 4 story cameras (8 RF_Cam_* in all) from 5 beats of rdwe/story/rdwe_bending_hall.json",
+  "7s prop RF_RdweBendingHall_Prop_Plant_00: 4 objects from potted_plant_01.glb",
+  "7s changed: 4 potted plants made of balls swapped for ph/potted_plant_01 (Poly Haven, CC0; the originals are in RF_replaced)",
+  "7s note: left out: replacing the rest of the rooms' furniture with catalogue models, soft furnishings, lettering (none of the rooms checked uses a pixel font)",
+  "27s checks: 12 cameras looked through, 0 re-aimed, 0 left out",
+  "27s checks: 0 images relinked, 0 missing, 1 objects given a fallback material, 1 black materials",
+  "27s WARNING checks: 1 materials can only render black, first: Void",
+  "28s patch 0 hide 2 objects with what hangs on them (2): decor_Lap_Frames, decor_Lap_Pictures",
+  "28s patch 1 hide 13 objects with what hangs on them (13): RF_RdweBendingHall_Carton_01_0_0, RF_RdweBendingHall_Carton_01_0_1, RF_RdweBendingHall_Carton_02_0_0, RF_RdweBendingHall_Carton_02_1_0 and 9 more",
+  "28s patch 2 hide 90 objects with what hangs on them (90): RF_RdweBendingHall_Litter_000, RF_RdweBendingHall_Litter_001, RF_RdweBendingHall_Litter_002, RF_RdweBendingHall_Litter_003 and 86 more",
+  "30s prop RF_Fix_GuestDoor_1: 1 objects from valet-door.glb",
+  "32s patch 3 add_model 18 copies of prop behind-the-peephole/valet-door, 0.20 x 0.99 x 2.15 m: RF_Fix_GuestDoor_1, RF_Fix_GuestDoor_2, RF_Fix_GuestDoor_3, RF_Fix_GuestDoor_4 and 14 more",
+  "33s prop RF_Fix_Painting_1: 2 objects from fancy_picture_frame_02_1k.gltf",
+  "35s patch 4 add_model 12 copies of prop fancy_picture_frame_02, 0.10 x 0.77 x 0.90 m: RF_Fix_Painting_1, RF_Fix_Painting_2, RF_Fix_Painting_3, RF_Fix_Painting_4 and 8 more",
+  "35s prop RF_Fix_OvalPrint_1: 2 objects from hanging_picture_frame_03_1k.gltf",
+  "37s patch 5 add_model 12 copies of prop hanging_picture_frame_03, 0.04 x 0.50 x 0.65 m: RF_Fix_OvalPrint_1, RF_Fix_OvalPrint_2, RF_Fix_OvalPrint_3, RF_Fix_OvalPrint_4 and 8 more",
+  "38s prop RF_Fix_Settee_1: 1 objects from sofa_03.glb",
+  "38s patch 6 add_model 2 copies of library ph/sofa_03, 0.75 x 2.20 x 0.90 m: RF_Fix_Settee_1, RF_Fix_Settee_2",
+  "38s prop RF_Fix_Commode_1: 4 objects from GothicCommode_01_1k.gltf",
+  "39s patch 7 add_model 2 copies of prop GothicCommode_01, 0.46 x 0.94 x 0.95 m: RF_Fix_Commode_1, RF_Fix_Commode_2",
+  "39s prop RF_Fix_Console_1: 1 objects from ClassicConsole_01_1k.gltf",
+  "39s patch 8 add_model 2 copies of prop ClassicConsole_01, 1.38 x 0.53 x 0.85 m: RF_Fix_Console_1, RF_Fix_Console_2",
+  "40s prop RF_Fix_Mirror_1: 1 objects from ornate_mirror_01_1k.gltf",
+  "41s patch 9 add_model 3 copies of prop ornate_mirror_01, 0.04 x 0.75 x 1.15 m: RF_Fix_Mirror_1, RF_Fix_Mirror_2, RF_Fix_Mirror_3",
+  "42s prop RF_Fix_ClubChair_1: 1 objects from lobby-armchair.glb",
+  "44s patch 10 add_model 4 copies of prop behind-the-peephole/lobby-armchair, 0.98 x 0.92 x 0.92 m: RF_Fix_ClubChair_1, RF_Fix_ClubChair_2, RF_Fix_ClubChair_3, RF_Fix_ClubChair_4",
+  "45s prop RF_Fix_SideChair_1: 1 objects from GreenChair_01_1k.gltf",
+  "47s patch 11 add_model 8 copies of prop GreenChair_01, 0.66 x 0.67 x 1.05 m: RF_Fix_SideChair_1, RF_Fix_SideChair_2, RF_Fix_SideChair_3, RF_Fix_SideChair_4 and 4 more",
+  "47s prop RF_Fix_TallTable_1: 1 objects from side_table_tall_01_1k.gltf",
+  "49s patch 12 add_model 7 copies of prop side_table_tall_01, 0.43 x 0.43 x 0.85 m: RF_Fix_TallTable_1, RF_Fix_TallTable_2, RF_Fix_TallTable_3, RF_Fix_TallTable_4 and 3 more",
+  "49s prop RF_Fix_BrassVase_1: 1 objects from brass_vase_01_1k.gltf",
+  "51s patch 13 add_model 4 copies of prop brass_vase_01, 0.16 x 0.16 x 0.50 m: RF_Fix_BrassVase_1, RF_Fix_BrassVase_2, RF_Fix_BrassVase_3, RF_Fix_BrassVase_4",
+  "51s prop RF_Fix_BlueVase_1: 1 objects from antique_ceramic_vase_01_1k.gltf",
+  "54s patch 14 add_model 6 copies of prop antique_ceramic_vase_01, 0.21 x 0.21 x 0.36 m: RF_Fix_BlueVase_1, RF_Fix_BlueVase_2, RF_Fix_BlueVase_3, RF_Fix_BlueVase_4 and 2 more",
+  "56s prop RF_Fix_Telephone_1: 1 objects from telephone.glb",
+  "57s patch 15 add_model 1 copies of prop behind-the-peephole/telephone, 0.30 x 0.21 x 0.21 m: RF_Fix_Telephone_1",
+  "57s prop RF_Fix_Bust_1: 1 objects from marble_bust_01_1k.gltf",
+  "58s patch 16 add_model 1 copies of prop marble_bust_01, 0.26 x 0.29 x 0.50 m: RF_Fix_Bust_1",
+  "58s prop RF_Fix_MantelClock_1: 2 objects from mantel_clock_01_1k.gltf",
+  "59s patch 17 add_model 1 copies of prop mantel_clock_01, 0.13 x 0.36 x 0.17 m: RF_Fix_MantelClock_1",
+  "59s prop RF_Fix_LongClock_1: 8 objects from vintage_grandfather_clock_01_1k.blend",
+  "59s patch 18 add_model 1 copies of prop vintage_grandfather_clock_01, 1.42 x 0.96 x 2.10 m: RF_Fix_LongClock_1",
+  "60s prop RF_Fix_LinenCabinet_1: 5 objects from GothicCabinet_01_1k.gltf",
+  "60s patch 19 add_model 1 copies of prop GothicCabinet_01, 0.91 x 1.38 x 1.90 m: RF_Fix_LinenCabinet_1",
+  "62s prop RF_Fix_LuggageTrolley_1: 1 objects from luggage-trolley.glb",
+  "63s patch 20 add_model 1 copies of prop behind-the-peephole/luggage-trolley, 1.12 x 0.59 x 1.65 m: RF_Fix_LuggageTrolley_1",
+  "64s prop RF_Fix_LeatherBag_1: 1 objects from medical_bag.glb",
+  "64s patch 21 add_model 1 copies of library wdi_item/medical_bag, 0.46 x 0.48 x 0.34 m: RF_Fix_LeatherBag_1",
+  "64s prop RF_Fix_TravelBag_1: 1 objects from field_bag.glb",
+  "65s patch 22 add_model 1 copies of library wdi_item/field_bag, 0.39 x 0.33 x 0.31 m: RF_Fix_TravelBag_1",
+  "67s prop RF_Fix_MaidsTrolley_1: 1 objects from maids-trolley.glb",
+  "68s patch 23 add_model 1 copies of prop behind-the-peephole/maids-trolley, 1.14 x 0.51 x 1.00 m: RF_Fix_MaidsTrolley_1",
+  "69s prop RF_Fix_LeafPlant_1: 3 objects from potted_plant_02.glb",
+  "69s patch 24 add_model 3 copies of library ph/potted_plant_02, 1.10 x 1.05 x 1.05 m: RF_Fix_LeafPlant_1, RF_Fix_LeafPlant_2, RF_Fix_LeafPlant_3",
+  "70s prop RF_Fix_Chandelier_1: 1 objects from chandelier.glb",
+  "71s patch 25 add_model 8 copies of prop behind-the-peephole/chandelier, 0.75 x 0.75 x 0.80 m: RF_Fix_Chandelier_1, RF_Fix_Chandelier_2, RF_Fix_Chandelier_3, RF_Fix_Chandelier_4 and 4 more",
+  "71s patch 26 light_set Fill_0, Fill_1, Fill_2, Fill_3 and 4 more",
+  "71s patch 27 light_add RF_Fix_Light_Chandelier1 POINT 20",
+  "71s patch 28 light_add RF_Fix_Light_Chandelier2 POINT 20",
+  "71s patch 29 light_add RF_Fix_Light_Chandelier3 POINT 20",
+  "71s patch 30 light_add RF_Fix_Light_Chandelier4 POINT 20",
+  "71s patch 31 light_add RF_Fix_Light_Chandelier5 POINT 20",
+  "71s patch 32 light_add RF_Fix_Light_Chandelier6 POINT 20",
+  "71s patch 33 light_add RF_Fix_Light_Chandelier7 POINT 20",
+  "71s patch 34 light_add RF_Fix_Light_Chandelier8 POINT 20",
+  "71s patch 35 exposure 1.85 -> 1.50",
+  "72s patch 36 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "73s patch 37 camera_pose 2_wide: position 1 of 3 accepted",
+  "74s patch 38 camera_pose RF_Cam_Group: position 1 of 3 accepted",
+  "75s patch 39 camera_pose 3_detail: position 1 of 3 accepted",
+  "75s patch 40 camera_pose RF_Cam_Detail: position 1 of 3 accepted",
+  "76s patch 41 camera_pose RF_Cam_Story_02_leading: position 1 of 2 accepted",
+  "77s patch 42 camera_pose RF_Cam_Story_04_reveal: position 1 of 3 accepted",
+  "78s patch 43 camera_add RF_Cam_Fix_SouthHall: position 1 of 3 accepted",
+  "78s patch 44 camera_skip RF_Cam_Story_03_high: flat pink plank door fills the frame",
+  "78s patch 45 camera_skip plan: map view from above the ceiling, black",
+  "78s patch rdwe_bending_hall.json: 46 of 46 ops done, 0 failed",
+  "78s WARNING the file links 1 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/vintage_grandfather_clock_01/vintage_grandfather_clock_01_1k.blend",
+  "79s saved refined.blend: 7404 -> 288508 triangles, 136 objects added"
+ ]
+}
