@@ -1,0 +1,112 @@
+00:01.954  blend            | Read blend: "/workspace/job/out/esc/stuffed-ones/car-interior/built.blend"
+[rf    0s] built scene: 28 objects, 240 triangles, 1 cameras
+[rf    0s] esc stuffed-ones/car-interior: interior, 22 pieces, 1 props, 1 scenes, tier 3
+12:33:26 | INFO: Data are loaded, start creating Blender stuff
+12:33:26 | INFO: Blender create Mesh node jamies-bag
+12:33:28 | INFO: glTF import finished in 2.39s
+[rf    3s] prop RF_car_interior_Prop_bag: 1 objects from jamies-bag.glb
+[rf    3s] props: 1 swapped, 0 without a usable model
+[rf   49s] interface: found 0 devices: 
+[rf   49s] storycam: plan: 14 shots (2 cameras kept: RF_Cam_Entrance, RF_Cam_Wide)
+[rf   49s] storycam: set 2.1 x 2.8 x 1.8 m, exterior, floor -0.00; 2 doors, 1 entries, 2 lights, 4 lamps, 0 mirrors
+[rf   50s] storycam: placed 3 of 14 shots (26922 rays)
+[rf   51s] checks: 5 cameras looked through, 0 re-aimed, 0 left out
+[rf   51s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+[rf   51s] patch 0 duplicate 1 copies of RF_car_interior_Solid_rear-bench: RF_Fix_Ground_1
+[rf   51s] patch 1 scale RF_Fix_Ground_1 by [40, 100, 0.085]
+[rf   51s] patch 2 duplicate 1 copies of RF_car_interior_Solid_front-seat-left: RF_Fix_Road_1
+[rf   51s] patch 3 scale RF_Fix_Road_1 by [2.5, 100, 0.0893]
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf   51s] ph_texture gravel: diff, disp, nor_gl, rough
+[rf   51s] patch 4 texture gravel, 2 m, on RF_Fix_Road_1
+12:34:16 | INFO: Data are loaded, start creating Blender stuff
+12:34:16 | INFO: Blender create Mesh node 0
+12:34:17 | INFO: glTF import finished in 0.33s
+[rf   52s] prop RF_Fix_PineA_1: 1 objects from pine_tall.glb
+[rf   52s] patch 5 add_model 10 copies of prop pine_tall, 8.42 x 8.38 x 11.00 m: RF_Fix_PineA_1, RF_Fix_PineA_2, RF_Fix_PineA_3, RF_Fix_PineA_4 and 6 more
+[rf   52s] patch 6 add_model 12 copies of prop pine_tall, 3.96 x 4.29 x 7.50 m: RF_Fix_PineB_1, RF_Fix_PineB_2, RF_Fix_PineB_3, RF_Fix_PineB_4 and 8 more
+[rf   52s] patch 7 add_model 26 copies of prop pine_tall, 2.36 x 2.41 x 3.20 m: RF_Fix_PineC_1, RF_Fix_PineC_2, RF_Fix_PineC_3, RF_Fix_PineC_4 and 22 more
+[rf   52s] patch 8 material_new RF_Fix_PineGreen on RF_Fix_PineA_10_Mesh_0, RF_Fix_PineA_1_Mesh_0, RF_Fix_PineA_2_Mesh_0, RF_Fix_PineA_3_Mesh_0 and 45 more
+[rf   52s] ph_texture forest_floor: ao, arm, diff, disp, nor_gl, rough
+[rf   52s] patch 9 texture forest_floor, 3 m, on RF_Fix_Ground_1
+[rf   52s] patch 10 duplicate 1 copies of RF_car_interior_Solid_console: RF_Fix_MirrorCase_1
+[rf   52s] patch 11 scale RF_Fix_MirrorCase_1 by [1.32, 0.05, 0.29]
+[rf   52s] patch 12 duplicate 1 copies of RF_car_interior_Solid_console: RF_Fix_MirrorStem_1
+[rf   52s] patch 13 scale RF_Fix_MirrorStem_1 by [0.12, 0.05, 0.5]
+[rf   52s] patch 14 duplicate 1 copies of RF_car_interior_Solid_console: RF_Fix_Bar_1
+[rf   52s] patch 15 scale RF_Fix_Bar_1 by [0.5, 4.4, 0.16]
+[rf   52s] patch 16 duplicate 3 copies of RF_Fix_Bar_1: RF_Fix_BarB_1, RF_Fix_BarB_2, RF_Fix_BarB_3
+[rf   52s] patch 17 duplicate 1 copies of RF_car_interior_Solid_console: RF_Fix_Header_1
+[rf   52s] patch 18 scale RF_Fix_Header_1 by [7.6, 0.14, 0.25]
+[rf   52s] patch 19 duplicate 1 copies of RF_car_interior_Solid_console: RF_Fix_Post_1
+[rf   52s] patch 20 scale RF_Fix_Post_1 by [0.42, 0.2, 2.3]
+[rf   52s] patch 21 duplicate 3 copies of RF_Fix_Post_1: RF_Fix_PostB_1, RF_Fix_PostB_2, RF_Fix_PostB_3
+[rf   52s] patch 22 duplicate 1 copies of RF_car_interior_Solid_console: RF_Fix_APost_1
+[rf   52s] patch 23 scale RF_Fix_APost_1 by [0.4, 0.17, 2.8]
+[rf   52s] patch 24 rotate RF_Fix_APost_1 euler [24.6, 0, 0]
+[rf   52s] patch 25 duplicate 1 copies of RF_Fix_APost_1: RF_Fix_APostB_1
+[rf   52s] patch 26 duplicate 1 copies of RF_car_interior_Solid_dashboard: RF_Fix_DashPad_1
+[rf   52s] patch 27 scale RF_Fix_DashPad_1 by [0.955, 1.7, 0.235]
+[rf   52s] patch 28 duplicate 1 copies of RF_car_interior_Solid_console: RF_Fix_Firewall_1
+[rf   52s] patch 29 scale RF_Fix_Firewall_1 by [7.4, 0.1, 1.8]
+[rf   52s] patch 30 material_new RF_Fix_BlackVinyl on RF_car_interior_Solid_console, RF_Fix_DashPad_1
+[rf   52s] patch 31 material_new RF_Fix_MirrorGlass on RF_car_interior_Solid_mirror
+[rf   52s] ph_texture dirty_carpet: ao, arm, diff, disp, nor_gl, rough
+[rf   52s] patch 32 texture dirty_carpet, 0.8 m, on RF_car_interior_Solid_floor
+[rf   52s] ph_texture brown_leather: ao, arm, diff, disp, nor_gl, rough
+[rf   52s] patch 33 texture brown_leather, 0.8 m, on RF_car_interior_WallCore_door-left-lower, RF_car_interior_WallCore_door-right-lower
+[rf   52s] patch 34 hide 13 objects with what hangs on them (13): RF_car_interior_Solid_dashboard, RF_car_interior_Solid_front-seat-left, RF_car_interior_Solid_front-seat-right, RF_car_interior_Solid_front-back-left and 9 more
+[rf   52s] patch 35 scale RF_car_interior_Solid_roof by [1, 0.84, 1]
+[rf   52s] patch 36 move RF_car_interior_Solid_roof to [0, -0.18, 1.3]
+12:34:18 | INFO: Data are loaded, start creating Blender stuff
+12:34:18 | INFO: Blender create Mesh node dashboard
+12:34:18 | INFO: glTF import finished in 0.77s
+[rf   53s] prop RF_Fix_Dash_1: 1 objects from dashboard.glb
+[rf   53s] patch 37 add_model 1 copies of prop man-eater/dashboard, 1.34 x 0.92 x 0.68 m: RF_Fix_Dash_1
+[rf   53s] patch 38 scale RF_Fix_Dash_1 by [1, 0.7, 1.02]
+12:34:18 | INFO: Data are loaded, start creating Blender stuff
+12:34:18 | INFO: Blender create Mesh node steering-wheel
+12:34:20 | INFO: glTF import finished in 1.19s
+[rf   54s] prop RF_Fix_Wheel_1: 1 objects from steering-wheel.glb
+[rf   54s] patch 39 add_model 1 copies of prop man-eater/steering-wheel, 0.40 x 0.30 x 0.23 m: RF_Fix_Wheel_1
+[rf   54s] patch 40 rotate RF_Fix_Wheel_1 euler [-25, 0, 180]
+12:34:20 | INFO: Data are loaded, start creating Blender stuff
+12:34:20 | INFO: Blender create Mesh node cab-bench-seat
+12:34:21 | INFO: glTF import finished in 1.31s
+[rf   56s] prop RF_Fix_FrontSeat_1: 1 objects from cab-bench-seat.glb
+[rf   56s] patch 41 add_model 2 copies of prop man-eater/cab-bench-seat, 0.62 x 0.53 x 0.55 m: RF_Fix_FrontSeat_1, RF_Fix_FrontSeat_2
+[rf   56s] patch 42 scale RF_Fix_FrontSeat_1 by [1, 1.32, 1.56]
+[rf   56s] patch 43 scale RF_Fix_FrontSeat_2 by [1, 1.32, 1.56]
+[rf   56s] patch 44 add_model 1 copies of prop man-eater/cab-bench-seat, 1.33 x 1.14 x 1.19 m: RF_Fix_RearSeat_1
+[rf   56s] patch 45 scale RF_Fix_RearSeat_1 by [1, 0.66, 0.74]
+[rf   56s] patch 46 move RF_car_interior_PropFit_bag, RF_car_interior_Story_postcard by [0.02, 0.062, 0.036]
+[rf   56s] patch 47 move RF_car_interior_Story_roadmap to [0.35, -0.56, 0.4465]
+12:34:21 | INFO: Data are loaded, start creating Blender stuff
+12:34:21 | INFO: Blender create Mesh node rucksack
+12:34:23 | INFO: glTF import finished in 1.33s
+[rf   57s] prop RF_Fix_Rucksack_1: 1 objects from rucksack.glb
+[rf   57s] patch 48 add_model 1 copies of prop stuffed-ones/rucksack, 0.40 x 0.35 x 0.42 m: RF_Fix_Rucksack_1
+12:34:23 | INFO: Data are loaded, start creating Blender stuff
+12:34:23 | INFO: Blender create Mesh node binoculars
+12:34:24 | INFO: glTF import finished in 1.33s
+[rf   59s] prop RF_Fix_Binoculars_1: 1 objects from binoculars.glb
+[rf   59s] patch 49 add_model 1 copies of prop stuffed-ones/binoculars, 0.21 x 0.19 x 0.07 m: RF_Fix_Binoculars_1
+[rf   59s] patch 50 light_set lt-a1_car-sky-fill
+[rf   59s] patch 51 light_set lt-a1_car-sun-through-pines
+[rf   59s] patch 52 light_add RF_Fix_Light_SkyBack SUN 4
+[rf   59s] patch 53 light_add RF_Fix_Light_PineFill AREA 900
+[rf   60s] patch 54 camera_pose a1_car: position 1 of 3 accepted
+[rf   60s] patch 55 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf   60s] patch 56 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf   60s] patch 57 camera_pose RF_Cam_Story_03_dutch: position 1 of 3 accepted
+[rf   60s] patch 58 camera_add RF_Cam_Fix_Map: position 1 of 3 accepted
+[rf   60s] patch 59 camera_add RF_Cam_Fix_Wheel: position 1 of 3 accepted
+[rf   60s] patch car-interior.json: 60 of 60 ops done, 0 failed
+Info: Packed 17 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   61s] saved refined.blend: 240 -> 82640 triangles, 25 objects added
+[rf   61s] REFINE OK stuffed-ones/car-interior in 61s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
