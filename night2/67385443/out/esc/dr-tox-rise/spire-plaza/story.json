@@ -1,0 +1,95 @@
+{
+ "scene": "dr-tox-rise/spire-plaza",
+ "props": [
+  {
+   "id": "case_card",
+   "type": "card",
+   "what": "The card in the insignia case.",
+   "root": "RF_spire_plaza_Lore_case_card",
+   "at": [
+    2.462,
+    73.988,
+    4.485
+   ],
+   "scenes": null,
+   "tries": 5,
+   "support": "RF_spire_plaza_Prop_insignia_insignia-case",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 10.9,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 0
+  }
+ ],
+ "screens": [
+  {
+   "id": "big_face",
+   "on": "prop:screen-south",
+   "made": [
+    "RF_spire_plaza_UI_Screen_01"
+   ],
+   "centre": [
+    0.0,
+    -69.396,
+    20.0
+   ],
+   "png": "spire-plaza__big_face.png",
+   "layout": null,
+   "what": "His face forty metres tall."
+  }
+ ],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "mirror",
+   "kind": [
+    "reflection",
+    "ots"
+   ],
+   "esc_scene": "s3_spire_mirror",
+   "focus": "['prop:mirror']"
+  },
+  {
+   "id": "insignia",
+   "kind": "insert",
+   "esc_scene": "s3_spire_mirror",
+   "focus": "['prop:insignia', 'lore:case_card']"
+  },
+  {
+   "id": "lectern",
+   "kind": "insert",
+   "esc_scene": "s3_spire_ceremony",
+   "focus": "['prop:lectern', 'lore:order']"
+  },
+  {
+   "id": "face",
+   "kind": [
+    "low",
+    "reveal"
+   ],
+   "esc_scene": "s3_spire_ceremony",
+   "focus": "screen:big_face"
+  },
+  {
+   "id": "plaza",
+   "kind": "high",
+   "esc_scene": "s3_spire_ceremony",
+   "focus": "['piece:platform']"
+  }
+ ],
+ "problems": [
+  "lore prop order left out: surface under it steps 128 mm (an edge); surface under it steps 139 mm (an edge); surface under it steps 151 mm (an edge); surface under it steps 153 mm (an edge); surface under it steps 154 mm (an edge); surface under it steps 155 mm (an edge); surface under it steps 156 mm (an edge); surface under"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_high",
+  "RF_Cam_Story_06_insert",
+  "RF_Cam_Story_07_dutch"
+ ]
+}

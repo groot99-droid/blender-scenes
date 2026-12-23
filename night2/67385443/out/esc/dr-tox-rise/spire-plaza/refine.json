@@ -1,0 +1,522 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "dr-tox-rise",
+ "scene": "dr-tox-rise/spire-plaza",
+ "tag": "spire_plaza",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/dr-tox-rise/spire-plaza/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 03:55:06",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 9.7,
+  "measure_after": 0.0,
+  "checks": 0.2,
+  "pack": 0.0,
+  "save": 0.2,
+  "total": 10.4
+ },
+ "tris_before": {
+  "objects": 16,
+  "tris": 192,
+  "tris_with_instances": 192
+ },
+ "script": "/workspace/job/refine/esc/dr_tox_rise/refine_dr_tox_rise.py",
+ "refine": {
+  "fits": {
+   "lectern": {
+    "model_dims_m": [
+     0.679,
+     0.619,
+     1.2
+    ],
+    "box_m": [
+     1.0,
+     0.6,
+     1.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.47
+   },
+   "mirror": {
+    "model_dims_m": [
+     0.956,
+     0.866,
+     2.2
+    ],
+    "box_m": [
+     1.2,
+     0.4,
+     2.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.16
+   },
+   "insignia": {
+    "model_dims_m": [
+     0.4,
+     0.427,
+     0.433
+    ],
+    "box_m": [
+     0.4,
+     0.3,
+     0.15
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6244,
+    "worst_side_ratio": 1.8
+   }
+  },
+  "changed": [
+   "ready-room-west -> bevelled solid, stone",
+   "ready-room-east -> bevelled solid, stone",
+   "ready-room-back -> bevelled solid, stone",
+   "ready-room-floor -> poured slabs with saw cuts",
+   "plaza-floor -> floor as a dressed solid, stone",
+   "platform -> bevelled solid, stone",
+   "tower-west -> family construction",
+   "tower-east -> family construction",
+   "skybridge -> family construction",
+   "barriers -> bevelled solid, metal",
+   "cast plinths along 6 concrete wall stretches",
+   "prop screen-east -> bevelled stand-in",
+   "prop screen-south -> bevelled stand-in",
+   "prop screen-west -> bevelled stand-in",
+   "prop lectern -> model ceremony-lectern",
+   "prop mirror -> model dressing-mirror",
+   "prop insignia -> model insignia-case",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "added screen RF_spire_plaza_UI_Screen_01 (spire-plaza__big_face.png)",
+   "story: 1 lore props laid with contact (worst 0.0 mm into anything), 1 screens, 0 panels, 7 story cameras"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     1.962,
+     61.076,
+     6.85
+    ],
+    "look_at": [
+     1.25,
+     74.3,
+     4.65
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_spire_mirror",
+    "why": "the place from a little above head height",
+    "openness": 10.39
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     4.001,
+     74.798,
+     6.991
+    ],
+    "look_at": [
+     2.5,
+     74.0,
+     4.182
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_spire_mirror",
+    "why": "close on 'insignia' (1 interactions)",
+    "openness": 4.42
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     70.5,
+     4.8
+    ],
+    "look_at": [
+     0,
+     74.6,
+     4.4
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s3_spire_mirror",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 5.32
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     -3.2,
+     69.897,
+     5.75
+    ],
+    "look_at": [
+     1.25,
+     74.3,
+     4.15
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "s3_spire_mirror",
+    "why": "the largest group of props (2: mirror, insignia)",
+    "openness": 7.13
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_dutch"
+  ],
+  "lights": [
+   {
+    "scene": "s3_spire_mirror",
+    "key": "amber-warm",
+    "type": "AREA",
+    "energy": 600,
+    "world_strength": 0.5,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s3_spire_ceremony",
+    "key": "screen-wash",
+    "type": "AREA",
+    "energy": 40000,
+    "world_strength": 0.8,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "no model: screen-east (broadcast-screen): model rejected by the fit: proportions: a side is off by x4.0 after the best fit; screen-south (broadcast-screen): model rejected by the fit: proportions: a side is off by x4.0 after the best fit; screen-west (broadcast-screen): model rejected by the fit: proportions: a side is off by x4.0 after the best fit",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "story: lore prop order left out: surface under it steps 128 mm (an edge); surface under it steps 139 mm (an edge); surface under it steps 151 mm (an edge); surface under it steps 153 mm (an edge); surface under it steps 154 mm (an edge); surface under it steps 155 mm (an edge); surface under it steps 156 mm (an edge); surface under",
+   "storycam: shot 3 (reflection, mirror) not placed: no candidates",
+   "storycam: shot 4 (ots, mirror) not placed: subject blocked x93, against or inside geometry x40, subject share 1.00 off x11",
+   "storycam: shot 7 (low, face) not placed: not low x160, outside the set x20, against or inside geometry x12",
+   "storycam: shot 8 (reveal, face) not placed: outside the set x33, subject blocked x21, mostly sky x17",
+   "storycam: shot 9 (high, plaza) not placed: not high x56, outside the set x8"
+  ]
+ },
+ "added_objects": 45,
+ "cameras": {
+  "kept": [
+   "s3_spire_ceremony",
+   "s3_spire_mirror"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_dutch",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 26,
+  "tris": 276468,
+  "tris_with_instances": 276468
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 13,
+   "reaimed": [
+    {
+     "camera": "RF_Cam_Detail",
+     "why": "one object (RF_spire_plaza_FloorSlabs_ready-room-floor) fills 91% of the frame",
+     "old_rot": [
+      0.54438,
+      0.0,
+      2.05952
+     ],
+     "new_rot": [
+      0.97917,
+      0.0,
+      1.62032
+     ],
+     "target": [
+      0.0,
+      74.6,
+      4.299
+     ],
+     "view": {
+      "miss": 0.0,
+      "objects": 5,
+      "top_object": "RF_spire_plaza_FloorSlabs_ready-room-floor",
+      "top_share": 0.479,
+      "plane_share": 0.528,
+      "thing_share": 0.083,
+      "one_plane": false,
+      "median_m": 5.67
+     }
+    }
+   ],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_spire_plaza_FloorSlabs_ready-room-floor",
+     "top_share": 0.91,
+     "plane_share": 0.924,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 4.51,
+     "blank": "one object (RF_spire_plaza_FloorSlabs_ready-room-floor) fills 91% of the frame"
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_spire_plaza_WallCore_ready-room-back",
+     "top_share": 0.694,
+     "plane_share": 0.806,
+     "thing_share": 0.111,
+     "one_plane": false,
+     "median_m": 4.78
+    },
+    "RF_Cam_Group": {
+     "miss": 0.014,
+     "objects": 6,
+     "top_object": "RF_spire_plaza_WallCore_ready-room-back",
+     "top_share": 0.417,
+     "plane_share": 0.444,
+     "thing_share": 0.076,
+     "one_plane": false,
+     "median_m": 6.4
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.479,
+     "objects": 7,
+     "top_object": "RF_spire_plaza_Solid_plaza-floor",
+     "top_share": 0.16,
+     "plane_share": 0.174,
+     "thing_share": 0.007,
+     "one_plane": false,
+     "median_m": 13.77
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.34,
+     "objects": 10,
+     "top_object": "RF_spire_plaza_Solid_plaza-floor",
+     "top_share": 0.507,
+     "plane_share": 0.542,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 24.07
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.104,
+     "objects": 5,
+     "top_object": "RF_spire_plaza_WallCore_ready-room-back",
+     "top_share": 0.389,
+     "plane_share": 0.438,
+     "thing_share": 0.069,
+     "one_plane": false,
+     "median_m": 6.11
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_spire_plaza_FloorSlabs_ready-room-floor",
+     "top_share": 0.458,
+     "plane_share": 0.535,
+     "thing_share": 0.16,
+     "one_plane": false,
+     "median_m": 2.01
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.25,
+     "objects": 1,
+     "top_object": "RF_spire_plaza_PropSolid_screen-south",
+     "top_share": 0.75,
+     "plane_share": 0.75,
+     "thing_share": 0.75,
+     "one_plane": true,
+     "median_m": 43.63
+    },
+    "RF_Cam_Story_07_dutch": {
+     "miss": 0.007,
+     "objects": 5,
+     "top_object": "RF_spire_plaza_WallCore_ready-room-back",
+     "top_share": 0.438,
+     "plane_share": 0.479,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 2.98
+    },
+    "s3_spire_mirror": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_spire_plaza_WallCore_ready-room-back",
+     "top_share": 0.75,
+     "plane_share": 0.75,
+     "thing_share": 0.25,
+     "one_plane": false,
+     "median_m": 5.13
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_spire_plaza_Solid_platform",
+     "top_share": 0.778,
+     "plane_share": 0.806,
+     "thing_share": 0.778,
+     "one_plane": false,
+     "median_m": 3.49
+    },
+    "RF_Cam_Story_05_high": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_spire_plaza_Solid_platform",
+     "top_share": 0.792,
+     "plane_share": 0.806,
+     "thing_share": 0.792,
+     "one_plane": false,
+     "median_m": 6.3
+    },
+    "s3_spire_ceremony": {
+     "miss": 0.5,
+     "objects": 3,
+     "top_object": "RF_spire_plaza_Solid_plaza-floor",
+     "top_share": 0.333,
+     "plane_share": 0.333,
+     "thing_share": 0.111,
+     "one_plane": false,
+     "median_m": 35.35
+    }
+   }
+  },
+  "materials": {
+   "objects": 26,
+   "materials": 18,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.2
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 22948688,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "dr-tox-rise/broadcast-screen",
+   "section": "esc_comfy",
+   "file": "broadcast-screen.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "dr-tox-rise/ceremony-lectern",
+   "section": "esc_comfy",
+   "file": "ceremony-lectern.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/dressing-mirror",
+   "section": "esc_comfy",
+   "file": "dressing-mirror.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/insignia-case",
+   "section": "esc_comfy",
+   "file": "insignia-case.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 27 objects, 192 triangles, 2 cameras",
+  "0s esc dr-tox-rise/spire-plaza: exterior, 10 pieces, 6 props, 2 scenes, tier 3",
+  "2s prop RF_spire_plaza_Prop_screen-east: 1 objects from broadcast-screen.glb",
+  "4s prop RF_spire_plaza_Prop_screen-south: 1 objects from broadcast-screen.glb",
+  "6s prop RF_spire_plaza_Prop_screen-west: 1 objects from broadcast-screen.glb",
+  "6s prop RF_spire_plaza_Prop_lectern: 1 objects from ceremony-lectern.glb",
+  "7s prop RF_spire_plaza_Prop_mirror: 1 objects from dressing-mirror.glb",
+  "8s prop RF_spire_plaza_Prop_insignia: 1 objects from insignia-case.glb",
+  "8s props: 3 swapped, 3 without a usable model",
+  "8s story: PROBLEM lore prop order left out: surface under it steps 128 mm (an edge); surface under it steps 139 mm (an edge); surface under it steps 151 mm (an edge); surface under it steps 153 mm (an edge); surface under it steps 154 mm (an edge); surface under it steps 155 mm (an edge); surface under it steps 156 mm (an edge); surface under",
+  "8s interface: found 0 devices: ",
+  "8s storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "8s storycam: set 200.6 x 160.6 x 60.6 m, exterior, floor 0.00; 0 doors, 2 entries, 1 lights, 1 lamps, 0 mirrors",
+  "10s storycam: placed 7 of 16 shots (6796 rays)",
+  "10s checks: 13 cameras looked through, 1 re-aimed, 0 left out",
+  "10s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "10s saved refined.blend: 192 -> 276468 triangles, 45 objects added"
+ ]
+}

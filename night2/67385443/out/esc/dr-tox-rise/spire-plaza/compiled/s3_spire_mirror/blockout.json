@@ -1,0 +1,237 @@
+{
+  "game": "dr-tox-rise",
+  "location": "spire-plaza",
+  "scene": "s3_spire_mirror",
+  "materials": {
+    "stone-polished": {
+      "color": [
+        0.62,
+        0.64,
+        0.63
+      ],
+      "roughness": 0.2
+    },
+    "concrete": {
+      "color": [
+        0.37,
+        0.45,
+        0.46
+      ],
+      "roughness": 0.9
+    },
+    "concrete-dark": {
+      "color": [
+        0.2,
+        0.24,
+        0.25
+      ],
+      "roughness": 0.92
+    },
+    "glass": {
+      "color": [
+        0.55,
+        0.62,
+        0.63
+      ],
+      "roughness": 0.05,
+      "metallic": 0.0
+    },
+    "steel": {
+      "color": [
+        0.5,
+        0.52,
+        0.53
+      ],
+      "roughness": 0.45,
+      "metallic": 0.8
+    }
+  },
+  "pieces": [
+    {
+      "id": "plaza-floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        200,
+        160,
+        0.4
+      ],
+      "location": [
+        0,
+        0,
+        -0.2
+      ],
+      "material": "stone-polished"
+    },
+    {
+      "id": "platform",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        30,
+        12,
+        3
+      ],
+      "location": [
+        0,
+        60,
+        1.5
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "ready-room-floor",
+      "shape": "box",
+      "role": "floor",
+      "size_m": [
+        8,
+        6,
+        0.2
+      ],
+      "location": [
+        0,
+        72,
+        3.1
+      ],
+      "material": "concrete"
+    },
+    {
+      "id": "ready-room-back",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        8,
+        0.3,
+        3
+      ],
+      "location": [
+        0,
+        75.2,
+        4.6
+      ],
+      "material": "concrete-dark"
+    },
+    {
+      "id": "ready-room-west",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        6,
+        3
+      ],
+      "location": [
+        -4.15,
+        72,
+        4.6
+      ],
+      "material": "concrete-dark"
+    },
+    {
+      "id": "ready-room-east",
+      "shape": "box",
+      "role": "wall",
+      "size_m": [
+        0.3,
+        6,
+        3
+      ],
+      "location": [
+        4.15,
+        72,
+        4.6
+      ],
+      "material": "concrete-dark"
+    },
+    {
+      "id": "tower-west",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        40,
+        40,
+        60
+      ],
+      "location": [
+        -80,
+        60,
+        30
+      ],
+      "material": "glass"
+    },
+    {
+      "id": "tower-east",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        40,
+        40,
+        60
+      ],
+      "location": [
+        80,
+        60,
+        30
+      ],
+      "material": "glass"
+    },
+    {
+      "id": "skybridge",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        120,
+        6,
+        4
+      ],
+      "location": [
+        0,
+        70,
+        50
+      ],
+      "material": "glass"
+    },
+    {
+      "id": "barriers",
+      "shape": "box",
+      "role": "structure",
+      "size_m": [
+        120,
+        0.5,
+        1.1
+      ],
+      "location": [
+        0,
+        40,
+        0.55
+      ],
+      "material": "steel"
+    }
+  ],
+  "light_colors": {
+    "amber-warm": [
+      1.0,
+      0.68,
+      0.25
+    ]
+  },
+  "player_start": {
+    "location": [
+      0,
+      70.5,
+      3.2
+    ],
+    "facing_deg": 0
+  },
+  "interactions": [
+    {
+      "prop": "mirror",
+      "verb": "Look",
+      "leads_to": "s1_cradle_leash"
+    },
+    {
+      "prop": "insignia",
+      "verb": "Look at the insignia"
+    }
+  ]
+}
