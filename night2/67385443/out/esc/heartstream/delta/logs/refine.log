@@ -1,0 +1,119 @@
+00:02.037  blend            | Read blend: "/workspace/job/out/esc/heartstream/delta/built.blend"
+[rf    0s] built scene: 42 objects, 744 triangles, 1 cameras
+[rf    0s] esc heartstream/delta: interior, 21 pieces, 13 props, 1 scenes, tier 3
+15:11:32 | INFO: Data are loaded, start creating Blender stuff
+15:11:32 | INFO: Blender create Mesh node raft
+15:11:33 | INFO: glTF import finished in 0.92s
+[rf  295s] prop RF_delta_Prop_raft: 1 objects from raft.glb
+15:11:33 | INFO: Data are loaded, start creating Blender stuff
+15:11:33 | INFO: Blender create Mesh node river-boulder
+15:11:35 | INFO: glTF import finished in 1.42s
+[rf  297s] prop RF_delta_Prop_fold-1: 1 objects from river-boulder.glb
+15:11:36 | INFO: Data are loaded, start creating Blender stuff
+15:11:36 | INFO: Blender create Mesh node oar
+15:11:37 | INFO: glTF import finished in 1.14s
+[rf  300s] prop RF_delta_Prop_oar-bow-left: 1 objects from oar.glb
+15:11:37 | INFO: Data are loaded, start creating Blender stuff
+15:11:37 | INFO: Blender create Mesh node oar
+15:11:38 | INFO: glTF import finished in 1.15s
+[rf  301s] prop RF_delta_Prop_oar-bow-right: 1 objects from oar.glb
+15:11:38 | INFO: Data are loaded, start creating Blender stuff
+15:11:38 | INFO: Blender create Mesh node oar
+15:11:40 | INFO: glTF import finished in 1.21s
+[rf  302s] prop RF_delta_Prop_oar-stern-left: 1 objects from oar.glb
+15:11:40 | INFO: Data are loaded, start creating Blender stuff
+15:11:40 | INFO: Blender create Mesh node oar
+15:11:41 | INFO: glTF import finished in 1.12s
+[rf  303s] prop RF_delta_Prop_oar-stern-right: 1 objects from oar.glb
+[rf  303s] props: 9 swapped, 4 without a usable model
+[rf  387s] story: PROBLEM lore prop mouth_marks left out: conform: the surface under it is too steep; ok; wall not flat under a corner
+[rf  387s] interface: found 0 devices: 
+[rf  387s] story: PROBLEM beat marks: none of lore:mouth_marks is in the set
+[rf  387s] storycam: plan: 15 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)
+[rf  388s] storycam: set 600.6 x 120.6 x 25.6 m, interior, floor -0.15; 0 doors, 1 entries, 3 lights, 0 lamps, 0 mirrors
+[rf  984s] storycam: placed 2 of 15 shots (37133 rays)
+[rf 1002s] checks: 6 cameras looked through, 0 re-aimed, 0 left out
+[rf 1002s] checks: 0 images relinked, 0 missing, 8 objects given a fallback material, 0 black materials
+[rf 1002s] patch 0 hide 4 objects with what hangs on them (4): RF_delta_PropSolid_oar-bow-left, RF_delta_PropSolid_oar-bow-right, RF_delta_PropSolid_oar-stern-left, RF_delta_PropSolid_oar-stern-right
+[rf 1002s] patch 1 move RF_delta_PropFit_raft by [0, 0, -0.3]
+15:23:20 | INFO: Data are loaded, start creating Blender stuff
+15:23:20 | INFO: Blender create Mesh node oar
+15:23:20 | INFO: glTF import finished in 0.56s
+[rf 1003s] prop RF_Fix_Oar_1: 1 objects from oar.glb
+[rf 1003s] patch 2 add_model 4 copies of prop heartstream/oar, 0.15 x 2.10 x 1.96 m: RF_Fix_Oar_1, RF_Fix_Oar_2, RF_Fix_Oar_3, RF_Fix_Oar_4
+[rf 1003s] patch 3 rotate RF_Fix_Oar_1 euler [0, -14.7, 90]
+[rf 1003s] patch 4 rotate RF_Fix_Oar_2 euler [0, -14.7, 90]
+[rf 1003s] patch 5 rotate RF_Fix_Oar_3 euler [0, -14.7, -90]
+[rf 1003s] patch 6 rotate RF_Fix_Oar_4 euler [0, -14.7, -90]
+[rf 1003s] patch 7 material_set MAT_rf_heartstream_blood_water_liquid: base_color, emission, emission_strength, roughness
+[rf 1003s] patch 8 move RF_delta_PropFit_fold-1, RF_delta_PropFit_fold-2, RF_delta_PropFit_fold-3, RF_delta_PropFit_fold-4 and 4 more by [0, 0, -0.6]
+15:23:20 | INFO: Data are loaded, start creating Blender stuff
+15:23:20 | INFO: Blender create Mesh node membrane-pillar
+15:23:21 | INFO: glTF import finished in 0.67s
+[rf 1004s] prop RF_Fix_Column_1: 1 objects from membrane-pillar.glb
+[rf 1004s] patch 9 add_model 17 copies of prop heartstream/membrane-pillar, 20.02 x 19.10 x 29.00 m: RF_Fix_Column_1, RF_Fix_Column_2, RF_Fix_Column_3, RF_Fix_Column_4 and 13 more
+[rf 1004s] patch 10 add_model 4 copies of prop heartstream/membrane-pillar, 24.76 x 24.66 x 26.00 m: RF_Fix_IslandColumn_1, RF_Fix_IslandColumn_2, RF_Fix_IslandColumn_3, RF_Fix_IslandColumn_4
+15:23:21 | INFO: Data are loaded, start creating Blender stuff
+15:23:21 | INFO: Blender create Mesh node resonant-growth
+15:23:22 | INFO: glTF import finished in 0.73s
+[rf 1005s] prop RF_Fix_GrowthBig_1: 1 objects from resonant-growth.glb
+[rf 1005s] patch 11 add_model 13 copies of prop heartstream/resonant-growth, 7.83 x 7.86 x 9.00 m: RF_Fix_GrowthBig_1, RF_Fix_GrowthBig_2, RF_Fix_GrowthBig_3, RF_Fix_GrowthBig_4 and 9 more
+[rf 1005s] patch 12 add_model 11 copies of prop heartstream/resonant-growth, 3.07 x 3.05 x 4.50 m: RF_Fix_GrowthMid_1, RF_Fix_GrowthMid_2, RF_Fix_GrowthMid_3, RF_Fix_GrowthMid_4 and 7 more
+[rf 1005s] patch 13 duplicate 59 copies of RF_delta_PropFit_fold-1: RF_Fix_ClotShoreL_1, RF_Fix_ClotShoreL_2, RF_Fix_ClotShoreL_3, RF_Fix_ClotShoreL_4 and 55 more
+[rf 1005s] patch 14 duplicate 58 copies of RF_delta_PropFit_fold-1: RF_Fix_ClotShoreR_1, RF_Fix_ClotShoreR_2, RF_Fix_ClotShoreR_3, RF_Fix_ClotShoreR_4 and 54 more
+[rf 1005s] patch 15 duplicate 38 copies of RF_delta_PropFit_fold-1: RF_Fix_ClotRiver_1, RF_Fix_ClotRiver_2, RF_Fix_ClotRiver_3, RF_Fix_ClotRiver_4 and 34 more
+[rf 1006s] patch 16 duplicate 52 copies of RF_delta_PropFit_fold-1: RF_Fix_ClotIsland_1, RF_Fix_ClotIsland_2, RF_Fix_ClotIsland_3, RF_Fix_ClotIsland_4 and 48 more
+[rf 1006s] patch 17 scale RF_delta_Solid_mouth-1 by 1.5
+[rf 1006s] patch 18 scale RF_delta_Solid_mouth-2 by 1.5
+[rf 1006s] patch 19 scale RF_delta_Solid_mouth-3 by 1.5
+[rf 1006s] patch 20 move RF_delta_Solid_mouth-1, RF_delta_Solid_mouth-2, RF_delta_Solid_mouth-3 by [3.0, 0, 0]
+[rf 1006s] patch 21 duplicate 45 copies of RF_delta_PropFit_fold-1: RF_Fix_ClotMouth_1, RF_Fix_ClotMouth_2, RF_Fix_ClotMouth_3, RF_Fix_ClotMouth_4 and 41 more
+15:23:23 | INFO: Data are loaded, start creating Blender stuff
+15:23:23 | INFO: Blender create Mesh node marrow-lamp
+15:23:24 | INFO: glTF import finished in 0.62s
+[rf 1006s] prop RF_Fix_Lamp_1: 1 objects from marrow-lamp.glb
+[rf 1007s] patch 22 add_model 4 copies of prop heartstream/marrow-lamp, 1.87 x 2.36 x 3.00 m: RF_Fix_Lamp_1, RF_Fix_Lamp_2, RF_Fix_Lamp_3, RF_Fix_Lamp_4
+[rf 1007s] patch 23 light_add RF_Fix_Light_Lamp1 POINT 250
+[rf 1007s] patch 24 light_add RF_Fix_Light_Lamp2 POINT 250
+[rf 1007s] patch 25 light_add RF_Fix_Light_Lamp3 POINT 250
+[rf 1007s] patch 26 light_add RF_Fix_Light_Lamp4 POINT 250
+[rf 1007s] patch 27 light_add RF_Fix_Light_Col1 SPOT 25000
+[rf 1007s] patch 28 light_add RF_Fix_Light_Col2 SPOT 25000
+[rf 1007s] patch 29 light_add RF_Fix_Light_Col3 SPOT 25000
+[rf 1007s] patch 30 light_add RF_Fix_Light_Col4 SPOT 25000
+[rf 1007s] patch 31 light_add RF_Fix_Light_Col5 SPOT 25000
+[rf 1008s] patch 32 light_add RF_Fix_Light_Col6 SPOT 25000
+[rf 1008s] patch 33 light_add RF_Fix_Light_Col7 SPOT 25000
+[rf 1008s] patch 34 light_add RF_Fix_Light_Col8 SPOT 25000
+[rf 1008s] patch 35 light_add RF_Fix_Light_Wall1 POINT 4000
+[rf 1008s] patch 36 light_add RF_Fix_Light_Wall2 POINT 4000
+[rf 1008s] patch 37 light_add RF_Fix_Light_Wall3 POINT 4000
+[rf 1008s] patch 38 light_add RF_Fix_Light_Wall4 POINT 4000
+[rf 1008s] patch 39 light_add RF_Fix_Light_Wall5 POINT 4000
+[rf 1008s] patch 40 light_add RF_Fix_Light_Wall6 POINT 4000
+[rf 1008s] patch 41 light_add RF_Fix_Light_Wall7 POINT 4000
+[rf 1008s] patch 42 light_add RF_Fix_Light_RaftKey SPOT 9000
+[rf 1008s] patch 43 light_add RF_Fix_Light_RaftRim SPOT 4500
+[rf 1008s] patch 44 light_set lt-s3_delta-rim
+[rf 1008s] patch 45 light_add RF_Fix_Light_Fork1 SPOT 40000
+[rf 1008s] patch 46 light_add RF_Fix_Light_Fork2 SPOT 40000
+[rf 1008s] patch 47 light_add RF_Fix_Light_Isle1 SPOT 14000
+[rf 1009s] patch 48 light_add RF_Fix_Light_Isle2 SPOT 14000
+[rf 1009s] patch 49 light_add RF_Fix_Light_Mouth1 SPOT 30000
+[rf 1009s] patch 50 light_add RF_Fix_Light_Mouth2 SPOT 30000
+[rf 1011s] patch 51 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf 1013s] patch 52 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf 1015s] patch 53 camera_pose s3_delta: position 1 of 3 accepted
+[rf 1016s] patch 54 camera_pose RF_Cam_Story_01_low: position 1 of 3 accepted
+[rf 1018s] patch 55 camera_pose RF_Cam_Detail: position 1 of 3 accepted
+[rf 1020s] patch 56 camera_pose RF_Cam_Story_02_reveal: position 1 of 3 accepted
+[rf 1022s] patch 57 camera_add RF_Cam_Fix_Shore: position 1 of 3 accepted
+[rf 1024s] patch 58 camera_add RF_Cam_Fix_Fork: position 1 of 3 accepted
+[rf 1024s] patch delta.json: 59 of 59 ops done, 0 failed
+Info: Packed 1 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf 1025s] saved refined.blend: 744 -> 2748280 triangles, 73 objects added
+[rf 1025s] REFINE OK heartstream/delta in 1025s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
