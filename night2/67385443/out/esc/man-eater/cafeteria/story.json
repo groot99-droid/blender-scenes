@@ -1,0 +1,90 @@
+{
+ "scene": "man-eater/cafeteria",
+ "beats": 6,
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_dutch"
+ ],
+ "camera_checks": {},
+ "leave": [
+  {
+   "id": "prop:tray-served",
+   "make": "moved",
+   "how": "seated on piece:hatch-counter (slid no)",
+   "sunk_mm": 0.0,
+   "gap_mm": 0.0
+  },
+  {
+   "id": "prop:tray-stack-1",
+   "make": "moved",
+   "how": "seated on piece:hatch-counter (slid attempt 1)",
+   "sunk_mm": 0.0,
+   "gap_mm": 0.4
+  },
+  {
+   "id": "prop:tray-stack-2",
+   "make": "moved",
+   "how": "seated on piece:hatch-counter (slid attempt 1)",
+   "sunk_mm": 0.0,
+   "gap_mm": 0.4
+  },
+  {
+   "id": "prop:tray-stack-3",
+   "make": "moved",
+   "how": "seated on piece:hatch-counter (slid attempt 1); STILL CROSSES RF_cafeteria_Model_servery-base_servery-counter; uneven support (367 mm)",
+   "sunk_mm": 0.0,
+   "gap_mm": 371.4
+  },
+  {
+   "id": "pill-cup",
+   "make": "cup_pill",
+   "how": "seated on prop:tray-served (slid attempt 2)",
+   "sunk_mm": 0.0,
+   "gap_mm": 0.0
+  },
+  {
+   "id": "tray-log",
+   "make": "stack",
+   "how": "seated on piece:hatch-counter (slid attempt 13); STILL CROSSES RF_cafeteria_Prop_tray-table_meal-tray.001",
+   "sunk_mm": 0.0,
+   "gap_mm": 2.6
+  },
+  {
+   "id": "notice",
+   "make": "decal",
+   "how": "on RF_cafeteria_Wall_y-608_-1000_p_Plaster (9 of 9 points within 6 mm, 0.7 mm relief cleared)"
+  },
+  {
+   "id": "spill",
+   "make": "stain",
+   "how": "seated at (slid no); draped 112 vertices, 9 over nothing"
+  },
+  {
+   "id": "table-crumbs",
+   "make": "meal",
+   "how": "seated on piece:table-4 (slid no)",
+   "sunk_mm": 0.0,
+   "gap_mm": 0.4
+  }
+ ],
+ "fixed": [],
+ "models": [],
+ "bad": [
+  {
+   "obj": "prop:tray-stack-3",
+   "sunk_mm": 0.0,
+   "gap_mm": 371.4,
+   "crosses": [],
+   "fixed": null,
+   "story": true
+  }
+ ],
+ "notes": [
+  "story: moved tray-served: seated on piece:hatch-counter (slid no)",
+  "story: moved tray-stack-1: seated on piece:hatch-counter (slid attempt 1)",
+  "story: moved tray-stack-2: seated on piece:hatch-counter (slid attempt 1)",
+  "story: moved tray-stack-3: seated on piece:hatch-counter (slid attempt 1); STILL CROSSES RF_cafeteria_Model_servery-base_servery-counter; uneven support (367 mm)"
+ ]
+}
