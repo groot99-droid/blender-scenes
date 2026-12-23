@@ -1,0 +1,189 @@
+wdi.sh: widow_parlour (rooms) from /workspace/job/src/wdi/Who-Did-It-reland rev 0dd8afb6e7c6d5d26147f6f7e9888abdce22efc0, 16 threads, CUDA
++ /opt/blender/blender -b --factory-startup -t 16 --python-exit-code 1 -P tools/blender/meshy_room_build.py -- --scene widow_parlour --out /workspace/job/out/wdi/widow_parlour/build --no-bake
+ROOM source {"script": "tools/blender/meshy_room_build.py", "scriptMd5": "2bc27b19a54bc31f922f3251f041ccb7", "room": "tools/blender/meshy_rooms/widow_parlour.json", "roomMd5": "a1624d5255325881fdc8e4239933464e", "roomBakeMd5": "4d0803ba7d0d3803cec1f2c4fd0ffd5a", "look": "tools/blender/meshy_looks/interior_fp.json", "lookMd5": "a7cf9838667302c7edcf6986b2528cf1", "lookBakeMd5": "8faebe0562f9d7e729636f0117297215", "lookRoomMd5": "4f557026fab7178657a2e9a241c5e9e8", "kit": "tools/blender/meshy_interior_build.py", "kitMd5": "8a7a0c0668084b48e9e4ec3a0c79126b", "loader": "tools/blender/meshy_room_file.py", "loaderMd5": "011a4a874ae7a3c174a0b55a00939dfc", "roomSchema": "v2", "layout": "default", "argv": ["--scene", "widow_parlour", "--out", "build", "--no-bake"], "blender": "5.2.1 LTS"}
+ROOM widow_parlour: room 14 x 9 x 3 m, openings door wp.door E -0.45..0.45, door wp.bedroom N -4.95..-4.05, window wp.draped_window_0 N -2.95..-2.05, window wp.draped_window_1 N 3.05..3.95
+/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_room_build.py:563: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+07:03:01 | INFO: Data are loaded, start creating Blender stuff
+07:03:01 | INFO: Blender create Mesh node 0
+07:03:02 | INFO: glTF import finished in 0.90s
+07:03:07 | INFO: Data are loaded, start creating Blender stuff
+07:03:07 | INFO: Blender create Mesh node Mesh_0
+07:03:08 | INFO: glTF import finished in 0.79s
+07:03:13 | INFO: Data are loaded, start creating Blender stuff
+07:03:13 | INFO: Blender create Mesh node 0
+07:03:14 | INFO: glTF import finished in 1.08s
+ROOM outside: 3 Meshy houses, 7117 faces
+07:03:16 | INFO: Data are loaded, start creating Blender stuff
+07:03:16 | INFO: Blender create Mesh node 0
+07:03:17 | INFO: glTF import finished in 0.31s
+07:03:18 | INFO: Data are loaded, start creating Blender stuff
+07:03:18 | INFO: Blender create Mesh node 0
+07:03:18 | INFO: glTF import finished in 0.42s
+ROOM outside: 16 Meshy pines, 11248 faces
+07:03:20 | INFO: Data are loaded, start creating Blender stuff
+07:03:20 | INFO: Blender create Mesh node Mesh_0
+07:03:20 | INFO: glTF import finished in 0.05s
+ROOM piece wp.clock: longcase_clock box [-5.80, 4.18, 0.00, -5.30, 4.48, 2.19] size 0.50 x 0.30 x 2.19
+PLASTER: role plaster (worn_mossy_plasterwall) is locked but not cached; a warm flat plaster stands in (python tools/blender/materials/fetch.py --roles plaster --res 1k)
+07:03:23 | INFO: Data are loaded, start creating Blender stuff
+07:03:23 | INFO: Blender create Mesh node Plane.000
+07:03:23 | INFO: glTF import finished in 0.07s
+PH ClassicConsole_01: 1 pieces, longest 1.54
+ROOM scan T_ClassicConsole_01: contrast gamma 0.53
+ROOM piece wp.writing_desk: ClassicConsole_01 box [-1.02, 4.01, 0.00, 0.22, 4.48, 0.76] size 1.23 x 0.47 x 0.76
+07:03:25 | INFO: Data are loaded, start creating Blender stuff
+07:03:25 | INFO: Blender create Mesh node Plane
+07:03:25 | INFO: Blender create Mesh node Plane.003
+07:03:25 | INFO: glTF import finished in 0.20s
+PH fancy_picture_frame_02: 17551 faces, 0.661, 0.089, 0.771 m
+ROOM piece wp.portrait: fancy_picture_frame_02 box [0.17, 4.39, 1.45, 0.83, 4.48, 2.22] size 0.66 x 0.09 x 0.77
+07:03:27 | INFO: Data are loaded, start creating Blender stuff
+07:03:27 | INFO: Blender create Mesh node Circle.003
+07:03:27 | INFO: Blender create Mesh node Circle.005
+07:03:27 | INFO: Blender create Mesh node Circle.006
+07:03:27 | INFO: Blender create Mesh node Circle.007
+07:03:27 | INFO: glTF import finished in 0.05s
+PH GothicCommode_01: 2338 faces, 1.203, 0.581, 1.212 m
+ROOM scan T_GothicCommode_01: contrast gamma 0.67
+ROOM piece wp.sideboard: GothicCommode_01 box [1.27, 4.02, 0.00, 2.23, 4.48, 0.97] size 0.96 x 0.46 x 0.97
+ROOM piece wp.letter_box stands 0.83 m from its reference point (6.5, 5): moved, 0.6 m west along the north wall: at its tile (x 6.5) the bed's head stands under it and nobody can stand within reach; the task needs a floor to stand on
+ROOM piece wp.letter_box: box box [5.75, 4.38, 1.30, 6.05, 4.48, 1.66] size 0.30 x 0.10 x 0.36
+ROOM piece wp.crawl_stairs: box box [5.05, 4.36, 0.00, 5.95, 4.48, 0.70] size 0.90 x 0.12 x 0.70
+07:03:27 | INFO: Data are loaded, start creating Blender stuff
+07:03:27 | INFO: Blender create Mesh node bed.001
+07:03:27 | INFO: glTF import finished in 0.04s
+PH vintage_day_bed: 1 pieces, longest 1.97
+ROOM day bed wp.bed: mattress probed: top 0.526 m, x -0.34..0.29, y -0.95..0.95 in the bed's frame (its head +y)
+ROOM pillow 1: {"grid_top": [35, 23], "grid_under": [48, 39], "lattice": [135, 90], "steep_thresholds": [0.011, 0.011], "verts": 2677, "faces": 5350, "passes": 4, "bedding_edge_samples": 33296, "air_over_1cm_share": 0.0184, "air_max": 0.0457, "air_median": 0.0025, "least_clearance": 0.00248, "thick_min": 0.018, "thick_max": 0.078, "top_max": 0.6287, "bedding": [0.529, 0.579]}
+ROOM piece wp.bed: vintage_day_bed box [6.13, 2.51, 0.00, 6.98, 4.48, 1.13] size 0.85 x 1.97 x 1.13
+07:03:29 | INFO: Data are loaded, start creating Blender stuff
+07:03:29 | INFO: Blender create Mesh node 0
+07:03:29 | INFO: glTF import finished in 0.06s
+ROOM piece wp.coat_stand: coat_stand box [6.58, -2.15, 0.00, 6.98, -1.85, 1.80] size 0.40 x 0.29 x 1.80
+07:03:30 | INFO: Data are loaded, start creating Blender stuff
+07:03:30 | INFO: Blender create Mesh node bench.002
+07:03:30 | INFO: glTF import finished in 0.03s
+PH painted_wooden_bench: 1 pieces, longest 1.16
+ROOM scan T_painted_wooden_bench: contrast gamma 0.56
+ROOM piece wp.boot_rack: painted_wooden_bench box [6.56, -4.35, 0.00, 6.98, -3.35, 0.76] size 0.42 x 0.99 x 0.76
+ROOM piece wp.boot_rack.boots: box box [6.60, -3.33, 0.00, 6.90, -2.73, 0.20] size 0.30 x 0.60 x 0.20
+07:03:31 | INFO: Data are loaded, start creating Blender stuff
+07:03:31 | INFO: Blender create Mesh node Plane.001
+07:03:31 | INFO: glTF import finished in 0.09s
+PH ornate_mirror_01: 1 pieces, longest 0.74
+07:03:31 | INFO: Data are loaded, start creating Blender stuff
+07:03:31 | INFO: Blender create Mesh node Plane.021
+07:03:32 | INFO: Blender create Mesh node Plane.001
+07:03:32 | INFO: glTF import finished in 0.17s
+PH mantel_clock_01: 12860 faces, 0.342, 0.126, 0.160 m
+ROOM scan T_mantel_clock_01: contrast gamma 0.50
+ROOM wp.fireplace_e: 743 mirror glass faces in the black cloth's material
+ROOM hearth wp.fireplace_e: surround in marble, opening 0.72 x 0.85 m, mantel 1.18..1.25 m, breast to 3.0, fire at [-6.77, 0.0, 0.32], dress ['ornate_mirror_01', 'mantel_clock_01']
+ROOM piece wp.fireplace_e: hearth box [-6.98, -0.85, 0.00, -6.56, 0.85, 3.00] size 0.42 x 1.70 x 3.00
+07:03:33 | INFO: Data are loaded, start creating Blender stuff
+07:03:33 | INFO: Blender create Mesh node Cube.001
+07:03:33 | INFO: glTF import finished in 0.06s
+PH side_table_tall_01: 1 pieces, longest 0.76
+07:03:33 | INFO: Data are loaded, start creating Blender stuff
+07:03:33 | INFO: Blender create Mesh node Mesh
+07:03:34 | INFO: glTF import finished in 1.39s
+PH wooden_candlestick: 1 pieces, longest 0.22
+ROOM scan T_side_table_tall_01: contrast gamma 0.77
+ROOM piece wp.lamp_table stands 0.30 m from its reference point (-6.5, 1): moved, 0.1 m south along the west wall (D4), to clear the armchair moved beside it
+ROOM piece wp.lamp_table: side_table_tall_01 box [-6.98, 0.91, 0.00, -6.60, 1.29, 1.01] size 0.38 x 0.38 x 1.01
+07:03:45 | INFO: Data are loaded, start creating Blender stuff
+07:03:45 | INFO: Blender create Mesh node Cylinder.001
+07:03:45 | INFO: glTF import finished in 0.10s
+PH ArmChair_01: 1 pieces, longest 1.07
+ROOM piece wp.armchair_0 stands 0.22 m from its reference point (-6.5, 2): moved, 0.5 m south along the west wall (D4): at y 2.3 it left 0.22 m to the pantry and tile (1,2) could not be stood on (cc_geom walkable_tiles_standable); 0.2 m from its tile's centre now
+ROOM piece wp.armchair_0: ArmChair_01 box [-6.98, 1.38, 0.00, -6.22, 2.22, 1.07] size 0.76 x 0.85 x 1.07
+07:03:46 | INFO: Data are loaded, start creating Blender stuff
+07:03:46 | INFO: Blender create Mesh node Plane.004
+07:03:46 | INFO: Blender create Mesh node Plane.008
+07:03:46 | INFO: Blender create Mesh node Plane.007
+07:03:46 | INFO: Blender create Mesh node Plane.001
+07:03:47 | INFO: Blender create Mesh node Plane.000
+07:03:47 | INFO: glTF import finished in 0.25s
+PH GothicCabinet_01 doors {'GothicCabinet_01_door1': 0.0, 'GothicCabinet_01_door2': 0.0, 'GothicCabinet_01_door3': 0.0, 'GothicCabinet_01_door4': 0.0}: 12170 faces, 1.719, 1.016, 2.361 m
+07:03:47 | INFO: Data are loaded, start creating Blender stuff
+07:03:47 | INFO: Blender create Mesh node Plane.004
+07:03:47 | INFO: Blender create Mesh node Plane.008
+07:03:47 | INFO: Blender create Mesh node Plane.007
+07:03:47 | INFO: Blender create Mesh node Plane.001
+07:03:47 | INFO: Blender create Mesh node Plane.000
+07:03:47 | INFO: glTF import finished in 0.26s
+PH GothicCabinet_01 doors {'GothicCabinet_01_door1': 0.0, 'GothicCabinet_01_door2': 0.0, 'GothicCabinet_01_door3': 0.0, 'GothicCabinet_01_door4': 0.0}: 7302 faces, 1.722, 1.016, 2.361 m
+ROOM scan T_GothicCabinet_01: contrast gamma 0.52
+ROOM piece wp.pantry: GothicCabinet_01 box [-6.98, 2.95, 0.00, -6.08, 4.48, 2.10] size 0.90 x 1.53 x 2.10
+ROOM piece wp.birdcage: box box [-6.98, -3.20, 0.00, -6.58, -2.80, 1.60] size 0.40 x 0.40 x 1.60
+07:03:52 | INFO: Data are loaded, start creating Blender stuff
+07:03:52 | INFO: Blender create Mesh node Cylinder
+07:03:52 | INFO: Blender create Mesh node Cylinder.007
+07:03:52 | INFO: glTF import finished in 0.16s
+PH round_wooden_table_01: 6047 faces, 1.399, 1.399, 1.005 m
+07:03:52 | INFO: Data are loaded, start creating Blender stuff
+07:03:52 | INFO: Blender create Mesh node Circle.009
+07:03:52 | INFO: Blender create Mesh node Circle.012
+07:03:52 | INFO: Blender create Mesh node Circle.022
+07:03:52 | INFO: Blender create Mesh node Circle.023
+07:03:52 | INFO: Blender create Mesh node Circle.027
+07:03:53 | INFO: Blender create Mesh node Circle.001
+07:03:53 | INFO: Blender create Mesh node Circle.003
+07:03:53 | INFO: Blender create Mesh node Circle.002
+07:03:53 | INFO: Blender create Mesh node Circle.004
+07:03:53 | INFO: Blender create Mesh node Circle.005
+07:03:53 | INFO: glTF import finished in 0.53s
+PH tea_set_01: 6044 faces, 0.918, 0.484, 0.165 m
+ROOM scan T_round_wooden_table_01: contrast gamma 0.64
+ROOM piece wp.tea_table: round_wooden_table_01 box [-1.02, -0.52, 0.00, 0.02, 0.52, 0.99] size 1.03 x 1.03 x 0.99
+ROOM piece wp.armchair_1: ArmChair_01 box [-2.08, 0.33, 0.00, -1.32, 1.17, 1.07] size 0.76 x 0.85 x 1.07
+01:21.212  cycles           | WARNING Image file  does not exist.
+01:21.820  cycles           | ERROR Failed to load 1 image files
+Info: Baking map saved to internal image, save it externally or pack it
+ROOM piece wp.rug: rug box [-2.20, -1.20, 0.00, 0.20, 0.40, 0.01] size 2.40 x 1.60 x 0.01
+ROOM lights [('wp.lt_lamp', 'candle', (-0.75, 0.0, 1.0049999952316284)), ('wp.lt_lamp_chair', 'candle', (-6.788008689880371, 1.100000023841858, 1.0260000228881836)), ('wp.lt_fire', 'fire', (-6.769999980926514, 0.0, 0.3199999928474426)), ('wp.lt_moon', 'moon', None)], pools at [(-0.75, 0.0, 1.0049999952316284), (-6.788008689880371, 1.100000023841858, 1.0260000228881836), (-6.769999980926514, 0.0, 0.3199999928474426)], groups ['candle', 'fire', 'moon', 'fill'], moon toward (0.219, 0.819, 0.53)
+PH masters removed: 20
+ROOM material seams split: +312 vertices
+ROOM split widow_parlour_wp_sideboard: +4144 vertices (now 6655)
+ROOM split widow_parlour_wp_fireplace_e: +3816 vertices (now 21553)
+ROOM split widow_parlour_wp_pantry: +10172 vertices (now 18752)
+ROOM bake targets 50, edges split adding 39749 vertices
+/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_room_build.py:5304: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w.use_nodes = True
+ROOM exposure {"E": 0.27769, "E_pool": 0.27769, "E_cap": 9.9795, "pool_p90": 0.28193, "hot_p99": 0.76859, "hot_p99_display": 0.53191, "far_p2": 0.00041, "far_p10": 0.00049, "ink_D": 0.01102, "far_p2_over_ink": 0.01038, "far_p10_over_ink": 0.01247, "far_p10_display": 0.0, "ink_display": 0.07903, "pool_p90_each": [0.031602, 0.281934, 0.269816], "k": 0.04408, "wdi_exposure": 6.3, "ink_target_luma": 22.65, "below_ink_vertices": 272461, "total_vertices": 283419, "below_ink_share": 0.9613, "lilac_fixed_vertices": 0, "purple_guard_vertices": 3204, "step_ratio": 2.5, "step_raised_vertices": 1374, "hot_eased_vertices": 2669, "share_at_floor": {"widow_parlour_Wall_E": 1.0, "widow_parlour_PictureRail": 1.0, "widow_parlour_Door_wp_door": 1.0, "widow_parlour_Door_wp_bedroom": 1.0, "widow_parlour_Curtains_wp_draped_window_0": 1.0, "widow_parlour_Swag_wp_draped_window_0": 1.0, "widow_parlour_Curtains_wp_draped_window_1": 1.0, "widow_parlour_Swag_wp_draped_window_1": 1.0, "widow_parlour_wp_writing_desk": 1.0, "widow_parlour_wp_sideboard": 1.0, "widow_parlour_wp_letter_box": 1.0, "widow_parlour_wp_crawl_stairs": 1.0}, "corners": {"SW": {"vertices": 1080, "raw_median_ink": 0.08, "raw_p5_ink": 0.02, "lifted_median_ink": 1.2, "lifted_p5_ink": 1.15, "display_median": 0.097}, "SE": {"vertices": 795, "raw_median_ink": 0.05, "raw_p5_ink": 0.01, "lifted_median_ink": 1.15, "lifted_p5_ink": 1.15, "display_median": 0.093}, "NE": {"vertices": 288, "raw_median_ink": 0.07, "raw_p5_ink": 0.05, "lifted_median_ink": 1.15, "lifted_p5_ink": 1.15, "display_median": 0.093}}, "bakeSeconds": 0.0, "samples": 0, "light": "parlour", "weights": {"candle": 1.0, "fire": 1.0, "moon": 3.0, "fill": 0.35}, "lightNumbers": {"candle_wall": 24.4, "far_wall": 22.9, "far_wall_is": "Wall_E", "far_over_candle": 0.939, "moon_patch": 36.2, "floor_round": 36.2, "moon_over_floor": 1.0, "dim_floor": 36.2}}
+ROOM collision curtains_wp.draped_window_0: 59 boxes
+ROOM collision curtains_wp.draped_window_1: 59 boxes
+ROOM collision wp.clock: 4 boxes
+ROOM collision wp.writing_desk: 36 boxes
+ROOM collision wp.portrait: 4 boxes
+ROOM collision wp.sideboard: 1 boxes
+ROOM collision wp.letter_box: 1 boxes
+ROOM collision wp.crawl_stairs: 1 boxes
+ROOM collision wp.bed: 56 boxes
+ROOM collision wp.coat_stand: 14 boxes
+ROOM collision wp.boot_rack: 5 boxes
+ROOM collision wp.boot_rack.boots: 0 boxes
+ROOM collision wp.fireplace_e: 2 boxes
+ROOM collision wp.lamp_table: 11 boxes
+ROOM collision wp.armchair_0: 63 boxes
+ROOM collision wp.pantry: 10 boxes
+ROOM collision wp.birdcage: 1 boxes
+ROOM collision wp.tea_table: 32 boxes
+ROOM collision wp.armchair_1: 63 boxes
+ROOM spawn door: moved 0.400 m out of a slot (shortest eye-height run 0.50 -> 0.90 m)
+ROOM spawn bedroom: moved 0.350 m out of a slot (shortest eye-height run 0.50 -> 0.85 m)
+ROOM walk {"r0.30": {"spawnFree": true, "reachableShare": 0.795, "tilesReached": 112, "tilesNotReached": [[14, 1], [1, 2], [14, 2]], "portalNearestReachM": 0.31, "portalFires": true, "pieceNearestM": {"wp.clock": 0.27, "wp.writing_desk": 0.182, "wp.portrait": 0.311, "wp.sideboard": 0.305, "wp.letter_box": 0.33, "wp.crawl_stairs": 0.307, "wp.bed": 0.236, "wp.coat_stand": 0.205, "wp.boot_rack": 0.297, "wp.boot_rack.boots": 0.0, "wp.fireplace_e": 0.313, "wp.lamp_table": 0.306, "wp.armchair_0": 0.245, "wp.pantry": 0.287, "wp.birdcage": 0.31, "wp.tea_table": 0.106, "wp.armchair_1": 0.214}, "byPortal": [0.31, 0.31]}, "r0.35": {"spawnFree": true, "reachableShare": 0.773, "tilesReached": 111, "tilesNotReached": [[9, 1], [14, 1], [1, 2], [14, 2]], "portalNearestReachM": 0.35, "portalFires": true, "pieceNearestM": {"wp.clock": 0.315, "wp.writing_desk": 0.235, "wp.portrait": 0.361, "wp.sideboard": 0.359, "wp.letter_box": 0.39, "wp.crawl_stairs": 0.358, "wp.bed": 0.282, "wp.coat_stand": 0.25, "wp.boot_rack": 0.335, "wp.boot_rack.boots": 0.0, "wp.fireplace_e": 0.36, "wp.lamp_table": 0.366, "wp.armchair_0": 0.285, "wp.pantry": 0.343, "wp.birdcage": 0.361, "wp.tea_table": 0.149, "wp.armchair_1": 0.259}, "byPortal": [0.35, 0.35]}, "r0.40": {"spawnFree": true, "reachableShare": 0.753, "tilesReached": 110, "tilesNotReached": [[9, 1], [14, 1], [1, 2], [14, 2], [1, 5]], "portalNearestReachM": 0.41, "portalFires": true, "pieceNearestM": {"wp.clock": 0.371, "wp.writing_desk": 0.278, "wp.portrait": 0.421, "wp.sideboard": 0.405, "wp.letter_box": 0.43, "wp.crawl_stairs": 0.405, "wp.bed": 0.319, "wp.coat_stand": 0.304, "wp.boot_rack": 0.367, "wp.boot_rack.boots": 0.01, "wp.fireplace_e": 0.41, "wp.lamp_table": 0.446, "wp.armchair_0": 0.305, "wp.pantry": 0.387, "wp.birdcage": 0.41, "wp.tea_table": 0.205, "wp.armchair_1": 0.308}, "byPortal": [0.41, 0.41]}}
+ROOM spots [{"id": "wp.pantry", "kind": "hide", "variant": "pantry", "tile": [1, 1], "tileCentre": [-6.5, 4.0], "piece": "wp.pantry", "centre": [-6.528, 3.714], "box": [-6.98, 2.948, 0.0, -6.077, 4.48, 2.1], "fromTileM": 0.287, "face": "E", "bodyNearestM": {"r0.30": 0.287, "r0.35": 0.343, "r0.40": 0.387}}, {"id": "wp.crawl_stairs", "kind": "hide", "variant": "crawlspace", "tile": [13, 1], "tileCentre": [5.5, 4.0], "piece": "wp.crawl_stairs", "centre": [5.5, 4.42], "box": [5.05, 4.36, 0.0, 5.95, 4.48, 0.7], "fromTileM": 0.42, "face": "S", "bodyNearestM": {"r0.30": 0.307, "r0.35": 0.358, "r0.40": 0.405}}]
+Info: Saved as "widow_parlour.blend"
+ROOM saved /workspace/job/out/wdi/widow_parlour/build/widow_parlour.blend 47676188
+ROOM manifest /workspace/job/out/wdi/widow_parlour/build/widow_parlour.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
++ /opt/blender/blender -b /workspace/job/out/wdi/widow_parlour/built.blend --python-exit-code 1 --python /workspace/job/refine/wdi/contract.py -- dump /workspace/job/out/wdi/widow_parlour/contract_built.json
+00:01.957  blend            | Read blend: "/workspace/job/out/wdi/widow_parlour/built.blend"
+CONTRACT /workspace/job/out/wdi/widow_parlour/contract_built.json {'nodes': 6, 'openings': 8, 'models': 4, 'meshy_tris': 4}
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

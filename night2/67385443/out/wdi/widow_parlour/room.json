@@ -1,0 +1,3330 @@
+{
+ "version": 1,
+ "scene": "widow_parlour",
+ "name": "Widow Vane's parlour",
+ "built": "2026-12-23 07:05:08",
+ "script": "tools/blender/meshy_room_build.py",
+ "source": {
+  "script": "tools/blender/meshy_room_build.py",
+  "scriptMd5": "2bc27b19a54bc31f922f3251f041ccb7",
+  "room": "tools/blender/meshy_rooms/widow_parlour.json",
+  "roomMd5": "a1624d5255325881fdc8e4239933464e",
+  "roomBakeMd5": "4d0803ba7d0d3803cec1f2c4fd0ffd5a",
+  "look": "tools/blender/meshy_looks/interior_fp.json",
+  "lookMd5": "a7cf9838667302c7edcf6986b2528cf1",
+  "lookBakeMd5": "8faebe0562f9d7e729636f0117297215",
+  "lookRoomMd5": "4f557026fab7178657a2e9a241c5e9e8",
+  "kit": "tools/blender/meshy_interior_build.py",
+  "kitMd5": "8a7a0c0668084b48e9e4ec3a0c79126b",
+  "loader": "tools/blender/meshy_room_file.py",
+  "loaderMd5": "011a4a874ae7a3c174a0b55a00939dfc",
+  "roomSchema": "v2",
+  "layout": "default",
+  "argv": [
+   "--scene",
+   "widow_parlour",
+   "--out",
+   "build",
+   "--no-bake"
+  ],
+  "blender": "5.2.1 LTS"
+ },
+ "layout": "default",
+ "layouts": {
+  "default": null,
+  "others": []
+ },
+ "light": {
+  "setting": "parlour",
+  "weights": {
+   "candle": 1.0,
+   "fire": 1.0,
+   "moon": 3.0,
+   "fill": 0.35
+  },
+  "numbers": {
+   "candle_wall": 24.4,
+   "far_wall": 22.9,
+   "far_wall_is": "Wall_E",
+   "far_over_candle": 0.939,
+   "moon_patch": 36.2,
+   "floor_round": 36.2,
+   "moon_over_floor": 1.0,
+   "dim_floor": 36.2
+  },
+  "settings": {
+   "last": {
+    "label": "as the last build",
+    "mix": {
+     "candle": 1.0,
+     "moon": 1.0,
+     "fill": 1.0
+    },
+    "note": "the lamps at the look's own powers (the build of 2026-11-15 that the re-check judged: candle 38 W, moon 0.9, fill 16 W near-white): the dim half lighter and calmer. By light_numbers: the far wall 0.44 of the candle wall, the moon's patch 1.25 times the floor round it"
+   },
+   "midway": {
+    "label": "midway",
+    "mix": {
+     "candle": 1.0,
+     "moon": 2.3,
+     "fill": 0.6
+    },
+    "note": "half way between the other two in those two numbers (the far wall over the candle wall, the moon's patch over the floor round it; the manifest's light.numbers has them for every build)"
+   },
+   "first": {
+    "label": "as the first build",
+    "mix": {
+     "candle": 1.0,
+     "moon": 3.5,
+     "fill": 0.3
+    },
+    "note": "the first build's contrast (it had a 7 W warm fill and let the dim half fall under ink): the fill at 0.3 and the moon at 3.5 times, so the far wall is 0.34 of the candle wall and the patch 1.75 times the floor (the first build: 0.36 and 1.62 by the same measure). The ink floor keeps the dim half's floor and furniture above ink, so the options differ most in the far walls, the ceiling's dim part and the moon's patch"
+   },
+   "parlour": {
+    "label": "the parlour",
+    "mix": {
+     "candle": 1.0,
+     "fire": 1.0,
+     "moon": 3.0,
+     "fill": 0.35
+    }
+   }
+  },
+  "note": "numbers: meshy_room_build.light_numbers (display luminance 0..255)",
+  "exposureFrom": [
+   "wp.lt_lamp",
+   "wp.lt_lamp_chair",
+   "wp.lt_fire"
+  ],
+  "hosts": [
+   "wp.tea_table",
+   "wp.lamp_table",
+   "wp.fireplace_e"
+  ]
+ },
+ "spots": [
+  {
+   "id": "wp.pantry",
+   "kind": "hide",
+   "variant": "pantry",
+   "tile": [
+    1,
+    1
+   ],
+   "tileCentre": [
+    -6.5,
+    4.0
+   ],
+   "piece": "wp.pantry",
+   "centre": [
+    -6.528,
+    3.714
+   ],
+   "box": [
+    -6.98,
+    2.948,
+    0.0,
+    -6.077,
+    4.48,
+    2.1
+   ],
+   "fromTileM": 0.287,
+   "face": "E",
+   "bodyNearestM": {
+    "r0.30": 0.287,
+    "r0.35": 0.343,
+    "r0.40": 0.387
+   }
+  },
+  {
+   "id": "wp.crawl_stairs",
+   "kind": "hide",
+   "variant": "crawlspace",
+   "tile": [
+    13,
+    1
+   ],
+   "tileCentre": [
+    5.5,
+    4.0
+   ],
+   "piece": "wp.crawl_stairs",
+   "centre": [
+    5.5,
+    4.42
+   ],
+   "box": [
+    5.05,
+    4.36,
+    0.0,
+    5.95,
+    4.48,
+    0.7
+   ],
+   "fromTileM": 0.42,
+   "face": "S",
+   "bodyNearestM": {
+    "r0.30": 0.307,
+    "r0.35": 0.358,
+    "r0.40": 0.405
+   }
+  }
+ ],
+ "pillows": [
+  {
+   "grid_top": [
+    35,
+    23
+   ],
+   "grid_under": [
+    48,
+    39
+   ],
+   "lattice": [
+    135,
+    90
+   ],
+   "steep_thresholds": [
+    0.011,
+    0.011
+   ],
+   "verts": 2677,
+   "faces": 5350,
+   "passes": 4,
+   "bedding_edge_samples": 33296,
+   "air_over_1cm_share": 0.0184,
+   "air_max": 0.0457,
+   "air_median": 0.0025,
+   "least_clearance": 0.00248,
+   "thick_min": 0.018,
+   "thick_max": 0.078,
+   "top_max": 0.6287,
+   "bedding": [
+    0.529,
+    0.579
+   ]
+  }
+ ],
+ "area": {
+  "name": "Area_room_widow_parlour",
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "extras": {
+   "wdi_indoor": true,
+   "wdi_exposure": 6.3,
+   "wdi_baked": true,
+   "wdi_k": 0.04407791278729326,
+   "wdi_scene": "widow_parlour",
+   "wdi_name": "Widow Vane's parlour",
+   "wdi_light_mode": "COMPAT",
+   "wdi_color0": "baked diffuse light (direct + indirect) x wdi_k, linear, FLOAT VEC3; unlit materials"
+  }
+ },
+ "bounds": {
+  "room": [
+   -7.0,
+   -4.5,
+   0.0,
+   7.0,
+   4.5,
+   3.0
+  ],
+  "wallThickness": 0.3
+ },
+ "openings": [
+  {
+   "id": "wp.door",
+   "kind": "door",
+   "side": "E",
+   "tile": [
+    15,
+    5
+   ],
+   "at": 0.0,
+   "a": -0.45,
+   "b": 0.45,
+   "z0": 0.0,
+   "z1": 2.15,
+   "style": "panel",
+   "portal": "wp.door",
+   "prop": null,
+   "outside": null,
+   "foot": [
+    7.0,
+    0.0
+   ]
+  },
+  {
+   "id": "wp.bedroom",
+   "kind": "door",
+   "side": "N",
+   "tile": [
+    3,
+    0
+   ],
+   "at": -4.5,
+   "a": -4.95,
+   "b": -4.05,
+   "z0": 0.0,
+   "z1": 2.15,
+   "style": "panel",
+   "portal": "wp.bedroom",
+   "prop": null,
+   "outside": null,
+   "foot": [
+    -4.5,
+    4.5
+   ]
+  },
+  {
+   "id": "wp.draped_window_0",
+   "kind": "window",
+   "side": "N",
+   "tile": [
+    5,
+    0
+   ],
+   "at": -2.5,
+   "a": -2.95,
+   "b": -2.05,
+   "z0": 0.75,
+   "z1": 2.3,
+   "style": "sash",
+   "portal": null,
+   "prop": "wp.draped_window_0",
+   "outside": "snow",
+   "foot": [
+    -2.5,
+    4.5
+   ]
+  },
+  {
+   "id": "wp.draped_window_1",
+   "kind": "window",
+   "side": "N",
+   "tile": [
+    11,
+    0
+   ],
+   "at": 3.5,
+   "a": 3.05,
+   "b": 3.95,
+   "z0": 0.75,
+   "z1": 2.3,
+   "style": "sash",
+   "portal": null,
+   "prop": "wp.draped_window_1",
+   "outside": "sky",
+   "foot": [
+    3.5,
+    4.5
+   ]
+  }
+ ],
+ "sceneFlags": {
+  "dark": false
+ },
+ "spawns": [
+  {
+   "name": "Spawn_widow_parlour_door",
+   "local": [
+    6.1,
+    0.0,
+    0.0
+   ],
+   "facing": "w",
+   "label": "By the front door",
+   "district": "Widow Vane's parlour",
+   "tile": [
+    14,
+    5
+   ],
+   "moved": {
+    "fromM": [
+     6.5,
+     0.0
+    ],
+    "sideRunBeforeM": 0.5,
+    "sideRunM": 0.9
+   }
+  },
+  {
+   "name": "Spawn_widow_parlour_bedroom",
+   "local": [
+    -4.5,
+    3.65,
+    0.0
+   ],
+   "facing": "s",
+   "label": "By the bedroom door",
+   "district": "Widow Vane's parlour",
+   "tile": [
+    3,
+    1
+   ],
+   "moved": {
+    "fromM": [
+     -4.5,
+     4.0
+    ],
+    "sideRunBeforeM": 0.5,
+    "sideRunM": 0.85
+   }
+  }
+ ],
+ "portals": [
+  {
+   "name": "Portal_wp.door",
+   "id": "wp.door",
+   "local": [
+    7.0,
+    0.0,
+    0.0
+   ],
+   "to": "overworld",
+   "toSpawn": "widow",
+   "kind": "door",
+   "tile": [
+    15,
+    5
+   ],
+   "placed": "door_foot",
+   "opening": "wp.door",
+   "noise": "door",
+   "oneWay": false,
+   "elevationDelta": 0
+  },
+  {
+   "name": "Portal_wp.bedroom",
+   "id": "wp.bedroom",
+   "local": [
+    -4.5,
+    4.5,
+    0.0
+   ],
+   "to": "widow_bedroom",
+   "toSpawn": "door",
+   "kind": "door",
+   "tile": [
+    3,
+    0
+   ],
+   "placed": "door_foot",
+   "opening": "wp.bedroom",
+   "noise": "door",
+   "oneWay": false,
+   "elevationDelta": 0
+  }
+ ],
+ "lights": [
+  {
+   "name": "widow_parlour_Light_wp_lt_lamp",
+   "id": "wp.lt_lamp",
+   "kind": "lamp",
+   "type": "POINT",
+   "location": [
+    -0.75,
+    0.0,
+    1.017
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 1.675,
+   "gltfIntensity": 0.13329,
+   "role": "lamp",
+   "group": "candle",
+   "lightName": "wp.lt_lamp",
+   "anchor": {
+    "piece": "wp.tea_table",
+    "name": "flame"
+   },
+   "at": [
+    -0.75,
+    0.0,
+    1.005
+   ]
+  },
+  {
+   "name": "widow_parlour_Light_wp_lt_lamp_chair",
+   "id": "wp.lt_lamp_chair",
+   "kind": "lamp",
+   "type": "POINT",
+   "location": [
+    -6.788,
+    1.1,
+    1.038
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 1.675,
+   "gltfIntensity": 0.13329,
+   "role": "lamp",
+   "group": "candle",
+   "lightName": "wp.lt_lamp_chair",
+   "anchor": {
+    "piece": "wp.lamp_table",
+    "name": "flame"
+   },
+   "at": [
+    -6.788,
+    1.1,
+    1.026
+   ]
+  },
+  {
+   "name": "widow_parlour_Light_wp_lt_fire",
+   "id": "wp.lt_fire",
+   "kind": "fire",
+   "type": "POINT",
+   "location": [
+    -6.77,
+    0.0,
+    0.332
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 2.6447,
+   "gltfIntensity": 0.21046,
+   "role": "fire",
+   "group": "fire",
+   "lightName": "wp.lt_fire",
+   "anchor": {
+    "piece": "wp.fireplace_e",
+    "name": "fire"
+   },
+   "at": [
+    -6.77,
+    0.0,
+    0.32
+   ]
+  },
+  {
+   "name": "widow_parlour_Light_wp_lt_moon",
+   "id": "wp.lt_moon",
+   "kind": "moon",
+   "type": "SPOT",
+   "location": [
+    3.763,
+    5.693,
+    2.161
+   ],
+   "color": [
+    0.21223075687885284,
+    0.3915724754333496,
+    1.0
+   ],
+   "energyW": 24.8683,
+   "gltfIntensity": 1.97896,
+   "role": "moon",
+   "group": "moon",
+   "lightName": "wp.lt_moon",
+   "window": "wp.draped_window_1"
+  }
+ ],
+ "lightsDropped": [
+  {
+   "id": "wp.lt_window",
+   "reason": "a day and dusk light: the walk is night"
+  }
+ ],
+ "bakeGroups": [
+  {
+   "group": "candle",
+   "lights": [
+    "wp.lt_lamp",
+    "wp.lt_lamp_chair"
+   ],
+   "vertices": 283419,
+   "seconds": null
+  },
+  {
+   "group": "fire",
+   "lights": [
+    "wp.lt_fire"
+   ],
+   "vertices": 283419,
+   "seconds": null
+  },
+  {
+   "group": "moon",
+   "lights": [
+    "wp.lt_moon",
+    "world"
+   ],
+   "vertices": 283419,
+   "seconds": null
+  },
+  {
+   "group": "fill",
+   "lights": [
+    "fill panel"
+   ],
+   "vertices": 283419,
+   "seconds": null
+  }
+ ],
+ "glows": [
+  {
+   "name": "widow_parlour_wp_fireplace_e_glow",
+   "light": null,
+   "piece": "wp.fireplace_e",
+   "shape": "box",
+   "material": "M_coal",
+   "points": [
+    [
+     -6.77,
+     0.0,
+     0.02
+    ]
+   ]
+  }
+ ],
+ "exposure": {
+  "E": 0.2776908505599476,
+  "E_pool": 0.2776908505599476,
+  "E_cap": 9.979498145942094,
+  "pool_p90": 0.2819342978708058,
+  "hot_p99": 0.7685923661249123,
+  "hot_p99_display": 0.5319075073759653,
+  "far_p2": 0.0004119942840620449,
+  "far_p10": 0.0004946189889530564,
+  "ink_D": 0.01101676564186678,
+  "far_p2_over_ink": 0.010384812283947227,
+  "far_p10_over_ink": 0.012467467513650542,
+  "far_p10_display": 0.0,
+  "ink_display": 0.07902901960784313,
+  "pool_p90_each": [
+   0.031602,
+   0.281934,
+   0.269816
+  ],
+  "k": 0.04407791278729326,
+  "wdi_exposure": 6.300000000000001,
+  "ink_target_luma": 22.65,
+  "below_ink_vertices": 272461,
+  "total_vertices": 283419,
+  "below_ink_share": 0.9613,
+  "lilac_fixed_vertices": 0,
+  "purple_guard_vertices": 3204,
+  "step_ratio": 2.5,
+  "step_raised_vertices": 1374,
+  "hot_eased_vertices": 2669,
+  "share_at_floor": {
+   "widow_parlour_Wall_E": 1.0,
+   "widow_parlour_PictureRail": 1.0,
+   "widow_parlour_Door_wp_door": 1.0,
+   "widow_parlour_Door_wp_bedroom": 1.0,
+   "widow_parlour_Curtains_wp_draped_window_0": 1.0,
+   "widow_parlour_Swag_wp_draped_window_0": 1.0,
+   "widow_parlour_Curtains_wp_draped_window_1": 1.0,
+   "widow_parlour_Swag_wp_draped_window_1": 1.0,
+   "widow_parlour_wp_writing_desk": 1.0,
+   "widow_parlour_wp_sideboard": 1.0,
+   "widow_parlour_wp_letter_box": 1.0,
+   "widow_parlour_wp_crawl_stairs": 1.0
+  },
+  "corners": {
+   "SW": {
+    "vertices": 1080,
+    "raw_median_ink": 0.08,
+    "raw_p5_ink": 0.02,
+    "lifted_median_ink": 1.2,
+    "lifted_p5_ink": 1.15,
+    "display_median": 0.097
+   },
+   "SE": {
+    "vertices": 795,
+    "raw_median_ink": 0.05,
+    "raw_p5_ink": 0.01,
+    "lifted_median_ink": 1.15,
+    "lifted_p5_ink": 1.15,
+    "display_median": 0.093
+   },
+   "NE": {
+    "vertices": 288,
+    "raw_median_ink": 0.07,
+    "raw_p5_ink": 0.05,
+    "lifted_median_ink": 1.15,
+    "lifted_p5_ink": 1.15,
+    "display_median": 0.093
+   }
+  },
+  "bakeSeconds": 0.0,
+  "samples": 0,
+  "light": "parlour",
+  "weights": {
+   "candle": 1.0,
+   "fire": 1.0,
+   "moon": 3.0,
+   "fill": 0.35
+  },
+  "lightNumbers": {
+   "candle_wall": 24.4,
+   "far_wall": 22.9,
+   "far_wall_is": "Wall_E",
+   "far_over_candle": 0.939,
+   "moon_patch": 36.2,
+   "floor_round": 36.2,
+   "moon_over_floor": 1.0,
+   "dim_floor": 36.2
+  }
+ },
+ "counts": {
+  "triangles": 436719,
+  "vertices": 284490
+ },
+ "perObject": {
+  "widow_parlour_Floor": [
+   100800,
+   50861
+  ],
+  "widow_parlour_Ceiling": [
+   25200,
+   12831
+  ],
+  "widow_parlour_Wall_S": [
+   18480,
+   9554
+  ],
+  "widow_parlour_Wall_E": [
+   11412,
+   6335
+  ],
+  "widow_parlour_Wall_N": [
+   17512,
+   10116
+  ],
+  "widow_parlour_Wall_W": [
+   11880,
+   6154
+  ],
+  "widow_parlour_Skirting": [
+   7728,
+   4420
+  ],
+  "widow_parlour_PictureRail": [
+   5520,
+   3220
+  ],
+  "widow_parlour_Cornice": [
+   9976,
+   5440
+  ],
+  "widow_parlour_Door_wp_door": [
+   3804,
+   1950
+  ],
+  "widow_parlour_DoorKnob_wp_door": [
+   472,
+   250
+  ],
+  "widow_parlour_Door_wp_bedroom": [
+   3804,
+   1950
+  ],
+  "widow_parlour_DoorKnob_wp_bedroom": [
+   472,
+   250
+  ],
+  "widow_parlour_Window_wp_draped_window_0": [
+   1836,
+   1059
+  ],
+  "widow_parlour_WindowGlass_wp_draped_window_0": [
+   8,
+   16
+  ],
+  "widow_parlour_SillSnow_wp_draped_window_0": [
+   192,
+   384
+  ],
+  "widow_parlour_WindowArchitrave_wp_draped_window_0": [
+   664,
+   325
+  ],
+  "widow_parlour_Curtains_wp_draped_window_0": [
+   6720,
+   3528
+  ],
+  "widow_parlour_CurtainRod_wp_draped_window_0": [
+   852,
+   436
+  ],
+  "widow_parlour_Swag_wp_draped_window_0": [
+   720,
+   407
+  ],
+  "widow_parlour_Window_wp_draped_window_1": [
+   1836,
+   1059
+  ],
+  "widow_parlour_WindowGlass_wp_draped_window_1": [
+   8,
+   16
+  ],
+  "widow_parlour_SillSnow_wp_draped_window_1": [
+   192,
+   384
+  ],
+  "widow_parlour_WindowArchitrave_wp_draped_window_1": [
+   664,
+   325
+  ],
+  "widow_parlour_Curtains_wp_draped_window_1": [
+   6720,
+   3528
+  ],
+  "widow_parlour_CurtainRod_wp_draped_window_1": [
+   852,
+   436
+  ],
+  "widow_parlour_Swag_wp_draped_window_1": [
+   720,
+   407
+  ],
+  "widow_parlour_Outside_Ground": [
+   10440,
+   5368
+  ],
+  "widow_parlour_Outside_Fence": [
+   2184,
+   1456
+  ],
+  "widow_parlour_Outside_Houses": [
+   7382,
+   15053
+  ],
+  "widow_parlour_Outside_LitWindow": [
+   2,
+   4
+  ],
+  "widow_parlour_Outside_Pines": [
+   11248,
+   24620
+  ],
+  "widow_parlour_Outside_Sky": [
+   1872,
+   981
+  ],
+  "widow_parlour_Outside_Moon": [
+   22,
+   24
+  ],
+  "widow_parlour_wp_clock": [
+   10163,
+   7556
+  ],
+  "widow_parlour_wp_writing_desk": [
+   5839,
+   4531
+  ],
+  "widow_parlour_wp_portrait": [
+   18289,
+   10050
+  ],
+  "widow_parlour_wp_sideboard": [
+   8642,
+   6655
+  ],
+  "widow_parlour_wp_letter_box": [
+   96,
+   50
+  ],
+  "widow_parlour_wp_crawl_stairs": [
+   320,
+   162
+  ],
+  "widow_parlour_wp_bed": [
+   6817,
+   4394
+  ],
+  "widow_parlour_wp_bed_coverlet": [
+   4824,
+   2513
+  ],
+  "widow_parlour_wp_bed_pillows": [
+   5350,
+   2677
+  ],
+  "widow_parlour_wp_coat_stand": [
+   7444,
+   5523
+  ],
+  "widow_parlour_wp_boot_rack": [
+   1627,
+   1187
+  ],
+  "widow_parlour_wp_boot_rack_boots": [
+   224,
+   114
+  ],
+  "widow_parlour_wp_fireplace_e": [
+   34230,
+   21553
+  ],
+  "widow_parlour_wp_fireplace_e_cloth": [
+   2602,
+   1372
+  ],
+  "widow_parlour_wp_lamp_table": [
+   7883,
+   5953
+  ],
+  "widow_parlour_wp_lamp_table_flame": [
+   18,
+   11
+  ],
+  "widow_parlour_wp_armchair_0": [
+   2891,
+   2141
+  ],
+  "widow_parlour_wp_pantry": [
+   23361,
+   18752
+  ],
+  "widow_parlour_wp_birdcage": [
+   576,
+   290
+  ],
+  "widow_parlour_wp_tea_table": [
+   17160,
+   11910
+  ],
+  "widow_parlour_wp_tea_table_flame": [
+   18,
+   11
+  ],
+  "widow_parlour_wp_armchair_1": [
+   2891,
+   2141
+  ],
+  "widow_parlour_wp_rug": [
+   3248,
+   1789
+  ],
+  "widow_parlour_wp_fireplace_e_glow": [
+   12,
+   8
+  ]
+ },
+ "materials": [
+  {
+   "name": "widow_parlour_M_floor",
+   "kind": "surface",
+   "image": "widow_parlour_T_floor",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.86,
+    1.0,
+    0.78
+   ],
+   "albedo": [
+    0.091,
+    0.0742,
+    0.0394
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_wall",
+   "kind": "surface",
+   "image": "widow_parlour_T_plaster",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.2814,
+    0.2373,
+    0.1489
+   ],
+   "albedo": [
+    0.2307,
+    0.1946,
+    0.1221
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_ceiling",
+   "kind": "surface",
+   "image": "widow_parlour_T_plaster",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.8201,
+    0.7692,
+    0.6579
+   ],
+   "albedo": [
+    0.6724,
+    0.6308,
+    0.5395
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_paint",
+   "kind": "surface",
+   "image": "widow_parlour_T_plaster",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.7609,
+    0.6809,
+    0.5096
+   ],
+   "albedo": [
+    0.624,
+    0.5583,
+    0.4179
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_wood",
+   "kind": "surface",
+   "image": "widow_parlour_T_wood",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.07,
+    0.0348,
+    0.0161
+   ],
+   "albedo": [
+    0.0595,
+    0.0296,
+    0.0137
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_linen",
+   "kind": "cloth",
+   "image": "widow_parlour_T_linen",
+   "imageSize": [
+    512,
+    513
+   ],
+   "factor": [
+    0.6944,
+    0.6346,
+    0.5112
+   ],
+   "albedo": [
+    0.5972,
+    0.5457,
+    0.4397
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_curtain",
+   "kind": "cloth",
+   "image": "widow_parlour_T_wool",
+   "imageSize": [
+    256,
+    261
+   ],
+   "factor": [
+    0.088,
+    0.0856,
+    0.0565
+   ],
+   "albedo": [
+    0.0704,
+    0.0685,
+    0.0452
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_coverlet",
+   "kind": "cloth",
+   "image": "widow_parlour_T_coverlet",
+   "imageSize": [
+    338,
+    512
+   ],
+   "factor": [
+    1.0,
+    0.97,
+    0.9
+   ],
+   "albedo": [
+    0.0614,
+    0.0597,
+    0.0614
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_black_cloth",
+   "kind": "cloth",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.052,
+    0.05,
+    0.05
+   ],
+   "albedo": [
+    0.052,
+    0.05,
+    0.05
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_brass",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.2623,
+    0.1441,
+    0.0319
+   ],
+   "albedo": [
+    0.2623,
+    0.1441,
+    0.0319
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_iron",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.035,
+    0.034,
+    0.033
+   ],
+   "albedo": [
+    0.035,
+    0.034,
+    0.033
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_stone",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.2051,
+    0.1946,
+    0.1683
+   ],
+   "albedo": [
+    0.2051,
+    0.1946,
+    0.1683
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_snow",
+   "kind": "surface",
+   "image": "widow_parlour_T_snow",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.8148,
+    0.855,
+    0.9131
+   ],
+   "albedo": [
+    0.7334,
+    0.7695,
+    0.8218
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_outside_wall",
+   "kind": "surface",
+   "image": "widow_parlour_T_wood",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.1022,
+    0.0762,
+    0.0578
+   ],
+   "albedo": [
+    0.0685,
+    0.0513,
+    0.0395
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_glass",
+   "kind": "glass",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.0031746031746031746,
+    0.0041269841269841265,
+    0.006349206349206349
+   ]
+  },
+  {
+   "name": "widow_parlour_M_flame",
+   "kind": "emit",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.9523809523809523,
+    0.5396825396825397,
+    0.20634920634920634
+   ]
+  },
+  {
+   "name": "widow_parlour_M_lit_window",
+   "kind": "emit",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.23809523809523808,
+    0.11428571428571427,
+    0.03809523809523809
+   ]
+  },
+  {
+   "name": "widow_parlour_M_sky",
+   "kind": "sky",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": null,
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_fisher_cottage_Material_0",
+   "kind": "surface",
+   "image": "widow_parlour_T_fisher_cottage_Material_0",
+   "imageSize": [
+    256,
+    256
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1468,
+    0.1221,
+    0.1023
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_Frosted_Hearth_Cabin_Material_0",
+   "kind": "surface",
+   "image": "widow_parlour_T_Frosted_Hearth_Cabin_Material_0",
+   "imageSize": [
+    256,
+    256
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0683,
+    0.0663,
+    0.0618
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_mother_moll_hut_Material_0",
+   "kind": "surface",
+   "image": "widow_parlour_T_mother_moll_hut_Material_0",
+   "imageSize": [
+    256,
+    256
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1652,
+    0.1339,
+    0.1101
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_pine_tall_Material_0",
+   "kind": "surface",
+   "image": "widow_parlour_T_pine_tall_Material_0",
+   "imageSize": [
+    256,
+    256
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1608,
+    0.1634,
+    0.1505
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_pine_short_Material_0",
+   "kind": "surface",
+   "image": "widow_parlour_T_pine_short_Material_0",
+   "imageSize": [
+    256,
+    256
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.2326,
+    0.2367,
+    0.2299
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_moon",
+   "kind": "emit",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.4126984126984127,
+    0.44444444444444436,
+    0.49206349206349204
+   ]
+  },
+  {
+   "name": "widow_parlour_M_longcase_clock_Material_0",
+   "kind": "surface",
+   "image": "widow_parlour_T_longcase_clock_Material_0",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.2362,
+    0.1148,
+    0.0679
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_longcase_clock_clock_dial",
+   "kind": "surface",
+   "image": "widow_parlour_T_longcase_clock_clock_dial",
+   "imageSize": [
+    372,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.5913,
+    0.5395,
+    0.4263
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_ClassicConsole_01",
+   "kind": "surface",
+   "image": "widow_parlour_T_ClassicConsole_01",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.042,
+    0.0275,
+    0.0174
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_fancy_picture_frame_02",
+   "kind": "surface",
+   "image": "widow_parlour_T_fancy_picture_frame_02",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1582,
+    0.095,
+    0.0378
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_fancy_picture_frame_02_canvas",
+   "kind": "surface",
+   "image": "widow_parlour_T_fancy_picture_frame_02_canvas",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.314,
+    0.2792,
+    0.2427
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_GothicCommode_01",
+   "kind": "surface",
+   "image": "widow_parlour_T_GothicCommode_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0758,
+    0.0353,
+    0.0163
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_vintage_day_bed",
+   "kind": "surface",
+   "image": "widow_parlour_T_vintage_day_bed",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.3936,
+    0.2956,
+    0.2023
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_coat_stand_Material_0",
+   "kind": "surface",
+   "image": "widow_parlour_T_coat_stand_Material_0",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1816,
+    0.134,
+    0.0996
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_painted_wooden_bench",
+   "kind": "surface",
+   "image": "widow_parlour_T_painted_wooden_bench",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0526,
+    0.0286,
+    0.016
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_box_leather",
+   "kind": "surface",
+   "image": "widow_parlour_T_wood",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.217,
+    0.1095,
+    0.0622
+   ],
+   "albedo": [
+    0.1845,
+    0.0931,
+    0.0529
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_marble",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.5776,
+    0.5395,
+    0.4678
+   ],
+   "albedo": [
+    0.5776,
+    0.5395,
+    0.4678
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_soot",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.0242,
+    0.0185,
+    0.016
+   ],
+   "albedo": [
+    0.0242,
+    0.0185,
+    0.016
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_ornate_mirror_01",
+   "kind": "surface",
+   "image": "widow_parlour_T_ornate_mirror_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.427,
+    0.3808,
+    0.3368
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_mantel_clock_01",
+   "kind": "surface",
+   "image": "widow_parlour_T_mantel_clock_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0586,
+    0.0335,
+    0.0245
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_mantel_clock_01_glass",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.8,
+    0.8,
+    0.8
+   ],
+   "albedo": [
+    0.8,
+    0.8,
+    0.8
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_side_table_tall_01",
+   "kind": "surface",
+   "image": "widow_parlour_T_side_table_tall_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0558,
+    0.0304,
+    0.0152
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_wooden_candlestick",
+   "kind": "surface",
+   "image": "widow_parlour_T_wooden_candlestick",
+   "imageSize": [
+    256,
+    256
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1412,
+    0.085,
+    0.0484
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_Armchair_01",
+   "kind": "surface",
+   "image": "widow_parlour_T_Armchair_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0893,
+    0.098,
+    0.1254
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_GothicCabinet_01",
+   "kind": "surface",
+   "image": "widow_parlour_T_GothicCabinet_01",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.057,
+    0.0331,
+    0.0173
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_box_brass",
+   "kind": "surface",
+   "image": "widow_parlour_T_box_stone",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.3278,
+    0.1802,
+    0.0399
+   ],
+   "albedo": [
+    0.2623,
+    0.1441,
+    0.0319
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_round_wooden_table_01",
+   "kind": "surface",
+   "image": "widow_parlour_T_round_wooden_table_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0675,
+    0.0199,
+    0.0085
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_tea_set_01",
+   "kind": "surface",
+   "image": "widow_parlour_T_tea_set_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.6067,
+    0.5324,
+    0.4399
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_rug",
+   "kind": "surface",
+   "image": "widow_parlour_T_rug",
+   "imageSize": [
+    768,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.2274,
+    0.121,
+    0.0631
+   ],
+   "exported": null
+  },
+  {
+   "name": "widow_parlour_M_coal",
+   "kind": "emit",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.20634920634920634,
+    0.06666666666666667,
+    0.009523809523809523
+   ]
+  }
+ ],
+ "pieces": [
+  {
+   "id": "wp.clock",
+   "slug": "longcase_clock",
+   "size": [
+    0.503,
+    0.295,
+    2.19
+   ],
+   "box": [
+    -5.801,
+    4.185,
+    0.0,
+    -5.299,
+    4.48,
+    2.19
+   ],
+   "centre": [
+    -5.55,
+    4.332
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -5.55
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "longcase_clock",
+    "size": 2.19
+   },
+   "tile": [
+    2,
+    0
+   ],
+   "tileCentre": [
+    -5.5,
+    5.0
+   ],
+   "fromTileM": 0.669,
+   "fromTileXY": [
+    -0.05,
+    -0.668
+   ],
+   "refXY": [
+    -5.5,
+    5.0
+   ],
+   "fromRefM": 0.669
+  },
+  {
+   "id": "wp.writing_desk",
+   "slug": "ClassicConsole_01",
+   "size": [
+    1.234,
+    0.471,
+    0.759
+   ],
+   "box": [
+    -1.017,
+    4.009,
+    0.0,
+    0.217,
+    4.48,
+    0.759
+   ],
+   "centre": [
+    -0.4,
+    4.244
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -0.4
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "ClassicConsole_01",
+    "scale": 0.8,
+    "lod": 0.7
+   },
+   "tile": [
+    7,
+    1
+   ],
+   "tileCentre": [
+    -0.5,
+    4.0
+   ],
+   "fromTileM": 0.264,
+   "fromTileXY": [
+    0.1,
+    0.244
+   ],
+   "refXY": [
+    -0.5,
+    4.0
+   ],
+   "fromRefM": 0.264
+  },
+  {
+   "id": "wp.portrait",
+   "slug": "fancy_picture_frame_02",
+   "size": [
+    0.661,
+    0.089,
+    0.771
+   ],
+   "box": [
+    0.17,
+    4.391,
+    1.45,
+    0.83,
+    4.48,
+    2.221
+   ],
+   "centre": [
+    0.5,
+    4.435
+   ],
+   "face": "N",
+   "place": [
+    "wall",
+    "N",
+    0.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "fancy_picture_frame_02",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "tile": [
+    8,
+    0
+   ],
+   "tileCentre": [
+    0.5,
+    5.0
+   ],
+   "fromTileM": 0.565,
+   "fromTileXY": [
+    0.0,
+    -0.565
+   ],
+   "refXY": [
+    0.5,
+    5.0
+   ],
+   "fromRefM": 0.565,
+   "rise": 1.45
+  },
+  {
+   "id": "wp.sideboard",
+   "slug": "GothicCommode_01",
+   "size": [
+    0.963,
+    0.465,
+    0.97
+   ],
+   "box": [
+    1.269,
+    4.015,
+    0.0,
+    2.231,
+    4.48,
+    0.97
+   ],
+   "centre": [
+    1.75,
+    4.248
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    1.75
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "GothicCommode_01",
+    "scale": 0.8,
+    "lod": 0.6
+   },
+   "tile": [
+    10,
+    1
+   ],
+   "tileCentre": [
+    2.5,
+    4.0
+   ],
+   "fromTileM": 0.79,
+   "fromTileXY": [
+    -0.75,
+    0.248
+   ],
+   "refXY": [
+    2.5,
+    4.0
+   ],
+   "fromRefM": 0.79
+  },
+  {
+   "id": "wp.letter_box",
+   "slug": "box",
+   "size": [
+    0.3,
+    0.1,
+    0.36
+   ],
+   "box": [
+    5.75,
+    4.38,
+    1.3,
+    6.05,
+    4.48,
+    1.66
+   ],
+   "centre": [
+    5.9,
+    4.43
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    5.9
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.3,
+     0.1,
+     0.36
+    ],
+    "label": "Letter box (a task source: keep it legible)"
+   },
+   "tile": [
+    14,
+    0
+   ],
+   "tileCentre": [
+    6.5,
+    5.0
+   ],
+   "fromTileM": 0.828,
+   "fromTileXY": [
+    -0.6,
+    -0.57
+   ],
+   "refXY": [
+    6.5,
+    5.0
+   ],
+   "fromRefM": 0.828,
+   "rise": 1.3,
+   "moved": "0.6 m west along the north wall: at its tile (x 6.5) the bed's head stands under it and nobody can stand within reach; the task needs a floor to stand on"
+  },
+  {
+   "id": "wp.crawl_stairs",
+   "slug": "box",
+   "size": [
+    0.9,
+    0.12,
+    0.7
+   ],
+   "box": [
+    5.05,
+    4.36,
+    0.0,
+    5.95,
+    4.48,
+    0.7
+   ],
+   "centre": [
+    5.5,
+    4.42
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    5.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.9,
+     0.12,
+     0.7
+    ],
+    "label": "Crawl-space skirt (slatted, with a dark opening: a child-only hide)"
+   },
+   "tile": [
+    13,
+    1
+   ],
+   "tileCentre": [
+    5.5,
+    4.0
+   ],
+   "fromTileM": 0.42,
+   "fromTileXY": [
+    0.0,
+    0.42
+   ],
+   "refXY": [
+    5.5,
+    4.0
+   ],
+   "fromRefM": 0.42
+  },
+  {
+   "id": "wp.bed",
+   "slug": "vintage_day_bed",
+   "size": [
+    0.855,
+    1.973,
+    1.127
+   ],
+   "box": [
+    6.125,
+    2.507,
+    0.0,
+    6.98,
+    4.48,
+    1.127
+   ],
+   "centre": [
+    6.553,
+    3.494
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    "N"
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "vintage_day_bed",
+    "scale": 1.0,
+    "lod": 0.7,
+    "bed": {
+     "kind": "day",
+     "axis": "x",
+     "head": "-",
+     "cover": "coverlet",
+     "pillows": 1
+    }
+   },
+   "tile": [
+    14,
+    1
+   ],
+   "tileCentre": [
+    6.5,
+    4.0
+   ],
+   "fromTileM": 0.509,
+   "fromTileXY": [
+    0.053,
+    -0.506
+   ],
+   "refXY": [
+    6.5,
+    4.0
+   ],
+   "fromRefM": 0.509,
+   "made": {
+    "kind": "day",
+    "axis": "x",
+    "head": "-",
+    "cover": "coverlet",
+    "pillows": 1,
+    "mattress": {
+     "how": "probed",
+     "top": 0.526,
+     "x": [
+      -0.344,
+      0.292
+     ],
+     "y": [
+      -0.946,
+      0.946
+     ]
+    }
+   }
+  },
+  {
+   "id": "wp.coat_stand",
+   "slug": "coat_stand",
+   "size": [
+    0.4,
+    0.291,
+    1.8
+   ],
+   "box": [
+    6.58,
+    -2.146,
+    0.0,
+    6.98,
+    -1.854,
+    1.8
+   ],
+   "centre": [
+    6.78,
+    -2.0
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "E",
+    -2.0
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "coat_stand",
+    "size": 1.8
+   },
+   "tile": [
+    14,
+    7
+   ],
+   "tileCentre": [
+    6.5,
+    -2.0
+   ],
+   "fromTileM": 0.28,
+   "fromTileXY": [
+    0.28,
+    0.0
+   ],
+   "refXY": [
+    6.5,
+    -2.0
+   ],
+   "fromRefM": 0.28
+  },
+  {
+   "id": "wp.boot_rack",
+   "slug": "painted_wooden_bench",
+   "size": [
+    0.423,
+    0.992,
+    0.758
+   ],
+   "box": [
+    6.557,
+    -4.346,
+    0.0,
+    6.98,
+    -3.354,
+    0.758
+   ],
+   "centre": [
+    6.768,
+    -3.85
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    -3.85
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "painted_wooden_bench",
+    "scale": 0.85,
+    "lod": 0.5
+   },
+   "tile": [
+    14,
+    9
+   ],
+   "tileCentre": [
+    6.5,
+    -4.0
+   ],
+   "fromTileM": 0.308,
+   "fromTileXY": [
+    0.268,
+    0.15
+   ],
+   "refXY": [
+    6.5,
+    -4.0
+   ],
+   "fromRefM": 0.308
+  },
+  {
+   "id": "wp.boot_rack.boots",
+   "slug": "box",
+   "size": [
+    0.3,
+    0.6,
+    0.2
+   ],
+   "box": [
+    6.6,
+    -3.334,
+    0.0,
+    6.9,
+    -2.734,
+    0.2
+   ],
+   "centre": [
+    6.75,
+    -3.034
+   ],
+   "face": "W",
+   "place": [
+    "beside",
+    "wp.boot_rack",
+    "N",
+    6.75
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.6,
+     0.3,
+     0.2
+    ],
+    "label": "Three pairs of boots (one caked in red mud: a clue)"
+   },
+   "decor": true
+  },
+  {
+   "id": "wp.fireplace_e",
+   "slug": "hearth",
+   "size": [
+    0.42,
+    1.7,
+    2.999
+   ],
+   "box": [
+    -6.98,
+    -0.85,
+    0.0,
+    -6.56,
+    0.85,
+    2.999
+   ],
+   "centre": [
+    -6.77,
+    0.0
+   ],
+   "face": "E",
+   "place": [
+    "wall",
+    "W",
+    0.0
+   ],
+   "spec": {
+    "model": "hearth",
+    "style": "surround",
+    "size": [
+     1.7,
+     0.42,
+     1.25
+    ],
+    "opening": [
+     0.72,
+     0.85
+    ],
+    "surface": "marble",
+    "mantel": {
+     "z": 1.25,
+     "depth": 0.3,
+     "overhang": 0.06,
+     "thickness": 0.07
+    },
+    "breast": {
+     "width": 1.45,
+     "depth": 0.22,
+     "to": "ceiling"
+    },
+    "firebox": {
+     "depth": 0.3,
+     "glow": {
+      "shape": "box",
+      "material": "coal"
+     }
+    },
+    "anchors": {
+     "fire": [
+      0.0,
+      0.0,
+      0.32
+     ]
+    }
+   },
+   "tile": [
+    0,
+    5
+   ],
+   "tileCentre": [
+    -7.5,
+    0.0
+   ],
+   "fromTileM": 0.73,
+   "fromTileXY": [
+    0.73,
+    0.0
+   ],
+   "refXY": [
+    -7.5,
+    0.0
+   ],
+   "fromRefM": 0.73,
+   "made": {
+    "style": "surround",
+    "surface": "marble",
+    "opening": [
+     0.72,
+     0.85
+    ],
+    "firebox": {
+     "y": [
+      -0.15,
+      0.15
+     ],
+     "depth": 0.3
+    },
+    "mantel": [
+     1.18,
+     1.25
+    ],
+    "breastTop": 3.0,
+    "dress": [
+     {
+      "slug": "ornate_mirror_01",
+      "at": [
+       0.0,
+       -0.0269,
+       1.37
+      ],
+      "dims": [
+       0.632,
+       0.034,
+       0.967
+      ],
+      "cloth": true
+     },
+     {
+      "slug": "mantel_clock_01",
+      "at": [
+       -0.45,
+       -0.0931,
+       1.25
+      ],
+      "dims": [
+       0.342,
+       0.126,
+       0.16
+      ],
+      "cloth": false
+     }
+    ],
+    "mirrorGlassFaces": 743,
+    "fire": [
+     -6.77,
+     0.0,
+     0.32
+    ]
+   }
+  },
+  {
+   "id": "wp.lamp_table",
+   "slug": "side_table_tall_01",
+   "size": [
+    0.384,
+    0.384,
+    1.011
+   ],
+   "box": [
+    -6.98,
+    0.908,
+    0.0,
+    -6.596,
+    1.292,
+    1.011
+   ],
+   "centre": [
+    -6.788,
+    1.1
+   ],
+   "face": "E",
+   "place": [
+    "wall",
+    "W",
+    1.1
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "side_table_tall_01",
+    "scale": 1.0,
+    "centre": true,
+    "extras": [
+     "flame"
+    ],
+    "lod": 0.5
+   },
+   "tile": [
+    1,
+    4
+   ],
+   "tileCentre": [
+    -6.5,
+    1.0
+   ],
+   "fromTileM": 0.305,
+   "fromTileXY": [
+    -0.288,
+    0.1
+   ],
+   "refXY": [
+    -6.5,
+    1.0
+   ],
+   "fromRefM": 0.305,
+   "moved": "0.1 m south along the west wall (D4), to clear the armchair moved beside it"
+  },
+  {
+   "id": "wp.armchair_0",
+   "slug": "ArmChair_01",
+   "size": [
+    0.765,
+    0.85,
+    1.065
+   ],
+   "box": [
+    -6.98,
+    1.375,
+    0.0,
+    -6.215,
+    2.225,
+    1.065
+   ],
+   "centre": [
+    -6.598,
+    1.8
+   ],
+   "face": "E",
+   "place": [
+    "wall",
+    "W",
+    1.8
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "ArmChair_01",
+    "scale": 1.0,
+    "lod": 0.4
+   },
+   "tile": [
+    1,
+    3
+   ],
+   "tileCentre": [
+    -6.5,
+    2.0
+   ],
+   "fromTileM": 0.223,
+   "fromTileXY": [
+    -0.098,
+    -0.2
+   ],
+   "refXY": [
+    -6.5,
+    2.0
+   ],
+   "fromRefM": 0.223,
+   "moved": "0.5 m south along the west wall (D4): at y 2.3 it left 0.22 m to the pantry and tile (1,2) could not be stood on (cc_geom walkable_tiles_standable); 0.2 m from its tile's centre now"
+  },
+  {
+   "id": "wp.pantry",
+   "slug": "GothicCabinet_01",
+   "size": [
+    0.903,
+    1.532,
+    2.1
+   ],
+   "box": [
+    -6.98,
+    2.948,
+    0.0,
+    -6.077,
+    4.48,
+    2.1
+   ],
+   "centre": [
+    -6.528,
+    3.714
+   ],
+   "face": "E",
+   "place": [
+    "wall",
+    "W",
+    "N"
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "GothicCabinet_01",
+    "tall": 2.1,
+    "doors": {
+     "GothicCabinet_01_door1": 0.0,
+     "GothicCabinet_01_door2": 0.0,
+     "GothicCabinet_01_door3": 0.0,
+     "GothicCabinet_01_door4": 0.0
+    },
+    "lod": 0.6
+   },
+   "tile": [
+    1,
+    1
+   ],
+   "tileCentre": [
+    -6.5,
+    4.0
+   ],
+   "fromTileM": 0.287,
+   "fromTileXY": [
+    -0.028,
+    -0.286
+   ],
+   "refXY": [
+    -6.5,
+    4.0
+   ],
+   "fromRefM": 0.287
+  },
+  {
+   "id": "wp.birdcage",
+   "slug": "box",
+   "size": [
+    0.4,
+    0.4,
+    1.6
+   ],
+   "box": [
+    -6.98,
+    -3.2,
+    0.0,
+    -6.58,
+    -2.8,
+    1.6
+   ],
+   "centre": [
+    -6.78,
+    -3.0
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "W",
+    -3.0
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.4,
+     0.4,
+     1.6
+    ],
+    "label": "Birdcage (brass, domed, on a ring stand)"
+   },
+   "tile": [
+    1,
+    8
+   ],
+   "tileCentre": [
+    -6.5,
+    -3.0
+   ],
+   "fromTileM": 0.28,
+   "fromTileXY": [
+    -0.28,
+    0.0
+   ],
+   "refXY": [
+    -6.5,
+    -3.0
+   ],
+   "fromRefM": 0.28
+  },
+  {
+   "id": "wp.tea_table",
+   "slug": "round_wooden_table_01",
+   "size": [
+    1.031,
+    1.031,
+    0.99
+   ],
+   "box": [
+    -1.015,
+    -0.515,
+    0.0,
+    0.015,
+    0.515,
+    0.99
+   ],
+   "centre": [
+    -0.5,
+    0.0
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -0.5,
+    0.0
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "round_wooden_table_01",
+    "tall": 0.74,
+    "extras": [
+     "flame"
+    ],
+    "lod": 0.7
+   },
+   "tile": [
+    7,
+    5
+   ],
+   "tileCentre": [
+    -0.5,
+    0.0
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    -0.5,
+    0.0
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "wp.armchair_1",
+   "slug": "ArmChair_01",
+   "size": [
+    0.765,
+    0.85,
+    1.065
+   ],
+   "box": [
+    -2.082,
+    0.325,
+    0.0,
+    -1.318,
+    1.175,
+    1.065
+   ],
+   "centre": [
+    -1.7,
+    0.75
+   ],
+   "face": "E",
+   "place": [
+    "at",
+    -1.7,
+    0.75
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "ArmChair_01",
+    "scale": 1.0,
+    "lod": 0.4
+   },
+   "tile": [
+    6,
+    4
+   ],
+   "tileCentre": [
+    -1.5,
+    1.0
+   ],
+   "fromTileM": 0.32,
+   "fromTileXY": [
+    -0.2,
+    -0.25
+   ],
+   "refXY": [
+    -1.5,
+    1.0
+   ],
+   "fromRefM": 0.32
+  },
+  {
+   "id": "wp.rug",
+   "slug": "rug",
+   "size": [
+    2.4,
+    1.6,
+    0.006
+   ],
+   "box": [
+    -2.2,
+    -1.2,
+    0.0,
+    0.2,
+    0.4,
+    0.006
+   ],
+   "centre": [
+    -1.0,
+    -0.4
+   ],
+   "face": null,
+   "place": [
+    "at",
+    -1.0,
+    -0.4
+   ],
+   "spec": {
+    "model": "rug",
+    "size": [
+     2.4,
+     1.6
+    ]
+   },
+   "tile": [
+    6,
+    6
+   ],
+   "tileCentre": [
+    -1.5,
+    -1.0
+   ],
+   "fromTileM": 0.781,
+   "fromTileXY": [
+    0.5,
+    0.6
+   ],
+   "refXY": [
+    -1.5,
+    -1.0
+   ],
+   "fromRefM": 0.781
+  }
+ ],
+ "greyBoxes": [
+  {
+   "id": "wp.letter_box",
+   "label": "Letter box (a task source: keep it legible)",
+   "size": [
+    0.3,
+    0.1,
+    0.36
+   ],
+   "box": [
+    5.75,
+    4.38,
+    1.3,
+    6.05,
+    4.48,
+    1.66
+   ]
+  },
+  {
+   "id": "wp.crawl_stairs",
+   "label": "Crawl-space skirt (slatted, with a dark opening: a child-only hide)",
+   "size": [
+    0.9,
+    0.12,
+    0.7
+   ],
+   "box": [
+    5.05,
+    4.36,
+    0.0,
+    5.95,
+    4.48,
+    0.7
+   ]
+  },
+  {
+   "id": "wp.boot_rack.boots",
+   "label": "Three pairs of boots (one caked in red mud: a clue)",
+   "size": [
+    0.6,
+    0.3,
+    0.2
+   ],
+   "box": [
+    6.6,
+    -3.334,
+    0.0,
+    6.9,
+    -2.734,
+    0.2
+   ]
+  },
+  {
+   "id": "wp.birdcage",
+   "label": "Birdcage (brass, domed, on a ring stand)",
+   "size": [
+    0.4,
+    0.4,
+    1.6
+   ],
+   "box": [
+    -6.98,
+    -3.2,
+    0.0,
+    -6.58,
+    -2.8,
+    1.6
+   ]
+  }
+ ],
+ "coverage": {
+  "wp.clock": {
+   "by": "piece",
+   "id": "wp.clock"
+  },
+  "wp.writing_desk": {
+   "by": "piece",
+   "id": "wp.writing_desk"
+  },
+  "wp.portrait": {
+   "by": "piece",
+   "id": "wp.portrait"
+  },
+  "wp.sideboard": {
+   "by": "piece",
+   "id": "wp.sideboard"
+  },
+  "wp.letter_box": {
+   "by": "piece",
+   "id": "wp.letter_box"
+  },
+  "wp.crawl_stairs": {
+   "by": "piece",
+   "id": "wp.crawl_stairs"
+  },
+  "wp.bed": {
+   "by": "piece",
+   "id": "wp.bed"
+  },
+  "wp.coat_stand": {
+   "by": "piece",
+   "id": "wp.coat_stand"
+  },
+  "wp.boot_rack": {
+   "by": "piece",
+   "id": "wp.boot_rack"
+  },
+  "wp.fireplace_e": {
+   "by": "piece",
+   "id": "wp.fireplace_e"
+  },
+  "wp.lamp_table": {
+   "by": "piece",
+   "id": "wp.lamp_table"
+  },
+  "wp.armchair_0": {
+   "by": "piece",
+   "id": "wp.armchair_0"
+  },
+  "wp.pantry": {
+   "by": "piece",
+   "id": "wp.pantry"
+  },
+  "wp.birdcage": {
+   "by": "piece",
+   "id": "wp.birdcage"
+  },
+  "wp.tea_table": {
+   "by": "piece",
+   "id": "wp.tea_table"
+  },
+  "wp.armchair_1": {
+   "by": "piece",
+   "id": "wp.armchair_1"
+  },
+  "wp.rug": {
+   "by": "piece",
+   "id": "wp.rug"
+  },
+  "wp.draped_window_0": {
+   "by": "opening",
+   "id": "wp.draped_window_0"
+  },
+  "wp.draped_window_1": {
+   "by": "opening",
+   "id": "wp.draped_window_1"
+  }
+ },
+ "skip": {},
+ "noColor0": [
+  "lit_window",
+  "moon_disc",
+  "sky",
+  "wp.draped_window_0:glass",
+  "wp.draped_window_1:glass",
+  "wp.fireplace_e:glow",
+  "wp.lamp_table:flame",
+  "wp.tea_table:flame"
+ ],
+ "collision": {
+  "name": "HM_Collision_room_widow_parlour",
+  "boxes": 434,
+  "triangles": 5208,
+  "boxesSha1": "4961f45ed1cb0ecd9d7c2c85c7f1dff1887bdaff"
+ },
+ "walk": {
+  "r0.30": {
+   "spawnFree": true,
+   "reachableShare": 0.795,
+   "tilesReached": 112,
+   "tilesNotReached": [
+    [
+     14,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     14,
+     2
+    ]
+   ],
+   "portalNearestReachM": 0.31,
+   "portalFires": true,
+   "pieceNearestM": {
+    "wp.clock": 0.27,
+    "wp.writing_desk": 0.182,
+    "wp.portrait": 0.311,
+    "wp.sideboard": 0.305,
+    "wp.letter_box": 0.33,
+    "wp.crawl_stairs": 0.307,
+    "wp.bed": 0.236,
+    "wp.coat_stand": 0.205,
+    "wp.boot_rack": 0.297,
+    "wp.boot_rack.boots": 0.0,
+    "wp.fireplace_e": 0.313,
+    "wp.lamp_table": 0.306,
+    "wp.armchair_0": 0.245,
+    "wp.pantry": 0.287,
+    "wp.birdcage": 0.31,
+    "wp.tea_table": 0.106,
+    "wp.armchair_1": 0.214
+   },
+   "byPortal": [
+    0.31,
+    0.31
+   ]
+  },
+  "r0.35": {
+   "spawnFree": true,
+   "reachableShare": 0.773,
+   "tilesReached": 111,
+   "tilesNotReached": [
+    [
+     9,
+     1
+    ],
+    [
+     14,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     14,
+     2
+    ]
+   ],
+   "portalNearestReachM": 0.35,
+   "portalFires": true,
+   "pieceNearestM": {
+    "wp.clock": 0.315,
+    "wp.writing_desk": 0.235,
+    "wp.portrait": 0.361,
+    "wp.sideboard": 0.359,
+    "wp.letter_box": 0.39,
+    "wp.crawl_stairs": 0.358,
+    "wp.bed": 0.282,
+    "wp.coat_stand": 0.25,
+    "wp.boot_rack": 0.335,
+    "wp.boot_rack.boots": 0.0,
+    "wp.fireplace_e": 0.36,
+    "wp.lamp_table": 0.366,
+    "wp.armchair_0": 0.285,
+    "wp.pantry": 0.343,
+    "wp.birdcage": 0.361,
+    "wp.tea_table": 0.149,
+    "wp.armchair_1": 0.259
+   },
+   "byPortal": [
+    0.35,
+    0.35
+   ]
+  },
+  "r0.40": {
+   "spawnFree": true,
+   "reachableShare": 0.753,
+   "tilesReached": 110,
+   "tilesNotReached": [
+    [
+     9,
+     1
+    ],
+    [
+     14,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     14,
+     2
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "portalNearestReachM": 0.41,
+   "portalFires": true,
+   "pieceNearestM": {
+    "wp.clock": 0.371,
+    "wp.writing_desk": 0.278,
+    "wp.portrait": 0.421,
+    "wp.sideboard": 0.405,
+    "wp.letter_box": 0.43,
+    "wp.crawl_stairs": 0.405,
+    "wp.bed": 0.319,
+    "wp.coat_stand": 0.304,
+    "wp.boot_rack": 0.367,
+    "wp.boot_rack.boots": 0.01,
+    "wp.fireplace_e": 0.41,
+    "wp.lamp_table": 0.446,
+    "wp.armchair_0": 0.305,
+    "wp.pantry": 0.387,
+    "wp.birdcage": 0.41,
+    "wp.tea_table": 0.205,
+    "wp.armchair_1": 0.308
+   },
+   "byPortal": [
+    0.41,
+    0.41
+   ]
+  }
+ },
+ "checks": {
+  "intersections": [],
+  "floating": [
+   {
+    "id": "wp.portrait",
+    "bottomZ": 1.45
+   },
+   {
+    "id": "wp.letter_box",
+    "bottomZ": 1.3
+   }
+  ],
+  "backed": {
+   "wp.clock": {
+    "N": 0.02
+   },
+   "wp.writing_desk": {
+    "N": 0.02
+   },
+   "wp.portrait": {
+    "N": 0.02
+   },
+   "wp.sideboard": {
+    "N": 0.02
+   },
+   "wp.letter_box": {
+    "N": 0.02
+   },
+   "wp.crawl_stairs": {
+    "N": 0.02
+   },
+   "wp.bed": {
+    "N": 0.02,
+    "E": 0.02
+   },
+   "wp.coat_stand": {
+    "E": 0.02
+   },
+   "wp.boot_rack": {
+    "S": 0.154,
+    "E": 0.02
+   },
+   "wp.boot_rack.boots": {
+    "E": 0.1
+   },
+   "wp.fireplace_e": {
+    "W": 0.02
+   },
+   "wp.lamp_table": {
+    "W": 0.02
+   },
+   "wp.armchair_0": {
+    "W": 0.02
+   },
+   "wp.pantry": {
+    "N": 0.02,
+    "W": 0.02
+   },
+   "wp.birdcage": {
+    "W": 0.02
+   },
+   "wp.tea_table": {},
+   "wp.armchair_1": {}
+  }
+ },
+ "notes": [],
+ "polyHaven": {
+  "models": [
+   "ArmChair_01",
+   "ClassicConsole_01",
+   "GothicCabinet_01",
+   "GothicCommode_01",
+   "fancy_picture_frame_02",
+   "mantel_clock_01",
+   "ornate_mirror_01",
+   "painted_wooden_bench",
+   "round_wooden_table_01",
+   "side_table_tall_01",
+   "tea_set_01",
+   "vintage_day_bed",
+   "wooden_candlestick"
+  ],
+  "textures": [
+   "beige_wall_001",
+   "dark_wood",
+   "dirty_carpet",
+   "floral_jacquard",
+   "old_wood_floor",
+   "poly_wool_herringbone",
+   "rock_wall_08",
+   "rough_linen",
+   "snow_02"
+  ]
+ },
+ "meshy": [
+  "longcase_clock",
+  "coat_stand",
+  "Frosted_Hearth_Cabin",
+  "fisher_cottage",
+  "mother_moll_hut",
+  "pine_short",
+  "pine_tall"
+ ],
+ "needsOwner": [
+  {
+   "id": "wp.letter_box",
+   "what": "task",
+   "piece": "wp.letter_box",
+   "fromM": 0.828,
+   "moved": "0.6 m west along the north wall: at its tile (x 6.5) the bed's head stands under it and nobody can stand within reach; the task needs a floor to stand on",
+   "show": true
+  },
+  {
+   "id": "wp.crawl_stairs",
+   "what": "spot",
+   "piece": "wp.crawl_stairs",
+   "fromM": 0.42,
+   "moved": null,
+   "show": false
+  },
+  {
+   "id": "wp.pantry",
+   "what": "spot",
+   "piece": "wp.pantry",
+   "fromM": 0.287,
+   "moved": null,
+   "show": false
+  }
+ ],
+ "seconds": 149.3
+}
