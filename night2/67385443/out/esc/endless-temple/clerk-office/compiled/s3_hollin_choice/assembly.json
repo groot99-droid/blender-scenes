@@ -1,0 +1,118 @@
+{
+  "assets": [
+    {
+      "name": "loft-bell",
+      "glb": "models/loft-bell.glb",
+      "target_height_m": 1.1,
+      "location": [
+        2.6,
+        1.6,
+        6.7
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": false
+    },
+    {
+      "name": "chair-loft",
+      "glb": "models/clerks-chair.glb",
+      "target_height_m": 1.5,
+      "location": [
+        1.0,
+        -0.6,
+        4.2
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        -30.0
+      ],
+      "ground": true
+    },
+    {
+      "name": "day-book-loft",
+      "glb": "models/day-book.glb",
+      "target_height_m": 0.1,
+      "location": [
+        2.2,
+        -0.2,
+        4.2
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "lightning",
+      "type": "AREA",
+      "location": [
+        5.2,
+        0.3,
+        6.0
+      ],
+      "energy": 3000,
+      "size": 2.5,
+      "look_at": [
+        1.0,
+        0.5,
+        4.5
+      ]
+    },
+    {
+      "name": "candle-below",
+      "type": "POINT",
+      "location": [
+        -0.7,
+        2.5,
+        1.4
+      ],
+      "energy": 25,
+      "size": 0.05
+    }
+  ],
+  "camera": {
+    "location": [
+      -0.6,
+      -2.2,
+      6.6
+    ],
+    "look_at": [
+      2.0,
+      0.8,
+      5.0
+    ],
+    "lens_mm": 24
+  },
+  "world": {
+    "color": [
+      0.06,
+      0.07,
+      0.1
+    ],
+    "strength": 0.2
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "s3_hollin_choice.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "s3_hollin_choice.blend",
+    "glb": "s3_hollin_choice.glb",
+    "include_floor": false
+  }
+}

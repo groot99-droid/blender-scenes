@@ -1,0 +1,85 @@
+{
+ "scene": "endless-temple/clerk-office",
+ "props": [
+  {
+   "id": "daybook_page",
+   "type": "book_open",
+   "what": "The Day-Book open on the last day Clerk Ossery wrote, on its stand.",
+   "root": "RF_clerk_office_Lore_daybook_page",
+   "at": [
+    -1.597,
+    2.299,
+    1.17
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_clerk_office_Book_day-book_Boards",
+   "gap_mm": 0.4,
+   "spread_mm": 70.0,
+   "pen_mm": 2.1,
+   "pen_in": "RF_clerk_office_Book_day-book_Pages",
+   "tested": 2
+  }
+ ],
+ "screens": [],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "daybook",
+   "kind": "insert",
+   "esc_scene": "s3_clerk_office",
+   "focus": "['prop:day-book', 'lore:daybook_page']"
+  },
+  {
+   "id": "chair",
+   "kind": [
+    "low",
+    "reveal"
+   ],
+   "esc_scene": "s3_clerk_office",
+   "focus": "['prop:clerks-chair']"
+  },
+  {
+   "id": "charter",
+   "kind": "insert",
+   "esc_scene": "s3_clerk_office",
+   "focus": "['piece:charter', 'lore:charter_words']"
+  },
+  {
+   "id": "rain",
+   "kind": "silhouette",
+   "esc_scene": "s3_clerk_office",
+   "focus": "['piece:rain-window']"
+  },
+  {
+   "id": "loft",
+   "kind": [
+    "low",
+    "silhouette"
+   ],
+   "esc_scene": "s3_hollin_choice",
+   "focus": "['prop:loft-bell', 'prop:chair-loft']"
+  },
+  {
+   "id": "stair",
+   "kind": "leading",
+   "esc_scene": "s3_clerk_office",
+   "focus": "['piece:stair-4', 'piece:stair-7']"
+  }
+ ],
+ "problems": [
+  "lore prop charter_words left out: conform: the surface under it is too steep; ok; wall not flat under a corner",
+  "lore prop storm_page left out: surface under it steps 72 mm (an edge); surface under it steps 73 mm (an edge); surface under it steps 75 mm (an edge); surface under it steps 79 mm (an edge)"
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_low",
+  "RF_Cam_Story_05_insert",
+  "RF_Cam_Story_06_low",
+  "RF_Cam_Story_07_silhouette",
+  "RF_Cam_Story_08_leading"
+ ]
+}
