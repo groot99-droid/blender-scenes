@@ -1,0 +1,423 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "missing-campsites",
+ "scene": "missing-campsites/other-entrance",
+ "tag": "other_entrance",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/missing-campsites/other-entrance/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 02:13:33",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 37.4,
+  "measure_after": 0.0,
+  "checks": 0.2,
+  "pack": 0.0,
+  "save": 0.3,
+  "total": 38.2
+ },
+ "tris_before": {
+  "objects": 29,
+  "tris": 1580,
+  "tris_with_instances": 1580
+ },
+ "script": "/workspace/job/refine/esc/missing_campsites/refine_missing_campsites.py",
+ "refine": {
+  "fits": {
+   "post-24": {
+    "model_dims_m": [
+     0.296,
+     0.285,
+     1.2
+    ],
+    "box_m": [
+     0.15,
+     0.15,
+     1.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.97
+   }
+  },
+  "changed": [
+   "booth-west -> wall core under boards",
+   "booth-east -> wall core under boards",
+   "booth-front-lower -> wall core under boards",
+   "booth-front-upper -> wall core under boards",
+   "booth-back -> wall core under boards",
+   "road-near -> floor as a dressed solid, gravel",
+   "booth-floor -> nailed boards",
+   "booth-roof -> ceiling body, wood",
+   "ground -> bevelled solid, grass",
+   "road-far -> bevelled solid, gravel",
+   "map-rack -> bevelled solid, paint",
+   "car -> bevelled solid, metal",
+   "bare-1 -> bevelled solid, bark",
+   "bare-2 -> bevelled solid, bark",
+   "bare-3 -> bevelled solid, bark",
+   "bare-4 -> bevelled solid, bark",
+   "bare-5 -> bevelled solid, bark",
+   "bare-6 -> bevelled solid, bark",
+   "bare-7 -> bevelled solid, bark",
+   "bare-8 -> bevelled solid, bark",
+   "bare-9 -> bevelled solid, bark",
+   "bare-10 -> bevelled solid, bark",
+   "bare-11 -> bevelled solid, bark",
+   "prop post-24 -> model site-post",
+   "prop heron-panel -> own geometry",
+   "prop map-2 -> bevelled stand-in",
+   "prop map-1 -> bevelled stand-in",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "lettering: real numerals and words on 1 props",
+   "air: a thin haze, so beams and distance show",
+   "story: 1 of 1 things the story leaves behind built and seated",
+   "story: black flecks lifted in 1 baked textures: Material_0 (normal map 0.7% steep: strength 1.0 -> 0.3)",
+   "story cameras: 4 placed from 6 beats"
+  ],
+  "kept": [
+   "wall run Run_x240_-490: 1 boxes kept as dressed cores behind the new faces",
+   "wall run Run_x460_-490: 1 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y-490_240: 2 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y-310_240: 1 boxes kept as dressed cores behind the new faces",
+   "booth-window: kept as built (it lights the scene)",
+   "window-flap: kept as built (emissive glass)",
+   "pearl-sky: sky backdrop, as built",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -7.45,
+     -19.45,
+     1.75
+    ],
+    "look_at": [
+     -0.933,
+     -7.446,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "other_entrance",
+    "why": "the whole room from its far corner",
+    "openness": 8.59
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     2.488,
+     -6.353,
+     1.916
+    ],
+    "look_at": [
+     2.28,
+     -4.5,
+     1.248
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "other_entrance",
+    "why": "close on 'map-1' (2 interactions)",
+    "openness": 4.44
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     3.5,
+     -3.984,
+     1.661
+    ],
+    "look_at": [
+     2.135,
+     -5.893,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "other_entrance",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": -11.87
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     -0.869,
+     -4.57,
+     2.4
+    ],
+    "look_at": [
+     2.68,
+     -4.523,
+     1.45
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "other_entrance",
+    "why": "the largest group of props (3: heron-panel, map-1, map-2)",
+    "openness": 6.44
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_silhouette",
+   "RF_Cam_Story_04_low"
+  ],
+  "lights": [
+   {
+    "scene": "other_entrance",
+    "key": "pearl-dome",
+    "type": "AREA",
+    "energy": 5000,
+    "world_strength": 0.9,
+    "lights": 3,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "past_the_window",
+    "key": "pearl-dome",
+    "type": "AREA",
+    "energy": 5000,
+    "world_strength": 0.9,
+    "lights": 4,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "the other side: no undergrowth, and every tree the same tree, by design",
+   "exposure: every scene +2.0 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "still blockout primitives: window-flap",
+   "no model: heron-panel (heron-sign): model skipped: its model shows a heron (the project keeps creatures out of renders); map-2 (paper-map): model rejected by the fit: proportions: a side is off by x3.3 after the best fit; map-1 (paper-map): model rejected by the fit: proportions: a side is off by x3.3 after the best fit",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 3 (insert, rack) not placed: against or inside geometry x89, subject not met by the centre ray x50, in the floor x1",
+   "storycam: shot 4 (reveal, window) not placed: subject blocked x59, below eye height x11, no near shape at the frame's side x8",
+   "storycam: shot 6 (ots, car) not placed: subject share 1.00 off x70, against or inside geometry x48, in the floor x28",
+   "storycam: shot 8 (high, trees) not placed: not high x56, outside the set x8"
+  ]
+ },
+ "added_objects": 48,
+ "cameras": {
+  "kept": [
+   "other_entrance",
+   "past_the_window"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_silhouette",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 40,
+  "tris": 204805,
+  "tris_with_instances": 204805
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 10,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_other_entrance_Solid_ground",
+     "top_share": 0.389,
+     "plane_share": 0.438,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 3.26
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.167,
+     "objects": 6,
+     "top_object": "RF_other_entrance_Wall_x240_-490_p_Boards0_Boards",
+     "top_share": 0.333,
+     "plane_share": 0.382,
+     "thing_share": 0.153,
+     "one_plane": false,
+     "median_m": 1.11
+    },
+    "RF_Cam_Group": {
+     "miss": 0.083,
+     "objects": 11,
+     "top_object": "RF_other_entrance_WallCore_booth-west",
+     "top_share": 0.472,
+     "plane_share": 0.521,
+     "thing_share": 0.021,
+     "one_plane": false,
+     "median_m": 3.58
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.472,
+     "objects": 6,
+     "top_object": "RF_other_entrance_Solid_road-near",
+     "top_share": 0.34,
+     "plane_share": 0.514,
+     "thing_share": 0.007,
+     "one_plane": false,
+     "median_m": 6.16
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.451,
+     "objects": 5,
+     "top_object": "RF_other_entrance_Solid_ground",
+     "top_share": 0.354,
+     "plane_share": 0.486,
+     "thing_share": 0.062,
+     "one_plane": false,
+     "median_m": 14.59
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.514,
+     "objects": 10,
+     "top_object": "RF_other_entrance_Solid_ground",
+     "top_share": 0.167,
+     "plane_share": 0.333,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 9.69
+    },
+    "other_entrance": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_other_entrance_Wall_y-310_240_n_Boards0_Boards",
+     "top_share": 0.875,
+     "plane_share": 0.875,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 0.51,
+     "nearly_blank": "one object (RF_other_entrance_Wall_y-310_240_n_Boards0_Boards) fills 88% of the frame"
+    },
+    "RF_Cam_Story_03_silhouette": {
+     "miss": 0.236,
+     "objects": 12,
+     "top_object": "RF_other_entrance_WallCore_booth-east",
+     "top_share": 0.167,
+     "plane_share": 0.299,
+     "thing_share": 0.076,
+     "one_plane": false,
+     "median_m": 3.8
+    },
+    "RF_Cam_Story_04_low": {
+     "miss": 0.597,
+     "objects": 14,
+     "top_object": "RF_other_entrance_Solid_ground",
+     "top_share": 0.104,
+     "plane_share": 0.201,
+     "thing_share": 0.097,
+     "one_plane": false,
+     "median_m": 4.08
+    },
+    "past_the_window": {
+     "miss": 0.549,
+     "objects": 4,
+     "top_object": "RF_other_entrance_Solid_road-near",
+     "top_share": 0.299,
+     "plane_share": 0.444,
+     "thing_share": 0.007,
+     "one_plane": true,
+     "median_m": 9.47
+    }
+   }
+  },
+  "materials": {
+   "objects": 40,
+   "materials": 18,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [
+   "1 story or project views are nearly blank and still rendered, look at them: other_entrance"
+  ],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.2
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 30215438,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "missing-campsites/paper-map",
+   "section": "esc_comfy",
+   "file": "paper-map.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "missing-campsites/site-post",
+   "section": "esc_comfy",
+   "file": "site-post.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [
+  "checks: 1 story or project views are nearly blank and still rendered, look at them: other_entrance"
+ ],
+ "log": [
+  "0s built scene: 46 objects, 1580 triangles, 2 cameras",
+  "0s esc missing-campsites/other-entrance: interior, 26 pieces, 4 props, 2 scenes, tier 3",
+  "7s prop RF_other_entrance_Prop_post-24: 1 objects from site-post.glb",
+  "9s prop RF_other_entrance_Prop_map-2: 1 objects from paper-map.glb",
+  "11s prop RF_other_entrance_Prop_map-1: 1 objects from paper-map.glb",
+  "11s props: 1 swapped, 3 without a usable model",
+  "35s interface: found 0 devices: ",
+  "35s storycam: plan: 15 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "35s storycam: set 60.6 x 40.6 x 8.6 m, exterior, floor 0.00; 23 doors, 45 entries, 3 lights, 0 lamps, 0 mirrors",
+  "37s storycam: placed 4 of 15 shots (57 rays)",
+  "38s checks: 10 cameras looked through, 0 re-aimed, 0 left out",
+  "38s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "38s WARNING checks: 1 story or project views are nearly blank and still rendered, look at them: other_entrance",
+  "38s saved refined.blend: 1580 -> 204805 triangles, 48 objects added"
+ ]
+}
