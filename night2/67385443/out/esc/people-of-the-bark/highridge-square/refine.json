@@ -1,0 +1,785 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "people-of-the-bark",
+ "scene": "people-of-the-bark/highridge-square",
+ "tag": "highridge_square",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/people-of-the-bark/highridge-square/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 12:06:37",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 120.6,
+  "measure_after": 0.2,
+  "checks": 10.1,
+  "patch": 34.1,
+  "pack": 0.0,
+  "save": 2.0,
+  "total": 167.3
+ },
+ "tris_before": {
+  "objects": 17,
+  "tris": 204,
+  "tris_with_instances": 204
+ },
+ "script": "/workspace/job/refine/esc/people_of_the_bark/refine_people_of_the_bark.py",
+ "refine": {
+  "fits": {
+   "drum-east": {
+    "model_dims_m": [
+     0.004,
+     0.004,
+     0.005
+    ],
+    "box_m": [
+     4.0,
+     4.0,
+     4.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 827.3023,
+    "worst_side_ratio": 1.21
+   },
+   "drum-west": {
+    "model_dims_m": [
+     0.004,
+     0.004,
+     0.005
+    ],
+    "box_m": [
+     4.0,
+     4.0,
+     4.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 827.3023,
+    "worst_side_ratio": 1.21
+   },
+   "lantern-east": {
+    "model_dims_m": [
+     0.004,
+     0.003,
+     0.008
+    ],
+    "box_m": [
+     2.0,
+     2.0,
+     8.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1000.0,
+    "worst_side_ratio": 1.8
+   },
+   "lantern-west": {
+    "model_dims_m": [
+     0.004,
+     0.003,
+     0.008
+    ],
+    "box_m": [
+     2.0,
+     2.0,
+     8.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1000.0,
+    "worst_side_ratio": 1.8
+   }
+  },
+  "changed": [
+   "square-paving -> floor as a dressed solid, stone",
+   "bark-slab -> bevelled solid, giantbark",
+   "square-ridge -> bevelled solid, giantbark",
+   "platform-knot -> bevelled solid, giantbark",
+   "platform-battlements -> bevelled solid, giantbark",
+   "platform-scroll -> bevelled solid, giantbark",
+   "ridge-west -> bevelled solid, giantbark",
+   "ridge-east -> bevelled solid, giantbark",
+   "hall-west -> bevelled solid, giantbark",
+   "hall-east -> bevelled solid, giantbark",
+   "frost-edge -> bevelled solid, snow",
+   "frost-crack -> bevelled solid, snow",
+   "11 shell solids roughened as giantbark/lichen/snow/splinter/void (122452 points)",
+   "prop rope -> bevelled stand-in",
+   "prop drum-east -> model chant-drum",
+   "prop drum-west -> model chant-drum",
+   "prop lantern-east -> model lichen-lantern",
+   "prop lantern-west -> model lichen-lantern",
+   "bark crumbs and fallen chips on every ledge",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: 8 of 8 things the story leaves behind built and seated",
+   "story: black flecks lifted in 4 baked textures: Material_0.001 (metal flecks 27.8%), Material_0.001 (normal map 1.9% steep: strength 1.0 -> 0.3), Material_0.002 (normal map 2.3% steep: strength 1.0 -> 0.3), Material_0.002 (4.2% black)",
+   "story cameras: 4 placed from 6 beats",
+   "contact fix: RF_highridge_square_PropFit_drum-east lifted 1 mm out of RF_highridge_square_Solid_square-paving",
+   "contact fix: RF_highridge_square_PropFit_drum-west lifted 1 mm out of RF_highridge_square_Solid_square-paving"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     4.8,
+     -33.0,
+     27.4
+    ],
+    "look_at": [
+     0.0,
+     8.2,
+     23.4
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "c5_count",
+    "why": "the whole face from the open air, raking"
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -22.0,
+     -12.0,
+     20.2
+    ],
+    "look_at": [
+     -16.0,
+     4.0,
+     17.2
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "c5_count",
+    "why": "close on the face: close on 'drum-west' (1 interactions)"
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -16.0,
+     3.5,
+     17.6
+    ],
+    "look_at": [
+     0.2,
+     5.0,
+     16.0
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "c5_count",
+    "why": "along 'square-paving' at a person's eye (3 props on it)"
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     -10.0,
+     -21.0,
+     11.0
+    ],
+    "look_at": [
+     0.0,
+     5.0,
+     15.0
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "c5_count",
+    "why": "the busiest group (3 props), from below"
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_reveal",
+   "RF_Cam_Story_03_high",
+   "RF_Cam_Story_04_insert"
+  ],
+  "lights": [
+   {
+    "scene": "c5_count",
+    "key": "cold-noon",
+    "type": "SUN",
+    "energy": 3.0,
+    "world_strength": 0.7,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "c3_thumb",
+    "key": "festival-evening",
+    "type": "SUN",
+    "energy": 2.2,
+    "world_strength": 0.8,
+    "lights": 1,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "built at x1000 (a millimetre set): planned in the metres it was built at, every length of the build file x1000",
+   "4 bark 'terrain' pieces are cliffs of the bark (gravity runs down the face): roughened solids, no ground sheet",
+   "prop 'lantern-east' moved -0.120 m to stand on what is under it",
+   "prop 'lantern-west' moved +0.103 m to stand on what is under it",
+   "exposure: every scene +0.5 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "no model: rope (balance-rope): model rejected by the fit: proportions: a side is off by x3.1 after the best fit",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 1 (entrance, arrival) not placed: mostly sky x6",
+   "storycam: shot 3 (insert, deck) not placed: subject not met by the centre ray x114, against or inside geometry x16, in the floor x10",
+   "storycam: shot 4 (high, deck) not placed: straight up or down x64",
+   "story: hid prop:rope (1 meshes): the story's own stands in its place",
+   "story contact: festival-table seated at (slid no); uneven support (106 mm) (sunk 0.0 mm, gap 33.2 mm)",
+   "story contact: rope-line strung; CROSSES RF_highridge_square_Solid_platform-scroll (sunk None mm, gap None mm)",
+   "contact audit: festival-table sunk 0.0 mm, gap 33.2 mm"
+  ]
+ },
+ "added_objects": 73,
+ "cameras": {
+  "kept": [
+   "c3_thumb",
+   "c5_count"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_reveal",
+   "RF_Cam_Story_03_high",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 40,
+  "tris": 574226,
+  "tris_with_instances": 701346
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 10,
+   "reaimed": [],
+   "skipped": [
+    {
+     "camera": "RF_Cam_Entrance",
+     "why": "one object (RF_highridge_square_Prop_drum-east_chant-drum.001) fills 100% of the frame",
+     "aims_tried": 0
+    }
+   ],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.028,
+     "objects": 15,
+     "top_object": "RF_highridge_square_Solid_ridge-west",
+     "top_share": 0.243,
+     "plane_share": 0.299,
+     "thing_share": 0.243,
+     "one_plane": false,
+     "median_m": 20.96
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 1,
+     "top_object": "RF_highridge_square_Prop_drum-east_chant-drum.001",
+     "top_share": 1.0,
+     "plane_share": 0.507,
+     "thing_share": 1.0,
+     "one_plane": false,
+     "median_m": 1.22,
+     "blank": "one object (RF_highridge_square_Prop_drum-east_chant-drum.001) fills 100% of the frame"
+    },
+    "RF_Cam_Group": {
+     "miss": 0.021,
+     "objects": 9,
+     "top_object": "RF_highridge_square_Solid_square-ridge",
+     "top_share": 0.5,
+     "plane_share": 0.556,
+     "thing_share": 0.5,
+     "one_plane": false,
+     "median_m": 28.28
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.181,
+     "objects": 17,
+     "top_object": "RF_highridge_square_Solid_bark-slab",
+     "top_share": 0.299,
+     "plane_share": 0.326,
+     "thing_share": 0.125,
+     "one_plane": false,
+     "median_m": 46.57
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.188,
+     "objects": 17,
+     "top_object": "RF_highridge_square_Solid_square-ridge",
+     "top_share": 0.257,
+     "plane_share": 0.243,
+     "thing_share": 0.257,
+     "one_plane": false,
+     "median_m": 26.27
+    },
+    "RF_Cam_Story_02_reveal": {
+     "miss": 0.083,
+     "objects": 21,
+     "top_object": "RF_highridge_square_Solid_bark-slab",
+     "top_share": 0.285,
+     "plane_share": 0.292,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 20.03
+    },
+    "RF_Cam_Story_03_high": {
+     "miss": 0.0,
+     "objects": 19,
+     "top_object": "RF_highridge_square_Solid_bark-slab",
+     "top_share": 0.333,
+     "plane_share": 0.347,
+     "thing_share": 0.139,
+     "one_plane": false,
+     "median_m": 11.93
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_highridge_square_Solid_hall-west",
+     "top_share": 0.542,
+     "plane_share": 0.903,
+     "thing_share": 0.542,
+     "one_plane": false,
+     "median_m": 4.27
+    },
+    "c5_count": {
+     "miss": 0.097,
+     "objects": 19,
+     "top_object": "RF_highridge_square_Solid_square-ridge",
+     "top_share": 0.319,
+     "plane_share": 0.424,
+     "thing_share": 0.319,
+     "one_plane": false,
+     "median_m": 47.04
+    },
+    "c3_thumb": {
+     "miss": 0.0,
+     "objects": 17,
+     "top_object": "RF_highridge_square_Solid_bark-slab",
+     "top_share": 0.278,
+     "plane_share": 0.59,
+     "thing_share": 0.236,
+     "one_plane": false,
+     "median_m": 31.66
+    }
+   }
+  },
+  "materials": {
+   "objects": 56,
+   "materials": 25,
+   "fallback_given": {
+    "count": 16,
+    "list": [
+     {
+      "object": "RF_highridge_square_Chips_platform-battlements_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Chips_platform-battlements_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Chips_platform-knot_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Chips_platform-knot_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Chips_platform-scroll_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Chips_platform-scroll_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Chips_square-paving_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Chips_square-paving_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Crumbs_platform-battlements_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Crumbs_platform-battlements_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Crumbs_platform-knot_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Crumbs_platform-knot_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Crumbs_platform-scroll_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Crumbs_platform-scroll_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Crumbs_square-paving_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_highridge_square_Crumbs_square-paving_1",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 10.0
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/people-of-the-bark/highridge-square.json",
+  "ops": 53,
+  "done": 53,
+  "failed": [],
+  "notes": [
+   "op 51: RF_Cam_Fix_Deck films story frame 1, like RF_Cam_Group, the nearest camera",
+   "op 52: RF_Cam_Fix_Ledges films story frame 2, like c3_thumb, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Fix_Deck",
+   "RF_Cam_Fix_Ledges",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_reveal",
+   "RF_Cam_Story_03_high",
+   "RF_Cam_Wide",
+   "c3_thumb",
+   "c5_count"
+  ],
+  "seconds": 34.1
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 121757020,
+ "polyhaven": [
+  {
+   "id": "monastery_stone_floor",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/monastery_stone_floor",
+   "in_catalogue": false,
+   "files": [
+    "monastery_stone_floor_ao_2k.jpg",
+    "monastery_stone_floor_arm_2k.jpg",
+    "monastery_stone_floor_diff_2k.jpg",
+    "monastery_stone_floor_disp_2k.jpg",
+    "monastery_stone_floor_nor_gl_2k.jpg",
+    "monastery_stone_floor_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "wicker_basket_01",
+   "type": "model",
+   "title": "Wicker Basket 01",
+   "authors": "Kuutti Siitonen",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wicker_basket_01",
+   "in_catalogue": true,
+   "files": [
+    "wicker_basket_01_1k.gltf"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "dr-tox-altrulan/market-stall",
+   "section": "esc_comfy",
+   "file": "market-stall.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "missing-campsites/firewood-bundle",
+   "section": "esc_comfy",
+   "file": "firewood-bundle.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "people-of-the-bark/balance-rope",
+   "section": "esc_comfy",
+   "file": "balance-rope.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "people-of-the-bark/battlement-slot",
+   "section": "esc_comfy",
+   "file": "battlement-slot.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 14
+  },
+  {
+   "id": "people-of-the-bark/chant-drum",
+   "section": "esc_comfy",
+   "file": "chant-drum.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "people-of-the-bark/dwelling",
+   "section": "esc_comfy",
+   "file": "dwelling.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 6
+  },
+  {
+   "id": "people-of-the-bark/knot-sanctum",
+   "section": "esc_comfy",
+   "file": "knot-sanctum.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "people-of-the-bark/lichen-lantern",
+   "section": "esc_comfy",
+   "file": "lichen-lantern.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 6
+  },
+  {
+   "id": "people-of-the-bark/record-hall",
+   "section": "esc_comfy",
+   "file": "record-hall.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "people-of-the-bark/sap-jar",
+   "section": "esc_comfy",
+   "file": "sap-jar.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "people-of-the-bark/scroll-frame",
+   "section": "esc_comfy",
+   "file": "scroll-frame.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "people-of-the-bark/spear-rack",
+   "section": "esc_comfy",
+   "file": "spear-rack.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "people-of-the-bark/temple-altar",
+   "section": "esc_comfy",
+   "file": "temple-altar.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "people-of-the-bark/war-hall",
+   "section": "esc_comfy",
+   "file": "war-hall.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wdi_prop/card_table",
+   "section": "library",
+   "file": "card_table.glb",
+   "source": "props_new/assets.json",
+   "licence": "owner's own (Meshy, owner's account); CREDITS row needed",
+   "count": 1
+  },
+  {
+   "id": "wicker_basket_01",
+   "section": "polyhaven",
+   "file": "wicker_basket_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 3
+  },
+  {
+   "id": "wrymwretch/log-bench",
+   "section": "esc_comfy",
+   "file": "log-bench.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "wrymwretch/tribe-banner",
+   "section": "esc_comfy",
+   "file": "tribe-banner.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 24 objects, 204 triangles, 2 cameras",
+  "0s esc people-of-the-bark/highridge-square: exterior, 12 pieces, 5 props, 2 scenes, tier 3",
+  "35s prop RF_highridge_square_Prop_rope: 1 objects from balance-rope.glb",
+  "36s prop RF_highridge_square_Prop_drum-east: 1 objects from chant-drum.glb",
+  "38s prop RF_highridge_square_Prop_lantern-east: 1 objects from lichen-lantern.glb",
+  "39s props: 4 swapped, 1 without a usable model",
+  "44s prop RF_highridge_square_Story_festival-table: 1 objects from card_table.glb",
+  "65s interface: found 0 devices: ",
+  "65s storycam: plan: 14 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "65s storycam: set 40.6 x 60.6 x 40.6 m, exterior, floor -0.30; 0 doors, 2 entries, 1 lights, 0 lamps, 0 mirrors",
+  "112s storycam: placed 4 of 14 shots (12382 rays)",
+  "131s checks: 10 cameras looked through, 0 re-aimed, 1 left out",
+  "131s checks: 0 images relinked, 0 missing, 16 objects given a fallback material, 0 black materials",
+  "131s patch 0 hide 2 objects with what hangs on them (2): RF_highridge_square_Solid_frost-crack, RF_highridge_square_Solid_frost-edge",
+  "131s patch 1 hide 16 objects with what hangs on them (32): RF_highridge_square_Chips_platform-battlements_0, RF_highridge_square_Chips_platform-battlements_1, RF_highridge_square_Chips_platform-knot_0, RF_highridge_square_Chips_platform-knot_1 and 12 more",
+  "131s patch 2 hide 2 objects with what hangs on them (2): RF_highridge_square_Story_rope-line, RF_highridge_square_Story_sigil-quill",
+  "131s patch 3 move RF_highridge_square_Solid_ridge-west, RF_highridge_square_Solid_hall-west, RF_highridge_square_Story_sigil-eye, RF_highridge_square_PropFit_lantern-west by [0.7, 0, -2.4]",
+  "131s patch 4 move RF_highridge_square_Solid_ridge-east, RF_highridge_square_Solid_hall-east, RF_highridge_square_Story_sigil-spear, RF_highridge_square_PropFit_lantern-east by [-0.7, 0, -2.4]",
+  "131s patch 5 move RF_highridge_square_Story_festival-table_10_0, RF_highridge_square_Story_card-1, RF_highridge_square_Story_card-2, RF_highridge_square_Story_card-3 by [0, 0, 0.845]",
+  "131s patch 6 scale RF_highridge_square_PropFit_drum-west by 0.6",
+  "131s patch 7 move RF_highridge_square_PropFit_drum-west to [-16, 4.45, 15.0]",
+  "131s patch 8 scale RF_highridge_square_PropFit_drum-east by 0.6",
+  "131s patch 9 move RF_highridge_square_PropFit_drum-east to [16, 4.45, 15.0]",
+  "132s ph_texture monastery_stone_floor: ao, arm, diff, disp, nor_gl, rough",
+  "132s patch 10 texture monastery_stone_floor, 3 m, on RF_highridge_square_Solid_square-paving",
+  "132s patch 11 duplicate 6 copies of RF_highridge_square_Solid_platform-scroll: RF_Fix_Ledge_1, RF_Fix_Ledge_2, RF_Fix_Ledge_3, RF_Fix_Ledge_4 and 2 more",
+  "132s patch 12 duplicate 3 copies of RF_highridge_square_Solid_platform-scroll: RF_Fix_Step_1, RF_Fix_Step_2, RF_Fix_Step_3",
+  "134s prop RF_Fix_RecordHall_1: 1 objects from record-hall.glb",
+  "134s patch 13 add_model 1 copies of prop people-of-the-bark/record-hall, 11.50 x 5.35 x 5.84 m: RF_Fix_RecordHall_1",
+  "136s prop RF_Fix_Sanctum_1: 1 objects from knot-sanctum.glb",
+  "136s patch 14 add_model 1 copies of prop people-of-the-bark/knot-sanctum, 6.66 x 4.09 x 6.80 m: RF_Fix_Sanctum_1",
+  "138s prop RF_Fix_WarHall_1: 1 objects from war-hall.glb",
+  "138s patch 15 add_model 1 copies of prop people-of-the-bark/war-hall, 5.87 x 8.50 x 6.46 m: RF_Fix_WarHall_1",
+  "139s prop RF_Fix_Home_1: 1 objects from dwelling.glb",
+  "139s patch 16 add_model 2 copies of prop people-of-the-bark/dwelling, 4.18 x 4.25 x 3.90 m: RF_Fix_Home_1, RF_Fix_Home_2",
+  "139s patch 17 add_model 4 copies of prop people-of-the-bark/dwelling, 3.86 x 3.92 x 3.60 m: RF_Fix_LedgeHome_1, RF_Fix_LedgeHome_2, RF_Fix_LedgeHome_3, RF_Fix_LedgeHome_4",
+  "140s patch 18 drop 6 of 6 objects stand: RF_Fix_LedgeHome_1, RF_Fix_LedgeHome_2, RF_Fix_LedgeHome_3, RF_Fix_LedgeHome_4 and 2 more",
+  "140s patch 19 drop 1 of 1 objects stand: RF_Fix_RecordHall_1",
+  "140s prop RF_Fix_Parapet_1: 1 objects from battlement-slot.glb",
+  "141s patch 20 add_model 14 copies of prop people-of-the-bark/battlement-slot, 2.60 x 1.31 x 1.75 m: RF_Fix_Parapet_1, RF_Fix_Parapet_2, RF_Fix_Parapet_3, RF_Fix_Parapet_4 and 10 more",
+  "142s prop RF_Fix_Stall_1: 1 objects from market-stall.glb",
+  "143s patch 21 add_model 2 copies of prop dr-tox-altrulan/market-stall, 3.54 x 3.03 x 3.00 m: RF_Fix_Stall_1, RF_Fix_Stall_2",
+  "144s prop RF_Fix_Altar_1: 1 objects from temple-altar.glb",
+  "145s patch 22 add_model 1 copies of prop people-of-the-bark/temple-altar, 2.59 x 2.60 x 1.22 m: RF_Fix_Altar_1",
+  "146s prop RF_Fix_Rope_1: 1 objects from balance-rope.glb",
+  "146s patch 23 add_model 1 copies of prop people-of-the-bark/balance-rope, 2.36 x 2.22 x 0.19 m: RF_Fix_Rope_1",
+  "147s prop RF_Fix_Bench_1: 1 objects from log-bench.glb",
+  "148s patch 24 add_model 4 copies of prop wrymwretch/log-bench, 0.74 x 2.40 x 0.52 m: RF_Fix_Bench_1, RF_Fix_Bench_2, RF_Fix_Bench_3, RF_Fix_Bench_4",
+  "148s patch 25 add_model 2 copies of prop people-of-the-bark/lichen-lantern, 1.80 x 1.61 x 4.00 m: RF_Fix_LichenLamp_1, RF_Fix_LichenLamp_2",
+  "148s patch 26 add_model 2 copies of prop people-of-the-bark/lichen-lantern, 1.35 x 1.21 x 3.00 m: RF_Fix_LedgeLamp_1, RF_Fix_LedgeLamp_2",
+  "150s prop RF_Fix_Banner_1: 1 objects from tribe-banner.glb",
+  "150s patch 27 add_model 2 copies of prop wrymwretch/tribe-banner, 1.87 x 0.84 x 3.60 m: RF_Fix_Banner_1, RF_Fix_Banner_2",
+  "150s patch 28 drop 2 of 2 objects stand: RF_Fix_Banner_1, RF_Fix_Banner_2",
+  "151s prop RF_Fix_ScrollFrame_1: 1 objects from scroll-frame.glb",
+  "152s patch 29 add_model 1 copies of prop people-of-the-bark/scroll-frame, 1.83 x 1.04 x 1.60 m: RF_Fix_ScrollFrame_1",
+  "153s prop RF_Fix_SpearRack_1: 1 objects from spear-rack.glb",
+  "153s patch 30 add_model 2 copies of prop people-of-the-bark/spear-rack, 1.76 x 1.43 x 2.20 m: RF_Fix_SpearRack_1, RF_Fix_SpearRack_2",
+  "155s prop RF_Fix_SapJar_1: 1 objects from sap-jar.glb",
+  "155s patch 31 add_model 4 copies of prop people-of-the-bark/sap-jar, 1.02 x 0.98 x 1.20 m: RF_Fix_SapJar_1, RF_Fix_SapJar_2, RF_Fix_SapJar_3, RF_Fix_SapJar_4",
+  "156s prop RF_Fix_Basket_1: 1 objects from wicker_basket_01_1k.gltf",
+  "156s patch 32 add_model 3 copies of prop wicker_basket_01, 0.67 x 0.56 x 0.18 m: RF_Fix_Basket_1, RF_Fix_Basket_2, RF_Fix_Basket_3",
+  "157s prop RF_Fix_Firewood_1: 1 objects from firewood-bundle.glb",
+  "158s patch 33 add_model 2 copies of prop missing-campsites/firewood-bundle, 0.88 x 0.73 x 0.43 m: RF_Fix_Firewood_1, RF_Fix_Firewood_2",
+  "158s patch 34 light_add RF_Fix_Light_Hall POINT 250",
+  "158s patch 35 light_add RF_Fix_Light_Sanctum POINT 220",
+  "158s patch 36 light_add RF_Fix_Light_WarHall POINT 220",
+  "158s patch 37 light_add RF_Fix_Light_LampW POINT 120",
+  "158s patch 38 light_add RF_Fix_Light_LampE POINT 120",
+  "158s patch 39 light_add RF_Fix_Light_LedgeW POINT 200",
+  "158s patch 40 light_add RF_Fix_Light_LedgeE POINT 200",
+  "158s patch 41 exposure -1.40 -> -0.60",
+  "159s patch 42 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "160s patch 43 camera_pose c5_count: position 1 of 3 accepted",
+  "160s patch 44 camera_pose c3_thumb: position 1 of 3 accepted",
+  "161s patch 45 camera_pose RF_Cam_Detail: position 1 of 3 accepted",
+  "162s patch 46 camera_pose RF_Cam_Group: position 1 of 3 accepted",
+  "163s patch 47 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted",
+  "163s patch 48 camera_pose RF_Cam_Story_02_reveal: position 1 of 3 accepted",
+  "164s patch 49 camera_pose RF_Cam_Story_03_high: position 1 of 3 accepted",
+  "164s patch 50 camera_skip RF_Cam_Story_04_insert: sigil half sunk in the bark, close-up of a bare wall",
+  "165s patch 51 camera_add RF_Cam_Fix_Deck: position 1 of 3 accepted",
+  "165s patch 52 camera_add RF_Cam_Fix_Ledges: position 1 of 3 accepted",
+  "165s patch highridge-square.json: 53 of 53 ops done, 0 failed",
+  "167s saved refined.blend: 204 -> 574226 triangles, 73 objects added"
+ ]
+}
