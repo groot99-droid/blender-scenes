@@ -1,0 +1,71 @@
+{
+ "scene": "scene_2909",
+ "family": "mall",
+ "title": "The sky court",
+ "fixes": [],
+ "added": [],
+ "props": [
+  {
+   "id": "music",
+   "type": "letter",
+   "status": "placed",
+   "objects": [
+    "RF_scene_2909_Story_music"
+   ],
+   "mode": "on",
+   "at": [
+    -1.294,
+    -0.313,
+    -0.75
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.8,
+   "tried": 1,
+   "what": "sheet music on the bandstand",
+   "seconds": 1.5
+  }
+ ],
+ "devices": [],
+ "beats": [
+  {
+   "id": "sky",
+   "focus": [
+    "~[Ss]ky|Ceiling",
+    "col:Court_Ceiling"
+   ],
+   "resolved": "['Casing_sky_hall_01_Head', 'DoorLeaf_sky_hall_01', 'Casing_sky_hall_01_L', 'Casing_sky_hall_01_R']"
+  },
+  {
+   "id": "main",
+   "focus": [
+    "Bandstand",
+    "~^Bandstand($|[_.])",
+    "col:Bandstand"
+   ],
+   "resolved": "['Bandstand']"
+  },
+  {
+   "id": "prop",
+   "focus": [
+    "@prop:music"
+   ],
+   "resolved": "['RF_scene_2909_Story_music']"
+  },
+  {
+   "id": "mannequin",
+   "focus": [
+    "Spot_mannequin_1",
+    "~Spot_mannequin"
+   ],
+   "resolved": "['Spot_mannequin_1']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_entrance",
+  "RF_Cam_Story_02_low",
+  "RF_Cam_Story_03_establishing",
+  "RF_Cam_Story_04_high",
+  "RF_Cam_Story_05_insert"
+ ],
+ "seconds": 43.7
+}
