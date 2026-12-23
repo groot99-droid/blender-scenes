@@ -1,0 +1,695 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "rdwe",
+ "scene": "rdwe_giant_chair",
+ "tag": "rdwe_giant_chair",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/rdwe_giant_chair/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 15:36:38",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 30.9,
+  "measure_after": 0.0,
+  "checks": 6.1,
+  "patch": 9.5,
+  "pack": 0.1,
+  "save": 0.6,
+  "total": 47.6
+ },
+ "tris_before": {
+  "objects": 49,
+  "tris": 12302,
+  "tris_with_instances": 12302
+ },
+ "script": "/workspace/job/refine/lot/rdwe/refine_rdwe.py",
+ "refine": {
+  "changed": [
+   "547 faces in 34 of the scene's own meshes set back by 0.4 mm or a little more where two boxes of one prop shared a plane (such patches render black); RF_RDWE_SPLIT=0 leaves them",
+   "cameras turned away from a near wall or a single flat surface: RF_Cam_Group, RF_Cam_Detail",
+   "90 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets), drifted against the walls",
+   "walls rebuilt as joinery and paper: 0 m of frame-and-fielded-panel wainscot (stiles, rails, raised fields, stuck ovolos), 0 m of moulded skirting, the dado cap, 0 m2 of printed damask paper in 0.53 m drops (seams, lifting edges, fading, damp), 0 m2 of plaster, picture rails and 0 m of plaster cornice; 0 of the game's wall-dressing meshes to RF_replaced",
+   "ceiling rebuilt: 1 lath-and-plaster coffers (sagging, cracked, smoked over the lamps, a damp stain or two), 0 + 0 moulded beams (sunk soffit panel, ovolo arrises, bed-mould cove into the plaster), 0 plaster roses with a wreath; 0 of the game's ceiling meshes to RF_replaced",
+   "1 door-trim pieces at about 1 openings (casings with back-bands, jamb linings, metal thresholds)",
+   "surface life spliced into 22 of the scene's 24 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "1046 grains of grit and fluff along the foot of the walls, bunched in the corners",
+   "arrises rounded on 32 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 11 left: scaled, smooth or soft things)",
+   "dust laid on 2 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+   "11 cardboard cartons against the walls (open or taped, some stacked)",
+   "3 faceted round objects of the scene (lamp bases, vases, bowls) shaded smooth",
+   "film light: 18 glowing faces of the dead fittings switched to a dead grey diffuser, so the dark bays read as dark",
+   "film light: 2 of the scene's 6 lamps dead and the rest 1.20 x, so the room falls into pools of light and shadow; the world's fill cut to 35%",
+   "story prop guide (poster) on decor_Rug: A TV guide page as big as a rug, fallen open. (invented) [0.0 mm into anything, 17 tries]",
+   "story round: 1 lore props, 0 devices, 9 story cameras (13 RF_Cam_* in all) from 6 beats of rdwe/story/rdwe_giant_chair.json"
+  ],
+  "kept": [
+   "camera 1_arrival",
+   "camera 2_wide",
+   "camera 3_detail",
+   "camera plan",
+   "door casings: the scene has its own",
+   "6 lights of the scene (its own light set, as saved)",
+   "switches and sockets: the scene has its own",
+   "every door, DoorLeaf_, Link_ and Arrive_ (no true exit: the exits stay fixed), the rooms' angles and distortions, the Art, Doors and Layout collections"
+  ],
+  "cameras": [
+   "RF_Cam_Wide",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Detail"
+  ],
+  "lights": [
+   {
+    "name": "Lamp_L",
+    "kind": "POINT",
+    "role": "key (the scene's own)",
+    "watts": 700.0
+   }
+  ],
+  "notes": [
+   "scene read: 43 Art meshes, 24 materials, 45 colliders from COL_ objects (11 wall, 1 floor, 1 ceiling, 19 furniture boxes), 5 layout points, 6 lights that render, 4 cameras",
+   "wall survey: 7 runs on 5 faces; -/- band None holes 0 blocks 2 (14.0 m, z 0.00-8.00); -/- band None holes 0 blocks 1 (14.0 m, z 0.00-8.00); -/- band None holes 0 blocks 1 (1.5 m, z 0.00-2.31); -/- band None holes 0 blocks 2 (2.6 m, z 0.00-8.00); -/- band None holes 0 blocks 1 (12.6 m, z 0.00-8.00); -/- band None holes 0 blocks 1 (1.1 m, z 2.20-8.00); -/- band None holes 0 blocks 5 (16.4 m, z 0.00-8.00)",
+   "walked-path wear left out: the scene has too few layout points to tell where people walk",
+   "story devices found: ",
+   "left out: replacing the rest of the rooms' furniture with catalogue models, soft furnishings, lettering (none of the rooms checked uses a pixel font)"
+  ],
+  "checks": {
+   "story_props": {
+    "guide": {
+     "label": "guide",
+     "surface": "decor_Rug",
+     "z": 0.015,
+     "depth_mm": 0.0,
+     "tries": 17,
+     "against": "-"
+    }
+   },
+   "story": {
+    "beats": 6,
+    "props": 1,
+    "cameras": [
+     "RF_Cam_Story_01_establishing",
+     "RF_Cam_Story_02_low",
+     "RF_Cam_Story_03_high",
+     "RF_Cam_Story_04_high",
+     "RF_Cam_Story_05_insert",
+     "RF_Cam_Story_06_reveal",
+     "RF_Cam_Story_07_high",
+     "RF_Cam_Story_08_establishing",
+     "RF_Cam_Story_09_high"
+    ],
+    "rf_cameras": 13,
+    "hazards": []
+   }
+  }
+ },
+ "added_objects": 121,
+ "cameras": {
+  "kept": [
+   "1_arrival",
+   "2_wide",
+   "3_detail",
+   "plan"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_high",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_reveal",
+   "RF_Cam_Story_07_high",
+   "RF_Cam_Story_08_establishing",
+   "RF_Cam_Story_09_high",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 156,
+  "tris": 131190,
+  "tris_with_instances": 152110
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 17,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.076,
+     "objects": 10,
+     "top_object": "Chair_Seat",
+     "top_share": 0.375,
+     "plane_share": 0.451,
+     "thing_share": 0.375,
+     "one_plane": false,
+     "median_m": 4.91
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.472,
+     "objects": 9,
+     "top_object": "RF_RdweGiantChair_Coffer_00_Ceiling",
+     "top_share": 0.174,
+     "plane_share": 0.181,
+     "thing_share": 0.146,
+     "one_plane": false,
+     "median_m": 9.41
+    },
+    "RF_Cam_Group": {
+     "miss": 0.188,
+     "objects": 25,
+     "top_object": "Fill_cushions_10",
+     "top_share": 0.188,
+     "plane_share": 0.715,
+     "thing_share": 0.188,
+     "one_plane": false,
+     "median_m": 2.78
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.264,
+     "objects": 25,
+     "top_object": "decor_Rug",
+     "top_share": 0.222,
+     "plane_share": 0.319,
+     "thing_share": 0.222,
+     "one_plane": false,
+     "median_m": 8.95
+    },
+    "1_arrival": {
+     "miss": 0.097,
+     "objects": 18,
+     "top_object": "RF_RdweGiantChair_Coffer_00_Ceiling",
+     "top_share": 0.194,
+     "plane_share": 0.299,
+     "thing_share": 0.118,
+     "one_plane": false,
+     "median_m": 5.72
+    },
+    "2_wide": {
+     "miss": 0.306,
+     "objects": 25,
+     "top_object": "RF_RdweGiantChair_Coffer_00_Ceiling",
+     "top_share": 0.194,
+     "plane_share": 0.201,
+     "thing_share": 0.111,
+     "one_plane": false,
+     "median_m": 9.31
+    },
+    "3_detail": {
+     "miss": 0.25,
+     "objects": 19,
+     "top_object": "Chair_Arm_E",
+     "top_share": 0.222,
+     "plane_share": 0.167,
+     "thing_share": 0.222,
+     "one_plane": false,
+     "median_m": 5.5
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.125,
+     "objects": 23,
+     "top_object": "Chair_Arm_E",
+     "top_share": 0.215,
+     "plane_share": 0.215,
+     "thing_share": 0.215,
+     "one_plane": false,
+     "median_m": 6.55
+    },
+    "RF_Cam_Story_02_low": {
+     "miss": 0.396,
+     "objects": 3,
+     "top_object": "Chair_Back",
+     "top_share": 0.465,
+     "plane_share": 0.438,
+     "thing_share": 0.465,
+     "one_plane": false,
+     "median_m": 1.01
+    },
+    "RF_Cam_Story_03_high": {
+     "miss": 0.444,
+     "objects": 6,
+     "top_object": "Ledge",
+     "top_share": 0.236,
+     "plane_share": 0.34,
+     "thing_share": 0.236,
+     "one_plane": false,
+     "median_m": 3.54
+    },
+    "RF_Cam_Story_04_high": {
+     "miss": 0.16,
+     "objects": 16,
+     "top_object": "decor_Rug",
+     "top_share": 0.444,
+     "plane_share": 0.597,
+     "thing_share": 0.444,
+     "one_plane": false,
+     "median_m": 6.31
+    },
+    "RF_Cam_Story_05_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "decor_Rug",
+     "top_share": 0.611,
+     "plane_share": 0.688,
+     "thing_share": 0.611,
+     "one_plane": false,
+     "median_m": 4.65
+    },
+    "RF_Cam_Story_06_reveal": {
+     "miss": 0.299,
+     "objects": 9,
+     "top_object": "Mug",
+     "top_share": 0.139,
+     "plane_share": 0.271,
+     "thing_share": 0.139,
+     "one_plane": false,
+     "median_m": 4.87
+    },
+    "RF_Cam_Story_07_high": {
+     "miss": 0.194,
+     "objects": 14,
+     "top_object": "Mug",
+     "top_share": 0.222,
+     "plane_share": 0.444,
+     "thing_share": 0.222,
+     "one_plane": false,
+     "median_m": 3.33
+    },
+    "RF_Cam_Story_08_establishing": {
+     "miss": 0.208,
+     "objects": 30,
+     "top_object": "Chair_Arm_E",
+     "top_share": 0.153,
+     "plane_share": 0.153,
+     "thing_share": 0.153,
+     "one_plane": false,
+     "median_m": 8.05
+    },
+    "RF_Cam_Story_09_high": {
+     "miss": 0.118,
+     "objects": 10,
+     "top_object": "decor_Rug",
+     "top_share": 0.5,
+     "plane_share": 0.653,
+     "thing_share": 0.5,
+     "one_plane": false,
+     "median_m": 4.09
+    },
+    "plan": {
+     "miss": 0.125,
+     "objects": 2,
+     "top_object": "RF_RdweGiantChair_Coffer_00_Ceiling",
+     "top_share": 0.812,
+     "plane_share": 0.875,
+     "thing_share": 0.0,
+     "one_plane": true,
+     "median_m": 31.98
+    }
+   }
+  },
+  "materials": {
+   "objects": 157,
+   "materials": 53,
+   "fallback_given": {
+    "count": 1,
+    "list": [
+     {
+      "object": "RF_RdweGiantChair_Grit",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 1,
+    "list": [
+     {
+      "material": "Void",
+      "why": "base colour is black, no texture, no emission",
+      "objects": 1,
+      "for_example": [
+       "Void"
+      ]
+     }
+    ]
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [
+   "1 materials can only render black, first: Void"
+  ],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 6.0
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/lot/rdwe_giant_chair.json",
+  "ops": 36,
+  "done": 34,
+  "failed": [
+   {
+    "i": 23,
+    "op": "camera_pose",
+    "why": "no clear view: position 1: Chair_Seat in the way at 4.79 of 6.38 m; position 2: Chair_Seat in the way at 4.99 of 6.61 m; position 3: Chair_Seat in the way at 4.59 of 6.19 m; 1_arrival is left where it was and its still is skipped"
+   },
+   {
+    "i": 29,
+    "op": "camera_pose",
+    "why": "no clear view: position 1: RF_Fix_GiantMug_1_coffee-mug in the way at 3.17 of 4.18 m; position 2: RF_Fix_GiantMug_1_coffee-mug in the way at 2.92 of 3.94 m; position 3: RF_Fix_GiantMug_1_coffee-mug in the way at 3.06 of 4.10 m; RF_Cam_Story_04_high is left where it was and its still is skipped"
+   }
+  ],
+  "notes": [
+   "op 11: RF_Fix_GiantPlant_1: nothing below it within 20 m, not moved"
+  ],
+  "cameras_rendering": [
+   "2_wide",
+   "3_detail",
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_03_high",
+   "RF_Cam_Story_06_reveal",
+   "RF_Cam_Story_07_high",
+   "RF_Cam_Story_08_establishing",
+   "RF_Cam_Wide"
+  ],
+  "seconds": 9.5
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 98729920,
+ "polyhaven": [
+  {
+   "id": "book_encyclopedia_set_01",
+   "type": "model",
+   "title": "Book Encyclopedia Set 01",
+   "authors": "John Malcolm",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/book_encyclopedia_set_01",
+   "in_catalogue": true,
+   "files": [
+    "book_encyclopedia_set_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "brown_leather",
+   "type": "texture",
+   "title": "Brown Leather",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/brown_leather",
+   "in_catalogue": true,
+   "files": [
+    "brown_leather_ao_2k.jpg",
+    "brown_leather_arm_2k.jpg",
+    "brown_leather_diff_2k.jpg",
+    "brown_leather_disp_2k.jpg",
+    "brown_leather_nor_gl_2k.jpg",
+    "brown_leather_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "curly_teddy_checkered",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/curly_teddy_checkered",
+   "in_catalogue": false,
+   "files": [
+    "curly_teddy_checkered_ao_2k.jpg",
+    "curly_teddy_checkered_arm_2k.jpg",
+    "curly_teddy_checkered_diff_2k.jpg",
+    "curly_teddy_checkered_disp_2k.jpg",
+    "curly_teddy_checkered_nor_gl_2k.jpg",
+    "curly_teddy_checkered_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "fancy_picture_frame_02",
+   "type": "model",
+   "title": "Fancy Picture Frame 02",
+   "authors": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/fancy_picture_frame_02",
+   "in_catalogue": true,
+   "files": [
+    "fancy_picture_frame_02_1k.gltf"
+   ]
+  },
+  {
+   "id": "hanging_picture_frame_03",
+   "type": "model",
+   "title": "Hanging Picture Frame 03",
+   "authors": "James Ray Cock",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/hanging_picture_frame_03",
+   "in_catalogue": true,
+   "files": [
+    "hanging_picture_frame_03_1k.gltf"
+   ]
+  },
+  {
+   "id": "velour_velvet",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/velour_velvet",
+   "in_catalogue": false,
+   "files": [
+    "velour_velvet_ao_2k.jpg",
+    "velour_velvet_arm_2k.jpg",
+    "velour_velvet_diff_2k.jpg",
+    "velour_velvet_disp_2k.jpg",
+    "velour_velvet_nor_gl_2k.jpg",
+    "velour_velvet_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "behind-the-peephole/telephone",
+   "section": "esc_comfy",
+   "file": "telephone.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "book_encyclopedia_set_01",
+   "section": "polyhaven",
+   "file": "book_encyclopedia_set_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "fancy_picture_frame_02",
+   "section": "polyhaven",
+   "file": "fancy_picture_frame_02_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "hanging_picture_frame_03",
+   "section": "polyhaven",
+   "file": "hanging_picture_frame_03_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "ph/Television_01",
+   "section": "library",
+   "file": "Television_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/chess_set",
+   "section": "library",
+   "file": "chess_set.glb",
+   "source": "Khronos glTF Blender I/O v4.0.44",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/potted_plant_01",
+   "section": "library",
+   "file": "potted_plant_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/rubber_duck_toy",
+   "section": "library",
+   "file": "rubber_duck_toy.glb",
+   "source": "Khronos glTF Blender I/O v3.3.32",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/throw_pillows_01",
+   "section": "library",
+   "file": "throw_pillows_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/wall_clock",
+   "section": "library",
+   "file": "wall_clock.glb",
+   "source": "Khronos glTF Blender I/O v5.1.20",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/coffee-mug",
+   "section": "esc_comfy",
+   "file": "coffee-mug.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [
+  "checks: 1 materials can only render black, first: Void",
+  "patch: op 23 (camera_pose): no clear view: position 1: Chair_Seat in the way at 4.79 of 6.38 m; position 2: Chair_Seat in the way at 4.99 of 6.61 m; position 3: Chair_Seat in the way at 4.59 of 6.19 m; 1_arrival is left where it was and its still is skipped",
+  "patch: op 29 (camera_pose): no clear view: position 1: RF_Fix_GiantMug_1_coffee-mug in the way at 3.17 of 4.18 m; position 2: RF_Fix_GiantMug_1_coffee-mug in the way at 2.92 of 3.94 m; position 3: RF_Fix_GiantMug_1_coffee-mug in the way at 3.06 of 4.10 m; RF_Cam_Story_04_high is left where it was and its still is skipped"
+ ],
+ "log": [
+  "0s built scene: 150 objects, 12302 triangles, 4 cameras",
+  "0s note: scene read: 43 Art meshes, 24 materials, 45 colliders from COL_ objects (11 wall, 1 floor, 1 ceiling, 19 furniture boxes), 5 layout points, 6 lights that render, 4 cameras",
+  "1s changed: 547 faces in 34 of the scene's own meshes set back by 0.4 mm or a little more where two boxes of one prop shared a plane (such patches render black); RF_RDWE_SPLIT=0 leaves them",
+  "1s changed: cameras turned away from a near wall or a single flat surface: RF_Cam_Group, RF_Cam_Detail",
+  "1s changed: 90 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets), drifted against the walls",
+  "23s note: wall survey: 7 runs on 5 faces; -/- band None holes 0 blocks 2 (14.0 m, z 0.00-8.00); -/- band None holes 0 blocks 1 (14.0 m, z 0.00-8.00); -/- band None holes 0 blocks 1 (1.5 m, z 0.00-2.31); -/- band None holes 0 blocks 2 (2.6 m, z 0.00-8.00); -/- band None holes 0 blocks 1 (12.6 m, z 0.00-8.00); -/- band None holes 0 blocks 1 (1.1 m, z 2.20-8.00); -/- band None holes 0 blocks 5 (16.4 m, z 0.00-8.00)",
+  "26s changed: walls rebuilt as joinery and paper: 0 m of frame-and-fielded-panel wainscot (stiles, rails, raised fields, stuck ovolos), 0 m of moulded skirting, the dado cap, 0 m2 of printed damask paper in 0.53 m drops (seams, lifting edges, fading, damp), 0 m2 of plaster, picture rails and 0 m of plaster cornice; 0 of the game's wall-dressing meshes to RF_replaced",
+  "27s changed: ceiling rebuilt: 1 lath-and-plaster coffers (sagging, cracked, smoked over the lamps, a damp stain or two), 0 + 0 moulded beams (sunk soffit panel, ovolo arrises, bed-mould cove into the plaster), 0 plaster roses with a wreath; 0 of the game's ceiling meshes to RF_replaced",
+  "27s changed: 1 door-trim pieces at about 1 openings (casings with back-bands, jamb linings, metal thresholds)",
+  "28s changed: surface life spliced into 22 of the scene's 24 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "28s changed: 1046 grains of grit and fluff along the foot of the walls, bunched in the corners",
+  "28s changed: arrises rounded on 32 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 11 left: scaled, smooth or soft things)",
+  "28s changed: dust laid on 2 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+  "28s changed: 11 cardboard cartons against the walls (open or taped, some stacked)",
+  "28s note: walked-path wear left out: the scene has too few layout points to tell where people walk",
+  "28s changed: 3 faceted round objects of the scene (lamp bases, vases, bowls) shaded smooth",
+  "28s changed: film light: 18 glowing faces of the dead fittings switched to a dead grey diffuser, so the dark bays read as dark",
+  "28s changed: film light: 2 of the scene's 6 lamps dead and the rest 1.20 x, so the room falls into pools of light and shadow; the world's fill cut to 35%",
+  "29s interface: found 0 devices: ",
+  "29s note: story devices found: ",
+  "29s changed: story prop guide (poster) on decor_Rug: A TV guide page as big as a rug, fallen open. (invented) [0.0 mm into anything, 17 tries]",
+  "29s story: camera try place/establishing: 96 candidates, placed, 0.2s",
+  "29s story: camera try chair/low: 192 candidates, placed, 0.1s",
+  "30s story: camera try door/reveal: 120 candidates, none, 0.2s",
+  "30s story: camera try door/high: 64 candidates, placed, 0.1s",
+  "30s story: camera try mug/reveal: 120 candidates, none, 0.2s",
+  "30s story: camera try mug/high: 64 candidates, placed, 0.2s",
+  "31s story: camera try remote/insert: 140 candidates, placed, 0.4s",
+  "31s story: camera try socket/insert: 140 candidates, none, 0.1s",
+  "31s story: camera try socket/reveal: 120 candidates, placed, 0.1s",
+  "31s story: camera try guide/high: 64 candidates, placed, 0.1s",
+  "31s story: camera try chair/establishing: 96 candidates, placed, 0.2s",
+  "31s story: camera try remote/high: 64 candidates, placed, 0.2s",
+  "31s story: cameras: 9 story shots placed (budget 10, 4 kept)",
+  "31s changed: story round: 1 lore props, 0 devices, 9 story cameras (13 RF_Cam_* in all) from 6 beats of rdwe/story/rdwe_giant_chair.json",
+  "31s note: left out: replacing the rest of the rooms' furniture with catalogue models, soft furnishings, lettering (none of the rooms checked uses a pixel font)",
+  "37s checks: 17 cameras looked through, 0 re-aimed, 0 left out",
+  "37s checks: 0 images relinked, 0 missing, 1 objects given a fallback material, 1 black materials",
+  "37s WARNING checks: 1 materials can only render black, first: Void",
+  "37s patch 0 hide 11 objects with what hangs on them (11): Mug, RF_RdweGiantChair_Litter_012, RF_RdweGiantChair_Litter_070, RF_RdweGiantChair_Litter_037 and 7 more",
+  "37s patch 1 hide 2 objects with what hangs on them (2): decor_Giant_Frame_Frames, decor_Giant_Frame_Pictures",
+  "38s prop RF_Fix_GiantMug_1: 1 objects from coffee-mug.glb",
+  "38s patch 2 add_model 1 copies of prop stuffed-ones/coffee-mug, 2.47 x 2.33 x 1.50 m: RF_Fix_GiantMug_1",
+  "38s prop RF_Fix_GiantTV_1: 1 objects from Television_01.glb",
+  "38s patch 3 add_model 1 copies of library ph/Television_01, 3.20 x 2.51 x 2.44 m: RF_Fix_GiantTV_1",
+  "39s prop RF_Fix_GiantBooks_1: 20 objects from book_encyclopedia_set_01_1k.gltf",
+  "39s patch 4 add_model 1 copies of prop book_encyclopedia_set_01, 2.80 x 0.83 x 1.21 m: RF_Fix_GiantBooks_1",
+  "39s prop RF_Fix_SouthPainting_1: 2 objects from fancy_picture_frame_02_1k.gltf",
+  "39s patch 5 add_model 1 copies of prop fancy_picture_frame_02, 3.43 x 0.46 x 4.00 m: RF_Fix_SouthPainting_1",
+  "40s prop RF_Fix_EastPicture_1: 2 objects from hanging_picture_frame_03_1k.gltf",
+  "40s patch 6 add_model 1 copies of prop hanging_picture_frame_03, 0.27 x 3.22 x 4.20 m: RF_Fix_EastPicture_1",
+  "40s prop RF_Fix_GiantClock_1: 4 objects from wall_clock.glb",
+  "40s patch 7 add_model 1 copies of library ph/wall_clock, 1.90 x 0.28 x 1.90 m: RF_Fix_GiantClock_1",
+  "40s prop RF_Fix_GiantChess_1: 33 objects from chess_set.glb",
+  "41s patch 8 add_model 1 copies of library ph/chess_set, 2.94 x 2.94 x 0.53 m: RF_Fix_GiantChess_1",
+  "41s prop RF_Fix_GiantPillows_1: 2 objects from throw_pillows_01.glb",
+  "41s patch 9 add_model 1 copies of library ph/throw_pillows_01, 4.20 x 2.58 x 1.85 m: RF_Fix_GiantPillows_1",
+  "41s prop RF_Fix_GiantDuck_1: 1 objects from rubber_duck_toy.glb",
+  "41s patch 10 add_model 1 copies of library ph/rubber_duck_toy, 1.70 x 1.81 x 1.40 m: RF_Fix_GiantDuck_1",
+  "41s prop RF_Fix_GiantPlant_1: 4 objects from potted_plant_01.glb",
+  "42s patch 11 add_model 1 copies of library ph/potted_plant_01, 2.45 x 2.54 x 4.30 m: RF_Fix_GiantPlant_1",
+  "42s patch 12 hide 1 objects with what hangs on them (1): Remote",
+  "43s prop RF_Fix_GiantPhone_1: 1 objects from telephone.glb",
+  "43s patch 13 add_model 1 copies of prop behind-the-peephole/telephone, 1.82 x 1.71 x 1.04 m: RF_Fix_GiantPhone_1",
+  "43s ph_texture brown_leather: ao, arm, diff, disp, nor_gl, rough",
+  "43s patch 14 texture brown_leather, 2.8 m, on Chair_Back, Chair_Arm_E, Chair_Arm_W",
+  "43s patch 15 texture brown_leather, 2.8 m, on Chair_Seat",
+  "43s ph_texture curly_teddy_checkered: ao, arm, diff, disp, nor_gl, rough",
+  "43s patch 16 texture curly_teddy_checkered, 3.6 m, on decor_Rug",
+  "43s ph_texture velour_velvet: ao, arm, diff, disp, nor_gl, rough",
+  "43s patch 17 texture velour_velvet, 2 m, on decor_Window_Frame",
+  "43s patch 18 material_assign Ceil_Plaster on RF_RdweGiantChair_Coffer_00_Ceiling",
+  "43s patch 19 material_assign Window_Lit on decor_Window_W",
+  "43s patch 20 light_set Window_L",
+  "43s patch 21 material_new RF_Fix_LampShade on decor_Lamp_Shade",
+  "43s patch 22 light_add RF_Fix_Light_LampPool POINT 120",
+  "43s patch 23 camera_pose FAILED: no clear view: position 1: Chair_Seat in the way at 4.79 of 6.38 m; position 2: Chair_Seat in the way at 4.99 of 6.61 m; position 3: Chair_Seat in the way at 4.59 of 6.19 m; 1_arrival is left where it was and its still is skipped",
+  "44s patch 24 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "44s patch 25 camera_pose RF_Cam_Group: position 1 of 3 accepted",
+  "45s patch 26 camera_pose RF_Cam_Detail: position 3 of 3 accepted",
+  "45s patch 27 camera_pose RF_Cam_Story_01_establishing: position 1 of 2 accepted",
+  "46s patch 28 camera_pose RF_Cam_Story_03_high: position 1 of 3 accepted",
+  "46s patch 29 camera_pose FAILED: no clear view: position 1: RF_Fix_GiantMug_1_coffee-mug in the way at 3.17 of 4.18 m; position 2: RF_Fix_GiantMug_1_coffee-mug in the way at 2.92 of 3.94 m; position 3: RF_Fix_GiantMug_1_coffee-mug in the way at 3.06 of 4.10 m; RF_Cam_Story_04_high is left where it was and its still is skipped",
+  "46s patch 30 camera_pose RF_Cam_Story_06_reveal: position 1 of 3 accepted",
+  "46s patch 31 camera_pose RF_Cam_Story_07_high: position 1 of 3 accepted",
+  "47s patch 32 camera_pose RF_Cam_Story_08_establishing: position 1 of 2 accepted",
+  "47s patch 33 camera_skip RF_Cam_Story_02_low: black: camera is behind the north wall",
+  "47s patch 34 camera_skip RF_Cam_Story_05_insert, RF_Cam_Story_09_high: close-ups aimed at the box remote, which is hidden now",
+  "47s patch 35 camera_skip plan: survey plan with black cut-outs, not a view of the set",
+  "47s patch rdwe_giant_chair.json: 34 of 36 ops done, 2 failed",
+  "47s WARNING patch: op 23 (camera_pose): no clear view: position 1: Chair_Seat in the way at 4.79 of 6.38 m; position 2: Chair_Seat in the way at 4.99 of 6.61 m; position 3: Chair_Seat in the way at 4.59 of 6.19 m; 1_arrival is left where it was and its still is skipped",
+  "47s WARNING patch: op 29 (camera_pose): no clear view: position 1: RF_Fix_GiantMug_1_coffee-mug in the way at 3.17 of 4.18 m; position 2: RF_Fix_GiantMug_1_coffee-mug in the way at 2.92 of 3.94 m; position 3: RF_Fix_GiantMug_1_coffee-mug in the way at 3.06 of 4.10 m; RF_Cam_Story_04_high is left where it was and its still is skipped",
+  "48s saved refined.blend: 12302 -> 131190 triangles, 121 objects added"
+ ]
+}
