@@ -1,0 +1,193 @@
+{
+ "scene": "service_corridor",
+ "family": "mall",
+ "title": "The mall's service corridor",
+ "fixes": [],
+ "added": [
+  {
+   "id": "reader",
+   "status": "not added: the set has one (reader|card)"
+  }
+ ],
+ "props": [
+  {
+   "id": "keycard",
+   "type": "keycard",
+   "status": "dropped: no spot passed the contact and 5 mm tests (0 tried, 0 spots)",
+   "why": {}
+  },
+  {
+   "id": "delivery",
+   "type": "letter",
+   "status": "placed",
+   "objects": [
+    "RF_service_corridor_Story_delivery"
+   ],
+   "mode": "wall",
+   "at": [
+    -16.179,
+    2.4,
+    1.45
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 1,
+   "what": "a delivery note taped to the fire door",
+   "seconds": 0.6
+  },
+  {
+   "id": "cone",
+   "type": "cone",
+   "status": "placed",
+   "objects": [
+    "RF_service_corridor_Story_cone"
+   ],
+   "mode": "floor",
+   "at": [
+    -16.274,
+    1.114,
+    0.0
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 1,
+   "what": "a cone by the bin bay",
+   "seconds": 1.4
+  }
+ ],
+ "devices": [
+  {
+   "kind": "screen",
+   "sub": "readout",
+   "obj": "FireSign_w_2",
+   "made": 0,
+   "center": [
+    -10.95,
+    -0.96,
+    1.6
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "readout",
+   "obj": "FireSign_w",
+   "made": 0,
+   "center": [
+    -10.95,
+    0.96,
+    1.6
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "readout",
+   "obj": "FireSign_e",
+   "made": 0,
+   "center": [
+    16.05,
+    0.96,
+    1.6
+   ]
+  },
+  {
+   "kind": "screen",
+   "sub": "readout",
+   "obj": "FireSign_e_2",
+   "made": 0,
+   "center": [
+    16.05,
+    -0.96,
+    1.6
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "reader",
+   "obj": "Keycard_Reader",
+   "made": 8,
+   "center": [
+    18.03,
+    11.15,
+    1.21
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "elevator",
+   "obj": "Lift_Indicator",
+   "made": 10,
+   "center": [
+    19.0,
+    12.0,
+    2.52
+   ]
+  },
+  {
+   "kind": "control",
+   "sub": "button",
+   "obj": "Car_Buttons",
+   "made": 5,
+   "center": [
+    20.08,
+    12.6,
+    1.2
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "corridor",
+   "focus": [
+    "col:Corridor_Floor",
+    "~Corridor_Floor"
+   ],
+   "resolved": "{'min': [-26.200000762939453, -1.2000000476837158, -0.30000001192092896], 'max': [20.200000762939453, 1.2000000476837158, 0.0], 'label': 'collider Corridor_Floo"
+  },
+  {
+   "id": "reader",
+   "focus": [
+    "@control:reader|card",
+    "@added:reader"
+   ],
+   "resolved": "<Item control/reader Keycard_Reader 0.100x0.180>"
+  },
+  {
+   "id": "lift",
+   "focus": [
+    "col:FreightCar_Wall_N",
+    "~FreightCar"
+   ],
+   "resolved": "{'min': [17.700000762939453, 14.600000381469727, 0.0], 'max': [20.299999237060547, 14.80000114440918, 2.4000000953674316], 'label': 'collider FreightCar_Wall_N'"
+  },
+  {
+   "id": "keycard",
+   "focus": [
+    "@prop:keycard",
+    "Spot_keycard_1"
+   ],
+   "resolved": "['Spot_keycard_1']"
+  },
+  {
+   "id": "bins",
+   "focus": [
+    "col:Bin_1",
+    "~^Bin"
+   ],
+   "resolved": "{'min': [-16.799999237060547, 1.5, 0.0], 'max': [-15.399998664855957, 2.4000000953674316, 1.2999999523162842], 'label': 'collider Bin_1'}"
+  },
+  {
+   "id": "note",
+   "focus": [
+    "@prop:delivery"
+   ],
+   "resolved": "['RF_service_corridor_Story_delivery']"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_insert",
+  "RF_Cam_Story_02_ots",
+  "RF_Cam_Story_03_low",
+  "RF_Cam_Story_04_insert"
+ ],
+ "seconds": 84.4
+}
