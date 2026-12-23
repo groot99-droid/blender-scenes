@@ -1,0 +1,183 @@
+wdi.sh: bakery (rooms) from /workspace/job/src/wdi/Who-Did-It-reland rev 0dd8afb6e7c6d5d26147f6f7e9888abdce22efc0, 16 threads, CUDA
++ /opt/blender/blender -b --factory-startup -t 16 --python-exit-code 1 -P tools/blender/meshy_room_build.py -- --scene bakery --out /workspace/job/out/wdi/bakery/build --no-bake
+ROOM source {"script": "tools/blender/meshy_room_build.py", "scriptMd5": "2bc27b19a54bc31f922f3251f041ccb7", "room": "tools/blender/meshy_rooms/bakery.json", "roomMd5": "aa28e1f5b605f6343301456281cdd59b", "roomBakeMd5": "ddd4b3ce5606a2036d23732b6db7f0e9", "look": "tools/blender/meshy_looks/interior_fp.json", "lookMd5": "a7cf9838667302c7edcf6986b2528cf1", "lookBakeMd5": "6a092ab97f22c70c86f55718ed0b1b52", "lookRoomMd5": "71218616381c08dd1218f39d6256cb34", "kit": "tools/blender/meshy_interior_build.py", "kitMd5": "8a7a0c0668084b48e9e4ec3a0c79126b", "loader": "tools/blender/meshy_room_file.py", "loaderMd5": "011a4a874ae7a3c174a0b55a00939dfc", "roomSchema": "v2", "layout": "default", "argv": ["--scene", "bakery", "--out", "build", "--no-bake"], "blender": "5.2.1 LTS"}
+ROOM bakery: room 16 x 9 x 3 m, openings door bk.door S -0.95..-0.05, door bk.oven_room N -3.95..-3.05, door bk.mixing_room N -0.95..-0.05, door bk.proofing_room N 2.05..2.95, door bk.cold_room N 5.05..5.95
+/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_room_build.py:563: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+ROOM oven bk.oven: in stone, mouth 0.6 x 0.42 m on a 0.8 m sill, chamber 1.55 m, dome to 1.9, flue to 3.0, fire at [-6.55, 2.76, 0.989]
+ROOM piece bk.oven: hearth box [-7.95, 2.48, 0.00, -5.15, 4.48, 3.00] size 2.80 x 2.00 x 3.00
+PLASTER: role plaster (worn_mossy_plasterwall) is locked but not cached; a warm flat plaster stands in (python tools/blender/materials/fetch.py --roles plaster --res 1k)
+06:16:15 | INFO: Data are loaded, start creating Blender stuff
+06:16:15 | INFO: Blender create Mesh node mesh
+06:16:15 | INFO: Blender create Mesh node mesh.001
+06:16:16 | INFO: glTF import finished in 0.27s
+PH wicker_basket_02: 4462 faces, 0.346, 0.255, 0.200 m
+ROOM piece bk.log_basket: wicker_basket_02 box [-7.98, 1.76, 0.00, -7.62, 2.24, 0.28] size 0.36 x 0.49 x 0.28
+ROOM piece bk.peel_rack_0: box box [-4.90, 4.36, 0.40, -4.10, 4.48, 2.00] size 0.80 x 0.12 x 1.60
+ROOM piece bk.chalkboard: box box [-2.85, 4.45, 1.30, -2.15, 4.48, 1.90] size 0.70 x 0.03 x 0.60
+06:16:19 | INFO: Data are loaded, start creating Blender stuff
+06:16:19 | INFO: Blender create Mesh node Cube.001
+06:16:19 | INFO: glTF import finished in 0.01s
+PH Shelf_01: 1 pieces, longest 2.08
+06:16:19 | INFO: Data are loaded, start creating Blender stuff
+06:16:19 | INFO: Blender create Mesh node mesh.024
+06:16:19 | INFO: Blender create Mesh node mesh.023
+06:16:19 | INFO: Blender create Mesh node mesh.022
+06:16:19 | INFO: glTF import finished in 0.08s
+PH hamburger_buns: 3475 faces, 0.397, 0.114, 0.063 m
+ROOM piece bk.bread_shelf_0: Shelf_01 box [-1.93, 4.26, 0.00, -1.07, 4.48, 1.77] size 0.85 x 0.22 x 1.77
+ROOM piece bk.bread_shelf_b_0: Shelf_01 box [0.07, 4.26, 0.00, 0.93, 4.48, 1.77] size 0.85 x 0.22 x 1.77
+ROOM piece bk.bread_shelf_1: Shelf_01 box [1.07, 4.26, 0.00, 1.93, 4.48, 1.77] size 0.85 x 0.22 x 1.77
+06:16:20 | INFO: Data are loaded, start creating Blender stuff
+06:16:20 | INFO: Blender create Mesh node Mesh_0
+06:16:20 | INFO: glTF import finished in 0.05s
+ROOM piece bk.clock: longcase_clock box [3.27, 4.21, 0.00, 3.73, 4.48, 2.00] size 0.46 x 0.27 x 2.00
+ROOM piece bk.bread_shelf_b_1: Shelf_01 box [4.07, 4.26, 0.00, 4.93, 4.48, 1.77] size 0.85 x 0.22 x 1.77
+ROOM piece bk.behind_counter: box box [6.05, 3.05, 0.00, 6.95, 3.45, 0.95] size 0.90 x 0.40 x 0.95
+06:16:26 | INFO: Data are loaded, start creating Blender stuff
+06:16:26 | INFO: Blender create Mesh node 0
+06:16:26 | INFO: glTF import finished in 0.05s
+ROOM piece bk.flour_sacks_0: flour_sacks box [7.64, 3.55, 0.00, 7.98, 4.45, 0.54] size 0.34 x 0.90 x 0.54
+ROOM piece bk.hq_ovens: box box [4.05, 1.65, 0.00, 4.95, 2.35, 1.30] size 0.90 x 0.70 x 1.30
+06:16:27 | INFO: Data are loaded, start creating Blender stuff
+06:16:27 | INFO: Blender create Mesh node Plane.016
+06:16:27 | INFO: glTF import finished in 0.07s
+PH worn_metal_rack: 1 pieces, longest 1.90
+ROOM piece bk.cooling_rack_2: worn_metal_rack box [5.04, 1.70, 0.00, 5.96, 2.30, 1.90] size 0.92 x 0.60 x 1.90
+06:16:28 | INFO: Data are loaded, start creating Blender stuff
+06:16:28 | INFO: Blender create Mesh node Cube.003
+06:16:28 | INFO: glTF import finished in 0.01s
+PH wooden_table_02: 1 pieces, longest 1.13
+06:16:28 | INFO: Data are loaded, start creating Blender stuff
+06:16:28 | INFO: Blender create Mesh node Mesh
+06:16:29 | INFO: glTF import finished in 1.37s
+PH wooden_candlestick: 1 pieces, longest 0.22
+06:16:47 | INFO: Data are loaded, start creating Blender stuff
+06:16:47 | INFO: Blender create Mesh node Cube.002
+06:16:47 | INFO: glTF import finished in 0.14s
+PH wooden_cutting_board: 1 pieces, longest 0.45
+ROOM scan T_wooden_table_02: contrast gamma 0.76
+ROOM piece bk.shaping_table: wooden_table_02 box [6.02, 1.70, 0.00, 6.98, 2.30, 0.93] size 0.96 x 0.60 x 0.93
+06:16:51 | INFO: Data are loaded, start creating Blender stuff
+06:16:51 | INFO: Blender create Mesh node DiameterSmall.012
+06:16:51 | INFO: Blender create Mesh node Cylinder.014
+06:16:51 | INFO: Blender create Mesh node Plane.006
+06:16:52 | INFO: Blender create Mesh node DiameterSmall.004
+06:16:52 | INFO: glTF import finished in 0.28s
+PH wine_barrel_01: 4328 faces, 0.742, 0.756, 0.870 m
+ROOM scan T_wine_barrel_01: contrast gamma 0.51
+ROOM piece bk.barrel_0: wine_barrel_01 box [7.22, 1.63, 0.00, 7.98, 2.37, 0.87] size 0.76 x 0.74 x 0.87
+ROOM piece bk.cooling_rack_0: worn_metal_rack box [4.04, 0.70, 0.00, 4.96, 1.30, 1.90] size 0.92 x 0.60 x 1.90
+ROOM piece bk.cooling_rack_1: worn_metal_rack box [2.04, 0.70, 0.00, 2.96, 1.30, 1.90] size 0.92 x 0.60 x 1.90
+06:16:54 | INFO: Data are loaded, start creating Blender stuff
+06:16:54 | INFO: Blender create Mesh node Vert.001
+06:16:55 | INFO: glTF import finished in 0.43s
+PH wicker_basket_01: 1 pieces, longest 0.38
+ROOM scan T_wicker_basket_01: contrast gamma 0.67
+ROOM piece bk.bread_basket_0: wicker_basket_01 box [2.21, -0.22, 0.00, 2.79, 0.22, 0.18] size 0.58 x 0.44 x 0.18
+ROOM piece bk.flour_sacks_1: flour_sacks box [-3.95, 0.83, 0.00, -3.05, 1.17, 0.54] size 0.90 x 0.34 x 0.54
+06:16:57 | INFO: Data are loaded, start creating Blender stuff
+06:16:57 | INFO: Blender create Mesh node Cube.001
+06:16:57 | INFO: glTF import finished in 0.05s
+PH side_table_tall_01: 1 pieces, longest 0.76
+ROOM scan T_side_table_tall_01: contrast gamma 0.77
+ROOM piece bk.lamp_table: side_table_tall_01 box [-3.69, -0.19, 0.00, -3.31, 0.19, 1.01] size 0.38 x 0.38 x 1.01
+06:16:57 | INFO: Data are loaded, start creating Blender stuff
+06:16:57 | INFO: Blender create Mesh node bench.002
+06:16:57 | INFO: glTF import finished in 0.02s
+PH painted_wooden_bench: 1 pieces, longest 1.16
+ROOM scan T_painted_wooden_bench: contrast gamma 0.56
+ROOM piece bk.settle: painted_wooden_bench box [-7.98, -0.58, 0.00, -7.48, 0.58, 0.89] size 0.50 x 1.17 x 0.89
+ROOM piece bk.flour_sacks: flour_sacks box [-7.98, -3.45, 0.00, -7.64, -2.55, 0.54] size 0.34 x 0.90 x 0.54
+ROOM piece bk.bread_basket_1: wicker_basket_01 box [-7.82, -4.39, 0.00, -7.38, -3.81, 0.18] size 0.44 x 0.58 x 0.18
+ROOM piece bk.barrel: wine_barrel_01 box [-6.87, -4.48, 0.00, -6.13, -3.72, 0.87] size 0.74 x 0.76 x 0.87
+01:51.561  cycles           | WARNING Image file  does not exist.
+01:52.177  cycles           | ERROR Failed to load 1 image files
+Info: Baking map saved to internal image, save it externally or pack it
+ROOM piece bk.rug: rug box [-1.30, -3.50, 0.00, 0.30, -2.50, 0.01] size 1.60 x 1.00 x 0.01
+ROOM piece bk.bread_case_0: box box [3.01, -2.30, 0.00, 3.99, -1.70, 1.00] size 0.97 x 0.60 x 1.00
+ROOM piece bk.shop_counter: box box [4.01, -2.30, 0.00, 4.99, -1.70, 0.95] size 0.97 x 0.60 x 0.95
+ROOM piece bk.counter_candle: wooden_candlestick box [4.70, -2.05, 0.95, 4.80, -1.95, 1.17] size 0.10 x 0.10 x 0.22
+ROOM piece bk.bread_case_1: box box [5.01, -2.30, 0.00, 5.99, -1.70, 1.00] size 0.97 x 0.60 x 1.00
+ROOM piece bk.counter_end: box box [6.01, -2.30, 0.00, 6.99, -1.70, 0.95] size 0.97 x 0.60 x 0.95
+ROOM piece bk.bread_case_2: box box [7.01, -2.30, 0.00, 7.99, -1.70, 1.00] size 0.97 x 0.60 x 1.00
+06:17:05 | INFO: Data are loaded, start creating Blender stuff
+06:17:05 | INFO: Blender create Mesh node Circle.003
+06:17:05 | INFO: Blender create Mesh node Circle.005
+06:17:05 | INFO: Blender create Mesh node Circle.006
+06:17:05 | INFO: Blender create Mesh node Circle.007
+06:17:05 | INFO: glTF import finished in 0.05s
+PH GothicCommode_01: 2338 faces, 1.203, 0.581, 1.212 m
+06:17:05 | INFO: Data are loaded, start creating Blender stuff
+06:17:05 | INFO: Blender create Mesh node brass_pot_02
+06:17:05 | INFO: glTF import finished in 0.04s
+PH brass_pot_02: 1 pieces, longest 0.37
+06:17:05 | INFO: Data are loaded, start creating Blender stuff
+06:17:05 | INFO: Blender create Mesh node Cylinder
+06:17:06 | INFO: glTF import finished in 0.05s
+PH jug_01: 1 pieces, longest 0.28
+ROOM scan T_GothicCommode_01: contrast gamma 0.67
+ROOM piece bk.basin: GothicCommode_01 box [7.53, -0.46, 0.00, 7.98, 0.46, 1.24] size 0.45 x 0.93 x 1.24
+ROOM piece bk.bread_basket_2: wicker_basket_01 box [7.38, -4.39, 0.00, 7.82, -3.81, 0.18] size 0.44 x 0.58 x 0.18
+ROOM lights [('bk.lt_lamp_table', 'candle', (-3.5, 0.0, 1.0260000228881836)), ('bk.lt_lamp_counter', 'candle', (4.75, -2.0, 1.215000033378601)), ('bk.lt_oven', 'fire', (-6.550000190734863, 2.759999990463257, 0.9890000224113464)), ('bk.lt_shaping', 'candle', (6.179999828338623, 2.0, 0.9448000192642212))], pools at [(-3.5, 0.0, 1.0260000228881836), (4.75, -2.0, 1.215000033378601), (-6.550000190734863, 2.759999990463257, 0.9890000224113464), (6.179999828338623, 2.0, 0.9448000192642212)], groups ['candle', 'fire', 'fill'], moon toward (0.0, 0.0, 1.0)
+PH masters removed: 21
+ROOM material seams split: +4 vertices
+ROOM split bakery_bk_cooling_rack_2: +3488 vertices (now 12328)
+ROOM split bakery_bk_cooling_rack_0: +3488 vertices (now 12328)
+ROOM split bakery_bk_cooling_rack_1: +3488 vertices (now 10382)
+ROOM split bakery_bk_basin: +4030 vertices (now 11853)
+ROOM bake targets 50, edges split adding 44531 vertices
+/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_room_build.py:5304: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w.use_nodes = True
+ROOM exposure {"E": 0.8, "E_pool": 1.02085, "E_cap": 18.72583, "pool_p90": 0.07669, "hot_p99": 0.4096, "hot_p99_display": 0.60998, "far_p2": 0.00095, "far_p10": 0.0012, "ink_D": 0.01102, "far_p2_over_ink": 0.06929, "far_p10_over_ink": 0.08714, "far_p10_display": 0.00128, "ink_display": 0.07903, "pool_p90_each": [0.030643, 0.02434, 0.076691, 0.033055], "k": 0.12698, "wdi_exposure": 6.3, "ink_target_luma": 22.65, "below_ink_vertices": 244671, "total_vertices": 276316, "below_ink_share": 0.8855, "lilac_fixed_vertices": 0, "purple_guard_vertices": 57, "step_ratio": 2.5, "step_raised_vertices": 1736, "hot_eased_vertices": 4374, "share_at_floor": {"bakery_Door_bk_door": 1.0, "bakery_Door_bk_oven_room": 1.0, "bakery_Door_bk_mixing_room": 1.0, "bakery_Door_bk_proofing_room": 1.0, "bakery_Door_bk_cold_room": 1.0, "bakery_bk_barrel": 1.0, "bakery_bk_rug": 1.0, "bakery_bk_bread_case_2": 1.0, "bakery_bk_settle": 0.998, "bakery_bk_peel_rack_0": 0.961, "bakery_Skirting": 0.928, "bakery_bk_counter_end": 0.909}, "corners": {"SW": {"vertices": 937, "raw_median_ink": 0.32, "raw_p5_ink": 0.05, "lifted_median_ink": 1.23, "lifted_p5_ink": 1.18, "display_median": 0.1}, "SE": {"vertices": 937, "raw_median_ink": 0.51, "raw_p5_ink": 0.09, "lifted_median_ink": 1.28, "lifted_p5_ink": 1.24, "display_median": 0.104}, "NW": {"vertices": 417, "raw_median_ink": 2.44, "raw_p5_ink": 1.6, "lifted_median_ink": 2.73, "lifted_p5_ink": 2.02, "display_median": 0.198}, "NE": {"vertices": 808, "raw_median_ink": 0.76, "raw_p5_ink": 0.15, "lifted_median_ink": 1.45, "lifted_p5_ink": 1.31, "display_median": 0.117}}, "bakeSeconds": 0.0, "samples": 0, "light": "shop", "weights": {"candle": 1.2, "fire": 5.0, "fill": 0.02}, "lightNumbers": {"candle_wall": 60.3, "far_wall": 26.0, "far_wall_is": "Wall_S", "far_over_candle": 0.431, "dim_floor": 36.2}}
+ROOM collision bk.oven: 2 boxes
+ROOM collision bk.log_basket: 0 boxes
+ROOM collision bk.peel_rack_0: 5 boxes
+ROOM collision bk.chalkboard: 1 boxes
+ROOM collision bk.bread_shelf_0: 1 boxes
+ROOM collision bk.bread_shelf_b_0: 1 boxes
+ROOM collision bk.bread_shelf_1: 1 boxes
+ROOM collision bk.clock: 2 boxes
+ROOM collision bk.bread_shelf_b_1: 1 boxes
+ROOM collision bk.behind_counter: 1 boxes
+ROOM collision bk.flour_sacks_0: 51 boxes
+ROOM collision bk.hq_ovens: 1 boxes
+ROOM collision bk.cooling_rack_2: 1 boxes
+ROOM collision bk.shaping_table: 1 boxes
+ROOM collision bk.barrel_0: 68 boxes
+ROOM collision bk.cooling_rack_0: 1 boxes
+ROOM collision bk.cooling_rack_1: 1 boxes
+ROOM collision bk.bread_basket_0: 0 boxes
+ROOM collision bk.flour_sacks_1: 53 boxes
+ROOM collision bk.lamp_table: 11 boxes
+ROOM collision bk.settle: 3 boxes
+ROOM collision bk.flour_sacks: 56 boxes
+ROOM collision bk.bread_basket_1: 0 boxes
+ROOM collision bk.barrel: 78 boxes
+ROOM collision bk.bread_case_0: 1 boxes
+ROOM collision bk.shop_counter: 1 boxes
+ROOM collision bk.counter_candle: 3 boxes
+ROOM collision bk.bread_case_1: 1 boxes
+ROOM collision bk.counter_end: 1 boxes
+ROOM collision bk.bread_case_2: 1 boxes
+ROOM collision bk.basin: 1 boxes
+ROOM collision bk.bread_basket_2: 0 boxes
+ROOM spawn door: moved 0.350 m out of a slot (shortest eye-height run 0.50 -> 0.85 m)
+ROOM spawn oven_room: moved 0.350 m out of a slot (shortest eye-height run 0.50 -> 0.85 m)
+ROOM spawn mixing_room: moved 0.350 m out of a slot (shortest eye-height run 0.50 -> 0.85 m)
+ROOM spawn proofing_room: moved 0.350 m out of a slot (shortest eye-height run 0.50 -> 0.85 m)
+ROOM spawn cold_room: moved 0.350 m out of a slot (shortest eye-height run 0.50 -> 0.85 m)
+ROOM walk {"r0.30": {"spawnFree": true, "reachableShare": 0.71, "tilesReached": 106, "tilesNotReached": [], "portalNearestReachM": 0.31, "portalFires": true, "pieceNearestM": {"bk.oven": 0.11, "bk.log_basket": 0.0, "bk.peel_rack_0": 0.31, "bk.chalkboard": 0.306, "bk.bread_shelf_0": 0.307, "bk.bread_shelf_b_0": 0.307, "bk.bread_shelf_1": 0.312, "bk.clock": 0.264, "bk.bread_shelf_b_1": 0.307, "bk.behind_counter": 0.306, "bk.flour_sacks_0": 0.064, "bk.hq_ovens": 0.306, "bk.cooling_rack_2": 0.31, "bk.shaping_table": 0.31, "bk.barrel_0": 0.18, "bk.cooling_rack_0": 0.31, "bk.cooling_rack_1": 0.31, "bk.bread_basket_0": 0.0, "bk.flour_sacks_1": 0.057, "bk.lamp_table": 0.21, "bk.settle": 0.306, "bk.flour_sacks": 0.064, "bk.bread_basket_1": 0.0, "bk.barrel": 0.151, "bk.bread_case_0": 0.305, "bk.shop_counter": 0.31, "bk.counter_candle": 0.561, "bk.bread_case_1": 0.31, "bk.counter_end": 0.31, "bk.bread_case_2": 0.31, "bk.basin": 0.306, "bk.bread_basket_2": 0.0}, "byPortal": [0.31, 0.31, 0.31, 0.31, 0.31]}, "r0.35": {"spawnFree": true, "reachableShare": 0.679, "tilesReached": 106, "tilesNotReached": [], "portalNearestReachM": 0.37, "portalFires": true, "pieceNearestM": {"bk.oven": 0.17, "bk.log_basket": 0.0, "bk.peel_rack_0": 0.361, "bk.chalkboard": 0.36, "bk.bread_shelf_0": 0.357, "bk.bread_shelf_b_0": 0.357, "bk.bread_shelf_1": 0.357, "bk.clock": 0.314, "bk.bread_shelf_b_1": 0.357, "bk.behind_counter": 0.358, "bk.flour_sacks_0": 0.081, "bk.hq_ovens": 0.358, "bk.cooling_rack_2": 0.37, "bk.shaping_table": 0.361, "bk.barrel_0": 0.239, "bk.cooling_rack_0": 0.356, "bk.cooling_rack_1": 0.356, "bk.bread_basket_0": 0.0, "bk.flour_sacks_1": 0.072, "bk.lamp_table": 0.252, "bk.settle": 0.358, "bk.flour_sacks": 0.092, "bk.bread_basket_1": 0.0, "bk.barrel": 0.208, "bk.bread_case_0": 0.356, "bk.shop_counter": 0.37, "bk.counter_candle": 0.621, "bk.bread_case_1": 0.37, "bk.counter_end": 0.37, "bk.bread_case_2": 0.37, "bk.basin": 0.356, "bk.bread_basket_2": 0.0}, "byPortal": [0.37, 0.35, 0.35, 0.35, 0.35]}, "r0.40": {"spawnFree": true, "reachableShare": 0.653, "tilesReached": 104, "tilesNotReached": [[15, 2], [16, 5]], "portalNearestReachM": 0.41, "portalFires": true, "pieceNearestM": {"bk.oven": 0.21, "bk.log_basket": 0.033, "bk.peel_rack_0": 0.41, "bk.chalkboard": 0.408, "bk.bread_shelf_0": 0.407, "bk.bread_shelf_b_0": 0.407, "bk.bread_shelf_1": 0.412, "bk.clock": 0.365, "bk.bread_shelf_b_1": 0.411, "bk.behind_counter": 0.408, "bk.flour_sacks_0": 0.106, "bk.hq_ovens": 0.408, "bk.cooling_rack_2": 0.41, "bk.shaping_table": 0.41, "bk.barrel_0": 0.299, "bk.cooling_rack_0": 0.407, "bk.cooling_rack_1": 0.407, "bk.bread_basket_0": 0.0, "bk.flour_sacks_1": 0.085, "bk.lamp_table": 0.308, "bk.settle": 0.406, "bk.flour_sacks": 0.106, "bk.bread_basket_1": 0.0, "bk.barrel": 0.25, "bk.bread_case_0": 0.405, "bk.shop_counter": 0.41, "bk.counter_candle": 0.661, "bk.bread_case_1": 0.41, "bk.counter_end": 0.41, "bk.bread_case_2": 0.41, "bk.basin": 0.407, "bk.bread_basket_2": 0.0}, "byPortal": [0.41, 0.41, 0.41, 0.41, 0.41]}}
+ROOM spots [{"id": "bk.behind_counter", "kind": "hide", "variant": "behindCounter", "tile": [15, 1], "tileCentre": [6.5, 4.0], "piece": "bk.behind_counter", "centre": [6.5, 3.25], "box": [6.05, 3.05, 0.0, 6.95, 3.45, 0.95], "fromTileM": 0.75, "face": "S", "bodyNearestM": {"r0.30": 0.306, "r0.35": 0.358, "r0.40": 0.408}}]
+Info: Saved as "bakery.blend"
+ROOM saved /workspace/job/out/wdi/bakery/build/bakery.blend 45957359
+ROOM manifest /workspace/job/out/wdi/bakery/build/bakery.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
++ /opt/blender/blender -b /workspace/job/out/wdi/bakery/built.blend --python-exit-code 1 --python /workspace/job/refine/wdi/contract.py -- dump /workspace/job/out/wdi/bakery/contract_built.json
+00:06.793  blend            | Read blend: "/workspace/job/out/wdi/bakery/built.blend"
+CONTRACT /workspace/job/out/wdi/bakery/contract_built.json {'nodes': 12, 'openings': 10, 'models': 4, 'meshy_tris': 4}
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

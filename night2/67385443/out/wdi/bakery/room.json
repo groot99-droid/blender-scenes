@@ -1,0 +1,4020 @@
+{
+ "version": 1,
+ "scene": "bakery",
+ "name": "Crumb's Ovens",
+ "built": "2026-12-23 06:19:02",
+ "script": "tools/blender/meshy_room_build.py",
+ "source": {
+  "script": "tools/blender/meshy_room_build.py",
+  "scriptMd5": "2bc27b19a54bc31f922f3251f041ccb7",
+  "room": "tools/blender/meshy_rooms/bakery.json",
+  "roomMd5": "aa28e1f5b605f6343301456281cdd59b",
+  "roomBakeMd5": "ddd4b3ce5606a2036d23732b6db7f0e9",
+  "look": "tools/blender/meshy_looks/interior_fp.json",
+  "lookMd5": "a7cf9838667302c7edcf6986b2528cf1",
+  "lookBakeMd5": "6a092ab97f22c70c86f55718ed0b1b52",
+  "lookRoomMd5": "71218616381c08dd1218f39d6256cb34",
+  "kit": "tools/blender/meshy_interior_build.py",
+  "kitMd5": "8a7a0c0668084b48e9e4ec3a0c79126b",
+  "loader": "tools/blender/meshy_room_file.py",
+  "loaderMd5": "011a4a874ae7a3c174a0b55a00939dfc",
+  "roomSchema": "v2",
+  "layout": "default",
+  "argv": [
+   "--scene",
+   "bakery",
+   "--out",
+   "build",
+   "--no-bake"
+  ],
+  "blender": "5.2.1 LTS"
+ },
+ "layout": "default",
+ "layouts": {
+  "default": null,
+  "others": []
+ },
+ "light": {
+  "setting": "shop",
+  "weights": {
+   "candle": 1.2,
+   "fire": 5.0,
+   "fill": 0.02
+  },
+  "numbers": {
+   "candle_wall": 60.3,
+   "far_wall": 26.0,
+   "far_wall_is": "Wall_S",
+   "far_over_candle": 0.431,
+   "dim_floor": 36.2
+  },
+  "settings": {
+   "last": {
+    "label": "as the last build",
+    "mix": {
+     "candle": 1.0,
+     "moon": 1.0,
+     "fill": 1.0
+    },
+    "note": "the lamps at the look's own powers (the build of 2026-11-15 that the re-check judged: candle 38 W, moon 0.9, fill 16 W near-white): the dim half lighter and calmer. By light_numbers: the far wall 0.44 of the candle wall, the moon's patch 1.25 times the floor round it"
+   },
+   "midway": {
+    "label": "midway",
+    "mix": {
+     "candle": 1.0,
+     "moon": 2.3,
+     "fill": 0.6
+    },
+    "note": "half way between the other two in those two numbers (the far wall over the candle wall, the moon's patch over the floor round it; the manifest's light.numbers has them for every build)"
+   },
+   "first": {
+    "label": "as the first build",
+    "mix": {
+     "candle": 1.0,
+     "moon": 3.5,
+     "fill": 0.3
+    },
+    "note": "the first build's contrast (it had a 7 W warm fill and let the dim half fall under ink): the fill at 0.3 and the moon at 3.5 times, so the far wall is 0.34 of the candle wall and the patch 1.75 times the floor (the first build: 0.36 and 1.62 by the same measure). The ink floor keeps the dim half's floor and furniture above ink, so the options differ most in the far walls, the ceiling's dim part and the moon's patch"
+   },
+   "shop": {
+    "label": "the shop",
+    "mix": {
+     "candle": 1.2,
+     "fire": 5.0,
+     "fill": 0.02
+    }
+   }
+  },
+  "note": "numbers: meshy_room_build.light_numbers (display luminance 0..255)",
+  "exposureFrom": [
+   "bk.lt_lamp_table",
+   "bk.lt_lamp_counter",
+   "bk.lt_oven",
+   "bk.lt_shaping"
+  ],
+  "hosts": [
+   "bk.lamp_table",
+   "bk.shop_counter",
+   "bk.oven",
+   "bk.shaping_table"
+  ]
+ },
+ "spots": [
+  {
+   "id": "bk.behind_counter",
+   "kind": "hide",
+   "variant": "behindCounter",
+   "tile": [
+    15,
+    1
+   ],
+   "tileCentre": [
+    6.5,
+    4.0
+   ],
+   "piece": "bk.behind_counter",
+   "centre": [
+    6.5,
+    3.25
+   ],
+   "box": [
+    6.05,
+    3.05,
+    0.0,
+    6.95,
+    3.45,
+    0.95
+   ],
+   "fromTileM": 0.75,
+   "face": "S",
+   "bodyNearestM": {
+    "r0.30": 0.306,
+    "r0.35": 0.358,
+    "r0.40": 0.408
+   }
+  }
+ ],
+ "pillows": [],
+ "area": {
+  "name": "Area_room_bakery",
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "extras": {
+   "wdi_indoor": true,
+   "wdi_exposure": 6.3,
+   "wdi_baked": true,
+   "wdi_k": 0.12698412698412698,
+   "wdi_scene": "bakery",
+   "wdi_name": "Crumb's Ovens",
+   "wdi_light_mode": "COMPAT",
+   "wdi_color0": "baked diffuse light (direct + indirect) x wdi_k, linear, FLOAT VEC3; unlit materials"
+  }
+ },
+ "bounds": {
+  "room": [
+   -8.0,
+   -4.5,
+   0.0,
+   8.0,
+   4.5,
+   3.0
+  ],
+  "wallThickness": 0.3
+ },
+ "openings": [
+  {
+   "id": "bk.door",
+   "kind": "door",
+   "side": "S",
+   "tile": [
+    8,
+    10
+   ],
+   "at": -0.5,
+   "a": -0.95,
+   "b": -0.05,
+   "z0": 0.0,
+   "z1": 2.15,
+   "style": "panel",
+   "portal": "bk.door",
+   "prop": null,
+   "outside": null,
+   "foot": [
+    -0.5,
+    -4.5
+   ]
+  },
+  {
+   "id": "bk.oven_room",
+   "kind": "door",
+   "side": "N",
+   "tile": [
+    5,
+    0
+   ],
+   "at": -3.5,
+   "a": -3.95,
+   "b": -3.05,
+   "z0": 0.0,
+   "z1": 2.15,
+   "style": "panel",
+   "portal": "bk.oven_room",
+   "prop": null,
+   "outside": null,
+   "foot": [
+    -3.5,
+    4.5
+   ]
+  },
+  {
+   "id": "bk.mixing_room",
+   "kind": "door",
+   "side": "N",
+   "tile": [
+    8,
+    0
+   ],
+   "at": -0.5,
+   "a": -0.95,
+   "b": -0.05,
+   "z0": 0.0,
+   "z1": 2.15,
+   "style": "panel",
+   "portal": "bk.mixing_room",
+   "prop": null,
+   "outside": null,
+   "foot": [
+    -0.5,
+    4.5
+   ]
+  },
+  {
+   "id": "bk.proofing_room",
+   "kind": "door",
+   "side": "N",
+   "tile": [
+    11,
+    0
+   ],
+   "at": 2.5,
+   "a": 2.05,
+   "b": 2.95,
+   "z0": 0.0,
+   "z1": 2.15,
+   "style": "panel",
+   "portal": "bk.proofing_room",
+   "prop": null,
+   "outside": null,
+   "foot": [
+    2.5,
+    4.5
+   ]
+  },
+  {
+   "id": "bk.cold_room",
+   "kind": "door",
+   "side": "N",
+   "tile": [
+    14,
+    0
+   ],
+   "at": 5.5,
+   "a": 5.05,
+   "b": 5.95,
+   "z0": 0.0,
+   "z1": 2.15,
+   "style": "panel",
+   "portal": "bk.cold_room",
+   "prop": null,
+   "outside": null,
+   "foot": [
+    5.5,
+    4.5
+   ]
+  }
+ ],
+ "sceneFlags": {
+  "dark": false
+ },
+ "spawns": [
+  {
+   "name": "Spawn_bakery_door",
+   "local": [
+    -0.5,
+    -3.65,
+    0.0
+   ],
+   "facing": "n",
+   "label": "Inside the street door",
+   "district": "Crumb's Ovens",
+   "tile": [
+    8,
+    9
+   ],
+   "moved": {
+    "fromM": [
+     -0.5,
+     -4.0
+    ],
+    "sideRunBeforeM": 0.5,
+    "sideRunM": 0.85
+   }
+  },
+  {
+   "name": "Spawn_bakery_oven_room",
+   "local": [
+    -3.5,
+    3.65,
+    0.0
+   ],
+   "facing": "s",
+   "label": "By the door to the oven room",
+   "district": "Crumb's Ovens",
+   "tile": [
+    5,
+    1
+   ],
+   "moved": {
+    "fromM": [
+     -3.5,
+     4.0
+    ],
+    "sideRunBeforeM": 0.5,
+    "sideRunM": 0.85
+   }
+  },
+  {
+   "name": "Spawn_bakery_mixing_room",
+   "local": [
+    -0.5,
+    3.65,
+    0.0
+   ],
+   "facing": "s",
+   "label": "By the door to the mixing room",
+   "district": "Crumb's Ovens",
+   "tile": [
+    8,
+    1
+   ],
+   "moved": {
+    "fromM": [
+     -0.5,
+     4.0
+    ],
+    "sideRunBeforeM": 0.5,
+    "sideRunM": 0.85
+   }
+  },
+  {
+   "name": "Spawn_bakery_proofing_room",
+   "local": [
+    2.5,
+    3.65,
+    0.0
+   ],
+   "facing": "s",
+   "label": "By the door to the proofing room",
+   "district": "Crumb's Ovens",
+   "tile": [
+    11,
+    1
+   ],
+   "moved": {
+    "fromM": [
+     2.5,
+     4.0
+    ],
+    "sideRunBeforeM": 0.5,
+    "sideRunM": 0.85
+   }
+  },
+  {
+   "name": "Spawn_bakery_cold_room",
+   "local": [
+    5.5,
+    3.65,
+    0.0
+   ],
+   "facing": "w",
+   "label": "By the door to the cold room",
+   "district": "Crumb's Ovens",
+   "tile": [
+    14,
+    1
+   ],
+   "facingScene": "s",
+   "clearAheadM": 10.62,
+   "moved": {
+    "fromM": [
+     5.5,
+     4.0
+    ],
+    "sideRunBeforeM": 0.5,
+    "sideRunM": 0.85
+   }
+  }
+ ],
+ "portals": [
+  {
+   "name": "Portal_bk.door",
+   "id": "bk.door",
+   "local": [
+    -0.5,
+    -4.5,
+    0.0
+   ],
+   "to": "overworld",
+   "toSpawn": "bakery",
+   "kind": "door",
+   "tile": [
+    8,
+    10
+   ],
+   "placed": "door_foot",
+   "opening": "bk.door",
+   "noise": "door",
+   "oneWay": false,
+   "elevationDelta": 0
+  },
+  {
+   "name": "Portal_bk.oven_room",
+   "id": "bk.oven_room",
+   "local": [
+    -3.5,
+    4.5,
+    0.0
+   ],
+   "to": "crumb_oven",
+   "toSpawn": "door",
+   "kind": "door",
+   "tile": [
+    5,
+    0
+   ],
+   "placed": "door_foot",
+   "opening": "bk.oven_room",
+   "noise": "door",
+   "oneWay": false,
+   "elevationDelta": 0
+  },
+  {
+   "name": "Portal_bk.mixing_room",
+   "id": "bk.mixing_room",
+   "local": [
+    -0.5,
+    4.5,
+    0.0
+   ],
+   "to": "crumb_mixing",
+   "toSpawn": "door",
+   "kind": "door",
+   "tile": [
+    8,
+    0
+   ],
+   "placed": "door_foot",
+   "opening": "bk.mixing_room",
+   "noise": "door",
+   "oneWay": false,
+   "elevationDelta": 0
+  },
+  {
+   "name": "Portal_bk.proofing_room",
+   "id": "bk.proofing_room",
+   "local": [
+    2.5,
+    4.5,
+    0.0
+   ],
+   "to": "crumb_proofing",
+   "toSpawn": "door",
+   "kind": "door",
+   "tile": [
+    11,
+    0
+   ],
+   "placed": "door_foot",
+   "opening": "bk.proofing_room",
+   "noise": "door",
+   "oneWay": false,
+   "elevationDelta": 0
+  },
+  {
+   "name": "Portal_bk.cold_room",
+   "id": "bk.cold_room",
+   "local": [
+    5.5,
+    4.5,
+    0.0
+   ],
+   "to": "crumb_cold",
+   "toSpawn": "door",
+   "kind": "door",
+   "tile": [
+    14,
+    0
+   ],
+   "placed": "door_foot",
+   "opening": "bk.cold_room",
+   "noise": "door",
+   "oneWay": false,
+   "elevationDelta": 0
+  }
+ ],
+ "lights": [
+  {
+   "name": "bakery_Light_bk_lt_lamp_table",
+   "id": "bk.lt_lamp_table",
+   "kind": "lamp",
+   "type": "POINT",
+   "location": [
+    -3.5,
+    0.0,
+    1.038
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 5.7905,
+   "gltfIntensity": 0.46079,
+   "role": "lamp",
+   "group": "candle",
+   "lightName": "bk.lt_lamp_table",
+   "anchor": {
+    "piece": "bk.lamp_table",
+    "name": "flame"
+   },
+   "at": [
+    -3.5,
+    0.0,
+    1.026
+   ]
+  },
+  {
+   "name": "bakery_Light_bk_lt_lamp_counter",
+   "id": "bk.lt_lamp_counter",
+   "kind": "lamp",
+   "type": "POINT",
+   "location": [
+    4.75,
+    -2.0,
+    1.227
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 5.7905,
+   "gltfIntensity": 0.46079,
+   "role": "lamp",
+   "group": "candle",
+   "lightName": "bk.lt_lamp_counter",
+   "anchor": {
+    "piece": "bk.shop_counter",
+    "name": "flame"
+   },
+   "at": [
+    4.75,
+    -2.0,
+    1.215
+   ]
+  },
+  {
+   "name": "bakery_Light_bk_lt_oven",
+   "id": "bk.lt_oven",
+   "kind": "fire",
+   "type": "POINT",
+   "location": [
+    -6.55,
+    2.76,
+    1.001
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 50.7937,
+   "gltfIntensity": 4.04203,
+   "role": "fire",
+   "group": "fire",
+   "lightName": "bk.lt_oven",
+   "anchor": {
+    "piece": "bk.oven",
+    "name": "fire"
+   },
+   "at": [
+    -6.55,
+    2.76,
+    0.989
+   ]
+  },
+  {
+   "name": "bakery_Light_bk_lt_shaping",
+   "id": "bk.lt_shaping",
+   "kind": "lamp",
+   "type": "POINT",
+   "location": [
+    6.18,
+    2.0,
+    0.957
+   ],
+   "color": [
+    1.0,
+    0.4564110338687897,
+    0.09530746936798096
+   ],
+   "energyW": 5.7905,
+   "gltfIntensity": 0.46079,
+   "role": "lamp",
+   "group": "candle",
+   "lightName": "bk.lt_shaping",
+   "anchor": {
+    "piece": "bk.shaping_table",
+    "name": "flame"
+   },
+   "at": [
+    6.18,
+    2.0,
+    0.9448
+   ]
+  }
+ ],
+ "lightsDropped": [],
+ "bakeGroups": [
+  {
+   "group": "candle",
+   "lights": [
+    "bk.lt_lamp_table",
+    "bk.lt_lamp_counter",
+    "bk.lt_shaping"
+   ],
+   "vertices": 276316,
+   "seconds": null
+  },
+  {
+   "group": "fire",
+   "lights": [
+    "bk.lt_oven"
+   ],
+   "vertices": 276316,
+   "seconds": null
+  },
+  {
+   "group": "fill",
+   "lights": [
+    "fill panel"
+   ],
+   "vertices": 276316,
+   "seconds": null
+  }
+ ],
+ "glows": [
+  {
+   "name": "bakery_bk_shop_counter_glow",
+   "light": "bk.lt_lamp_counter",
+   "piece": "bk.shop_counter",
+   "shape": "cone",
+   "material": "M_flame",
+   "points": [
+    [
+     4.75,
+     -2.0,
+     1.172
+    ]
+   ]
+  },
+  {
+   "name": "bakery_bk_oven_glow",
+   "light": null,
+   "piece": "bk.oven",
+   "shape": "box",
+   "material": "M_coal",
+   "points": [
+    [
+     -6.55,
+     2.96,
+     0.812
+    ]
+   ]
+  }
+ ],
+ "exposure": {
+  "E": 0.8,
+  "E_pool": 1.0208529602970062,
+  "E_cap": 18.725826799220926,
+  "pool_p90": 0.07669133364220043,
+  "hot_p99": 0.40960360121711265,
+  "hot_p99_display": 0.6099808287765779,
+  "far_p2": 0.0009542002440727913,
+  "far_p10": 0.0012000000569969416,
+  "ink_D": 0.01101676564186678,
+  "far_p2_over_ink": 0.06929077190834046,
+  "far_p10_over_ink": 0.08713991717762296,
+  "far_p10_display": 0.0012838126418166953,
+  "ink_display": 0.07902901960784313,
+  "pool_p90_each": [
+   0.030643,
+   0.02434,
+   0.076691,
+   0.033055
+  ],
+  "k": 0.12698412698412698,
+  "wdi_exposure": 6.300000000000001,
+  "ink_target_luma": 22.65,
+  "below_ink_vertices": 244671,
+  "total_vertices": 276316,
+  "below_ink_share": 0.8855,
+  "lilac_fixed_vertices": 0,
+  "purple_guard_vertices": 57,
+  "step_ratio": 2.5,
+  "step_raised_vertices": 1736,
+  "hot_eased_vertices": 4374,
+  "share_at_floor": {
+   "bakery_Door_bk_door": 1.0,
+   "bakery_Door_bk_oven_room": 1.0,
+   "bakery_Door_bk_mixing_room": 1.0,
+   "bakery_Door_bk_proofing_room": 1.0,
+   "bakery_Door_bk_cold_room": 1.0,
+   "bakery_bk_barrel": 1.0,
+   "bakery_bk_rug": 1.0,
+   "bakery_bk_bread_case_2": 1.0,
+   "bakery_bk_settle": 0.998,
+   "bakery_bk_peel_rack_0": 0.961,
+   "bakery_Skirting": 0.928,
+   "bakery_bk_counter_end": 0.909
+  },
+  "corners": {
+   "SW": {
+    "vertices": 937,
+    "raw_median_ink": 0.32,
+    "raw_p5_ink": 0.05,
+    "lifted_median_ink": 1.23,
+    "lifted_p5_ink": 1.18,
+    "display_median": 0.1
+   },
+   "SE": {
+    "vertices": 937,
+    "raw_median_ink": 0.51,
+    "raw_p5_ink": 0.09,
+    "lifted_median_ink": 1.28,
+    "lifted_p5_ink": 1.24,
+    "display_median": 0.104
+   },
+   "NW": {
+    "vertices": 417,
+    "raw_median_ink": 2.44,
+    "raw_p5_ink": 1.6,
+    "lifted_median_ink": 2.73,
+    "lifted_p5_ink": 2.02,
+    "display_median": 0.198
+   },
+   "NE": {
+    "vertices": 808,
+    "raw_median_ink": 0.76,
+    "raw_p5_ink": 0.15,
+    "lifted_median_ink": 1.45,
+    "lifted_p5_ink": 1.31,
+    "display_median": 0.117
+   }
+  },
+  "bakeSeconds": 0.0,
+  "samples": 0,
+  "light": "shop",
+  "weights": {
+   "candle": 1.2,
+   "fire": 5.0,
+   "fill": 0.02
+  },
+  "lightNumbers": {
+   "candle_wall": 60.3,
+   "far_wall": 26.0,
+   "far_wall_is": "Wall_S",
+   "far_over_candle": 0.431,
+   "dim_floor": 36.2
+  }
+ },
+ "counts": {
+  "triangles": 444364,
+  "vertices": 276358
+ },
+ "perObject": {
+  "bakery_Floor": [
+   115200,
+   58101
+  ],
+  "bakery_Ceiling": [
+   28800,
+   14651
+  ],
+  "bakery_Wall_S": [
+   19652,
+   10593
+  ],
+  "bakery_Wall_E": [
+   11160,
+   5792
+  ],
+  "bakery_Wall_N": [
+   17168,
+   10593
+  ],
+  "bakery_Wall_W": [
+   11160,
+   5792
+  ],
+  "bakery_Skirting": [
+   6780,
+   3965
+  ],
+  "bakery_Door_bk_door": [
+   3804,
+   1950
+  ],
+  "bakery_DoorKnob_bk_door": [
+   472,
+   250
+  ],
+  "bakery_Door_bk_oven_room": [
+   3804,
+   1950
+  ],
+  "bakery_DoorKnob_bk_oven_room": [
+   472,
+   250
+  ],
+  "bakery_Door_bk_mixing_room": [
+   3804,
+   1950
+  ],
+  "bakery_DoorKnob_bk_mixing_room": [
+   472,
+   250
+  ],
+  "bakery_Door_bk_proofing_room": [
+   3804,
+   1950
+  ],
+  "bakery_DoorKnob_bk_proofing_room": [
+   472,
+   250
+  ],
+  "bakery_Door_bk_cold_room": [
+   3804,
+   1950
+  ],
+  "bakery_DoorKnob_bk_cold_room": [
+   472,
+   250
+  ],
+  "bakery_bk_oven": [
+   4924,
+   2641
+  ],
+  "bakery_bk_log_basket": [
+   4462,
+   3055
+  ],
+  "bakery_bk_peel_rack_0": [
+   608,
+   306
+  ],
+  "bakery_bk_chalkboard": [
+   320,
+   162
+  ],
+  "bakery_bk_bread_shelf_0": [
+   13311,
+   7932
+  ],
+  "bakery_bk_bread_shelf_b_0": [
+   13311,
+   7932
+  ],
+  "bakery_bk_bread_shelf_1": [
+   9836,
+   5986
+  ],
+  "bakery_bk_clock": [
+   10034,
+   7484
+  ],
+  "bakery_bk_bread_shelf_b_1": [
+   9836,
+   5986
+  ],
+  "bakery_bk_behind_counter": [
+   512,
+   258
+  ],
+  "bakery_bk_flour_sacks_0": [
+   5256,
+   3906
+  ],
+  "bakery_bk_hq_ovens": [
+   1280,
+   642
+  ],
+  "bakery_bk_cooling_rack_2": [
+   15424,
+   12328
+  ],
+  "bakery_bk_shaping_table": [
+   6950,
+   4865
+  ],
+  "bakery_bk_shaping_table_flame": [
+   18,
+   11
+  ],
+  "bakery_bk_barrel_0": [
+   7509,
+   7504
+  ],
+  "bakery_bk_cooling_rack_0": [
+   15424,
+   12328
+  ],
+  "bakery_bk_cooling_rack_1": [
+   11949,
+   10382
+  ],
+  "bakery_bk_bread_basket_0": [
+   9086,
+   7343
+  ],
+  "bakery_bk_flour_sacks_1": [
+   5256,
+   3906
+  ],
+  "bakery_bk_lamp_table": [
+   7883,
+   5953
+  ],
+  "bakery_bk_lamp_table_flame": [
+   18,
+   11
+  ],
+  "bakery_bk_settle": [
+   1897,
+   1332
+  ],
+  "bakery_bk_flour_sacks": [
+   5256,
+   3906
+  ],
+  "bakery_bk_bread_basket_1": [
+   9086,
+   7343
+  ],
+  "bakery_bk_barrel": [
+   7509,
+   7504
+  ],
+  "bakery_bk_rug": [
+   1376,
+   785
+  ],
+  "bakery_bk_bread_case_0": [
+   768,
+   386
+  ],
+  "bakery_bk_shop_counter": [
+   768,
+   386
+  ],
+  "bakery_bk_counter_candle": [
+   4259,
+   2934
+  ],
+  "bakery_bk_bread_case_1": [
+   768,
+   386
+  ],
+  "bakery_bk_counter_end": [
+   768,
+   386
+  ],
+  "bakery_bk_bread_case_2": [
+   768,
+   386
+  ],
+  "bakery_bk_basin": [
+   17516,
+   11853
+  ],
+  "bakery_bk_bread_basket_2": [
+   9086,
+   7343
+  ],
+  "bakery_bk_shop_counter_glow": [
+   20,
+   12
+  ],
+  "bakery_bk_oven_glow": [
+   12,
+   8
+  ]
+ },
+ "materials": [
+  {
+   "name": "bakery_M_floor",
+   "kind": "surface",
+   "image": "bakery_T_floor",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.84,
+    0.95,
+    0.76
+   ],
+   "albedo": [
+    0.0889,
+    0.0705,
+    0.0384
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_wall",
+   "kind": "surface",
+   "image": "bakery_T_plaster",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.2373,
+    0.2052,
+    0.1489
+   ],
+   "albedo": [
+    0.1946,
+    0.1683,
+    0.1221
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_ceiling",
+   "kind": "surface",
+   "image": "bakery_T_plaster",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    0.3941,
+    0.3453,
+    0.2458
+   ],
+   "albedo": [
+    0.3231,
+    0.2831,
+    0.2016
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_wood",
+   "kind": "surface",
+   "image": "bakery_T_wood",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.0532,
+    0.0284,
+    0.0145
+   ],
+   "albedo": [
+    0.0452,
+    0.0242,
+    0.0123
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_brass",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.2623,
+    0.1441,
+    0.0319
+   ],
+   "albedo": [
+    0.2623,
+    0.1441,
+    0.0319
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_iron",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.035,
+    0.034,
+    0.033
+   ],
+   "albedo": [
+    0.035,
+    0.034,
+    0.033
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_flame",
+   "kind": "emit",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.9523809523809523,
+    0.5396825396825397,
+    0.20634920634920634
+   ]
+  },
+  {
+   "name": "bakery_M_stone_wall",
+   "kind": "surface",
+   "image": "bakery_T_stone_wall",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.92,
+    0.9,
+    0.86
+   ],
+   "albedo": [
+    0.0876,
+    0.0727,
+    0.0545
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_soot",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.0242,
+    0.0185,
+    0.016
+   ],
+   "albedo": [
+    0.0242,
+    0.0185,
+    0.016
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_wicker_basket_02",
+   "kind": "surface",
+   "image": "bakery_T_wicker_basket_02",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.398,
+    0.1976,
+    0.0801
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_box_slate",
+   "kind": "surface",
+   "image": "bakery_T_box_stone",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    0.122,
+    0.1399,
+    0.1527
+   ],
+   "albedo": [
+    0.0976,
+    0.1119,
+    0.1221
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_Shelf_01",
+   "kind": "surface",
+   "image": "bakery_T_Shelf_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.3289,
+    0.3197,
+    0.3102
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_hamburger_buns",
+   "kind": "surface",
+   "image": "bakery_T_hamburger_buns",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.3416,
+    0.2269,
+    0.0859
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_longcase_clock_Material_0",
+   "kind": "surface",
+   "image": "bakery_T_longcase_clock_Material_0",
+   "imageSize": [
+    1024,
+    1024
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.2362,
+    0.1148,
+    0.0679
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_longcase_clock_clock_dial",
+   "kind": "surface",
+   "image": "bakery_T_longcase_clock_clock_dial",
+   "imageSize": [
+    372,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.5913,
+    0.5395,
+    0.4263
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_flour_sacks_Material_0",
+   "kind": "surface",
+   "image": "bakery_T_flour_sacks_Material_0",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.4296,
+    0.3633,
+    0.2844
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_worn_metal_rack",
+   "kind": "surface",
+   "image": "bakery_T_worn_metal_rack",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1534,
+    0.1309,
+    0.1005
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_wooden_table_02",
+   "kind": "surface",
+   "image": "bakery_T_wooden_table_02",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.129,
+    0.0681,
+    0.0328
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_wooden_candlestick",
+   "kind": "surface",
+   "image": "bakery_T_wooden_candlestick",
+   "imageSize": [
+    256,
+    256
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.1412,
+    0.085,
+    0.0484
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_wooden_cutting_board",
+   "kind": "surface",
+   "image": "bakery_T_wooden_cutting_board",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.375,
+    0.2036,
+    0.0879
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_wine_barrel_01",
+   "kind": "surface",
+   "image": "bakery_T_wine_barrel_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0957,
+    0.0493,
+    0.0256
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_wicker_basket_01",
+   "kind": "surface",
+   "image": "bakery_T_wicker_basket_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0502,
+    0.0296,
+    0.0137
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_side_table_tall_01",
+   "kind": "surface",
+   "image": "bakery_T_side_table_tall_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0558,
+    0.0304,
+    0.0152
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_painted_wooden_bench",
+   "kind": "surface",
+   "image": "bakery_T_painted_wooden_bench",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0526,
+    0.0286,
+    0.016
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_rug",
+   "kind": "surface",
+   "image": "bakery_T_rug",
+   "imageSize": [
+    768,
+    480
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.2376,
+    0.1459,
+    0.0819
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_marble",
+   "kind": "surface",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    0.5776,
+    0.5395,
+    0.4678
+   ],
+   "albedo": [
+    0.5776,
+    0.5395,
+    0.4678
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_GothicCommode_01",
+   "kind": "surface",
+   "image": "bakery_T_GothicCommode_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.0758,
+    0.0353,
+    0.0163
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_brass_pot_02",
+   "kind": "surface",
+   "image": "bakery_T_brass_pot_02",
+   "imageSize": [
+    256,
+    256
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.3989,
+    0.2269,
+    0.0988
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_jug_01",
+   "kind": "surface",
+   "image": "bakery_T_jug_01",
+   "imageSize": [
+    512,
+    512
+   ],
+   "factor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "albedo": [
+    0.797,
+    0.7928,
+    0.6933
+   ],
+   "exported": null
+  },
+  {
+   "name": "bakery_M_coal",
+   "kind": "emit",
+   "image": null,
+   "imageSize": null,
+   "factor": [
+    1,
+    1,
+    1
+   ],
+   "albedo": null,
+   "exported": [
+    0.20634920634920634,
+    0.06666666666666667,
+    0.009523809523809523
+   ]
+  }
+ ],
+ "pieces": [
+  {
+   "id": "bk.oven",
+   "slug": "hearth",
+   "size": [
+    2.8,
+    2.0,
+    2.999
+   ],
+   "box": [
+    -7.95,
+    2.48,
+    0.0,
+    -5.15,
+    4.48,
+    2.999
+   ],
+   "centre": [
+    -6.55,
+    3.48
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -6.55
+   ],
+   "spec": {
+    "model": "hearth",
+    "style": "oven",
+    "size": [
+     2.8,
+     2.0,
+     1.4
+    ],
+    "surface": "stone",
+    "opening": [
+     0.6,
+     0.42
+    ],
+    "sill": 0.8,
+    "ledge": {
+     "depth": 0.2,
+     "thickness": 0.08,
+     "width": 1.1
+    },
+    "dome": {
+     "height": 0.5
+    },
+    "breast": {
+     "width": 0.7,
+     "depth": 0.5,
+     "to": "ceiling"
+    },
+    "firebox": {
+     "glow": {
+      "shape": "box",
+      "material": "coal"
+     }
+    }
+   },
+   "tile": [
+    2,
+    2
+   ],
+   "tileCentre": [
+    -6.5,
+    3.0
+   ],
+   "fromTileM": 0.483,
+   "fromTileXY": [
+    -0.05,
+    0.48
+   ],
+   "refXY": [
+    -6.5,
+    3.0
+   ],
+   "fromRefM": 0.483,
+   "made": {
+    "style": "oven",
+    "surface": "stone",
+    "opening": [
+     0.6,
+     0.42
+    ],
+    "sill": 0.8,
+    "ledge": [
+     0.72,
+     0.8
+    ],
+    "firebox": {
+     "y": [
+      -0.8,
+      0.75
+     ],
+     "depth": 1.55,
+     "z": [
+      0.8,
+      1.22
+     ]
+    },
+    "domeTop": 1.9,
+    "breastTop": 3.0,
+    "dress": [],
+    "mirrorGlassFaces": 0,
+    "fire": [
+     -6.55,
+     2.76,
+     0.989
+    ]
+   }
+  },
+  {
+   "id": "bk.log_basket",
+   "slug": "wicker_basket_02",
+   "size": [
+    0.357,
+    0.485,
+    0.281
+   ],
+   "box": [
+    -7.98,
+    1.757,
+    0.0,
+    -7.623,
+    2.243,
+    0.281
+   ],
+   "centre": [
+    -7.802,
+    2.0
+   ],
+   "face": "E",
+   "place": [
+    "wall",
+    "W",
+    2.0
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wicker_basket_02",
+    "scale": 1.4,
+    "lod": 0.25
+   },
+   "tile": [
+    1,
+    3
+   ],
+   "tileCentre": [
+    -7.5,
+    2.0
+   ],
+   "fromTileM": 0.302,
+   "fromTileXY": [
+    -0.302,
+    0.0
+   ],
+   "refXY": [
+    -7.5,
+    2.0
+   ],
+   "fromRefM": 0.302
+  },
+  {
+   "id": "bk.peel_rack_0",
+   "slug": "box",
+   "size": [
+    0.8,
+    0.12,
+    1.6
+   ],
+   "box": [
+    -4.9,
+    4.36,
+    0.4,
+    -4.1,
+    4.48,
+    2.0
+   ],
+   "centre": [
+    -4.5,
+    4.42
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -4.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.8,
+     0.12,
+     1.6
+    ],
+    "label": "Peel rack: a wall rail hung with the long wooden bread peels"
+   },
+   "tile": [
+    4,
+    0
+   ],
+   "tileCentre": [
+    -4.5,
+    5.0
+   ],
+   "fromTileM": 0.58,
+   "fromTileXY": [
+    0.0,
+    -0.58
+   ],
+   "refXY": [
+    -4.5,
+    5.0
+   ],
+   "fromRefM": 0.58,
+   "rise": 0.4
+  },
+  {
+   "id": "bk.chalkboard",
+   "slug": "box",
+   "size": [
+    0.7,
+    0.03,
+    0.6
+   ],
+   "box": [
+    -2.85,
+    4.45,
+    1.3,
+    -2.15,
+    4.48,
+    1.9
+   ],
+   "centre": [
+    -2.5,
+    4.465
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -2.5
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.7,
+     0.03,
+     0.6
+    ],
+    "label": "Price slate: the day's loaves and their prices (the writing waits for G18)"
+   },
+   "tile": [
+    6,
+    0
+   ],
+   "tileCentre": [
+    -2.5,
+    5.0
+   ],
+   "fromTileM": 0.535,
+   "fromTileXY": [
+    0.0,
+    -0.535
+   ],
+   "refXY": [
+    -2.5,
+    5.0
+   ],
+   "fromRefM": 0.535,
+   "rise": 1.3
+  },
+  {
+   "id": "bk.bread_shelf_0",
+   "slug": "Shelf_01",
+   "size": [
+    0.853,
+    0.218,
+    1.768
+   ],
+   "box": [
+    -1.926,
+    4.262,
+    0.0,
+    -1.074,
+    4.48,
+    1.768
+   ],
+   "centre": [
+    -1.5,
+    4.371
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    -1.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "Shelf_01",
+    "scale": 0.85
+   },
+   "tile": [
+    7,
+    0
+   ],
+   "tileCentre": [
+    -1.5,
+    5.0
+   ],
+   "fromTileM": 0.629,
+   "fromTileXY": [
+    0.0,
+    -0.629
+   ],
+   "refXY": [
+    -1.5,
+    5.0
+   ],
+   "fromRefM": 0.629
+  },
+  {
+   "id": "bk.bread_shelf_b_0",
+   "slug": "Shelf_01",
+   "size": [
+    0.853,
+    0.218,
+    1.768
+   ],
+   "box": [
+    0.074,
+    4.262,
+    0.0,
+    0.926,
+    4.48,
+    1.768
+   ],
+   "centre": [
+    0.5,
+    4.371
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    0.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "Shelf_01",
+    "scale": 0.85
+   },
+   "tile": [
+    9,
+    0
+   ],
+   "tileCentre": [
+    0.5,
+    5.0
+   ],
+   "fromTileM": 0.629,
+   "fromTileXY": [
+    0.0,
+    -0.629
+   ],
+   "refXY": [
+    0.5,
+    5.0
+   ],
+   "fromRefM": 0.629
+  },
+  {
+   "id": "bk.bread_shelf_1",
+   "slug": "Shelf_01",
+   "size": [
+    0.853,
+    0.218,
+    1.768
+   ],
+   "box": [
+    1.074,
+    4.262,
+    0.0,
+    1.926,
+    4.48,
+    1.768
+   ],
+   "centre": [
+    1.5,
+    4.371
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    1.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "Shelf_01",
+    "scale": 0.85
+   },
+   "tile": [
+    10,
+    0
+   ],
+   "tileCentre": [
+    1.5,
+    5.0
+   ],
+   "fromTileM": 0.629,
+   "fromTileXY": [
+    0.0,
+    -0.629
+   ],
+   "refXY": [
+    1.5,
+    5.0
+   ],
+   "fromRefM": 0.629
+  },
+  {
+   "id": "bk.clock",
+   "slug": "longcase_clock",
+   "size": [
+    0.459,
+    0.27,
+    2.0
+   ],
+   "box": [
+    3.271,
+    4.21,
+    0.0,
+    3.729,
+    4.48,
+    2.0
+   ],
+   "centre": [
+    3.5,
+    4.345
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    3.5
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "longcase_clock",
+    "size": 2.0
+   },
+   "tile": [
+    12,
+    0
+   ],
+   "tileCentre": [
+    3.5,
+    5.0
+   ],
+   "fromTileM": 0.655,
+   "fromTileXY": [
+    0.0,
+    -0.655
+   ],
+   "refXY": [
+    3.5,
+    5.0
+   ],
+   "fromRefM": 0.655
+  },
+  {
+   "id": "bk.bread_shelf_b_1",
+   "slug": "Shelf_01",
+   "size": [
+    0.853,
+    0.218,
+    1.768
+   ],
+   "box": [
+    4.074,
+    4.262,
+    0.0,
+    4.926,
+    4.48,
+    1.768
+   ],
+   "centre": [
+    4.5,
+    4.371
+   ],
+   "face": "S",
+   "place": [
+    "wall",
+    "N",
+    4.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "Shelf_01",
+    "scale": 0.85
+   },
+   "tile": [
+    13,
+    0
+   ],
+   "tileCentre": [
+    4.5,
+    5.0
+   ],
+   "fromTileM": 0.629,
+   "fromTileXY": [
+    0.0,
+    -0.629
+   ],
+   "refXY": [
+    4.5,
+    5.0
+   ],
+   "fromRefM": 0.629
+  },
+  {
+   "id": "bk.behind_counter",
+   "slug": "box",
+   "size": [
+    0.9,
+    0.4,
+    0.95
+   ],
+   "box": [
+    6.05,
+    3.05,
+    0.0,
+    6.95,
+    3.45,
+    0.95
+   ],
+   "centre": [
+    6.5,
+    3.25
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    6.5,
+    3.25
+   ],
+   "spec": {
+    "model": "box",
+    "finish": "wood",
+    "size": [
+     0.9,
+     0.4,
+     0.95
+    ],
+    "label": "Back counter: a plank counter in the corner by the cold-room door, the hide behind it"
+   },
+   "tile": [
+    15,
+    1
+   ],
+   "tileCentre": [
+    6.5,
+    4.0
+   ],
+   "fromTileM": 0.75,
+   "fromTileXY": [
+    0.0,
+    -0.75
+   ],
+   "refXY": [
+    6.5,
+    4.0
+   ],
+   "fromRefM": 0.75
+  },
+  {
+   "id": "bk.flour_sacks_0",
+   "slug": "flour_sacks",
+   "size": [
+    0.34,
+    0.9,
+    0.542
+   ],
+   "box": [
+    7.64,
+    3.55,
+    0.0,
+    7.98,
+    4.45,
+    0.542
+   ],
+   "centre": [
+    7.81,
+    4.0
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    4.0
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "flour_sacks",
+    "size": 0.9
+   },
+   "tile": [
+    16,
+    1
+   ],
+   "tileCentre": [
+    7.5,
+    4.0
+   ],
+   "fromTileM": 0.31,
+   "fromTileXY": [
+    0.31,
+    0.0
+   ],
+   "refXY": [
+    7.5,
+    4.0
+   ],
+   "fromRefM": 0.31
+  },
+  {
+   "id": "bk.hq_ovens",
+   "slug": "box",
+   "size": [
+    0.9,
+    0.7,
+    1.3
+   ],
+   "box": [
+    4.05,
+    1.65,
+    0.0,
+    4.95,
+    2.35,
+    1.3
+   ],
+   "centre": [
+    4.5,
+    2.0
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    4.5,
+    2.0
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.9,
+     0.7,
+     1.3
+    ],
+    "label": "HQ station: Crumb's ovens, the Baker's station"
+   },
+   "tile": [
+    13,
+    3
+   ],
+   "tileCentre": [
+    4.5,
+    2.0
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    4.5,
+    2.0
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "bk.cooling_rack_2",
+   "slug": "worn_metal_rack",
+   "size": [
+    0.915,
+    0.6,
+    1.9
+   ],
+   "box": [
+    5.042,
+    1.7,
+    0.0,
+    5.958,
+    2.3,
+    1.9
+   ],
+   "centre": [
+    5.5,
+    2.0
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    5.5,
+    2.0
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "worn_metal_rack",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "tile": [
+    14,
+    3
+   ],
+   "tileCentre": [
+    5.5,
+    2.0
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    5.5,
+    2.0
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "bk.shaping_table",
+   "slug": "wooden_table_02",
+   "size": [
+    0.964,
+    0.6,
+    0.93
+   ],
+   "box": [
+    6.018,
+    1.7,
+    0.0,
+    6.982,
+    2.3,
+    0.93
+   ],
+   "centre": [
+    6.5,
+    2.0
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    6.5,
+    2.0
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_table_02",
+    "scale": 0.85,
+    "extras": [
+     "flame"
+    ],
+    "lod": 0.7
+   },
+   "tile": [
+    15,
+    3
+   ],
+   "tileCentre": [
+    6.5,
+    2.0
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    6.5,
+    2.0
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "bk.barrel_0",
+   "slug": "wine_barrel_01",
+   "size": [
+    0.756,
+    0.742,
+    0.87
+   ],
+   "box": [
+    7.224,
+    1.629,
+    0.0,
+    7.98,
+    2.371,
+    0.87
+   ],
+   "centre": [
+    7.602,
+    2.0
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    2.0
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wine_barrel_01",
+    "scale": 1.0,
+    "lod": 0.4
+   },
+   "tile": [
+    16,
+    3
+   ],
+   "tileCentre": [
+    7.5,
+    2.0
+   ],
+   "fromTileM": 0.102,
+   "fromTileXY": [
+    0.102,
+    0.0
+   ],
+   "refXY": [
+    7.5,
+    2.0
+   ],
+   "fromRefM": 0.102
+  },
+  {
+   "id": "bk.cooling_rack_0",
+   "slug": "worn_metal_rack",
+   "size": [
+    0.915,
+    0.6,
+    1.9
+   ],
+   "box": [
+    4.042,
+    0.7,
+    0.0,
+    4.958,
+    1.3,
+    1.9
+   ],
+   "centre": [
+    4.5,
+    1.0
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    4.5,
+    1.0
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "worn_metal_rack",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "tile": [
+    13,
+    4
+   ],
+   "tileCentre": [
+    4.5,
+    1.0
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    4.5,
+    1.0
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "bk.cooling_rack_1",
+   "slug": "worn_metal_rack",
+   "size": [
+    0.915,
+    0.6,
+    1.9
+   ],
+   "box": [
+    2.042,
+    0.7,
+    0.0,
+    2.958,
+    1.3,
+    1.9
+   ],
+   "centre": [
+    2.5,
+    1.0
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    2.5,
+    1.0
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "worn_metal_rack",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "tile": [
+    11,
+    4
+   ],
+   "tileCentre": [
+    2.5,
+    1.0
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    2.5,
+    1.0
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "bk.bread_basket_0",
+   "slug": "wicker_basket_01",
+   "size": [
+    0.576,
+    0.44,
+    0.178
+   ],
+   "box": [
+    2.212,
+    -0.22,
+    0.0,
+    2.788,
+    0.22,
+    0.178
+   ],
+   "centre": [
+    2.5,
+    0.0
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    2.5,
+    0.0
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wicker_basket_01",
+    "scale": 1.5,
+    "lod": 0.25
+   },
+   "tile": [
+    11,
+    5
+   ],
+   "tileCentre": [
+    2.5,
+    0.0
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    2.5,
+    0.0
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "bk.flour_sacks_1",
+   "slug": "flour_sacks",
+   "size": [
+    0.9,
+    0.34,
+    0.542
+   ],
+   "box": [
+    -3.95,
+    0.83,
+    0.0,
+    -3.05,
+    1.17,
+    0.542
+   ],
+   "centre": [
+    -3.5,
+    1.0
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -3.5,
+    1.0
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "flour_sacks",
+    "size": 0.9
+   },
+   "tile": [
+    5,
+    4
+   ],
+   "tileCentre": [
+    -3.5,
+    1.0
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    -3.5,
+    1.0
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "bk.lamp_table",
+   "slug": "side_table_tall_01",
+   "size": [
+    0.384,
+    0.384,
+    1.011
+   ],
+   "box": [
+    -3.692,
+    -0.192,
+    0.0,
+    -3.308,
+    0.192,
+    1.011
+   ],
+   "centre": [
+    -3.5,
+    0.0
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    -3.5,
+    0.0
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "side_table_tall_01",
+    "scale": 1.0,
+    "centre": true,
+    "extras": [
+     "flame"
+    ],
+    "lod": 0.5
+   },
+   "tile": [
+    5,
+    5
+   ],
+   "tileCentre": [
+    -3.5,
+    0.0
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    -3.5,
+    0.0
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "bk.settle",
+   "slug": "painted_wooden_bench",
+   "size": [
+    0.498,
+    1.167,
+    0.892
+   ],
+   "box": [
+    -7.98,
+    -0.584,
+    0.0,
+    -7.482,
+    0.584,
+    0.892
+   ],
+   "centre": [
+    -7.731,
+    0.0
+   ],
+   "face": "E",
+   "place": [
+    "wall",
+    "W",
+    0.0
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "painted_wooden_bench",
+    "scale": 1.0,
+    "lod": 0.5
+   },
+   "tile": [
+    1,
+    5
+   ],
+   "tileCentre": [
+    -7.5,
+    0.0
+   ],
+   "fromTileM": 0.231,
+   "fromTileXY": [
+    -0.231,
+    0.0
+   ],
+   "refXY": [
+    -7.5,
+    0.0
+   ],
+   "fromRefM": 0.231
+  },
+  {
+   "id": "bk.flour_sacks",
+   "slug": "flour_sacks",
+   "size": [
+    0.34,
+    0.9,
+    0.542
+   ],
+   "box": [
+    -7.98,
+    -3.45,
+    0.0,
+    -7.64,
+    -2.55,
+    0.542
+   ],
+   "centre": [
+    -7.81,
+    -3.0
+   ],
+   "face": "E",
+   "place": [
+    "wall",
+    "W",
+    -3.0
+   ],
+   "spec": {
+    "model": "meshy",
+    "name": "flour_sacks",
+    "size": 0.9
+   },
+   "tile": [
+    0,
+    8
+   ],
+   "tileCentre": [
+    -8.5,
+    -3.0
+   ],
+   "fromTileM": 0.69,
+   "fromTileXY": [
+    0.69,
+    0.0
+   ],
+   "refXY": [
+    -8.5,
+    -3.0
+   ],
+   "fromRefM": 0.69
+  },
+  {
+   "id": "bk.bread_basket_1",
+   "slug": "wicker_basket_01",
+   "size": [
+    0.44,
+    0.576,
+    0.178
+   ],
+   "box": [
+    -7.82,
+    -4.388,
+    0.0,
+    -7.38,
+    -3.812,
+    0.178
+   ],
+   "centre": [
+    -7.6,
+    -4.1
+   ],
+   "face": "E",
+   "place": [
+    "at",
+    -7.6,
+    -4.1
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wicker_basket_01",
+    "scale": 1.5,
+    "lod": 0.25
+   },
+   "tile": [
+    1,
+    9
+   ],
+   "tileCentre": [
+    -7.5,
+    -4.0
+   ],
+   "fromTileM": 0.141,
+   "fromTileXY": [
+    -0.1,
+    -0.1
+   ],
+   "refXY": [
+    -7.5,
+    -4.0
+   ],
+   "fromRefM": 0.141
+  },
+  {
+   "id": "bk.barrel",
+   "slug": "wine_barrel_01",
+   "size": [
+    0.742,
+    0.756,
+    0.87
+   ],
+   "box": [
+    -6.871,
+    -4.48,
+    0.0,
+    -6.129,
+    -3.724,
+    0.87
+   ],
+   "centre": [
+    -6.5,
+    -4.102
+   ],
+   "face": "N",
+   "place": [
+    "wall",
+    "S",
+    -6.5
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wine_barrel_01",
+    "scale": 1.0,
+    "lod": 0.4
+   },
+   "tile": [
+    2,
+    9
+   ],
+   "tileCentre": [
+    -6.5,
+    -4.0
+   ],
+   "fromTileM": 0.102,
+   "fromTileXY": [
+    0.0,
+    -0.102
+   ],
+   "refXY": [
+    -6.5,
+    -4.0
+   ],
+   "fromRefM": 0.102
+  },
+  {
+   "id": "bk.rug",
+   "slug": "rug",
+   "size": [
+    1.6,
+    1.0,
+    0.006
+   ],
+   "box": [
+    -1.3,
+    -3.5,
+    0.0,
+    0.3,
+    -2.5,
+    0.006
+   ],
+   "centre": [
+    -0.5,
+    -3.0
+   ],
+   "face": "N",
+   "place": [
+    "at",
+    -0.5,
+    -3.0
+   ],
+   "spec": {
+    "model": "rug",
+    "size": [
+     1.6,
+     1.0
+    ]
+   },
+   "tile": [
+    8,
+    8
+   ],
+   "tileCentre": [
+    -0.5,
+    -3.0
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    -0.5,
+    -3.0
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "bk.bread_case_0",
+   "slug": "box",
+   "size": [
+    0.97,
+    0.6,
+    1.0
+   ],
+   "box": [
+    3.015,
+    -2.3,
+    0.0,
+    3.985,
+    -1.7,
+    1.0
+   ],
+   "centre": [
+    3.5,
+    -2.0
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    3.5,
+    -2.0
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.97,
+     0.6,
+     1.0
+    ],
+    "label": "Glazed bread case: the day's loaves behind glass (its glazing waits for G15)"
+   },
+   "tile": [
+    12,
+    7
+   ],
+   "tileCentre": [
+    3.5,
+    -2.0
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    3.5,
+    -2.0
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "bk.shop_counter",
+   "slug": "box",
+   "size": [
+    0.97,
+    0.6,
+    0.95
+   ],
+   "box": [
+    4.015,
+    -2.3,
+    0.0,
+    4.985,
+    -1.7,
+    0.95
+   ],
+   "centre": [
+    4.5,
+    -2.0
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    4.5,
+    -2.0
+   ],
+   "spec": {
+    "model": "box",
+    "finish": "wood",
+    "size": [
+     0.97,
+     0.6,
+     0.95
+    ],
+    "label": "Tamsin's shop counter",
+    "anchors": {
+     "flame": [
+      0.25,
+      0.0,
+      1.215
+     ]
+    }
+   },
+   "tile": [
+    13,
+    7
+   ],
+   "tileCentre": [
+    4.5,
+    -2.0
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    4.5,
+    -2.0
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "bk.counter_candle",
+   "slug": "wooden_candlestick",
+   "size": [
+    0.097,
+    0.099,
+    0.22
+   ],
+   "box": [
+    4.701,
+    -2.049,
+    0.952,
+    4.799,
+    -1.951,
+    1.172
+   ],
+   "centre": [
+    4.75,
+    -2.0
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    4.75,
+    -2.0
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wooden_candlestick",
+    "scale": 1.0,
+    "lod": 0.02
+   },
+   "rise": 0.952,
+   "decor": true
+  },
+  {
+   "id": "bk.bread_case_1",
+   "slug": "box",
+   "size": [
+    0.97,
+    0.6,
+    1.0
+   ],
+   "box": [
+    5.015,
+    -2.3,
+    0.0,
+    5.985,
+    -1.7,
+    1.0
+   ],
+   "centre": [
+    5.5,
+    -2.0
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    5.5,
+    -2.0
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.97,
+     0.6,
+     1.0
+    ],
+    "label": "Glazed bread case: the day's loaves behind glass (its glazing waits for G15)"
+   },
+   "tile": [
+    14,
+    7
+   ],
+   "tileCentre": [
+    5.5,
+    -2.0
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    5.5,
+    -2.0
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "bk.counter_end",
+   "slug": "box",
+   "size": [
+    0.97,
+    0.6,
+    0.95
+   ],
+   "box": [
+    6.015,
+    -2.3,
+    0.0,
+    6.985,
+    -1.7,
+    0.95
+   ],
+   "centre": [
+    6.5,
+    -2.0
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    6.5,
+    -2.0
+   ],
+   "spec": {
+    "model": "box",
+    "finish": "wood",
+    "size": [
+     0.97,
+     0.6,
+     0.95
+    ],
+    "label": "Counter end: the counter's plank top over its stone end"
+   },
+   "decor": true
+  },
+  {
+   "id": "bk.bread_case_2",
+   "slug": "box",
+   "size": [
+    0.97,
+    0.6,
+    1.0
+   ],
+   "box": [
+    7.015,
+    -2.3,
+    0.0,
+    7.985,
+    -1.7,
+    1.0
+   ],
+   "centre": [
+    7.5,
+    -2.0
+   ],
+   "face": "S",
+   "place": [
+    "at",
+    7.5,
+    -2.0
+   ],
+   "spec": {
+    "model": "box",
+    "size": [
+     0.97,
+     0.6,
+     1.0
+    ],
+    "label": "Glazed bread case: the day's loaves behind glass (its glazing waits for G15)"
+   },
+   "tile": [
+    16,
+    7
+   ],
+   "tileCentre": [
+    7.5,
+    -2.0
+   ],
+   "fromTileM": 0.0,
+   "fromTileXY": [
+    0.0,
+    0.0
+   ],
+   "refXY": [
+    7.5,
+    -2.0
+   ],
+   "fromRefM": 0.0
+  },
+  {
+   "id": "bk.basin",
+   "slug": "GothicCommode_01",
+   "size": [
+    0.447,
+    0.926,
+    1.242
+   ],
+   "box": [
+    7.533,
+    -0.463,
+    0.0,
+    7.98,
+    0.463,
+    1.242
+   ],
+   "centre": [
+    7.756,
+    0.0
+   ],
+   "face": "W",
+   "place": [
+    "wall",
+    "E",
+    0.0
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "GothicCommode_01",
+    "scale": 0.75,
+    "extras": [
+     "marble"
+    ],
+    "lod": 0.6
+   },
+   "tile": [
+    17,
+    5
+   ],
+   "tileCentre": [
+    8.5,
+    0.0
+   ],
+   "fromTileM": 0.744,
+   "fromTileXY": [
+    -0.744,
+    0.0
+   ],
+   "refXY": [
+    8.5,
+    0.0
+   ],
+   "fromRefM": 0.744
+  },
+  {
+   "id": "bk.bread_basket_2",
+   "slug": "wicker_basket_01",
+   "size": [
+    0.44,
+    0.576,
+    0.178
+   ],
+   "box": [
+    7.38,
+    -4.388,
+    0.0,
+    7.82,
+    -3.812,
+    0.178
+   ],
+   "centre": [
+    7.6,
+    -4.1
+   ],
+   "face": "W",
+   "place": [
+    "at",
+    7.6,
+    -4.1
+   ],
+   "spec": {
+    "model": "ph",
+    "slug": "wicker_basket_01",
+    "scale": 1.5,
+    "lod": 0.25
+   },
+   "tile": [
+    16,
+    9
+   ],
+   "tileCentre": [
+    7.5,
+    -4.0
+   ],
+   "fromTileM": 0.141,
+   "fromTileXY": [
+    0.1,
+    -0.1
+   ],
+   "refXY": [
+    7.5,
+    -4.0
+   ],
+   "fromRefM": 0.141
+  }
+ ],
+ "greyBoxes": [
+  {
+   "id": "bk.peel_rack_0",
+   "label": "Peel rack: a wall rail hung with the long wooden bread peels",
+   "size": [
+    0.8,
+    0.12,
+    1.6
+   ],
+   "box": [
+    -4.9,
+    4.36,
+    0.4,
+    -4.1,
+    4.48,
+    2.0
+   ]
+  },
+  {
+   "id": "bk.chalkboard",
+   "label": "Price slate: the day's loaves and their prices (the writing waits for G18)",
+   "size": [
+    0.7,
+    0.03,
+    0.6
+   ],
+   "box": [
+    -2.85,
+    4.45,
+    1.3,
+    -2.15,
+    4.48,
+    1.9
+   ]
+  },
+  {
+   "id": "bk.behind_counter",
+   "label": "Back counter: a plank counter in the corner by the cold-room door, the hide behind it",
+   "size": [
+    0.9,
+    0.4,
+    0.95
+   ],
+   "box": [
+    6.05,
+    3.05,
+    0.0,
+    6.95,
+    3.45,
+    0.95
+   ]
+  },
+  {
+   "id": "bk.hq_ovens",
+   "label": "HQ station: Crumb's ovens, the Baker's station",
+   "size": [
+    0.9,
+    0.7,
+    1.3
+   ],
+   "box": [
+    4.05,
+    1.65,
+    0.0,
+    4.95,
+    2.35,
+    1.3
+   ]
+  },
+  {
+   "id": "bk.bread_case_0",
+   "label": "Glazed bread case: the day's loaves behind glass (its glazing waits for G15)",
+   "size": [
+    0.97,
+    0.6,
+    1.0
+   ],
+   "box": [
+    3.015,
+    -2.3,
+    0.0,
+    3.985,
+    -1.7,
+    1.0
+   ]
+  },
+  {
+   "id": "bk.shop_counter",
+   "label": "Tamsin's shop counter",
+   "size": [
+    0.97,
+    0.6,
+    0.95
+   ],
+   "box": [
+    4.015,
+    -2.3,
+    0.0,
+    4.985,
+    -1.7,
+    0.95
+   ]
+  },
+  {
+   "id": "bk.bread_case_1",
+   "label": "Glazed bread case: the day's loaves behind glass (its glazing waits for G15)",
+   "size": [
+    0.97,
+    0.6,
+    1.0
+   ],
+   "box": [
+    5.015,
+    -2.3,
+    0.0,
+    5.985,
+    -1.7,
+    1.0
+   ]
+  },
+  {
+   "id": "bk.counter_end",
+   "label": "Counter end: the counter's plank top over its stone end",
+   "size": [
+    0.97,
+    0.6,
+    0.95
+   ],
+   "box": [
+    6.015,
+    -2.3,
+    0.0,
+    6.985,
+    -1.7,
+    0.95
+   ]
+  },
+  {
+   "id": "bk.bread_case_2",
+   "label": "Glazed bread case: the day's loaves behind glass (its glazing waits for G15)",
+   "size": [
+    0.97,
+    0.6,
+    1.0
+   ],
+   "box": [
+    7.015,
+    -2.3,
+    0.0,
+    7.985,
+    -1.7,
+    1.0
+   ]
+  }
+ ],
+ "coverage": {
+  "bk.oven": {
+   "by": "piece",
+   "id": "bk.oven"
+  },
+  "bk.log_basket": {
+   "by": "piece",
+   "id": "bk.log_basket"
+  },
+  "bk.peel_rack_0": {
+   "by": "piece",
+   "id": "bk.peel_rack_0"
+  },
+  "bk.chalkboard": {
+   "by": "piece",
+   "id": "bk.chalkboard"
+  },
+  "bk.bread_shelf_0": {
+   "by": "piece",
+   "id": "bk.bread_shelf_0"
+  },
+  "bk.bread_shelf_b_0": {
+   "by": "piece",
+   "id": "bk.bread_shelf_b_0"
+  },
+  "bk.bread_shelf_1": {
+   "by": "piece",
+   "id": "bk.bread_shelf_1"
+  },
+  "bk.clock": {
+   "by": "piece",
+   "id": "bk.clock"
+  },
+  "bk.bread_shelf_b_1": {
+   "by": "piece",
+   "id": "bk.bread_shelf_b_1"
+  },
+  "bk.behind_counter": {
+   "by": "piece",
+   "id": "bk.behind_counter"
+  },
+  "bk.flour_sacks_0": {
+   "by": "piece",
+   "id": "bk.flour_sacks_0"
+  },
+  "bk.hq_ovens": {
+   "by": "piece",
+   "id": "bk.hq_ovens"
+  },
+  "bk.cooling_rack_2": {
+   "by": "piece",
+   "id": "bk.cooling_rack_2"
+  },
+  "bk.shaping_table": {
+   "by": "piece",
+   "id": "bk.shaping_table"
+  },
+  "bk.barrel_0": {
+   "by": "piece",
+   "id": "bk.barrel_0"
+  },
+  "bk.cooling_rack_0": {
+   "by": "piece",
+   "id": "bk.cooling_rack_0"
+  },
+  "bk.cooling_rack_1": {
+   "by": "piece",
+   "id": "bk.cooling_rack_1"
+  },
+  "bk.bread_basket_0": {
+   "by": "piece",
+   "id": "bk.bread_basket_0"
+  },
+  "bk.flour_sacks_1": {
+   "by": "piece",
+   "id": "bk.flour_sacks_1"
+  },
+  "bk.lamp_table": {
+   "by": "piece",
+   "id": "bk.lamp_table"
+  },
+  "bk.settle": {
+   "by": "piece",
+   "id": "bk.settle"
+  },
+  "bk.flour_sacks": {
+   "by": "piece",
+   "id": "bk.flour_sacks"
+  },
+  "bk.bread_basket_1": {
+   "by": "piece",
+   "id": "bk.bread_basket_1"
+  },
+  "bk.barrel": {
+   "by": "piece",
+   "id": "bk.barrel"
+  },
+  "bk.rug": {
+   "by": "piece",
+   "id": "bk.rug"
+  },
+  "bk.bread_case_0": {
+   "by": "piece",
+   "id": "bk.bread_case_0"
+  },
+  "bk.shop_counter": {
+   "by": "piece",
+   "id": "bk.shop_counter"
+  },
+  "bk.bread_case_1": {
+   "by": "piece",
+   "id": "bk.bread_case_1"
+  },
+  "bk.bread_case_2": {
+   "by": "piece",
+   "id": "bk.bread_case_2"
+  },
+  "bk.basin": {
+   "by": "piece",
+   "id": "bk.basin"
+  },
+  "bk.bread_basket_2": {
+   "by": "piece",
+   "id": "bk.bread_basket_2"
+  },
+  "bk.wake_table": {
+   "by": "skip",
+   "reason": "the removed quick mode's Wake Table (GDD 3.11, A115; the scene notes keep it frozen): the plan's default skips the quick-mode leftovers (Reference E, D8)"
+  },
+  "bk.plate_0": {
+   "by": "skip",
+   "reason": "a plate of the quick mode's wake table (D8)"
+  },
+  "bk.plate_1": {
+   "by": "skip",
+   "reason": "a plate of the quick mode's wake table (D8)"
+  },
+  "bk.plate_2": {
+   "by": "skip",
+   "reason": "a plate of the quick mode's wake table (D8)"
+  },
+  "bk.plate_3": {
+   "by": "skip",
+   "reason": "a plate of the quick mode's wake table (D8)"
+  },
+  "bk.plate_4": {
+   "by": "skip",
+   "reason": "a plate of the quick mode's wake table (D8)"
+  },
+  "bk.plate_5": {
+   "by": "skip",
+   "reason": "a plate of the quick mode's wake table (D8)"
+  },
+  "bk.plate_6": {
+   "by": "skip",
+   "reason": "a plate of the quick mode's wake table (D8)"
+  },
+  "bk.plate_7": {
+   "by": "skip",
+   "reason": "a plate of the quick mode's wake table (D8)"
+  },
+  "bk.plate_8": {
+   "by": "skip",
+   "reason": "a plate of the quick mode's wake table (D8)"
+  },
+  "bk.plate_9": {
+   "by": "skip",
+   "reason": "a plate of the quick mode's wake table (D8)"
+  },
+  "bk.deadloaf_0": {
+   "by": "skip",
+   "reason": "one of the dead's three loaves on the oven's ledge, a quick-mode piece (D8)"
+  },
+  "bk.deadloaf_1": {
+   "by": "skip",
+   "reason": "one of the dead's three loaves on the oven's ledge, a quick-mode piece (D8)"
+  },
+  "bk.deadloaf_2": {
+   "by": "skip",
+   "reason": "one of the dead's three loaves on the oven's ledge, a quick-mode piece (D8)"
+  },
+  "bk.ledger": {
+   "by": "skip",
+   "reason": "the quick mode's ledger on the counter's stone end (D8); the counter end is built (bk.counter_end)"
+  },
+  "bk.bed": {
+   "by": "skip",
+   "reason": "the cot: the plan's default skips it (Reference E, D8); an iron cot would wait for G20"
+  }
+ },
+ "skip": {
+  "bk.wake_table": "the removed quick mode's Wake Table (GDD 3.11, A115; the scene notes keep it frozen): the plan's default skips the quick-mode leftovers (Reference E, D8)",
+  "bk.plate_0": "a plate of the quick mode's wake table (D8)",
+  "bk.plate_1": "a plate of the quick mode's wake table (D8)",
+  "bk.plate_2": "a plate of the quick mode's wake table (D8)",
+  "bk.plate_3": "a plate of the quick mode's wake table (D8)",
+  "bk.plate_4": "a plate of the quick mode's wake table (D8)",
+  "bk.plate_5": "a plate of the quick mode's wake table (D8)",
+  "bk.plate_6": "a plate of the quick mode's wake table (D8)",
+  "bk.plate_7": "a plate of the quick mode's wake table (D8)",
+  "bk.plate_8": "a plate of the quick mode's wake table (D8)",
+  "bk.plate_9": "a plate of the quick mode's wake table (D8)",
+  "bk.deadloaf_0": "one of the dead's three loaves on the oven's ledge, a quick-mode piece (D8)",
+  "bk.deadloaf_1": "one of the dead's three loaves on the oven's ledge, a quick-mode piece (D8)",
+  "bk.deadloaf_2": "one of the dead's three loaves on the oven's ledge, a quick-mode piece (D8)",
+  "bk.ledger": "the quick mode's ledger on the counter's stone end (D8); the counter end is built (bk.counter_end)",
+  "bk.bed": "the cot: the plan's default skips it (Reference E, D8); an iron cot would wait for G20"
+ },
+ "noColor0": [
+  "bk.lamp_table:flame",
+  "bk.oven:glow",
+  "bk.shaping_table:flame",
+  "bk.shop_counter:glow:bk.lt_lamp_counter"
+ ],
+ "collision": {
+  "name": "HM_Collision_room_bakery",
+  "boxes": 370,
+  "triangles": 4440,
+  "boxesSha1": "7bc388cf4c589460ee2c9047afdd38b906b9a491"
+ },
+ "walk": {
+  "r0.30": {
+   "spawnFree": true,
+   "reachableShare": 0.71,
+   "tilesReached": 106,
+   "tilesNotReached": [],
+   "portalNearestReachM": 0.31,
+   "portalFires": true,
+   "pieceNearestM": {
+    "bk.oven": 0.11,
+    "bk.log_basket": 0.0,
+    "bk.peel_rack_0": 0.31,
+    "bk.chalkboard": 0.306,
+    "bk.bread_shelf_0": 0.307,
+    "bk.bread_shelf_b_0": 0.307,
+    "bk.bread_shelf_1": 0.312,
+    "bk.clock": 0.264,
+    "bk.bread_shelf_b_1": 0.307,
+    "bk.behind_counter": 0.306,
+    "bk.flour_sacks_0": 0.064,
+    "bk.hq_ovens": 0.306,
+    "bk.cooling_rack_2": 0.31,
+    "bk.shaping_table": 0.31,
+    "bk.barrel_0": 0.18,
+    "bk.cooling_rack_0": 0.31,
+    "bk.cooling_rack_1": 0.31,
+    "bk.bread_basket_0": 0.0,
+    "bk.flour_sacks_1": 0.057,
+    "bk.lamp_table": 0.21,
+    "bk.settle": 0.306,
+    "bk.flour_sacks": 0.064,
+    "bk.bread_basket_1": 0.0,
+    "bk.barrel": 0.151,
+    "bk.bread_case_0": 0.305,
+    "bk.shop_counter": 0.31,
+    "bk.counter_candle": 0.561,
+    "bk.bread_case_1": 0.31,
+    "bk.counter_end": 0.31,
+    "bk.bread_case_2": 0.31,
+    "bk.basin": 0.306,
+    "bk.bread_basket_2": 0.0
+   },
+   "byPortal": [
+    0.31,
+    0.31,
+    0.31,
+    0.31,
+    0.31
+   ]
+  },
+  "r0.35": {
+   "spawnFree": true,
+   "reachableShare": 0.679,
+   "tilesReached": 106,
+   "tilesNotReached": [],
+   "portalNearestReachM": 0.37,
+   "portalFires": true,
+   "pieceNearestM": {
+    "bk.oven": 0.17,
+    "bk.log_basket": 0.0,
+    "bk.peel_rack_0": 0.361,
+    "bk.chalkboard": 0.36,
+    "bk.bread_shelf_0": 0.357,
+    "bk.bread_shelf_b_0": 0.357,
+    "bk.bread_shelf_1": 0.357,
+    "bk.clock": 0.314,
+    "bk.bread_shelf_b_1": 0.357,
+    "bk.behind_counter": 0.358,
+    "bk.flour_sacks_0": 0.081,
+    "bk.hq_ovens": 0.358,
+    "bk.cooling_rack_2": 0.37,
+    "bk.shaping_table": 0.361,
+    "bk.barrel_0": 0.239,
+    "bk.cooling_rack_0": 0.356,
+    "bk.cooling_rack_1": 0.356,
+    "bk.bread_basket_0": 0.0,
+    "bk.flour_sacks_1": 0.072,
+    "bk.lamp_table": 0.252,
+    "bk.settle": 0.358,
+    "bk.flour_sacks": 0.092,
+    "bk.bread_basket_1": 0.0,
+    "bk.barrel": 0.208,
+    "bk.bread_case_0": 0.356,
+    "bk.shop_counter": 0.37,
+    "bk.counter_candle": 0.621,
+    "bk.bread_case_1": 0.37,
+    "bk.counter_end": 0.37,
+    "bk.bread_case_2": 0.37,
+    "bk.basin": 0.356,
+    "bk.bread_basket_2": 0.0
+   },
+   "byPortal": [
+    0.37,
+    0.35,
+    0.35,
+    0.35,
+    0.35
+   ]
+  },
+  "r0.40": {
+   "spawnFree": true,
+   "reachableShare": 0.653,
+   "tilesReached": 104,
+   "tilesNotReached": [
+    [
+     15,
+     2
+    ],
+    [
+     16,
+     5
+    ]
+   ],
+   "portalNearestReachM": 0.41,
+   "portalFires": true,
+   "pieceNearestM": {
+    "bk.oven": 0.21,
+    "bk.log_basket": 0.033,
+    "bk.peel_rack_0": 0.41,
+    "bk.chalkboard": 0.408,
+    "bk.bread_shelf_0": 0.407,
+    "bk.bread_shelf_b_0": 0.407,
+    "bk.bread_shelf_1": 0.412,
+    "bk.clock": 0.365,
+    "bk.bread_shelf_b_1": 0.411,
+    "bk.behind_counter": 0.408,
+    "bk.flour_sacks_0": 0.106,
+    "bk.hq_ovens": 0.408,
+    "bk.cooling_rack_2": 0.41,
+    "bk.shaping_table": 0.41,
+    "bk.barrel_0": 0.299,
+    "bk.cooling_rack_0": 0.407,
+    "bk.cooling_rack_1": 0.407,
+    "bk.bread_basket_0": 0.0,
+    "bk.flour_sacks_1": 0.085,
+    "bk.lamp_table": 0.308,
+    "bk.settle": 0.406,
+    "bk.flour_sacks": 0.106,
+    "bk.bread_basket_1": 0.0,
+    "bk.barrel": 0.25,
+    "bk.bread_case_0": 0.405,
+    "bk.shop_counter": 0.41,
+    "bk.counter_candle": 0.661,
+    "bk.bread_case_1": 0.41,
+    "bk.counter_end": 0.41,
+    "bk.bread_case_2": 0.41,
+    "bk.basin": 0.407,
+    "bk.bread_basket_2": 0.0
+   },
+   "byPortal": [
+    0.41,
+    0.41,
+    0.41,
+    0.41,
+    0.41
+   ]
+  }
+ },
+ "checks": {
+  "intersections": [],
+  "floating": [
+   {
+    "id": "bk.peel_rack_0",
+    "bottomZ": 0.4
+   },
+   {
+    "id": "bk.chalkboard",
+    "bottomZ": 1.3
+   },
+   {
+    "id": "bk.counter_candle",
+    "bottomZ": 0.952
+   }
+  ],
+  "backed": {
+   "bk.oven": {
+    "N": 0.02,
+    "W": 0.05
+   },
+   "bk.log_basket": {
+    "W": 0.02
+   },
+   "bk.peel_rack_0": {
+    "N": 0.02
+   },
+   "bk.chalkboard": {
+    "N": 0.02
+   },
+   "bk.bread_shelf_0": {
+    "N": 0.02
+   },
+   "bk.bread_shelf_b_0": {
+    "N": 0.02
+   },
+   "bk.bread_shelf_1": {
+    "N": 0.02
+   },
+   "bk.clock": {
+    "N": 0.02
+   },
+   "bk.bread_shelf_b_1": {
+    "N": 0.02
+   },
+   "bk.behind_counter": {},
+   "bk.flour_sacks_0": {
+    "N": 0.05,
+    "E": 0.02
+   },
+   "bk.hq_ovens": {},
+   "bk.cooling_rack_2": {},
+   "bk.shaping_table": {},
+   "bk.barrel_0": {
+    "E": 0.02
+   },
+   "bk.cooling_rack_0": {},
+   "bk.cooling_rack_1": {},
+   "bk.bread_basket_0": {},
+   "bk.flour_sacks_1": {},
+   "bk.lamp_table": {},
+   "bk.settle": {
+    "W": 0.02
+   },
+   "bk.flour_sacks": {
+    "W": 0.02
+   },
+   "bk.bread_basket_1": {
+    "S": 0.112,
+    "W": 0.18
+   },
+   "bk.barrel": {
+    "S": 0.02
+   },
+   "bk.bread_case_0": {},
+   "bk.shop_counter": {},
+   "bk.counter_candle": {},
+   "bk.bread_case_1": {},
+   "bk.counter_end": {},
+   "bk.bread_case_2": {
+    "E": 0.015
+   },
+   "bk.basin": {
+    "E": 0.02
+   },
+   "bk.bread_basket_2": {
+    "S": 0.112,
+    "E": 0.18
+   }
+  }
+ },
+ "notes": [],
+ "polyHaven": {
+  "models": [
+   "GothicCommode_01",
+   "Shelf_01",
+   "brass_pot_02",
+   "hamburger_buns",
+   "jug_01",
+   "painted_wooden_bench",
+   "side_table_tall_01",
+   "wicker_basket_01",
+   "wicker_basket_02",
+   "wine_barrel_01",
+   "wooden_candlestick",
+   "wooden_cutting_board",
+   "wooden_table_02",
+   "worn_metal_rack"
+  ],
+  "textures": [
+   "beige_wall_001",
+   "dark_wood",
+   "dirty_carpet",
+   "old_wood_floor",
+   "rock_wall_08"
+  ]
+ },
+ "meshy": [
+  "longcase_clock",
+  "flour_sacks",
+  "flour_sacks",
+  "flour_sacks"
+ ],
+ "needsOwner": [
+  {
+   "id": "bk.behind_counter",
+   "what": "spot",
+   "piece": "bk.behind_counter",
+   "fromM": 0.75,
+   "moved": null,
+   "show": false
+  },
+  {
+   "id": "bk.flour_sacks",
+   "what": "task",
+   "piece": "bk.flour_sacks",
+   "fromM": 0.69,
+   "moved": null,
+   "show": false
+  }
+ ],
+ "seconds": 232.9
+}

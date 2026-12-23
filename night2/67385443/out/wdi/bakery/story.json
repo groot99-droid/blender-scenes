@@ -1,0 +1,222 @@
+{
+ "scene": "bakery",
+ "family": "rooms",
+ "props": [
+  {
+   "id": "tip_scrap",
+   "make": "note",
+   "why": "the stranger's tip (story.json ch1 'tip')",
+   "invented": false,
+   "status": "placed",
+   "contact": {
+    "pen_mm": 0.0,
+    "gap_mm": 1.91,
+    "against": ""
+   },
+   "at": [
+    4.5,
+    1.0,
+    1.899
+   ],
+   "objects": 1
+  },
+  {
+   "id": "tip_coin",
+   "make": "coin",
+   "why": "the gold coin set square on the scrap",
+   "invented": false,
+   "status": "lost",
+   "contact": null,
+   "at": [
+    4.465,
+    0.982,
+    0.0
+   ],
+   "objects": 1
+  },
+  {
+   "id": "lock_scratches",
+   "make": "stain",
+   "why": "fresh scratches round the lock (story.json ch1 'pick')",
+   "invented": false,
+   "status": "placed",
+   "contact": {
+    "pen_mm": 0.0,
+    "gap_mm": 0.0,
+    "against": ""
+   },
+   "at": [
+    -0.804,
+    -4.529,
+    0.98
+   ],
+   "objects": 1
+  },
+  {
+   "id": "daybook",
+   "make": "ledger",
+   "why": "the daybook where the scene's ledger lies",
+   "invented": false,
+   "status": "placed",
+   "contact": {
+    "pen_mm": 0.0,
+    "gap_mm": 0.5,
+    "against": ""
+   },
+   "at": [
+    6.5,
+    -2.0,
+    0.951
+   ],
+   "objects": 3
+  },
+  {
+   "id": "rumour_paper",
+   "make": "note",
+   "why": "a rumour paper left under a coin",
+   "invented": true,
+   "status": "placed",
+   "contact": {
+    "pen_mm": 0.0,
+    "gap_mm": 1.7,
+    "against": ""
+   },
+   "at": [
+    4.403,
+    -2.0,
+    0.948
+   ],
+   "objects": 1
+  },
+  {
+   "id": "rumour_coin",
+   "make": "coin",
+   "why": "the coin holding it down",
+   "invented": false,
+   "status": "lost",
+   "contact": null,
+   "at": [
+    4.385,
+    -2.015,
+    0.0
+   ],
+   "objects": 1
+  },
+  {
+   "id": "flour_sweep",
+   "make": "stain",
+   "why": "the sweepings: flour on the boards by the last sack",
+   "invented": false,
+   "status": "rejected: pen 6.58 mm into RF_Bakery_Floor_Floor_boards, gap 1000.0 mm",
+   "contact": {
+    "pen_mm": 6.58,
+    "gap_mm": 1000.0,
+    "against": "RF_Bakery_Floor_Floor_boards"
+   },
+   "at": [
+    -8.287,
+    -2.272,
+    0.0
+   ],
+   "objects": 1
+  }
+ ],
+ "lost": [
+  {
+   "id": "tip_coin",
+   "why": "lost"
+  },
+  {
+   "id": "rumour_coin",
+   "why": "lost"
+  },
+  {
+   "id": "flour_sweep",
+   "why": "rejected: pen 6.58 mm into RF_Bakery_Floor_Floor_boards, gap 1000.0 mm"
+  }
+ ],
+ "beats": [
+  {
+   "id": "coin",
+   "what": "A gold coin set square on a folded scrap: 'For the loaf. Keep the change.'",
+   "kind": "insert",
+   "status": "focus not found"
+  },
+  {
+   "id": "scratch",
+   "what": "Fresh scratches round the lock of the street door.",
+   "kind": "insert",
+   "status": "planned",
+   "names": [
+    "RF_Bakery_Story_LockScratches_M"
+   ]
+  },
+  {
+   "id": "daybook",
+   "what": "The daybook at the counter's end: one sack and the sweepings.",
+   "kind": "insert",
+   "status": "planned",
+   "names": [
+    "RF_Bakery_Story_Daybook_M_Cover",
+    "RF_Bakery_Story_Daybook_M_Pages",
+    "RF_Bakery_Story_Daybook_M_Block"
+   ]
+  },
+  {
+   "id": "rumour",
+   "what": "A folded paper under a coin on the counter, unsigned.",
+   "kind": "insert",
+   "status": "planned",
+   "names": [
+    "RF_Bakery_Story_RumourPaper_M"
+   ]
+  },
+  {
+   "id": "oven",
+   "what": "The shop's bread oven, last night's heat still in it.",
+   "kind": "silhouette",
+   "status": "planned",
+   "names": [
+    "bakery_bk_oven"
+   ]
+  },
+  {
+   "id": "shelf",
+   "what": "One board of the loaf shelf stands empty: the morning's bake short.",
+   "kind": "low",
+   "status": "planned",
+   "names": [
+    "RF_Bakery_BackBar_bk_bread_shelf_1",
+    "RF_Bakery_Dado_N2_Boards"
+   ]
+  },
+  {
+   "id": "clock",
+   "what": "The clock on the wall is the Company's.",
+   "kind": "reveal",
+   "status": "planned",
+   "names": [
+    "bakery_bk_clock"
+   ]
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_insert",
+  "RF_Cam_Story_03_insert",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_silhouette",
+  "RF_Cam_Story_06_low",
+  "RF_Cam_Story_07_reveal"
+ ],
+ "interface": {
+  "status": "surveyed",
+  "found": [],
+  "applied": [],
+  "note": "HollowMere is 1893: no screens, keypads or switches; interface presets left unapplied, period dials built instead"
+ },
+ "retouched": [],
+ "backings": [],
+ "cleared": [],
+ "story": "Tamsin Crumb's shop on the east lane. Day one: a stranger tipped the Baker in gold. Fresh scratches round the door's lock, and on the cooling rack a single gold coin set square on a folded scrap: 'For the loaf. Keep the change.' The coin went in the till and the drawer stuck. The daybook lies at the counter's end: one sack and the sweepings, no flour came Friday. Rumour papers come to her unsigned, under a coin on the counter."
+}
