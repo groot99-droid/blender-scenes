@@ -1,0 +1,137 @@
+00:01.896  blend            | Read blend: "/workspace/job/out/esc/man-eater/the-cave/built.blend"
+[rf    0s] built scene: 35 objects, 1184 triangles, 1 cameras
+[rf    0s] esc man-eater/the-cave: interior, 27 pieces, 3 props, 1 scenes, tier 3
+11:03:27 | INFO: Data are loaded, start creating Blender stuff
+11:03:27 | INFO: Blender create Mesh node small-generator
+11:03:29 | INFO: glTF import finished in 1.43s
+[rf    2s] prop RF_the_cave_Model_generator: 1 objects from small-generator.glb
+11:04:03 | INFO: Data are loaded, start creating Blender stuff
+11:04:03 | INFO: Blender create Mesh node work-lamp
+11:04:04 | INFO: glTF import finished in 1.47s
+[rf   37s] prop RF_the_cave_Prop_lamp-east: 1 objects from work-lamp.glb
+[rf   38s] props: 3 swapped, 0 without a usable model
+[rf  120s] interface: found 0 devices: 
+[rf  120s] storycam: plan: 16 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)
+[rf  120s] storycam: set 25.6 x 18.6 x 6.6 m, interior, floor 0.05; 0 doors, 1 entries, 6 lights, 0 lamps, 0 mirrors
+[rf  130s] storycam: placed 9 of 16 shots (33375 rays)
+[rf  165s] checks: 13 cameras looked through, 0 re-aimed, 0 left out
+[rf  165s] checks: 0 images relinked, 0 missing, 8 objects given a fallback material, 0 black materials
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf  165s] ph_texture rock_boulder_dry: ao, arm, diff, disp, nor_gl, rough
+[rf  165s] patch 0 texture rock_boulder_dry, 1.5 m, on RF_the_cave_Solid_stalactite-1, RF_the_cave_Solid_stalactite-2, RF_the_cave_Solid_stalactite-3, RF_the_cave_Solid_stalactite-4 and 8 more
+[rf  165s] ph_texture rocks_ground_08: ao, arm, diff, disp, nor_gl, rough
+[rf  165s] patch 1 texture rocks_ground_08, 2.6 m, on RF_the_cave_Solid_cave-floor
+[rf  165s] patch 2 material_new RF_Fix_Pool on RF_the_cave_Solid_wet-pool
+[rf  165s] patch 3 material_assign MAT_sk_hewn_oak on RF_the_cave_Run_y-900_-1250_Open0_Frame
+[rf  165s] patch 4 hide 13 objects with what hangs on them (17): RF_the_cave_Wall_x-1250_-900_p_Skirt_Moulding, RF_the_cave_Wall_x1250_-900_n_Skirt_Moulding, RF_the_cave_Wall_y-900_-1250_p_Skirt_Moulding, RF_the_cave_Scraps_cave-floor_0_0 and 9 more
+[rf  165s] patch 5 duplicate 2 copies of RF_the_cave_WallCore_wall-north: RF_Fix_RockWall_1, RF_Fix_RockWall_2
+[rf  165s] patch 6 duplicate 7 copies of RF_the_cave_WallCore_flowstone-north: RF_Fix_RockFlow_1, RF_Fix_RockFlow_2, RF_Fix_RockFlow_3, RF_Fix_RockFlow_4 and 3 more
+[rf  165s] patch 7 duplicate 3 copies of RF_the_cave_WallCore_wall-north: RF_Fix_RockRoof_1, RF_Fix_RockRoof_2, RF_Fix_RockRoof_3
+[rf  165s] patch 8 rotate RF_Fix_RockRoof_1 euler [90, 0, 0]
+[rf  165s] patch 9 rotate RF_Fix_RockRoof_2 euler [90, 0, 180]
+[rf  165s] patch 10 rotate RF_Fix_RockRoof_3 euler [90, 0, 0]
+[rf  166s] patch 11 duplicate 4 copies of RF_the_cave_WallCore_flowstone-north: RF_Fix_Tunnel_1, RF_Fix_Tunnel_2, RF_Fix_Tunnel_3, RF_Fix_Tunnel_4
+[rf  166s] patch 12 rotate RF_Fix_Tunnel_4 euler [90, 0, 0]
+[rf  166s] patch 13 duplicate 1 copies of RF_the_cave_Solid_cave-floor: RF_Fix_TunnelFloor_1
+11:06:13 | INFO: Data are loaded, start creating Blender stuff
+11:06:13 | INFO: Blender create Mesh node rock_face_section_1_proxy
+11:06:13 | INFO: glTF import finished in 0.16s
+[rf  166s] prop RF_Fix_FaceA_1: 1 objects from rock_face_01_1k.gltf
+[rf  166s] patch 14 add_model 3 copies of prop rock_face_01, 4.79 x 6.20 x 4.46 m: RF_Fix_FaceA_1, RF_Fix_FaceA_2, RF_Fix_FaceA_3
+[rf  166s] patch 15 rotate RF_Fix_FaceA_1 euler [35, 0, 90]
+[rf  166s] patch 16 rotate RF_Fix_FaceA_2 euler [35, 0, -90]
+[rf  166s] patch 17 rotate RF_Fix_FaceA_3 euler [35, 0, 180]
+11:06:13 | INFO: Data are loaded, start creating Blender stuff
+11:06:13 | INFO: Blender create Mesh node rock_face_section_2_proxy
+11:06:13 | INFO: glTF import finished in 0.28s
+[rf  166s] prop RF_Fix_FaceB_1: 1 objects from rock_face_02_1k.gltf
+[rf  166s] patch 18 add_model 3 copies of prop rock_face_02, 5.10 x 6.50 x 5.93 m: RF_Fix_FaceB_1, RF_Fix_FaceB_2, RF_Fix_FaceB_3
+[rf  166s] patch 19 rotate RF_Fix_FaceB_1 euler [25, 0, 90]
+[rf  166s] patch 20 rotate RF_Fix_FaceB_2 euler [25, 0, -90]
+[rf  166s] patch 21 rotate RF_Fix_FaceB_3 euler [25, 0, 180]
+[rf  166s] patch 22 add_model 1 copies of prop rock_face_01, 6.20 x 4.79 x 4.46 m: RF_Fix_FaceN_1
+[rf  166s] patch 23 rotate RF_Fix_FaceN_1 euler [35, 0, 0]
+[rf  166s] patch 24 scale RF_the_cave_Solid_stalagmite-1 by [1.4, 1.4, 1.0]
+[rf  166s] patch 25 scale RF_the_cave_Solid_stalagmite-2 by [1.4, 1.4, 1.0]
+[rf  166s] patch 26 scale RF_the_cave_Solid_stalagmite-3 by [1.4, 1.4, 1.0]
+[rf  166s] patch 27 scale RF_the_cave_Solid_stalagmite-4 by [1.4, 1.4, 1.0]
+[rf  166s] patch 28 scale RF_the_cave_Solid_stalagmite-5 by [1.4, 1.4, 1.0]
+[rf  166s] patch 29 scale RF_the_cave_Solid_stalagmite-6 by [1.4, 1.4, 1.0]
+[rf  166s] patch 30 scale RF_the_cave_Solid_stalagmite-next by [1.4, 1.4, 1.0]
+[rf  166s] patch 31 duplicate 3 copies of RF_the_cave_Solid_stalagmite-3: RF_Fix_Pillar_1, RF_Fix_Pillar_2, RF_Fix_Pillar_3
+[rf  166s] patch 32 duplicate 8 copies of RF_the_cave_Solid_stalagmite-1: RF_Fix_MiteA_1, RF_Fix_MiteA_2, RF_Fix_MiteA_3, RF_Fix_MiteA_4 and 4 more
+[rf  166s] patch 33 duplicate 7 copies of RF_the_cave_Solid_stalagmite-5: RF_Fix_MiteB_1, RF_Fix_MiteB_2, RF_Fix_MiteB_3, RF_Fix_MiteB_4 and 3 more
+[rf  166s] patch 34 duplicate 12 copies of RF_the_cave_Solid_stalactite-2: RF_Fix_TiteA_1, RF_Fix_TiteA_2, RF_Fix_TiteA_3, RF_Fix_TiteA_4 and 8 more
+[rf  166s] patch 35 duplicate 8 copies of RF_the_cave_Solid_stalactite-1: RF_Fix_TiteB_1, RF_Fix_TiteB_2, RF_Fix_TiteB_3, RF_Fix_TiteB_4 and 4 more
+11:06:13 | INFO: Data are loaded, start creating Blender stuff
+11:06:13 | INFO: Blender create Mesh node realCap_Model_3
+11:06:13 | INFO: glTF import finished in 0.11s
+[rf  166s] prop RF_Fix_RockBig_1: 1 objects from rock_07_1k.gltf
+[rf  167s] patch 36 add_model 6 copies of prop rock_07, 1.83 x 1.18 x 0.76 m: RF_Fix_RockBig_1, RF_Fix_RockBig_2, RF_Fix_RockBig_3, RF_Fix_RockBig_4 and 2 more
+[rf  167s] patch 37 add_model 9 copies of prop rock_07, 0.59 x 0.91 x 0.38 m: RF_Fix_RockMid_1, RF_Fix_RockMid_2, RF_Fix_RockMid_3, RF_Fix_RockMid_4 and 5 more
+[rf  168s] patch 38 add_model 10 copies of prop rock_07, 0.20 x 0.38 x 0.17 m: RF_Fix_RockSmall_1, RF_Fix_RockSmall_2, RF_Fix_RockSmall_3, RF_Fix_RockSmall_4 and 6 more
+[rf  168s] ph_texture rock_boulder_dry: ao, arm, diff, disp, nor_gl, rough
+[rf  168s] patch 39 texture rock_boulder_dry, 3.2 m, on RF_Fix_FaceA_1_rock_face_01, RF_Fix_FaceB_1_rock_face_02, RF_Fix_RockBig_1_rock_07, RF_Fix_RockMid_1_rock_07 and 13 more
+11:06:15 | INFO: Data are loaded, start creating Blender stuff
+11:06:15 | INFO: Blender create Mesh node supply-crate
+11:06:16 | INFO: glTF import finished in 1.35s
+[rf  169s] prop RF_Fix_Crate_1: 1 objects from supply-crate.glb
+[rf  169s] patch 40 add_model 3 copies of prop man-eater/supply-crate, 0.90 x 0.51 x 0.36 m: RF_Fix_Crate_1, RF_Fix_Crate_2, RF_Fix_Crate_3
+11:06:16 | INFO: Data are loaded, start creating Blender stuff
+11:06:16 | INFO: Blender create Mesh node kit-bag
+11:06:17 | INFO: glTF import finished in 0.76s
+[rf  170s] prop RF_Fix_Bag_1: 1 objects from kit-bag.glb
+[rf  170s] patch 41 add_model 2 copies of prop man-eater/kit-bag, 0.67 x 0.68 x 0.75 m: RF_Fix_Bag_1, RF_Fix_Bag_2
+11:06:17 | INFO: Data are loaded, start creating Blender stuff
+11:06:17 | INFO: Blender create Mesh node folding-table
+11:06:19 | INFO: glTF import finished in 1.73s
+[rf  172s] prop RF_Fix_Table_1: 1 objects from folding-table.glb
+[rf  172s] patch 42 add_model 1 copies of prop man-eater/folding-table, 0.75 x 1.11 x 0.74 m: RF_Fix_Table_1
+11:06:19 | INFO: Data are loaded, start creating Blender stuff
+11:06:19 | INFO: Blender create Mesh node wooden-chair
+11:06:20 | INFO: glTF import finished in 1.29s
+[rf  173s] prop RF_Fix_Chair_1: 1 objects from wooden-chair.glb
+[rf  173s] patch 43 add_model 1 copies of prop man-eater/wooden-chair, 0.90 x 0.87 x 0.90 m: RF_Fix_Chair_1
+11:06:20 | INFO: Data are loaded, start creating Blender stuff
+11:06:20 | INFO: Blender create Mesh node Cube.012
+11:06:20 | INFO: Blender create Mesh node Cylinder.015
+11:06:20 | INFO: Blender create Mesh node Cylinder.021
+11:06:20 | INFO: Blender create Mesh node Cylinder.003
+11:06:20 | INFO: Blender create Mesh node Cylinder.006
+11:06:20 | INFO: Blender create Mesh node Cube.013
+11:06:20 | INFO: glTF import finished in 0.15s
+[rf  173s] prop RF_Fix_Tools_1: 6 objects from metal_toolbox.glb
+[rf  173s] patch 44 add_model 1 copies of library ph/metal_toolbox, 0.61 x 0.54 x 0.43 m: RF_Fix_Tools_1
+[rf  180s] patch 45 drop 33 of 33 objects stand: RF_Fix_Bag_1, RF_Fix_Bag_2, RF_Fix_Chair_1, RF_Fix_Crate_1 and 29 more
+11:06:27 | INFO: Data are loaded, start creating Blender stuff
+11:06:27 | INFO: Blender create Mesh node camp-lantern
+11:06:28 | INFO: glTF import finished in 0.85s
+[rf  181s] prop RF_Fix_Lantern_1: 1 objects from camp-lantern.glb
+[rf  182s] patch 46 add_model 4 copies of prop missing-campsites/camp-lantern, 0.18 x 0.18 x 0.34 m: RF_Fix_Lantern_1, RF_Fix_Lantern_2, RF_Fix_Lantern_3, RF_Fix_Lantern_4
+11:06:29 | INFO: Data are loaded, start creating Blender stuff
+11:06:29 | INFO: Blender create Mesh node rope-coil
+11:06:30 | INFO: glTF import finished in 0.85s
+[rf  183s] prop RF_Fix_Rope_1: 1 objects from rope-coil.glb
+[rf  183s] patch 47 add_model 1 copies of prop lord-of-the-sea/rope-coil, 0.63 x 0.62 x 0.06 m: RF_Fix_Rope_1
+[rf  183s] patch 48 light_set lt-e_cave-work-east, lt-e_cave-work-south, lt-e_cave-work-west, RF_the_cave_Practical_lamp-east and 2 more
+[rf  183s] patch 49 light_add RF_Fix_Light_Table POINT 45
+[rf  183s] patch 50 light_add RF_Fix_Light_Stores POINT 40
+[rf  183s] patch 51 light_add RF_Fix_Light_NorthWest POINT 40
+[rf  183s] patch 52 light_add RF_Fix_Light_Tunnel POINT 35
+[rf  187s] patch 53 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf  190s] patch 54 camera_pose RF_Cam_Detail: position 1 of 3 accepted
+[rf  192s] patch 55 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted
+[rf  194s] patch 56 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted
+[rf  196s] patch 57 camera_pose RF_Cam_Story_06_leading: position 1 of 3 accepted
+[rf  199s] patch 58 camera_pose RF_Cam_Story_08_insert: position 1 of 3 accepted
+[rf  199s] patch 59 camera_skip RF_Cam_Story_03_low, RF_Cam_Story_05_ots, RF_Cam_Story_07_insert: low view of a single cone, close-ups of the wall over the adit and of blank paper
+[rf  201s] patch 60 camera_add RF_Cam_Fix_Stores: position 1 of 3 accepted
+[rf  201s] patch the-cave.json: 61 of 61 ops done, 0 failed
+Info: Packed 14 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  202s] saved refined.blend: 1184 -> 977346 triangles, 82 objects added
+[rf  202s] REFINE OK man-eater/the-cave in 202s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
