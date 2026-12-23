@@ -1,0 +1,97 @@
+{
+  "id": "bp_smithy",
+  "prefix": "bf",
+  "name": "The Forge",
+  "zoneId": "bp_smithy",
+  "profile": "medium",
+  "kind": "interior",
+  "biome": "house",
+  "dark": false,
+  "size": { "w": 16, "h": 11 },
+  "notes": "Forge hearth on the north wall (the warmest light in Blackpine), the anvil, the quench trough (Blood wash), the tool rack, the coal bin (hiding spot). Door south. M5b's crafting happens here. Round 8 (8K): the tool rack hangs on the north wall beside a window, a workbench and a wall lamp; a quench barrel by the anvil, a bucket by the trough, a grindstone, crates by the east wall; cobbles before the hearth and coal dust round the bin.",
+  "worldRef": "4.10",
+  "portals": [
+    {
+      "id": "bf.door",
+      "from": "bp_smithy",
+      "x": 7,
+      "y": 10,
+      "kind": "door",
+      "to": "bp_camp",
+      "toSpawn": "smithy",
+      "oneWay": false,
+      "lock": null,
+      "window": null,
+      "noise": "door",
+      "elevationDelta": 0,
+      "minProfile": "medium",
+      "ships": "V1"
+    }
+  ],
+  "spawns": [{ "id": "door", "x": 7, "y": 9, "z": 0, "facing": "n" }],
+  "spots": [
+    {
+      "id": "bf.coal_bin",
+      "kind": "hide",
+      "variant": "coalBin",
+      "x": 13,
+      "y": 2,
+      "childOnly": false
+    }
+  ],
+  "props": [
+    {
+      "id": "bf.forge",
+      "kind": "forge",
+      "x": 7,
+      "y": 1,
+      "footprint": { "x": 6, "y": 1, "w": 3, "h": 1 }
+    },
+    { "id": "bf.anvil", "kind": "anvil", "x": 7, "y": 4 },
+    { "id": "bf.trough", "kind": "basin", "x": 3, "y": 3 },
+    { "id": "bf.tool_rack", "kind": "decor", "x": 2, "y": 1 },
+    { "id": "bf.window", "kind": "dressing", "x": 4, "y": 1 },
+    { "id": "bf.workbench", "kind": "dressing", "x": 10, "y": 1 },
+    { "id": "bf.wall_lamp", "kind": "dressing", "x": 12, "y": 1 },
+    { "id": "bf.bucket", "kind": "dressing", "x": 4, "y": 3 },
+    { "id": "bf.barrel", "kind": "dressing", "x": 8, "y": 5 },
+    { "id": "bf.grindstone", "kind": "dressing", "x": 2, "y": 7 },
+    { "id": "bf.crates", "kind": "dressing", "x": 14, "y": 8 },
+    { "id": "bf.crate", "kind": "dressing", "x": 14, "y": 9 },
+    { "id": "bf.stool", "kind": "dressing", "x": 9, "y": 6 },
+    { "id": "bf.bed", "kind": "bed", "x": 1, "y": 1 }
+  ],
+  "gates": [],
+  "paths": [],
+  "lights": [
+    { "id": "bf.lt_forge", "kind": "fire", "x": 7, "y": 1, "radiusTiles": 3 },
+    { "id": "bf.lt_lamp", "kind": "lamp", "x": 12, "y": 1, "radiusTiles": 2.5 }
+  ],
+  "givers": [{ "id": "bf.gv_smith", "npc": "smith", "x": 10, "y": 4, "facing": "w" }],
+  "grid": [
+    "################",
+    "#.#.#.###.#.#..#",
+    "#............H.#",
+    "#..##..........#",
+    "#......#.......#",
+    "#.......#......#",
+    "#........#.....#",
+    "#.#............#",
+    "#.............##",
+    "#......S......##",
+    "#######D########"
+  ],
+  "material": [
+    "WWWWWWWWWWWWWWWW",
+    "WfPfPfPPPfPfPffW",
+    "WfffffcccfffdfdW",
+    "WffPPffcfffffddW",
+    "WffffffPfffffffW",
+    "WfffffffPffffffW",
+    "WffffffffPfffffW",
+    "WfPffffffffffffW",
+    "WfffffffffffffPW",
+    "WfffffffffffffPW",
+    "WWWWWWWWWWWWWWWW"
+  ]
+}
