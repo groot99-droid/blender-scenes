@@ -1,0 +1,186 @@
+wdi.sh: widow_bedroom (rooms) from /workspace/job/src/wdi/Who-Did-It-reland rev 0dd8afb6e7c6d5d26147f6f7e9888abdce22efc0, 16 threads, CUDA
++ /opt/blender/blender -b --factory-startup -t 16 --python-exit-code 1 -P tools/blender/meshy_room_build.py -- --scene widow_bedroom --out /workspace/job/out/wdi/widow_bedroom/build --no-bake
+ROOM source {"script": "tools/blender/meshy_room_build.py", "scriptMd5": "2bc27b19a54bc31f922f3251f041ccb7", "room": "tools/blender/meshy_rooms/widow_bedroom.json", "roomMd5": "49bb71035773b0c6c84cce5bf3c1dfa8", "roomBakeMd5": "db685d9053b69283a6d56d372dc269d4", "look": "tools/blender/meshy_looks/interior_fp.json", "lookMd5": "a7cf9838667302c7edcf6986b2528cf1", "lookBakeMd5": "3acc7a8b6eb250f8d62d5970117abec3", "lookRoomMd5": null, "kit": "tools/blender/meshy_interior_build.py", "kitMd5": "8a7a0c0668084b48e9e4ec3a0c79126b", "loader": "tools/blender/meshy_room_file.py", "loaderMd5": "011a4a874ae7a3c174a0b55a00939dfc", "roomSchema": "legacy", "layout": "bed_north", "argv": ["--scene", "widow_bedroom", "--out", "build", "--no-bake"], "blender": "5.2.1 LTS"}
+ROOM widow_bedroom: room 10 x 7 x 3 m, openings door wb.door S -2.95..-2.05, window wb.draped_window N -0.95..-0.05
+/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_room_build.py:563: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+07:01:43 | INFO: Data are loaded, start creating Blender stuff
+07:01:43 | INFO: Blender create Mesh node 0
+07:01:46 | INFO: glTF import finished in 2.53s
+07:01:53 | INFO: Data are loaded, start creating Blender stuff
+07:01:53 | INFO: Blender create Mesh node Mesh_0
+07:01:55 | INFO: glTF import finished in 1.88s
+07:02:01 | INFO: Data are loaded, start creating Blender stuff
+07:02:01 | INFO: Blender create Mesh node 0
+07:02:03 | INFO: glTF import finished in 2.07s
+ROOM outside: 3 Meshy houses, 7117 faces
+07:02:08 | INFO: Data are loaded, start creating Blender stuff
+07:02:08 | INFO: Blender create Mesh node 0
+07:02:09 | INFO: glTF import finished in 0.65s
+07:02:10 | INFO: Data are loaded, start creating Blender stuff
+07:02:10 | INFO: Blender create Mesh node 0
+07:02:10 | INFO: glTF import finished in 0.22s
+ROOM outside: 16 Meshy pines, 11248 faces
+07:02:12 | INFO: Data are loaded, start creating Blender stuff
+07:02:12 | INFO: Blender create Mesh node Plane.004
+07:02:12 | INFO: Blender create Mesh node Plane.008
+07:02:12 | INFO: Blender create Mesh node Plane.007
+07:02:12 | INFO: Blender create Mesh node Plane.001
+07:02:12 | INFO: Blender create Mesh node Plane.000
+07:02:12 | INFO: glTF import finished in 0.11s
+PH GothicCabinet_01 doors {'GothicCabinet_01_door1': 0.0, 'GothicCabinet_01_door2': 0.0, 'GothicCabinet_01_door3': 0.0, 'GothicCabinet_01_door4': 0.0}: 12170 faces, 1.719, 1.016, 2.361 m
+07:02:12 | INFO: Data are loaded, start creating Blender stuff
+07:02:12 | INFO: Blender create Mesh node Plane.004
+07:02:12 | INFO: Blender create Mesh node Plane.008
+07:02:12 | INFO: Blender create Mesh node Plane.007
+07:02:12 | INFO: Blender create Mesh node Plane.001
+07:02:12 | INFO: Blender create Mesh node Plane.000
+07:02:12 | INFO: glTF import finished in 0.11s
+PH GothicCabinet_01 doors {'GothicCabinet_01_door1': 0.0, 'GothicCabinet_01_door2': 0.0, 'GothicCabinet_01_door3': 0.0, 'GothicCabinet_01_door4': 0.0}: 7302 faces, 1.722, 1.016, 2.361 m
+ROOM scan T_GothicCabinet_01: contrast gamma 0.52
+ROOM piece wb.wardrobe: GothicCabinet_01 box [-4.98, 1.95, 0.00, -4.08, 3.48, 2.10] size 0.90 x 1.53 x 2.10
+ROOM piece wb.wardrobe_body: GothicCabinet_01 box [4.08, 1.95, 0.00, 4.98, 3.48, 2.10] size 0.90 x 1.53 x 2.10
+07:02:14 | INFO: Data are loaded, start creating Blender stuff
+07:02:14 | INFO: Blender create Mesh node Plane.004
+07:02:14 | INFO: Blender create Mesh node Plane.008
+07:02:14 | INFO: Blender create Mesh node Plane.007
+07:02:14 | INFO: Blender create Mesh node Plane.001
+07:02:14 | INFO: Blender create Mesh node Plane.000
+07:02:14 | INFO: glTF import finished in 0.12s
+PH GothicCabinet_01 doors {'GothicCabinet_01_door1': 0.0, 'GothicCabinet_01_door2': 118.0, 'GothicCabinet_01_door3': 0.0, 'GothicCabinet_01_door4': 0.0}: 7302 faces, 1.899, 1.540, 2.361 m
+ROOM piece wb.linen_press: GothicCabinet_01 box [4.08, 0.23, 0.00, 4.98, 1.77, 2.10] size 0.90 x 1.53 x 2.10
+PLASTER: role plaster (worn_mossy_plasterwall) is locked but not cached; a warm flat plaster stands in (python tools/blender/materials/fetch.py --roles plaster --res 1k)
+07:02:14 | INFO: Data are loaded, start creating Blender stuff
+07:02:14 | INFO: Blender create Mesh node Plane.000
+07:02:14 | INFO: glTF import finished in 0.10s
+PH ClassicConsole_01: 1 pieces, longest 1.54
+07:02:15 | INFO: Data are loaded, start creating Blender stuff
+07:02:15 | INFO: Blender create Mesh node Plane.001
+07:02:15 | INFO: glTF import finished in 0.18s
+PH ornate_mirror_01: 1 pieces, longest 0.74
+ROOM scan T_ClassicConsole_01: contrast gamma 0.53
+ROOM wb.dressing_table: 590 mirror glass faces in the black cloth's material
+ROOM piece wb.dressing_table: ClassicConsole_01 box [-3.12, 3.01, 0.00, -1.88, 3.48, 1.50] size 1.23 x 0.47 x 1.50
+07:02:21 | INFO: Data are loaded, start creating Blender stuff
+07:02:21 | INFO: Blender create Mesh node Circle.003
+07:02:21 | INFO: Blender create Mesh node Circle.005
+07:02:21 | INFO: Blender create Mesh node Circle.006
+07:02:21 | INFO: Blender create Mesh node Circle.007
+07:02:21 | INFO: glTF import finished in 0.09s
+PH GothicCommode_01: 3897 faces, 1.201, 0.581, 1.212 m
+07:02:21 | INFO: Data are loaded, start creating Blender stuff
+07:02:21 | INFO: Blender create Mesh node brass_pot_02
+07:02:21 | INFO: glTF import finished in 0.06s
+PH brass_pot_02: 1 pieces, longest 0.37
+07:02:21 | INFO: Data are loaded, start creating Blender stuff
+07:02:21 | INFO: Blender create Mesh node Cylinder
+07:02:21 | INFO: glTF import finished in 0.08s
+PH jug_01: 1 pieces, longest 0.28
+ROOM scan T_GothicCommode_01: contrast gamma 0.67
+ROOM piece wb.washstand: GothicCommode_01 box [0.48, 3.03, 0.00, 1.40, 3.48, 1.24] size 0.93 x 0.45 x 1.24
+07:02:24 | INFO: Data are loaded, start creating Blender stuff
+07:02:24 | INFO: Blender create Mesh node Cube.001
+07:02:24 | INFO: glTF import finished in 0.10s
+PH side_table_tall_01: 1 pieces, longest 0.76
+07:02:24 | INFO: Data are loaded, start creating Blender stuff
+07:02:24 | INFO: Blender create Mesh node Mesh
+07:02:27 | INFO: glTF import finished in 2.21s
+PH wooden_candlestick: 1 pieces, longest 0.22
+ROOM scan T_side_table_tall_01: contrast gamma 0.77
+ROOM piece wb.candle: side_table_tall_01 box [1.24, 2.59, 0.00, 1.62, 2.97, 1.01] size 0.38 x 0.38 x 1.01
+07:02:38 | INFO: Data are loaded, start creating Blender stuff
+07:02:38 | INFO: Blender create Mesh node Plane.004
+07:02:38 | INFO: glTF import finished in 0.43s
+PH GothicBed_01: 1 pieces, longest 2.04
+ROOM bed: 488 post-foot vertices kept on the floor, 12299 lifted 0.22 m
+ROOM bed: mattress top 0.638 m, inside the boards y -0.88..0.93, half width 0.60
+ROOM pillow 1: {"grid_top": [32, 27], "grid_under": [55, 52], "lattice": [124, 106], "steep_thresholds": [0.0656, 0.0215], "verts": 3724, "faces": 7444, "passes": 4, "bedding_edge_samples": 17827, "air_over_1cm_share": 0.0502, "air_max": 0.128, "air_median": 0.003, "least_clearance": 0.00248, "thick_min": 0.018, "thick_max": 0.1475, "top_max": 0.8459, "bedding": [0.622, 0.796]}
+ROOM pillow 2: {"grid_top": [32, 27], "grid_under": [58, 53], "lattice": [124, 106], "steep_thresholds": [0.0656, 0.0215], "verts": 3938, "faces": 7872, "passes": 4, "bedding_edge_samples": 18453, "air_over_1cm_share": 0.0472, "air_max": 0.1259, "air_median": 0.003, "least_clearance": 0.00248, "thick_min": 0.0181, "thick_max": 0.1488, "top_max": 0.8418, "bedding": [0.624, 0.781]}
+ROOM piece wb.bed: GothicBed_01 box [1.73, 1.54, 0.00, 3.15, 3.48, 1.68] size 1.42 x 1.94 x 1.68
+07:02:49 | INFO: Data are loaded, start creating Blender stuff
+07:02:49 | INFO: Blender create Mesh node 0
+07:02:49 | INFO: glTF import finished in 0.24s
+ROOM piece wb.blanket_chest: kit_chest box [1.98, 0.92, 0.00, 2.90, 1.47, 0.62] size 0.91 x 0.56 x 0.62
+01:35.314  cycles           | WARNING Image file  does not exist.
+01:35.932  cycles           | ERROR Failed to load 1 image files
+Info: Baking map saved to internal image, save it externally or pack it
+ROOM piece wb.rug: rug box [-1.80, -1.90, 0.00, 0.80, -0.10, 0.01] size 2.60 x 1.80 x 0.01
+07:02:56 | INFO: Data are loaded, start creating Blender stuff
+07:02:56 | INFO: Blender create Mesh node Plane.002
+07:02:57 | INFO: Blender create Mesh node Plane.001
+07:02:57 | INFO: glTF import finished in 0.35s
+PH hanging_picture_frame_03 without ['hanging_picture_frame_03_glass']: 2676 faces, 0.386, 0.021, 0.503 m
+ROOM scan T_hanging_picture_frame_03: contrast gamma 0.50
+07:03:00 | INFO: Data are loaded, start creating Blender stuff
+07:03:00 | INFO: Blender create Mesh node Plane.002
+07:03:01 | INFO: Blender create Mesh node Plane.001
+07:03:01 | INFO: glTF import finished in 0.32s
+PH hanging_picture_frame_03 without ['hanging_picture_frame_03_glass']: 2230 faces, 0.386, 0.021, 0.502 m
+07:03:04 | INFO: Data are loaded, start creating Blender stuff
+07:03:04 | INFO: Blender create Mesh node Plane
+07:03:04 | INFO: Blender create Mesh node Plane.003
+07:03:04 | INFO: glTF import finished in 0.44s
+PH fancy_picture_frame_02: 2456 faces, 0.660, 0.090, 0.771 m
+ROOM piece wb.photos: photos box [1.89, 3.46, 1.42, 2.99, 3.50, 2.31] size 1.11 x 0.03 x 0.89
+07:03:10 | INFO: Data are loaded, start creating Blender stuff
+07:03:10 | INFO: Blender create Mesh node Cylinder.001
+07:03:10 | INFO: glTF import finished in 0.10s
+PH ArmChair_01: 1 pieces, longest 1.07
+ROOM piece wb.decor.armchair: ArmChair_01 box [-4.98, 0.08, 0.00, -4.22, 0.92, 1.07] size 0.76 x 0.85 x 1.07
+07:03:11 | INFO: Data are loaded, start creating Blender stuff
+07:03:11 | INFO: Blender create Mesh node Plane.003
+07:03:12 | INFO: glTF import finished in 0.09s
+PH ClassicNightstand_01: 1 pieces, longest 0.70
+07:03:12 | INFO: Data are loaded, start creating Blender stuff
+07:03:12 | INFO: Blender create Mesh node Plane.021
+07:03:12 | INFO: Blender create Mesh node Plane.001
+07:03:12 | INFO: glTF import finished in 0.38s
+PH mantel_clock_01: 12860 faces, 0.342, 0.126, 0.160 m
+ROOM scan T_ClassicNightstand_01: contrast gamma 0.68
+ROOM scan T_mantel_clock_01: contrast gamma 0.50
+ROOM piece wb.decor.nightstand: ClassicNightstand_01 box [-4.98, -3.13, 0.00, -4.56, -2.57, 0.86] size 0.42 x 0.56 x 0.86
+07:03:15 | INFO: Data are loaded, start creating Blender stuff
+07:03:15 | INFO: Blender create Mesh node bench.002
+07:03:15 | INFO: glTF import finished in 0.06s
+PH painted_wooden_bench: 1 pieces, longest 1.16
+ROOM scan T_painted_wooden_bench: contrast gamma 0.56
+ROOM piece wb.decor.settle: painted_wooden_bench box [0.92, -3.48, 0.00, 2.08, -2.98, 0.89] size 1.17 x 0.50 x 0.89
+ROOM lights [('wb.lt_candle', 'candle', (1.4299999475479126, 2.7799999713897705, 1.0260000228881836)), ('wb.lt_moon', 'moon', None)], pools at [(1.4299999475479126, 2.7799999713897705, 1.0260000228881836)], groups ['candle', 'moon', 'fill'], moon toward (0.219, 0.819, 0.53)
+PH masters removed: 28
+ROOM material seams split: +392 vertices
+ROOM split widow_bedroom_wb_wardrobe: +10172 vertices (now 18752)
+ROOM split widow_bedroom_wb_wardrobe_body: +10172 vertices (now 18752)
+ROOM split widow_bedroom_wb_linen_press: +10172 vertices (now 18752)
+ROOM split widow_bedroom_wb_dressing_table: +3104 vertices (now 16621)
+ROOM split widow_bedroom_wb_washstand: +4387 vertices (now 10703)
+ROOM split widow_bedroom_wb_bed: +5166 vertices (now 17953)
+ROOM bake targets 42, edges split adding 56166 vertices
+/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_room_build.py:5304: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w.use_nodes = True
+ROOM exposure {"E": 3.08733, "E_pool": 3.08733, "E_cap": 11.50377, "pool_p90": 0.07628, "hot_p99": 0.66675, "hot_p99_display": 0.88032, "far_p2": 0.0004, "far_p10": 0.00047, "ink_D": 0.01102, "far_p2_over_ink": 0.11193, "far_p10_over_ink": 0.13248, "far_p10_display": 0.00244, "ink_display": 0.07903, "k": 0.49005, "wdi_exposure": 6.3, "ink_target_luma": 22.65, "below_ink_vertices": 241601, "total_vertices": 286421, "below_ink_share": 0.8435, "lilac_fixed_vertices": 0, "purple_guard_vertices": 2948, "step_ratio": 2.5, "step_raised_vertices": 5078, "hot_eased_vertices": 9463, "share_at_floor": {"widow_bedroom_Outside_Ground": 0.98, "widow_bedroom_wb_decor_settle": 0.806, "widow_bedroom_Outside_Houses": 0.646, "widow_bedroom_wb_wardrobe": 0.616, "widow_bedroom_Door": 0.609, "widow_bedroom_wb_decor_armchair": 0.528, "widow_bedroom_wb_blanket_chest": 0.499, "widow_bedroom_wb_linen_press": 0.486, "widow_bedroom_DoorKnob": 0.472, "widow_bedroom_wb_dressing_table_cloth": 0.472, "widow_bedroom_wb_wardrobe_body": 0.462, "widow_bedroom_SillSnow": 0.443}, "corners": {"SW": {"vertices": 860, "raw_median_ink": 0.56, "raw_p5_ink": 0.1, "lifted_median_ink": 1.81, "lifted_p5_ink": 1.8, "display_median": 0.143}, "SE": {"vertices": 1080, "raw_median_ink": 0.63, "raw_p5_ink": 0.12, "lifted_median_ink": 1.92, "lifted_p5_ink": 1.8, "display_median": 0.151}}, "bakeSeconds": 0.0, "samples": 0, "light": "midway", "weights": {"candle": 1.0, "moon": 2.3, "fill": 0.6}, "lightNumbers": {"candle_wall": 121.4, "far_wall": 36.8, "far_wall_is": "Wall_W", "far_over_candle": 0.303, "moon_patch": 47.8, "floor_round": 46.5, "moon_over_floor": 1.028, "dim_floor": 42.2}}
+ROOM collision curtains: 59 boxes
+ROOM collision wb.wardrobe: 10 boxes
+ROOM collision wb.wardrobe_body: 7 boxes
+ROOM collision wb.linen_press: 17 boxes
+ROOM collision wb.dressing_table: 37 boxes
+ROOM collision wb.washstand: 1 boxes
+ROOM collision wb.candle: 11 boxes
+ROOM collision wb.bed: 16 boxes
+ROOM collision wb.blanket_chest: 13 boxes
+ROOM collision wb.decor.armchair: 63 boxes
+ROOM collision wb.decor.nightstand: 2 boxes
+ROOM collision wb.decor.settle: 1 boxes
+ROOM walk {"r0.30": {"spawnFree": true, "reachableShare": 0.667, "tilesReached": 57, "tilesNotReached": [[7, 1], [8, 1], [1, 2], [8, 2], [10, 2]], "portalNearestReachM": 0.31, "portalFires": true, "pieceNearestM": {"wb.wardrobe": 0.287, "wb.wardrobe_body": 0.267, "wb.linen_press": 0.287, "wb.dressing_table": 0.182, "wb.washstand": 0.306, "wb.candle": 0.202, "wb.bed": 0.264, "wb.blanket_chest": 0.257, "wb.decor.armchair": 0.245, "wb.decor.nightstand": 0.313, "wb.decor.settle": 0.306}}, "r0.35": {"spawnFree": true, "reachableShare": 0.64, "tilesReached": 56, "tilesNotReached": [[7, 1], [8, 1], [1, 2], [8, 2], [10, 2], [7, 7]], "portalNearestReachM": 0.35, "portalFires": true, "pieceNearestM": {"wb.wardrobe": 0.343, "wb.wardrobe_body": 0.327, "wb.linen_press": 0.327, "wb.dressing_table": 0.235, "wb.washstand": 0.357, "wb.candle": 0.259, "wb.bed": 0.32, "wb.blanket_chest": 0.297, "wb.decor.armchair": 0.285, "wb.decor.nightstand": 0.361, "wb.decor.settle": 0.358}}, "r0.40": {"spawnFree": true, "reachableShare": 0.614, "tilesReached": 55, "tilesNotReached": [[7, 1], [8, 1], [1, 2], [8, 2], [10, 2], [1, 7], [7, 7]], "portalNearestReachM": 0.41, "portalFires": true, "pieceNearestM": {"wb.wardrobe": 0.387, "wb.wardrobe_body": 0.367, "wb.linen_press": 0.387, "wb.dressing_table": 0.278, "wb.washstand": 0.406, "wb.candle": 0.301, "wb.bed": 0.362, "wb.blanket_chest": 0.331, "wb.decor.armchair": 0.305, "wb.decor.nightstand": 0.412, "wb.decor.settle": 0.406}}}
+ROOM spots [{"id": "wb.wardrobe", "kind": "hide", "variant": "wardrobe", "tile": [1, 1], "tileCentre": [-4.5, 3.0], "piece": "wb.wardrobe", "centre": [-4.528, 2.714], "box": [-4.98, 1.948, 0.0, -4.077, 3.48, 2.1], "fromTileM": 0.287, "face": "E", "bodyNearestM": {"r0.30": 0.287, "r0.35": 0.343, "r0.40": 0.387}}, {"id": "wb.under_bed", "kind": "hide", "variant": "underBed", "tile": [8, 3], "tileCentre": [2.5, 1.0], "piece": "wb.bed", "centre": [2.44, 2.511], "box": [1.73, 1.542, 0.0, 3.15, 3.48, 1.677], "fromTileM": 1.512, "face": "S", "bodyNearestM": {"r0.30": 0.264, "r0.35": 0.32, "r0.40": 0.362}, "gapUnderM": 0.22}, {"id": "wb.wardrobe_body", "kind": "body", "variant": "wardrobe", "tile": [10, 1], "tileCentre": [4.5, 3.0], "piece": "wb.wardrobe_body", "centre": [4.528, 2.714], "box": [4.077, 1.948, 0.0, 4.98, 3.48, 2.1], "fromTileM": 0.287, "face": "W", "bodyNearestM": {"r0.30": 0.267, "r0.35": 0.327, "r0.40": 0.367}}]
+Info: Saved as "widow_bedroom.blend"
+ROOM saved /workspace/job/out/wdi/widow_bedroom/build/widow_bedroom.blend 45920754
+ROOM manifest /workspace/job/out/wdi/widow_bedroom/build/widow_bedroom.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
++ /opt/blender/blender -b /workspace/job/out/wdi/widow_bedroom/built.blend --python-exit-code 1 --python /workspace/job/refine/wdi/contract.py -- dump /workspace/job/out/wdi/widow_bedroom/contract_built.json
+00:04.643  blend            | Read blend: "/workspace/job/out/wdi/widow_bedroom/built.blend"
+CONTRACT /workspace/job/out/wdi/widow_bedroom/contract_built.json {'nodes': 4, 'openings': 4, 'models': 3, 'meshy_tris': 3}
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

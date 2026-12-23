@@ -1,0 +1,556 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "rooms",
+ "scene": "widow_bedroom",
+ "tag": "widow_bedroom",
+ "tier": 2,
+ "built": "/workspace/job/out/wdi/widow_bedroom/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 07:04:06",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.2,
+  "import_script": 0.0,
+  "refine": 59.9,
+  "measure_after": 0.2,
+  "checks": 2.2,
+  "patch": 0.0,
+  "pack": 0.1,
+  "save": 1.1,
+  "total": 64.4
+ },
+ "tris_before": {
+  "objects": 48,
+  "tris": 392109,
+  "tris_with_instances": 392109
+ },
+ "script": "/workspace/job/refine/wdi/rooms/refine_rooms.py",
+ "refine": {
+  "changed": [
+   {
+    "replaced": [
+     "HM_Collision_room_widow_bedroom"
+    ],
+    "why": "the walk collision mesh (no material: it rendered as white boxes round every piece); kept, hidden"
+   },
+   {
+    "replaced": [
+     "widow_bedroom_Wall_S",
+     "widow_bedroom_Wall_E",
+     "widow_bedroom_Wall_N",
+     "widow_bedroom_Wall_W"
+    ],
+    "why": "plaster with lath or brick at the fallen patches (setkit vic.plaster_wall)"
+   },
+   {
+    "what": "walls: hand-laid plaster, damp, soot, fallen patches",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "widow_bedroom_Ceiling"
+    ],
+    "why": "sagging lath-and-plaster ceiling (setkit vic.ceiling)"
+   },
+   {
+    "what": "ceiling: lath and plaster, smoked over the flames",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "widow_bedroom_Floor"
+    ],
+    "why": "separate worn boards or flagstones (setkit)"
+   },
+   {
+    "what": "floor: nailed deal boards with trodden paths",
+    "objects": 3
+   },
+   {
+    "replaced": [
+     "widow_bedroom_wb_candle_flame"
+    ],
+    "why": "the flame cone -> a tallow candle with its flame (setkit metal.candle)"
+   },
+   {
+    "what": "lamp wb_lt_candle: tallow candle on the candlestick",
+    "objects": 1
+   },
+   {
+    "what": "ware on the bar and the tables (setkit vic.ware)",
+    "objects": 1
+   },
+   {
+    "what": "grit and dust along the walls (setkit scatter.lumps)",
+    "objects": 4
+   },
+   {
+    "what": "3 bottles, jars, mugs, plates and bowls on the shelves and tables",
+    "objects": 2
+   },
+   {
+    "what": "a folded newspaper on a table",
+    "objects": 1
+   },
+   {
+    "what": "a framed print (print_memorial_card.png) on the W wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (photo_woman_bonnet.png) on the E wall",
+    "objects": 5
+   },
+   {
+    "what": "a drop-dial clock on the W wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (print_landscape_church.png) on the S wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (print_prize_fighter.png) on the S wall",
+    "objects": 5
+   },
+   {
+    "what": "a printed bill (bill_train.png) on the E wall",
+    "objects": 1
+   },
+   {
+    "what": "a printed bill (bill_licence.png) on the S wall",
+    "objects": 1
+   },
+   {
+    "what": "a beaded matchboard dado 1.05 m high on every free stretch of wall (setkit vic.matchboard)",
+    "objects": 5
+   },
+   {
+    "what": "pewter tankards on a hanging rack against the S wall (wdi_tankard_rack)",
+    "objects": 2
+   },
+   {
+    "what": "4 cobwebs in the ceiling corners, at the beam ends and in the inglenook (curves, in code)",
+    "objects": 4
+   },
+   {
+    "what": "crumbs and litter under the tables",
+    "objects": 4
+   },
+   {
+    "what": "story round: 4 lore props placed and contact-checked (<= 5 mm), 0 period devices, 8 story cameras",
+    "objects": 5
+   },
+   {
+    "what": "builder materials relit (unlit export tree -> Principled, same image and factor)",
+    "materials": 47
+   }
+  ],
+  "kept": [
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     -2.5,
+     -3.0,
+     1.6
+    ],
+    "target": [
+     -2.5,
+     3.5,
+     1.25
+    ],
+    "lens": 20.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     -3.797,
+     -2.473,
+     1.8
+    ],
+    "target": [
+     4.3,
+     2.8,
+     1.0
+    ],
+    "lens": 16.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     0.241,
+     0.468,
+     1.3
+    ],
+    "target": [
+     1.43,
+     2.78,
+     1.026
+    ],
+    "lens": 28.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     -1.102,
+     -1.825,
+     1.6
+    ],
+    "target": [
+     1.224,
+     2.027,
+     0.9
+    ],
+    "lens": 24.0
+   },
+   "RF_Cam_Story_01_establishing"
+  ],
+  "lights": [
+   {
+    "name": "RF_Widowbedroom_L_Moon",
+    "watts": 520.0,
+    "note": "the moon through its window; a weak sun for the night outside"
+   },
+   {
+    "name": "RF_Widowbedroom_L_Lamp_Candle_wb_lt_candle",
+    "watts": 9.0,
+    "at": [
+     1.43,
+     2.78,
+     1.082
+    ]
+   },
+   {
+    "name": "RF_Widowbedroom_L_Lamp_pool_wb_lt_candle",
+    "watts": 60.0,
+    "at": [
+     1.43,
+     2.78,
+     1.114
+    ]
+   },
+   {
+    "name": "RF_Widowbedroom_L_Fill_room",
+    "watts": 3.45,
+    "at": [
+     0.0,
+     0.0,
+     2.65
+    ]
+   },
+   {
+    "name": "RF_Widowbedroom_L_Story_kickfill_StoryW_02_insert",
+    "watts": 3.0,
+    "at": [
+     1.005,
+     2.938,
+     1.342
+    ]
+   },
+   {
+    "name": "RF_Widowbedroom_L_Story_keyfill_StoryW_04_low",
+    "watts": 89.4,
+    "at": [
+     -2.39,
+     2.963,
+     2.625
+    ]
+   },
+   {
+    "name": "RF_Widowbedroom_L_Story_kickfill_StoryW_06_insert",
+    "watts": 3.0,
+    "at": [
+     -4.666,
+     -2.418,
+     1.156
+    ]
+   },
+   {
+    "name": "RF_Widowbedroom_L_Story_keyfill_StoryW_07_dutch",
+    "watts": 109.2,
+    "at": [
+     -2.165,
+     2.989,
+     2.791
+    ]
+   }
+  ],
+  "notes": [
+   "curtains kept as built (pleated geometry); a cloth-solver pair per window is the next step for tier 0 and 1",
+   "table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+   "triangles in the project's meshes before: 389157",
+   "the walk GLB is not rebuilt from this file: the refined .blend is for stills and film; refine/wdi/check.sh proves the contract nodes did not move and runs the project's own checks"
+  ]
+ },
+ "added_objects": 86,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_silhouette",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_dutch",
+   "RF_Cam_Story_07_reflection",
+   "RF_Cam_Story_08_insert",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 96,
+  "tris": 1470751,
+  "tris_with_instances": 1552471
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 12,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 12,
+     "top_object": "RF_Widowbedroom_Wall_Plaster",
+     "top_share": 0.299,
+     "plane_share": 0.611,
+     "thing_share": 0.139,
+     "one_plane": false,
+     "median_m": 3.03
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.007,
+     "objects": 17,
+     "top_object": "RF_Widowbedroom_Wall_Plaster",
+     "top_share": 0.278,
+     "plane_share": 0.25,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 5.32
+    },
+    "RF_Cam_Group": {
+     "miss": 0.0,
+     "objects": 20,
+     "top_object": "RF_Widowbedroom_Floor_Floor_boards",
+     "top_share": 0.271,
+     "plane_share": 0.375,
+     "thing_share": 0.076,
+     "one_plane": false,
+     "median_m": 5.37
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 21,
+     "top_object": "RF_Widowbedroom_Ceiling_Ceiling",
+     "top_share": 0.278,
+     "plane_share": 0.347,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 5.29
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.0,
+     "objects": 27,
+     "top_object": "RF_Widowbedroom_Floor_Floor_boards",
+     "top_share": 0.299,
+     "plane_share": 0.417,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 5.63
+    },
+    "RF_Cam_Story_02_silhouette": {
+     "miss": 0.014,
+     "objects": 9,
+     "top_object": "widow_bedroom_wb_bed",
+     "top_share": 0.243,
+     "plane_share": 0.326,
+     "thing_share": 0.243,
+     "one_plane": false,
+     "median_m": 3.21
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "widow_bedroom_wb_washstand",
+     "top_share": 0.861,
+     "plane_share": 1.0,
+     "thing_share": 0.861,
+     "one_plane": true,
+     "median_m": 0.43,
+     "nearly_blank": "one object (widow_bedroom_wb_washstand) fills 86% of the frame"
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_Widowbedroom_Wall_Plaster",
+     "top_share": 0.847,
+     "plane_share": 1.0,
+     "thing_share": 0.056,
+     "one_plane": true,
+     "median_m": 3.52
+    },
+    "RF_Cam_Story_05_low": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_Widowbedroom_Wall_Plaster",
+     "top_share": 0.368,
+     "plane_share": 0.333,
+     "thing_share": 0.319,
+     "one_plane": false,
+     "median_m": 2.8
+    },
+    "RF_Cam_Story_06_dutch": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "RF_Widowbedroom_Wall_Plaster",
+     "top_share": 0.368,
+     "plane_share": 0.34,
+     "thing_share": 0.229,
+     "one_plane": false,
+     "median_m": 4.05
+    },
+    "RF_Cam_Story_07_reflection": {
+     "miss": 0.014,
+     "objects": 10,
+     "top_object": "RF_Widowbedroom_Floor_Floor_boards",
+     "top_share": 0.243,
+     "plane_share": 0.486,
+     "thing_share": 0.215,
+     "one_plane": false,
+     "median_m": 5.49
+    },
+    "RF_Cam_Story_08_insert": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "widow_bedroom_wb_decor_nightstand",
+     "top_share": 0.688,
+     "plane_share": 0.556,
+     "thing_share": 0.688,
+     "one_plane": false,
+     "median_m": 0.48
+    }
+   }
+  },
+  "materials": {
+   "objects": 96,
+   "materials": 127,
+   "fallback_given": {
+    "count": 4,
+    "list": [
+     {
+      "object": "RF_Widowbedroom_Crumbs_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Widowbedroom_Crumbs_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Widowbedroom_Grit_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Widowbedroom_Grit_1",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 2.1
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 161621211,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "wdi_tankard_rack",
+   "section": "scp_sets",
+   "file": "wdi_tankard_rack.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "1s built scene: 53 objects, 392109 triangles, 0 cameras",
+  "3s step ok: shell: walls",
+  "4s step ok: shell: ceiling",
+  "10s step ok: shell: floor",
+  "11s step ok: candle wb_lt_candle",
+  "11s step ok: bar cloth",
+  "11s note: curtains kept as built (pleated geometry); a cloth-solver pair per window is the next step for tier 0 and 1",
+  "11s note: table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+  "17s step ok: ware",
+  "17s step ok: grit",
+  "18s step ok: shelf and table ware",
+  "21s step ok: newspaper",
+  "21s step ok: print 0",
+  "21s step ok: print 1",
+  "21s step ok: wall clock",
+  "21s step ok: print 3",
+  "21s step ok: print 4",
+  "21s step ok: bill 0",
+  "21s step ok: bill 1",
+  "22s step ok: dado",
+  "22s step ok: wall posts",
+  "28s prop RF_widow_bedroom_wdi_tankard_rack: 1 objects from wdi_tankard_rack.glb",
+  "28s step ok: wdi_tankard_rack",
+  "28s step ok: cobwebs",
+  "28s step ok: crumbs",
+  "28s step ok: dress",
+  "33s interface: found 0 devices: ",
+  "59s storycam: plan: 2 shots (11 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_silhouette, RF_Cam_StoryW_02_insert, RF_Cam_StoryW_03_insert, RF_Cam_StoryW_04_low, RF_Cam_StoryW_05_reflection, RF_Cam_StoryW_06_insert, RF_Cam_StoryW_07_dutch, RF_Cam_Wide)",
+  "59s storycam: set 10.5 x 7.9 x 3.0 m, interior, floor -0.01; 2 doors, 1 entries, 4 lights, 30 lamps, 0 mirrors",
+  "61s storycam: placed 1 of 1 shots (3739 rays)",
+  "61s step ok: story",
+  "61s step ok: relight",
+  "63s checks: 12 cameras looked through, 0 re-aimed, 0 left out",
+  "63s checks: 0 images relinked, 0 missing, 4 objects given a fallback material, 0 black materials",
+  "64s saved refined.blend: 392109 -> 1470751 triangles, 86 objects added"
+ ]
+}
