@@ -1,0 +1,91 @@
+{
+  "assets": [
+    {
+      "name": "register-box",
+      "glb": "models/register-box.glb",
+      "target_height_m": 1.4,
+      "location": [
+        0,
+        0,
+        0.05
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "ground": true
+    }
+  ],
+  "floor": null,
+  "lights": [
+    {
+      "name": "pearl-dome",
+      "type": "AREA",
+      "location": [
+        0,
+        0,
+        25
+      ],
+      "energy": 5000,
+      "size": 60,
+      "look_at": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "pearl-side",
+      "type": "AREA",
+      "location": [
+        0,
+        -25,
+        8
+      ],
+      "energy": 1500,
+      "size": 40,
+      "look_at": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "camera": {
+    "location": [
+      0,
+      -16,
+      1.65
+    ],
+    "look_at": [
+      0,
+      0,
+      0.5
+    ],
+    "lens_mm": 24
+  },
+  "world": {
+    "color": [
+      0.93,
+      0.94,
+      0.92
+    ],
+    "strength": 1.2
+  },
+  "render": {
+    "engine": "eevee",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720
+    ],
+    "file": "the_clearing.png",
+    "transparent": false
+  },
+  "export": {
+    "blend": "the_clearing.blend",
+    "glb": "the_clearing.glb",
+    "include_floor": false
+  }
+}
