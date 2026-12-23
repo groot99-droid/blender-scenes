@@ -1,0 +1,565 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "endless-temple",
+ "scene": "endless-temple/walled-yard",
+ "tag": "walled_yard",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/endless-temple/walled-yard/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 13:22:06",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 8.7,
+  "measure_after": 0.1,
+  "checks": 0.4,
+  "patch": 0.0,
+  "pack": 0.0,
+  "save": 0.9,
+  "total": 10.5
+ },
+ "tris_before": {
+  "objects": 11,
+  "tris": 132,
+  "tris_with_instances": 132
+ },
+ "script": "/workspace/job/refine/esc/endless_temple/refine_endless_temple.py",
+ "refine": {
+  "fits": {
+   "bench": {
+    "model_dims_m": [
+     1.5,
+     0.484,
+     0.391
+    ],
+    "box_m": [
+     2.0,
+     0.45,
+     0.45
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.1258,
+    "worst_side_ratio": 1.21
+   },
+   "stone-block": {
+    "model_dims_m": [
+     0.169,
+     0.32,
+     0.144
+    ],
+    "box_m": [
+     1.0,
+     0.7,
+     0.5
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 3.5575,
+    "worst_side_ratio": 1.66
+   },
+   "shrine-heap": {
+    "model_dims_m": [
+     1.297,
+     1.282,
+     1.2
+    ],
+    "box_m": [
+     0.4,
+     0.4,
+     0.6
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.5,
+    "worst_side_ratio": 1.62
+   }
+  },
+  "changed": [
+   "wall-west -> bevelled solid, plaster",
+   "wall-east-front -> bevelled solid, plaster",
+   "wall-east-lintel -> bevelled solid, plaster",
+   "wall-east-back -> bevelled solid, plaster",
+   "wall-south -> bevelled solid, plaster",
+   "wall-north -> bevelled solid, plaster",
+   "floor -> part of the ground sheet (soil)",
+   "bench -> catalogue model endless-temple/low-wooden-bench (x1.13)",
+   "painted-lizard -> bevelled solid, paint",
+   "stone-block -> catalogue model rock_07 (x3.56)",
+   "prop shrine-heap -> model stone-cairn",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "set dressing: 9 of 9 pieces placed",
+   "air: a thin haze, so beams and distance show",
+   "story: 2 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 9 story cameras"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     2.8,
+     -2.8,
+     1.722
+    ],
+    "look_at": [
+     -0.8,
+     1.625,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "s3_seclusion",
+    "why": "the whole room from its far corner",
+    "openness": 6.6
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -0.048,
+     1.836,
+     1.0
+    ],
+    "look_at": [
+     -1.6,
+     3.25,
+     0.33
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_seclusion",
+    "why": "close on 'shrine-heap' (0 interactions)",
+    "openness": 2.54
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     3.019,
+     0.9,
+     1.6
+    ],
+    "look_at": [
+     -1.6,
+     3.25,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_seclusion",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 5.33
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_high",
+   "RF_Cam_Story_07_leading",
+   "RF_Cam_Story_08_high",
+   "RF_Cam_Story_09_low"
+  ],
+  "lights": [
+   {
+    "scene": "s3_seclusion",
+    "key": "dusk-sun",
+    "type": "SUN",
+    "energy": 2.0,
+    "world_strength": 0.5,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "exposure: every scene +0.8 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 5 (reveal, bench) not placed: subject blocked x44, against or inside geometry x25, outside the set x12",
+   "storycam: shot 8 (silhouette, walls) not placed: subject blocked x10, outside the set x2"
+  ]
+ },
+ "added_objects": 67,
+ "cameras": {
+  "kept": [
+   "s3_seclusion"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_high",
+   "RF_Cam_Story_07_leading",
+   "RF_Cam_Story_08_high",
+   "RF_Cam_Story_09_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 29,
+  "tris": 292584,
+  "tris_with_instances": 292584
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 13,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_walled_yard_WallCore_wall-north",
+     "top_share": 0.451,
+     "plane_share": 0.493,
+     "thing_share": 0.194,
+     "one_plane": false,
+     "median_m": 2.26
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_walled_yard_WallCore_wall-north",
+     "top_share": 0.417,
+     "plane_share": 0.479,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 4.66
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.118,
+     "objects": 4,
+     "top_object": "RF_walled_yard_Ground",
+     "top_share": 0.368,
+     "plane_share": 0.41,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 6.46
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "RF_walled_yard_Ground",
+     "top_share": 0.479,
+     "plane_share": 0.549,
+     "thing_share": 0.021,
+     "one_plane": false,
+     "median_m": 6.39
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_walled_yard_WallCore_wall-south",
+     "top_share": 0.847,
+     "plane_share": 0.854,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 5.27
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_walled_yard_WallCore_wall-north",
+     "top_share": 0.729,
+     "plane_share": 0.993,
+     "thing_share": 0.257,
+     "one_plane": true,
+     "median_m": 3.19
+    },
+    "RF_Cam_Story_04_low": {
+     "miss": 0.292,
+     "objects": 3,
+     "top_object": "RF_walled_yard_WallCore_wall-north",
+     "top_share": 0.521,
+     "plane_share": 0.681,
+     "thing_share": 0.153,
+     "one_plane": false,
+     "median_m": 1.86
+    },
+    "RF_Cam_Story_05_insert": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_walled_yard_WallCore_wall-north",
+     "top_share": 0.472,
+     "plane_share": 0.479,
+     "thing_share": 0.132,
+     "one_plane": false,
+     "median_m": 1.87
+    },
+    "RF_Cam_Story_06_high": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_walled_yard_Ground",
+     "top_share": 0.389,
+     "plane_share": 0.458,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 5.57
+    },
+    "RF_Cam_Story_07_leading": {
+     "miss": 0.069,
+     "objects": 8,
+     "top_object": "RF_walled_yard_WallCore_wall-north",
+     "top_share": 0.306,
+     "plane_share": 0.375,
+     "thing_share": 0.062,
+     "one_plane": false,
+     "median_m": 5.5
+    },
+    "RF_Cam_Story_08_high": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_walled_yard_Ground",
+     "top_share": 0.438,
+     "plane_share": 0.514,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 6.24
+    },
+    "RF_Cam_Story_09_low": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_walled_yard_WallCore_wall-east-front",
+     "top_share": 0.333,
+     "plane_share": 0.354,
+     "thing_share": 0.139,
+     "one_plane": false,
+     "median_m": 1.44
+    },
+    "s3_seclusion": {
+     "miss": 0.097,
+     "objects": 12,
+     "top_object": "RF_walled_yard_WallCore_wall-south",
+     "top_share": 0.583,
+     "plane_share": 0.604,
+     "thing_share": 0.021,
+     "one_plane": false,
+     "median_m": 6.8
+    }
+   }
+  },
+  "materials": {
+   "objects": 29,
+   "materials": 15,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.4
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 25686868,
+ "polyhaven": [
+  {
+   "id": "ceramic_pot",
+   "type": "model",
+   "title": "Ceramic Pot",
+   "authors": "Aron \u0141yczek",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/ceramic_pot",
+   "in_catalogue": true,
+   "files": [
+    "ceramic_pot_1k.gltf"
+   ]
+  },
+  {
+   "id": "dry_branches_medium_01",
+   "type": "model",
+   "title": "Dry Branches Medium 01",
+   "authors": "Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/dry_branches_medium_01",
+   "in_catalogue": true,
+   "files": [
+    "dry_branches_medium_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "jug_01",
+   "type": "model",
+   "title": "Jug 01",
+   "authors": "Kuutti Siitonen",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/jug_01",
+   "in_catalogue": true,
+   "files": [
+    "jug_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "rock_07",
+   "type": "model",
+   "title": "Rock 07",
+   "authors": "Jenelle van Heerden",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_07",
+   "in_catalogue": true,
+   "files": [
+    "rock_07_1k.gltf"
+   ]
+  },
+  {
+   "id": "wicker_basket_01",
+   "type": "model",
+   "title": "Wicker Basket 01",
+   "authors": "Kuutti Siitonen",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wicker_basket_01",
+   "in_catalogue": true,
+   "files": [
+    "wicker_basket_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "wooden_bucket_01",
+   "type": "model",
+   "title": "Wooden Bucket 01",
+   "authors": "James Ray Cock",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wooden_bucket_01",
+   "in_catalogue": true,
+   "files": [
+    "wooden_bucket_01_1k.gltf"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "ceramic_pot",
+   "section": "polyhaven",
+   "file": "ceramic_pot_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 3
+  },
+  {
+   "id": "dry_branches_medium_01",
+   "section": "polyhaven",
+   "file": "dry_branches_medium_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 2
+  },
+  {
+   "id": "endless-temple/low-wooden-bench",
+   "section": "esc_comfy",
+   "file": "low-wooden-bench.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/stone-cairn",
+   "section": "esc_comfy",
+   "file": "stone-cairn.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "jug_01",
+   "section": "polyhaven",
+   "file": "jug_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "rock_07",
+   "section": "polyhaven",
+   "file": "rock_07_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 2
+  },
+  {
+   "id": "wicker_basket_01",
+   "section": "polyhaven",
+   "file": "wicker_basket_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "wooden_bucket_01",
+   "section": "polyhaven",
+   "file": "wooden_bucket_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 15 objects, 132 triangles, 1 cameras",
+  "0s esc endless-temple/walled-yard: exterior, 10 pieces, 1 props, 1 scenes, tier 3",
+  "1s ground: 81 x 81 lines, 6241 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m",
+  "3s prop RF_walled_yard_Piece_bench: 1 objects from low-wooden-bench.glb",
+  "3s prop RF_walled_yard_Piece_stone-block: 1 objects from rock_07_1k.gltf",
+  "4s prop RF_walled_yard_Prop_shrine-heap: 1 objects from stone-cairn.glb",
+  "4s props: 1 swapped, 0 without a usable model",
+  "5s prop RF_walled_yard_Dress_00_ceramicpot: 1 objects from ceramic_pot_1k.gltf",
+  "5s prop RF_walled_yard_Dress_02_jug01: 1 objects from jug_01_1k.gltf",
+  "5s prop RF_walled_yard_Dress_03_wickerbasket01: 1 objects from wicker_basket_01_1k.gltf",
+  "5s prop RF_walled_yard_Dress_04_woodenbucket01: 2 objects from wooden_bucket_01_1k.gltf",
+  "5s prop RF_walled_yard_Dress_05_drybranchesmedium0: 3 objects from dry_branches_medium_01_1k.gltf",
+  "7s interface: found 0 devices: ",
+  "7s storycam: plan: 15 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "7s storycam: set 8.6 x 8.6 x 4.6 m, exterior, floor -0.23; 0 doors, 1 entries, 2 lights, 0 lamps, 0 mirrors",
+  "9s storycam: placed 9 of 15 shots (32903 rays)",
+  "10s checks: 13 cameras looked through, 0 re-aimed, 0 left out",
+  "10s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "11s saved refined.blend: 132 -> 292584 triangles, 67 objects added"
+ ]
+}
