@@ -1,0 +1,244 @@
+{
+ "scene": "dr-tox-fall/relief-hall",
+ "props": [
+  {
+   "id": "disp_plate",
+   "type": "plaque",
+   "what": "The dispenser's plate: RCC.",
+   "root": "RF_relief_hall_Lore_disp_plate",
+   "at": [
+    25.604,
+    -4.0,
+    1.5
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_relief_hall_Prop_dispenser-1_ration-dispenser.001",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 3.02,
+   "pen_in": "RF_relief_hall_Prop_dispenser-1_ration-dispenser.001",
+   "tested": 2
+  },
+  {
+   "id": "suspended",
+   "type": "card",
+   "what": "The hand-lettered sign taped on the shutter.",
+   "root": "RF_relief_hall_Lore_suspended",
+   "at": [
+    29.357,
+    0.001,
+    1.453
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_relief_hall_Prop_shutter_relief-shutter",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 2
+  },
+  {
+   "id": "ticket_1",
+   "type": "card",
+   "what": "A queue ticket on the floor.",
+   "root": "RF_relief_hall_Lore_ticket_1",
+   "at": [
+    14.0,
+    -1.6,
+    1.2
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_relief_hall_FloorSlabs_floor",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 0.0,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 9
+  },
+  {
+   "id": "ticket_2",
+   "type": "card",
+   "what": "Another.",
+   "root": "RF_relief_hall_Lore_ticket_2",
+   "at": [
+    9.0,
+    1.4,
+    1.2
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_relief_hall_FloorSlabs_floor",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 0.0,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 9
+  },
+  {
+   "id": "dose_card",
+   "type": "note",
+   "what": "The clinic's dosing card on the back table.",
+   "root": "RF_relief_hall_Lore_dose_card",
+   "at": [
+    -26.262,
+    -6.0,
+    1.386
+   ],
+   "scenes": null,
+   "tries": 27,
+   "support": "RF_relief_hall_Prop_table_clinic-table",
+   "gap_mm": 0.4,
+   "draped": true,
+   "surfaces": 1,
+   "spread_mm": 5.4,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 1
+  },
+  {
+   "id": "clinic_vial",
+   "type": "vial",
+   "what": "An amber vial on the clinic table.",
+   "root": "RF_relief_hall_Lore_clinic_vial",
+   "at": [
+    -25.913,
+    -6.065,
+    0.793
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_relief_hall_Prop_table_clinic-table",
+   "gap_mm": 0.4,
+   "spread_mm": 4.17,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 2
+  },
+  {
+   "id": "notice_hall",
+   "type": "paper",
+   "what": "A relief notice on the wall.",
+   "root": "RF_relief_hall_Lore_notice_hall",
+   "at": [
+    0.0,
+    13.999,
+    1.7
+   ],
+   "scenes": null,
+   "tries": 1,
+   "support": "RF_relief_hall_WallCore_wall-north",
+   "gap_mm": 1.2,
+   "wall": true,
+   "pen_mm": 0.0,
+   "pen_in": null,
+   "tested": 2
+  }
+ ],
+ "screens": [
+  {
+   "id": "serving",
+   "on": "prop:board",
+   "made": [
+    "RF_relief_hall_UI_Screen_01"
+   ],
+   "centre": [
+    10.0,
+    13.709,
+    2.6
+   ],
+   "png": "relief-hall__serving.png",
+   "layout": null,
+   "what": "The number board over the queue."
+  }
+ ],
+ "panels": [],
+ "found": [],
+ "beats": [
+  {
+   "id": "queue",
+   "kind": [
+    "leading",
+    "high"
+   ],
+   "esc_scene": "s3_relief_queue",
+   "focus": "['prop:rail-1', 'prop:rail-3']"
+  },
+  {
+   "id": "plate",
+   "kind": "insert",
+   "esc_scene": "s3_relief_standoff",
+   "focus": "['lore:disp_plate']"
+  },
+  {
+   "id": "shutter",
+   "kind": [
+    "low",
+    "reveal"
+   ],
+   "esc_scene": "s3_relief_queue",
+   "focus": "['prop:shutter', 'lore:suspended']"
+  },
+  {
+   "id": "clinic",
+   "kind": [
+    "ots",
+    "reveal"
+   ],
+   "esc_scene": "s3_relief_standoff",
+   "focus": "['prop:table']"
+  },
+  {
+   "id": "dose",
+   "kind": "insert",
+   "esc_scene": "s3_relief_standoff",
+   "focus": "lore:dose_card"
+  },
+  {
+   "id": "ticket",
+   "kind": "insert",
+   "esc_scene": null,
+   "focus": "lore:ticket_1"
+  },
+  {
+   "id": "board",
+   "kind": [
+    "insert",
+    "low"
+   ],
+   "esc_scene": null,
+   "focus": "screen:serving"
+  },
+  {
+   "id": "dawn",
+   "kind": "silhouette",
+   "esc_scene": "s3_relief_dawn",
+   "focus": "['prop:shutter']"
+  }
+ ],
+ "problems": [],
+ "hidden": [
+  {
+   "token": "re:_(FloorFit|DressingFit)_(road-flare)_\\d+$",
+   "objects": 6,
+   "why": "road flares stood on end"
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_high",
+  "RF_Cam_Story_04_insert",
+  "RF_Cam_Story_05_low",
+  "RF_Cam_Story_06_reveal",
+  "RF_Cam_Story_07_insert",
+  "RF_Cam_Story_08_insert",
+  "RF_Cam_Story_09_insert"
+ ]
+}
